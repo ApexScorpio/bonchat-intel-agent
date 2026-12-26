@@ -6257,3 +6257,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1a7e9cc8fd4f11d50e40e8f1b81f1ca6f43832abff95434c40883575392c01c.png)
 [Contexto 8](../../assets/originals/08635dc22cacc4274d4be63bf43078123b3012b1938c00544baa4f2b84314032.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/ce2ac33b7bb2f328c32be09a2266c8a396e2a2786944ff6a0c6b97f34f75bf93.png)
+
+```text
+Teresa, [2026.12.25 14:51]
+[ Foto ]
+
+maria, [2026.12.25 14:56]
+[ Foto ]
+
+maria, [2026.12.25 14:56]
+[ Foto ]
+
+Flor, [2026.12.25 15:01]
+[ Foto ]
+
+Flor, [2026.12.25 15:02]
+Também já preparei a minha família para comprar o produto TIMI MALL esta noite. 😊
+
+Albertino Costa, [2026.12.25 15:04]
+Boa tarde minha equipa,boas festas e felicidades a todos.
+
+simone, [2026.12.25 15:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08635dc22cacc4274d4be63bf43078123b3012b1938c00544baa4f2b84314032.png)
+[Contexto 2](../../assets/originals/35322b261248b2ed3ad7965c1c22bb3d092f6ae7b583d14d42661fcb44c41b5f.png)
+[Contexto 3](../../assets/originals/d471d56fefb279a0a375b127bcdf2da912c1248cde815ec706f09ff61bdcf1ce.png)
+[Contexto 4](../../assets/originals/5a5de6e8cca92cbbe3d841d9ea66dfc1184a6b88520810253eafefb6fb6e2090.png)
+[Contexto 5](../../assets/originals/77c403e87953cb42460e0194981b86978d72302adcdd45a379343b3133bf6bb5.png)
+[Contexto 6](../../assets/originals/21be8a3b1cb8f45b9f589d17489efa14dfa0ffe7260c808763e341cbcb8aee7b.png)
+[Contexto 7](../../assets/originals/253cc234ee89ed0cd4a64e4239cb4c5ebe26a7e5a13da85063118d0bd3ecb28f.png)
+[Contexto 8](../../assets/originals/ce2ac33b7bb2f328c32be09a2266c8a396e2a2786944ff6a0c6b97f34f75bf93.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/716f6f440ed53eb16d7a6eb55fbf433108bb9dd0fe27b9c114764696165790a4.png)
+
+```text
+Martim, [2026.12.25 14:42]
+[ Foto ]
+
+Martim, [2026.12.25 14:42]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+🎄 Neste Natal, não nos esqueçamos dos amigos que merecem a nossa atenção!
+
+❤️ Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte para transmitir amor e carinho!
+
+Teresa, [2026.12.25 14:51]
+[ Foto ]
+
+maria, [2026.12.25 14:56]
+[ Foto ]
+
+maria, [2026.12.25 14:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce2ac33b7bb2f328c32be09a2266c8a396e2a2786944ff6a0c6b97f34f75bf93.png)
+[Contexto 2](../../assets/originals/67a564bd1e55cb68900c9464139cc52f8b1edfc03b1b94beb7fc68ba91f23e84.png)
+[Contexto 3](../../assets/originals/4d1333b025157757e1022ba31428e1819e241b0e4cac572ad8176945d888147a.png)
+[Contexto 4](../../assets/originals/115fb7c6f8c2e306ec7451b35b0c04610604a4a8cfa3a7a23d7891e77000bc74.png)
+[Contexto 5](../../assets/originals/3eef8df3fbfb113ea52f3ce9a03fb56e91d2f13144374ab2a77c4cb7f93a4d35.png)
+[Contexto 6](../../assets/originals/09803262ace571bf95931574eae5dce4603a803b402ab9972343eafa1751396b.png)
+[Contexto 7](../../assets/originals/aac8aa8bd83974488f3287428b9a271c0dcaf8090ebec2d2542cdd1bb590a66e.png)
+[Contexto 8](../../assets/originals/716f6f440ed53eb16d7a6eb55fbf433108bb9dd0fe27b9c114764696165790a4.png)
+
