@@ -1,0 +1,73 @@
+{
+  "raw_text": "Theodore, [2026.12.25 23:48]\r\nJoão\r\nMiguel\r\nTiago\r\nDiogo\r\nFrancisco\r\nAntónio\r\nPedro\r\nAndré\r\nLuís\r\nRafael\r\nGonçalo\r\nTomás\r\nDuarte\r\nMartim\r\nAfonso\r\nRodrigo\r\nGuilherme\r\nManuel\r\nWellington\r\nRafael\r\nMariana\r\nPablo\r\nBeatriz\r\nInês\r\nCatarina\r\nLeonor\r\nMatilde\r\nCarolina\r\nLeonor\r\n\r\nTheodore, [2026.12.25 23:48]\r\n🎄Parabéns aos membros acima! Vocês participaram ativamente na atividade de oferta de presentes de Natal, convidaram com sucesso mais de 10 novos membros que recarregaram 100 dólares e se registaram para experimentar os produtos da empresa, e alguns até foram promovidos a agentes de primeiro nível. Fizeram um ótimo trabalho!\r\n\r\nLembrem-se de dizer aos novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos, o dinheiro chega à conta em 30 minutos.\r\n\r\nPara incentivar todos a desenvolverem ativamente a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima, contactem-me por mensagem privada amanhã para receber. Espero que os outros membros ajam ativamente e alcancem o objetivo o mais rápido possível!",
+  "raw_sha256": "b2932e8ac47c366fbe0e8c26fbf5dc10267d277a7290eae9f054526649f7853c",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-25",
+      "time": "23:48",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-25",
+      "time": "23:48",
+      "offset": 272
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    550,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-26T00:16:47.664059",
+  "clipboard_owner_pid": 8288,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.4214040000224486,
+      "frame_hash": "2901a5603f7c91c0aef31dc5d90001ec8de6200822cbf1f641bdbd9d37fbc7a3"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.2635278000088874,
+  "elapsed_seconds": 6.100367800012464,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "52c24ed35013ced66f6bc280b53c0c4c5541821789fdc52e93ea0922b097f8c5",
+    "after_sha256": "52c24ed35013ced66f6bc280b53c0c4c5541821789fdc52e93ea0922b097f8c5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "2901a5603f7c91c0aef31dc5d90001ec8de6200822cbf1f641bdbd9d37fbc7a3",
+      "original_sha256": "e689236f9682897df189c13e5f3d81f0622fbb735b8fd4c287dd7f5afdc56e4a"
+    }
+  ],
+  "frame_hash": "2901a5603f7c91c0aef31dc5d90001ec8de6200822cbf1f641bdbd9d37fbc7a3",
+  "original_sha256": "e689236f9682897df189c13e5f3d81f0622fbb735b8fd4c287dd7f5afdc56e4a",
+  "scan_key": "00e51bb685e793d5ae7ea5e6c156ff925bf4af47768088d0adf3d8bd0b8ea29d",
+  "block_id": "58ce31448b04cd4381c70c394e0faf921c02b6ffbae39f639a2ecea135d1b951",
+  "context_images": [
+    {
+      "frame_hash": "2901a5603f7c91c0aef31dc5d90001ec8de6200822cbf1f641bdbd9d37fbc7a3",
+      "original_sha256": "e689236f9682897df189c13e5f3d81f0622fbb735b8fd4c287dd7f5afdc56e4a",
+      "image": "knowledge_base/assets/originals/e689236f9682897df189c13e5f3d81f0622fbb735b8fd4c287dd7f5afdc56e4a.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e689236f9682897df189c13e5f3d81f0622fbb735b8fd4c287dd7f5afdc56e4a.png",
+  "context_image_kind": "conversation_screenshot"
+}
