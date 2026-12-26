@@ -377,3 +377,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e142aeb218e9c08ecd8e09ed4ae2a2cb2c087e12c1b0251ea871fb6a6066f50.png)
 [Contexto 8](../../assets/originals/328a9b4a04d855ddc99b6615aaf995ac2c9d629ad9b533d306d589c904d16919.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/53209b3f08e4221fd14c3e5ba1d11cf3f958bf28e8f9e1c17d499315af074171.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Rhayssa, [2026.12.25 12:11]
+[ Foto ]
+
+Rhayssa, [2026.12.25 12:11]
+[ Foto ]
+
+Theodore, [2026.12.25 14:16]
+O Natal é um dia cheio de alegria e bênçãos, e espero que todos o possam passar felizes com a família. Quanto aos reembolsos de jantares, peço a todos que distingam bem entre jantares de família pessoais e atividades de equipa organizadas pela empresa: a consoada de família da véspera de Natal não deve ser apresentada como despesa de jantar da empresa. Todos os reembolsos têm de ser verdadeiros e razoáveis; o departamento financeiro vai verificar rigorosamente.
+
+Além disso, já reembolsei todas as despesas com os presentes de Natal que solicitaram. Lembrem-se: os presentes servem para oferecer à família e aos amigos, transmitindo votos de festas, e não para tirar proveito próprio. Depois de comprados, têm de ser efetivamente oferecidos, não podem ficar para uso próprio. Se se verificar irregularidade, a empresa tratará o assunto com seriedade; em casos graves, a relação de cooperação será imediatamente rescindida. Ao oferecer os presentes, tirem fotografias e partilhem-nas comigo, para facilitar a confirmação da execução da atividade.
+
+Estou disposto a continuar a dar apoio a todos, mas espero também que valorizem esta confiança, cooperem com boa-fé, se respeitem mutuamente e mantenham em conjunto um bom ambiente na equipa.
+
+Esteves, [2026.12.25 14:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/328a9b4a04d855ddc99b6615aaf995ac2c9d629ad9b533d306d589c904d16919.png)
+[Contexto 2](../../assets/originals/411e1073fb6d45fe3969a00a6342be2bca6fe9eeaa7614f79edf63bb194dd57b.png)
+[Contexto 3](../../assets/originals/a3ebe71c6b3329aec640169aa3f8e9a1176c112d68517f1c28ae452ffec10d67.png)
+[Contexto 4](../../assets/originals/e0d258fb8937a2db08ed435e8ee4e1e3add6273a4c89e2471adfa50dfe927cdb.png)
+[Contexto 5](../../assets/originals/b88ea31406027ef73b95b1c52b20a41eabd45ff58c16515e1b8033ac912a8302.png)
+[Contexto 6](../../assets/originals/08d7b51d090c54e45743dafa7a8206f556cc811a0ccaf0fc508bee55e392419b.png)
+[Contexto 7](../../assets/originals/d9953dbeb91887740488feec415c9c88ebf0a78c6be74308a8c6ae0ad62fb0a3.png)
+[Contexto 8](../../assets/originals/53209b3f08e4221fd14c3e5ba1d11cf3f958bf28e8f9e1c17d499315af074171.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/40dc72399ddecc06b6fb11b8a404065919ec74904a3b27879a71c6eed3f9e7da.png)
+
+```text
+Mathew, [2026.12.25 11:38]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53209b3f08e4221fd14c3e5ba1d11cf3f958bf28e8f9e1c17d499315af074171.png)
+[Contexto 2](../../assets/originals/80db3b45db648ea8251e914d13796eaf22f536e3726f4452d4e4e0a64adb706e.png)
+[Contexto 3](../../assets/originals/5b8c061eed6cea7498121fb621260a40e2aac29ccea5225a1553338c5f95f4a5.png)
+[Contexto 4](../../assets/originals/8c4e1b596628d31da3c5b74bfe1c14184dd82d51bb44542978a17690e0c6c758.png)
+[Contexto 5](../../assets/originals/fd8e297ca3a1b823a13884629a1eb58ac7546728ed90ade30f2be0d9ed722126.png)
+[Contexto 6](../../assets/originals/19ec075e8ec95d546d5a88eeb83f779e02aab7be73eb152c00e30e16389c7ae0.png)
+[Contexto 7](../../assets/originals/dbbffb69f29c650a136b4f8c6c269fef31723b1a91fb373b479d624ff1c5ff96.png)
+[Contexto 8](../../assets/originals/40dc72399ddecc06b6fb11b8a404065919ec74904a3b27879a71c6eed3f9e7da.png)
+
