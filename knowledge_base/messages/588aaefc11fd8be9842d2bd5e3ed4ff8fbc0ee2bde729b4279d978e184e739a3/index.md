@@ -4412,3 +4412,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae930f80ec556d6bc3cb93137e5cfeeb7a51fae7fc33c1d15801d44930142ec7.png)
 [Contexto 8](../../assets/originals/ea5f986d64ee5e358652575309cc7f0ae7a0078360ebb362c1d22725bcb016df.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/e9626ae365e36a418f664c29cb4df5e80b44552e945d035960a01fe2c5c1f78c.png)
+
+```text
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 18:57]
+Almoço com a equipa e Almoço do meu Aniversário
+
+TIMI, [2026.12.25 18:59]
+[ Foto ]
+
+TIMI, [2026.12.25 18:59]
+🎄 Independentemente de onde os amigos estejam, os votos sinceros chegam sempre ao coração!
+
+🎉 Vamos oferecer prendas de Natal e partilhar a alegria da época festiva com mais pessoas!
+
+❤️ Que o cuidado da TIMI supere distâncias e aqueça cada amigo!
+
+Manuel Duarte, [2026.12.25 18:59]
+Partilhar experiências e celebrar a vida
+
+carla, [2026.12.25 19:03]
+[ Foto ]
+
+carla, [2026.12.25 19:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea5f986d64ee5e358652575309cc7f0ae7a0078360ebb362c1d22725bcb016df.png)
+[Contexto 2](../../assets/originals/2ed4e08ff1a0633907da3d244207bdbd3819731b2c761ad51bc439c33cbd1d13.png)
+[Contexto 3](../../assets/originals/293416339c5ca1330f0a599d5cf0e1e30e718b15c57093368d9a2f1a8dd6211c.png)
+[Contexto 4](../../assets/originals/931dff00382f156a83a7a339e0eaf4336a065c52ef3248b9d7dd139bb7548701.png)
+[Contexto 5](../../assets/originals/742caf8b8968035ee039bc8a5e26d20f0a678efe0ce303ea35b82bf56611ff7e.png)
+[Contexto 6](../../assets/originals/0036c4f2016558e726f99ee9ff939b473426990478dd0c7b13a9f1c39b9453af.png)
+[Contexto 7](../../assets/originals/b5fb8c0c29bc4a4c0b8b0d604d1eca9c4bad4be77e95516ca111cc14f7928b11.png)
+[Contexto 8](../../assets/originals/e9626ae365e36a418f664c29cb4df5e80b44552e945d035960a01fe2c5c1f78c.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/133c80e1c71a76ef538184071dc3c93d32533de7388850b1dc2626adc80e1936.png)
+
+```text
+TIMI, [2026.12.25 18:54]
+[ Foto ]
+
+TIMI, [2026.12.25 18:54]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 18:57]
+Almoço com a equipa e Almoço do meu Aniversário
+
+TIMI, [2026.12.25 18:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9626ae365e36a418f664c29cb4df5e80b44552e945d035960a01fe2c5c1f78c.png)
+[Contexto 2](../../assets/originals/dd0acc5a354fb582da4c13a12cce91959c69277b0e86fdb28a4f978528e0328b.png)
+[Contexto 3](../../assets/originals/746430fdef555713aa78a6178ed406cfcefc0db9cbb56c44bd3754689e59877a.png)
+[Contexto 4](../../assets/originals/63d584fa1626d6b205a0176a3f1936f75843c75fca56ffc331e7c7dc7cf3b318.png)
+[Contexto 5](../../assets/originals/ed4914cd79f815934d58cc14af631a184d8fbe30a47d4c17d97448d1d8cd528b.png)
+[Contexto 6](../../assets/originals/033241f1bdd13fee167b5024393b6df6c40106c92a87d3d88b9550d009dbdf99.png)
+[Contexto 7](../../assets/originals/673d86d535323c0d29755e5cea2e1f200c3f59c1900bee259a484363dfc67827.png)
+[Contexto 8](../../assets/originals/133c80e1c71a76ef538184071dc3c93d32533de7388850b1dc2626adc80e1936.png)
+
