@@ -8326,3 +8326,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5f4780f42e6c9d1552b2d2b7714919248f563062370ab80afe92ec601bef0e95.png)
 [Contexto 8](../../assets/originals/d4ff4abaf980f3da7e894143801a11b492cfafd4375ac2c84830f2f90e4517ad.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/6f9a01a015bff89c9bfe778a5be4275cbc51f6331828b4e05fdb83b709a6ed92.png)
+
+```text
+TIMI, [2026.12.24 22:52]
+[ Foto ]
+
+TIMI, [2026.12.24 22:52]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+
+TIMI--NO.08, [2026.12.25 00:38]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.25 00:38]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI--NO.08, [2026.12.25 00:42]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.25 00:42]
+Para quem está atualmente na experiência de 3 dias:
+Para aderir ao T3, é preciso pagar a diferença de 370 USDT.
+Para aderir ao T4, é preciso pagar a diferença de 1110 USDT.
+
+Para quem quer comprar o equipamento diretamente, pode receber um subsídio de 90 USDT:
+Para aderir ao T3, é preciso pagar a diferença de 470 USDT.
+Para aderir ao T4, é preciso pagar a diferença de 1210 USDT.
+
+Podes convidar familiares, amigos e colegas que ainda estão indecisos a depositar 100 dólares primeiro, para sentirem na pele o que é ser parceiro oficial de um equipamento T4 — ganhando 30 USDT por dia. Deixa-os conhecer pessoalmente o modelo de funcionamento e os rendimentos do equipamento, e depois decidirem, com base na sua situação real, se querem juntar-se oficialmente à TIMI.
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02e79336a7649b29201dc1b85236cd82d383e0fb4d8e213b11f41564800f37a5.png)
+[Contexto 2](../../assets/originals/a4f3047474035bf6ed3251940edfcb57071ad9f55acebcb1aadb0f0bba272ab8.png)
+[Contexto 3](../../assets/originals/9289159ef501324f03bf65f633b1264d9d4892a500dc62616b5dbf31251220e3.png)
+[Contexto 4](../../assets/originals/57532b61da414e411ab61e73e6fa5c4950c36b5038f48a511a685de7957041ac.png)
+[Contexto 5](../../assets/originals/18658a3ccda6f43073315aeb501b29c73ac17bfe7e6c0e58bfea2d7b2bc446f5.png)
+[Contexto 6](../../assets/originals/0df910dd691fb7d089467ce47051135341566b3dcf078ba92688f1f2783275c3.png)
+[Contexto 7](../../assets/originals/66dbfc33b35d349437a9ee8501b49fc345c131177b588b335e66bf0af714e486.png)
+[Contexto 8](../../assets/originals/6f9a01a015bff89c9bfe778a5be4275cbc51f6331828b4e05fdb83b709a6ed92.png)
+
