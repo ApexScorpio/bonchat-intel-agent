@@ -6818,3 +6818,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3655ef60c302d489b01d8db2ee4d8cdac4be59d5b344d0be42950949f21b3559.png)
 [Contexto 8](../../assets/originals/841ff8d056a2b9793f24406833ecdfb4f6d1dd2031fc8b7852e24aa5c4e0916d.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6600d80f87bca85797108ee0f0dd7a4f21e726a4fba3af01d3a4437baaa4e995.png)
+
+```text
+TIMI, [2026.12.25 12:20]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+TIMI, [2026.12.25 12:21]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:21]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.25 12:33]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:33]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Carla, [2026.12.25 12:41]
+[ Foto ]
+
+Carla, [2026.12.25 12:42]
+A recompensa da comissão de convite já chegou. Obrigado à TIMI e ao meu gestor. Também posso participar no sorteio.
+
+Carla, [2026.12.25 12:42]
+[ Foto ]
+
+Carla, [2026.12.25 12:44]
+[ Vídeo ]
+
+Carla, [2026.12.25 12:44]
+Sou a Carla e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 945 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Cido, [2026.12.25 12:46]
+[ Foto ]
+
+Cido, [2026.12.25 12:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db62f617224ffec15a02106d65a759d5335f1fe7655cde6a8ffb5cfcb95f0ccd.png)
+[Contexto 2](../../assets/originals/baaa51e36be40dcfd6f3c272e4c50049c904f861c486e85a8e3bc5e03904db6f.png)
+[Contexto 3](../../assets/originals/11c07de44a993cfe007b2f4fcdff7d227bb95e1afb75ae2c5be3d833f06b1d7a.png)
+[Contexto 4](../../assets/originals/2a3c11cbf3411a4ab328e2ef7ce2db734b4e7d37e28a331c216608156d6c6bf7.png)
+[Contexto 5](../../assets/originals/565df92e4e0f1cd1cb6051117d081dbbcca6948c18c62fadd6db68a2cd1758ae.png)
+[Contexto 6](../../assets/originals/ddd001271b1379e71ecbabbc70cbda4082c462d8c32aaaf28612ce71a0a515b1.png)
+[Contexto 7](../../assets/originals/51ecdc67acfedd4f3dd0af59fedd36a2f0e200cca0c605dcd0f4e39d26252c9f.png)
+[Contexto 8](../../assets/originals/6600d80f87bca85797108ee0f0dd7a4f21e726a4fba3af01d3a4437baaa4e995.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/1a7e2a3ea65a492d318be4f3ebbd81f057063cd3423869c6b8c916de022b1d9e.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+
+TIMI, [2026.12.25 12:11]
+[ Foto ]
+
+TIMI, [2026.12.25 12:11]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+Olivia, [2026.12.25 12:12]
+[ Foto ]
+
+TIMI, [2026.12.25 12:20]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:20]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+TIMI, [2026.12.25 12:21]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:21]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.25 12:33]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:33]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6600d80f87bca85797108ee0f0dd7a4f21e726a4fba3af01d3a4437baaa4e995.png)
+[Contexto 2](../../assets/originals/e336c0bc5f137ee1fbe3b31b9eeb9953e6d0de6248ab9603ddfc9742e691fbf9.png)
+[Contexto 3](../../assets/originals/887618b8904685c4b79564270ed3b42fb8fba35c41de0ee94ddeb423e117a98b.png)
+[Contexto 4](../../assets/originals/2edaf73752fe8bf026c9150e0ac0bcf3f376c84b3389fd17139dc0e7f31f6aa0.png)
+[Contexto 5](../../assets/originals/93ed8dab02836c38af79773efe8256bf1cacdad2758d16c8fb24cab1b6553ab7.png)
+[Contexto 6](../../assets/originals/3ec4278bbc612cab28804fbb7b5d2e95f406beb8ace22ece097a4c5d20cc0872.png)
+[Contexto 7](../../assets/originals/811c175943c60096fadcf3a1696518b9856b2d25e15dfb9b3239e98c45fb6ab1.png)
+[Contexto 8](../../assets/originals/1a7e2a3ea65a492d318be4f3ebbd81f057063cd3423869c6b8c916de022b1d9e.png)
+
