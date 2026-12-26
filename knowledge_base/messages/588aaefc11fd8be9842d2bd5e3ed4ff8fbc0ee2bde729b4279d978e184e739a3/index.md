@@ -7572,3 +7572,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50a2c7ae88d1c5c2f8738dba7acb68cd4bc4c7f9be80a928baa938e9d607ecff.png)
 [Contexto 8](../../assets/originals/3d45e536237b87c7bd6dec6163d36d4e98142546757fdbb6b602bb4bc44acba2.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/361b547aff7daaf9603f6a6800bde4762937d2aa96aa1a04eb255c9e29a99929.png)
+
+```text
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Aline, [2026.12.25 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1fe58005154708d62891fa45ff27316fae3d82ed430b5ff1d47599ab63e5229.png)
+[Contexto 2](../../assets/originals/0d18db8cb09cf46f0c92bd30be76af04a99e3b4d74e452c4552eab21decdd762.png)
+[Contexto 3](../../assets/originals/3af5ef42d4ba702574d4e3e81645196103f347eb97fb1663f5c858d518e4ea5e.png)
+[Contexto 4](../../assets/originals/18f0600a12c603649b1f3230a41f7fa16db6e8a1e62f2624b7672ff6a5a29721.png)
+[Contexto 5](../../assets/originals/9903a8a7a84b34f7771e4b252b073bd3a566c5f7605043ca7369886f535b1bf2.png)
+[Contexto 6](../../assets/originals/747bbd9d00c0eceb3ea898e4b6da29af82382ea8a9a4b4c7cb1f71d9ac6f11bc.png)
+[Contexto 7](../../assets/originals/587677438c2ea682b6c9f3befdc62936c769c16a0da8acca374c2dc170643bb1.png)
+[Contexto 8](../../assets/originals/163fa464178eca519deb2c1856a1d2f856c3c05a8e46c8bdf5f513caa476fee5.png)
+[Contexto 9](../../assets/originals/361b547aff7daaf9603f6a6800bde4762937d2aa96aa1a04eb255c9e29a99929.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/584a1d6d914a303d48850866aad4ac6def6f6bde1469a537eeaafba154510a63.png)
+
+```text
+Aline, [2026.12.25 11:14]
+[ Foto ]
+
+Aline, [2026.12.25 11:14]
+[ Foto ]
+
+Aline, [2026.12.25 11:14]
+A TIMI foi para as ruas desejar feliz natal a todos, com prendinhas ❤️
+
+Theodore, [2026.12.25 11:19]
+[ Foto ]
+
+Theodore, [2026.12.25 11:19]
+Bom dia a todos! 🎄
+
+Fico muito contente por ver que muitos parceiros da equipa já compraram os presentes de Natal e começaram a levar esta bênção aos seus amigos! Depois de entregarem os presentes, lembrem-se de partilhar as fotografias no grupo, para que todos possam partilhar esta alegria e este calor, e para que mais parceiros sintam a felicidade do Natal! ❤️
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/361b547aff7daaf9603f6a6800bde4762937d2aa96aa1a04eb255c9e29a99929.png)
+[Contexto 2](../../assets/originals/e2ee8b8ee97327f2f9adde2d97f30bb80e7d7027841b1e1b0113524a98b69b6f.png)
+[Contexto 3](../../assets/originals/b949c8947e69c9335483962c2f073e76929411f47e45f58e5eebdfb39604e4ab.png)
+[Contexto 4](../../assets/originals/30c2d7df4d78eff4a66f3465fbfc9ae4415bc68dcb05b4ff75b0fcefca79698f.png)
+[Contexto 5](../../assets/originals/60a3bdbfe0824ee8872a64baead9ffbb53f944ff9e04030f107c48060a92a7d0.png)
+[Contexto 6](../../assets/originals/be0c5a0ddb9f2caa564b66ffb529b9ccb6ab890579347f724f00f32f62727055.png)
+[Contexto 7](../../assets/originals/2f8670b826c35dd7aac3aa3173b47bb20db2182d07b355b43935d3cf21f48e30.png)
+[Contexto 8](../../assets/originals/584a1d6d914a303d48850866aad4ac6def6f6bde1469a537eeaafba154510a63.png)
+
