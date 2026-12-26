@@ -5034,3 +5034,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9d609e6d3b522ed23110230b41387385f6f61294667fc0d46d3ef117a69095f1.png)
 [Contexto 8](../../assets/originals/a35993d33350d0c2ef173a8f19340ab682ed612362ddd50835447be9caa4654b.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/64bbd26ce5ec0a7a3d412950a1d13d392ec6f7c7fb6241ad6041e77611631269.png)
+
+```text
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+
+Carlos, [2026.12.25 18:34]
+[ Foto ]
+
+Carlos, [2026.12.25 18:34]
+[ Foto ]
+
+Carlos, [2026.12.25 18:34]
+[ Foto ]
+
+Carlos, [2026.12.25 18:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a35993d33350d0c2ef173a8f19340ab682ed612362ddd50835447be9caa4654b.png)
+[Contexto 2](../../assets/originals/e05817247d79b419d08bc12fca72e701d7fa4d2c28e95b8e9fb2146e92dd1633.png)
+[Contexto 3](../../assets/originals/5f4ab811045f174ade9bed7efea49b7de3c584562c1c715ab6266896efa5c846.png)
+[Contexto 4](../../assets/originals/facd4890b243dd0cd27ba5716710ce8cd3757d76a4a22b7199f618b83b2a46d8.png)
+[Contexto 5](../../assets/originals/ee786aab32e88efa50529b43f1faec71ae00b5e6b364fee80e91215ef1dab265.png)
+[Contexto 6](../../assets/originals/719dbea3bb100e47ff85069d83f2d960c89a6af7afc765a1e221bcd03feed2a7.png)
+[Contexto 7](../../assets/originals/87aa01c99a4f13aa07c067086525ae0d422c15d2ec9b26b829f4bbe0f9c01f0d.png)
+[Contexto 8](../../assets/originals/64bbd26ce5ec0a7a3d412950a1d13d392ec6f7c7fb6241ad6041e77611631269.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/d3c2089b145a98bc1a08d8203616ce09cc838d853722bf0d061b99a01e7799dc.png)
+
+```text
+TIMI, [2026.12.25 18:32]
+[ Foto ]
+
+TIMI, [2026.12.25 18:32]
+🎄 As coisas boas merecem ser partilhadas, e a alegria das festas deve ser vivida em conjunto com os amigos.
+
+🎁 Incentivamos todos a comunicar ativamente com o gestor para conhecer o processo de pedido dos custos do presente de Natal e preparar uma surpresa para os amigos à vossa volta.
+
+❤️ Para que mais pessoas conheçam a TIMI e sintam a sua cultura de companheirismo, e passem juntos um Natal acolhedor!
+
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+
+Carlos, [2026.12.25 18:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64bbd26ce5ec0a7a3d412950a1d13d392ec6f7c7fb6241ad6041e77611631269.png)
+[Contexto 2](../../assets/originals/6a8f730602ccfeba195933ca21852eeae3fb5a2a203c18886c31b5c0a55f51b5.png)
+[Contexto 3](../../assets/originals/3f4fd360c9ee2df83d8381a1702423d1409c801f27458f0ecb852869c070db71.png)
+[Contexto 4](../../assets/originals/c79c64504316dea564f8d7e1308f83573f064ceff23e025afc53fdd38f148d40.png)
+[Contexto 5](../../assets/originals/b47c469e5e5901f1365944a8dd8234937f1960827675356a22c9f50122de1f66.png)
+[Contexto 6](../../assets/originals/5ab60f3270fda4942a79c9d1fc524c41d775c8dc397f88b6d7a4000c6f9aed7a.png)
+[Contexto 7](../../assets/originals/8af52b8c4e221993639dc73d7422f3bc1703a00ac80e2e25dc0951d0f0daa3a1.png)
+[Contexto 8](../../assets/originals/d3c2089b145a98bc1a08d8203616ce09cc838d853722bf0d061b99a01e7799dc.png)
+
