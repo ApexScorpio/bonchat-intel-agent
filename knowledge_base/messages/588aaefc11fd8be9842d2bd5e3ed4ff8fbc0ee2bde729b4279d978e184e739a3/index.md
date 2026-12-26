@@ -6049,3 +6049,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/89974678a2dc33272269dd19c42d9e7538a0619d457b79d9d5739b9eaf3266c9.png)
 [Contexto 8](../../assets/originals/669fd2b8f63e16c4a82149a55f56a460f7c8f51d602d8432c6d910951cc52771.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/28029eeb23c53654129f0ab208a46251c158dbdec348371d602ee72f2218eeb6.png)
+
+```text
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Joana, [2026.12.25 15:42]
+Feliz Natal a todos 🎄
+
+Anikk, [2026.12.25 15:48]
+[ Foto ]
+
+Anikk, [2026.12.25 15:49]
+[ Foto ]
+
+TIMI, [2026.12.25 15:52]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:52]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Anikk, [2026.12.25 15:52]
+[ Vídeo ]
+
+Queieoz, [2026.12.25 15:53]
+[ Vídeo ]
+
+Queieoz, [2026.12.25 15:53]
+[ Foto ]
+
+Anikk, [2026.12.25 15:54]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 200 USDT, cupão de experiência de 3 dias do equipamento T7
+
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.25 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adea039d6ef76e43c7e46c4d86fcde78f278e2764e0d45bb3e549b8f8fe50964.png)
+[Contexto 2](../../assets/originals/59626ea78230d58489482d1e1f9132def1977eb6e579837145656cb82a39b2f3.png)
+[Contexto 3](../../assets/originals/d69e62f0ccf0d94b882dc0e8b8f2164dbcc38e4df46d92e613af8fa062580447.png)
+[Contexto 4](../../assets/originals/8dec9e8307508eb26701d2fa4aa05cdd22c43540fdc6e0a06cb4cee765913d81.png)
+[Contexto 5](../../assets/originals/9624b1f1aa3c5139fc643560955152b872b6fcef5b3a7028e07bfcf38f71c62a.png)
+[Contexto 6](../../assets/originals/eed7a9a77f6ff8b9e1523c358309b5f6caa3fff8afedbe6825c51e1b2e115b02.png)
+[Contexto 7](../../assets/originals/23c311a79028ccfbb1acf09909fb4ce5a4519dd8eec4670b4204f5d67c0037b8.png)
+[Contexto 8](../../assets/originals/28029eeb23c53654129f0ab208a46251c158dbdec348371d602ee72f2218eeb6.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/03d5ca050c77b71d5080842bc982f1962fcc84758ea094a9bde1613b138a5925.png)
+
+```text
+TIMI, [2026.12.25 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:14]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+Guilherme, [2026.12.25 15:16]
+Muito giro
+
+Monteiro, [2026.12.25 15:18]
+[ Vídeo ]
+
+Monteiro, [2026.12.25 15:18]
+Obrigado TIMI!
+
+Anna Patterson, [2026.12.25 15:23]
+[ Foto ]
+
+Anna Patterson, [2026.12.25 15:23]
+[ Foto ]
+
+TIMI, [2026.12.25 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:40]
+❤️❤️❤️A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Joana, [2026.12.25 15:42]
+Feliz Natal a todos 🎄
+
+Anikk, [2026.12.25 15:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28029eeb23c53654129f0ab208a46251c158dbdec348371d602ee72f2218eeb6.png)
+[Contexto 2](../../assets/originals/1bd5c1280c00ab8929f3cbd7252cbfd43e2ff8127adac83f291fe73d89eeb709.png)
+[Contexto 3](../../assets/originals/37d7b80f667858f30df191a432c48f66e753aaf81082b94599f315d4f4cbca49.png)
+[Contexto 4](../../assets/originals/1aeeab7a6414295836b26431f059a8c891e1fb46ec8f8dc543940961e1f71017.png)
+[Contexto 5](../../assets/originals/59a22d98567845f18b9197869225a56d78537680b3805894b779dea09728847e.png)
+[Contexto 6](../../assets/originals/0798dec9a175ec9765c046a898e270a8f2976ade388ed49c164ab7a5b157c9f6.png)
+[Contexto 7](../../assets/originals/6c687211ddf35dfd0320681a07974cf5e24fe9e2a7583a92136a8687e9f93f54.png)
+[Contexto 8](../../assets/originals/03d5ca050c77b71d5080842bc982f1962fcc84758ea094a9bde1613b138a5925.png)
+
