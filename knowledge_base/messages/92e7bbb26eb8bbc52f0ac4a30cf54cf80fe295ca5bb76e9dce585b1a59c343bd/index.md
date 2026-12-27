@@ -6739,3 +6739,293 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ed04ea4e517d9ffd01dfda3a2e77e50c24e5a5e1e049676f2b1b215470e3a80.png)
 [Contexto 8](../../assets/originals/429973a5b39302625efd124470a3b72737d6572a07f63421498b6c80debcaf23.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/e3284b3b3f69a8a54bb42b6769fdee093f38b0f8d174261c59fa5b51f201d6c5.png)
+
+```text
+Joao Ursu, [2026.12.26 21:14]
+T8
+
+Solange, [2026.12.26 21:14]
+Perfume
+
+Jose, [2026.12.26 21:14]
+Viagem
+
+Borralho, [2026.12.26 21:14]
+Perfume
+
+Nini, [2026.12.26 21:14]
+viagem
+
+Gouveia, [2026.12.26 21:14]
+viagem
+
+Armando, [2026.12.26 21:14]
+subir para t5
+
+NENA, [2026.12.26 21:14]
+tanque cheio
+
+Jesselainy Quaresma, [2026.12.26 21:14]
+t4
+
+Gouveia, [2026.12.26 21:14]
+Viagem
+
+Gisela Soares, [2026.12.26 21:14]
+dinheiro
+
+Leonor, [2026.12.26 21:14]
+trocar minha t3 para t4
+
+CordeiroElizeu, [2026.12.26 21:14]
+T5
+
+Preciosa Correia, [2026.12.26 21:14]
+deves fazer uma grande viagem com 80 dólares 😃
+
+Alberto, [2026.12.26 21:14]
+Em dinheiro
+
+Jacyra Sebastião, [2026.12.26 21:14]
+iPhone
+
+Theodore, [2026.12.26 21:14]
+😄😄Eu também quero. Haha.
+
+Mathew, [2026.12.26 21:14]
+Viagem
+
+Denis Cabral, [2026.12.26 21:14]
+T5
+
+Sophie, [2026.12.26 21:14]
+perfume
+
+Cristina, [2026.12.26 21:15]
+dinheiro
+
+Lucas, [2026.12.26 21:15]
+subir pa t4
+
+Guilherme, [2026.12.26 21:15]
+entretenimento pessoal noturno
+
+Tuany, [2026.12.26 21:15]
+😂😂
+
+Cristina, [2026.12.26 21:15]
+dinheiro
+
+Seyar, [2026.12.26 21:15]
+Dinheiro
+
+Hugo, [2026.12.26 21:15]
+dinheiro
+
+Max, [2026.12.26 21:15]
+dinheiro
+
+João Batista, [2026.12.26 21:15]
+Eu também
+
+Rosamila, [2026.12.26 21:15]
+🤦🏽
+
+RBP, [2026.12.26 21:15]
+O prémio é no valor de 80 dolares‼️‼️‼️‼️
+
+lucio, [2026.12.26 21:15]
+boas, noites...
+
+Fernando, [2026.12.26 21:15]
+qualquer coisa.
+
+Laura, [2026.12.26 21:15]
+dinheiro
+
+Lana, [2026.12.26 21:15]
+🤣🤪
+
+Daisy, [2026.12.26 21:15]
+😄😄😄
+
+Jacyra Sebastião, [2026.12.26 21:15]
+😂😂😂
+
+Michele, [2026.12.26 21:15]
+dinheiro
+
+Alexandre Souza - Brasil, [2026.12.26 21:15]
+dinheiro
+
+Paulo, [2026.12.26 21:15]
+dinheiro
+
+Helenice, [2026.12.26 21:15]
+😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/429973a5b39302625efd124470a3b72737d6572a07f63421498b6c80debcaf23.png)
+[Contexto 2](../../assets/originals/e884498add2a537a431c85610d98a76fb9c464bdb8860317425c4632c6461614.png)
+[Contexto 3](../../assets/originals/9a97f37883e27606fdb18297d991d12c9f18804c76298f2b546ba6078fd315fe.png)
+[Contexto 4](../../assets/originals/6aa550e749977be6528954fb950b89dc3e419d3a21ffa82e9e724977f1c42dd3.png)
+[Contexto 5](../../assets/originals/adb5f68b4c6917ddef71c28cf7c66dd0ac376d0397a2d70f867a883efbaf9950.png)
+[Contexto 6](../../assets/originals/7767053ab33390ac30f42a2c4de9bae0e62d3693526b50d0d63bfbdda2341a35.png)
+[Contexto 7](../../assets/originals/e2be25cb513dabaaa860f7253b108584c5ef6dfb829be382ce0f12fc806c4700.png)
+[Contexto 8](../../assets/originals/e3284b3b3f69a8a54bb42b6769fdee093f38b0f8d174261c59fa5b51f201d6c5.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/cf4b86ffdca6bca195fad95d0e6ba73011fc819c0a14e9afbc94338d57b0a0bf.png)
+
+```text
+Sandra Silva, [2026.12.26 21:14]
+😂
+
+Marcus, [2026.12.26 21:14]
+Ténis
+
+PLK2, [2026.12.26 21:14]
+um jantar
+
+Olga, [2026.12.26 21:14]
+dineiro
+
+Manel, [2026.12.26 21:14]
+Dinheiro
+
+Almas, [2026.12.26 21:14]
+Dinheiro
+
+Santiago, [2026.12.26 21:14]
+relógio
+
+Letycia, [2026.12.26 21:14]
+perfume
+
+Fernandes, [2026.12.26 21:14]
+namorada nova
+
+borges, [2026.12.26 21:14]
+Doletas
+
+costa, [2026.12.26 21:14]
+Almoço 🥙
+
+ISAArtes, [2026.12.26 21:14]
+jantar
+
+Sandra Silva, [2026.12.26 21:14]
+Uma mala
+
+Marlon Domingues, [2026.12.26 21:14]
+trocar minha T3 por uma T4
+
+Paula Silva, [2026.12.26 21:14]
+ou relogio
+
+Martinho, [2026.12.26 21:14]
+dinheiro
+
+Sandra sousa, [2026.12.26 21:14]
+almoço
+
+Mariana Paladii, [2026.12.26 21:14]
+viagem para família
+
+Boy on Fleek, [2026.12.26 21:14]
+😂😂😂😂😂👌🏾
+
+Donay, [2026.12.26 21:14]
+dinheiro
+
+Iwurgue, [2026.12.26 21:14]
+telemóvel
+
+cintia cortes, [2026.12.26 21:14]
+Perfume 🤩
+
+Salomé, [2026.12.26 21:14]
+😂😂
+
+Abreu, [2026.12.26 21:14]
+um casaco
+
+heliodoro, [2026.12.26 21:14]
+relogio
+
+Rosamila, [2026.12.26 21:14]
+roupa
+
+Arlete, [2026.12.26 21:14]
+T6
+
+Alicia, [2026.12.26 21:14]
+Bolsa
+
+Lucas Santos, [2026.12.26 21:14]
+Bolsa
+
+Tuany, [2026.12.26 21:14]
+viagem ou dinheiro
+
+Fernanda, [2026.12.26 21:14]
+t5
+
+Angela Sousa, [2026.12.26 21:14]
+T4
+
+maria quintinhas, [2026.12.26 21:14]
+eu tambem quero  1 viagem a tirquia  pra vir msis bonita 😂😂😂😂😂😂
+
+Joao Ursu, [2026.12.26 21:14]
+T8
+
+Solange, [2026.12.26 21:14]
+Perfume
+
+Jose, [2026.12.26 21:14]
+Viagem
+
+Borralho, [2026.12.26 21:14]
+Perfume
+
+Nini, [2026.12.26 21:14]
+viagem
+
+Gouveia, [2026.12.26 21:14]
+viagem
+
+Armando, [2026.12.26 21:14]
+subir para t5
+
+NENA, [2026.12.26 21:14]
+tanque cheio
+
+Jesselainy Quaresma, [2026.12.26 21:14]
+t4
+
+Gouveia, [2026.12.26 21:14]
+Viagem
+
+Gisela Soares, [2026.12.26 21:14]
+dinheiro
+
+Leonor, [2026.12.26 21:14]
+trocar minha t3 para t4
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3284b3b3f69a8a54bb42b6769fdee093f38b0f8d174261c59fa5b51f201d6c5.png)
+[Contexto 2](../../assets/originals/a65d050ded9886ff355c15da8c3a787b294845f14c2c72c17389956774ed4289.png)
+[Contexto 3](../../assets/originals/50d29df2d7f2d0f9b51e746409773e8a18168ee92a7d7e73c2eec19017226c54.png)
+[Contexto 4](../../assets/originals/ca0fe0745cf4979ef4991307f5a4b3aae2162649b51a52a7d49fa2c72b65c78e.png)
+[Contexto 5](../../assets/originals/15f10f0952005fd5f4d7cab3f3cf83a25b470da3a16f97fb9308ea3af978d12c.png)
+[Contexto 6](../../assets/originals/3b06d60e720845ef2e2d5cbaa73b3b95f90172e3481cfd402840b92b5de4f0a0.png)
+[Contexto 7](../../assets/originals/b3a7d0f7c0991db4dc26618f9e53ab5cb9dee6f6cfb9dcba6fba6ee82d612362.png)
+[Contexto 8](../../assets/originals/cf4b86ffdca6bca195fad95d0e6ba73011fc819c0a14e9afbc94338d57b0a0bf.png)
+
