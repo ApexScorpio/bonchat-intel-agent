@@ -1012,3 +1012,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/37edb22d44af67ae74876ac8bb35846d97b723903c58daa528d69c28a8b391be.png)
 [Contexto 8](../../assets/originals/2fd7de555bd6c3856befa356837e2b56f911de0666624058ea1608e85e5264ca.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/4242c9658b793d815335fdf2cd89000480695f76c1c00a5eb344351928c03859.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 19:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Miguel, [2026.12.26 19:54]
+[ Foto ]
+
+Leo Olive, [2026.12.26 19:59]
+vai abrir agora
+
+TIMI Mall — Administrador, [2026.12.26 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall já começou oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Leo Olive, [2026.12.26 20:00]
+erro
+
+Leo Olive, [2026.12.26 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2fd7de555bd6c3856befa356837e2b56f911de0666624058ea1608e85e5264ca.png)
+[Contexto 2](../../assets/originals/851399e3ad9cc89bd7a859a7aa2e5c293e3681fd485e00d3e12140017f5600ae.png)
+[Contexto 3](../../assets/originals/d692be623505fbdc7beb3c6c4a7e2e5eb574e6c9157cae5ceb49d058615bd7a4.png)
+[Contexto 4](../../assets/originals/5feda761b5152f2324649589234fcb89785946470cd18ec7f20c3fb00e75be68.png)
+[Contexto 5](../../assets/originals/bf87b8ea4236341a7167119f7da169cdd7ac8b99b0f884badc4790e1f43c32f6.png)
+[Contexto 6](../../assets/originals/ee20d1202c20862e103585a4c7bde24d3ef09510358e057b82653421168704dd.png)
+[Contexto 7](../../assets/originals/3be6970dc2114bbbaa5a74db6b3983f8afb39000cdaa38d9267bd302814b8dc6.png)
+[Contexto 8](../../assets/originals/c4c8017368c4f3eb876360314f360f531d11e5b2993d3abe2d2dc23514902e1f.png)
+[Contexto 9](../../assets/originals/4242c9658b793d815335fdf2cd89000480695f76c1c00a5eb344351928c03859.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/a02c9a09af69c037bb160928726287816fd1ea40e6952e15b3f339b5e4c999d4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 19:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 19:02]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 1 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+João Dias, [2026.12.26 19:03]
+[ Foto ]
+
+Infinity, [2026.12.26 19:07]
+[ Foto ]
+
+Infinity, [2026.12.26 19:07]
+Boa tarde gente linda
+Esta é a nova e doce campanha da Timi Mall, que tem como recompensa os rebuçados deliciosos de caramelo de leite.
+Não percam esta doce campanha.
+👍🏻😉😘
+
+Denise, [2026.12.26 19:10]
+tarde
+
+Carlos, [2026.12.26 19:14]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.26 19:31]
+isso ai
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4242c9658b793d815335fdf2cd89000480695f76c1c00a5eb344351928c03859.png)
+[Contexto 2](../../assets/originals/919021500678f17d6ab8a72352ffac71e663de920922ea183e9c6a2966380a21.png)
+[Contexto 3](../../assets/originals/f575d65bb669fbc7eadd21f63f6648e113e34c475d03fa5e3eec4dd61a343e79.png)
+[Contexto 4](../../assets/originals/86a95eb3c9d79026989e54460c7bbd1e0cdabc3eeabf4dfcf5aaffaf1e3bb819.png)
+[Contexto 5](../../assets/originals/d4d4bd18f1fc25132c692ea5ae18305ad76913fbbcc480d8018c2d00d151abdb.png)
+[Contexto 6](../../assets/originals/67d45ede97a3b81020a816127b7ae2ca949026e076138ab5478e1d6ca6d8b3fe.png)
+[Contexto 7](../../assets/originals/58bfbde7a5ba2ad108086154e87146f142f35ffdfcaa1cca72d5c6ecfefb1999.png)
+[Contexto 8](../../assets/originals/a02c9a09af69c037bb160928726287816fd1ea40e6952e15b3f339b5e4c999d4.png)
+
