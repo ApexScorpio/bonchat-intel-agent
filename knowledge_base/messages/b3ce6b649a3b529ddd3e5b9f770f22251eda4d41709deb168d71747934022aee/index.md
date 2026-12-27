@@ -1470,3 +1470,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48d434bece88162623e3e666c291296422a867007be79e75e1cc0860605a61c2.png)
 [Contexto 8](../../assets/originals/7a914864f8c8409e0d238b3f7952c78264ac1401fb81db2882924955168cbc3c.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/22c2965d2ba8d6d36d2cc659d7cc10994f8d2776d7e015bca412752fce7a0968.png)
+
+```text
+Infinity, [2026.12.26 13:29]
+[ Foto ]
+
+Infinity, [2026.12.26 13:29]
+Boa tarde gente linda
+Esta é a nova e doce campanha da Timi Mall, que tem como recompensa os rebuçados deliciosos de caramelo de leite.
+Não percam esta doce campanha.
+👍🏻😉😘
+
+Emanoelle, [2026.12.26 13:30]
+Só deve chegar no fim de janeiro como falou na reunião!!
+
+Julia Guerra, [2026.12.26 13:32]
+Até quando vai a promo de 100usdt?
+
+Rui Santos, [2026.12.26 13:34]
+de 25 a 30 Dezembro
+
+LLkk, [2026.12.26 13:35]
+[ Foto ]
+
+Célia, [2026.12.26 13:57]
+[ Foto ]
+
+LUZ, [2026.12.26 13:58]
+[ Foto ]
+
+Ferreira, [2026.12.26 14:09]
+Feliz Natal a todos.
+
+Galvão, [2026.12.26 14:15]
+[ Foto ]
+
+santos, [2026.12.26 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a914864f8c8409e0d238b3f7952c78264ac1401fb81db2882924955168cbc3c.png)
+[Contexto 2](../../assets/originals/1106681b80bbe53350ff9f05b02ecd6e068447d01c787a3d648bc53cbaa426c9.png)
+[Contexto 3](../../assets/originals/523e26aec7e73942961cbd15c5a6973b333eaa6c43f0ee6a5e2cac00fd86dde3.png)
+[Contexto 4](../../assets/originals/5f2deb1b88c18fa9c5586265aff08b796a457041bdbbb6ca9d5c4c02effb3cc5.png)
+[Contexto 5](../../assets/originals/5ee0bac4de76c0650259ee9bdce5430844967cbe0575eff5b41182c72bd5e672.png)
+[Contexto 6](../../assets/originals/9ba3790c5810457520bbe39bd94b82090945b381752b70342dee4d2284b2d7bf.png)
+[Contexto 7](../../assets/originals/a7c2f728840f479713d761a078215b89d6b9345d5f11cad7a451019631b6dbbd.png)
+[Contexto 8](../../assets/originals/22c2965d2ba8d6d36d2cc659d7cc10994f8d2776d7e015bca412752fce7a0968.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/f957f67c09c5596eb3c1149e6f7a88ebd52298eb3b806fac28a442dbb1995a6a.png)
+
+```text
+Dolores, [2026.12.26 13:13]
+[ Foto ]
+
+sirlene, [2026.12.26 13:15]
+Hoje quero agradecer a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal  fomos todos abraçados com um gesto muito lindo que a Timi oferece aos seus colaboradores.
+Que possamos todos juntos abraçar esse projeto e desenvolver cada vez mais, com parceiros dedicado e disposto a crescer e fazer da Timi uma oportunidade expandida a mais pessoas e nessa jornada sigo apoiando ao nosso melhor gestor @Alexey e conquistar ao título e prêmio de melhor gestor do ano 🏆🎁🚀💎👏🏻👏🏻
+
+Gia ❤️🎶💚🎶❤️, [2026.12.26 13:17]
+690396
+
+CelinaG, [2026.12.26 13:22]
+[ Foto ]
+
+CelinaG, [2026.12.26 13:22]
+Grata ao meu gestor @James e á Timi 💚
+
+Fátima Pires, [2026.12.26 13:23]
+[ Foto ]
+
+Emanoelle, [2026.12.26 13:25]
+[ Foto ]
+
+Infinity, [2026.12.26 13:29]
+[ Foto ]
+
+Infinity, [2026.12.26 13:29]
+Boa tarde gente linda
+Esta é a nova e doce campanha da Timi Mall, que tem como recompensa os rebuçados deliciosos de caramelo de leite.
+Não percam esta doce campanha.
+👍🏻😉😘
+
+Emanoelle, [2026.12.26 13:30]
+Só deve chegar no fim de janeiro como falou na reunião!!
+
+Julia Guerra, [2026.12.26 13:32]
+Até quando vai a promo de 100usdt?
+
+Rui Santos, [2026.12.26 13:34]
+de 25 a 30 Dezembro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18a78592f4840bbba4439c77d13c8b5837f6a1bb354d5c2f5dbb9df044cbdf1a.png)
+[Contexto 2](../../assets/originals/40cca4ad9fe4ebdd7009e930dfde018eb15660add6636176beec60fd3c944e7b.png)
+[Contexto 3](../../assets/originals/9970e761857d3f9759ae467521480ac207641e46f616426cb23af1bc7b08c13d.png)
+[Contexto 4](../../assets/originals/a42f396dc05456f3a9bf3855c88ecf8f4f765f8b7c89f872d3e736aa57449604.png)
+[Contexto 5](../../assets/originals/4750b52af188f6d9022ffd0c45138d0533fc91b87cdd2f807aff21508f781f35.png)
+[Contexto 6](../../assets/originals/ca8ec12cbf5970a6c270268c7506e83271a1f75427dedf3f12b92c3b402943b6.png)
+[Contexto 7](../../assets/originals/42b559cbb2ce8a919369c7a5d1f628d1dd6c0e6339d50bde6850030e833503ac.png)
+[Contexto 8](../../assets/originals/f957f67c09c5596eb3c1149e6f7a88ebd52298eb3b806fac28a442dbb1995a6a.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/db28016a12bfb251f155aec8d8f1b061d527c410d007946eb51dc07de62e2220.png)
+
+```text
+Eduardo, [2026.12.26 12:54]
+[ Foto ]
+
+mariocosta, [2026.12.26 12:59]
+[ Foto ]
+
+vania reis, [2026.12.26 13:08]
+[ Foto ]
+
+jere, [2026.12.26 13:08]
+Bom dia
+
+vania reis, [2026.12.26 13:09]
+Já fiz o meu e com 3 dias já tá obrigada TIMI
+
+Susanna, [2026.12.26 13:09]
+[ Foto ]
+
+Susanna, [2026.12.26 13:09]
+Está tudo pronto. 😊👍
+
+Dolores, [2026.12.26 13:13]
+[ Foto ]
+
+sirlene, [2026.12.26 13:15]
+Hoje quero agradecer a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal  fomos todos abraçados com um gesto muito lindo que a Timi oferece aos seus colaboradores.
+Que possamos todos juntos abraçar esse projeto e desenvolver cada vez mais, com parceiros dedicado e disposto a crescer e fazer da Timi uma oportunidade expandida a mais pessoas e nessa jornada sigo apoiando ao nosso melhor gestor @Alexey e conquistar ao título e prêmio de melhor gestor do ano 🏆🎁🚀💎👏🏻👏🏻
+
+Gia ❤️🎶💚🎶❤️, [2026.12.26 13:17]
+690396
+
+CelinaG, [2026.12.26 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f957f67c09c5596eb3c1149e6f7a88ebd52298eb3b806fac28a442dbb1995a6a.png)
+[Contexto 2](../../assets/originals/682544136b87294f311fbf6b0329c80b9da1ad7501943718aba283f6bad0c8c9.png)
+[Contexto 3](../../assets/originals/f8f5d04bb40d1e308d947e709d353d17b6ef87644ca68c7ac9e5017610f45cc8.png)
+[Contexto 4](../../assets/originals/7622cfd427ffa8b1bcb1381b05265be3fb95e0b518fd0326bd3cd67ba6252c23.png)
+[Contexto 5](../../assets/originals/7246eb118d784aacdcce9794053cacbf078f4ad67ec7478feeea1ceb2a86c925.png)
+[Contexto 6](../../assets/originals/637d475ea3ffee5067335c61fc809f12a07e14bd021a77e9d780d0cca027b199.png)
+[Contexto 7](../../assets/originals/943368b8520525a8607b277d734b0f4b043411ff43b5f80fb3c6f73b3565d45d.png)
+[Contexto 8](../../assets/originals/db28016a12bfb251f155aec8d8f1b061d527c410d007946eb51dc07de62e2220.png)
+
