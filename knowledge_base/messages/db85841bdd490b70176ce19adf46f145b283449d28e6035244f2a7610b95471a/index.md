@@ -3696,3 +3696,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48472b96525336c48e0d8358892ca1fcc7cb4fdfc2ba181ce230d9b70e0f22d3.png)
 [Contexto 8](../../assets/originals/b07df843bbc32dab17adab6c0b51089f7a320c19d01a526ecbc00f71c817c809.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/36ecfbd93724aebf64f5d3bd3461a4cbed72332fafef912c74ce701581ad7140.png)
+
+```text
+FerMatos, [2026.12.26 19:44]
+[ Foto ]
+
+Sergio Santos, [2026.12.26 19:45]
+[ Foto ]
+
+TIMI, [2026.12.26 19:47]
+[ Foto ]
+
+TIMI, [2026.12.26 19:47]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+
+Carlos, [2026.12.26 19:48]
+[ Vídeo ]
+
+Carlos, [2026.12.26 19:48]
+Quase ganhei o telemóvel iPhone 18 mas já estou muito contente
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f249f43246400be2ccc60dfa9c3bb5b26469d0cf285ca2c4fe22fdaa13f237d.png)
+[Contexto 2](../../assets/originals/c18d3fba2b81d5361a78d33e5f8fcb11ef87ba0bda74d4442d2010ec9f75654b.png)
+[Contexto 3](../../assets/originals/79cde5c2acb37fa5c360847c18f263e1ca337de5da66f6088513123c85418b06.png)
+[Contexto 4](../../assets/originals/5415c7be0f1af2ac2fdfcba64a985595de7f54f56b8ab659aca6be307c27937a.png)
+[Contexto 5](../../assets/originals/8a8040f5d339af3b8cb3f3553e3473f9056efa96b42fa4d3a9f4ab6cff45402c.png)
+[Contexto 6](../../assets/originals/5bfbcf9fa811249a04b8714ada8ae554aaf08a068685448e5f34afba96c04fd6.png)
+[Contexto 7](../../assets/originals/3a62add868d77e727af6fb4792649d0a02f4c524b23c02e02eb7f96817e08771.png)
+[Contexto 8](../../assets/originals/36ecfbd93724aebf64f5d3bd3461a4cbed72332fafef912c74ce701581ad7140.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/2793df99926b3e2eebe1a2cc11b023fef3a05e1f8c4e4b80e53d4dd363ef7478.png)
+
+```text
+TIMI, [2026.12.26 19:39]
+[ Foto ]
+
+TIMI, [2026.12.26 19:39]
+🎁 Cada época festiva merece ficar marcada por boas recordações.
+
+🎅 Esperamos que todos contactem ativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e preparem uma surpresa natalícia significativa para os amigos.
+
+❤️ Vamos, através da partilha e do cuidado, criar mais momentos bonitos que vale a pena guardar!
+
+Iulian ghet, [2026.12.26 19:43]
+[ Foto ]
+
+Conceição, [2026.12.26 19:43]
+[ Foto ]
+
+FerMatos, [2026.12.26 19:44]
+[ Foto ]
+
+Sergio Santos, [2026.12.26 19:45]
+[ Foto ]
+
+TIMI, [2026.12.26 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36ecfbd93724aebf64f5d3bd3461a4cbed72332fafef912c74ce701581ad7140.png)
+[Contexto 2](../../assets/originals/b76b6c8ab420af947832f6c781e3b2a91a4ac49ccaa278dafa0301d9a3c9d0a6.png)
+[Contexto 3](../../assets/originals/65ef924d4a43faf6b7aec34416eadadef575b9aff6b4d86999dcc97326fbbf6f.png)
+[Contexto 4](../../assets/originals/0041790ced213af593f938d4dc96bcdbe756d8f6b1361d38589357e047d3d268.png)
+[Contexto 5](../../assets/originals/aa0c345b9173c36e140ad4052a952db28bb9f072a1a3d4f038f80945f90046b9.png)
+[Contexto 6](../../assets/originals/7828c84acfd8f112da415e7133b738657e1fcc9b40113fcfdd0bede2b90b036f.png)
+[Contexto 7](../../assets/originals/76a2381fb0f08f6018a1ba53b37fbf76fed9d8c7c707eabff8ebce0476da8e69.png)
+[Contexto 8](../../assets/originals/2793df99926b3e2eebe1a2cc11b023fef3a05e1f8c4e4b80e53d4dd363ef7478.png)
+
