@@ -176,3 +176,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d0425fd29f672e26b341a449d1de109c7f74002f3410cf4fdea896b5296062d.png)
 [Contexto 8](../../assets/originals/6d02823b31a24796c090fcbea2804de2e142854ff62c93dd95961854c7871242.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/74a997fb5ff3ff8f01a7f15d0f24da4cbfb778671e24735c185b722992cc98fd.png)
+
+```text
+Semedo, [2026.12.26 21:44]
+[ Foto ]
+
+Semedo, [2026.12.26 21:44]
+[ Foto ]
+
+sirlene, [2026.12.26 21:48]
+[ Foto ]
+
+Fernando, [2026.12.26 21:50]
+[ Foto ]
+
+domingos, [2026.12.26 21:51]
+[ Foto ]
+
+Fernando, [2026.12.26 21:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d02823b31a24796c090fcbea2804de2e142854ff62c93dd95961854c7871242.png)
+[Contexto 2](../../assets/originals/ced13e20cef2280598cd01b022e5af8b6434d063e265fef6196632172a39c012.png)
+[Contexto 3](../../assets/originals/d44d3e2d8609e9c90a5987b77a49f4f994ab31636646e3f4f706645ec93cf800.png)
+[Contexto 4](../../assets/originals/0fc72093665aa3efae22a63aee256401055dab392ccf0dec713c1e13904a863e.png)
+[Contexto 5](../../assets/originals/8ddca63f8ba1f33c6b97f9a89bd461fffcb223f4c8f2942de280ab26559791c0.png)
+[Contexto 6](../../assets/originals/a90a032c8f80948cd1539c3e23438f1740523897544c09c0a34530743f44331f.png)
+[Contexto 7](../../assets/originals/6682fffe4edc378277106802235a3b52ebfcac885f10c9eba3c16cb954925333.png)
+[Contexto 8](../../assets/originals/74a997fb5ff3ff8f01a7f15d0f24da4cbfb778671e24735c185b722992cc98fd.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/d510596526988ed05f9f521a1040dfa77471ffe90d867ce673314581d7532321.png)
+
+```text
+Pedro, [2026.12.26 21:09]
+Recebi os rendimentos dos ténis de desporto. Comprei 2 vezes e hoje recebi o capital de 1200 USDT e 416 USDT de rendimento. Isto é fantástico!
+
+João, [2026.12.26 21:26]
+[ Foto ]
+
+João, [2026.12.26 21:26]
+Agradeço ao meu gestor pela ajuda. Recebi o capital de 1200 USDT e 416 USDT de rendimento.
+
+Ivan, [2026.12.26 21:30]
+[ Foto ]
+
+Bernardo, [2026.12.26 21:32]
+[ Foto ]
+
+Bernardo, [2026.12.26 21:32]
+Obrigado TIMI
+OBRIGADO James
+
+Othão, [2026.12.26 21:39]
+[ Foto ]
+
+Semedo, [2026.12.26 21:44]
+[ Foto ]
+
+Semedo, [2026.12.26 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74a997fb5ff3ff8f01a7f15d0f24da4cbfb778671e24735c185b722992cc98fd.png)
+[Contexto 2](../../assets/originals/271e176a3affcbd56765df28d1fef35a74106d6d91665f3a86d79319a8025c62.png)
+[Contexto 3](../../assets/originals/436ac5ca2380341a7ded92bbf4a2b4fe358a755613d4ac2ea8b73bf8c372a140.png)
+[Contexto 4](../../assets/originals/ae8b519843fa0ebc447fb51c9101fa2a04e0c6b1136435daa3597296aa3b5eed.png)
+[Contexto 5](../../assets/originals/c07df32d77d0c88c0ae4c3970166b6ea41b153420e2340480e63814a4227abc3.png)
+[Contexto 6](../../assets/originals/1d25188242df638e6622e3d2d0ff33110063fd67dbe184ba5c82f84da656e106.png)
+[Contexto 7](../../assets/originals/18074d257842bdb7acbdf3c5b899f12a3e49791364eb903c8cfb19596130f73e.png)
+[Contexto 8](../../assets/originals/d510596526988ed05f9f521a1040dfa77471ffe90d867ce673314581d7532321.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/522146d27ce295282551e215ab00344bec2f12dbd92ad80d95d7f7b6c8029b06.png)
+
+```text
+António Vicente, [2026.12.26 20:44]
+Boa noite a todos. Não encontrei o pack de boas vindas quando entrei às 20h10 na aplicação. Será que já estava esgotado?
+
+LLkk, [2026.12.26 20:48]
+Não é isso hoje só se esgotou quase às 20h30
+
+iris, [2026.12.26 20:49]
+neste momento ja esgotou
+
+iris, [2026.12.26 20:49]
+Como já compraste anteriormente um produto no valor de 100 USDT, agora não podes continuar a comprar o pacote de boas-vindas para novos membros no valor de 100 USDT.
+
+iris, [2026.12.26 20:50]
+vc alguma vez ja comprou algum kit boas vindas?
+
+Arlete, [2026.12.26 20:51]
+não
+
+iris, [2026.12.26 20:51]
+se ja comprou ja não estará disponível para vc
+
+iris, [2026.12.26 20:51]
+🔥Atenção, parceiros: as 100 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar as 12:00 de amanhã para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+TIMI Mall — Administrador, [2026.12.26 20:53]
+Se nunca compraste o pacote de boas-vindas, agora podes contactar o teu referenciador ou gestor para te ajudarem a depositar 100 USDT e continuares a participar na compra relâmpago amanhã às 12:00. Ao fim de 5 dias, podes levantar o capital de 100 USDT + 40 USDT de rendimento, num total de 140 USDT.
+
+Duarte, [2026.12.26 21:00]
+[ Foto ]
+
+Pedro, [2026.12.26 21:09]
+[ Foto ]
+
+Pedro, [2026.12.26 21:09]
+Recebi os rendimentos dos ténis de desporto. Comprei 2 vezes e hoje recebi o capital de 1200 USDT e 416 USDT de rendimento. Isto é fantástico!
+
+João, [2026.12.26 21:26]
+[ Foto ]
+
+João, [2026.12.26 21:26]
+Agradeço ao meu gestor pela ajuda. Recebi o capital de 1200 USDT e 416 USDT de rendimento.
+
+Ivan, [2026.12.26 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d510596526988ed05f9f521a1040dfa77471ffe90d867ce673314581d7532321.png)
+[Contexto 2](../../assets/originals/f2fe1dd7d68089839a2b1c46b5ad78b50e02b3b42c23abff8085602eb4e5e21f.png)
+[Contexto 3](../../assets/originals/ace8edf207d5513ff7ea9ba40838115bd992e72cb12c7dbafff050ec02a2b279.png)
+[Contexto 4](../../assets/originals/29302da81f9932378a8175ca81d3065c81d4c1df131666e1bd0d78cd8d82006e.png)
+[Contexto 5](../../assets/originals/d137fc26d86a77577a93b6b9140708c3cc9acd5e22ed06455a34966a14aedc2d.png)
+[Contexto 6](../../assets/originals/484e1a4512bc7e4f57f3d2c2f9dc88ece996633c12f89347c7e28cbce22dd3bd.png)
+[Contexto 7](../../assets/originals/9098c01d75402862d056f4bd0ae8ec8e30327f245baa175ce1d1576acd5dffc2.png)
+[Contexto 8](../../assets/originals/522146d27ce295282551e215ab00344bec2f12dbd92ad80d95d7f7b6c8029b06.png)
+
