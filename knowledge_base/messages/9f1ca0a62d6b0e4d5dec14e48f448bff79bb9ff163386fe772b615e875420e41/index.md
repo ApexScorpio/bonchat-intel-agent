@@ -10304,3 +10304,302 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7010cc1116a032bb36b1b1ed61d823be64e344704f8901e7df5fd427e02efb6.png)
 [Contexto 8](../../assets/originals/924e5d42494a713c0bd0604af45dcdec20a5017f3337186c2a824fa1c31ec8f4.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/a2b811bf6d235ca6030b0e4347db11f68216eeac80f514859bb79408cd5830a4.png)
+
+```text
+jbezerra, [2026.12.26 21:05]
+sim
+
+Bruna, [2026.12.26 21:05]
+bora
+
+Sandra Silva, [2026.12.26 21:05]
+Sim
+
+Ketiene, [2026.12.26 21:05]
+sim
+
+Lucas, [2026.12.26 21:05]
+sim boa noite... perfumes
+
+Natercia M, [2026.12.26 21:05]
+sim
+
+Daisy, [2026.12.26 21:05]
+Sim
+
+Lamy, [2026.12.26 21:05]
+boa
+
+Albertino Costa, [2026.12.26 21:05]
+Boa noite
+
+Xiomara, [2026.12.26 21:05]
+si
+
+Max, [2026.12.26 21:05]
+sim
+
+Laura, [2026.12.26 21:05]
+sim
+
+Lorenzo, [2026.12.26 21:05]
+siiiiimmm
+
+Cristina, [2026.12.26 21:05]
+sim
+
+Pedro Azevedo, [2026.12.26 21:05]
+bora
+
+Raul Ramos, [2026.12.26 21:05]
+Sim
+
+Alis, [2026.12.26 21:05]
+sim
+
+Lamy, [2026.12.26 21:05]
+sim
+
+stanley alberto, [2026.12.26 21:05]
+Sim
+
+Rick, [2026.12.26 21:05]
+quero iphoneee
+
+Marcia, [2026.12.26 21:05]
+sim
+
+agomedes, [2026.12.26 21:05]
+simmmm
+
+carvalho, [2026.12.26 21:05]
+Sim
+
+Samuel, [2026.12.26 21:05]
+sim
+
+Faria, [2026.12.26 21:05]
+sim
+
+Suzi, [2026.12.26 21:05]
+sim
+
+cintia cortes, [2026.12.26 21:05]
+Sim
+
+Elizângela 0linda, [2026.12.26 21:05]
+sim
+
+carvalho, [2026.12.26 21:05]
+Sim
+
+Zenilda, [2026.12.26 21:05]
+sim
+
+Mariana Santos, [2026.12.26 21:05]
+Simmmm vamos
+
+Cristina, [2026.12.26 21:05]
+top
+
+Zuleica, [2026.12.26 21:05]
+sim. Estou pronta
+
+Arlete, [2026.12.26 21:05]
+uma t6
+
+Suely Domingues, [2026.12.26 21:05]
+Sim
+
+Martins, [2026.12.26 21:05]
+sim
+
+Ana, [2026.12.26 21:05]
+Viagens 😍
+
+Cristina, [2026.12.26 21:05]
+Sim
+
+Samuel, [2026.12.26 21:05]
+sim
+
+Alicia, [2026.12.26 21:05]
+Foi muito legal
+
+Carlos Pereira, [2026.12.26 21:05]
+pronto!
+
+Alberto, [2026.12.26 21:05]
+sim
+
+Theodore, [2026.12.26 21:05]
+Têm de dizer que presentes gostam, não "boa noite". "Boa noite" não é um presente.😄😄
+
+Eva Horta, [2026.12.26 21:05]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1aa858fb06a882638f014fdd98f9468a515c42176cc577ca17af96d8bcb755f1.png)
+[Contexto 2](../../assets/originals/f91ddd51e19397385396431ace43663fb91eed433576491b2c11d3a9aa98fcf9.png)
+[Contexto 3](../../assets/originals/ada3f6adc08ed2deb68574210c4cb8d0176e79f1c9de0aef54d7056632c8a452.png)
+[Contexto 4](../../assets/originals/ed4c1705337a21dc1d8b600bba81e8f63fa376328ed415c1c953d65ae3176cb6.png)
+[Contexto 5](../../assets/originals/6259cf1f006dc1b44935d14010f28e79d853b391ad48a8beeca17ccd6976662e.png)
+[Contexto 6](../../assets/originals/50154bbdc6ebc8cd153deda40c462158104fbaf9b664c226d85e78f2b739f21a.png)
+[Contexto 7](../../assets/originals/d51050426e68361698317e7139197afff80f8fb3580794d7d693cebc262b99e5.png)
+[Contexto 8](../../assets/originals/a2b811bf6d235ca6030b0e4347db11f68216eeac80f514859bb79408cd5830a4.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/c0e81d949e3e8852304ddf6733dddaa68639fa7a5d17a485da8e0e309ff4919b.png)
+
+```text
+Furtado, [2026.12.26 21:05]
+sim
+
+Fernanda, [2026.12.26 21:05]
+sim
+
+Paula Morais, [2026.12.26 21:05]
+sim
+
+Ana, [2026.12.26 21:05]
+Simmm
+
+carvalho, [2026.12.26 21:05]
+Boa noite
+
+Angela Sousa, [2026.12.26 21:05]
+Sim
+
+monteiro dos reis, [2026.12.26 21:05]
+ok
+
+heliodoro, [2026.12.26 21:05]
+ok
+
+Diogo, [2026.12.26 21:05]
+boa noite
+
+RBP, [2026.12.26 21:05]
+Sim estou
+
+Diego Lopes, [2026.12.26 21:05]
+sim
+
+Ilto, [2026.12.26 21:05]
+ok
+
+Dulce, [2026.12.26 21:05]
+Sim
+
+Dani, [2026.12.26 21:05]
+sim
+
+OC, [2026.12.26 21:05]
+Sim
+
+Laura, [2026.12.26 21:05]
+sim
+
+Maczuel, [2026.12.26 21:05]
+Yup
+
+Érica, [2026.12.26 21:05]
+sim
+
+António Matias, [2026.12.26 21:05]
+claro
+
+Lorenzo, [2026.12.26 21:05]
+yes
+
+Cido, [2026.12.26 21:05]
+sim
+
+Helenice, [2026.12.26 21:05]
+Gosto de dinheiro
+
+Santiago, [2026.12.26 21:05]
+sim
+
+João Victor, [2026.12.26 21:05]
+demais
+
+Rick, [2026.12.26 21:05]
+vamooos
+
+Nayane, [2026.12.26 21:05]
+Prontíssima
+
+melo, [2026.12.26 21:05]
+Siiimm
+
+Olga, [2026.12.26 21:05]
+ok
+
+Samuel jr, [2026.12.26 21:05]
+sim
+
+Antonio, [2026.12.26 21:05]
+sim
+
+Issac Velozo, [2026.12.26 21:05]
+sim
+
+Raul Ramos, [2026.12.26 21:05]
+Bora
+
+Gilberto, [2026.12.26 21:05]
+Sim
+
+Cristina, [2026.12.26 21:05]
+sim
+
+Manel, [2026.12.26 21:05]
+sim
+
+jbezerra, [2026.12.26 21:05]
+sim
+
+Bruna, [2026.12.26 21:05]
+bora
+
+Sandra Silva, [2026.12.26 21:05]
+Sim
+
+Ketiene, [2026.12.26 21:05]
+sim
+
+Lucas, [2026.12.26 21:05]
+sim boa noite... perfumes
+
+Natercia M, [2026.12.26 21:05]
+sim
+
+Daisy, [2026.12.26 21:05]
+Sim
+
+Lamy, [2026.12.26 21:05]
+boa
+
+Albertino Costa, [2026.12.26 21:05]
+Boa noite
+
+Xiomara, [2026.12.26 21:05]
+si
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2b811bf6d235ca6030b0e4347db11f68216eeac80f514859bb79408cd5830a4.png)
+[Contexto 2](../../assets/originals/09ff36cf3d183ddcefeed7c39a454bbf713ee28617e574f24987c6993006db03.png)
+[Contexto 3](../../assets/originals/ee61ed3a73143cb183e0833a22d9bde138bae1d53d838c086c18f8bd9711852a.png)
+[Contexto 4](../../assets/originals/f3851de2c6fe39320c20e1de84832d06f44bcfcb06920015aa386593230e3751.png)
+[Contexto 5](../../assets/originals/937837a1502391c419f0dafb2f3b3434e9aad8171f89b46d6d36655e369b27a9.png)
+[Contexto 6](../../assets/originals/d6b6ff6888597a45b17b2f3604f1f3676a59add1193df77e20f8abbe9813a9e6.png)
+[Contexto 7](../../assets/originals/656316caaa15e9dccc8a21fe0f1cd45ccdfb15f108d2d0ab92bbccc242270b10.png)
+[Contexto 8](../../assets/originals/c0e81d949e3e8852304ddf6733dddaa68639fa7a5d17a485da8e0e309ff4919b.png)
+
