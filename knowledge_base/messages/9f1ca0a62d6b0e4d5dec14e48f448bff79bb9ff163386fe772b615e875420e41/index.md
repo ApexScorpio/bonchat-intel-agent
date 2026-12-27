@@ -10603,3 +10603,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/656316caaa15e9dccc8a21fe0f1cd45ccdfb15f108d2d0ab92bbccc242270b10.png)
 [Contexto 8](../../assets/originals/c0e81d949e3e8852304ddf6733dddaa68639fa7a5d17a485da8e0e309ff4919b.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/e72e720c11c9273ab876ea558e23d694fa8b5f723906efca0ba83f6fb5439d8c.png)
+
+```text
+Denis Cabral, [2026.12.26 21:04]
+[ Foto ]
+
+Zenilda, [2026.12.26 21:04]
+ola boa noite
+
+roxana montes, [2026.12.26 21:04]
+[ Arquivo : IMG_0205-2.jpeg ]
+
+Cristina, [2026.12.26 21:04]
+Boa noite
+
+Laura, [2026.12.26 21:04]
+Boa noite
+
+Michele, [2026.12.26 21:04]
+Boa noite
+
+Carlos Pereira, [2026.12.26 21:04]
+muito boas fotos de natal 👌
+
+Samuel, [2026.12.26 21:04]
+Boa noite
+
+jbezerra, [2026.12.26 21:04]
+boa
+
+Cristiano, [2026.12.26 21:04]
+boas festas a todos
+
+Natercia M, [2026.12.26 21:04]
+ola
+
+Alexandre Souza - Brasil, [2026.12.26 21:04]
+Boa noite
+
+Theodore, [2026.12.26 21:04]
+Esta noite vou distribuir prémios de sorte em três rondas! No final de cada ronda de prémios de sorte, vou escolher um parceiro mais sortudo e oferecer ainda um presente especial! Há algum presente ou artigo de que todos gostem especialmente? Podem dizer-me, talvez o vosso pequeno desejo se realize!
+
+Muito bem, vamos agora começar a primeira ronda de prémios de sorte! O prémio desta ronda tem o valor de **50 dólares**. Estão todos prontos?
+
+Arlete, [2026.12.26 21:04]
+sim
+
+Avelina Cobn8, [2026.12.26 21:04]
+Boa noite
+
+Érica, [2026.12.26 21:04]
+Olá
+
+Priscila, [2026.12.26 21:04]
+Boa noite!!!
+
+Teixeira, [2026.12.26 21:04]
+Sim!!
+
+Lorenzo Barili, [2026.12.26 21:04]
+sim, muito
+
+Ana María, [2026.12.26 21:04]
+Boa noite
+
+roxana montes, [2026.12.26 21:04]
+Jantar de Natal bem Sucedido 😍
+
+Sara Santos, [2026.12.26 21:04]
+ik
+
+Max, [2026.12.26 21:04]
+sim
+
+Sara Santos, [2026.12.26 21:04]
+ok
+
+Frank, [2026.12.26 21:04]
+OK
+
+Cleinox, [2026.12.26 21:04]
+boa noite
+
+Nayane, [2026.12.26 21:05]
+Sim
+
+Iwurgue, [2026.12.26 21:05]
+ok
+
+Furtado, [2026.12.26 21:05]
+sim
+
+Fernanda, [2026.12.26 21:05]
+sim
+
+Paula Morais, [2026.12.26 21:05]
+sim
+
+Ana, [2026.12.26 21:05]
+Simmm
+
+carvalho, [2026.12.26 21:05]
+Boa noite
+
+Angela Sousa, [2026.12.26 21:05]
+Sim
+
+monteiro dos reis, [2026.12.26 21:05]
+ok
+
+heliodoro, [2026.12.26 21:05]
+ok
+
+Diogo, [2026.12.26 21:05]
+boa noite
+
+RBP, [2026.12.26 21:05]
+Sim estou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0e81d949e3e8852304ddf6733dddaa68639fa7a5d17a485da8e0e309ff4919b.png)
+[Contexto 2](../../assets/originals/fc84e9902acaff22567d5521a04434dd391c0a910c821ebdb5ca3f86cf7d393f.png)
+[Contexto 3](../../assets/originals/a982b3dc8ae5d356f8d27fee82f39f0c51daea4221c5f84a2013c9ed24dbeb87.png)
+[Contexto 4](../../assets/originals/444c7b2ceb1ba31420866394430a53012cfc39670a2bcf6264e24853a87b4470.png)
+[Contexto 5](../../assets/originals/2a720e63b86d0831c22edddc013d4bc905b3e18a171f9e1cc7b73c5022247050.png)
+[Contexto 6](../../assets/originals/c990ba6d1e6bed47128f754db18596bffc59e5e634e9922471738d2079e2bada.png)
+[Contexto 7](../../assets/originals/15602f374f5976ec51436f8ec0f4bb60aee1689dc89e8246fb2501a231a9e6bc.png)
+[Contexto 8](../../assets/originals/e72e720c11c9273ab876ea558e23d694fa8b5f723906efca0ba83f6fb5439d8c.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/8d108cc250db2db90637b889bbbb356dc8e627dcd779ad42dfd8ec8963fd9177.png)
+
+```text
+Luisa, [2026.12.26 21:03]
+[ Foto ]
+
+Ilto, [2026.12.26 21:03]
+😍
+
+Olga, [2026.12.26 21:03]
+Boa noite
+
+Sara Santos, [2026.12.26 21:03]
+Boa noite
+
+Santiago, [2026.12.26 21:03]
+[ Foto ]
+
+Bruno, [2026.12.26 21:03]
+boa noite
+
+Cátia, [2026.12.26 21:04]
+o Natal foi bom
+
+Denis Cabral, [2026.12.26 21:04]
+[ Foto ]
+
+Zenilda, [2026.12.26 21:04]
+ola boa noite
+
+roxana montes, [2026.12.26 21:04]
+[ Arquivo : IMG_0205-2.jpeg ]
+
+Cristina, [2026.12.26 21:04]
+Boa noite
+
+Laura, [2026.12.26 21:04]
+Boa noite
+
+Michele, [2026.12.26 21:04]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e72e720c11c9273ab876ea558e23d694fa8b5f723906efca0ba83f6fb5439d8c.png)
+[Contexto 2](../../assets/originals/9e38309dea274b25446e0d566d63c4cc4d4ade47502de9368e3d7d569eb45b94.png)
+[Contexto 3](../../assets/originals/21e4e757bda31c6f75142aa4ab3ee9a17edd4d1fa744f25773008decb7a24866.png)
+[Contexto 4](../../assets/originals/b40f4cdadd1accf80e00616726c4fa0e2529fdaddd60180b98b24437ec5dac6e.png)
+[Contexto 5](../../assets/originals/62ecb90cfd53da7bf9aced91b0c725ec2898217da487560e73afd6d42a77312b.png)
+[Contexto 6](../../assets/originals/ec4b5f1e7f11326c0f17886409e5a542a03914b5e1c984a6ea924b6e4c03c4a0.png)
+[Contexto 7](../../assets/originals/b7ca307247625537c140a204cc69fd5f28d3a15c5c3fc63d4323a070dee22641.png)
+[Contexto 8](../../assets/originals/8d108cc250db2db90637b889bbbb356dc8e627dcd779ad42dfd8ec8963fd9177.png)
+
