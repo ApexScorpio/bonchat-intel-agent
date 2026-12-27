@@ -4891,3 +4891,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c336a4d47a2b262e6d83d5ddf7fed5d6a85cec2c1509122c6b58418db112b5de.png)
 [Contexto 8](../../assets/originals/84596427af042afa6f8f3174d6c43915be3126a7105caf861d65adf595a38426.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/c6e0a040499e12a051879617163a1c98c2c82c318d5e5f1798434e53aa642204.png)
+
+```text
+Nuno Cruz, [2026.12.26 17:24]
+sorteio da sorte! Obrigado a Timi e ao meu gestor Alexey
+
+Nuno Cruz, [2026.12.26 17:24]
+[ Foto ]
+
+Vicente, [2026.12.26 17:27]
+[ Foto ]
+
+Soares, [2026.12.26 17:28]
+parabéns alice
+
+Vicente, [2026.12.26 17:29]
+[ Foto ]
+
+PROSPERA, [2026.12.26 17:31]
+[ Foto ]
+
+Soares, [2026.12.26 17:31]
+parabéns
+
+Vicente, [2026.12.26 17:32]
+Parabéns à minha equipa por ter adicionado um novo membro
+
+Vicente, [2026.12.26 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84596427af042afa6f8f3174d6c43915be3126a7105caf861d65adf595a38426.png)
+[Contexto 2](../../assets/originals/dc7928202562ec090a56ded16485331a7746283f3c6edc0eb347531cd9769d06.png)
+[Contexto 3](../../assets/originals/e0d8ffeeb0430e54e826501aa77ae050d0584bda0a4cbfe47dac2f8e5eb7ea2f.png)
+[Contexto 4](../../assets/originals/170e090c29c24b70d837be2cff187fc2ab5c6de9e5ad8e099e3bad757a8db681.png)
+[Contexto 5](../../assets/originals/b5a942230f338e86dbb868093129a126e4f9852e2bc1479d31ab3c6352d20ec5.png)
+[Contexto 6](../../assets/originals/6f0b278979e331b2304e32f15d773c234de5f7a3e5b7c5fb3544aba5962bc4c4.png)
+[Contexto 7](../../assets/originals/726bf6682dcf5b02896114806ca1adfc55132f045a0f45601d382f0bd4d407ec.png)
+[Contexto 8](../../assets/originals/c6e0a040499e12a051879617163a1c98c2c82c318d5e5f1798434e53aa642204.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/e5cb079a44e5088498dc58b0d058e86c04e480405d1376091e860b8408f0e1d1.png)
+
+```text
+TIMI, [2026.12.26 17:06]
+🎁 Neste Natal, que o calor comece ao nosso lado!
+
+👏 Tomemos a iniciativa de oferecer aos amigos uma prenda festiva e partilhemos a alegria da época!
+
+❤️ Que o amor se transmita na equipa TIMI e que o calor chegue a mais famílias!
+
+Aliona, [2026.12.26 17:06]
+Boa tarde
+
+edmar, [2026.12.26 17:09]
+aki sim,a maioria do pessoal come aqui,aquele trailer perto onde nos montamos móveis
+
+edmar, [2026.12.26 17:09]
+rodoviaria
+
+Aliona, [2026.12.26 17:09]
+Mais á reunião vai ser nó N 68 ou aqui nó N 08
+
+Gênero da Cruz, [2026.12.26 17:12]
+também
+
+Emanuel Q, [2026.12.26 17:13]
+Boa tarde equipa TIMI
+
+Emanuel Q, [2026.12.26 17:14]
+Espero que tenham PEDALADO MUITO neste Natal...
+
+mariocosta, [2026.12.26 17:19]
+[ Foto ]
+
+Marcia, [2026.12.26 17:20]
+[ Foto ]
+
+Santos, [2026.12.26 17:21]
+Nem durou 30 segundos....
+
+Nuno Cruz, [2026.12.26 17:24]
+sorteio da sorte! Obrigado a Timi e ao meu gestor Alexey
+
+Nuno Cruz, [2026.12.26 17:24]
+[ Foto ]
+
+Vicente, [2026.12.26 17:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6e0a040499e12a051879617163a1c98c2c82c318d5e5f1798434e53aa642204.png)
+[Contexto 2](../../assets/originals/ef4bce0b4a0ba04b9a48c62346aa6839339135ea713977db241beee65667d64e.png)
+[Contexto 3](../../assets/originals/e6f7c84715dc24844c678836f232f4e80c61a0f65ffa0ec85af0a4ce1ae17a0a.png)
+[Contexto 4](../../assets/originals/b9f41ee5e0b4e3a40d4f7d6f0e08021880f9ba88b61883031a742c4e5267de05.png)
+[Contexto 5](../../assets/originals/dcc44570caeef96eab2f1c7e696d4731c42c540383cce90d0a3a98c1874e2a39.png)
+[Contexto 6](../../assets/originals/3f27db638a04cf4a1a3cfb126d832b92a4df0125eda6b46669c0bd29ce3b2cd2.png)
+[Contexto 7](../../assets/originals/4a18aff9a5d1566e1190216e9247da7eee16af62babacb9c6c064745b96fff49.png)
+[Contexto 8](../../assets/originals/e5cb079a44e5088498dc58b0d058e86c04e480405d1376091e860b8408f0e1d1.png)
+
