@@ -1890,3 +1890,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d687bc79aa87c84b3bbb72772b85e9bc1a192dcedda9621fdf48b95dc9e282c6.png)
 [Contexto 8](../../assets/originals/6910c70115e15a411e01db68d92bf5d6b86d8d55588bd8fc5983b97626ec1b52.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/65650d47cc374b8d5de337cb18775dea1264bebb67dcea00e8b655696bbc635e.png)
+
+```text
+Yolanda, [2026.12.26 21:02]
+[ Foto ]
+
+Neydynha, [2026.12.26 21:02]
+Presente
+
+Armando, [2026.12.26 21:03]
+Presente
+
+Thiago lima, [2026.12.26 21:03]
+boa noite
+
+carvalho, [2026.12.26 21:03]
+Presente
+
+Samuel, [2026.12.26 21:03]
+presente
+
+Yolanda, [2026.12.26 21:03]
+[ Foto ]
+
+Diogo, [2026.12.26 21:03]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias. Depois de terminar, o meu amigo completa a diferença e compra o equipamento T4 para ganhar rendimentos na TIMI.
+
+Jerónimo, [2026.12.26 21:03]
+boa noite James
+
+John ferreira, [2026.12.26 21:03]
+Boa noite
+
+Marie, [2026.12.26 21:03]
+[ Arquivo : PHOTO-2026-12-26-20-55-30.jpg ]
+
+Mara caseiro, [2026.12.26 21:04]
+Boa a noite
+
+Miguel, [2026.12.26 21:04]
+Boa noite
+
+Cleitin, [2026.12.26 21:04]
+Boa noite
+
+Natercia M, [2026.12.26 21:04]
+ola
+
+Issac Velozo, [2026.12.26 21:04]
+presente
+
+Yolanda, [2026.12.26 21:04]
+[ Foto ]
+
+carvalho, [2026.12.26 21:04]
+Presente
+
+Mayara, [2026.12.26 21:05]
+boa noite
+
+PSantos28, [2026.12.26 21:05]
+presente
+
+stanley alberto, [2026.12.26 21:05]
+Boa noite
+
+Cleinox, [2026.12.26 21:05]
+boa noite
+
+Maria veu, [2026.12.26 21:05]
+boa noite a f
+todos
+
+Ruth, [2026.12.26 21:05]
+Boa noite
+
+Ncono, [2026.12.26 21:05]
+presente
+
+David, [2026.12.26 21:05]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6910c70115e15a411e01db68d92bf5d6b86d8d55588bd8fc5983b97626ec1b52.png)
+[Contexto 2](../../assets/originals/006b39d0610a90c764b8f6a1969f1792fd92ede9a82121234f869942228b3f09.png)
+[Contexto 3](../../assets/originals/340845436ba1efb76eefbe5e7cf53e855bf60f9e48c5dbf77e778647036608ba.png)
+[Contexto 4](../../assets/originals/d20883d044428cd2efaec664fafc18b3d5c98e7440877fe45b0ea7ec3c7f1020.png)
+[Contexto 5](../../assets/originals/bdb05e755a0d90c992fd7b40130e7d53e2c247e038db0971195af96422eb0694.png)
+[Contexto 6](../../assets/originals/748545f2a90d643d1718ff1807628d118c6ef504a8b2074ad8c52f8607f94b5f.png)
+[Contexto 7](../../assets/originals/cea8babc92751208133e546c6a6a7fa7d2d19d5e2f89dbb5a4e3087f24d7fe6f.png)
+[Contexto 8](../../assets/originals/65650d47cc374b8d5de337cb18775dea1264bebb67dcea00e8b655696bbc635e.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/e81b10e26a608612ca8bbc9159a5583d804b8ef040465d420c2d242acc9462c9.png)
+
+```text
+Miguel, [2026.12.26 21:01]
+[ Foto ]
+
+eduardo, [2026.12.26 21:02]
+[ Foto ]
+
+Miguel, [2026.12.26 21:02]
+[ Foto ]
+
+Michelle, [2026.12.26 21:02]
+Feliz natal
+
+Carvalho, [2026.12.26 21:02]
+presente
+
+Patinhas, [2026.12.26 21:02]
+boas festas
+
+Fernando, [2026.12.26 21:02]
+presente
+
+frances, [2026.12.26 21:02]
+.👀
+
+vitorino, [2026.12.26 21:02]
+boa noite
+
+fernando mota, [2026.12.26 21:02]
+Boas
+
+Yolanda, [2026.12.26 21:02]
+[ Foto ]
+
+Neydynha, [2026.12.26 21:02]
+Presente
+
+Armando, [2026.12.26 21:03]
+Presente
+
+Thiago lima, [2026.12.26 21:03]
+boa noite
+
+carvalho, [2026.12.26 21:03]
+Presente
+
+Samuel, [2026.12.26 21:03]
+presente
+
+Yolanda, [2026.12.26 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65650d47cc374b8d5de337cb18775dea1264bebb67dcea00e8b655696bbc635e.png)
+[Contexto 2](../../assets/originals/4e9ff130a2639fe56634f9defbd4f6eaf1884ac8e5534d0ff492d45625d2b781.png)
+[Contexto 3](../../assets/originals/da14fb0d3b7c5ac212706579bf84ccbd5343a63ef0ed7fe56d48230946089fd9.png)
+[Contexto 4](../../assets/originals/85a5589c4bfd25a381b9d9d3c8a76ee65cca155a46fbd24fd513d326b3a1747f.png)
+[Contexto 5](../../assets/originals/9eaf53ebeb952e7fc2fc511a84ca3ae9384550535af2e27847c48dc3de0b16e5.png)
+[Contexto 6](../../assets/originals/8ec4eb414fe89197288d2bf81cc044fc68fc6db95b309aba298c74ce7299c9d5.png)
+[Contexto 7](../../assets/originals/16046888b8863516ae9af52fecec610d100b2fe79faccb0a744d915e68a4f5ff.png)
+[Contexto 8](../../assets/originals/e81b10e26a608612ca8bbc9159a5583d804b8ef040465d420c2d242acc9462c9.png)
+
