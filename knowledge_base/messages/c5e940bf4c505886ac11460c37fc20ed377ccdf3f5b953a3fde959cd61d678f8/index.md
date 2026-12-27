@@ -634,3 +634,208 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4171ff247ff639da4c5edaef8df25dc03e2732bc19dd4af06c679675b9b3b90.png)
 [Contexto 8](../../assets/originals/787c5b23a922f64e3ac8dd1b2eb57902b0c197edf9d08fa2a2e1085586594a1d.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/e38d9095391d41c423ac764b0f467db6d0036308a89211075e2dc4772cbb10a1.png)
+
+```text
+Pedro Tomas, [2026.12.26 21:43]
+boa noite, alguém pode me explicar quanto que ganha um agente de nível 1?
+
+Faria, [2026.12.26 21:43]
+obrigado boa noite.
+
+heliodoro, [2026.12.26 21:43]
+até amanhã
+
+Rui Santos, [2026.12.26 21:43]
+vejam a tradução hahahahh
+
+keily, [2026.12.26 21:43]
+Obrigada
+
+Said Ali, [2026.12.26 21:43]
+🤣🤣🤣
+
+keily, [2026.12.26 21:43]
+Até amanhã
+
+Marlon Domingues, [2026.12.26 21:43]
+obrigado Theodore pela reunião boa noite
+
+Cláudia, [2026.12.26 21:43]
+Até amanhã para todos
+
+Pedro Azevedo, [2026.12.26 21:43]
+[ Foto ]
+
+Nunes, [2026.12.26 21:43]
+noite boa
+
+Richar, [2026.12.26 21:43]
+obrigado 🫂
+
+Santiago, [2026.12.26 21:43]
+祝大家圣诞快乐
+
+Pedro Azevedo, [2026.12.26 21:43]
+hoje somando foi um dia de t2
+
+Pedro Tomas, [2026.12.26 21:43]
+obrigado pela reunião
+
+Sara Santos, [2026.12.26 21:43]
+Boa noite a todos e  Sr.Theodore obrigado por mais esta noite
+
+Pedro Azevedo, [2026.12.26 21:43]
+t1 desculpem
+
+Marlon Domingues, [2026.12.26 21:43]
+ta rico Pedro me.dee
+
+barata, [2026.12.26 21:43]
+Obrigada Theodore
+
+Ferr.:, [2026.12.26 21:43]
+Show a reunião
+
+Alexandra, [2026.12.26 21:43]
+obrigada Theodore pela. Reunião estive presente 
+Uma Boa Noite para todos
+
+Rui Santos, [2026.12.26 21:44]
+igual Santiago kkk
+
+Marisa, [2026.12.26 21:44]
+Feliz Natal😂
+
+Pedro Azevedo, [2026.12.26 21:44]
+espero subir t4 este ano
+
+Jacyra Sebastião, [2026.12.26 21:44]
+Vou sair
+Hj não consegui nada de resgate 🤑
+
+Iwurgue, [2026.12.26 21:44]
+boa noite
+
+Santiago, [2026.12.26 21:44]
+我们团结一心，一定会登上山顶。
+
+silvia marcelino, [2026.12.26 21:44]
+Obrigada pela reunião
+
+Marlon Domingues, [2026.12.26 21:44]
+vai sim Pedro eu espero tbm
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/787c5b23a922f64e3ac8dd1b2eb57902b0c197edf9d08fa2a2e1085586594a1d.png)
+[Contexto 2](../../assets/originals/8b709bcbe0a7fc4f605cf23ad60ff0739de9bd9da1222320b8e173aa15a6c81d.png)
+[Contexto 3](../../assets/originals/82958173ce0e02d0a89a13c495eef24ac78b8301728fbf53c19ad3f3986ec4e5.png)
+[Contexto 4](../../assets/originals/16a80b7379fcc211d6b698ec62a3474e33768407d466df63b7753f623adc2cc6.png)
+[Contexto 5](../../assets/originals/cec7cf84a8f1c3dd72090a1d00ef02b794d68c91e150daf9f9a1179ce77b26d9.png)
+[Contexto 6](../../assets/originals/f801fba6542eb03a28cd887777339ac56f45da3be289fb85708120aab8842362.png)
+[Contexto 7](../../assets/originals/f5b7e42b566f8d0f70518b3c1726ec83dc85678ebeea21db1ec89cb829c076f9.png)
+[Contexto 8](../../assets/originals/e38d9095391d41c423ac764b0f467db6d0036308a89211075e2dc4772cbb10a1.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/b4231460836a6ef3eaeb72b1bea3f0eb2cf4f178458e1d268c1a264f50cf544b.png)
+
+```text
+Tuany, [2026.12.26 21:42]
+boa noite
+
+jhordan, [2026.12.26 21:42]
+Boa noite
+
+Elizângela 0linda, [2026.12.26 21:42]
+ogd até amanhã
+
+Carlos Pereira, [2026.12.26 21:42]
+obrigada pela reunião, muito dinâmica
+
+Rui Santos, [2026.12.26 21:42]
+数据存在偏差
+
+maria quintinhas, [2026.12.26 21:42]
+boa noite ate a manha
+
+Avelina Cobn8, [2026.12.26 21:42]
+Obrigada igualmente
+
+Samuel jr, [2026.12.26 21:42]
+valeu
+
+Agnalda, [2026.12.26 21:42]
+😂😂🤣
+
+Svitlana, [2026.12.26 21:42]
+Boa noite até amanhã
+
+Santiago, [2026.12.26 21:42]
+😂😂😂😂😂
+
+Emília, [2026.12.26 21:42]
+Até amanhã
+
+Nayane, [2026.12.26 21:42]
+Boa nte pessoal até amanhã
+
+Sónia, [2026.12.26 21:42]
+Obrigada e até amanhã
+
+Andreza Nascimento, [2026.12.26 21:43]
+Sim
+
+Ion Ursu, [2026.12.26 21:43]
+[ Foto ]
+
+Ferr.:, [2026.12.26 21:43]
+[ Foto ]
+
+Marlon Domingues, [2026.12.26 21:43]
+Boas noites a todos parceiros Timi
+
+Sandra sousa, [2026.12.26 21:43]
+valeu, boa noite a todos
+
+Pedro Tomas, [2026.12.26 21:43]
+boa noite, alguém pode me explicar quanto que ganha um agente de nível 1?
+
+Faria, [2026.12.26 21:43]
+obrigado boa noite.
+
+heliodoro, [2026.12.26 21:43]
+até amanhã
+
+Rui Santos, [2026.12.26 21:43]
+vejam a tradução hahahahh
+
+keily, [2026.12.26 21:43]
+Obrigada
+
+Said Ali, [2026.12.26 21:43]
+🤣🤣🤣
+
+keily, [2026.12.26 21:43]
+Até amanhã
+
+Marlon Domingues, [2026.12.26 21:43]
+obrigado Theodore pela reunião boa noite
+
+Cláudia, [2026.12.26 21:43]
+Até amanhã para todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e7482b9e1885fea00d17de597b9e561b9475d5f99a4457fcd3faa18153b411a.png)
+[Contexto 2](../../assets/originals/e9439a27babbb803527519dad11af5c1a92d7f2ac7ff4752c873b282fe0da126.png)
+[Contexto 3](../../assets/originals/51128e7bc3e5393cf435b5c2f08da1974c6855635bea59afdcfe9944ddaff6c3.png)
+[Contexto 4](../../assets/originals/f294fdbbcde5841bd1bc8870981b775ab6937e2918e884934607dd46754947ae.png)
+[Contexto 5](../../assets/originals/ed9cb4b06400aea645b24972e093163b1d955afa2fae28c393391ee939f2fdfe.png)
+[Contexto 6](../../assets/originals/f927924c31167ea1198fbfaec7cf7983c58e642e6821654612f4c5cf6d25143e.png)
+[Contexto 7](../../assets/originals/b2a2357c8989f26ea45fa0540ca1ec09133a6d547c54e1874c6bd49e114e8f7d.png)
+[Contexto 8](../../assets/originals/b4231460836a6ef3eaeb72b1bea3f0eb2cf4f178458e1d268c1a264f50cf544b.png)
+
