@@ -1,0 +1,121 @@
+{
+  "raw_text": "Laissa, [2026.12.26 16:16]\r\n[ Foto ]\r\n\r\nAlessandra, [2026.12.26 16:16]\r\n0,34 obrigada\r\n\r\npenhor, [2026.12.26 16:16]\r\n0,34$\r\n\r\nDuda, [2026.12.26 16:16]\r\n0.29 obrigada\r\n\r\nJoão Batista, [2026.12.26 16:16]\r\n1.03\r\n\r\nLaissa, [2026.12.26 16:16]\r\nobrigada 😊\r\n\r\nAlicia, [2026.12.26 16:16]\r\nObrigada\r\n\r\nGalyna, [2026.12.26 16:16]\r\n1.05 obrigada😊\r\n\r\nIlto, [2026.12.26 16:16]\r\nApoio Theodore\r\n\r\nkeliane, [2026.12.26 16:16]\r\n[ Foto ]",
+  "raw_sha256": "afc545c51601093ea33ace4a0a18f9883709174643780ef28ae07f4fef239089",
+  "native_headers": [
+    {
+      "author": "Laissa",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 0
+    },
+    {
+      "author": "Alessandra",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 40
+    },
+    {
+      "author": "penhor",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 89
+    },
+    {
+      "author": "Duda",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 126
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 169
+    },
+    {
+      "author": "Laissa",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 211
+    },
+    {
+      "author": "Alicia",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 253
+    },
+    {
+      "author": "Galyna",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 293
+    },
+    {
+      "author": "Ilto",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 339
+    },
+    {
+      "author": "keliane",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 383
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    578,
+    208
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-27T08:27:49.352232",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.7560373000014806,
+      "frame_hash": "4c8ca4b1b3ae3c77c057a0c1929881673f3ede96624bc067cc151fd67bc3670c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.0270555000024615,
+  "elapsed_seconds": 5.8508875999978045,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d52adf53ec8de6fa32ee0a1e5f9b5f089140a0362f2cae7fb306fe5e0d106dea",
+    "after_sha256": "d52adf53ec8de6fa32ee0a1e5f9b5f089140a0362f2cae7fb306fe5e0d106dea"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "4c8ca4b1b3ae3c77c057a0c1929881673f3ede96624bc067cc151fd67bc3670c",
+      "original_sha256": "176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f"
+    }
+  ],
+  "frame_hash": "4c8ca4b1b3ae3c77c057a0c1929881673f3ede96624bc067cc151fd67bc3670c",
+  "original_sha256": "176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f",
+  "scan_key": "71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a",
+  "block_id": "d26c1eef428c06fd3e369422662ae4ab2afef10c863cc4371e38bd7174f82f99",
+  "context_images": [
+    {
+      "frame_hash": "4c8ca4b1b3ae3c77c057a0c1929881673f3ede96624bc067cc151fd67bc3670c",
+      "original_sha256": "176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f",
+      "image": "knowledge_base/assets/originals/176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f.png",
+  "context_image_kind": "conversation_screenshot"
+}

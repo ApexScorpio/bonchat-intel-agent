@@ -6982,3 +6982,189 @@ keliane, [2026.12.26 16:16]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e8e92c6846b9cc99f8dcb0088558b4740a2629538683f3aeae975521051dde7c.png)
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/f5b835c8ab18d0f11e91907b809c74eedb1eefd8bfb1f9d63663b70500643853.png)
+
+```text
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5b835c8ab18d0f11e91907b809c74eedb1eefd8bfb1f9d63663b70500643853.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/0bb51f8eb0108392992fb27a4bf93b6d3e0506ceb884aacc76ef272f45226a22.png)
+
+```text
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bb51f8eb0108392992fb27a4bf93b6d3e0506ceb884aacc76ef272f45226a22.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f.png)
+
+```text
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/176fd25bdb1531e2d477db84a5a0ea77dd998141cb87eac9567c374870e8297f.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/6d5c8a1906dbf0c72e2a595b5ce9710a17318178aafdda994beb549d956a6b4c.png)
+
+```text
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d5c8a1906dbf0c72e2a595b5ce9710a17318178aafdda994beb549d956a6b4c.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/3ffd8ed7d60cfaffb4d69216674cf3c2e989fe7a89c09dab24f90fba55d45d62.png)
+
+```text
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ffd8ed7d60cfaffb4d69216674cf3c2e989fe7a89c09dab24f90fba55d45d62.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/e488a221d972d7b5f4f5bb851ffb89140c1a8cc41fd3152003cbc59206762723.png)
+
+```text
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e488a221d972d7b5f4f5bb851ffb89140c1a8cc41fd3152003cbc59206762723.png)
+
