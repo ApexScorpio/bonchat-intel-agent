@@ -3961,3 +3961,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3ace32f599306009aa9221b26d9a31d571d6e938fdce56d93491251dab85b1c9.png)
 [Contexto 8](../../assets/originals/30f6e992c561b331d3ab41e48c6f5b03369638f94e899a059efb51782efe667d.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/c13bb4ede25b6bc8dd9acd74de741f3c2d22a21d9ce3f64d460dd5adf10be4af.png)
+
+```text
+Monteiro, [2026.12.26 19:11]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:11]
+[ Foto ]
+
+irina, [2026.12.26 19:12]
+[ Foto ]
+
+Tiago, [2026.12.26 19:13]
+Sou a Leonor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1155 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Monteiro, [2026.12.26 19:13]
+[ Vídeo ]
+
+Monteiro, [2026.12.26 19:13]
+[ Vídeo ]
+
+Monteiro, [2026.12.26 19:13]
+[ Vídeo ]
+
+Emilia Verão, [2026.12.26 19:20]
+[ Vídeo ]
+
+Emilia Verão, [2026.12.26 19:20]
+Aproveitando o Natal para falar da TIMI foi assim que o Antônio entrou para a família TIMI com o período de experiência 3 dias do t4 ✅
+
+Neydynha, [2026.12.26 19:23]
+parabéns
+
+Carlos, [2026.12.26 19:24]
+[ Foto ]
+
+Carlos, [2026.12.26 19:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30f6e992c561b331d3ab41e48c6f5b03369638f94e899a059efb51782efe667d.png)
+[Contexto 2](../../assets/originals/679935ccfa6533970bce1d15b6c5c560b47ff0120b8891f6857da05b16fb3686.png)
+[Contexto 3](../../assets/originals/0fd33015253c55bd5f10b6188011c26614989c6cac8101a1c82c5a0029353d4e.png)
+[Contexto 4](../../assets/originals/d4187a807c20350ccb3de287399faf42bdfbe28ef45b42dab43f834e0d46a16f.png)
+[Contexto 5](../../assets/originals/e28f79bfa09cc5519646d8b1af31cd9524e66bdc4f387a29049b7dbe224fc10c.png)
+[Contexto 6](../../assets/originals/2c9eeec52fdee5a33d6318fbc0623f197040ba1f3d7e9b333c366b9051604b7d.png)
+[Contexto 7](../../assets/originals/282dad8679b5419a7fb78f3444dafa1596995a655e157db30c8fd896cc702d95.png)
+[Contexto 8](../../assets/originals/c13bb4ede25b6bc8dd9acd74de741f3c2d22a21d9ce3f64d460dd5adf10be4af.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/6b29b6eb4ef0d5ea5f22671bd23fbc44666992de8631027af49f57ee39dc5778.png)
+
+```text
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Tiago, [2026.12.26 19:10]
+[ Foto ]
+
+Tiago, [2026.12.26 19:10]
+[ Foto ]
+
+Tiago, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:11]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:11]
+[ Foto ]
+
+irina, [2026.12.26 19:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c13bb4ede25b6bc8dd9acd74de741f3c2d22a21d9ce3f64d460dd5adf10be4af.png)
+[Contexto 2](../../assets/originals/37c474331db10e38f8428c7ac30672be777db42cd9fa85bde9d7e34baa7d75c6.png)
+[Contexto 3](../../assets/originals/67df15cfed2cd814a6aa0705dee4348db33bbc2886b7f8d1aa0e9cd1b5c592b4.png)
+[Contexto 4](../../assets/originals/477281dff08832ba69542935523b0cb8f53f7a0743176aba9697e842de54fd5c.png)
+[Contexto 5](../../assets/originals/92a61fbf09217d9c197560289bd48470408f0940fcd9ead0dfe14e131202ca53.png)
+[Contexto 6](../../assets/originals/0a870e1d3d171fd9fceb8fc4e4c719b44373b51bdd528197c7c484fafa47a1d2.png)
+[Contexto 7](../../assets/originals/f48051b844f49a8dd22382a47f4fed7873866600292989b88ec04440e3f2042a.png)
+[Contexto 8](../../assets/originals/85ecc8251499fd4e477c2426cf2e8a32742da328dccccf7527848c5c4593314d.png)
+[Contexto 9](../../assets/originals/6b29b6eb4ef0d5ea5f22671bd23fbc44666992de8631027af49f57ee39dc5778.png)
+
