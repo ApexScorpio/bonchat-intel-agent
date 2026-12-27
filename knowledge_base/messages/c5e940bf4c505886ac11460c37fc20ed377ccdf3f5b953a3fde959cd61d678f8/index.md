@@ -839,3 +839,250 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2a2357c8989f26ea45fa0540ca1ec09133a6d547c54e1874c6bd49e114e8f7d.png)
 [Contexto 8](../../assets/originals/b4231460836a6ef3eaeb72b1bea3f0eb2cf4f178458e1d268c1a264f50cf544b.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/d811dfa42ff871e213c86d36769b5b34ac42ff45deec2f8a2b1dc491287c7a23.png)
+
+```text
+Rui Santos, [2026.12.26 21:41]
+entao!!!!??
+
+Leandro, [2026.12.26 21:41]
+ansioso por esse momento
+
+Helenice, [2026.12.26 21:41]
+Ok
+
+Olinda, [2026.12.26 21:41]
+boa noite
+
+Nayane, [2026.12.26 21:41]
+Ansiosa
+
+melo, [2026.12.26 21:41]
+Tomara que amanhã minha sorte esteja melhor 😊
+
+António Matias, [2026.12.26 21:41]
+até amanhã a todos boa noite
+
+Muller, [2026.12.26 21:41]
+Até amanhã
+
+natalia, [2026.12.26 21:42]
+Boa noite até amanhã
+
+Richar, [2026.12.26 21:42]
+diga Santiago
+
+Paula Silva, [2026.12.26 21:42]
+boa noite todos
+
+maria quintinhas, [2026.12.26 21:42]
+ja acabou a reunião
+
+Nuno Ferreira TIMI, [2026.12.26 21:42]
+Amanhã nova estrela da sorte voltará
+
+Ivonice, [2026.12.26 21:42]
+Boa noite
+
+Olga, [2026.12.26 21:42]
+Boa noite todos
+
+costa, [2026.12.26 21:42]
+👊👊👊
+
+Suely Domingues, [2026.12.26 21:42]
+Boa noite a todos
+
+Pedro Azevedo, [2026.12.26 21:42]
+obrigado pela reunião e uma boa noite a todos
+
+Nilza Batista, [2026.12.26 21:42]
+Não consegui nada falta de sorte bjs
+
+Tuany, [2026.12.26 21:42]
+theodore mandei mensagem para si
+
+Ferr.:, [2026.12.26 21:42]
+Show
+
+Sara Santos, [2026.12.26 21:42]
+Pedro Duarte
+
+Denis Cabral, [2026.12.26 21:42]
+Çocooorro‼️😱
+Não peguei nada nas 3 rodadas‼️
+Forte indício de ganhar os 100 amanhã 🤔🤞🤞🤞
+
+Santiago, [2026.12.26 21:42]
+parabéns
+
+Patinhas, [2026.12.26 21:42]
+obrigada
+
+Borralho, [2026.12.26 21:42]
+Boa noite a todos
+
+jociel soares, [2026.12.26 21:42]
+obrigado, Theodore,  até amanhã
+
+Martins, [2026.12.26 21:42]
+até amanhã pessoal
+
+Agnalda, [2026.12.26 21:42]
+Feliz noite a todos
+
+AntonioBarreto, [2026.12.26 21:42]
+Boa noite
+
+joao pedro, [2026.12.26 21:42]
+Boa noite a todos até amanhã bom fim de semana
+
+Tuany, [2026.12.26 21:42]
+boa noite
+
+jhordan, [2026.12.26 21:42]
+Boa noite
+
+Elizângela 0linda, [2026.12.26 21:42]
+ogd até amanhã
+
+Carlos Pereira, [2026.12.26 21:42]
+obrigada pela reunião, muito dinâmica
+
+Rui Santos, [2026.12.26 21:42]
+数据存在偏差
+
+maria quintinhas, [2026.12.26 21:42]
+boa noite ate a manha
+
+Avelina Cobn8, [2026.12.26 21:42]
+Obrigada igualmente
+
+Samuel jr, [2026.12.26 21:42]
+valeu
+
+Agnalda, [2026.12.26 21:42]
+😂😂🤣
+
+Svitlana, [2026.12.26 21:42]
+Boa noite até amanhã
+
+Santiago, [2026.12.26 21:42]
+😂😂😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4231460836a6ef3eaeb72b1bea3f0eb2cf4f178458e1d268c1a264f50cf544b.png)
+[Contexto 2](../../assets/originals/ae54301d378b75b860bd65b061894bba2f57263625f664e43a774ed16c9fb8f8.png)
+[Contexto 3](../../assets/originals/3bb48776dda295fdc1eb88c4cead5513fe1fb1fb56ba1856724969f6b2d3e204.png)
+[Contexto 4](../../assets/originals/dfe2b37997fca8fec90b848be58fdb07f3866b16eb802218aac923dcbf71c8f3.png)
+[Contexto 5](../../assets/originals/7b2638d796998d2c340de23382d1be188a5fb6d12f67b635037a9fc0f28c4fdc.png)
+[Contexto 6](../../assets/originals/687880549a72549bf90a0fc522e1b06d414a68c85047bc37540c822efba00d33.png)
+[Contexto 7](../../assets/originals/c001a4d25258f10ac4d3733a0fbf9da1530c3702fd52aaf74d7d7592ca564e3c.png)
+[Contexto 8](../../assets/originals/d811dfa42ff871e213c86d36769b5b34ac42ff45deec2f8a2b1dc491287c7a23.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/203edfcbee01129df4b3f233933bc5aa55b776defb72f167df4dcdbdee494579.png)
+
+```text
+Dayellen, [2026.12.26 21:41]
+👍🏽👍🏽
+
+Agnalda, [2026.12.26 21:41]
+confirmado
+
+Salomé, [2026.12.26 21:41]
+lá estaremos 💰
+
+simone, [2026.12.26 21:41]
+ok
+
+Junior Almeida, [2026.12.26 21:41]
+Você é generoso
+
+Olga, [2026.12.26 21:41]
+ok
+
+Boy on Fleek, [2026.12.26 21:41]
+😂😂😂
+
+Daisy, [2026.12.26 21:41]
+🫡
+
+Faria, [2026.12.26 21:41]
+ok.
+
+Patinhas, [2026.12.26 21:41]
+até lá
+
+Eduardo Viegas, [2026.12.26 21:41]
+Boa
+
+natalia, [2026.12.26 21:41]
+Talvez para o próximo ano eu tenha mais sorte 😂
+
+Eva Horta, [2026.12.26 21:41]
+[ Foto ]
+
+Fernanda, [2026.12.26 21:41]
+ok
+
+Cido, [2026.12.26 21:41]
+e noixxx amanhã
+
+Teixeira, [2026.12.26 21:41]
+Vamos lá estar! 💪
+
+Ana Viegas, [2026.12.26 21:41]
+Ok
+
+Silvio, [2026.12.26 21:41]
+Oba 🙌
+
+Marco, [2026.12.26 21:41]
+Até amanhã, boa noite
+
+Ilto, [2026.12.26 21:41]
+Parabéns  no fim valeu a pena kkkk
+
+Rui Santos, [2026.12.26 21:41]
+entao!!!!??
+
+Leandro, [2026.12.26 21:41]
+ansioso por esse momento
+
+Helenice, [2026.12.26 21:41]
+Ok
+
+Olinda, [2026.12.26 21:41]
+boa noite
+
+Nayane, [2026.12.26 21:41]
+Ansiosa
+
+melo, [2026.12.26 21:41]
+Tomara que amanhã minha sorte esteja melhor 😊
+
+António Matias, [2026.12.26 21:41]
+até amanhã a todos boa noite
+
+Muller, [2026.12.26 21:41]
+Até amanhã
+
+natalia, [2026.12.26 21:42]
+Boa noite até amanhã
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d7326b6b1089470150267018fa9369afb1694f3465b40b83dfd70e97a1cf9bb.png)
+[Contexto 2](../../assets/originals/08a905bc63f32ad4943d438d7697f4beb54eaf0368ebd03b07cb6fe97d105e48.png)
+[Contexto 3](../../assets/originals/7441b0f69f3ec5ff67ba1c43200cbf18720e1b1b87dcf484ba09ed605bf0ff09.png)
+[Contexto 4](../../assets/originals/a765c0453b005edfef81161940e3ee68784420be6e29cbb0a79089d8139a6d42.png)
+[Contexto 5](../../assets/originals/82428a9491fbd1a9cf174641a19f4a7dc108d7de93ca51c110364b49d1611909.png)
+[Contexto 6](../../assets/originals/834ffdbe5286d9bf7cec192aace33940a72fc513a9fc2f279615c73a0426cb3a.png)
+[Contexto 7](../../assets/originals/2b6b50eb8d08a006d2b1ad59f1bd78080957593d733296ba5a9ca938f5498d66.png)
+[Contexto 8](../../assets/originals/203edfcbee01129df4b3f233933bc5aa55b776defb72f167df4dcdbdee494579.png)
+
