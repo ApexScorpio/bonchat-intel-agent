@@ -2207,3 +2207,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/949bc2e7f5d12420d8366c74659b412800509ca50bdadd741153e9ad85a33b15.png)
 [Contexto 8](../../assets/originals/22ddf0fced2f59a00778e89831abcd631448995f0b462403bc5b8043489efeeb.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/1b3c79335ee323ff91e8591aaef57dc66b749cdbe810317e3a14073ab381821a.png)
+
+```text
+lidia, [2026.12.26 20:59]
+[ Foto ]
+
+Sofia, [2026.12.26 20:59]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias. Depois de terminar, vou ajudar o meu amigo a juntar-se à TIMI como parceiro TIMI.
+
+Infinity, [2026.12.26 20:59]
+[ Foto ]
+
+sara, [2026.12.26 20:59]
+[ Foto ]
+
+Licínio Carvalho, [2026.12.26 20:59]
+[ Foto ]
+
+iris, [2026.12.26 21:00]
+[ Foto ]
+
+lidia, [2026.12.26 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22ddf0fced2f59a00778e89831abcd631448995f0b462403bc5b8043489efeeb.png)
+[Contexto 2](../../assets/originals/c87b4a89f6c21a0ace409ec047229dd2a5067801accaa469b1e48fdad5c112d0.png)
+[Contexto 3](../../assets/originals/043ecaf840d2d008d73e1411c687ec3270f7cb6a74ad17d41847dcc197f741cd.png)
+[Contexto 4](../../assets/originals/a18ed79bee55dea067ba7938f9d404f2c2a9cc73f1410dc13f76d4093b0202e2.png)
+[Contexto 5](../../assets/originals/7dba28dc51ae1b63563cbb5b407139282a71a4e1c743e9df4a11ee33aaf35c5e.png)
+[Contexto 6](../../assets/originals/8daad8495421081ab3965424fc63a1b73503a9f5ebcfa371c811ea30dafb4427.png)
+[Contexto 7](../../assets/originals/4b3e21eb83145aabca3b2a02590b5776ea18926beef8b93e5b1948230e852893.png)
+[Contexto 8](../../assets/originals/1b3c79335ee323ff91e8591aaef57dc66b749cdbe810317e3a14073ab381821a.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/e3d4fba9fcbf69682cdfc87dd997dc5abbf681c0d436c959b1949afcc8195bd1.png)
+
+```text
+Mandinga, [2026.12.26 20:58]
+[ Foto ]
+
+kelsonn, [2026.12.26 20:58]
+[ Foto ]
+
+Yolanda, [2026.12.26 20:59]
+[ Foto ]
+
+lidia, [2026.12.26 20:59]
+[ Foto ]
+
+Sofia, [2026.12.26 20:59]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias. Depois de terminar, vou ajudar o meu amigo a juntar-se à TIMI como parceiro TIMI.
+
+Infinity, [2026.12.26 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b3c79335ee323ff91e8591aaef57dc66b749cdbe810317e3a14073ab381821a.png)
+[Contexto 2](../../assets/originals/4bc38ff2141757fb4db36bc4a9988c80ee1afd8792abf328c49978fbe9230113.png)
+[Contexto 3](../../assets/originals/8a2da654c1c55b8900ae6888f90e60cc28738f08d0e595fd0f744ffd827af16d.png)
+[Contexto 4](../../assets/originals/b9aaaf645cf25c04e9ce7c930e18e0bec5f9784c4ea0c0f1344c5b276beb378f.png)
+[Contexto 5](../../assets/originals/017d8006c1f8c0bd33bb3bf9dcae0cb2b5b6e6c8bbdcdd127d56db39a592cfb3.png)
+[Contexto 6](../../assets/originals/01cd09767417e04c4c18cdc937714353416816067314b4e3578fcd3105ded001.png)
+[Contexto 7](../../assets/originals/75d95ef2541c7ea2d3b9df9947e4eb64f6e16806935d7ce158402e3d055836a5.png)
+[Contexto 8](../../assets/originals/e3d4fba9fcbf69682cdfc87dd997dc5abbf681c0d436c959b1949afcc8195bd1.png)
+
