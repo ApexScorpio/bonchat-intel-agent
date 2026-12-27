@@ -470,3 +470,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a8d9ed05c7c4afff2111dae95b61b9b731e30758d12d8ec2d717977288af116f.png)
 [Contexto 8](../../assets/originals/a69acf9aa55fcd03905889456fa7b8f2065d4843a8e07b10bd11b5e1d16d2d35.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/51b2f74940213f059cd4f8c1ea448339721bf6dfb345ac5972e8e388b0b02ab2.png)
+
+```text
+Tiago, [2026.12.26 20:29]
+[ Foto ]
+
+Davi, [2026.12.26 20:30]
+[ Foto ]
+
+Alexandre, [2026.12.26 20:30]
+[ Foto ]
+
+António, [2026.12.26 20:30]
+[ Foto ]
+
+Sandra, [2026.12.26 20:31]
+[ Foto ]
+
+Sandra, [2026.12.26 20:31]
+[ Foto ]
+
+Carvalho, [2026.12.26 20:32]
+Ja estou tentando comprar isso hoje faz dois dias que não consigo....isso porque a promoção não aparece pra mim....
+
+TIMI Mall — Administrador, [2026.12.26 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5276c86971a1020aa257eab8bfb7dce99d5096a047b005c6c336329985324d92.png)
+[Contexto 2](../../assets/originals/600b455374688b7b01f1ddc2fbbffaabb34a1383f4ecbd0e38e2576af13c364a.png)
+[Contexto 3](../../assets/originals/8a341e6072aaf44e0763bdc9d374981efe09ad7da5521f7ff39642110752f3da.png)
+[Contexto 4](../../assets/originals/83c92b43f666970c1bcf0074c5d2c4e96dbad4a616d4e7a20b3f58d8f8d853d1.png)
+[Contexto 5](../../assets/originals/f68a79d25cdfaf5ab1369f157b32457de6adb6f0e8fac0d6286cf79396bc0caa.png)
+[Contexto 6](../../assets/originals/31dbcae25b99b14ea3de85a6b63b748b82b0b3ab4c372c30ff676b248f81c61f.png)
+[Contexto 7](../../assets/originals/fd456d7a5189553ff496a0d9f793004fcbc66e844770f46b49d8c58ba1dd5963.png)
+[Contexto 8](../../assets/originals/51b2f74940213f059cd4f8c1ea448339721bf6dfb345ac5972e8e388b0b02ab2.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/59c2ecfc0a07df74bbddbd98f46e9aae90631782b05e681949d697333ea9e4d3.png)
+
+```text
+Miguel, [2026.12.26 20:24]
+[ Foto ]
+
+Maria, [2026.12.26 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:26]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Sofia, [2026.12.26 20:29]
+[ Foto ]
+
+Tiago, [2026.12.26 20:29]
+[ Foto ]
+
+Davi, [2026.12.26 20:30]
+[ Foto ]
+
+Alexandre, [2026.12.26 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51b2f74940213f059cd4f8c1ea448339721bf6dfb345ac5972e8e388b0b02ab2.png)
+[Contexto 2](../../assets/originals/90a40ef9ca1e7e5563b84c10b553991a38ea181b52867a7c4c797348cdc6cd22.png)
+[Contexto 3](../../assets/originals/416bd8e2551e7e806ddc1837af0ef94f67ad485a393426c79c08cbd358f2bb91.png)
+[Contexto 4](../../assets/originals/8855775e0fb4bc9fe0f7dd5db52d959e464fb81d41339d31e75fa0e714774a4b.png)
+[Contexto 5](../../assets/originals/3a5c1ab13aef144a5455e05f496f3ee3eb8311e65f2b6fe6b68032e317e75d65.png)
+[Contexto 6](../../assets/originals/0dce5b348379d9d83c5b2de33beaf30f23ec6934ce887464f250542d9360eaaf.png)
+[Contexto 7](../../assets/originals/423c10cd52c225da2aab71bfb8bb96602f3cc9ad0d3664f8b1ad1505d6768fbb.png)
+[Contexto 8](../../assets/originals/59c2ecfc0a07df74bbddbd98f46e9aae90631782b05e681949d697333ea9e4d3.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/e78e8dc65e0af2e6c207b09c5221fc232a778b3904ea78ced41f66fc1f7bd0e1.png)
+
+```text
+Gray Mercer, [2026.12.26 20:24]
+[ Foto ]
+
+Lillian, [2026.12.26 20:24]
+[ Foto ]
+
+Filipa, [2026.12.26 20:24]
+[ Foto ]
+
+Filipa, [2026.12.26 20:24]
+[ Foto ]
+
+Miguel, [2026.12.26 20:24]
+[ Foto ]
+
+Maria, [2026.12.26 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59c2ecfc0a07df74bbddbd98f46e9aae90631782b05e681949d697333ea9e4d3.png)
+[Contexto 2](../../assets/originals/587f53c9675dd5c2bb5793bd0474b2fbdc4cb88100d6bda1a1c3bc13969c503b.png)
+[Contexto 3](../../assets/originals/7b2858c2f181dfdac88d23649c3e409a813109f365720d11330f17b628f96ba0.png)
+[Contexto 4](../../assets/originals/0d987ed512ba428373f7bbd913c0e5fbefbc51dd4c283e3bd753d5b84808be9e.png)
+[Contexto 5](../../assets/originals/7fbfb880783a9b4c3d3896bc6a53276c8358ab55f5f52c9d45d5ca1289a292f5.png)
+[Contexto 6](../../assets/originals/63f18a5f5fe18a911559c8a51581a32a5e5c54d0b17f7a3689e3f9d588ed7288.png)
+[Contexto 7](../../assets/originals/c4dce245293285eff81b5db9b10980b776dafddac0ab73c555482201555dc021.png)
+[Contexto 8](../../assets/originals/e78e8dc65e0af2e6c207b09c5221fc232a778b3904ea78ced41f66fc1f7bd0e1.png)
+
