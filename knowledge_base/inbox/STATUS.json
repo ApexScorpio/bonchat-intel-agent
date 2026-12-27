@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T00:01:45.734683",
+  "at": "2026-12-27T00:02:03.306022",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-26",
@@ -27,14 +27,21 @@
       "reason": "grupo/conta não confirmado"
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "37606232b6835672b2b7b175fc84187bf51340109cb506eb732b48b91e690272",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 20.594,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/37606232b6835672b2b7b175fc84187bf51340109cb506eb732b48b91e690272/index.md",
+      "remote_commit": "704832de70637ff6a5286698cf0678b299bd7a05",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -69,7 +76,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "d05a33423c4bebaa184e7362c34f571764897939a67037404e7e07436f0fe496"
+    "d05a33423c4bebaa184e7362c34f571764897939a67037404e7e07436f0fe496",
+    "37606232b6835672b2b7b175fc84187bf51340109cb506eb732b48b91e690272"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -78,7 +86,7 @@
     "native_copy_seconds": 4.129,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 100.953,
+    "elapsed_seconds": 118.515,
     "native_batch_elapsed_seconds": 11.544,
     "native_batch_views": 2,
     "native_batch_messages": 8
@@ -2999,13 +3007,7 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 49,
       "captured_at": "2026-12-26T00:26:32.224053"
-    },
-    {
-      "scan_key": "37606232b6835672b2b7b175fc84187bf51340109cb506eb732b48b91e690272",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-27T00:01:33.404642"
     }
   ],
-  "latest_native_commit": "5b451c4ba69256eccc27fedf905e034f36f8fa62"
+  "latest_native_commit": "704832de70637ff6a5286698cf0678b299bd7a05"
 }
