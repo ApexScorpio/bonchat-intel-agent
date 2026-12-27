@@ -3640,3 +3640,296 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a08502c49a6659c241b0ebaf088653f4eb87fe29fd85d8d3ab27b876ef3a993.png)
 [Contexto 8](../../assets/originals/5171cf64a341a310803b256d433f00470732bfbde054504e0ee472d066ebf365.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/e633cc65a1e0f3d33cca7b3cf617127512b293d87802fad4894b8d72c1ae4e40.png)
+
+```text
+Theodore, [2026.12.26 21:32]
+[ Foto ]
+
+Michele, [2026.12.26 21:32]
+sim
+
+Edgar Afonso, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Claudilene, [2026.12.26 21:32]
+Sim
+
+Cristina, [2026.12.26 21:32]
+Vamos conseguir
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Manuel Duarte, [2026.12.26 21:32]
+claro que sim
+
+Silvio, [2026.12.26 21:32]
+Sim
+
+YARA VARELA, [2026.12.26 21:32]
+sim
+
+miguel silva, [2026.12.26 21:32]
+sim
+
+Borralho, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Issac Velozo, [2026.12.26 21:32]
+Vamos conseguir sim
+
+Avelina Cobn8, [2026.12.26 21:32]
+okei
+
+Paula Silva, [2026.12.26 21:32]
+sim
+
+Nayane, [2026.12.26 21:32]
+Conte com meu empenho
+
+carlos bastos, [2026.12.26 21:32]
+sim
+
+Junior Almeida, [2026.12.26 21:32]
+Você é engraçado Theodoro! E no Brasil, como está seus planos?
+
+Tiago, [2026.12.26 21:32]
+Claro q sim
+
+Denis Cabral, [2026.12.26 21:32]
+Siiiiim‼️
+
+Fernanda, [2026.12.26 21:32]
+sim
+
+Carlos Brandão, [2026.12.26 21:32]
+Theodore quando você chegar a Portugal vamos comer num restaurante bem chique porém você paga
+
+Santiago, [2026.12.26 21:32]
+sim
+
+Arlinda, [2026.12.26 21:32]
+granada lata
+
+Boni, [2026.12.26 21:32]
+Portugal e Brasil
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Nayane, [2026.12.26 21:32]
+Juntos conseguiremos
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Jesselainy Quaresma, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+rego, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+luiza, [2026.12.26 21:32]
+sim
+
+Fernando, [2026.12.26 21:32]
+Boss, está convidado para jantar aqui em casa.
+
+teresa, [2026.12.26 21:32]
+Sim
+
+MLAurich, [2026.12.26 21:32]
+sim
+
+Alicia, [2026.12.26 21:32]
+Não só de portugal, mas do Brasil também
+
+Joel ferros, [2026.12.26 21:32]
+sim
+
+maria quintinhas, [2026.12.26 21:32]
+💪
+
+edgar, [2026.12.26 21:32]
+Si
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5171cf64a341a310803b256d433f00470732bfbde054504e0ee472d066ebf365.png)
+[Contexto 2](../../assets/originals/9f08b00b950dca5b77543cbb9de5eb69d23ebd32ad8b05a1471f7e4f4d888bd5.png)
+[Contexto 3](../../assets/originals/1f34268c02241dcaf8bc57e1e0968744f229429d03d3ac1d2db46972556d153a.png)
+[Contexto 4](../../assets/originals/6ce233985017e43040fffe409bd3b76af7b3e0818af04f92b66e829466cd585e.png)
+[Contexto 5](../../assets/originals/119a22181f689d92d9bd32db2496b441447f7225c1eaa9a768a423530c56e036.png)
+[Contexto 6](../../assets/originals/389df273baff8c5d0b10bbe473be4b977096bba35d2d6df5d896c019cef6778a.png)
+[Contexto 7](../../assets/originals/b5b2460d5955282118593379ec1a515c47d8a16b5292a8f861b646cca3818c51.png)
+[Contexto 8](../../assets/originals/e633cc65a1e0f3d33cca7b3cf617127512b293d87802fad4894b8d72c1ae4e40.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/ff37caa55409840e664f29ea53dab4bd676c22ced785239c6058d037a1ac2437.png)
+
+```text
+Paulo, [2026.12.26 21:32]
+Sim
+
+Jhonatan, [2026.12.26 21:32]
+vamos a isso
+
+António Matias, [2026.12.26 21:32]
+claramente que sim
+
+Ana Clara, [2026.12.26 21:32]
+sim se nos ajudarmos conseguiremos
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Cristina, [2026.12.26 21:32]
+sim
+
+Lorenzo, [2026.12.26 21:32]
+sim
+
+Alice, [2026.12.26 21:32]
+Sim
+
+agomedes, [2026.12.26 21:32]
+simm
+
+Alberto, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Ai
+
+Fernanda, [2026.12.26 21:32]
+aim
+
+Guilherme, [2026.12.26 21:32]
+sim
+
+Adriano, [2026.12.26 21:32]
+Sim
+
+Luciano, [2026.12.26 21:32]
+sim
+
+stanley alberto, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Lorenzo Barili, [2026.12.26 21:32]
+sim
+
+Carlos Pereira, [2026.12.26 21:32]
+claro que sim
+
+Laura, [2026.12.26 21:32]
+sim
+
+ISAArtes, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Alexandra, [2026.12.26 21:32]
+Contigo vamos ser os melhores
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Antonio, [2026.12.26 21:32]
+sim
+
+Papi, [2026.12.26 21:32]
+claro que sim!
+
+Preciosa Correia, [2026.12.26 21:32]
+sim
+
+Nayane, [2026.12.26 21:32]
+Sim
+
+Cristiano, [2026.12.26 21:32]
+Theodore VC e que região de Portugal?
+
+T.A, [2026.12.26 21:32]
+Completamente
+
+Hugo, [2026.12.26 21:32]
+sim
+
+simone, [2026.12.26 21:32]
+sim
+
+Sandra sousa, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Cristina, [2026.12.26 21:32]
+sim
+
+Theodore, [2026.12.26 21:32]
+[ Foto ]
+
+Michele, [2026.12.26 21:32]
+sim
+
+Edgar Afonso, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Claudilene, [2026.12.26 21:32]
+Sim
+
+Cristina, [2026.12.26 21:32]
+Vamos conseguir
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+Manuel Duarte, [2026.12.26 21:32]
+claro que sim
+
+Silvio, [2026.12.26 21:32]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f55845b1d30ea5488a3289ddb90e177c796ae1fe391ff99cd05123db21c9c90.png)
+[Contexto 2](../../assets/originals/d3b96e411efbf568313c17c0c3de649c2ba1db72ccb41fc69fe33d565450e07e.png)
+[Contexto 3](../../assets/originals/f3b6b19254cf0ba5b910b9b392a17deb7e4adab2bc1e1b1ab3eb9cdbd3445182.png)
+[Contexto 4](../../assets/originals/e8ed84fd1cd8d78a0c0ba009c438611b4345ac38d78c408c7a2ac9f49517445a.png)
+[Contexto 5](../../assets/originals/1a043ae78b75842dd852d1e0054665340ca3df44d99a797512786e7d5c826c5f.png)
+[Contexto 6](../../assets/originals/c1673c3b767920c672283e7c54581801789456293584806ceb6214683e42c2a9.png)
+[Contexto 7](../../assets/originals/5db607a4efbd988c1a03106d7c724df23ec41a71d8f62d31457ef02127fe86b6.png)
+[Contexto 8](../../assets/originals/ff37caa55409840e664f29ea53dab4bd676c22ced785239c6058d037a1ac2437.png)
+
