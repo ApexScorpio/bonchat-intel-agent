@@ -8728,3 +8728,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee6419f10eb9eff52626aa25967b68f94c23c4203841c7ced04a2187bce2c31a.png)
 [Contexto 8](../../assets/originals/5144d3354391d09dc6029ab8779f6b66708b4665ac421f47ffe39b9301f02aed.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/33aba80bb43c53bd943c945772bf75ad4f920117f255d8c24107600ddecf662d.png)
+
+```text
+Ludmila, [2026.12.26 21:09]
+ótimo 👍
+
+Alberto, [2026.12.26 21:09]
+Boa noite
+
+Teixeira, [2026.12.26 21:09]
+0.73 🥰
+
+Olga, [2026.12.26 21:09]
+0,7
+
+OC, [2026.12.26 21:09]
+0.89. Não ganhei o perfume
+
+António Matias, [2026.12.26 21:09]
+0.90
+
+Jhonatan, [2026.12.26 21:09]
+0.4
+
+Daisy, [2026.12.26 21:09]
+0,14
+
+Helenice, [2026.12.26 21:09]
+0.81
+
+Samuel, [2026.12.26 21:09]
+Obrigado
+
+Carlos Brandão, [2026.12.26 21:09]
+0,09
+
+Lucas, [2026.12.26 21:09]
+1.02
+
+Pedro Azevedo, [2026.12.26 21:09]
+0.92
+
+Samuel jr, [2026.12.26 21:09]
+0,52
+
+maria quintinhas, [2026.12.26 21:09]
+0.10
+
+Cristina, [2026.12.26 21:09]
+Obrigado
+
+Maczuel, [2026.12.26 21:09]
+1,00
+
+Nuno Rebelo, [2026.12.26 21:09]
+0,8
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:09]
+[ Foto ]
+
+Cristina, [2026.12.26 21:09]
+Obrigado
+
+Laura, [2026.12.26 21:09]
+0,7
+
+Martins, [2026.12.26 21:09]
+0.31
+
+Dulce, [2026.12.26 21:09]
+0.45
+
+Rosamila, [2026.12.26 21:09]
+0.03
+
+Carlos Brandão, [2026.12.26 21:09]
+[ Foto ]
+
+Nayane, [2026.12.26 21:09]
+Não foi dessa vez 🤣
+
+Alis, [2026.12.26 21:09]
+0.95
+
+Irailde, [2026.12.26 21:09]
+0.5
+
+Nuno Ferreira TIMI, [2026.12.26 21:09]
+0.08
+
+Patinhas, [2026.12.26 21:09]
+1,08
+
+Hugo, [2026.12.26 21:09]
+Obrigado
+
+Manoel, [2026.12.26 21:09]
+0,03
+
+João Batista, [2026.12.26 21:09]
+0.04
+
+Gilberto, [2026.12.26 21:09]
+0.08 obrigado Theodore
+
+Alessandra, [2026.12.26 21:09]
+0.78
+
+Laura, [2026.12.26 21:09]
+Obrigado
+
+Paula Ferreira, [2026.12.26 21:09]
+0,09
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:09]
+0.2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5144d3354391d09dc6029ab8779f6b66708b4665ac421f47ffe39b9301f02aed.png)
+[Contexto 2](../../assets/originals/7085569346f7392fb18287607c848fb3a2a65da6871c7033c52ddb2fc49ddc30.png)
+[Contexto 3](../../assets/originals/075f5f2af94d73d88919605ccb9f298ae5c06adde9b8bf2fb09ab28ef607549d.png)
+[Contexto 4](../../assets/originals/7274c8d740d1650816e40f6c89cd42b736ea840bdcc83005c954d2a50ba18454.png)
+[Contexto 5](../../assets/originals/3b25e10addd4c17a652cbac0e04eb87dcd94c1b4f1e7b225f8a1478286e0fb4c.png)
+[Contexto 6](../../assets/originals/605c1a858fe89652492a2f64bc052d306e27261118456df68ae565b631ac817c.png)
+[Contexto 7](../../assets/originals/0ad1b3b37177ddf2203d0c40ee64b161b22758c97c26b31cd8febcaff0e33f26.png)
+[Contexto 8](../../assets/originals/33aba80bb43c53bd943c945772bf75ad4f920117f255d8c24107600ddecf662d.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/9999a98feb9117f5075e0e9f2fdbdcfb59cb269e0299bdad174164c9e6787198.png)
+
+```text
+Josiana, [2026.12.26 21:08]
+[ Foto ]
+
+Josiana, [2026.12.26 21:08]
+[ Foto ]
+
+Manoel, [2026.12.26 21:08]
+ótimo
+
+Lorenzo, [2026.12.26 21:08]
+ótimo
+
+Nayane, [2026.12.26 21:08]
+Ótimo
+
+RBP, [2026.12.26 21:08]
+Boa
+
+Rick, [2026.12.26 21:08]
+boa
+
+agomedes, [2026.12.26 21:08]
+bom, mais meu fim é 62 rsrs
+
+António Matias, [2026.12.26 21:08]
+é ótimo
+
+jprm, [2026.12.26 21:08]
+👍
+
+Diogo Simão, [2026.12.26 21:08]
+bom
+
+Pedro Santos, [2026.12.26 21:08]
+😎😎
+
+Rafaela, [2026.12.26 21:08]
+Sim
+
+Manel, [2026.12.26 21:08]
+uma T6
+
+Jhonatan, [2026.12.26 21:08]
+top
+
+Lucília, [2026.12.26 21:08]
+👍
+
+Suely Domingues, [2026.12.26 21:08]
+bom
+
+Sara Santos, [2026.12.26 21:08]
+200
+
+T.A, [2026.12.26 21:08]
+Bom
+
+Theodore, [2026.12.26 21:08]
+Código da sorte: 437192
+
+Lopes, [2026.12.26 21:08]
+eu aceito um iPhone
+
+Theodore, [2026.12.26 21:08]
+[ Foto ]
+
+Ludmila, [2026.12.26 21:09]
+ótimo 👍
+
+Alberto, [2026.12.26 21:09]
+Boa noite
+
+Teixeira, [2026.12.26 21:09]
+0.73 🥰
+
+Olga, [2026.12.26 21:09]
+0,7
+
+OC, [2026.12.26 21:09]
+0.89. Não ganhei o perfume
+
+António Matias, [2026.12.26 21:09]
+0.90
+
+Jhonatan, [2026.12.26 21:09]
+0.4
+
+Daisy, [2026.12.26 21:09]
+0,14
+
+Helenice, [2026.12.26 21:09]
+0.81
+
+Samuel, [2026.12.26 21:09]
+Obrigado
+
+Carlos Brandão, [2026.12.26 21:09]
+0,09
+
+Lucas, [2026.12.26 21:09]
+1.02
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33aba80bb43c53bd943c945772bf75ad4f920117f255d8c24107600ddecf662d.png)
+[Contexto 2](../../assets/originals/11ca36e13e689ae0eb297c76a42658916bf65d4c81ad8d2ecdbdb869f96fa4a7.png)
+[Contexto 3](../../assets/originals/74ea181a257d3a03bbda8a58f2d4be5c45275da57949a5c38cb75395578572fa.png)
+[Contexto 4](../../assets/originals/6e034c7be1a20c7db593bb7d87a8124d34e6d5967f3b78a15a47627c96c85ee7.png)
+[Contexto 5](../../assets/originals/048358726af97422c6f8381934edb9b8077446d1a8d40da54be45b69704ee205.png)
+[Contexto 6](../../assets/originals/5ff578c3d42bcf23cfb53694b38a9bb10f8da9ec1063ea5169189c0a2ea9ac33.png)
+[Contexto 7](../../assets/originals/3591771f99134d87c067d756788a7b7fa895bc4c160194a117c2ad5b61f1e3fd.png)
+[Contexto 8](../../assets/originals/9999a98feb9117f5075e0e9f2fdbdcfb59cb269e0299bdad174164c9e6787198.png)
+
