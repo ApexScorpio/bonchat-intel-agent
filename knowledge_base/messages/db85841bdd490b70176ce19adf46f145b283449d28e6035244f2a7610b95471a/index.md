@@ -5225,3 +5225,131 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/dcdbde5e7004b726c4c0bf799cec06cc8c8003280397a7b7b9920f1f6189d2b7.png)
 [Contexto 9](../../assets/originals/0165eeca90e3c29354477365cd29dd0b7b3356ce5c09f12cdab803dbf96fa852.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/c9a02bbc76c747ca8ccc1090384cc20372b6eca9ee7c2dcb9334732e79d4ed5e.png)
+
+```text
+TIMI, [2026.12.26 16:31]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:31]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+gege, [2026.12.26 16:31]
+[ Foto ]
+
+Paula, [2026.12.26 16:34]
+[ Foto ]
+
+Gabriel Freitas, [2026.12.26 16:34]
+[ Foto ]
+
+Paula, [2026.12.26 16:34]
+obrigada James pela recompensa do número da sorte 👏
+
+TIMI, [2026.12.26 16:39]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:39]
+💰💰💰Como obter um rendimento mensal superior a 2500 euros ao juntar-se à TIMI.💰💰💰
+
+Através do vídeo, pode aprender que é, na verdade, muito simples: bastam três passos.
+
+TIMI, [2026.12.26 16:39]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:39]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+Saninho, [2026.12.26 16:40]
+Boa tarde a todos. Tenho aqui uma duvida...Pode-se enviar fundos da TIMI et TIMI MALL para outro parceiro ? Sem ter que o sacar ?
+
+Gervásio, [2026.12.26 16:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0165eeca90e3c29354477365cd29dd0b7b3356ce5c09f12cdab803dbf96fa852.png)
+[Contexto 2](../../assets/originals/55b0606ec9fe7b971c8ca2dea4e38457cddea8590e98f384d252174a1439258c.png)
+[Contexto 3](../../assets/originals/d164f4fd325368961b05f4f3b95104989f435c7fd89a4afaeb4ee399dca6539e.png)
+[Contexto 4](../../assets/originals/800b8ca66ed7552f42bef36be352ea2a2fc8458ba457a40a22162c1cb3d45ec3.png)
+[Contexto 5](../../assets/originals/7759f83c5d418670d0750fb757164fffb1812b438d91a190968ee34ae411d707.png)
+[Contexto 6](../../assets/originals/76daa69ff04b98e70e1d4a70af388211bdddc6c8295e5fb9070090d17556cf6a.png)
+[Contexto 7](../../assets/originals/eb0eba6c658d57a64f507a0d2133177b21d378477bff3ee61fd065912207c2e9.png)
+[Contexto 8](../../assets/originals/c9a02bbc76c747ca8ccc1090384cc20372b6eca9ee7c2dcb9334732e79d4ed5e.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/5f1fa0077ab443faeef8893c007ff1a0515acc800cded1a3f618ef12143183c3.png)
+
+```text
+TIMI, [2026.12.26 16:24]
+[ Foto ]
+
+TIMI, [2026.12.26 16:24]
+🎄 Neste jantar de Natal, não nos esqueçamos dos amigos ao nosso lado que merecem a nossa atenção!
+
+💐 Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte que transmite amor e calor!
+
+Rodrigues, [2026.12.26 16:26]
+obrigado.017
+
+gege, [2026.12.26 16:26]
+[ Foto ]
+
+Higor Santos, [2026.12.26 16:26]
+Ok
+
+Diane, [2026.12.26 16:27]
+Mando o endereço da live
+
+Angela Sousa, [2026.12.26 16:28]
+[ Foto ]
+
+ira, [2026.12.26 16:29]
+já começou a Live
+
+Paulo Pereira, [2026.12.26 16:29]
+com a família e acompanhado as divulgações dos grupos da família TIMI
+
+TIMI, [2026.12.26 16:31]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:31]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+gege, [2026.12.26 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9a02bbc76c747ca8ccc1090384cc20372b6eca9ee7c2dcb9334732e79d4ed5e.png)
+[Contexto 2](../../assets/originals/33a6918d4f379cad0580f1d140a876e9d85b7b0450a33a1c4f6055fecc2cfead.png)
+[Contexto 3](../../assets/originals/c730cb85f1ea7e36308b688e2c43d94d525af45910377c6e40f8bd7d873d1787.png)
+[Contexto 4](../../assets/originals/d9ea505f3ff3ea9c00ef685fb16ffde51a6c183b88b7d2dba42d562211c608b7.png)
+[Contexto 5](../../assets/originals/33ec050fa1fcd8e44d10360ed4b288e02b018d940cab7b482eb3b032d4b7f6c5.png)
+[Contexto 6](../../assets/originals/a8039f34f4909eee26d99ca245bd338b8859b6467055bec0eb9da40ea031d29d.png)
+[Contexto 7](../../assets/originals/50d92056ae18efe0764d02bb2fb54d18be69579c3f1d65a2b4a53e07d215d092.png)
+[Contexto 8](../../assets/originals/5f1fa0077ab443faeef8893c007ff1a0515acc800cded1a3f618ef12143183c3.png)
+
