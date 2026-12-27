@@ -2052,3 +2052,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16046888b8863516ae9af52fecec610d100b2fe79faccb0a744d915e68a4f5ff.png)
 [Contexto 8](../../assets/originals/e81b10e26a608612ca8bbc9159a5583d804b8ef040465d420c2d242acc9462c9.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/3aa7f62ae0380e606575a9e00e781433ce4f326f5590cd95d8d7e805b3a6fd07.png)
+
+```text
+Yolanda, [2026.12.26 21:01]
+[ Foto ]
+
+Iacuba, [2026.12.26 21:01]
+Presente
+
+PLK2, [2026.12.26 21:01]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.26 21:01]
+Presente
+
+PLK2, [2026.12.26 21:01]
+presente
+
+Patinhas, [2026.12.26 21:01]
+presente
+
+Miguel, [2026.12.26 21:01]
+[ Foto ]
+
+eduardo, [2026.12.26 21:02]
+[ Foto ]
+
+Miguel, [2026.12.26 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e81b10e26a608612ca8bbc9159a5583d804b8ef040465d420c2d242acc9462c9.png)
+[Contexto 2](../../assets/originals/76bd9101a6d77c8cebf2815e5bc378307cbed61d038c6bf22e076177bd968efc.png)
+[Contexto 3](../../assets/originals/c802f486916768cae6426f02904197c68e30ac41479c150358b7fc408e48b037.png)
+[Contexto 4](../../assets/originals/6febfa733994477a1d87fd0e5e961a36360e5f93727c60801ae9caae2e79da9c.png)
+[Contexto 5](../../assets/originals/1a2104602ef740665a26ffc4bbd550c88e324d9e8b7160ddf93d201306c917cf.png)
+[Contexto 6](../../assets/originals/b0607a937953fc5849fab8b74a83ecedc1436adfc73778cbe97344097eee0c1c.png)
+[Contexto 7](../../assets/originals/b52fc4f71823a06ad0273743751410bc427e34f928e0c2edbf54ac5668a350f8.png)
+[Contexto 8](../../assets/originals/3aa7f62ae0380e606575a9e00e781433ce4f326f5590cd95d8d7e805b3a6fd07.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/b07d6b33aaea9f0308f950db6ee9df6adefc432a3b86dcb61bf8a2d9a4f8bfae.png)
+
+```text
+Ana Ferreira, [2026.12.26 21:00]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.26 21:01]
+[ Foto ]
+
+svitlana, [2026.12.26 21:01]
+[ Foto ]
+
+carina almada, [2026.12.26 21:01]
+boa noite
+
+Max, [2026.12.26 21:01]
+presente
+
+Yolanda, [2026.12.26 21:01]
+[ Foto ]
+
+Iacuba, [2026.12.26 21:01]
+Presente
+
+PLK2, [2026.12.26 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8fb63efb6e3b004f779f90e1441128ed3026431094957f4d4360d787e50254b.png)
+[Contexto 2](../../assets/originals/5fd4e38c71da446cf6113a372659e833d2dadc523f334f45eb2faebd9d638d5a.png)
+[Contexto 3](../../assets/originals/008770bd623347612217202d1426c412c8ef528ed279cc1f8cef4f4bf9de9e00.png)
+[Contexto 4](../../assets/originals/4c7bef80bea5399a7a7d43885e4a2b57d5e4b2cc6ca35d2210c11f389e57f526.png)
+[Contexto 5](../../assets/originals/8d391aacadb01b9c4460c35e3e7755b35192fa1bf418a34b20765201e4b1bec5.png)
+[Contexto 6](../../assets/originals/b66471e80d946ba0865341b9922b8d77ab4566cd2b1fe46a9261228bbf6c0264.png)
+[Contexto 7](../../assets/originals/6b2ace138d527b2c118d4f2e9fc335ab1cfd4e9162f92e32800bfbb7a306ed27.png)
+[Contexto 8](../../assets/originals/91b9865f8272bbea7e100715e3fc8d8e145c76cdebd05c3d048f70198a53eef3.png)
+[Contexto 9](../../assets/originals/b07d6b33aaea9f0308f950db6ee9df6adefc432a3b86dcb61bf8a2d9a4f8bfae.png)
+
