@@ -1314,3 +1314,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5b986df084fee28b8bc02c2173c6d5df6f4ccfe6cc41bf0955d4d8f665bc3a3f.png)
 [Contexto 8](../../assets/originals/27ce26f3ebd0dc44c222437d7253e646801d3705ad35802b6b3eeb563824c45f.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/651b45b84f8689f017d9eb4029c66108af702757536528f77382ccb8a93a5f94.png)
+
+```text
+Pedro, [2026.12.26 16:02]
+[ Foto ]
+
+Narciso, [2026.12.26 16:02]
+[ Foto ]
+
+Pedro, [2026.12.26 16:03]
+Às 20h prepara-te para comprar o pacote de boas-vindas para novos membros. 😊
+
+Jany, [2026.12.26 16:13]
+Não não estou conseguindo criar conta
+
+Jerónimo, [2026.12.26 16:14]
+boa
+
+Geo, [2026.12.26 16:30]
+obrigada,
+
+Geo, [2026.12.26 16:30]
+o processo de levantamento é demorado assim não consigo comprar o pacote de boas vindas
+
+Geo, [2026.12.26 16:30]
+vai ficar para a próxima
+
+Moon Anika, [2026.12.26 16:33]
+Como são feriados, o tempo de levantamento não conta. Por isso, só precisamos de esperar com paciência que o valor chegue. 😊
+
+Geo, [2026.12.26 16:35]
+sim é isso mesmo
+
+LLkk, [2026.12.26 16:44]
+[ Foto ]
+
+Eunice, [2026.12.26 16:58]
+[ Foto ]
+
+Diana, [2026.12.26 17:09]
+[ Foto ]
+
+Diana, [2026.12.26 17:10]
+Já carreguei 100 USDT na conta TIMI MALL do novo parceiro da equipa. 😊
+
+Vicente, [2026.12.26 17:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27ce26f3ebd0dc44c222437d7253e646801d3705ad35802b6b3eeb563824c45f.png)
+[Contexto 2](../../assets/originals/0eb1fb2873a04c694a0d486c5c9568c57c3cac5942030f4d61f9594952630d15.png)
+[Contexto 3](../../assets/originals/9a14d583d49677b41378df698e1d1b71d0ce1eabad1289f03d5261df257a3b0e.png)
+[Contexto 4](../../assets/originals/4ff3a07fbabea518b25494637b688663e83a6575bbfa8e3e123c5124747f64bc.png)
+[Contexto 5](../../assets/originals/271b1b4da9a10b5cb5590ced48d2293eda776edf628d6dd9b796c6ad3740f31a.png)
+[Contexto 6](../../assets/originals/35b839dbe612ce632d44a482a433fa98e0a1ca20d93e2cfea6d0f91048ead4a6.png)
+[Contexto 7](../../assets/originals/f47f69d1ff96f02e0d9b5c4a36f42aa1f816101d6a4be3acb1ac3e03bf741249.png)
+[Contexto 8](../../assets/originals/651b45b84f8689f017d9eb4029c66108af702757536528f77382ccb8a93a5f94.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/62e26c4eb6045d3ffa1b3afba27cde5565368f3689002098b8b8461b333553b6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 15:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 15:07]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Alice, [2026.12.26 15:12]
+[ Foto ]
+
+Tiago, [2026.12.26 15:39]
+Os 100 USDT já estão prontos. 😊
+
+Tiago, [2026.12.26 15:39]
+[ Foto ]
+
+João Dias, [2026.12.26 15:41]
+[ Foto ]
+
+Pedro, [2026.12.26 16:02]
+[ Foto ]
+
+Narciso, [2026.12.26 16:02]
+[ Foto ]
+
+Pedro, [2026.12.26 16:03]
+Às 20h prepara-te para comprar o pacote de boas-vindas para novos membros. 😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/651b45b84f8689f017d9eb4029c66108af702757536528f77382ccb8a93a5f94.png)
+[Contexto 2](../../assets/originals/f64f1a37c2987e5899b0c079031683c74d6998f894d6c0760552bb8db31c128f.png)
+[Contexto 3](../../assets/originals/63c27fb47ac8d4df0cdca40de279b5ab31cc3036e83171b412a28c091efb62d1.png)
+[Contexto 4](../../assets/originals/7ac3246a618cf3459acb639c41b308b40a271a16990ae10b9740e006f7f4e8dd.png)
+[Contexto 5](../../assets/originals/96126994dfc8e4d0c0969ed2985df092ff2c545ff068485705c6e1bbf9a486da.png)
+[Contexto 6](../../assets/originals/33698eb42b444e1fc6648bc40ace6197deffe798178e42ae100b2062485f4526.png)
+[Contexto 7](../../assets/originals/b490bed280af77cb1382468c07f7519478c8750ac52b31371974f4f8cf3041b4.png)
+[Contexto 8](../../assets/originals/62e26c4eb6045d3ffa1b3afba27cde5565368f3689002098b8b8461b333553b6.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7a914864f8c8409e0d238b3f7952c78264ac1401fb81db2882924955168cbc3c.png)
+
+```text
+LUZ, [2026.12.26 13:58]
+[ Foto ]
+
+Ferreira, [2026.12.26 14:09]
+Feliz Natal a todos.
+
+Galvão, [2026.12.26 14:15]
+[ Foto ]
+
+santos, [2026.12.26 14:29]
+[ Foto ]
+
+Marcos, [2026.12.26 14:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 15:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 15:07]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Alice, [2026.12.26 15:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/62e26c4eb6045d3ffa1b3afba27cde5565368f3689002098b8b8461b333553b6.png)
+[Contexto 2](../../assets/originals/fd65949e891835b3a3812e0ab7ef4166495124b4bf4fe72e76f202b45a5b63fc.png)
+[Contexto 3](../../assets/originals/ba9ac9898a877713025dd921be119d93ac963af62cf4497854241cb62477c5df.png)
+[Contexto 4](../../assets/originals/62f8fb3f33bbb1858c9f94ae1774f6584a84bfe6c1029b733f10dcdd7a8860a1.png)
+[Contexto 5](../../assets/originals/8d4cc7e445d3eae881a5f799fdc8a3cc7471663e11820ca1014d6348c89f0759.png)
+[Contexto 6](../../assets/originals/7b550270038a31da50c555fc96c04cd8fa81376fd91126cfdee715958ff781e5.png)
+[Contexto 7](../../assets/originals/48d434bece88162623e3e666c291296422a867007be79e75e1cc0860605a61c2.png)
+[Contexto 8](../../assets/originals/7a914864f8c8409e0d238b3f7952c78264ac1401fb81db2882924955168cbc3c.png)
+
