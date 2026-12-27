@@ -10553,3 +10553,273 @@ perfume
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5883493b7988c64894d80968a4cf4b48f2e0add8d08861231924f8b5914a6c8a.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/dff57b034e7b45660d73fe78da60a433af37822c4b1b5f17396b2bb2f62c8c61.png)
+
+```text
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+
+Samuel jr, [2026.12.26 21:06]
+dólares
+
+Carlos Pereira, [2026.12.26 21:06]
+saúde
+
+Patinhas, [2026.12.26 21:06]
+dinheiro
+
+Sandra Silva, [2026.12.26 21:06]
+Um carro ☺️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dff57b034e7b45660d73fe78da60a433af37822c4b1b5f17396b2bb2f62c8c61.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/1731ef22c0a179d58bf37f715bdb5a2f97e4fa82368e5d16d24d49143eaaa198.png)
+
+```text
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+
+Samuel jr, [2026.12.26 21:06]
+dólares
+
+Carlos Pereira, [2026.12.26 21:06]
+saúde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1731ef22c0a179d58bf37f715bdb5a2f97e4fa82368e5d16d24d49143eaaa198.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/b220510d81271567bb19fe1bbee8b1b5d3a1bdabe5ef70459e39088959f5c08a.png)
+
+```text
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b220510d81271567bb19fe1bbee8b1b5d3a1bdabe5ef70459e39088959f5c08a.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/4bc337ac23dde8313e6d80d4713adfa6080f391243e79d766d687aa7299a610b.png)
+
+```text
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bc337ac23dde8313e6d80d4713adfa6080f391243e79d766d687aa7299a610b.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/9a752c81aa0bdee5d9eec58371bae50c4c112f4b7754e90492e61747ff802d82.png)
+
+```text
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a752c81aa0bdee5d9eec58371bae50c4c112f4b7754e90492e61747ff802d82.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/9d132a408c459674080a55e20c9f78830ef816bddc5b812dec4e941b96f1c038.png)
+
+```text
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d132a408c459674080a55e20c9f78830ef816bddc5b812dec4e941b96f1c038.png)
+
