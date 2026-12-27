@@ -7029,3 +7029,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3a7d0f7c0991db4dc26618f9e53ab5cb9dee6f6cfb9dcba6fba6ee82d612362.png)
 [Contexto 8](../../assets/originals/cf4b86ffdca6bca195fad95d0e6ba73011fc819c0a14e9afbc94338d57b0a0bf.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ff56b9ad1d29664a2b88375b6612538ea48a51ba145b3a624a1dda18a4276598.png)
+
+```text
+Elizângela 0linda, [2026.12.26 21:13]
+dinheiro 💰
+
+Abreu, [2026.12.26 21:13]
+jantar
+
+Correia2026, [2026.12.26 21:13]
+dinheiro
+
+Samuel jr, [2026.12.26 21:13]
+dinheiro
+
+Vanessa Cardoso, [2026.12.26 21:13]
+usdt
+
+T.A, [2026.12.26 21:13]
+Caneta
+
+Dayellen, [2026.12.26 21:13]
+Dinheiro
+
+Dennis Adones, [2026.12.26 21:13]
+Tênis
+
+João Batista, [2026.12.26 21:13]
+verdade
+
+Lorenzo Barili, [2026.12.26 21:13]
+jantar
+
+Alice, [2026.12.26 21:13]
+dinheiro
+
+Gil, [2026.12.26 21:13]
+maquina de café
+
+Paula Silva, [2026.12.26 21:13]
+dinheiro
+
+Carlos Brandão, [2026.12.26 21:13]
+🚴🚴🚴
+
+Natanael, [2026.12.26 21:13]
+100 dólares
+
+thiagopetrucci, [2026.12.26 21:13]
+Jantar
+
+Lucas, [2026.12.26 21:13]
+relogio
+
+fil4u, [2026.12.26 21:13]
+dinheiro
+
+Olinda, [2026.12.26 21:13]
+roupa
+
+Said Ali, [2026.12.26 21:13]
+perfume 😊
+
+Rosamila, [2026.12.26 21:13]
+🤣🤣🤣
+
+Ferr.:, [2026.12.26 21:14]
+Perfume
+
+Zuleica, [2026.12.26 21:14]
+um casaco
+
+Lana, [2026.12.26 21:14]
+Dinheiro
+
+Salomé, [2026.12.26 21:14]
+roupa 👗👖
+
+Lucília, [2026.12.26 21:14]
+relógio
+
+Guilherme, [2026.12.26 21:14]
+roupa
+
+Albertino Costa, [2026.12.26 21:14]
+canhões
+
+Vady, [2026.12.26 21:14]
+Máquina de barbear
+
+Lucas, [2026.12.26 21:14]
+tenis
+
+Lucas Santos, [2026.12.26 21:14]
+Relógio
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:14]
+jantar em família
+
+Lilia, [2026.12.26 21:14]
+Massagem
+
+Sandra Silva, [2026.12.26 21:14]
+😂
+
+Marcus, [2026.12.26 21:14]
+Ténis
+
+PLK2, [2026.12.26 21:14]
+um jantar
+
+Olga, [2026.12.26 21:14]
+dineiro
+
+Manel, [2026.12.26 21:14]
+Dinheiro
+
+Almas, [2026.12.26 21:14]
+Dinheiro
+
+Santiago, [2026.12.26 21:14]
+relógio
+
+Letycia, [2026.12.26 21:14]
+perfume
+
+Fernandes, [2026.12.26 21:14]
+namorada nova
+
+borges, [2026.12.26 21:14]
+Doletas
+
+costa, [2026.12.26 21:14]
+Almoço 🥙
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf4b86ffdca6bca195fad95d0e6ba73011fc819c0a14e9afbc94338d57b0a0bf.png)
+[Contexto 2](../../assets/originals/ff39b97bf304f7ff79c95bd09cf4654d888f63206282a7e7d643763081e51aca.png)
+[Contexto 3](../../assets/originals/2f1aadaeba3459a3bb75279a33db056ff768f89ae3272b6e074cf602da9db315.png)
+[Contexto 4](../../assets/originals/ffc3c7cec25f298055b08df9f6d142593874754b7e8763a0de18aa0c80484b89.png)
+[Contexto 5](../../assets/originals/500b929b9847e386427b0a6dcd2a7a5285457776742959cd1844d5896ad4b853.png)
+[Contexto 6](../../assets/originals/cd50c140b0b033b253fd1762f63f15563d71956f90a89a66d85f8275a9504e92.png)
+[Contexto 7](../../assets/originals/43e7c81ec85cc2fc8f3f08552d27b064a3e89065d9a1d9702b628f26c9b9c434.png)
+[Contexto 8](../../assets/originals/ff56b9ad1d29664a2b88375b6612538ea48a51ba145b3a624a1dda18a4276598.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/964395f0fdbfc6488f441678e2c633978fd6af81f2db81212a1828861102a4e8.png)
+
+```text
+Preciosa Correia, [2026.12.26 21:13]
+dinheiro
+
+João Batista, [2026.12.26 21:13]
+monitor pc
+
+Maczuel, [2026.12.26 21:13]
+Gta vi
+
+Irailde, [2026.12.26 21:13]
+um aquecedor
+
+yhan, [2026.12.26 21:13]
+camisa do palmeiras
+
+Nuno Rebelo, [2026.12.26 21:13]
+dinheiro
+
+Tiago, [2026.12.26 21:13]
+Notas
+
+jefferson neves, [2026.12.26 21:13]
+Cash
+
+mary, [2026.12.26 21:13]
+Dinheiro
+
+Cristina, [2026.12.26 21:13]
+Usdt para subir a bicicleta
+
+António Matias, [2026.12.26 21:13]
+relógio
+
+João Victor, [2026.12.26 21:13]
+dinheiro
+
+Santos, [2026.12.26 21:13]
+dinheiro
+
+Nuno Ferreira TIMI, [2026.12.26 21:13]
+Relógio
+
+Antonio, [2026.12.26 21:13]
+dinheiro
+
+Sérgio Manuel, [2026.12.26 21:13]
+dinheiro
+
+joao pedro, [2026.12.26 21:13]
+Uma viagem
+
+thiagopetrucci, [2026.12.26 21:13]
+Dinheiro
+
+Cristina, [2026.12.26 21:13]
+dinheiro
+
+Luciano, [2026.12.26 21:13]
+dinheiro
+
+PLK2, [2026.12.26 21:13]
+dinheiro
+
+monteiro dos reis, [2026.12.26 21:13]
+relógio
+
+Ncono, [2026.12.26 21:13]
+dinheiro
+
+Theodore, [2026.12.26 21:13]
+No valor de 80 dólares. Não escolham aviões e canhões, não consigo.
+
+Ana, [2026.12.26 21:13]
+Um tênis
+
+Gilberto, [2026.12.26 21:13]
+Monitor de pc
+
+Tiago, [2026.12.26 21:13]
+usdt
+
+Moraes, [2026.12.26 21:13]
+Sapato
+
+Dayane, [2026.12.26 21:13]
+dinheiro
+
+Érica, [2026.12.26 21:13]
+dinheiro
+
+Nayane, [2026.12.26 21:13]
+Up grade da bike
+
+Carlos Pereira, [2026.12.26 21:13]
+spa
+
+Helenice, [2026.12.26 21:13]
+Dinheiro
+
+enddy, [2026.12.26 21:13]
+Tênis
+
+Rick, [2026.12.26 21:13]
+um buquê para minha amada
+
+joao pedro, [2026.12.26 21:13]
+Dinheiro também é bom mas eu prefiro uma viagem
+
+Elizângela 0linda, [2026.12.26 21:13]
+dinheiro 💰
+
+Abreu, [2026.12.26 21:13]
+jantar
+
+Correia2026, [2026.12.26 21:13]
+dinheiro
+
+Samuel jr, [2026.12.26 21:13]
+dinheiro
+
+Vanessa Cardoso, [2026.12.26 21:13]
+usdt
+
+T.A, [2026.12.26 21:13]
+Caneta
+
+Dayellen, [2026.12.26 21:13]
+Dinheiro
+
+Dennis Adones, [2026.12.26 21:13]
+Tênis
+
+João Batista, [2026.12.26 21:13]
+verdade
+
+Lorenzo Barili, [2026.12.26 21:13]
+jantar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff56b9ad1d29664a2b88375b6612538ea48a51ba145b3a624a1dda18a4276598.png)
+[Contexto 2](../../assets/originals/2bc50396221c7fcc4a36e3a50fa2f9abc7d65e0cb1a7041f4d8cf1e14a59ff34.png)
+[Contexto 3](../../assets/originals/73bac6a7d442395edb65930e4b8b27af320761d5d71e9a0bc2bb6e2b17bd0dee.png)
+[Contexto 4](../../assets/originals/70e9af4e8715f750ad6197c28f68172b97a8f20225f7c4d65d596e538ae5831a.png)
+[Contexto 5](../../assets/originals/ba5c608109da6395193f9fd9ea98a6cf04caf1a15f94f84bdb8191e1a7de52a4.png)
+[Contexto 6](../../assets/originals/fd1dd692c5e2036a6ca1f47378abbe2bf1547d6c594d4338169a46322cd0177c.png)
+[Contexto 7](../../assets/originals/9864052ce5a7d34c65f7c0991bf83fdd13767e2356779fa7c2f5db7f10026744.png)
+[Contexto 8](../../assets/originals/964395f0fdbfc6488f441678e2c633978fd6af81f2db81212a1828861102a4e8.png)
+
