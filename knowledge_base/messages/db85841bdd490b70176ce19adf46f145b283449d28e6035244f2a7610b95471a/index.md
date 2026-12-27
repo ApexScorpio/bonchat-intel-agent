@@ -4796,3 +4796,98 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/9345bd3527ca3875326f022402a202b66792ee06e40fc3514f786808ce69859b.png)
 [Contexto 9](../../assets/originals/fb67655769155982d9d073d773e538c1d346b29fc905c5fcd2b17590b3ffd44b.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/3c2f768a6ec127138628f4ded124593515821e82f8ef19f6bd955303e184338b.png)
+
+```text
+Vicente, [2026.12.26 17:41]
+[ Foto ]
+
+Vicente, [2026.12.26 17:41]
+[ Foto ]
+
+Soares, [2026.12.26 17:42]
+parabéns
+
+TIMI, [2026.12.26 17:44]
+[ Foto ]
+
+TIMI, [2026.12.26 17:44]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉 Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+TIMI, [2026.12.26 17:47]
+[ Foto ]
+
+TIMI, [2026.12.26 17:47]
+🎁 Neste Natal, que o calor comece ao nosso lado!
+
+🌟 Tomemos a iniciativa de oferecer aos amigos uma prenda festiva e partilhemos a alegria da época!
+
+❤️ Que o amor se transmita na equipa TIMI e que o calor chegue a mais famílias!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb67655769155982d9d073d773e538c1d346b29fc905c5fcd2b17590b3ffd44b.png)
+[Contexto 2](../../assets/originals/d67ca30cefc41b5522d122a18873d3926a1b612593f5833e1edea9a58bd1e609.png)
+[Contexto 3](../../assets/originals/ee37e9f50276dbe1c43665c288f8355e471581f2352000d93b43d044c42c3ad6.png)
+[Contexto 4](../../assets/originals/75267491b2665fd0f94fd08565df718de030d60ff9997f51d06924a699208ee4.png)
+[Contexto 5](../../assets/originals/e63656e575586074458bfff7426ea089151fd2f09647560be05e1f1c8a452d70.png)
+[Contexto 6](../../assets/originals/df955411407f9e7410bf141e84db6e72d8ccfa73e86882766f0c23474f9997db.png)
+[Contexto 7](../../assets/originals/c0afbd5f33cd40f08e61b8f27c6c324aaabdce0d694b06997ac0db4175ac35c1.png)
+[Contexto 8](../../assets/originals/3c2f768a6ec127138628f4ded124593515821e82f8ef19f6bd955303e184338b.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/84596427af042afa6f8f3174d6c43915be3126a7105caf861d65adf595a38426.png)
+
+```text
+Vicente, [2026.12.26 17:29]
+[ Foto ]
+
+PROSPERA, [2026.12.26 17:31]
+[ Foto ]
+
+Soares, [2026.12.26 17:31]
+parabéns
+
+Vicente, [2026.12.26 17:32]
+Parabéns à minha equipa por ter adicionado um novo membro
+
+Vicente, [2026.12.26 17:32]
+[ Foto ]
+
+Vicente, [2026.12.26 17:35]
+Sou o Vicente e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro: 1400 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+
+Recompensa acumulada de hoje; 195 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Vicente, [2026.12.26 17:41]
+[ Foto ]
+
+Vicente, [2026.12.26 17:41]
+[ Foto ]
+
+Vicente, [2026.12.26 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c2f768a6ec127138628f4ded124593515821e82f8ef19f6bd955303e184338b.png)
+[Contexto 2](../../assets/originals/42c9a3c6cdcdeabd8c66e0d2e06a2cf9edb6b4c93404a66d3c7dd9139098f072.png)
+[Contexto 3](../../assets/originals/d25c5585a84f38277d67c4d81a6a7e3d45da8ee67c73c99b43c7ea13c15b16da.png)
+[Contexto 4](../../assets/originals/8c0582c9c29ae8f88a5824945bc91965812ca2608b5953677a09b92bcca22420.png)
+[Contexto 5](../../assets/originals/ede823207c7811e7b159c2de049b1a25d3d9e39a0018c380eb84132c623a6b23.png)
+[Contexto 6](../../assets/originals/dd4b9eca8314ff915647f1f912db9917e64a9231341dbb13f08a22342b6674ab.png)
+[Contexto 7](../../assets/originals/c336a4d47a2b262e6d83d5ddf7fed5d6a85cec2c1509122c6b58418db112b5de.png)
+[Contexto 8](../../assets/originals/84596427af042afa6f8f3174d6c43915be3126a7105caf861d65adf595a38426.png)
+
