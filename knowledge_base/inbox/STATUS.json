@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T11:58:03.087029",
+  "at": "2026-12-27T11:58:25.464315",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -165,7 +165,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64/index.md",
+      "remote_commit": "ecc6cc08ff4a625640a573d14a6319264fc20f0f"
     }
   },
   "complete": false,
@@ -179,7 +183,8 @@
     "a30da3decf03037cb7299ccd0fc3dae20a6bc73969d7fa985c013f97ba13944e",
     "97384a2305ca4288c684083ca05e41124fd7fbfdf475fe62f954d2b2f3d187b4",
     "b3ce6b649a3b529ddd3e5b9f770f22251eda4d41709deb168d71747934022aee",
-    "27337c09b40dc01e99295ad85a7380808d9922c38ad0a6845ce977e6bee898c3"
+    "27337c09b40dc01e99295ad85a7380808d9922c38ad0a6845ce977e6bee898c3",
+    "000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -188,7 +193,7 @@
     "native_copy_seconds": 46.546,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 6867.578,
+    "elapsed_seconds": 6889.953,
     "native_batch_elapsed_seconds": 445.71,
     "native_batch_views": 104,
     "native_batch_messages": 464
@@ -3355,13 +3360,7 @@
       "channel": "TIMI-68",
       "frames": 684,
       "captured_at": "2026-12-27T03:09:52.865012"
-    },
-    {
-      "scan_key": "000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64",
-      "channel": "TIMI-68",
-      "frames": 685,
-      "captured_at": "2026-12-27T03:09:52.865012"
     }
   ],
-  "latest_native_commit": "08171efbf6b275d6b79bc7606d566a128576b0e0"
+  "latest_native_commit": "ecc6cc08ff4a625640a573d14a6319264fc20f0f"
 }
