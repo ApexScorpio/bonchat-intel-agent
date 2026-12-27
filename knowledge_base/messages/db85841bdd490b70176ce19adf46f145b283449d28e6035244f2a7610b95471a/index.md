@@ -956,3 +956,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c3e2da253b867a594531b3911f522bf57966229a3c268e62a2b54a68c94bb0a.png)
 [Contexto 8](../../assets/originals/6fcdb53ae72d61789ac1fe88efe896854f73602c85e960c465ca2a36c45f66e5.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/bdce17ebec3f8edfa12b5d97738e824c11d0ddf19d788238093b5cd9f89b16ea.png)
+
+```text
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fcdb53ae72d61789ac1fe88efe896854f73602c85e960c465ca2a36c45f66e5.png)
+[Contexto 2](../../assets/originals/9ce18de86e869102a08146b6d1d8362cab297a5bb1266de1c0ad8bcec7120591.png)
+[Contexto 3](../../assets/originals/b4c4a3f2b8ea94e1f2aeb403acc22eb526b93a0eefbbf5c6d6f315d094c65443.png)
+[Contexto 4](../../assets/originals/48ec0e4e690ceb2b80b8a8ac0ac28899a5b26b1aa147b064441c93cc379dc7c8.png)
+[Contexto 5](../../assets/originals/3d1da096e43fa4806c8b31fbb59b7a919d84838c8a40e530901319ac68dfe41e.png)
+[Contexto 6](../../assets/originals/4750e0701ee1d92ca96f0d9d3566d2899a8e71f47e8465d3b787c7c70910735e.png)
+[Contexto 7](../../assets/originals/d842026d5710d5c531bc5ceeedb40b127cf33684c925bb0a396015f5714ddbd3.png)
+[Contexto 8](../../assets/originals/bdce17ebec3f8edfa12b5d97738e824c11d0ddf19d788238093b5cd9f89b16ea.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/a40b29c274ec92d52d2268e49df999f70608a0e3f86ff071577ac1339e939d56.png)
+
+```text
+Licita, [2026.12.26 21:27]
+108
+
+LUZ, [2026.12.26 21:27]
+eu não estou no 35
+
+LUZ, [2026.12.26 21:27]
+😁
+
+Junior, [2026.12.26 21:27]
+qual o id do 35
+
+Miguel57, [2026.12.26 21:30]
+[ Foto ]
+
+Eunice, [2026.12.26 21:30]
+Grupos de gestores diferentes também são diferentes não há nada de estranho nisso
+
+Miguel57, [2026.12.26 21:30]
+obrigado pela recompensa ao meu gestor Alexey
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+
+TIMI, [2026.12.26 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/129c4045ea68d5667c89b3dd47778ed93fc82448f86a3a81e34e780836ae8275.png)
+[Contexto 2](../../assets/originals/7e2da84934666b10eb56cfd53905a708c39a470e57a264fffe5a39a1c961b42e.png)
+[Contexto 3](../../assets/originals/74fe95e4e9ba27e956366c211b60b981a809f621035ca28052d5cb9a70608c10.png)
+[Contexto 4](../../assets/originals/c3f3f931a3e903f248063d0887b65b1be1982f166114211a9e9e1eb6c86693b6.png)
+[Contexto 5](../../assets/originals/6bb98174e0cdf3349cb6e14b60917dce2b5f5f26448f511001d4046215463ef3.png)
+[Contexto 6](../../assets/originals/3d2930dc4806c1f00bbc6212eb9ae435b527f4cb840a56745f389137c4e93bcb.png)
+[Contexto 7](../../assets/originals/5fbdf457b1cc9a0372b0e52d8e54247fe697593286eed7c5db45f1c012f582d4.png)
+[Contexto 8](../../assets/originals/a40b29c274ec92d52d2268e49df999f70608a0e3f86ff071577ac1339e939d56.png)
+
