@@ -4596,3 +4596,311 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/991b0e5184e73036e1f2bf4020220313397130fa9e04151b85e7160cf8876dd4.png)
 [Contexto 8](../../assets/originals/05fec630a8b84bb975d40a3ca7d324a41082d223b1d5e9d22d0788930c41856b.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/796f3c510774342c1dd3006d817b98dbb10823af18c8c744faa0672c3988e8bb.png)
+
+```text
+joao pedro, [2026.12.26 21:22]
+Oito é meu
+
+Alexandre Souza - Brasil, [2026.12.26 21:22]
+6
+
+carvalho, [2026.12.26 21:22]
+77
+
+Guilherme, [2026.12.26 21:22]
+9
+
+mary, [2026.12.26 21:22]
+22
+
+Ligia, [2026.12.26 21:22]
+98
+
+carvalho, [2026.12.26 21:22]
+8
+
+Sónia, [2026.12.26 21:22]
+20
+
+monteiro dos reis, [2026.12.26 21:22]
+100
+
+Dennis Adones, [2026.12.26 21:22]
+12
+
+carvalho, [2026.12.26 21:22]
+77
+
+Dayellen, [2026.12.26 21:22]
+47
+
+Santiago, [2026.12.26 21:22]
+33
+
+Iwurgue, [2026.12.26 21:22]
+44
+
+carvalho, [2026.12.26 21:22]
+77
+
+Ana, [2026.12.26 21:22]
+09
+
+Jacyra Sebastião, [2026.12.26 21:22]
+33
+
+Olga, [2026.12.26 21:22]
+58
+
+Helenice, [2026.12.26 21:22]
+97
+
+enddy, [2026.12.26 21:22]
+11
+
+carvalho, [2026.12.26 21:22]
+88
+
+Teixeira, [2026.12.26 21:22]
+81
+
+carvalho, [2026.12.26 21:22]
+99
+
+Bruna, [2026.12.26 21:22]
+34
+
+Leonor, [2026.12.26 21:22]
+2
+
+carvalho, [2026.12.26 21:22]
+33
+
+Vady, [2026.12.26 21:22]
+21
+
+Ciso, [2026.12.26 21:22]
+9
+
+carvalho, [2026.12.26 21:22]
+44
+
+ana, [2026.12.26 21:22]
+1
+
+carvalho, [2026.12.26 21:22]
+77
+
+carvalho, [2026.12.26 21:22]
+77
+
+Kabi Isabel, [2026.12.26 21:22]
+19
+
+carvalho, [2026.12.26 21:22]
+1
+
+Santiago, [2026.12.26 21:22]
+79
+
+carvalho, [2026.12.26 21:22]
+19
+
+cintia cortes, [2026.12.26 21:22]
+55
+
+barata, [2026.12.26 21:22]
+Nada
+
+carvalho, [2026.12.26 21:22]
+79
+
+Martins, [2026.12.26 21:22]
+2 e meu
+
+Sandra sousa, [2026.12.26 21:22]
+12
+
+Nini, [2026.12.26 21:22]
+anen
+
+Theodore, [2026.12.26 21:22]
+Os vossos números já saíram do meu ecrã. Muito bem, agora vou dizer algumas palavras e depois continuo a enviar os prémios de sorte.
+
+Theodore, [2026.12.26 21:22]
+O Natal já terminou. Acredito que todos tenham passado estes dias muito bem. Os feriados permitiram-nos relaxar e também nos deram oportunidade de estar com a família e os amigos. Mas, depois das festas, temos de voltar a ajustar o estado de espírito e preparar-nos para o desenvolvimento que se segue.
+
+Theodore, [2026.12.26 21:23]
+O ano de 2026 está quase a chegar ao fim. Olhando para trás, para este ano, cada pessoa tem as suas conquistas e também alguns objetivos ainda não alcançados.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05fec630a8b84bb975d40a3ca7d324a41082d223b1d5e9d22d0788930c41856b.png)
+[Contexto 2](../../assets/originals/b801973bf69af7c6743c0572b9f4cd96082d7c641ef26e8ccd89c5ccefbb26fa.png)
+[Contexto 3](../../assets/originals/4396e330ce14daf4e928d744ff4ea51e68feb0690e32e0ed0af652689f5f1711.png)
+[Contexto 4](../../assets/originals/59d20bdccd019b8e5bfe885d203710f817bb122229ffdf8edc942e8c314d6d45.png)
+[Contexto 5](../../assets/originals/84b0cf8df4452867d4a522273fe7a630ed17092674cd54a2a49e2a40aa0b79a5.png)
+[Contexto 6](../../assets/originals/8e629e7ea185ceefa76d712c0e194c90c4fbd7482e0dbc1ccf61e5e75869e4f7.png)
+[Contexto 7](../../assets/originals/95936c830d3b83f4764ceb62f026c0ff50700957071cf4af35a84d8b5efb7b92.png)
+[Contexto 8](../../assets/originals/796f3c510774342c1dd3006d817b98dbb10823af18c8c744faa0672c3988e8bb.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/aaa3c53cba5b7eda45635f694924316d09366a341a881c6ddacda090b4128b56.png)
+
+```text
+Olga, [2026.12.26 21:21]
+37
+
+Salomé, [2026.12.26 21:21]
+03
+
+Irailde, [2026.12.26 21:21]
+62
+
+carvalho, [2026.12.26 21:21]
+16
+
+Ion Ursu, [2026.12.26 21:21]
+15
+
+carvalho, [2026.12.26 21:21]
+78
+
+mary, [2026.12.26 21:21]
+07
+
+Muller, [2026.12.26 21:21]
+8
+
+Snejana, [2026.12.26 21:21]
+39
+
+Guilherme, [2026.12.26 21:21]
+0.83
+
+costa, [2026.12.26 21:22]
+45
+
+Laura, [2026.12.26 21:22]
+15
+
+natalia, [2026.12.26 21:22]
+91
+
+Joao Ursu, [2026.12.26 21:22]
+47
+
+carvalho, [2026.12.26 21:22]
+90
+
+heliodoro, [2026.12.26 21:22]
+13
+
+Armando, [2026.12.26 21:22]
+esgotado
+
+Odália, [2026.12.26 21:22]
+008
+
+Manoel, [2026.12.26 21:22]
+23
+
+Lucília, [2026.12.26 21:22]
+26
+
+Michele, [2026.12.26 21:22]
+100
+
+carvalho, [2026.12.26 21:22]
+91
+
+Miguel Libanio, [2026.12.26 21:22]
+1
+
+mary, [2026.12.26 21:22]
+70
+
+Vady, [2026.12.26 21:22]
+77
+
+PLK2, [2026.12.26 21:22]
+200
+
+carvalho, [2026.12.26 21:22]
+100
+
+Santiago, [2026.12.26 21:22]
+31
+
+Carlos Brandão, [2026.12.26 21:22]
+90
+
+carvalho, [2026.12.26 21:22]
+77
+
+Denis Cabral, [2026.12.26 21:22]
+44
+
+MORETTO, [2026.12.26 21:22]
+13
+
+cintia cortes, [2026.12.26 21:22]
+24
+
+carvalho, [2026.12.26 21:22]
+77
+
+kayla, [2026.12.26 21:22]
+32
+
+carvalho, [2026.12.26 21:22]
+77
+
+joao pedro, [2026.12.26 21:22]
+Oito é meu
+
+Alexandre Souza - Brasil, [2026.12.26 21:22]
+6
+
+carvalho, [2026.12.26 21:22]
+77
+
+Guilherme, [2026.12.26 21:22]
+9
+
+mary, [2026.12.26 21:22]
+22
+
+Ligia, [2026.12.26 21:22]
+98
+
+carvalho, [2026.12.26 21:22]
+8
+
+Sónia, [2026.12.26 21:22]
+20
+
+monteiro dos reis, [2026.12.26 21:22]
+100
+
+Dennis Adones, [2026.12.26 21:22]
+12
+
+carvalho, [2026.12.26 21:22]
+77
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4cf18ddb33b0b718f92624129b36ab4d7078c232c700d8730e2d7084e2a03448.png)
+[Contexto 2](../../assets/originals/488b6284acef77b284c9a88a6f96c77d4680c353eb3c87b706bc7fdcc84035d3.png)
+[Contexto 3](../../assets/originals/650a411d7bdb22ca718d3fab7102a7a46b1a14f0021e76b171d6d51738cce1d4.png)
+[Contexto 4](../../assets/originals/0a85e58506185bdf04349c892e81295a47cf9211ad5c510f7ff76c7393e438c6.png)
+[Contexto 5](../../assets/originals/c309926e9e91b85a4f771ed5e2ed3928b839b5b4f552fc3d8814df49f0e45a2c.png)
+[Contexto 6](../../assets/originals/e8e51436a57c97793a0bef9c87df8b5f6540906095b83fc52c43c8d4b44cf198.png)
+[Contexto 7](../../assets/originals/8a6b4a0f8fb5762eb7db83dd10acaaa46d74be8bafd55f3ba6478b14774ffdcd.png)
+[Contexto 8](../../assets/originals/aaa3c53cba5b7eda45635f694924316d09366a341a881c6ddacda090b4128b56.png)
+
