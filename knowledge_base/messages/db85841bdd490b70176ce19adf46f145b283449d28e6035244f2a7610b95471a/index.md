@@ -3616,3 +3616,83 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/05a67cef6619a8e44e92d23f3ecae6549b45853368cf77c54e51b8d66a9c6507.png)
 [Contexto 9](../../assets/originals/30cbf5ac7b5a4d4729ba343078fe098f2fca0600a0c229ee0c211ad38fe80a7a.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/4e7d48ae7d945e8c58a1453d8ad14cf498c380cf321326fd16dae63a0eeeb27e.png)
+
+```text
+Lillian, [2026.12.26 19:52]
+[ Foto ]
+
+Solange, [2026.12.26 19:53]
+[ Foto ]
+
+Marie, [2026.12.26 19:53]
+[ Foto ]
+
+Lillian, [2026.12.26 19:53]
+[ Foto ]
+
+Marie, [2026.12.26 19:53]
+[ Foto ]
+
+Thailla, [2026.12.26 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30cbf5ac7b5a4d4729ba343078fe098f2fca0600a0c229ee0c211ad38fe80a7a.png)
+[Contexto 2](../../assets/originals/94d825a81b3ee3291430670f60e07e548e7894f66ffcb5308dab1ee2423a7566.png)
+[Contexto 3](../../assets/originals/c6627a8743af3e67747a8e64dccbb7726c684396f366b0d427543fcf25afa6e9.png)
+[Contexto 4](../../assets/originals/1fde42610e5e1e14c7df7148373b286cfd3eb3dd163321fc1eaba86406625166.png)
+[Contexto 5](../../assets/originals/2225509a0a57bff4870f2aaf10961a05bafb21d2b459e5571bcb45d3c469b258.png)
+[Contexto 6](../../assets/originals/d0c016a6487b1d9acb4849d3e36bc7aae2c302397fc4e8f872399a439a0e5e7e.png)
+[Contexto 7](../../assets/originals/37fc6076bc71f02961180434aa0258963bc0784afbf7c22b6047b368cc1517a4.png)
+[Contexto 8](../../assets/originals/8a2c7738f0e3ba3076c60e5201cc30f530c46fc01efbb51a7fa3edb7049c8e1e.png)
+[Contexto 9](../../assets/originals/4e7d48ae7d945e8c58a1453d8ad14cf498c380cf321326fd16dae63a0eeeb27e.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/b07df843bbc32dab17adab6c0b51089f7a320c19d01a526ecbc00f71c817c809.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 19:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 19:50]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Sandra Ferreira, [2026.12.26 19:51]
+[ Foto ]
+
+diogo, [2026.12.26 19:52]
+[ Foto ]
+
+Lillian, [2026.12.26 19:52]
+[ Foto ]
+
+Solange, [2026.12.26 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e7d48ae7d945e8c58a1453d8ad14cf498c380cf321326fd16dae63a0eeeb27e.png)
+[Contexto 2](../../assets/originals/120c2afc965ba0ea6168a90afb66eb89eebba5d34ed37bb604c3bfd2dd5cf2a2.png)
+[Contexto 3](../../assets/originals/ce0a3dd11dd603017f4270d949899b7c17bb12ca31566bd92e8493a328ec9aeb.png)
+[Contexto 4](../../assets/originals/ab52e2e44aee8b3e08a6c921e49ba9b918f638b1c30c6aac3fae4ac69405314c.png)
+[Contexto 5](../../assets/originals/971332ff62e885736894485eb772b62afd9187d4c5961ecfff9719738637f476.png)
+[Contexto 6](../../assets/originals/9d889a3942bad0679d4951cd88882af1dbaee1c4b845093776a9d75ff2191d57.png)
+[Contexto 7](../../assets/originals/48472b96525336c48e0d8358892ca1fcc7cb4fdfc2ba181ce230d9b70e0f22d3.png)
+[Contexto 8](../../assets/originals/b07df843bbc32dab17adab6c0b51089f7a320c19d01a526ecbc00f71c817c809.png)
+
