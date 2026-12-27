@@ -1036,3 +1036,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5fbdf457b1cc9a0372b0e52d8e54247fe697593286eed7c5db45f1c012f582d4.png)
 [Contexto 8](../../assets/originals/a40b29c274ec92d52d2268e49df999f70608a0e3f86ff071577ac1339e939d56.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/c25bd712f54203de441a2614d8ae40973b7e90460ed9b7a8e8d7a570b991b409.png)
+
+```text
+Victor De Avila, [2026.12.26 21:25]
+[ Foto ]
+
+Elsa, [2026.12.26 21:25]
+presente
+
+edmar, [2026.12.26 21:25]
+a reunião é no 35
+
+Sebastião Pedro, [2026.12.26 21:25]
+Presente
+
+MarianA, [2026.12.26 21:25]
+Ajudei o meu amigo a carregar 100 USDT para ele participar na experiência do equipamento T4 durante 3 dias e ganhar 90 USDT
+
+mileny, [2026.12.26 21:25]
+Presente
+
+Conceição, [2026.12.26 21:25]
+[ Foto ]
+
+martin, [2026.12.26 21:26]
+[ Foto ]
+
+LUZ, [2026.12.26 21:26]
+hoje não tem reunião?
+
+Darina, [2026.12.26 21:27]
+no arco 35
+
+Licita, [2026.12.26 21:27]
+108
+
+LUZ, [2026.12.26 21:27]
+eu não estou no 35
+
+LUZ, [2026.12.26 21:27]
+😁
+
+Junior, [2026.12.26 21:27]
+qual o id do 35
+
+Miguel57, [2026.12.26 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a40b29c274ec92d52d2268e49df999f70608a0e3f86ff071577ac1339e939d56.png)
+[Contexto 2](../../assets/originals/f06c37276a53eeab92c0005109c314b930dc87d686ced5e74e2efd3c63c443e0.png)
+[Contexto 3](../../assets/originals/e95ffdf4e3de44bc55e83a0344053df30b110e7e2684c4e04a1dc131ad59fae3.png)
+[Contexto 4](../../assets/originals/edb7bf508df37c55cc5f613cfe70c15b2084071dc92a20477d1ca555b30405dd.png)
+[Contexto 5](../../assets/originals/05fa9582ea0a5568a4b533e8aa59cd2757d5cb9f053990de83581a4ae85b1b49.png)
+[Contexto 6](../../assets/originals/e9945cd544a89377f88d671e34e891c5cce758a251103c9cad6263016bfc004f.png)
+[Contexto 7](../../assets/originals/2a4e4315a7b687598d03baba53b23af09b48397f5a064d8554b59164d9158e47.png)
+[Contexto 8](../../assets/originals/c25bd712f54203de441a2614d8ae40973b7e90460ed9b7a8e8d7a570b991b409.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/394c67edb65235827e03b064c5c9588d6572009c7400695d1a90f832717d7d8b.png)
+
+```text
+Junior, [2026.12.26 21:23]
+[ Foto ]
+
+Junior, [2026.12.26 21:23]
+presente
+
+Simone Duarte, [2026.12.26 21:23]
+👍🏻
+
+gleide, [2026.12.26 21:23]
+Presente
+
+Cristina Rocha, [2026.12.26 21:23]
+presente
+
+Thiago Madeira, [2026.12.26 21:23]
+Presente
+
+Isis, [2026.12.26 21:23]
+😍😍😍😍😍
+
+Lucas Santos, [2026.12.26 21:24]
+Presente
+
+Daniele, [2026.12.26 21:24]
+presente
+
+Mário costa, [2026.12.26 21:24]
+👍
+
+Yolanda, [2026.12.26 21:24]
+[ Foto ]
+
+rego, [2026.12.26 21:24]
+presente  , boa noite
+
+MarianA, [2026.12.26 21:24]
+[ Foto ]
+
+luis dias, [2026.12.26 21:24]
+presente
+
+Victor De Avila, [2026.12.26 21:25]
+[ Foto ]
+
+Elsa, [2026.12.26 21:25]
+presente
+
+edmar, [2026.12.26 21:25]
+a reunião é no 35
+
+Sebastião Pedro, [2026.12.26 21:25]
+Presente
+
+MarianA, [2026.12.26 21:25]
+Ajudei o meu amigo a carregar 100 USDT para ele participar na experiência do equipamento T4 durante 3 dias e ganhar 90 USDT
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c25bd712f54203de441a2614d8ae40973b7e90460ed9b7a8e8d7a570b991b409.png)
+[Contexto 2](../../assets/originals/eea1577b9586554b943270ac004529e89c56c8953c8a05595e8267e568ff86f1.png)
+[Contexto 3](../../assets/originals/89496283462fcc98926adddd818a7ea228ee789cb75eb3a1b2a5021698ba54dc.png)
+[Contexto 4](../../assets/originals/0fbd90c6c340730f39f65f065bbaf41fbb75e30fcd0db6c47a4d74edd19084db.png)
+[Contexto 5](../../assets/originals/6c0b4dcb5828e50f2113e253f5adea3792122239ac97d5b3a6095be0813e06fa.png)
+[Contexto 6](../../assets/originals/dd88c0df690687f77e6ee7690f5a6f025a235d2ce36f1333d8a4563af546d259.png)
+[Contexto 7](../../assets/originals/87fddb5aa9f3e7036dc6a86a3086c683ee01e93489e655b257c812b1e206747f.png)
+[Contexto 8](../../assets/originals/394c67edb65235827e03b064c5c9588d6572009c7400695d1a90f832717d7d8b.png)
+
