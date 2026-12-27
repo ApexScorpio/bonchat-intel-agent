@@ -4058,3 +4058,75 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/85ecc8251499fd4e477c2426cf2e8a32742da328dccccf7527848c5c4593314d.png)
 [Contexto 9](../../assets/originals/6b29b6eb4ef0d5ea5f22671bd23fbc44666992de8631027af49f57ee39dc5778.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/bcd17c34149b339f2051ed2736c9d831b05956aad86f4a609f73987193ae6a47.png)
+
+```text
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Tiago, [2026.12.26 19:10]
+[ Foto ]
+
+Tiago, [2026.12.26 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b29b6eb4ef0d5ea5f22671bd23fbc44666992de8631027af49f57ee39dc5778.png)
+[Contexto 2](../../assets/originals/00d5d187901e3f761c99414c32d053f406f63d97ffa551b0ab858fbdb5c3cf83.png)
+[Contexto 3](../../assets/originals/8149f1d25d0b54a447b38c6f8b659ad7beac163f6a138c5a369b68a70d3a075f.png)
+[Contexto 4](../../assets/originals/c90406d4ec52abcab35931bb62437f05d74294313dbe8611c862c1bcc38e9a8b.png)
+[Contexto 5](../../assets/originals/6265726e60cc386a9cde56de5d46722069b7137847e1f24290380936f5e5a658.png)
+[Contexto 6](../../assets/originals/ad677eca4a588f3dc2081ebe502fc83f6bc8fec6138e6e3d335374b5668b697d.png)
+[Contexto 7](../../assets/originals/ecbee8bf6984dc29ba6a4089d1482574118c8ed23d8b70eef768f90d7d3d6e75.png)
+[Contexto 8](../../assets/originals/d6e4abe8c6113d0a4fcbee60356ab3822b7365acd7fb3dbc371009c019bd4616.png)
+[Contexto 9](../../assets/originals/bcd17c34149b339f2051ed2736c9d831b05956aad86f4a609f73987193ae6a47.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/2f72fa6e4d510d9c58c537964f7651e41103beb51b1eac56795e2a2138a5e155.png)
+
+```text
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcd17c34149b339f2051ed2736c9d831b05956aad86f4a609f73987193ae6a47.png)
+[Contexto 2](../../assets/originals/fbd7abb050b046d30531a5ca1e9921159c08d5e1dcf94289e104447b455a0eb9.png)
+[Contexto 3](../../assets/originals/0463376edfb3169c0f771ab9d6a1ca96053104cf3a9d154c86e0e7303163d395.png)
+[Contexto 4](../../assets/originals/28b05a130c5990e42a1e28f167bb89aea13d24d6dcad1a6195971f2c0619156c.png)
+[Contexto 5](../../assets/originals/14ffe7830cb5f18965da67c6dd4afe00e9c3cef0c7eed0d9c84dce22d17b0206.png)
+[Contexto 6](../../assets/originals/135db9b1d753541ae6afba13540ae7b0ab8dbc686bb0e1912ec9562cd3e5d940.png)
+[Contexto 7](../../assets/originals/01251b8e8257a4ae9f417f05372a09922e958efe531fa797046563e973882024.png)
+[Contexto 8](../../assets/originals/2f72fa6e4d510d9c58c537964f7651e41103beb51b1eac56795e2a2138a5e155.png)
+
