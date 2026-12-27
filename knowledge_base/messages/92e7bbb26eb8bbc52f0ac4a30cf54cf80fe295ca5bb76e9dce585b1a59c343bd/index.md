@@ -8250,3 +8250,260 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/309d18bf65a2a3bd18f725b68fe21e170e693307b2674385fae2703cf16ea681.png)
 [Contexto 8](../../assets/originals/5e7f9546f2f5d3f137d0d26a099521b4e25af162421fabbff663de30b2a3773d.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/969bfc4f421234cafb8101880118941d40de291e330a10a52dcaf77e61c52807.png)
+
+```text
+costa, [2026.12.26 21:10]
+Nem deu tempo kkkk
+
+Ferr.:, [2026.12.26 21:10]
+Ops
+
+Daisy, [2026.12.26 21:10]
+Quem não conseguiu agora pode conseguir a seguir
+
+Boy on Fleek, [2026.12.26 21:10]
+Loool.. aqui vai rapido..
+
+Helenice, [2026.12.26 21:10]
+Outra chefe
+
+Natanael, [2026.12.26 21:10]
+foi muito rápido
+
+Boy on Fleek, [2026.12.26 21:10]
+😂😂😂😂
+
+Eva Horta, [2026.12.26 21:10]
+nem deu
+
+D. Reis, [2026.12.26 21:10]
+😂😂😂😂😂
+
+Suely Domingues, [2026.12.26 21:10]
+Nem deu tempo
+
+Theodore, [2026.12.26 21:10]
+Não te preocupes. Ainda há dois. Escolham um número.
+
+Sara Santos, [2026.12.26 21:10]
+para entrar timi leva a carregar até  aparcer depois ir á mensagem
+
+Zuleica, [2026.12.26 21:10]
+kkkkkkk
+
+Nini, [2026.12.26 21:11]
+não consegui
+
+Richar, [2026.12.26 21:11]
+[ Foto ]
+
+Sara Santos, [2026.12.26 21:11]
+muito lento
+
+Ion Ursu, [2026.12.26 21:11]
+Mais  um
+
+Diego Lopes, [2026.12.26 21:11]
+67
+
+mota, [2026.12.26 21:11]
+esgotou bem rápido
+
+maria, [2026.12.26 21:11]
+boa noite
+
+MORETTO, [2026.12.26 21:11]
+5
+
+Lets, [2026.12.26 21:11]
+15
+
+Inês Duarte, [2026.12.26 21:11]
+30
+
+maria quintinhas, [2026.12.26 21:11]
+[ Foto ]
+
+monteiro dos reis, [2026.12.26 21:11]
+21
+
+thiagopetrucci, [2026.12.26 21:11]
+68
+
+Fernanda, [2026.12.26 21:11]
+041
+
+Antonio, [2026.12.26 21:11]
+13
+
+Carlos Brandão, [2026.12.26 21:11]
+69
+
+OC, [2026.12.26 21:11]
+73
+
+Tuany, [2026.12.26 21:11]
+não consegui
+
+Ilto, [2026.12.26 21:11]
+39
+
+Denis Cabral, [2026.12.26 21:11]
+já vliquei 4x e nem esgotado apareceu 🙄😧
+
+Abreu, [2026.12.26 21:11]
+21
+
+Alicia, [2026.12.26 21:11]
+12
+
+Nuno Rebelo, [2026.12.26 21:11]
+12
+
+Zuleica, [2026.12.26 21:11]
+20
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e7f9546f2f5d3f137d0d26a099521b4e25af162421fabbff663de30b2a3773d.png)
+[Contexto 2](../../assets/originals/3b6195b0af9ccbd4c2815d0c540f820227890da82416b2cea1a0e9e909ef4c61.png)
+[Contexto 3](../../assets/originals/2a3bbeb2d4af165e95fab42538d62cad944f19ef494cfc1c4bcbc24371c2ea89.png)
+[Contexto 4](../../assets/originals/63cd260bc9f4a17641e7826195cb1b4af4f3330f0028fa58c5aea96323b586d6.png)
+[Contexto 5](../../assets/originals/00d741f56ace19e81a7d0d78d7c85cd40fa4a44046297198dc7877006838f4d1.png)
+[Contexto 6](../../assets/originals/bb4b0dcdc266a894528969f417290784852d59fe6bb87604ead5aee085e5334f.png)
+[Contexto 7](../../assets/originals/391828928036af3dbc7c84d04f181a28f128aaba95d9a184fce42353d351af2a.png)
+[Contexto 8](../../assets/originals/969bfc4f421234cafb8101880118941d40de291e330a10a52dcaf77e61c52807.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/3bc01859c7db79fde58721792e951519da571c5f82f44d2be9aa9315bd41adc2.png)
+
+```text
+Lorenzo, [2026.12.26 21:10]
+fogo
+
+Max, [2026.12.26 21:10]
+ganhou
+
+Daisy, [2026.12.26 21:10]
+Ainda tem mais rondas gente
+
+Fernando, [2026.12.26 21:10]
+pra variar: esgotado.
+
+Denis Cabral, [2026.12.26 21:10]
+bugou pra mim 🫤
+
+Lana, [2026.12.26 21:10]
+O.61
+
+Sara Santos, [2026.12.26 21:10]
+nem consegui
+
+Alicia, [2026.12.26 21:10]
+Manda outro 😂
+
+PLK2, [2026.12.26 21:10]
+esgotado
+
+Ramos, [2026.12.26 21:10]
+temos de ser realmente rapidos 😂😂
+
+Fernanda, [2026.12.26 21:10]
+segundos
+
+Rick, [2026.12.26 21:10]
+0.18
+
+Snejana, [2026.12.26 21:10]
+0.71
+
+João Olívio, [2026.12.26 21:10]
+boa noite presente
+
+Ncono, [2026.12.26 21:10]
+0.99
+
+Albertino Costa, [2026.12.26 21:10]
+Não consegui
+
+Theodore, [2026.12.26 21:10]
+Tirou a captura de ecrã?
+
+RBP, [2026.12.26 21:10]
+Ganhaste
+
+Helenice, [2026.12.26 21:10]
+Santiago ganhou
+
+Lucas Santos, [2026.12.26 21:10]
+Hoje não deu nem tempo de abrir o app 🥲
+
+Dayane, [2026.12.26 21:10]
+esgotou em segundos
+
+jefferson neves, [2026.12.26 21:10]
+Presente
+
+Boni, [2026.12.26 21:10]
+[ Foto ]
+
+Deus, [2026.12.26 21:10]
+mande outro chefe😄😄
+
+Tiago, [2026.12.26 21:10]
+Boa noite
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:10]
+sim
+
+lopes, [2026.12.26 21:10]
+Já foi
+
+costa, [2026.12.26 21:10]
+Nem deu tempo kkkk
+
+Ferr.:, [2026.12.26 21:10]
+Ops
+
+Daisy, [2026.12.26 21:10]
+Quem não conseguiu agora pode conseguir a seguir
+
+Boy on Fleek, [2026.12.26 21:10]
+Loool.. aqui vai rapido..
+
+Helenice, [2026.12.26 21:10]
+Outra chefe
+
+Natanael, [2026.12.26 21:10]
+foi muito rápido
+
+Boy on Fleek, [2026.12.26 21:10]
+😂😂😂😂
+
+Eva Horta, [2026.12.26 21:10]
+nem deu
+
+D. Reis, [2026.12.26 21:10]
+😂😂😂😂😂
+
+Suely Domingues, [2026.12.26 21:10]
+Nem deu tempo
+
+Theodore, [2026.12.26 21:10]
+Não te preocupes. Ainda há dois. Escolham um número.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/969bfc4f421234cafb8101880118941d40de291e330a10a52dcaf77e61c52807.png)
+[Contexto 2](../../assets/originals/07f57f25031702ea2a89665e21fa8cd9638ec585cbd368170e4102e05df2dcb3.png)
+[Contexto 3](../../assets/originals/2fffb4b82093fa46864d026a589f8da52aad1606e4e4ea17eec2c8b03a5cb590.png)
+[Contexto 4](../../assets/originals/6ac42cf7da297dd1fe3ebd219972296fd0cd01f2102d84c9e3b2c58b79dc5857.png)
+[Contexto 5](../../assets/originals/560366357bb660d5a167f345ccdfde79e25bf2f9f32c0dbd96bc9ce419103b1d.png)
+[Contexto 6](../../assets/originals/83844f5e0866ef2aa3b1e60bf50ef8c58642bc07e8871808d29183d7b4d4ed9d.png)
+[Contexto 7](../../assets/originals/894d60437f55dc71908933a997bda9b0bd65d4a0259f2b0fffbe5da24d71267a.png)
+[Contexto 8](../../assets/originals/3bc01859c7db79fde58721792e951519da571c5f82f44d2be9aa9315bd41adc2.png)
+
