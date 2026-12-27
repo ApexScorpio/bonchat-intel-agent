@@ -315,3 +315,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fca1dd478737d28953919f31c4a763444a77c67a7df1535e82ea740147617398.png)
 [Contexto 8](../../assets/originals/f524b371dc39b308142a0b765082ac2995f403235731392cad8fa1597cd2273f.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/a8e99d80f8866c48f619d5efbaeda95806aea6eab87efc25b2daf991e9dc3e72.png)
+
+```text
+carla, [2026.12.26 22:00]
+[ Foto ]
+
+carla, [2026.12.26 22:00]
+Meu rendimento de hoje a preparar para comprar T4🚴‍♀️🚴‍♀️🚴‍♀️
+
+Tatss, [2026.12.26 22:01]
+Boa noite obrigada!
+
+Denis Cabral, [2026.12.26 22:08]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.26 22:08]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.26 22:08]
+Consegui convidar um amigo para experimentar o equipamento T4 durante 3 dias.
+
+lucio, [2026.12.26 22:14]
+boa reunião...
+
+Denis Cabral, [2026.12.26 22:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54d7e3f1de271f30392d5f829d85b2fc648adecbf9468a171ac31b69bf932c46.png)
+[Contexto 2](../../assets/originals/950d7e6b987d538200b071cc7509627feda70af3f0343aa9371471fca939fac3.png)
+[Contexto 3](../../assets/originals/101b75be7b6e67c3dac34783c0a959f5dfcb4f7facdec00fd43fa77b33876c54.png)
+[Contexto 4](../../assets/originals/373a5a311b82fa423d307bca494ec6636d6450a3c75abd1da316c6f97c3fc7c2.png)
+[Contexto 5](../../assets/originals/88c7f0385240b476279c7bb954962ff844ade8b3ed5423c44d40a3db4715125a.png)
+[Contexto 6](../../assets/originals/4013b711f4ad8f1d93fc1073e49704f73553241780ec57640b68379c6d843dc1.png)
+[Contexto 7](../../assets/originals/5ac87a2dce245da506ad030c1890b0c50977262307b52d0f22cbc11851ee91ad.png)
+[Contexto 8](../../assets/originals/94346329d8daac3b0398a862697212972905cf49ce4bba4d03baf59c3c294639.png)
+[Contexto 9](../../assets/originals/a8e99d80f8866c48f619d5efbaeda95806aea6eab87efc25b2daf991e9dc3e72.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ca8b9e64a2fb58a929a30a401ee91ba8930866dfe73b06b62ed351c9e3fd426b.png)
+
+```text
+Denis Cabral, [2026.12.26 21:48]
+[ Foto ]
+
+Mariana Paladii, [2026.12.26 21:48]
+Obrigada Theodore pela reunião 😊
+
+F.lopes, [2026.12.26 21:49]
+obrigado boa noite 🌃
+
+Santiago, [2026.12.26 21:49]
+kokoroko
+
+Richar, [2026.12.26 21:49]
+0,01 hoje foi muito bom 🤪
+
+Diego Lopes, [2026.12.26 21:49]
+obrigado pela reunião 🫂
+
+enddy, [2026.12.26 21:49]
+👏🏽👏🏽
+
+Santiago, [2026.12.26 21:49]
+😎
+
+Dennis Adones, [2026.12.26 21:49]
+👏🏾🙌🏾
+
+Eduardo Viegas, [2026.12.26 21:49]
+Obrigado pela reunião. Boa noite
+
+Fernanda, [2026.12.26 21:50]
+Boa noite
+
+Ana Viegas, [2026.12.26 21:50]
+Boa noite
+
+Suzi, [2026.12.26 21:50]
+boas noites obrigada pela reunião
+
+Cristina, [2026.12.26 21:50]
+obrigada pela reunião
+
+Antonio, [2026.12.26 21:50]
+obrigado pela reunião e uma boa noite
+
+Licínio Carvalho, [2026.12.26 21:50]
+boa noite
+
+Licínio Carvalho, [2026.12.26 21:50]
+obrigado pela reunião
+
+Denis Cabral, [2026.12.26 21:50]
+Prbsei que fosse de Porto de Galinhas 🙄🤪
+
+Papi, [2026.12.26 21:50]
+Obrigada pela reunião,  até  amanhã!
+
+Denis Cabral, [2026.12.26 21:53]
+TMJ 🙌 🤑🤑🤑 🙌
+
+Avelina Cobn8, [2026.12.26 21:54]
+👏👏👏
+
+Nuno, [2026.12.26 21:56]
+Boa noite🌟🌟🌟
+
+Roger, [2026.12.26 21:56]
+Boa noite a todos
+
+Denis Cabral, [2026.12.26 21:58]
+🤦‍♂️
+
+carla, [2026.12.26 22:00]
+[ Foto ]
+
+carla, [2026.12.26 22:00]
+Meu rendimento de hoje a preparar para comprar T4🚴‍♀️🚴‍♀️🚴‍♀️
+
+Tatss, [2026.12.26 22:01]
+Boa noite obrigada!
+
+Denis Cabral, [2026.12.26 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8e99d80f8866c48f619d5efbaeda95806aea6eab87efc25b2daf991e9dc3e72.png)
+[Contexto 2](../../assets/originals/dcb24b6478ac16eb81cbaa3b20d6755f837c7d1e5f0c061ce1bae1a5dfd8f42a.png)
+[Contexto 3](../../assets/originals/33266de67b8355ee8a4901f93d0c61c4f92b4ad589decd66ee9610fa5012b07e.png)
+[Contexto 4](../../assets/originals/523853670756fc8e870c8b224c6b69214dc8b747d9dd0f607b21b4578c234972.png)
+[Contexto 5](../../assets/originals/12cb03863c93986eba600f9ce2dd78e16526db93f4f38d36d7b961060ac88b3c.png)
+[Contexto 6](../../assets/originals/4559e358dee1c819c13743bc69818abb0784074926d51cabe395268c8436f888.png)
+[Contexto 7](../../assets/originals/64f5eacaade012a34006df962abd2a8d3b9850c89768388bfa55fc79a0d708e8.png)
+[Contexto 8](../../assets/originals/ca8b9e64a2fb58a929a30a401ee91ba8930866dfe73b06b62ed351c9e3fd426b.png)
+
