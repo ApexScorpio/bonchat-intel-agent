@@ -247,3 +247,212 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7fc5d744c32aba1fd12c76a6564dad6500a6e984462e4191119542ac07bee70.png)
 [Contexto 8](../../assets/originals/b4cfd8b609ef7f1c63690f246a0abe0827b8ad3df95d62e9342401431da1bc34.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/1ff7b352fb775018ccf3e7317169a71d68c89e1481698b67f7ad035f7ed3314f.png)
+
+```text
+TIMI, [2026.12.26 14:17]
+[ Foto ]
+
+TIMI, [2026.12.26 14:17]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉 Expressemos o nosso carinho com uma prenda de Natal e surpreendamos os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+TIMI, [2026.12.26 14:23]
+[ Foto ]
+
+TIMI, [2026.12.26 14:23]
+🎁 Mais vale partilhar a alegria com os amigos do que vivê-la sozinho!
+
+🎊Ofereçamos aos que nos rodeiam uma prenda de Natal e votos sinceros!
+
+❤️ Que o calor da TIMI se torne a melhor memória deste Natal!
+
+TIMI, [2026.12.26 14:32]
+[ Foto ]
+
+TIMI, [2026.12.26 14:32]
+🎁 Neste Natal, que o calor comece ao nosso lado!
+
+🌟 Tomemos a iniciativa de oferecer aos amigos uma prenda festiva e partilhemos a alegria da época!
+
+❤️ Que o amor se transmita na equipa TIMI e que o calor chegue a mais famílias!
+
+TIMI, [2026.12.26 14:32]
+[ Vídeo ]
+
+TIMI, [2026.12.26 14:32]
+Empório Gomes
+
+Nome: Empório Gomes TIMI/NO.1218
+
+Endereço Google: https://maps.app.goo.gl/xPayTveJGREFXGXF6
+
+Região: Brasil
+
+TIMI, [2026.12.26 14:45]
+[ Foto ]
+
+TIMI, [2026.12.26 14:45]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+TIMI, [2026.12.26 14:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4cfd8b609ef7f1c63690f246a0abe0827b8ad3df95d62e9342401431da1bc34.png)
+[Contexto 2](../../assets/originals/1ee2077759b5289b0d0f92e49ad8b8bb96948b31e80c2a5516af6170963283bb.png)
+[Contexto 3](../../assets/originals/19edb13f566374693d6fe7807d9f723f175de8feeb787cf64eedfe656f437705.png)
+[Contexto 4](../../assets/originals/35bb9150aed9ca59963bd0a7c771621c4171d18c92f99a7ffecac91a3fd317be.png)
+[Contexto 5](../../assets/originals/a114f8ced9968b1c90ed2b88bc50ecef86b13854fa57178520f0c7e5efd472fb.png)
+[Contexto 6](../../assets/originals/fbd27bda6c8292e9e8f8ee2f8e64b522eee82a7bfea4b3655601c2a4258ec610.png)
+[Contexto 7](../../assets/originals/6b3f7c7cfc0bb8e388f3cdfd6fec67471b6b9cfbc0be53287b915c031674d945.png)
+[Contexto 8](../../assets/originals/1ff7b352fb775018ccf3e7317169a71d68c89e1481698b67f7ad035f7ed3314f.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/be6090b2bd999d867ad77f4837b27aef67489ef678096c782fec54701cab84fe.png)
+
+```text
+TIMI, [2026.12.26 13:49]
+🎉🎉🎉O excelente parceiro Anderson partilha todo o processo de cada levantamento de fundos desde que se juntou à empresa TIMI há 4 meses.
+
+TIMI, [2026.12.26 13:55]
+[ Foto ]
+
+TIMI, [2026.12.26 13:55]
+🎄 Caros parceiros TIMI, vamos juntos espalhar as bênçãos de Natal!
+
+👏 Ofereçam aos amigos ao vosso lado um presente de Natal cheio de carinho!
+
+❤️ Que cada presente transmita calor e que cada amigo sinta o cuidado da TIMI!
+
+TIMI, [2026.12.26 13:57]
+[ Foto ]
+
+TIMI, [2026.12.26 13:57]
+🎁 Caros parceiros, preparemos uma surpresa de Natal especial para os nossos amigos!
+
+🔥 Que todos os que recebam a prenda sintam a alegria da época festiva!
+
+❤️ Transmitamos com um gesto de carinho a amizade e o calor da TIMI!
+
+TIMI, [2026.12.26 14:01]
+[ Foto ]
+
+TIMI, [2026.12.26 14:01]
+🎄 Caros parceiros TIMI, vamos partilhar a alegria do Natal!
+
+🌟 Ofereçam aos amigos uma prenda festiva cuidadosamente preparada!
+
+❤️ Que cada surpresa transmita amizade e que cada coração sinta calor!
+
+TIMI, [2026.12.26 14:17]
+[ Foto ]
+
+TIMI, [2026.12.26 14:17]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉 Expressemos o nosso carinho com uma prenda de Natal e surpreendamos os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+TIMI, [2026.12.26 14:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ff7b352fb775018ccf3e7317169a71d68c89e1481698b67f7ad035f7ed3314f.png)
+[Contexto 2](../../assets/originals/94ed5590c2aa07986c90fddbaeed2eb39e12d5f1766846b6c5614e22580ab3ad.png)
+[Contexto 3](../../assets/originals/b29412ede94aaa03c268b58fab1f3346f9b5ffe2daf97e11762fe5c82e8bdc7c.png)
+[Contexto 4](../../assets/originals/0a3f0936091ba7109430a542b9ca3c674a7dd521d28c1b526a8767dae7021337.png)
+[Contexto 5](../../assets/originals/9e5a1ac535753165122ffcb85b8372373ade259557049b33115ddf75d602aa9d.png)
+[Contexto 6](../../assets/originals/1d5e3459b143921a586dd133030365b7d46b1cccddc2672641d746abfe111fe7.png)
+[Contexto 7](../../assets/originals/976a45ea617a307a59f0e78a6d99e59a25e401bcf0697d543dafd1c983b26db7.png)
+[Contexto 8](../../assets/originals/be6090b2bd999d867ad77f4837b27aef67489ef678096c782fec54701cab84fe.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4d4255abf2026ed3e5dfcd6154ff58500369860f5f5567344bcf6565abcd404b.png)
+
+```text
+TIMI, [2026.12.26 11:29]
+[ Vídeo ]
+
+TIMI, [2026.12.26 11:29]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.26 12:55]
+[ Foto ]
+
+TIMI, [2026.12.26 12:56]
+🎄 Caros parceiros TIMI, vamos juntos espalhar as bênçãos de Natal!
+
+👏 Ofereçam aos amigos ao vosso lado um presente de Natal cheio de carinho!
+
+❤️ Que cada presente transmita calor e que cada amigo sinta o cuidado da TIMI!
+
+TIMI, [2026.12.26 13:20]
+[ Foto ]
+
+TIMI, [2026.12.26 13:21]
+Fábrica de Leite NO.1249
+
+Nome: TIMI-NO.1249 Haras Lebom
+
+Endereço Google: https://maps.app.goo.gl/d4U5yudZVXLFYNmD9?g_st=aw
+
+Região: Brasil
+
+TIMI, [2026.12.26 13:22]
+[ Vídeo ]
+
+TIMI, [2026.12.26 13:22]
+Pastelaria NO.1256
+
+Nome: Delicius Bolos TIMI NO. 1256
+
+Endereço Google: https://maps.app.goo.gl/nXWigmenxtUaXX6q7
+
+Região: Brasil
+
+TIMI, [2026.12.26 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.26 13:49]
+🎉🎉🎉O excelente parceiro Anderson partilha todo o processo de cada levantamento de fundos desde que se juntou à empresa TIMI há 4 meses.
+
+TIMI, [2026.12.26 13:55]
+[ Foto ]
+
+TIMI, [2026.12.26 13:55]
+🎄 Caros parceiros TIMI, vamos juntos espalhar as bênçãos de Natal!
+
+👏 Ofereçam aos amigos ao vosso lado um presente de Natal cheio de carinho!
+
+❤️ Que cada presente transmita calor e que cada amigo sinta o cuidado da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be6090b2bd999d867ad77f4837b27aef67489ef678096c782fec54701cab84fe.png)
+[Contexto 2](../../assets/originals/1e68221166dd780675d04138767c7c3f8b3978fe316ca458505f561da7ca14fd.png)
+[Contexto 3](../../assets/originals/6c8403ab137f5923ee754be718518f030b097ef1ece075a28a7c9399769afd58.png)
+[Contexto 4](../../assets/originals/dc1bc9718a3c6cb17e94747df953df1697966c89a11e5b745e1c48697617cb15.png)
+[Contexto 5](../../assets/originals/9efd9b8fe1049bc0f3781029a70d2120c4b6897053b904a216b264847b527c46.png)
+[Contexto 6](../../assets/originals/35ab38f1a905f0bb641e036c85e4cf06c4c8900ddd6bbd70d27c990310dbaa6e.png)
+[Contexto 7](../../assets/originals/0a8b174e8bc4668e89d90416182f9a9b6dae7ef7ae498d731068776007a7f70d.png)
+[Contexto 8](../../assets/originals/4d4255abf2026ed3e5dfcd6154ff58500369860f5f5567344bcf6565abcd404b.png)
+
