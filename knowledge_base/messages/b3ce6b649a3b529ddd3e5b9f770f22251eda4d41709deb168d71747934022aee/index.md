@@ -591,3 +591,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4dce245293285eff81b5db9b10980b776dafddac0ab73c555482201555dc021.png)
 [Contexto 8](../../assets/originals/e78e8dc65e0af2e6c207b09c5221fc232a778b3904ea78ced41f66fc1f7bd0e1.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/e2a6e48fc83c9abd4e75eab9474cdbf3cf6ff02188f3483a2fb24d6c9f403a9b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:20]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  76 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Douglas, [2026.12.26 20:22]
+[ Foto ]
+
+Douglas, [2026.12.26 20:22]
+[ Foto ]
+
+maria quintinhas, [2026.12.26 20:22]
+.
+
+Jean Farias, [2026.12.26 20:23]
+[ Foto ]
+
+Gray Mercer, [2026.12.26 20:24]
+[ Foto ]
+
+Lillian, [2026.12.26 20:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0162895b623053764113e61667db8c74105ffce4a698de676703dcc6d7182a1c.png)
+[Contexto 2](../../assets/originals/008b9c8e2d27feb22c90483b4e0e154e602f33f2e4dd483c529befd5328491c6.png)
+[Contexto 3](../../assets/originals/03ef26cd7981c66befaa05482e6c66f46279ecca03641c3482be5433136e3d39.png)
+[Contexto 4](../../assets/originals/0c0fa262b33faa2a0cf06aa346fbaab2b3dcc7aaa6a64cfaf1a05efc0151533e.png)
+[Contexto 5](../../assets/originals/145ac2b8fc2d515bda6302ee944eeb60a87bccdb75417bbe5abf35dfac8fe398.png)
+[Contexto 6](../../assets/originals/9fd9ac36823182ae494142a950084e04f2dd634a28b9b856726e7ab5139e756a.png)
+[Contexto 7](../../assets/originals/097e419ef6e44fcd95aa1d9e660e7cecab2deaea6c0ff5baffc2eb7760b2b396.png)
+[Contexto 8](../../assets/originals/e2a6e48fc83c9abd4e75eab9474cdbf3cf6ff02188f3483a2fb24d6c9f403a9b.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/618aecba21fbf5434e6c0dfb8adbfefbe385842e241cb5c77eba6dcff4c89a31.png)
+
+```text
+Bruno, [2026.12.26 20:18]
+[ Foto ]
+
+iris, [2026.12.26 20:19]
+através dos lucroscom meus investimento da timimall. posso trocar meu equipamento.
+
+iris, [2026.12.26 20:19]
+[ Foto ]
+
+iris, [2026.12.26 20:19]
+[ Foto ]
+
+Gaspar, [2026.12.26 20:20]
+[ Foto ]
+
+Gaspar, [2026.12.26 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:20]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  76 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Douglas, [2026.12.26 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1dfca101f17755dd0c760a6c9749e301d799dd011e3f435746c5053c293e833b.png)
+[Contexto 2](../../assets/originals/0060b65f044b932a8e44f5f00d05b7ebdd37fe2f160377945a12d9f08bcfda0f.png)
+[Contexto 3](../../assets/originals/135905c37c1c9542892c4cfdd3981aff8e616ade6bf9e3aba99669d3446a9900.png)
+[Contexto 4](../../assets/originals/b7fcba304641269a9120ddb129acf3c5808fc42703982b81dab8e9cb01952ee3.png)
+[Contexto 5](../../assets/originals/74dab6779dde8524fc41c4dc39e39b60a3b0ddb1c68bdb10ade374a8fcd4ac1f.png)
+[Contexto 6](../../assets/originals/9e3b1bf1b4903664ba530194ad0d19bab3883db29990ac1a5ce28afd8da870a3.png)
+[Contexto 7](../../assets/originals/28dacf69953c4d73624367d721b4d27a4272baa9a978610508d93706cc04f691.png)
+[Contexto 8](../../assets/originals/618aecba21fbf5434e6c0dfb8adbfefbe385842e241cb5c77eba6dcff4c89a31.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/66717410315080923e339f20a1b36bd9514bee6cfb71474aa25e45ad52de826b.png)
+
+```text
+Manuel, [2026.12.26 20:15]
+[ Foto ]
+
+iris, [2026.12.26 20:15]
+partilho todos os meus investimento. quero que todos não tenha medo ...pois vale muito apena os investimento
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+
+António, [2026.12.26 20:17]
+[ Foto ]
+
+Bruno, [2026.12.26 20:18]
+[ Foto ]
+
+iris, [2026.12.26 20:19]
+através dos lucroscom meus investimento da timimall. posso trocar meu equipamento.
+
+iris, [2026.12.26 20:19]
+[ Foto ]
+
+iris, [2026.12.26 20:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/618aecba21fbf5434e6c0dfb8adbfefbe385842e241cb5c77eba6dcff4c89a31.png)
+[Contexto 2](../../assets/originals/24d17912d1419576a054fad0306d788411dd6e5c003b1f63c84fa3a49e7f378b.png)
+[Contexto 3](../../assets/originals/722bd2cff277e5e1e7b8ff14a65205c4226741040745ef1ecc9cdc1b35870a13.png)
+[Contexto 4](../../assets/originals/9cc3c4c3c7ae3178f2ecd780a8464ed89805a512dfafd582c2e102cf504ab82e.png)
+[Contexto 5](../../assets/originals/8e67416be71b64dacbf650df0e458aca2f6cdbe49c833aa622dfeb15ad594947.png)
+[Contexto 6](../../assets/originals/b3b0c9272989d78ba80afe0f0584a483ec23341e337c5768797ace52c5fc6c2f.png)
+[Contexto 7](../../assets/originals/2c511d918e1d6f7940b46ac40f39853237194b14d784ec95569824af1a9a9738.png)
+[Contexto 8](../../assets/originals/66717410315080923e339f20a1b36bd9514bee6cfb71474aa25e45ad52de826b.png)
+
