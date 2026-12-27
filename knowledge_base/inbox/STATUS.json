@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T11:57:19.307308",
+  "at": "2026-12-27T11:58:03.087029",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -156,15 +156,16 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64",
-      "frames": 675,
+      "frames": 685,
       "native_blocks": 102,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false
+      "normal_message_copy_complete": false,
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
     }
   },
   "complete": false,
@@ -187,7 +188,7 @@
     "native_copy_seconds": 46.546,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 6823.796,
+    "elapsed_seconds": 6867.578,
     "native_batch_elapsed_seconds": 445.71,
     "native_batch_views": 104,
     "native_batch_messages": 464
@@ -3358,9 +3359,9 @@
     {
       "scan_key": "000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64",
       "channel": "TIMI-68",
-      "frames": 675,
+      "frames": 685,
       "captured_at": "2026-12-27T03:09:52.865012"
     }
   ],
-  "latest_native_commit": "5ed87a46c2d3043c92a51d9ec7a6812b67f0c5ef"
+  "latest_native_commit": "08171efbf6b275d6b79bc7606d566a128576b0e0"
 }
