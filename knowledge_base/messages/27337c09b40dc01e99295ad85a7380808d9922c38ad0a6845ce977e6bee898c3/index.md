@@ -182,3 +182,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16d934321f8808c1810b4c09bc97df6a370ac2c13d881ec014df8dee0f197a6c.png)
 [Contexto 8](../../assets/originals/e5f1165b813460c1430ef7ce592452eabfffef7ddf45074c6617da40573ef13e.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a260e168ed0d4684f07487156f562078cdd26519eeab412b6ebcd30d64607653.png)
+
+```text
+Nicoly Breve, [2026.12.26 22:37]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.26 22:37]
+Preparativos para a inauguração da nossa loja de Londrina - PR a todo vapor!!! 💚🥳👏👏👏🇧🇷
+
+Nicoly Breve, [2026.12.26 22:38]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:38]
+É amanhã!!!!!!!
+
+RRego, [2026.12.26 22:43]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.26 22:46]
+Hoje com muita paz no coração, muito amor e gratidão a Deus primeiramente.
+Realizamos mais um ano de Natal solidário em Moçambique 🇲🇿,
+Um das melhores coisas que faço na minha vida é quando cumprimos missões, esse Natal solidário teve a participação da empresa TIMI 💚
+Toda a minha gratidão ao meu marido Rui Raimundo ( Parceiro TIMI ) que como todos os anos, abraça essa causa comigo, esse ano foi com a ajuda da TIMI 🙌🏽.
+Com certeza fez toda a diferença  na vida de centenas de crianças.
+Que Deus em sua infinita misericórdia abençoe esse povo tão sofrido 🙏🏼
+
+
+
+#africa #mocambique #natalsolidario #timi #jesus
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e30bec48ca26d8620ea3b68b0d64e25dbb05d9ccaa67f08037cef85940d65c49.png)
+[Contexto 2](../../assets/originals/9b1da8de51e071d553d7ba1b40d6ae17c255818e094bd21854f6752c09c5a5e8.png)
+[Contexto 3](../../assets/originals/36a5b2e0acf5304faaabdec2b863d50e92b14bbc24054acb3755cde08aef96df.png)
+[Contexto 4](../../assets/originals/7f37b318d2b8dc3c5c007bed92b28e79e60fa364d8d57a9cdc1ddc75fcadca9b.png)
+[Contexto 5](../../assets/originals/137680ac126ce4e1f7d129ebac94bc510e832e8f4002af058bd164a987d8a363.png)
+[Contexto 6](../../assets/originals/482565dfd8202139c26a528d1ecbfa8bb79cbb77c24fc0d86b85f3fffc7a825f.png)
+[Contexto 7](../../assets/originals/82e654db6a84019bdcd50f45c42f66e93e02dba39911d4f28b08d9726c26f627.png)
+[Contexto 8](../../assets/originals/40610606a9796c9f1d925747d722f568c4e78942ab34286a23d2b19cbab49966.png)
+[Contexto 9](../../assets/originals/a260e168ed0d4684f07487156f562078cdd26519eeab412b6ebcd30d64607653.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/baf29027396ab85eea57be1b539549022f993451c6f2d9a33539976a59418c89.png)
+
+```text
+Fernando, [2026.12.26 21:50]
+[ Foto ]
+
+Ana Carolina, [2026.12.26 21:57]
+[ Foto ]
+
+Rui Santos, [2026.12.26 22:11]
+👌👌💪💪👏👏👏👏
+
+Santiago, [2026.12.26 22:23]
+Olá a todos! Sou a Sebastião.
+
+Hoje, consegui ajudar o meu colega de equipa Egidio a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 300 USDT pela formação de uma equipa Elite SS! 💰
+
+Fernando, [2026.12.26 22:35]
+😎👏👏👏
+
+Epinto, [2026.12.26 22:35]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Foto ]
+
+Nicoly Breve, [2026.12.26 22:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a260e168ed0d4684f07487156f562078cdd26519eeab412b6ebcd30d64607653.png)
+[Contexto 2](../../assets/originals/a5e797cf492c1df196970db14e52e7bec2935a87681b258697a2222a40114f33.png)
+[Contexto 3](../../assets/originals/6912c970bf6e40bdc2ca6e751f054203612355611ee6157669d4166f74c0fd75.png)
+[Contexto 4](../../assets/originals/fadbff7b3553abee9c83bb34459a34c71510caebc7295f23afb6779cf999cfa5.png)
+[Contexto 5](../../assets/originals/8fed5a0c6b23d3edadfb6324cb7fd0421bd6d016b82543e78ffe26e8b758ca91.png)
+[Contexto 6](../../assets/originals/7962d2f36764df4e77486b8a65c59664c557aee071c9203ace18d8b7aedf2ec4.png)
+[Contexto 7](../../assets/originals/2e79cfefb6076fc89fc5b88b2a33859c3b08f47476868b21c1e8370f10f00e3a.png)
+[Contexto 8](../../assets/originals/baf29027396ab85eea57be1b539549022f993451c6f2d9a33539976a59418c89.png)
+
