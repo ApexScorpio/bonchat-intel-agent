@@ -1,0 +1,79 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.26 23:14]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.26 23:14]\r\n👏Boas notícias! 👏Boas notícias! 👏Boas notícias!\r\n\r\nPacote de boas-vindas por tempo limitado da TIMI MALL | Por ordem de chegada, até esgotar!\r\n\r\nEste pacote de boas-vindas para novos membros requer um investimento de 100 dólares e permite levantar 140 dólares ao fim de 5 dias. Os parceiros que ainda não receberam o pacote de boas-vindas devem apressar-se!\r\n\r\nTIMI Mall — Administrador, [2026.12.26 23:15]\r\n⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!\r\n\r\nPrivilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!\r\nPrivilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!\r\nPrivilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!\r\n\r\nAs vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!",
+  "raw_sha256": "dc49d7116635aed9fb3beb7cf8a75136e4be052faae5486d5a1086b655098084",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-26",
+      "time": "23:14",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-26",
+      "time": "23:14",
+      "offset": 59
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-26",
+      "time": "23:15",
+      "offset": 467
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    673,
+    286
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-27T00:11:58.943317",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 3.588934400002472,
+      "frame_hash": "15a70de2b4e45988ea45d2950158622f3eb9d2b28bebcf6bfe98cf849bb3349d"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0035164000000805,
+  "elapsed_seconds": 6.52834650001023,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "210b7da82e928d8705f2d3d9be203c7b84e348d69dbc967084ebe74610329372",
+    "after_sha256": "210b7da82e928d8705f2d3d9be203c7b84e348d69dbc967084ebe74610329372"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "15a70de2b4e45988ea45d2950158622f3eb9d2b28bebcf6bfe98cf849bb3349d",
+      "original_sha256": "193286413ca295987ab0d149f2336024a54fd629df1f29239423e78ae8bc2d7e"
+    }
+  ],
+  "frame_hash": "15a70de2b4e45988ea45d2950158622f3eb9d2b28bebcf6bfe98cf849bb3349d",
+  "original_sha256": "193286413ca295987ab0d149f2336024a54fd629df1f29239423e78ae8bc2d7e",
+  "scan_key": "b3ce6b649a3b529ddd3e5b9f770f22251eda4d41709deb168d71747934022aee",
+  "block_id": "c5ef4ab2d3ca425b83906ce7cbef4259755ccf8e4c776d325c42af2069fb6582",
+  "context_images": [
+    {
+      "frame_hash": "15a70de2b4e45988ea45d2950158622f3eb9d2b28bebcf6bfe98cf849bb3349d",
+      "original_sha256": "193286413ca295987ab0d149f2336024a54fd629df1f29239423e78ae8bc2d7e",
+      "image": "knowledge_base/assets/originals/193286413ca295987ab0d149f2336024a54fd629df1f29239423e78ae8bc2d7e.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/193286413ca295987ab0d149f2336024a54fd629df1f29239423e78ae8bc2d7e.png",
+  "context_image_kind": "conversation_screenshot"
+}
