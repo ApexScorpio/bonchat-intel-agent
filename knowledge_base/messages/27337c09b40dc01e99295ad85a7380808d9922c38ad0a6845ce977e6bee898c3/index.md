@@ -1162,3 +1162,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/55852bd005b129ecbce9064d4f1129eeffcf36f66e52becce5249f7e170272e6.png)
 [Contexto 8](../../assets/originals/3d11a149477edace7ef5d9c41b4a470196407b88b6f5ad254b0174f7c3ada1b2.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/587a2a65c9cd1a55f82003253be168f0d0825649ba6f83f754241dcbd9e9a274.png)
+
+```text
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Vídeo ]
+
+Iris, [2026.12.26 00:08]
+Quero deixar aqui minha gratidão ao senhor e a família TIMI, sem dúvidas esses foi o natal mais memorável pra me, proq pude proporcionar a algumas pessoas a benção de receber algo tão singelo mais com um imenso valor 
+Gratidão ao melhor gestor Alexey 
+Gratidão a TIMI 
+Em 2027 tenho certeza plena que será um ano de grandes avanços
+
+Saba, [2026.12.26 01:19]
+Olá a todos, sou o Pablo.
+
+Consegui recrutar o 5.º membro e subi a elite S.
+
+Já recebi 300 USDT de recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu convidador Wellington e ao gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Saba, [2026.12.26 02:55]
+[ Arquivo : VID-20261225-WA0079.mp4 ]
+
+Roger, [2026.12.26 03:37]
+.
+
+Ferr.:, [2026.12.26 09:05]
+Bom sábado
+
+Ferr.:, [2026.12.26 09:05]
+TIMI
+
+Alex Novais, [2026.12.26 10:19]
+[ Foto ]
+
+Alex Novais, [2026.12.26 10:20]
+Bom dia. Se alguém tiver pessoas dessa região em Contagem , Minas Gerais e quiser enviar meu convite. Basta avisar que estarei pessoalmente e terei esse evento para receber a todos e apresentar a empresa, mas agradeço que avise com antecedência por favor. 
+
+Obrigado a todos !
+
+Vânia, [2026.12.26 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d11a149477edace7ef5d9c41b4a470196407b88b6f5ad254b0174f7c3ada1b2.png)
+[Contexto 2](../../assets/originals/e8543e79f980a07c16c85c30341063f526ebce761fd504c411f628e5dba8807d.png)
+[Contexto 3](../../assets/originals/1e4c4582a64ef53b9ddf66c4200f5a8f40b119020a96d0a35c14ee55d7550cca.png)
+[Contexto 4](../../assets/originals/29670fbe97a2a315522bbe7bd4e099447c0e7bb5f039b93d25068a40dc3c1fdc.png)
+[Contexto 5](../../assets/originals/e7fd862ccd08f91c8bd76e97518f7db7eff4523ec902a69085332a30d99df3b7.png)
+[Contexto 6](../../assets/originals/8a8620c5add08a090d36df8ead8ae8631a712c85060b4039e58ffa99474bd918.png)
+[Contexto 7](../../assets/originals/ed006b8c8b3f8722d3cd6f345c232f70ec4d779cf104a557c734030a16447800.png)
+[Contexto 8](../../assets/originals/587a2a65c9cd1a55f82003253be168f0d0825649ba6f83f754241dcbd9e9a274.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/ebf3e6afb7367ac50b6e8fcda89f3c915a172f56f5cfdee09a82a7962065b930.png)
+
+```text
+sirlene, [2026.12.26 00:07]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/587a2a65c9cd1a55f82003253be168f0d0825649ba6f83f754241dcbd9e9a274.png)
+[Contexto 2](../../assets/originals/ec8d31eeb4aa5beaf604b9d45313ceb9e0c9694663a50e5455586f64c5f83a04.png)
+[Contexto 3](../../assets/originals/5f9b88cc40d62385493fb04e0d5470817f99de4db0ae359dc72debb027f618f6.png)
+[Contexto 4](../../assets/originals/3008029a4f590bff24d0fbab3c8dbca1b72f67428dd72595037ab49b4429b7c9.png)
+[Contexto 5](../../assets/originals/11d687415d6d4f5763f01beaa284287d5840d9b2a7eedc3e8475b669a12b9a0b.png)
+[Contexto 6](../../assets/originals/984b3c56217fb0bf5931a404397dc87a2649b3f0ba09b398c10184f21b8706d5.png)
+[Contexto 7](../../assets/originals/d8bf46088def872d6dcc3ce5fd1ec4d37cb6c1c0fa29ae9566da3b570fb60540.png)
+[Contexto 8](../../assets/originals/ebf3e6afb7367ac50b6e8fcda89f3c915a172f56f5cfdee09a82a7962065b930.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/3c137c04f6997eed9daeb277cb2ddf9ba345071b80500f3c0c963976e9fcdad8.png)
+
+```text
+Fernando, [2026.12.25 21:22]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:23]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:24]
+[ Vídeo ]
+
+Eliana, [2026.12.25 21:29]
+[ Vídeo ]
+
+Eliana, [2026.12.25 21:53]
+parabéns minha irmã
+
+Wellington, [2026.12.25 22:48]
+[ Foto ]
+
+Wellington, [2026.12.25 22:48]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei com sucesso o Pablo, membro da minha equipa, a subir a agente de nível 1 e a elite nível S!
+
+💰 Consegui receber 200+300=500 USDT de recompensa de elite por formação de equipa! 💰
+
+Wellington, [2026.12.25 22:48]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 23:15]
+[ Vídeo ]
+
+maria quintinhas, [2026.12.25 23:28]
+.
+
+sirlene, [2026.12.26 00:07]
+[ Foto ]
+
+Iris, [2026.12.26 00:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/317bc28d1ace909b2bdc7ce7ca3292ae7f95670718ac86a5760344550ad2d88d.png)
+[Contexto 2](../../assets/originals/8ceddff2e8219023fbbbcc185f5cff250a1297af9a8525c2e20a4d1eb8a85212.png)
+[Contexto 3](../../assets/originals/19e2a2b515f1ab9336fd51458343835c0a0c14e3401d61009988a2175edd8792.png)
+[Contexto 4](../../assets/originals/c71f9ab8e5562b22d04d4312c5debb73c77afc6ae8249326c93a9e29f3dda33f.png)
+[Contexto 5](../../assets/originals/adacc1b89dab2cd17f8e5881c6bdfc07ed0975cf6965dfb1a53d03997c27ad4d.png)
+[Contexto 6](../../assets/originals/7b61bb890cd25d89d621d7ae2f9dbc43d752a7c5d0cb40fe9cd029edacdb5c2b.png)
+[Contexto 7](../../assets/originals/acbe6e3707523ba08a8415af68271b9713579052d69469d7f3fa0d12160c449e.png)
+[Contexto 8](../../assets/originals/3c137c04f6997eed9daeb277cb2ddf9ba345071b80500f3c0c963976e9fcdad8.png)
+
