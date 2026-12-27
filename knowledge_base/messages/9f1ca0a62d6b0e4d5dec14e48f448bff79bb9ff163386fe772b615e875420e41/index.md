@@ -10008,3 +10008,299 @@ dinheiro.
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1c6894916231968ae89ee0ebfb0103c56ab61ee88c27231a7d71ed490dbf61c1.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/3b99542c7bd7259867f4ed779645b57881a5116d9c0b0bee859845a51774c953.png)
+
+```text
+Sandra Silva, [2026.12.26 21:05]
+😂😂😂😂
+
+Santiago, [2026.12.26 21:05]
+BMW
+
+Manel, [2026.12.26 21:05]
+carro
+
+Mariana Santos, [2026.12.26 21:05]
+Um carro
+
+T.A, [2026.12.26 21:05]
+Relógios
+
+carla, [2026.12.26 21:05]
+Perfumes
+
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+
+Samuel jr, [2026.12.26 21:06]
+dólares
+
+Carlos Pereira, [2026.12.26 21:06]
+saúde
+
+Paula Morais, [2026.12.26 21:06]
+dinheiro
+
+Sandra Silva, [2026.12.26 21:06]
+Um carro ☺️
+
+Rosamila, [2026.12.26 21:06]
+dinheiro
+
+heliodoro, [2026.12.26 21:06]
+perfume
+
+MGouveia, [2026.12.26 21:06]
+Sim
+
+Nuno Ferreira TIMI, [2026.12.26 21:06]
+Tecnologia
+
+Alicia, [2026.12.26 21:06]
+Dinheiro kkkk
+
+Solange de Sousa, [2026.12.26 21:06]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:06]
+viagem
+
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon BRASIL, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c6894916231968ae89ee0ebfb0103c56ab61ee88c27231a7d71ed490dbf61c1.png)
+[Contexto 2](../../assets/originals/cb206229d592eebfbd94faf8a337cb157cbff458913776f814021d3a39a102c8.png)
+[Contexto 3](../../assets/originals/977e0984aef787bef005a043a237a0b5a2cc5c310c16b3fcab9c8e6d3788bc70.png)
+[Contexto 4](../../assets/originals/d4340258ddd63880af3782eee658e15ec0bee159500295469423671b4922f665.png)
+[Contexto 5](../../assets/originals/279922dc0264a761919978da0f408ae28b52b327efcf8af3773eb31eae1087ed.png)
+[Contexto 6](../../assets/originals/36b5c5e774242038d2ba250cb79bdf3de65450f39033c9a9b8111eeb6fd1ac02.png)
+[Contexto 7](../../assets/originals/ab465d291de6c796edf1d68e234f7c79e29d76753070eac7edc6db2523d32031.png)
+[Contexto 8](../../assets/originals/3b99542c7bd7259867f4ed779645b57881a5116d9c0b0bee859845a51774c953.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/924e5d42494a713c0bd0604af45dcdec20a5017f3337186c2a824fa1c31ec8f4.png)
+
+```text
+Martins, [2026.12.26 21:05]
+sim
+
+Ana, [2026.12.26 21:05]
+Viagens 😍
+
+Cristina, [2026.12.26 21:05]
+Sim
+
+Samuel, [2026.12.26 21:05]
+sim
+
+Alicia, [2026.12.26 21:05]
+Foi muito legal
+
+Carlos Pereira, [2026.12.26 21:05]
+pronto!
+
+Alberto, [2026.12.26 21:05]
+sim
+
+Theodore, [2026.12.26 21:05]
+Têm de dizer que presentes gostam, não "boa noite". "Boa noite" não é um presente.😄😄
+
+Eva Horta, [2026.12.26 21:05]
+boa noite
+
+Ilto, [2026.12.26 21:05]
+gosto da ideia
+
+mota, [2026.12.26 21:05]
+estou pronto
+
+enddy, [2026.12.26 21:05]
+Sim
+
+Sara Santos, [2026.12.26 21:05]
+sim
+
+Dennis Adones, [2026.12.26 21:05]
+Sim
+
+Lucas, [2026.12.26 21:05]
+viagens
+
+Alexandre Souza - Brasil, [2026.12.26 21:05]
+sim
+
+Marisa, [2026.12.26 21:05]
+👌
+
+F.lopes, [2026.12.26 21:05]
+sim
+
+monteiro dos reis, [2026.12.26 21:05]
+carro
+
+heliodoro, [2026.12.26 21:05]
+presente
+
+thiagopetrucci, [2026.12.26 21:05]
+Dinheiroooo
+
+Bruna, [2026.12.26 21:05]
+Dinheiro
+
+Josiana, [2026.12.26 21:05]
+presente
+
+Max, [2026.12.26 21:05]
+dinheiro
+
+Pedro Peters, [2026.12.26 21:05]
+Playstation 5
+
+Dionicio, [2026.12.26 21:05]
+boa noite
+
+Ana Petrucci, [2026.12.26 21:05]
+viagem
+
+Theodore, [2026.12.26 21:05]
+[ Foto ]
+
+Bruna, [2026.12.26 21:05]
+dólar
+
+Paula Ferreira, [2026.12.26 21:05]
+Perfume
+
+Pedro Azevedo, [2026.12.26 21:05]
+dinheiro
+
+Olinda, [2026.12.26 21:05]
+iPhone
+
+Helenice, [2026.12.26 21:05]
+IPHONE 18
+
+Sandra Silva, [2026.12.26 21:05]
+😂😂😂😂
+
+Santiago, [2026.12.26 21:05]
+BMW
+
+Manel, [2026.12.26 21:05]
+carro
+
+Mariana Santos, [2026.12.26 21:05]
+Um carro
+
+T.A, [2026.12.26 21:05]
+Relógios
+
+carla, [2026.12.26 21:05]
+Perfumes
+
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b99542c7bd7259867f4ed779645b57881a5116d9c0b0bee859845a51774c953.png)
+[Contexto 2](../../assets/originals/08a12ffdda145af86130c48df4217bd376941cfbbe1f49bd1ab67c5218c3b68c.png)
+[Contexto 3](../../assets/originals/6acdbb4f43ba91472f4f3da3da23f0442bb400cb2a8af23eb02c513edc2ed6e6.png)
+[Contexto 4](../../assets/originals/cc7f10a3270df28b8b37e12079dac08a3827e942dfaa5792dcfd0d8fbb4964f8.png)
+[Contexto 5](../../assets/originals/354445ea5bbf925fb947529d015ff209c7e09adbfe8cd1c1609e862b77a49f8f.png)
+[Contexto 6](../../assets/originals/ef56f41231380a09cac498f34763676e616429f0e31527877c48c85deff442f8.png)
+[Contexto 7](../../assets/originals/f7010cc1116a032bb36b1b1ed61d823be64e344704f8901e7df5fd427e02efb6.png)
+[Contexto 8](../../assets/originals/924e5d42494a713c0bd0604af45dcdec20a5017f3337186c2a824fa1c31ec8f4.png)
+
