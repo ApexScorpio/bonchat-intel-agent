@@ -2166,3 +2166,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a871f47e805a1f9e277c14e2bd804a899f37ee3d44f3557820a975ad002f9019.png)
 [Contexto 8](../../assets/originals/f6c9de5d516abf72e792cd75d8755634c2f72010fbba30ce7b83bb9bb878c42c.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/3840b7f91aec7540965eeccbf042d8f9191cb29fbd6d6af8f50a7d0d06a04aa1.png)
+
+```text
+LLkk, [2026.12.26 12:04]
+[ Foto ]
+
+Marcos, [2026.12.26 12:05]
+[ Foto ]
+
+Eunice, [2026.12.26 12:05]
+[ Foto ]
+
+Beatriz, [2026.12.26 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 12:06]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  38.5 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Fátima Pires, [2026.12.26 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6c9de5d516abf72e792cd75d8755634c2f72010fbba30ce7b83bb9bb878c42c.png)
+[Contexto 2](../../assets/originals/03012772812f9208fc5146b933f9c5ad94d56452be2036f03ef1ebee3ae2875f.png)
+[Contexto 3](../../assets/originals/1adf478ed9ddd3ee5356b45ddd25e4d67c74ef1770ac5f5b12af7ba9d4aeb5e0.png)
+[Contexto 4](../../assets/originals/e7f776df634d3e2aca89479a4b2740dd5a10be2760bc0408f594dcdb5f2c1b93.png)
+[Contexto 5](../../assets/originals/d0bb9b4f9e192bf9bca6888d196cbe597b975cf03180cb03ed0370b40548f4fa.png)
+[Contexto 6](../../assets/originals/486943e093c4b8a03fc7025a3eff805034fadbe93ee2b03cb72dda1bbc59d7b2.png)
+[Contexto 7](../../assets/originals/ee0ccacf805a6ae92ac5f75ae20f43d1771f5ad97cbd9589803ea35f0856629a.png)
+[Contexto 8](../../assets/originals/3840b7f91aec7540965eeccbf042d8f9191cb29fbd6d6af8f50a7d0d06a04aa1.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/701bf6a1a60c0abeed3555e656e64418b485f0dfc67bbbeea0f47c2ce2954e60.png)
+
+```text
+Moon Anika, [2026.12.26 12:01]
+[ Foto ]
+
+Susanna, [2026.12.26 12:02]
+[ Foto ]
+
+Alyssa, [2026.12.26 12:03]
+[ Foto ]
+
+Cátia, [2026.12.26 12:03]
+[ Foto ]
+
+Cátia, [2026.12.26 12:03]
+[ Foto ]
+
+LLkk, [2026.12.26 12:04]
+[ Foto ]
+
+Marcos, [2026.12.26 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfb6fff3cf06b7c4eba2239b258fda58ff07fdd9f1803a05b24e687574423e82.png)
+[Contexto 2](../../assets/originals/b9a5b273d4f8c03bbc066b7b05b07e0560333fc3fa8b3f5304a8f564311bf8ff.png)
+[Contexto 3](../../assets/originals/9c75d3caa1dcfeb10ae8bc754c145a2bcc7f46b876c849cd818ed320dbca4254.png)
+[Contexto 4](../../assets/originals/8064aa28a73c84b1137d5b2d8f8d565e527a2580270d9b5a12e564943c27d1fd.png)
+[Contexto 5](../../assets/originals/32c9e74e5eecc27a621a4db5a5eeeea54f8f725ff71045f2af9253ce3d681363.png)
+[Contexto 6](../../assets/originals/3659807c4a9df6c1ed66c3fb71b8e882da519d4f51c9a9577e43857d94407088.png)
+[Contexto 7](../../assets/originals/e123a263fb9a3f05909e7ca55481abb680b2c74cae0dad2351c0af1e7e83a80a.png)
+[Contexto 8](../../assets/originals/701bf6a1a60c0abeed3555e656e64418b485f0dfc67bbbeea0f47c2ce2954e60.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/7a05ed840ed1dd1e117047c005fcaec7453026209865e4df847409346aec456a.png)
+
+```text
+Saninho, [2026.12.26 11:46]
+Pro seu OKX Kraken ou outro. Ao sacar "perde" 25% de taxa de levantamento depois recarrega na timi mall
+
+Marcos, [2026.12.26 11:56]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 12:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 12:00]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Moon Anika, [2026.12.26 12:01]
+[ Foto ]
+
+Susanna, [2026.12.26 12:02]
+[ Foto ]
+
+Alyssa, [2026.12.26 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/701bf6a1a60c0abeed3555e656e64418b485f0dfc67bbbeea0f47c2ce2954e60.png)
+[Contexto 2](../../assets/originals/8b895de9ba263d7ddb8b5610a33588b394f7ae921629ff2d7b83e409826c4f9c.png)
+[Contexto 3](../../assets/originals/cae31fc6b361c6ddccf8b151542708f14af4b99872ca1d08bd65e6672cf31acb.png)
+[Contexto 4](../../assets/originals/2c3793bfb12157e9ba6484bd7edf68d649903c3386274390858b01c301bb4eda.png)
+[Contexto 5](../../assets/originals/cb384f57a34e697e07ccd3bcfac05398801100da4819c3f950fce8985803872b.png)
+[Contexto 6](../../assets/originals/79752530d917f026077f8de8029c0900f27adabb276b82724f5d556d4047c5bf.png)
+[Contexto 7](../../assets/originals/75e7f7ee3fcce224ebc4da20b14e9e509538e85b0832bed59bdb671e47f31433.png)
+[Contexto 8](../../assets/originals/7a05ed840ed1dd1e117047c005fcaec7453026209865e4df847409346aec456a.png)
+
