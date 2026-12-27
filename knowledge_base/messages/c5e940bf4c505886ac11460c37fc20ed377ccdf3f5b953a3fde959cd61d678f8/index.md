@@ -1646,3 +1646,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/da28166328618ce640ba8402ee2df4d3afc7b7c648409edaca435e51dbd0f59a.png)
 [Contexto 8](../../assets/originals/1ec20dd7739f8b6b0ffd5a5a9240a84f5d42c18b9283ee0611aedcd37edd9306.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/630633a4fcccd8dde9dc95cf015b4b8cf3021dbd893dcc735259b88065b5d0cb.png)
+
+```text
+Said Ali, [2026.12.26 21:37]
+[ Foto ]
+
+ligiapaulo, [2026.12.26 21:37]
+esgotado
+
+Miguel, [2026.12.26 21:37]
+obrigado
+
+Tiago, [2026.12.26 21:37]
+obrigado
+
+Josiana, [2026.12.26 21:37]
+esgotado
+
+Ferr.:, [2026.12.26 21:37]
+Kkkkk
+
+Suely Domingues, [2026.12.26 21:37]
+Esgotou
+
+Samuel, [2026.12.26 21:37]
+obrigado
+
+simone, [2026.12.26 21:37]
+esgotado
+
+Ilto, [2026.12.26 21:37]
+esgotado conta como valor mais baixo? kkkkk
+
+Theodore, [2026.12.26 21:37]
+O de menor valor pode ganhar o prémio.
+
+Xiomara, [2026.12.26 21:37]
+esgotado 🙏
+
+Santiago, [2026.12.26 21:37]
+qual o número
+
+Alice, [2026.12.26 21:37]
+esgotado
+
+MLAurich, [2026.12.26 21:37]
+esgotou rápido
+
+Ferr.:, [2026.12.26 21:37]
+Relâmpago
+
+Regivaldo, [2026.12.26 21:37]
+muito rápido esgotado
+
+Cristina, [2026.12.26 21:37]
+obrigado
+
+jhordan, [2026.12.26 21:37]
+Esgotado
+
+Rui Santos, [2026.12.26 21:37]
+DESISTO..
+PRIMEIRO ESGOTADO 
+SEGUNDO 1 CÊNTIMO
+TERCEIRO ESGOTADO!!!🙏🙏🙏🙏🙏
+
+Said Ali, [2026.12.26 21:37]
+Obrigada Theodore 🙋😊
+
+kawã, [2026.12.26 21:37]
+0.38
+
+Hugo, [2026.12.26 21:37]
+obrigado
+
+Moraes, [2026.12.26 21:37]
+0,82 . Vem pra Minas Gerais comer arroz com Pequi Theodore
+
+carvalho, [2026.12.26 21:37]
+Esgota muito rápido
+
+enddy, [2026.12.26 21:37]
+O meu foi 0.02
+
+PLK2, [2026.12.26 21:38]
+0.06
+
+Edgar Afonso, [2026.12.26 21:38]
+esgotado
+
+Baio, [2026.12.26 21:38]
+0,04
+
+ISAArtes, [2026.12.26 21:38]
+0.89
+
+Laura, [2026.12.26 21:38]
+obrigado
+
+Laura, [2026.12.26 21:38]
+assim não vale está log esgotado
+
+Michele, [2026.12.26 21:38]
+obrigado
+
+costa, [2026.12.26 21:38]
+⚡️
+
+Theodore, [2026.12.26 21:38]
+KKK
+
+Snejana, [2026.12.26 21:38]
+Esgotado
+
+João Batista, [2026.12.26 21:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ec20dd7739f8b6b0ffd5a5a9240a84f5d42c18b9283ee0611aedcd37edd9306.png)
+[Contexto 2](../../assets/originals/1dbf3bc7e58b03dc2bb69bd420be02a40d9c84713179b094e06451173bd603f2.png)
+[Contexto 3](../../assets/originals/9b97f089b3328d06aab14b45913b55184fce6ebe9b1d47980dd28cdb0e2dc3e2.png)
+[Contexto 4](../../assets/originals/7b8d84b8b5a76ba91d70f0244a80f55a6691edbffe6292c9fc7277c9c116bfd3.png)
+[Contexto 5](../../assets/originals/f4988308b21130c414f4fb785de4d68e468b8ee6965d3106607f61d2e9432480.png)
+[Contexto 6](../../assets/originals/805098cd5f1e703c6ff0ce2481ad7ff82b0198245dde53257cbbbfeca95d3e31.png)
+[Contexto 7](../../assets/originals/567b8b43bf4a564e26c7360f135b5c2d39545c0ece36607144000cadf8e7e7e9.png)
+[Contexto 8](../../assets/originals/630633a4fcccd8dde9dc95cf015b4b8cf3021dbd893dcc735259b88065b5d0cb.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/86ece64eaaa0c966156c51fe1de22b146c10acd267752d0084a2ef0033d4fd9d.png)
+
+```text
+Marisa, [2026.12.26 21:37]
+[ Foto ]
+
+Lucas, [2026.12.26 21:37]
+0,72
+
+Bruna, [2026.12.26 21:37]
+0,26
+
+Laura, [2026.12.26 21:37]
+esgotado
+
+Makii, [2026.12.26 21:37]
+esgotdo
+
+Jesselainy Quaresma, [2026.12.26 21:37]
+95
+
+natalia, [2026.12.26 21:37]
+Esgotado 🔥
+
+Nini, [2026.12.26 21:37]
+esgotado
+
+Abreu, [2026.12.26 21:37]
+hoje está muito rápido
+
+Maria Soares, [2026.12.26 21:37]
+nem dá tempo
+
+Juliana, [2026.12.26 21:37]
+esgotado?!
+
+Eva Horta, [2026.12.26 21:37]
+00.01
+
+Ferr.:, [2026.12.26 21:37]
+Ufa 
+Muito rápido
+
+Sónia, [2026.12.26 21:37]
+0.42
+
+Boni, [2026.12.26 21:37]
+0,24
+
+Alexandre Souza - Brasil, [2026.12.26 21:37]
+obrigado
+
+carvalho, [2026.12.26 21:37]
+Esgotado
+
+joao pedro, [2026.12.26 21:37]
+Tá esgotado outra vez
+
+Lucas Santos, [2026.12.26 21:37]
+Mais rápido que a velocidade da luz 🥲
+
+Tiago, [2026.12.26 21:37]
+Esgotado
+
+Juliana, [2026.12.26 21:37]
+hj Está impossível
+
+Cleitin, [2026.12.26 21:37]
+obrigado
+
+Agnalda, [2026.12.26 21:37]
+kkkkkkkkk
+
+Ana Silva, [2026.12.26 21:37]
+esgotado
+
+Mariana Paladii, [2026.12.26 21:37]
+esgotado
+
+kawã, [2026.12.26 21:37]
+91
+
+Vale, [2026.12.26 21:37]
+esgotado
+
+Said Ali, [2026.12.26 21:37]
+[ Foto ]
+
+ligiapaulo, [2026.12.26 21:37]
+esgotado
+
+Miguel, [2026.12.26 21:37]
+obrigado
+
+Tiago, [2026.12.26 21:37]
+obrigado
+
+Josiana, [2026.12.26 21:37]
+esgotado
+
+Ferr.:, [2026.12.26 21:37]
+Kkkkk
+
+Suely Domingues, [2026.12.26 21:37]
+Esgotou
+
+Samuel, [2026.12.26 21:37]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/630633a4fcccd8dde9dc95cf015b4b8cf3021dbd893dcc735259b88065b5d0cb.png)
+[Contexto 2](../../assets/originals/2ad6a297430c58f6d3bc05d5c6c0661f146114075d45a184d04e23eae9065ea6.png)
+[Contexto 3](../../assets/originals/2f6587bba69a7fb2ecd1762b86ab3ac27c2f044d48d9175e9b367d5ea42cfa0a.png)
+[Contexto 4](../../assets/originals/54c7450d046f465fa39e08683d1b8a4c0b3fa5d3f3a11cd99ae66757f5f2762f.png)
+[Contexto 5](../../assets/originals/e8b91f0d2551f2edc7b72c59a3ff73efb1d3bfd402b060565d5e2ae91445f46a.png)
+[Contexto 6](../../assets/originals/c4dc2b1522c4e5e3bd009f9435f217c3f3505c1a443d3a56aac7e18ec941bf3f.png)
+[Contexto 7](../../assets/originals/9b25ea65dae18ecca962719975cf7743c42d5a997204cf244858b8169a327c8f.png)
+[Contexto 8](../../assets/originals/86ece64eaaa0c966156c51fe1de22b146c10acd267752d0084a2ef0033d4fd9d.png)
+
