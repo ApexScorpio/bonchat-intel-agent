@@ -2838,3 +2838,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd3ef17fae8e304bbfe163ada95c431f962253a6aea3d5e7c7b6e8f08011c543.png)
 [Contexto 8](../../assets/originals/1cd226ae61def9d9db59ad3b3d2da4b719afa06c2d65b34f46b994b449eea86a.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/8595e290f79cd16dab0f47da64d5e127daefa2ee17eb2a5a6d496e4788d202e6.png)
+
+```text
+Valentyn, [2026.12.26 20:53]
+[ Foto ]
+
+Sanley Souza, [2026.12.26 20:53]
+Olá a todos, sou o Sanley. Completei o desafio e recebi um iPhone 18 + 1000 USDT de recompensa 💪✨
+
+Situação da equipa: 100 pessoas 👥
+Projeto do desafio: 32 membros da equipa → chegar a 100 pessoas
+Duração do desafio: em 30 dias ⏳
+Recompensa do desafio: 1000 + iPhone 18 🎁
+
+Consegui completar o desafio com a minha própria ação e recebi a recompensa 🏆, e evoluí junto com a equipa, a crescer juntos. 🌱🔥
+
+laura, [2026.12.26 20:53]
+[ Foto ]
+
+Cristina, [2026.12.26 20:53]
+Boa noite
+
+Rafaela Gonçalves, [2026.12.26 20:53]
+[ Foto ]
+
+Guilherme, [2026.12.26 20:53]
+opa
+
+mariocosta, [2026.12.26 20:53]
+[ Foto ]
+
+Solange, [2026.12.26 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a97e1859fc0f74a414a3cec76af6263ed7a57cb017c7d6db7c09cbb6d6f399b.png)
+[Contexto 2](../../assets/originals/8b248c231cdc88b05c26f415376db38502fad0fa50994ddd8895683623a15949.png)
+[Contexto 3](../../assets/originals/7e8f08f3dc2b7d1e2d6f32ad083fcf02258c39470c7715df923affe8d5fcc132.png)
+[Contexto 4](../../assets/originals/b6ea1cdc169ccdd21e1714f493c6a7c418049021c01c99e0a77c780dbfc6196d.png)
+[Contexto 5](../../assets/originals/7b4cded51f284ab251f1275c0d000d13a392946029ca88a25f37a5945ad6341e.png)
+[Contexto 6](../../assets/originals/5fe0e35517e80c2541b76c3bd90279793df653e6eec27ebb7b3e6e2b6c935d27.png)
+[Contexto 7](../../assets/originals/d16bc3faba87a77391ab9af74962a9edb39448e2c09895f2c43642249b70cd2f.png)
+[Contexto 8](../../assets/originals/8595e290f79cd16dab0f47da64d5e127daefa2ee17eb2a5a6d496e4788d202e6.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/c3e4e2cb64fa4076559ca105eca8a319a48c8efe9dce0bebd89395cd3371c6f5.png)
+
+```text
+Brys177, [2026.12.26 20:53]
+[ Foto ]
+
+Duarte, [2026.12.26 20:53]
+Ajudei um amigo a participar no período de experiência da TIMI
+
+Valentyn, [2026.12.26 20:53]
+[ Foto ]
+
+Valentyn, [2026.12.26 20:53]
+[ Foto ]
+
+Sanley Souza, [2026.12.26 20:53]
+Olá a todos, sou o Sanley. Completei o desafio e recebi um iPhone 18 + 1000 USDT de recompensa 💪✨
+
+Situação da equipa: 100 pessoas 👥
+Projeto do desafio: 32 membros da equipa → chegar a 100 pessoas
+Duração do desafio: em 30 dias ⏳
+Recompensa do desafio: 1000 + iPhone 18 🎁
+
+Consegui completar o desafio com a minha própria ação e recebi a recompensa 🏆, e evoluí junto com a equipa, a crescer juntos. 🌱🔥
+
+laura, [2026.12.26 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8595e290f79cd16dab0f47da64d5e127daefa2ee17eb2a5a6d496e4788d202e6.png)
+[Contexto 2](../../assets/originals/d948fef72b35a8948d06b85dc2e4fb9d5e907a8c5fb2ea1199f35c501cb4b73a.png)
+[Contexto 3](../../assets/originals/7f5e2432b7e3315e48f3bc3346ba9847125c144e06fa3a3908df27d10dad90ee.png)
+[Contexto 4](../../assets/originals/5fd607ad07ca8f883fd2d6d934f0dd381a4b3bd73c1fca6d3c2dc1ca4503cd87.png)
+[Contexto 5](../../assets/originals/a91b2932b1f4e9d55b6fe64c004e848b42a80964433946c42e8146fbec864819.png)
+[Contexto 6](../../assets/originals/bb9cac3025c10c5426b4f36c446af67c466b29fa9bb58c44b76fd1efcf17efb9.png)
+[Contexto 7](../../assets/originals/1776f0c5aadde64dcb7255d632228983462d95b9be3e7a6eeb5dfd52d274db1a.png)
+[Contexto 8](../../assets/originals/c3e4e2cb64fa4076559ca105eca8a319a48c8efe9dce0bebd89395cd3371c6f5.png)
+
