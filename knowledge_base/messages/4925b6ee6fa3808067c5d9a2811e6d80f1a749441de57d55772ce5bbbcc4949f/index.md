@@ -10823,3 +10823,244 @@ iPhone 18
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/9d132a408c459674080a55e20c9f78830ef816bddc5b812dec4e941b96f1c038.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/cd09f4087c3958c5700e7f288fa16963a6a97af09ce2612fb2b469d075e40929.png)
+
+```text
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+
+Diogo Simão, [2026.12.26 21:05]
+mota
+
+Josiana, [2026.12.26 21:05]
+dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd09f4087c3958c5700e7f288fa16963a6a97af09ce2612fb2b469d075e40929.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/11a7f96ce6b808f06329d890b78ad571848c5b10e77175824a5babf8b65ae1cb.png)
+
+```text
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+
+Albertino Costa, [2026.12.26 21:05]
+dinheiro
+
+OC, [2026.12.26 21:05]
+Experiência T7 😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11a7f96ce6b808f06329d890b78ad571848c5b10e77175824a5babf8b65ae1cb.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/7e46a17336ea6357e88a7d0e4d1de7e9d17115aeca4231a7e51a3d915598a473.png)
+
+```text
+T.A, [2026.12.26 21:05]
+Relógios
+
+carla, [2026.12.26 21:05]
+Perfumes
+
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+
+Osvaldo Neto, [2026.12.26 21:05]
+Um telemovel
+
+Nuno Rebelo, [2026.12.26 21:05]
+saúde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e46a17336ea6357e88a7d0e4d1de7e9d17115aeca4231a7e51a3d915598a473.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/5cd33dd1a1326094d6b970bf1aee4397c220188e418d3a0a9b75383ac11b1f31.png)
+
+```text
+Manel, [2026.12.26 21:05]
+carro
+
+Mariana Santos, [2026.12.26 21:05]
+Um carro
+
+T.A, [2026.12.26 21:05]
+Relógios
+
+carla, [2026.12.26 21:05]
+Perfumes
+
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+
+Alessandra, [2026.12.26 21:05]
+dolares
+
+Suely Domingues, [2026.12.26 21:05]
+dinheiro
+
+Martins, [2026.12.26 21:05]
+$$$$
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cd33dd1a1326094d6b970bf1aee4397c220188e418d3a0a9b75383ac11b1f31.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/3c5396fbc237831db08a96f734827d86c82f233b587f8e6e9818040ed6dd38bb.png)
+
+```text
+Sandra Silva, [2026.12.26 21:05]
+😂😂😂😂
+
+Santiago, [2026.12.26 21:05]
+BMW
+
+Manel, [2026.12.26 21:05]
+carro
+
+Mariana Santos, [2026.12.26 21:05]
+Um carro
+
+T.A, [2026.12.26 21:05]
+Relógios
+
+carla, [2026.12.26 21:05]
+Perfumes
+
+Ncono, [2026.12.26 21:05]
+dinheiro
+
+Abreu, [2026.12.26 21:05]
+viagem
+
+RBP, [2026.12.26 21:05]
+Viagem
+
+Lamy, [2026.12.26 21:05]
+um telemóvel novo
+
+Marcia, [2026.12.26 21:05]
+dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c5396fbc237831db08a96f734827d86c82f233b587f8e6e9818040ed6dd38bb.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/807586120127c7ce237b7f61d16a9bea11a701d7fe2859addeccaf5a2ef41c89.png)
+
+```text
+Theodore, [2026.12.26 23:48]
+[ Foto ]
+
+Theodore, [2026.12.26 23:48]
+🎉 Boa notícia! A 15.ª loja de experiência da TIMI está em preparação!
+
+Esta será também a quarta loja de experiência da TIMI em Portimão, lançada em conjunto por duas excelentes agentes de nível 4 da equipa, Tanya e Liliana. Neste momento, as obras da loja e os trabalhos de preparação estão a avançar de forma estável, as duas partes estão a tratar da assinatura do contrato e a nova loja vai abrir em breve!
+
+Isto marca mais um passo importante da TIMI no mercado local e mostra o bom ritmo de desenvolvimento contínuo da equipa. Assim que houver novidades, partilharemos com todos, fiquem atentos! 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/807586120127c7ce237b7f61d16a9bea11a701d7fe2859addeccaf5a2ef41c89.png)
+
