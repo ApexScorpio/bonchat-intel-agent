@@ -14,17 +14,28 @@
   "captured_at": "2026-12-27T03:09:52.865012",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-26"
     ],
     "continuity_confirmed_pairs": 30,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "continuity_review_required": true,
+    "native_history_reset": true,
+    "unverified_continuity_edges": [
+      {
+        "previous_frame": "1f10d555f3eafd800841cac881bb13e96ab5e582a6f52959d8f8e0ec05ce6841",
+        "current_frame": "84099a537e029a329d19fa6c81abf40b24806d8f11f4b767dc8ac4a76e39e451",
+        "kind": "native_batch_link_gap"
+      }
+    ],
+    "failed_frame_hash": "6d7dd81cb33bf215e1f30fc74d3b8a313ac7707af72bd98bbba9e7be9184089f",
+    "resume_frame_hash": "84099a537e029a329d19fa6c81abf40b24806d8f11f4b767dc8ac4a76e39e451"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -4827,10 +4838,19 @@
       "frame_hash": "1f10d555f3eafd800841cac881bb13e96ab5e582a6f52959d8f8e0ec05ce6841",
       "original_sha256": "3c5396fbc237831db08a96f734827d86c82f233b587f8e6e9818040ed6dd38bb",
       "image": "knowledge_base/assets/originals/3c5396fbc237831db08a96f734827d86c82f233b587f8e6e9818040ed6dd38bb.png"
+    },
+    {
+      "frame_hash": "6d7dd81cb33bf215e1f30fc74d3b8a313ac7707af72bd98bbba9e7be9184089f",
+      "original_sha256": "dce78e8c104c66b23bc71f00e29229e81282182fb3d5d7413a56d7d80d5a1c09",
+      "image": "knowledge_base/assets/originals/dce78e8c104c66b23bc71f00e29229e81282182fb3d5d7413a56d7d80d5a1c09.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "6d7dd81cb33bf215e1f30fc74d3b8a313ac7707af72bd98bbba9e7be9184089f"
+  ],
+  "incomplete_native_frames": [
+    "6d7dd81cb33bf215e1f30fc74d3b8a313ac7707af72bd98bbba9e7be9184089f"
+  ],
   "copy_confirmations": [],
   "native_errors": [],
   "normal_message_copy_complete": false,
