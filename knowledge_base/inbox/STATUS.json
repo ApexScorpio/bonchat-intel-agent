@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T10:11:22.191163",
+  "at": "2026-12-27T10:25:28.862646",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -156,20 +156,15 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
-      "frames": 631,
-      "native_blocks": 119,
+      "scan_key": "9aa69f2a98f5b8641d00d0d93caff1efc3ba3cba836f9a1d1d9c6447c2a2d902",
+      "frames": 600,
+      "native_blocks": 88,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_HISTORY_CAPTURE_FAILED",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f/index.md",
-      "remote_commit": "ff811f44bc8b6340bcc0cc7500655f613503317c"
+      "normal_message_copy_complete": false
     }
   },
   "complete": false,
@@ -188,11 +183,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.233,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 466.687
+    "elapsed_seconds": 1313.359,
+    "native_batch_elapsed_seconds": 4.712,
+    "native_batch_views": 1,
+    "native_batch_messages": 11
   },
   "purpose": null,
   "scope_id": null,
@@ -3314,6 +3312,12 @@
       "channel": "TIMI--NO.08",
       "frames": 999,
       "captured_at": "2026-12-27T00:51:22.396099"
+    },
+    {
+      "scan_key": "9aa69f2a98f5b8641d00d0d93caff1efc3ba3cba836f9a1d1d9c6447c2a2d902",
+      "channel": "TIMI-68",
+      "frames": 600,
+      "captured_at": "2026-12-27T03:09:52.865012"
     }
   ]
 }
