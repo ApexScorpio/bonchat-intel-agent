@@ -861,3 +861,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ee29b372beb7a6922b5fd35985576295bdfd12045be3f0b42c016da2f49a30a.png)
 [Contexto 8](../../assets/originals/54d9d3e041d2f8873a81f0ed159469211f79bfbf5e0650d6eafac543a9611924.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1b3437626c874c4e9b679cc7e5b1ad8510dd01bf92991b3eedc89c39a00aab89.png)
+
+```text
+TIMI, [2026.12.26 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.26 13:49]
+🎉🎉🎉O excelente parceiro Anderson partilha todo o processo de cada levantamento de fundos desde que se juntou à empresa TIMI há 4 meses.
+
+Wellington, [2026.12.26 13:53]
+[ Vídeo ]
+
+João Dias, [2026.12.26 14:03]
+[ Foto ]
+
+Diana, [2026.12.26 14:31]
+Obrigada James. Só falta adicionar os cartões.
+Últimos presentes a ser entregues 🎄🤍
+
+Diana, [2026.12.26 14:31]
+[ Foto ]
+
+sirlene, [2026.12.26 14:37]
+obrigado por responder 👏🏻👏🏻👏🏻 perfeito
+
+TIMI, [2026.12.26 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.26 15:31]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+João Dias, [2026.12.26 15:41]
+[ Foto ]
+
+Costalonga, [2026.12.26 16:27]
+Alguém poderia me ajudar a entender, como os agentes irão ganhar o cabaz de Natal?
+
+TIMI, [2026.12.26 16:31]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2191b033788dcfdc603053fb9f07cb575aa960e28258f6a9dac9f1f30c973fa.png)
+[Contexto 2](../../assets/originals/733162042ece380b04a7e4aaa2e346755c7a54c8d383b6352a733e5f89804514.png)
+[Contexto 3](../../assets/originals/1b7abbf0b205cd817a38d21e99c72040b535871125067397793bbe1138c69da5.png)
+[Contexto 4](../../assets/originals/9f8667bba9800b45576d1ee98a7b9fd96473a7b5168ddeb4dc8307d4c4064661.png)
+[Contexto 5](../../assets/originals/de566a17f7e5d69594db53eee9f9f07f7fe3cd7cc00e1fedcddc94ceebe6f17d.png)
+[Contexto 6](../../assets/originals/da1482a67ac076f48b128fc1b65a8659d2e31521f604da5605bd4f3542cfb617.png)
+[Contexto 7](../../assets/originals/383a2c87705b05cf64d25d7f1119a9b6ae2f63dd7f2b11fa9ccee2721e6e7b05.png)
+[Contexto 8](../../assets/originals/1b3437626c874c4e9b679cc7e5b1ad8510dd01bf92991b3eedc89c39a00aab89.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/cf2777dd18b34c268253d432daa144aaeb9970d2c1d9db656097bba59978d277.png)
+
+```text
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+sirlene, [2026.12.26 13:15]
+Hoje quero agradecer a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal  fomos todos abraçados com um gesto muito lindo que a Timi oferece aos seus colaboradores.
+Que possamos todos juntos abraçar esse projeto e desenvolver cada vez mais, com parceiros dedicado e disposto a crescer e fazer da Timi uma oportunidade expandida a mais pessoas e nessa jornada sigo apoiando ao nosso melhor gestor @Alexey e conquistar ao título e prêmio de melhor gestor do ano 🏆🎁🚀💎👏🏻👏🏻
+
+Emanoelle, [2026.12.26 13:22]
+[ Vídeo ]
+
+sirlene, [2026.12.26 13:24]
+isso e no Brasil ou Portugal?
+
+Junior Almeida, [2026.12.26 13:25]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+RICKI PIRI, [2026.12.26 13:26]
+EXCELENTE!!!
+
+Emanoelle, [2026.12.26 13:28]
+Portugal loja Carnaxide
+
+TIMI, [2026.12.26 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.26 13:35]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+
+Rui Santos, [2026.12.26 13:36]
+centro de experiência a inaugurar mp Brasil
+
+IA, [2026.12.26 13:42]
+[ Foto ]
+
+IA, [2026.12.26 13:43]
+Falta apenas um 1 para a inauguração 👏🏻👏🏻🥰
+
+TIMI, [2026.12.26 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.26 13:49]
+🎉🎉🎉O excelente parceiro Anderson partilha todo o processo de cada levantamento de fundos desde que se juntou à empresa TIMI há 4 meses.
+
+Wellington, [2026.12.26 13:53]
+[ Vídeo ]
+
+João Dias, [2026.12.26 14:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b3437626c874c4e9b679cc7e5b1ad8510dd01bf92991b3eedc89c39a00aab89.png)
+[Contexto 2](../../assets/originals/46ee0949d9e739ddc7efd30c25e31adfc397f875a3e2d986d4a8fa83a90fe6a9.png)
+[Contexto 3](../../assets/originals/7e7fbfb9a8280aa18d17acb7a5974911acdb9084aa23321fbef299475cfdcd2b.png)
+[Contexto 4](../../assets/originals/14dcc22fe53e78b9bb97b75b90b6778695845302aef44a229d38ba7671079948.png)
+[Contexto 5](../../assets/originals/3442054137420064d4038adf4fb93170e5fce94147e21c2465293001b51434d0.png)
+[Contexto 6](../../assets/originals/27a97b887bedbe5d2274dfae97767b0ae4162b0cfd003cc74142b18bf9bd4972.png)
+[Contexto 7](../../assets/originals/47466d3409bee9c9b102ead2a97e997617bf707a67ce6590ddf5e9d40503c2f4.png)
+[Contexto 8](../../assets/originals/cf2777dd18b34c268253d432daa144aaeb9970d2c1d9db656097bba59978d277.png)
+
