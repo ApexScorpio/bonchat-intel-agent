@@ -3365,3 +3365,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4b5d72da2a30292be467e165211c2cfbfae038b4cbc1d42ce48351075cc948f5.png)
 [Contexto 8](../../assets/originals/2a9b8de7953052def745d764c7c8f801f7e3645bc413c8bbb4f766b9826ae76a.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/e4be972fdf70fb43f4b231cf359dfb32a13ec6a9ba018a68aa7949ec2d403d68.png)
+
+```text
+iris, [2026.12.26 20:08]
+[ Foto ]
+
+iris, [2026.12.26 20:08]
+investimento concluido com sucesso
+
+iris, [2026.12.26 20:08]
+investimento 600usdt recebi 808usdt depous 25 diad
+
+maria quintinhas, [2026.12.26 20:09]
+.
+
+Silva, [2026.12.26 20:10]
+[ Foto ]
+
+Silva, [2026.12.26 20:10]
+[ Foto ]
+
+Silva, [2026.12.26 20:10]
+Reembolso das prendas de Natal da TIMI
+
+Silva, [2026.12.26 20:10]
+obrigado Theodore ☺️
+
+Ediney007, [2026.12.26 20:12]
+boa noite
+
+mari, [2026.12.26 20:13]
+Obrigada Theodore!!!
+
+Fevia, [2026.12.26 20:14]
+Bonoite
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a9b8de7953052def745d764c7c8f801f7e3645bc413c8bbb4f766b9826ae76a.png)
+[Contexto 2](../../assets/originals/81820ae470437287c881cd5a703dbe3206b3a5adfe8830f533e9ab04388dc670.png)
+[Contexto 3](../../assets/originals/b8ed373464ad52dfa2a294ccd0536b2560f62d9e6e146d7c208251409c6c426e.png)
+[Contexto 4](../../assets/originals/84a42b39171dc315d25d28aa34af6922e2887e8654a9181c9b897d075d1b0776.png)
+[Contexto 5](../../assets/originals/6f9ae795dbcf7dcfa8f3a2157ccf4721477538988d5eb887cb5dc2b1ac990949.png)
+[Contexto 6](../../assets/originals/667b165ef5f40ea433b72fee29bfc5cb576d37550dab76bba5c344b71060d2cf.png)
+[Contexto 7](../../assets/originals/2a0d23c0b94685ec465ddcd35ae3c904567324533b3ecb5a82bc238cc2047d93.png)
+[Contexto 8](../../assets/originals/e4be972fdf70fb43f4b231cf359dfb32a13ec6a9ba018a68aa7949ec2d403d68.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/c7c1a126d6623ed4d0f690b0dbf54bdf69fd99527824a414d94a60956a4ddd68.png)
+
+```text
+Lisa, [2026.12.26 20:00]
+Boa tarde
+
+TIMI Mall — Administrador, [2026.12.26 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall já começou oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+marcia, [2026.12.26 20:00]
+que linda...
+
+Lima, [2026.12.26 20:00]
+Boa noite
+
+Sandra, [2026.12.26 20:02]
+Boa noite
+
+Santana, [2026.12.26 20:05]
+boa noite
+
+Ferreira, [2026.12.26 20:05]
+boa noite
+
+Jean Farias, [2026.12.26 20:06]
+Boa noite equipe James vick
+
+alexandre, [2026.12.26 20:06]
+Boa noite
+
+Francisco, [2026.12.26 20:06]
+Olá boa noite
+
+pedrini, [2026.12.26 20:07]
+ola boa noite
+
+John ferreira, [2026.12.26 20:08]
+Boa tarde
+
+iris, [2026.12.26 20:08]
+[ Foto ]
+
+iris, [2026.12.26 20:08]
+[ Foto ]
+
+iris, [2026.12.26 20:08]
+investimento concluido com sucesso
+
+iris, [2026.12.26 20:08]
+investimento 600usdt recebi 808usdt depous 25 diad
+
+maria quintinhas, [2026.12.26 20:09]
+.
+
+Silva, [2026.12.26 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09adcd94687fb68ebd77ecac8f5d72f59c3d653329bc5a83edaf37ee66a38f93.png)
+[Contexto 2](../../assets/originals/e8ffede96c210c332e6bf59782b8e1e279e333a1c302204e167805ab35519c78.png)
+[Contexto 3](../../assets/originals/b76427ebd9e22eff3d5804abf87d9b7f5ce40e97a0110fa148b87a2f958cafa0.png)
+[Contexto 4](../../assets/originals/39adc196197c5ff59598443dc7404769f4c1e0a2b38fc6ae6a488c50a5977818.png)
+[Contexto 5](../../assets/originals/ab0e90aee9eff0adcd3c20d08b6507647732bbb17111de963303c3828f69d1c1.png)
+[Contexto 6](../../assets/originals/5680f60ae015086c4de79dd12677947735dd9ce64b4bbf323ed103dab1408c15.png)
+[Contexto 7](../../assets/originals/1e0d312e0a5d7aa567ef6400b4d289bcbeddbcbd0ee9298278807fcb11f0ed18.png)
+[Contexto 8](../../assets/originals/c7c1a126d6623ed4d0f690b0dbf54bdf69fd99527824a414d94a60956a4ddd68.png)
+
