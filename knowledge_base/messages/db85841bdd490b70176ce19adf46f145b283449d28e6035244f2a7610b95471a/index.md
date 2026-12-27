@@ -3074,3 +3074,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d60e0e9d042e1611990f6fa17af921f378ed4c041355ae0b14c2efac724150f1.png)
 [Contexto 8](../../assets/originals/3e2f9bee219bab9e93a23d5cd3204c8f191342d213abf8cb00932014f65c134c.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/bb93cb93d0ec9926c7d78c0fc8609871c58d4d2e32a450546a590ab7244329f8.png)
+
+```text
+PROSPERA, [2026.12.26 20:47]
+[ Foto ]
+
+ira, [2026.12.26 20:48]
+[ Foto ]
+
+mariocosta, [2026.12.26 20:48]
+[ Foto ]
+
+Macedo, [2026.12.26 20:49]
+[ Foto ]
+
+Solange, [2026.12.26 20:49]
+[ Foto ]
+
+Macedo, [2026.12.26 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36f56dfaff191857465918b0da59d922315d203892b3e4514cca953113e0e5f9.png)
+[Contexto 2](../../assets/originals/48a262a9bbdc9beabfa5971edf1fdbfe478c9c03c7a9710429bfc9c1b9c10f69.png)
+[Contexto 3](../../assets/originals/756a207744a5f073ef3ef01ab156020511bbf28fa37fd4f89510482be23eccfc.png)
+[Contexto 4](../../assets/originals/690a3b20040dccb1c6d80b90876d434ca2b326ac72a27a51f00831a305893ae6.png)
+[Contexto 5](../../assets/originals/c8b724e09d2e4e76a34b29d91a988b5fa49d9ecced4c4c8b6123dcaa6a96218d.png)
+[Contexto 6](../../assets/originals/2ffefb2a35306ef4b0b9ca4d749114922478d257fbcf8797e6038f8ffdec742f.png)
+[Contexto 7](../../assets/originals/e2ee8ab3498aeea43e0b45ecb7a3d41c27021c441f518971fce94d5242e20717.png)
+[Contexto 8](../../assets/originals/bb93cb93d0ec9926c7d78c0fc8609871c58d4d2e32a450546a590ab7244329f8.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/0214af244a556764268ceba413b0586d58c7f83b41f9b0b382dd8a76a845c0fd.png)
+
+```text
+ira, [2026.12.26 20:46]
+[ Foto ]
+
+António Vicente, [2026.12.26 20:46]
+[ Foto ]
+
+PROSPERA, [2026.12.26 20:46]
+[ Foto ]
+
+laura, [2026.12.26 20:47]
+vamos que vamos Alexey
+
+moleiro, [2026.12.26 20:47]
+Presente para a reunião
+
+Iwurgue, [2026.12.26 20:47]
+ok
+
+PROSPERA, [2026.12.26 20:47]
+Bora pra cima James
+
+Ediney007, [2026.12.26 20:47]
+boa noite
+
+lidia, [2026.12.26 20:47]
+Alexey,és o melhor gestor👏🏻🫱🏼‍🫲🏻
+
+Fran, [2026.12.26 20:47]
+uma dúvida: recrutei 1 parceiro TIMI T3 no dia 23/12. tenho direito a 1 rodada da sorte?
+
+PROSPERA, [2026.12.26 20:47]
+[ Foto ]
+
+ira, [2026.12.26 20:48]
+[ Foto ]
+
+mariocosta, [2026.12.26 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb93cb93d0ec9926c7d78c0fc8609871c58d4d2e32a450546a590ab7244329f8.png)
+[Contexto 2](../../assets/originals/2424d7f572c848a30790a2e682ae15fd7b28395e2470c2fb5c3756fa21661130.png)
+[Contexto 3](../../assets/originals/621a2f9129f07e9ecd4c8a368c4dfb71a15c958a88ee9c11f5549efda1470825.png)
+[Contexto 4](../../assets/originals/d9682894b49a1b649ac6f76fcfbc25da9c2abf91a2ff5381f50d50829ad56ac9.png)
+[Contexto 5](../../assets/originals/24da5022aa158fd80220406cfbaab78138c66071e50fc5530af8eef1b7dcfd18.png)
+[Contexto 6](../../assets/originals/3aa77dddf3d660f788bbe7c45b66957561cd49d434d7272a758c5d9d482a6535.png)
+[Contexto 7](../../assets/originals/5c1ba29f6d375624c9004b41bd8050ff4e1d28a1571bbae97f9642a5e5cdb732.png)
+[Contexto 8](../../assets/originals/0214af244a556764268ceba413b0586d58c7f83b41f9b0b382dd8a76a845c0fd.png)
+
