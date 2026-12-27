@@ -724,3 +724,92 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/29037871fb70b0604cbb17221783507de7bd67e3dcc2625a74e72256bdfc96ad.png)
 [Contexto 9](../../assets/originals/6566a2e81d8cac43e1af2e7141bf0233181320e01bf9ecab4277852a2d7a8622.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/787bd4a20d96ca9d70ce84cda16d717b6bedeae390eb2b44c3736ecbc5c58947.png)
+
+```text
+Ferr.:, [2026.12.26 21:42]
+[ Foto ]
+
+barata, [2026.12.26 21:42]
+Show
+
+Cunha, [2026.12.26 21:43]
+Se a empresa ia de férias, porque continua a haver reuniões?
+
+Ana Petrucci, [2026.12.26 21:43]
+[ Foto ]
+
+Cunha, [2026.12.26 21:43]
+Secalhar o erro foi meu então, percebi mal.
+
+Lucas, [2026.12.26 21:43]
+[ Foto ]
+
+Lucas, [2026.12.26 21:43]
+Loja de Londrina a todo vapor nas montagens da bicicleta!
+
+A.D, [2026.12.26 21:45]
+[ Foto ]
+
+A.D, [2026.12.26 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6566a2e81d8cac43e1af2e7141bf0233181320e01bf9ecab4277852a2d7a8622.png)
+[Contexto 2](../../assets/originals/30869be9b73bc141b8f0216236576a551ff951da6c5f7e51a55b27f0ddcfc750.png)
+[Contexto 3](../../assets/originals/c717e8c3185471654bc31e2e909d5f0d55c18bde8c5dff750eac86ca0cc94751.png)
+[Contexto 4](../../assets/originals/49a413e66ec2b36979ab1995a27aab43255f3b3cfcb2fc5b3b1dfe73161bebcb.png)
+[Contexto 5](../../assets/originals/fa893bab5c6f35587835acb6b418a158368981440b401cc76de2d6ebed5443ae.png)
+[Contexto 6](../../assets/originals/c5106a60ac5e1a2c59a1d01c622ce34a3b504c6ab34232bbdcca56f6b10babc3.png)
+[Contexto 7](../../assets/originals/77b482f91011e915fa4e27ddb00af83a209b8533d1af7b04266849bed8160d5a.png)
+[Contexto 8](../../assets/originals/787bd4a20d96ca9d70ce84cda16d717b6bedeae390eb2b44c3736ecbc5c58947.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/bf0753af3b5777506208c3764fda949bbf631b91efde14c9c497388ba9789e68.png)
+
+```text
+Jéssica, [2026.12.26 21:38]
+[ Foto ]
+
+Vitorino, [2026.12.26 21:39]
+Vitorino gostei 😅
+
+kelsonn, [2026.12.26 21:40]
+[ Foto ]
+
+Gilberta, [2026.12.26 21:42]
+[ Foto ]
+
+Ferr.:, [2026.12.26 21:42]
+Top
+
+Apbonfadini, [2026.12.26 21:42]
+[ Foto ]
+
+Ferr.:, [2026.12.26 21:42]
+[ Foto ]
+
+barata, [2026.12.26 21:42]
+Show
+
+Cunha, [2026.12.26 21:43]
+Se a empresa ia de férias, porque continua a haver reuniões?
+
+Ana Petrucci, [2026.12.26 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/787bd4a20d96ca9d70ce84cda16d717b6bedeae390eb2b44c3736ecbc5c58947.png)
+[Contexto 2](../../assets/originals/d3da6cec016676e4a09d84d19fb09388c7d1c5e589a0b5843a66634c8f547f5c.png)
+[Contexto 3](../../assets/originals/a949e15e0469ae43eb33f16d3d9c89c5dc5f0bc9edf1b174af472aa55b6169ae.png)
+[Contexto 4](../../assets/originals/f9663ea36adc9092519e4d090d861d1ea8cb3c13c7ce1f2c875ddbeab3ea05b9.png)
+[Contexto 5](../../assets/originals/53c932853af3fc06089c887e12090f63e31eb543f3b830a0affa62946eeef744.png)
+[Contexto 6](../../assets/originals/d855c6cc7b47838ddbc5fee6ce94cb5c1f366c5f569d3cf63cdda4094544df2c.png)
+[Contexto 7](../../assets/originals/6d5beccd37ed5f34a8918d632f0fdc0da390a921ef094b19094b262e77581a88.png)
+[Contexto 8](../../assets/originals/bf0753af3b5777506208c3764fda949bbf631b91efde14c9c497388ba9789e68.png)
+
