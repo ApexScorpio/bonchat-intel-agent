@@ -10790,3 +10790,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7ca307247625537c140a204cc69fd5f28d3a15c5c3fc63d4323a070dee22641.png)
 [Contexto 8](../../assets/originals/8d108cc250db2db90637b889bbbb356dc8e627dcd779ad42dfd8ec8963fd9177.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/df55ce695e7c9f56ea124bcbe223be605e8c5fecea62a4199268299fb0283d27.png)
+
+```text
+carvalho, [2026.12.26 21:03]
+Olá
+
+Cristiano, [2026.12.26 21:03]
+e bike obrigado alexandra
+
+Alis, [2026.12.26 21:03]
+[ Foto ]
+
+Dennis Adones, [2026.12.26 21:03]
+🎄👏🏾🙌🏾
+
+agomedes, [2026.12.26 21:03]
+boa noite
+
+costa, [2026.12.26 21:03]
+[ Vídeo ]
+
+Odália, [2026.12.26 21:03]
+Estou N expetativa
+
+agomedes, [2026.12.26 21:03]
+feliz natal
+
+Zuleica, [2026.12.26 21:03]
+[ Foto ]
+
+Carlos Sousa, [2026.12.26 21:03]
+Boa noite
+
+Diogo, [2026.12.26 21:03]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias. Depois de terminar, o meu amigo completa a diferença e compra o equipamento T4 para ganhar rendimentos na TIMI.
+
+Max, [2026.12.26 21:03]
+sábado e domingo a bike não anda
+
+Fernando, [2026.12.26 21:03]
+Oi parceiros!
+
+Luisa, [2026.12.26 21:03]
+[ Foto ]
+
+Ilto, [2026.12.26 21:03]
+😍
+
+Olga, [2026.12.26 21:03]
+Boa noite
+
+Sara Santos, [2026.12.26 21:03]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d108cc250db2db90637b889bbbb356dc8e627dcd779ad42dfd8ec8963fd9177.png)
+[Contexto 2](../../assets/originals/760513aac3fb64efb79aa27f8fcb5ecdda8db1ffeeef453b0c3d0181eeef009c.png)
+[Contexto 3](../../assets/originals/75b59a9b6d9ffee72b2ae1d92717c1db6fb378e031d7d88354cdfaaf00feca34.png)
+[Contexto 4](../../assets/originals/8d516b9202a29dbfd6347ca847d7d83901a3c3c5a8138d5372cddff9fd1f9bf0.png)
+[Contexto 5](../../assets/originals/d557e26715c1557fd1326adfc77561a0cb56be550cd437d6e2c0ba9826691e98.png)
+[Contexto 6](../../assets/originals/1bf1a8c85ab9413e0d41d8d25747db356d7bbc06318e1bce9c9b705ccc7215e1.png)
+[Contexto 7](../../assets/originals/d217e5f88d78835f89a9a7ff2f83a5d5485fb49408157230ba21ee22f39c6f5f.png)
+[Contexto 8](../../assets/originals/df55ce695e7c9f56ea124bcbe223be605e8c5fecea62a4199268299fb0283d27.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/543bb0afeea87d4cc9f5130123c7acfd8e14eed02a8ee17caefe46c7e9f2b07c.png)
+
+```text
+MORETTO, [2026.12.26 21:02]
+[ Foto ]
+
+Alessandra, [2026.12.26 21:02]
+se for da bike, hj nao tem código
+
+Lorenzo Barili, [2026.12.26 21:03]
+boa noite
+
+Paula Morais, [2026.12.26 21:03]
+boas festas
+
+Ilto, [2026.12.26 21:03]
+[ Foto ]
+
+mary, [2026.12.26 21:03]
+[ Foto ]
+
+Josiana, [2026.12.26 21:03]
+boa noite
+
+carvalho, [2026.12.26 21:03]
+Olá
+
+Cristiano, [2026.12.26 21:03]
+e bike obrigado alexandra
+
+Alis, [2026.12.26 21:03]
+[ Foto ]
+
+Dennis Adones, [2026.12.26 21:03]
+🎄👏🏾🙌🏾
+
+agomedes, [2026.12.26 21:03]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df55ce695e7c9f56ea124bcbe223be605e8c5fecea62a4199268299fb0283d27.png)
+[Contexto 2](../../assets/originals/e2aef9f192f9b707575838e4643b6848e9f16d2b06a75a14e0d14d4cda7b338b.png)
+[Contexto 3](../../assets/originals/7c9d189ec7049f794a8a2f71a479be5dfbf6918d14979d5199041c51f32febb6.png)
+[Contexto 4](../../assets/originals/3723a2c0eeed8284ed20078888df9cc7214796c56b4874abb9f918e1eb4ef7a4.png)
+[Contexto 5](../../assets/originals/108857c442bb67f372933eb62cb619d057123bd32d642ecebb7d97c15384e916.png)
+[Contexto 6](../../assets/originals/31b1c8edd3dcb8413d670478464bf8dc4b3e5d241b9f3f50f92d8f490a139960.png)
+[Contexto 7](../../assets/originals/77cf1c1dbe371a3d0c973ef71b6834466fd9fd9715a3df1fc62648895a6436c4.png)
+[Contexto 8](../../assets/originals/543bb0afeea87d4cc9f5130123c7acfd8e14eed02a8ee17caefe46c7e9f2b07c.png)
+
