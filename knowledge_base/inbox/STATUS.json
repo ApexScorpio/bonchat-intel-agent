@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T09:10:16.308191",
+  "at": "2026-12-27T09:28:02.705599",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -7,20 +7,15 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a",
-      "frames": 1012,
-      "native_blocks": 177,
+      "scan_key": "533aa0d7e1172885ddc4ad5d0089ba8de5c98a59527408397c071ebb0c5f8e6c",
+      "frames": 983,
+      "native_blocks": 146,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_HISTORY_CAPTURE_FAILED",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a/index.md",
-      "remote_commit": "3a6bdf2a8ab563f0dbba11ad078a4f5fae7feb5f"
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -177,7 +172,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "d05a33423c4bebaa184e7362c34f571764897939a67037404e7e07436f0fe496",
@@ -192,11 +187,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.204,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 207.578
+    "elapsed_seconds": 256.735,
+    "native_batch_elapsed_seconds": 4.886,
+    "native_batch_views": 1,
+    "native_batch_messages": 6
   },
   "purpose": null,
   "scope_id": null,
@@ -3300,6 +3298,12 @@
       "channel": "TIMI-68",
       "frames": 631,
       "captured_at": "2026-12-27T03:09:52.865012"
+    },
+    {
+      "scan_key": "533aa0d7e1172885ddc4ad5d0089ba8de5c98a59527408397c071ebb0c5f8e6c",
+      "channel": "TIMI--NO.08",
+      "frames": 983,
+      "captured_at": "2026-12-27T00:51:22.396099"
     }
   ]
 }

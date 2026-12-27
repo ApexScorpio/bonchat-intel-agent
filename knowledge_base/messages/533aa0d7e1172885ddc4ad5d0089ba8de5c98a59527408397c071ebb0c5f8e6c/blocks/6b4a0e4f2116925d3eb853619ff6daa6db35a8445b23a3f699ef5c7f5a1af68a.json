@@ -1,0 +1,116 @@
+{
+  "raw_text": "keliane, [2026.12.26 16:16]\r\n[ Foto ]\r\n\r\nGênero da Cruz, [2026.12.26 16:16]\r\nboa tarde pessoal Timi\r\n\r\nCido, [2026.12.26 16:16]\r\nobrigado\r\n\r\nJessica, [2026.12.26 16:16]\r\nOk\r\n\r\nPedro Tiago, [2026.12.26 16:16]\r\nagradeço\r\n\r\nsimone, [2026.12.26 16:17]\r\n0.93\r\n\r\nManoel, [2026.12.26 16:17]\r\n0,69\r\n\r\nMarcinha, [2026.12.26 16:17]\r\no.88\r\n\r\nnuñez, [2026.12.26 16:17]\r\n[ Foto ]",
+  "raw_sha256": "0a0d29d4565a4d942a5ec60a8a4f97566684c8278cc9acd2061cd0b13bf1d1d6",
+  "native_headers": [
+    {
+      "author": "keliane",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 0
+    },
+    {
+      "author": "Gênero da Cruz",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 41
+    },
+    {
+      "author": "Cido",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 103
+    },
+    {
+      "author": "Jessica",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 141
+    },
+    {
+      "author": "Pedro Tiago",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 176
+    },
+    {
+      "author": "simone",
+      "date": "2026-12-26",
+      "time": "16:17",
+      "offset": 221
+    },
+    {
+      "author": "Manoel",
+      "date": "2026-12-26",
+      "time": "16:17",
+      "offset": 257
+    },
+    {
+      "author": "Marcinha",
+      "date": "2026-12-26",
+      "time": "16:17",
+      "offset": 293
+    },
+    {
+      "author": "nuñez",
+      "date": "2026-12-26",
+      "time": "16:17",
+      "offset": 331
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    388
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-27T05:27:57.884133",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 9,
+      "visible_controls": 8,
+      "begin_elapsed_seconds": 1.3067135000019334,
+      "frame_hash": "c6ddce061ef70d826e16bc1a41b1853fbcef8ee27af817139173d616578be39c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.0401352000044426,
+  "elapsed_seconds": 5.2741568999917945,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "3c2c6f17a25e7f5f951904e17e27c0cb27d78f9b635df515d825e13eb7880db6",
+    "after_sha256": "3c2c6f17a25e7f5f951904e17e27c0cb27d78f9b635df515d825e13eb7880db6"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "c6ddce061ef70d826e16bc1a41b1853fbcef8ee27af817139173d616578be39c",
+      "original_sha256": "6622f4531b5723d769e86c1e1f2b7165c928de08bbc6962e6c100f94f857b173"
+    }
+  ],
+  "frame_hash": "c6ddce061ef70d826e16bc1a41b1853fbcef8ee27af817139173d616578be39c",
+  "original_sha256": "6622f4531b5723d769e86c1e1f2b7165c928de08bbc6962e6c100f94f857b173",
+  "scan_key": "533aa0d7e1172885ddc4ad5d0089ba8de5c98a59527408397c071ebb0c5f8e6c",
+  "block_id": "6b4a0e4f2116925d3eb853619ff6daa6db35a8445b23a3f699ef5c7f5a1af68a",
+  "inherited_from_scan": "c4ff1162d4623dd3c28b1cd29e5e6322fddb6ab0698bfea627ea6d8ca7e736be",
+  "context_images": [
+    {
+      "frame_hash": "c6ddce061ef70d826e16bc1a41b1853fbcef8ee27af817139173d616578be39c",
+      "original_sha256": "6622f4531b5723d769e86c1e1f2b7165c928de08bbc6962e6c100f94f857b173",
+      "image": "knowledge_base/assets/originals/6622f4531b5723d769e86c1e1f2b7165c928de08bbc6962e6c100f94f857b173.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/6622f4531b5723d769e86c1e1f2b7165c928de08bbc6962e6c100f94f857b173.png",
+  "context_image_kind": "conversation_screenshot"
+}
