@@ -7426,3 +7426,228 @@ FerMatos, [2026.12.26 16:16]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941.png)
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/04023a8735e4d1ad9a6663f5e16a54676cd8aa2691081758293a3280ddb4fa05.png)
+
+```text
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+
+beto, [2026.12.26 16:16]
+Ok
+
+Alves, [2026.12.26 16:16]
+ok
+
+TIMI, [2026.12.26 16:16]
+Número da sorte de hoje:  859326 
+
+Número da sorte especial de hoje: xx.96=10 USDT
+
+Marcelino, [2026.12.26 16:16]
+certo
+
+Negrao, [2026.12.26 16:16]
+ok
+
+LUZ, [2026.12.26 16:16]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04023a8735e4d1ad9a6663f5e16a54676cd8aa2691081758293a3280ddb4fa05.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/2b5a863b6449463431f08a0be7ad1c49cb4b47e1d75c4109773c4025a752a097.png)
+
+```text
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+
+beto, [2026.12.26 16:16]
+Ok
+
+Alves, [2026.12.26 16:16]
+ok
+
+TIMI, [2026.12.26 16:16]
+Número da sorte de hoje:  859326 
+
+Número da sorte especial de hoje: xx.96=10 USDT
+
+Marcelino, [2026.12.26 16:16]
+certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b5a863b6449463431f08a0be7ad1c49cb4b47e1d75c4109773c4025a752a097.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/9c9011840c807e2c42429768513c4db41f5c2312542c7252da0b4b2aa5587e8e.png)
+
+```text
+24998386699, [2026.12.26 16:16]
+ok
+
+Almeida, [2026.12.26 16:16]
+ok
+
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+
+beto, [2026.12.26 16:16]
+Ok
+
+Alves, [2026.12.26 16:16]
+ok
+
+TIMI, [2026.12.26 16:16]
+Número da sorte de hoje:  859326 
+
+Número da sorte especial de hoje: xx.96=10 USDT
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c9011840c807e2c42429768513c4db41f5c2312542c7252da0b4b2aa5587e8e.png)
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/7e384df916ebe87ea522a566773eca2a087511a0a3b092586d1595a3df1eaff1.png)
+
+```text
+J.Silvano, [2026.12.26 16:16]
+[ Foto ]
+
+Lidi Tavares, [2026.12.26 16:16]
+Ok
+
+24998386699, [2026.12.26 16:16]
+ok
+
+Almeida, [2026.12.26 16:16]
+ok
+
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+
+beto, [2026.12.26 16:16]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e384df916ebe87ea522a566773eca2a087511a0a3b092586d1595a3df1eaff1.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/01a2b800a1a46efef0b5d58089425f02f0cb80a8a120dadd34e661969441b830.png)
+
+```text
+J.Silvano, [2026.12.26 16:16]
+[ Foto ]
+
+Lidi Tavares, [2026.12.26 16:16]
+Ok
+
+24998386699, [2026.12.26 16:16]
+ok
+
+Almeida, [2026.12.26 16:16]
+ok
+
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01a2b800a1a46efef0b5d58089425f02f0cb80a8a120dadd34e661969441b830.png)
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/fc83bad0460186c40b5b021fda0a1d730fd1840bcbcf5efaa0ef3dd74ffe3ed0.png)
+
+```text
+J.Silvano, [2026.12.26 16:16]
+[ Foto ]
+
+Lidi Tavares, [2026.12.26 16:16]
+Ok
+
+24998386699, [2026.12.26 16:16]
+ok
+
+Almeida, [2026.12.26 16:16]
+ok
+
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc83bad0460186c40b5b021fda0a1d730fd1840bcbcf5efaa0ef3dd74ffe3ed0.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/bf448b32d524e2dca258b4651d19dc6a258a811ca1979e57dce8a1055232f9d6.png)
+
+```text
+Cátia, [2026.12.26 22:35]
+[ Vídeo ]
+
+Epinto, [2026.12.26 22:35]
+[ Foto ]
+
+Cátia, [2026.12.26 22:35]
+Fantástico além dos 150 USDT também recebi a experiência T7
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf448b32d524e2dca258b4651d19dc6a258a811ca1979e57dce8a1055232f9d6.png)
+
