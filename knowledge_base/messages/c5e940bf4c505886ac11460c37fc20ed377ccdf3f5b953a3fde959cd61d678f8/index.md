@@ -1285,3 +1285,221 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/712b69e2d2fe6fbadb1ec22b07e1e5f7157762aa7fd5f89398a36043ba532d19.png)
 [Contexto 8](../../assets/originals/1c64df250a38f7bfffecc0a46db657bba6b896f0193b306723017073392a67d5.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a4d89ef1fd7a73277c2c078adebfdd868bb9500c6698ba2216bd8ec55891f57d.png)
+
+```text
+enddy, [2026.12.26 21:38]
+0,02
+
+Regivaldo, [2026.12.26 21:38]
+o meu meu esgotado os três muito rápido
+
+enddy, [2026.12.26 21:38]
+[ Foto ]
+
+Borralho, [2026.12.26 21:38]
+O meu também parou
+
+Xiomara, [2026.12.26 21:38]
+yo 00000
+
+maria quintinhas, [2026.12.26 21:38]
+esgotado
+
+Theodore, [2026.12.26 21:39]
+És tu, meu amigo. Esta é a vantagem de não lavar as mãos.
+
+Santos, [2026.12.26 21:39]
+0,38
+
+jhordan, [2026.12.26 21:39]
+O meu também
+
+Martins, [2026.12.26 21:39]
+também perdi os 2 últimos esgotados
+
+Ilto, [2026.12.26 21:39]
+perguntei quem sabe poderei ter uma oportunidade já  que deu esgotado para mim e muitos outros...kkkk
+
+angelo, [2026.12.26 21:39]
+deu logo esgotado
+
+Agnalda, [2026.12.26 21:39]
+kkkkkkkkk
+
+maria quintinhas, [2026.12.26 21:39]
+2 esgotado
+
+Ana Clara, [2026.12.26 21:39]
+não peguei nada hoje socorro
+
+Marlon Domingues, [2026.12.26 21:39]
+kkkkk
+
+Nayane, [2026.12.26 21:39]
+Peguei os três 
+Não tive sorte em nenhum kkkk
+
+De grão em grão vai dando certo 🤣
+
+FabioPires, [2026.12.26 21:39]
+Esgotado 😅
+
+Rui Santos, [2026.12.26 21:39]
+😂😂😂
+
+mychel, [2026.12.26 21:39]
+Esgotado
+
+Ana Silva, [2026.12.26 21:39]
+3 esgotados... nem um deu!!!
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:39]
+o primeiro 0.2 
+segundo esgotado 
+terceiro esgotado
+
+Sonia, [2026.12.26 21:39]
+Esgotou rápido
+
+natalia, [2026.12.26 21:39]
+0,0 😂
+
+Ferr.:, [2026.12.26 21:39]
+Kkkk
+
+Richar, [2026.12.26 21:39]
+🤪🤪
+
+CordeiroElizeu, [2026.12.26 21:39]
+esgotado
+
+maria quintinhas, [2026.12.26 21:39]
+esgotado
+
+Leonor, [2026.12.26 21:39]
+esgotado 😔
+
+Junior Almeida, [2026.12.26 21:39]
+Theodoro, faz igual ao sorteio de domingo! Cada um fala um número de 001 a 100 e você escolhe o número ganhador de 100$ dólares hahaha
+
+Silvio, [2026.12.26 21:39]
+Bem rapidinho mesmo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c64df250a38f7bfffecc0a46db657bba6b896f0193b306723017073392a67d5.png)
+[Contexto 2](../../assets/originals/1302f7a0a75e6d406e9adf70739130c7f2003a7bb0e9adfe0a861f884601989b.png)
+[Contexto 3](../../assets/originals/d92af0b139693fb34c2394b1554089b8e5bb45b7d09a4b7be7046207e4417476.png)
+[Contexto 4](../../assets/originals/600808ce12da53c504b97d85adca908e204cf97fc6c6c349850107949f96c678.png)
+[Contexto 5](../../assets/originals/374cb86248b6050a0bffab8420f1327089bcc8a86ffff855792f75f88f7d42b3.png)
+[Contexto 6](../../assets/originals/9f365fb1dd904ccd32860f333273452d57dbb75a130218eb2b966fd4146fa67b.png)
+[Contexto 7](../../assets/originals/b3bb2150590d20b672533ebfa67ccf562b166dfbd9f13b77c7f8fa7e7bc7ee52.png)
+[Contexto 8](../../assets/originals/a4d89ef1fd7a73277c2c078adebfdd868bb9500c6698ba2216bd8ec55891f57d.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a18e1f57b88e94760c1fbb4d34be4ebe1aaff50de363edc8629f05e158a81c41.png)
+
+```text
+cintia cortes, [2026.12.26 21:38]
+😂😂
+
+Tiago, [2026.12.26 21:38]
+[ Foto ]
+
+Rosamila, [2026.12.26 21:38]
+61
+
+Pedro Azevedo, [2026.12.26 21:38]
+quem ganhou 0.01 ganhou o premio
+
+Guilherme, [2026.12.26 21:38]
+[ Foto ]
+
+jprm, [2026.12.26 21:38]
+0,65
+
+João Batista, [2026.12.26 21:38]
+Está tudo certo
+
+Ferr.:, [2026.12.26 21:38]
+Mais rápido do que um ninja 🥷
+
+Rui Santos, [2026.12.26 21:38]
+azar no jogo SORTE NO AMOR 😍😍😍😂😂😂😂
+
+Sara Santos, [2026.12.26 21:38]
+1.53
+
+Olinda, [2026.12.26 21:38]
+esgotado
+
+Ncono, [2026.12.26 21:38]
+esgotado rápido demais
+
+Odália, [2026.12.26 21:38]
+003
+
+Denis Cabral, [2026.12.26 21:38]
+só quando tiver Mundial! 🤷‍♂️🙄
+
+MORETTO, [2026.12.26 21:38]
+Valeu Theodore
+
+barata, [2026.12.26 21:38]
+Nada
+
+kawã, [2026.12.26 21:38]
+o meu foi 0.91
+
+Marlon Domingues, [2026.12.26 21:38]
+meu telemóvel travou nem vi o código kkkkkk
+
+F.lopes, [2026.12.26 21:38]
+eu ganhei 00.00 (esgotado) acho que tenho direito 🤣😭🤣
+
+Paula Silva, [2026.12.26 21:38]
+eu nada
+
+Nuno Ferreira TIMI, [2026.12.26 21:38]
+😂😂😂😂😂😂😂
+
+JSoares, [2026.12.26 21:38]
+nem
+deu tempo para abrir aplicação
+
+Santiago, [2026.12.26 21:38]
+concordo contigo Rui
+
+OC, [2026.12.26 21:38]
+Então.. E 1.01 ?? Também da? 🤭
+
+enddy, [2026.12.26 21:38]
+0,02
+
+Regivaldo, [2026.12.26 21:38]
+o meu meu esgotado os três muito rápido
+
+enddy, [2026.12.26 21:38]
+[ Foto ]
+
+Borralho, [2026.12.26 21:38]
+O meu também parou
+
+Xiomara, [2026.12.26 21:38]
+yo 00000
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4d89ef1fd7a73277c2c078adebfdd868bb9500c6698ba2216bd8ec55891f57d.png)
+[Contexto 2](../../assets/originals/cf621c6d7318318a78bd23cfefd601a89c999471443a09906d3df49b18e629fd.png)
+[Contexto 3](../../assets/originals/24b1068498fb3941c02202af2de8d2d58e2122e8138e6ecf127e264db3097d69.png)
+[Contexto 4](../../assets/originals/73c80929ef0af28f4bc5991b6f741a4aefd08bd3782032428107054909682b88.png)
+[Contexto 5](../../assets/originals/1fd7204e0e7fee6e9b74750ba3b3b07bd52e9cdbfc3b1d93aff735c29df780d5.png)
+[Contexto 6](../../assets/originals/dc2093ae45e30044d3ff31665916451f42958aae3a8b34e57262767bd783815e.png)
+[Contexto 7](../../assets/originals/d16d57b4e7508c86393dd663136fb3603fd28a99dd65b687f9c05416f5a98260.png)
+[Contexto 8](../../assets/originals/a18e1f57b88e94760c1fbb4d34be4ebe1aaff50de363edc8629f05e158a81c41.png)
+
