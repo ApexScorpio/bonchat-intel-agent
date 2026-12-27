@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T09:08:57.724547",
+  "at": "2026-12-27T09:10:07.381793",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -169,7 +169,7 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "NATIVE_BATCH_LINK_NOT_CONFIRMED",
+      "error_code": "BONCHAT_HISTORY_CAPTURE_FAILED",
       "draft_exported": true,
       "native_published": true,
       "archive": "knowledge_base/messages/4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f/index.md",
@@ -196,7 +196,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 129.0
+    "elapsed_seconds": 198.657
   },
   "purpose": null,
   "scope_id": null,
