@@ -9779,3 +9779,285 @@ Dinheiro
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e622b71922b2930915f973b17f44533c6fb1dd0a6829f38169485ba1f247d1f6.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/4f5d7a461065886018b5af4009b41e41be7ec988fdb22af73cc4ef9e0e8d2077.png)
+
+```text
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+
+Teixeira, [2026.12.26 21:06]
+Gostava de poder comprar um Lego, ha muito tempo que não monto um
+
+Adaisa, [2026.12.26 21:06]
+iPhone
+
+Daisy, [2026.12.26 21:06]
+Relógio
+
+Lorenzo, [2026.12.26 21:06]
+notas de 100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f5d7a461065886018b5af4009b41e41be7ec988fdb22af73cc4ef9e0e8d2077.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/f1114d8d2f5ef75b8fd3eab244f7cddd0d59b119763fbbdfbf732bc3e01fa1d3.png)
+
+```text
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+
+Teixeira, [2026.12.26 21:06]
+Gostava de poder comprar um Lego, ha muito tempo que não monto um
+
+Adaisa, [2026.12.26 21:06]
+iPhone
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1114d8d2f5ef75b8fd3eab244f7cddd0d59b119763fbbdfbf732bc3e01fa1d3.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/fffdc61aa54a8d9dadaa80e4e6083dfb2be83ab98892cdb8af51c9b722ae88e6.png)
+
+```text
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fffdc61aa54a8d9dadaa80e4e6083dfb2be83ab98892cdb8af51c9b722ae88e6.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/a0cca8aa9cc7fb05180c3eec9b823984af4861e3c5d0eea3bdf94116afa9cd76.png)
+
+```text
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0cca8aa9cc7fb05180c3eec9b823984af4861e3c5d0eea3bdf94116afa9cd76.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/ab339f7e16890ea55287e81dc935e258aa8769168a66dc91929d0d3fe7c33e2e.png)
+
+```text
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab339f7e16890ea55287e81dc935e258aa8769168a66dc91929d0d3fe7c33e2e.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/0dffd9f7e26922cc0437553a9c43456367e4585755b76d4fdcfdd7ba39fd7a10.png)
+
+```text
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0dffd9f7e26922cc0437553a9c43456367e4585755b76d4fdcfdd7ba39fd7a10.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69.png)
+
+```text
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69.png)
+

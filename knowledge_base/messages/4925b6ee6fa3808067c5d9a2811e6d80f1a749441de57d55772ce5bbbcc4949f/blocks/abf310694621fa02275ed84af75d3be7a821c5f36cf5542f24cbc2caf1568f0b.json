@@ -1,0 +1,121 @@
+{
+  "raw_text": "Theodore, [2026.12.26 21:06]\r\nHahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.\r\n\r\nMaczuel, [2026.12.26 21:06]\r\nT7\r\n\r\nGrazielle Chaves, [2026.12.26 21:06]\r\niPhone\r\n\r\nmelo, [2026.12.26 21:06]\r\niPhone 17\r\n\r\nMiguel Ferreira, [2026.12.26 21:06]\r\niphone\r\n\r\nJoao Ursu, [2026.12.26 21:06]\r\nT6\r\n\r\nYARA VARELA, [2026.12.26 21:06]\r\nDinheiro\r\n\r\nDenis Cabral, [2026.12.26 21:06]\r\nde certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏\r\n\r\nLamy, [2026.12.26 21:06]\r\niphone 18 pro max um sonho\r\n\r\nsimone, [2026.12.26 21:06]\r\nsim",
+  "raw_sha256": "7324f863f686adca973f23d0497cf9e43ae403f28c17fd75c3c44668c7fe933f",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 0
+    },
+    {
+      "author": "Maczuel",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 135
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 170
+    },
+    {
+      "author": "melo",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 218
+    },
+    {
+      "author": "Miguel Ferreira",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 257
+    },
+    {
+      "author": "Joao Ursu",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 304
+    },
+    {
+      "author": "YARA VARELA",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 341
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 386
+    },
+    {
+      "author": "Lamy",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 489
+    },
+    {
+      "author": "simone",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 545
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    670,
+    184
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-27T08:51:22.688377",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.3211867000063648,
+      "frame_hash": "8eb4880c782c60a3f1fe7324e8db86bdb238fb76c38c82d475512d84549a77a3"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.376313200002187,
+  "elapsed_seconds": 4.776173400008702,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "fe9a5426286fbc5573261b356c58bfb46582a63f968e843fa3dfba51762145fe",
+    "after_sha256": "fe9a5426286fbc5573261b356c58bfb46582a63f968e843fa3dfba51762145fe"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8eb4880c782c60a3f1fe7324e8db86bdb238fb76c38c82d475512d84549a77a3",
+      "original_sha256": "c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69"
+    }
+  ],
+  "frame_hash": "8eb4880c782c60a3f1fe7324e8db86bdb238fb76c38c82d475512d84549a77a3",
+  "original_sha256": "c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69",
+  "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
+  "block_id": "abf310694621fa02275ed84af75d3be7a821c5f36cf5542f24cbc2caf1568f0b",
+  "context_images": [
+    {
+      "frame_hash": "8eb4880c782c60a3f1fe7324e8db86bdb238fb76c38c82d475512d84549a77a3",
+      "original_sha256": "c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69",
+      "image": "knowledge_base/assets/originals/c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69.png",
+  "context_image_kind": "conversation_screenshot"
+}
