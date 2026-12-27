@@ -4371,3 +4371,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2df00b5b4a222cbd16ddf4e05df0c50551f86607f96d2330d48642262397647d.png)
 [Contexto 8](../../assets/originals/f6d9a55aec9532a3f0707cd4767347adbdb7814aa8ff5ec8bc0078d45700a655.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/fc95362b50a2e4315ab6f412aaf7c180c1171965002db16a0690feea48ac4b54.png)
+
+```text
+José, [2026.12.26 18:36]
+[ Foto ]
+
+Infinity, [2026.12.26 18:36]
+[ Foto ]
+
+José, [2026.12.26 18:37]
+Obrigada ao amigo pela confiança em mim ao comprar um equipamento T5
+
+José, [2026.12.26 18:37]
+[ Foto ]
+
+Ana Mar, [2026.12.26 18:37]
+[ Foto ]
+
+Pedro Joveta, [2026.12.26 18:39]
+Boa noite, entrei no sorteio de 3 dias...
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8ed5167ab7191c599df5e1d5604e51dab11d69a7ae1c341d1b833783e9c2384.png)
+[Contexto 2](../../assets/originals/83312492a04e671807c8a70e7c5d7220d3dbe07e3545ef8c9d75ea803ee86ac9.png)
+[Contexto 3](../../assets/originals/f0df921b1b227986555b0aea0f4372dbcaf255a59e9d52b255d4d4375d71316b.png)
+[Contexto 4](../../assets/originals/d51c9382e0f908bc31d145944f3492a9660bb2b419de87d582f4cdfa26fa87fe.png)
+[Contexto 5](../../assets/originals/5422b6732adc912c3b9edc7916d55a8c301ff9d749c78cc8574f695307135e56.png)
+[Contexto 6](../../assets/originals/168664a070d5b585da2f5636f34ede9951cfb25f185e3783d996aadd8a0241a8.png)
+[Contexto 7](../../assets/originals/77bd75749a4e8453ed880c0ff4e015e8dedc13a98d0633d0b6b1f47d0ae5ce92.png)
+[Contexto 8](../../assets/originals/fc95362b50a2e4315ab6f412aaf7c180c1171965002db16a0690feea48ac4b54.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/a3f8886d3cc16bbfe0cfce10b8d337ceffce7ed111599bc57bc0f40ad55a3d32.png)
+
+```text
+José, [2026.12.26 18:35]
+[ Foto ]
+
+Aliona Frunza, [2026.12.26 18:35]
+[ Foto ]
+
+José, [2026.12.26 18:36]
+[ Foto ]
+
+Manuela, [2026.12.26 18:36]
+oi
+
+José, [2026.12.26 18:36]
+[ Foto ]
+
+Infinity, [2026.12.26 18:36]
+[ Foto ]
+
+José, [2026.12.26 18:37]
+Obrigada ao amigo pela confiança em mim ao comprar um equipamento T5
+
+José, [2026.12.26 18:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc95362b50a2e4315ab6f412aaf7c180c1171965002db16a0690feea48ac4b54.png)
+[Contexto 2](../../assets/originals/b9028c73d9ca90d425ec226c7bcb2929fb88bd65ff33a0d5403f0cd3cb2d93a7.png)
+[Contexto 3](../../assets/originals/8dd0b39a3a0744e8803131cd3a5ac3fc446e50da647beb35226b41635e2081ae.png)
+[Contexto 4](../../assets/originals/a0d19391b078c948519001f6ff6998424593b4251ccfabf4e657b85a015c3f23.png)
+[Contexto 5](../../assets/originals/e82132e756bf61aaf017e8c08100a188b86a7d55bbbe0b491cd42afcb455c3f5.png)
+[Contexto 6](../../assets/originals/1e22afde42a7cc8727511e59700c685791016a47b3a50651b05f7312133620f7.png)
+[Contexto 7](../../assets/originals/1c6afe96768b1149f66adfa3e19777c3557e6453519f40b4fdfd025e6c800da7.png)
+[Contexto 8](../../assets/originals/a3f8886d3cc16bbfe0cfce10b8d337ceffce7ed111599bc57bc0f40ad55a3d32.png)
+
