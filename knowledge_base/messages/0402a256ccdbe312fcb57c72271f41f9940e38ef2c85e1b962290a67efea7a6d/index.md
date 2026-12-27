@@ -6679,3 +6679,64 @@ Ok
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/df411b4aff28278d9ee6568e4d7732eb72dcc675f8740d9363b6e04efc0c1aba.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/5fd8d2f4e69fef6b76a6663d43937fe0d4b027cd24fda68e3bfb31c3a42337a8.png)
+
+```text
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+
+Jessica, [2026.12.26 16:16]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df411b4aff28278d9ee6568e4d7732eb72dcc675f8740d9363b6e04efc0c1aba.png)
+[Contexto 2](../../assets/originals/36517a7455ebaa6a5f03586d93fad367abaa080c48daabb976c2db9e956b0194.png)
+[Contexto 3](../../assets/originals/29bd4c060242f1a8619957893159da05df042b73efd804aad90a401e3bf7ae3b.png)
+[Contexto 4](../../assets/originals/a8116bfc1ea9e7206696d7563a2bb16fce551f5715f562927a83bbd7173c868b.png)
+[Contexto 5](../../assets/originals/194da2ade1e70dd95afb211322801dcf078923804f629eddb9bc5b27df908f7b.png)
+[Contexto 6](../../assets/originals/c7538bd88c89de802453ef1bbb307c30d544db936ac544a00c6e45cc61058588.png)
+[Contexto 7](../../assets/originals/ba9b88a48f399a04d5dace56673443ddd4dff685b3c35b662d08a2c44476f419.png)
+[Contexto 8](../../assets/originals/5fd8d2f4e69fef6b76a6663d43937fe0d4b027cd24fda68e3bfb31c3a42337a8.png)
+
