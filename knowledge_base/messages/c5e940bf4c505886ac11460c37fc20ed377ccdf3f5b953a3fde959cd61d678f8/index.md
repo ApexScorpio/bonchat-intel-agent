@@ -3234,3 +3234,203 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d0af0c818f24128d7440b66756bfd99bcee966b47b17111484382ad1ea656a8.png)
 [Contexto 8](../../assets/originals/02270201884c492f026ed47d032f359a7477fd998ecadf269a7b284ef650ec17.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/10dd125721055ca1d8ebd23f401ec41159c9933dad0c39056c246986944dc3b9.png)
+
+```text
+Ramos, [2026.12.26 21:34]
+sim
+
+Teixeira, [2026.12.26 21:34]
+Ou o ar da serra do açor, boa comida e boa gente
+
+Guilherme, [2026.12.26 21:34]
+[ Foto ]
+
+Helenice, [2026.12.26 21:34]
+Vem para o Porto
+
+Silvio, [2026.12.26 21:34]
+💪💪💪
+
+Nuno Rebelo, [2026.12.26 21:34]
+❤️
+
+Ilto, [2026.12.26 21:34]
+Sr. Theodore estás  convocado a apresentar-se em Portugal no 2027.
+
+Elizângela 0linda, [2026.12.26 21:34]
+1000 @%
+
+Sara Santos, [2026.12.26 21:34]
+😃
+
+Moraes, [2026.12.26 21:34]
+Somos a melhor equipe de Portugal 🇵🇹
+
+Fernanda, [2026.12.26 21:34]
+sim
+
+Issac Velozo, [2026.12.26 21:34]
+Sempre apoiando o Theodore
+
+Eduardo Viegas, [2026.12.26 21:34]
+sim
+
+Paula Silva, [2026.12.26 21:34]
+Theodore  vem passar passagem do ano membros de Portimão 😃
+
+Agnalda, [2026.12.26 21:34]
+Theodore terá de se dividir 🤣🤣
+
+Santiago, [2026.12.26 21:34]
+Graxa
+
+Ana Viegas, [2026.12.26 21:34]
+Sim
+
+Alexandra, [2026.12.26 21:34]
+Eu vou estar á espera na PERFUMARIA XANA em GOUVEiA é só escolheres  o Perfume
+
+Marlon Domingues, [2026.12.26 21:34]
+vem no brasil sentir o drama kkkkkk
+
+jefferson neves, [2026.12.26 21:34]
+Simm
+
+Albertino Costa, [2026.12.26 21:34]
+Sim
+
+Adaisa, [2026.12.26 21:34]
+sim
+
+Ana Clara, [2026.12.26 21:34]
+sim kk
+
+cintia cortes, [2026.12.26 21:34]
+Vai gostar do Algarve Theodore muitas praias 😀
+
+Dayellen, [2026.12.26 21:34]
+Uberlândia, pão de queijo com café e queijo e torrar nesse sol de 50 graus
+
+jociel soares, [2026.12.26 21:34]
+ele tem que prova é o a ai  do Brasil, que ele vai gosta
+
+Santiago, [2026.12.26 21:34]
+Publicidade
+
+agomedes, [2026.12.26 21:35]
+tem q vim a NATAL
+
+Daisy, [2026.12.26 21:35]
+Pois, são muitos convites 😁
+
+Vanessa Cardoso, [2026.12.26 21:35]
+então vamos todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02270201884c492f026ed47d032f359a7477fd998ecadf269a7b284ef650ec17.png)
+[Contexto 2](../../assets/originals/7e143022deaab171904f97b5a4febc043f65d9c7f65d2317448e49bc9f063bdd.png)
+[Contexto 3](../../assets/originals/5464d08f450a5e9570efbbe8f4b576eae1a2da05cda95041338cbaefe20d2c37.png)
+[Contexto 4](../../assets/originals/f4ec2a6eeb359c5055f10bd6c8049ec6e7e874bc26b62c43e3a4d7081710fd53.png)
+[Contexto 5](../../assets/originals/145482f1030050d4df4e73b53f82526cf7c0080feec6a198cc413c5e701d2380.png)
+[Contexto 6](../../assets/originals/ba468842510778706b8f4bb8167d263134395cb6697717ebba7357c4da4db221.png)
+[Contexto 7](../../assets/originals/be251e3a845a30cd466ba5363d5400349e380a62e108e38f334f7f0a6e778b10.png)
+[Contexto 8](../../assets/originals/10dd125721055ca1d8ebd23f401ec41159c9933dad0c39056c246986944dc3b9.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/34ec41d0aaa4d732fd0ab43ecdf8fe0ae8f7008c3eaa0f4646a68d80602c5fa9.png)
+
+```text
+Fabiana, [2026.12.26 21:33]
+tas a ser forreta
+
+Denis Cabral, [2026.12.26 21:33]
+Sim! Terá ganho os 400mil 🤑
+
+RBP, [2026.12.26 21:33]
+😅😅😅😅😅
+
+jociel soares, [2026.12.26 21:33]
+Theodore, vcvtem que vi em Portimão
+
+Marisa, [2026.12.26 21:33]
+1000%
+
+Daisy, [2026.12.26 21:33]
+Boa
+
+Sara Santos, [2026.12.26 21:33]
+Sr.Theodore a Portimão
+
+Tuany, [2026.12.26 21:33]
+também é bem vindo lá em casa
+
+carvalho, [2026.12.26 21:33]
+Portimão
+
+Ferr.:, [2026.12.26 21:33]
+[ Foto ]
+
+Lorenzo, [2026.12.26 21:33]
+vento de espinho
+
+carvalho, [2026.12.26 21:33]
+Portimão
+
+Gil, [2026.12.26 21:33]
+sim
+
+Brice Cunha, [2026.12.26 21:33]
+Aqui no Entroncamento.
+
+cintia cortes, [2026.12.26 21:33]
+Estão assustando º Theodore antes dele chegar em PT 😂
+
+Pedro Azevedo, [2026.12.26 21:33]
+concordo
+
+costa, [2026.12.26 21:34]
+Vem primeiro a Figueira da Foz
+
+Theodore, [2026.12.26 21:34]
+[ Foto ]
+
+RBP, [2026.12.26 21:34]
+[ Foto ]
+
+Abreu, [2026.12.26 21:34]
+😂
+
+AntonioBarreto, [2026.12.26 21:34]
+Sim
+
+Ramos, [2026.12.26 21:34]
+sim
+
+Teixeira, [2026.12.26 21:34]
+Ou o ar da serra do açor, boa comida e boa gente
+
+Guilherme, [2026.12.26 21:34]
+[ Foto ]
+
+Helenice, [2026.12.26 21:34]
+Vem para o Porto
+
+Silvio, [2026.12.26 21:34]
+💪💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10dd125721055ca1d8ebd23f401ec41159c9933dad0c39056c246986944dc3b9.png)
+[Contexto 2](../../assets/originals/9f95f43bcf268ef73f875d574de80a34f6ba5bafd8d60537dddaa6a0fa2b5e3d.png)
+[Contexto 3](../../assets/originals/932bdf28c5aa906e3d74e72ea5d8d8df146348be0bda75c694164d90993d429b.png)
+[Contexto 4](../../assets/originals/10e7af5ff3975a9362c0f678d0f191dc2a4d42d77d9c7c3914245b7ff19fde93.png)
+[Contexto 5](../../assets/originals/937426b4edee401d37b9875384f58a9d30d966b7893ab32604cd61856564b9ce.png)
+[Contexto 6](../../assets/originals/9297461d65bdcc63497f30e27192fa589bc42cba7ebf47d0e0a11fa44b0b067a.png)
+[Contexto 7](../../assets/originals/06aa17f530b180e61bd24bc116458c2457c7281ffe274fda0a4722c76b1bac31.png)
+[Contexto 8](../../assets/originals/34ec41d0aaa4d732fd0ab43ecdf8fe0ae8f7008c3eaa0f4646a68d80602c5fa9.png)
+
