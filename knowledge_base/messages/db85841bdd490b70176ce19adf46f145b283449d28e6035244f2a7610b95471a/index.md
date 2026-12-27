@@ -1736,3 +1736,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/955ae811b658d037571ebb362602341539365a521f6c5e0a2e10d65d6b795a06.png)
 [Contexto 8](../../assets/originals/4df5827a44e76b4d6902a2a87fe44cb32cc29f4681a1e84fb556021d08da5694.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/b39f9c3943339234b9ed3859f8746d70e5332b9c629be136b0e6249c36cbbee9.png)
+
+```text
+António Vicente, [2026.12.26 21:05]
+[ Foto ]
+
+Miguel, [2026.12.26 21:05]
+sim
+
+LUZ, [2026.12.26 21:05]
+bom noite
+
+Cleitin, [2026.12.26 21:05]
+sim
+
+Renato, [2026.12.26 21:05]
+Boa noite
+
+Meury, [2026.12.26 21:06]
+[ Foto ]
+
+Dias, [2026.12.26 21:06]
+Boa noite   familia. TiMi
+
+Cleitin, [2026.12.26 21:06]
+dolares
+
+Miguel, [2026.12.26 21:06]
+dolares
+
+Isabel Duarte, [2026.12.26 21:06]
+ola
+
+Welington, [2026.12.26 21:06]
+boa noite
+
+maria quintinhas, [2026.12.26 21:06]
+boa noite
+
+Manoel, [2026.12.26 21:06]
+viajem de férias
+
+Marie, [2026.12.26 21:06]
+Boa noite
+
+Ricardo Santos, [2026.12.26 21:07]
+[ Foto ]
+
+Neydynha, [2026.12.26 21:07]
+Presente
+
+Meury, [2026.12.26 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea676cdfe960d746589a35299b8b87ea54b469fa21566199465911dd1b05ebf2.png)
+[Contexto 2](../../assets/originals/c1d1d68492ae4228f5679aded273cdd9c35600d7a60b831b733f6f92016ba6a5.png)
+[Contexto 3](../../assets/originals/900c1fb16d89ee95495b2f00e0119f735f978e4e082b3ee2f8cf3085ecaeec6e.png)
+[Contexto 4](../../assets/originals/e8f5fbb967c05e5c5dfc6fac81e60fd66402e3a56416570fe8a4c735f6996ab0.png)
+[Contexto 5](../../assets/originals/cebf4bce3efdcbfddd68ac17a4b4121f43e7646eace54cf44a133516735dc105.png)
+[Contexto 6](../../assets/originals/69c3fb9da57ce5b42a451f3f13f106791ac06d10736b0525a8cb25c6b6b4f5e9.png)
+[Contexto 7](../../assets/originals/fb7791e6a3d89eeaf6f6a57c22084afa4c91c0b03b9f0d33379739b986824d9c.png)
+[Contexto 8](../../assets/originals/b39f9c3943339234b9ed3859f8746d70e5332b9c629be136b0e6249c36cbbee9.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/6910c70115e15a411e01db68d92bf5d6b86d8d55588bd8fc5983b97626ec1b52.png)
+
+```text
+Yolanda, [2026.12.26 21:04]
+[ Foto ]
+
+carvalho, [2026.12.26 21:04]
+Presente
+
+Mayara, [2026.12.26 21:05]
+boa noite
+
+PSantos28, [2026.12.26 21:05]
+presente
+
+stanley alberto, [2026.12.26 21:05]
+Boa noite
+
+Cleinox, [2026.12.26 21:05]
+boa noite
+
+Maria veu, [2026.12.26 21:05]
+boa noite a f
+todos
+
+Ruth, [2026.12.26 21:05]
+Boa noite
+
+Ncono, [2026.12.26 21:05]
+presente
+
+David, [2026.12.26 21:05]
+Boa noite
+
+Manoel, [2026.12.26 21:05]
+simmm
+
+Fatima, [2026.12.26 21:05]
+Boa noite a todos!
+
+Macajo, [2026.12.26 21:05]
+Boas
+
+Meury, [2026.12.26 21:05]
+🙌🏻
+
+TIMI, [2026.12.26 21:05]
+[ Foto ]
+
+TIMI, [2026.12.26 21:05]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+
+António Vicente, [2026.12.26 21:05]
+[ Foto ]
+
+Miguel, [2026.12.26 21:05]
+sim
+
+LUZ, [2026.12.26 21:05]
+bom noite
+
+Cleitin, [2026.12.26 21:05]
+sim
+
+Renato, [2026.12.26 21:05]
+Boa noite
+
+Meury, [2026.12.26 21:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa1423ac17ef30452bdb928c4f4fa6b1e04d103709d4e8b1fd1ffa6c26a47e52.png)
+[Contexto 2](../../assets/originals/d6e02d7dd15bb5eae4b763b47935eead93733bec484a151e66ff0a2d224dd835.png)
+[Contexto 3](../../assets/originals/8bfe4f646bd953613faaf7739546867cc8bb0a22a83c8e0d7b209f2b9e57f2e5.png)
+[Contexto 4](../../assets/originals/8957b946b54a18d059be4311eb218122e7cf73412bed502ce5b44ec63901a7a6.png)
+[Contexto 5](../../assets/originals/a48a66312c88e1f6d0a5755ba1c35bdaffd6eba36545f77938231f750158bd9f.png)
+[Contexto 6](../../assets/originals/b4c29a86a743a01b0f8626311d01fa7d8f5b0d3aa594a6947661ffa075add15b.png)
+[Contexto 7](../../assets/originals/d687bc79aa87c84b3bbb72772b85e9bc1a192dcedda9621fdf48b95dc9e282c6.png)
+[Contexto 8](../../assets/originals/6910c70115e15a411e01db68d92bf5d6b86d8d55588bd8fc5983b97626ec1b52.png)
+
