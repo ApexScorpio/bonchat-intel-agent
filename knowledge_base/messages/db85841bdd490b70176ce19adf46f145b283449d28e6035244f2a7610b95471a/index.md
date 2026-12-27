@@ -4665,3 +4665,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f62d670a2110e8da8b4130c390c5fcfe0fe4e0b85a735c0ccfba4ea40090e2b9.png)
 [Contexto 8](../../assets/originals/63a4da0e536bf413a394965e75f659808a63cbcbf0b3d49959336ae1f1ae152f.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/001f4465fe34f379e771e8639966b818bd6ce2cd0d1e98f46d0e2431cd3b1a5f.png)
+
+```text
+Bruno, [2026.12.26 18:03]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Diogo, [2026.12.26 18:09]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:10]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:11]
+[ Foto ]
+
+Diogo, [2026.12.26 18:11]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:11]
+Obrigada pela orientação do gestor já ajudei os membros da minha equipa a concluir a compra do equipamento
+
+Rodrigo, [2026.12.26 18:12]
+[ Foto ]
+
+TIMI, [2026.12.26 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:14]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63a4da0e536bf413a394965e75f659808a63cbcbf0b3d49959336ae1f1ae152f.png)
+[Contexto 2](../../assets/originals/49b9d8a5da3e48b180824fb2e199b25d52446f44c44b0b0e7bef1ac86dda8d81.png)
+[Contexto 3](../../assets/originals/c41b1bb2b4e693f098fd2c647b1cd5854b7ebce564cdb9a411791c965bf08106.png)
+[Contexto 4](../../assets/originals/f52a6bdb0c2bb40d399faf830cd819eb05a7a4d8bbf7442fd5834643558e0038.png)
+[Contexto 5](../../assets/originals/d6bbd0d89242c6169e2039b27ddea6f4cf25c599da0a8c607550e39eaeebe0d0.png)
+[Contexto 6](../../assets/originals/415d05a5b87bcfeecb55bfd63960d7846163d27e179325fac13c2613c8c45011.png)
+[Contexto 7](../../assets/originals/06771161c9cc63e0ebaf5f2adfd0e3d34119b9bf93d67d53c92b50bb160ecf89.png)
+[Contexto 8](../../assets/originals/001f4465fe34f379e771e8639966b818bd6ce2cd0d1e98f46d0e2431cd3b1a5f.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/fb67655769155982d9d073d773e538c1d346b29fc905c5fcd2b17590b3ffd44b.png)
+
+```text
+TIMI, [2026.12.26 17:44]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉 Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+TIMI, [2026.12.26 17:47]
+[ Foto ]
+
+TIMI, [2026.12.26 17:47]
+🎁 Neste Natal, que o calor comece ao nosso lado!
+
+🌟 Tomemos a iniciativa de oferecer aos amigos uma prenda festiva e partilhemos a alegria da época!
+
+❤️ Que o amor se transmita na equipa TIMI e que o calor chegue a mais famílias!
+
+TIMI, [2026.12.26 17:52]
+[ Foto ]
+
+TIMI, [2026.12.26 17:52]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Kamila, [2026.12.26 17:54]
+Boa tarde
+
+Bruno, [2026.12.26 18:03]
+[ Foto ]
+
+Bruno, [2026.12.26 18:03]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Diogo, [2026.12.26 18:09]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/001f4465fe34f379e771e8639966b818bd6ce2cd0d1e98f46d0e2431cd3b1a5f.png)
+[Contexto 2](../../assets/originals/b0d5c000ea10505c0257b0d62dcb5f963a49a04f8158f48b9423e0f0b7c1a21e.png)
+[Contexto 3](../../assets/originals/3a6d041b2bcd1a4c0e1a83ed2d6507c5c138dce6244f632d4a2ce419932e10e3.png)
+[Contexto 4](../../assets/originals/068d930f0eb9ec0ae7b15d9d35ce8a8e9374c28d90c99661d9051f36d9832b1f.png)
+[Contexto 5](../../assets/originals/a88ef6b9063d3d6a27ac6bf1620cdccc7de759c3569fac9439d9df65a7c598bb.png)
+[Contexto 6](../../assets/originals/dcdbf5ed9ef344e5564bbf92e98d63f20b51aec7da5aeb35a5295f733a4c45de.png)
+[Contexto 7](../../assets/originals/418bc71f5f96ba72dfef956bc47cca7ef29ca252a0eacdbba65afa9f1c439c48.png)
+[Contexto 8](../../assets/originals/9345bd3527ca3875326f022402a202b66792ee06e40fc3514f786808ce69859b.png)
+[Contexto 9](../../assets/originals/fb67655769155982d9d073d773e538c1d346b29fc905c5fcd2b17590b3ffd44b.png)
+
