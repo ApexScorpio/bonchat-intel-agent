@@ -5441,3 +5441,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c1bdec695ade62ac71ca84378bb3e48263c4ac4704e5fee8311d279bf3dd062.png)
 [Contexto 8](../../assets/originals/f34722a7134e1cd23f139f3c34722644567a9575ce43db4079a064eff8b715eb.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/e6b62e1867ec968d706f0c6b2ea0b7b0c3bd991a15ff361e31193fbccf8db7e6.png)
+
+```text
+Thais, [2026.12.26 16:21]
+[ Foto ]
+
+Yolanda, [2026.12.26 16:21]
+o melhor gestor e o Theodoro
+
+edmar, [2026.12.26 16:21]
+Será q tem roleta
+
+Max, [2026.12.26 16:21]
+[ Foto ]
+
+Patricia A, [2026.12.26 16:22]
+[ Foto ]
+
+Yolanda, [2026.12.26 16:22]
+Theodore 4000.000
+vencedor o Theodoro 💪
+
+ira, [2026.12.26 16:22]
+[ Foto ]
+
+Simoes1974, [2026.12.26 16:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,4 $
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e Abraços 😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4fa17b09d29cbc072ebfa277aec3938e699ca1f2e4819b9d974bb5ec2ffbbce6.png)
+[Contexto 2](../../assets/originals/f75a6c6718c057e135ef38182bf3a81c3615aad396ff3de5e2af9bd5ca832f29.png)
+[Contexto 3](../../assets/originals/bf7e49bf8d604da6d3b99edabee54364b3427f5c8c777b6df3e9818cc0a64cc6.png)
+[Contexto 4](../../assets/originals/8c2a9aab2ef925ad704218f182e9e8a87de418b191e07bdc0b21ad83180028c4.png)
+[Contexto 5](../../assets/originals/447674733231532b15a490bad0d230ed901f763359c0b5ee6d9caf6aa2230862.png)
+[Contexto 6](../../assets/originals/1b70a934b8a8d07f94a04dce8cf29ff4d83bf58da0e5743a13a9a1a6ee51076a.png)
+[Contexto 7](../../assets/originals/735f6ed148fb1cb20628c8bd9fdd8cf115aaeb8d7b732821f3a463e5780f7fa6.png)
+[Contexto 8](../../assets/originals/e6b62e1867ec968d706f0c6b2ea0b7b0c3bd991a15ff361e31193fbccf8db7e6.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/6b53f02879bab123888e8dc3ba9d8dd172bc791af95fba0ca688e609c5e452dc.png)
+
+```text
+Junior, [2026.12.26 16:20]
+[ Foto ]
+
+Mota, [2026.12.26 16:21]
+[ Foto ]
+
+Mota, [2026.12.26 16:21]
+[ Foto ]
+
+Yolanda, [2026.12.26 16:21]
+[ Foto ]
+
+Thais, [2026.12.26 16:21]
+[ Foto ]
+
+Yolanda, [2026.12.26 16:21]
+o melhor gestor e o Theodoro
+
+edmar, [2026.12.26 16:21]
+Será q tem roleta
+
+Max, [2026.12.26 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53521727802d71917cd24a4faf2967a1cf426870d5a710c98b4bebc3eec9bcb9.png)
+[Contexto 2](../../assets/originals/1467027798eec21d633a0d19b0e7bdacb080a4224c022a43a1fa13a46aab83a4.png)
+[Contexto 3](../../assets/originals/d3b571a064bff0d1338343a0d9c19258b4d76435735456d6cf5968366f5ebb8c.png)
+[Contexto 4](../../assets/originals/a79f86ec8164902c247e4450c4f4de057d98a84f242c3cd6666176e63622079d.png)
+[Contexto 5](../../assets/originals/3648d49542b4f50e5af507bb269ed38c7124f31e8a173fd39ff185bd80e7274f.png)
+[Contexto 6](../../assets/originals/0f40797f2b0e2450a21f037ed16b26700a491baf88a6a1475a58c28fcff16358.png)
+[Contexto 7](../../assets/originals/e22b85bc55ae89a276a41d121e693b7186f14e3c665dac52d22e8ff958c4e49d.png)
+[Contexto 8](../../assets/originals/6b53f02879bab123888e8dc3ba9d8dd172bc791af95fba0ca688e609c5e452dc.png)
+
