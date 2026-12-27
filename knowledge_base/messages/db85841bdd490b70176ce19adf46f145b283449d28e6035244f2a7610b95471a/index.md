@@ -394,3 +394,91 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/b9bb928fcef69b6592c8a4f9c7c271ade1844eb562eba89a45f045f3db38c75c.png)
 [Contexto 9](../../assets/originals/72514536adb292f7f1402331003f97121bc9c8160a8b82e25e8ba1ebc13eb34e.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/495fbb05941115d122fb74925ae034621462806b3b5ad776bd7c6e694c11db91.png)
+
+```text
+Fernando, [2026.12.26 21:58]
+[ Foto ]
+
+Yanca Miguel, [2026.12.26 21:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.26 21:58]
+[ Foto ]
+
+edmar, [2026.12.26 22:01]
+boa reunião
+
+carla, [2026.12.26 22:03]
+[ Foto ]
+
+carla, [2026.12.26 22:03]
+Meu rendimento de hoje 🙏, a preparar a minha compra do equipamento T4 antes do ano novo 💪🚴‍♀️, obrigada ao Theodore e a toda a equipa
+
+A.D, [2026.12.26 22:04]
+Fantástico realmente um bom rendimento 👏🏻👏🏻
+
+carla, [2026.12.26 22:04]
+Um dos meus objetivos
+
+MayaCesar, [2026.12.26 22:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72514536adb292f7f1402331003f97121bc9c8160a8b82e25e8ba1ebc13eb34e.png)
+[Contexto 2](../../assets/originals/0449949ac8ccbdc8bd62c4a04126a9469d8bcd4f4557502d0452c416290a383b.png)
+[Contexto 3](../../assets/originals/bd26a2edf841d95d60d333f90e2f996057f876ad048cc161f52ebf505d2a4161.png)
+[Contexto 4](../../assets/originals/1e3044a30e71169f2141d9a9cbe56625693b6b38e06c8f043370866aef2707d3.png)
+[Contexto 5](../../assets/originals/eec81873d01230f47487dc1fea81ecdb2072dfea769a237b079f617723aa20ee.png)
+[Contexto 6](../../assets/originals/5188df92c9e9b618a20653cb565705737760dc01a2efcaccc633363d66f1cfc8.png)
+[Contexto 7](../../assets/originals/e3e1db660f9e7f98fda6192e8c9bd0a737c62c5ebd6c1001ec27ac7ef57efabc.png)
+[Contexto 8](../../assets/originals/800e7fc006542eb2d545043394e4fb69a0e923fe9b5567325be4df1415b4a402.png)
+[Contexto 9](../../assets/originals/c59019a742aa8d746dfaf97483449273740d18c394d3e283b7e7dc8573316ade.png)
+[Contexto 10](../../assets/originals/495fbb05941115d122fb74925ae034621462806b3b5ad776bd7c6e694c11db91.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/3022266fef3fe17da4e0555b18c5b66bf81891430bdee8c33508c36f06fadb28.png)
+
+```text
+Infinity, [2026.12.26 21:55]
+[ Foto ]
+
+flavio, [2026.12.26 21:56]
+[ Foto ]
+
+flavio, [2026.12.26 21:57]
+minha recompensa por meu amigo colocar mais dois amigos. um ontem e um hoje.
+
+gege, [2026.12.26 21:57]
+[ Foto ]
+
+gege, [2026.12.26 21:57]
+[ Foto ]
+
+gege, [2026.12.26 21:58]
+Ajuda ele
+
+Fernando, [2026.12.26 21:58]
+[ Foto ]
+
+Yanca Miguel, [2026.12.26 21:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.26 21:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01bb6dc4e8470654bd5e2ca8634e5fa685c573dc2e55e19975c6e11fa057b961.png)
+[Contexto 2](../../assets/originals/21f6ed96bb8d93f2897125851a27db7db4f13cb64fd4eefe10b2ed371320f3f1.png)
+[Contexto 3](../../assets/originals/be19733866067a8c166006a67656f6b819b88537f7be7aa3aaec324326fc3f0f.png)
+[Contexto 4](../../assets/originals/70c3b2b6bc03ef0949219008a9e8cdb4c2d4abfc192a2e527be252c7e716e7a2.png)
+[Contexto 5](../../assets/originals/e9ac1e4d31f0ee3f70b4b5a02cb4bcaba6f7d8f97e8210c8724bdd004ecbf3d7.png)
+[Contexto 6](../../assets/originals/d34660a365ab30c2f64edb8ca4dda3054b68ac535ac8f7e19098350e580dae87.png)
+[Contexto 7](../../assets/originals/66186f3e538e48fb1f1604da29c3b11c4bc1fbc3e383bb14d42d8b385f0a78fa.png)
+[Contexto 8](../../assets/originals/3022266fef3fe17da4e0555b18c5b66bf81891430bdee8c33508c36f06fadb28.png)
+
