@@ -239,3 +239,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bdc414817137c00e263157541fd9825e8d91d6085bfbf1b6fae412b3792d296f.png)
 [Contexto 8](../../assets/originals/21517a66ff258540633d7dc386e86df926bc637abf81e7642c5651cefb94f4d8.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/25693b11a691ed90b74062e6c0ef1c98e7f6ae7276e529cc80644bde9a99180d.png)
+
+```text
+Sousa, [2026.12.26 22:37]
+Boa noite a todos, tenho uma dúvida...
+A Timi passa faturas com contribuinte dos packs T3, T4, T5 que algum parceiro tenha adquirido?
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f084e821d6d82a172d8cc6035e543ab6b09da8a4d7bb0fa37a165f43d9b8334e.png)
+[Contexto 2](../../assets/originals/f0ebd1e22f895864420ad412a454042af2ea14d58d5ba7d2dfafa9e2967f6ae2.png)
+[Contexto 3](../../assets/originals/3f086073eab083c7167d77ac49b9d33d2ec64b35918d04292c94bc9ef25393f7.png)
+[Contexto 4](../../assets/originals/279a42911bca62c3bf75b32d370631ec6818bda162d09a95c99ab511848c89cd.png)
+[Contexto 5](../../assets/originals/1253d3bcff713d88fbc59eaad4b26b80f632382ef5fb3b3f1ab76fe9c7f1e3a4.png)
+[Contexto 6](../../assets/originals/ea893fa8f5314eece07f4d99de5432aff4d0b7c416d5306c69d2b51a187683a5.png)
+[Contexto 7](../../assets/originals/78f68185c05df657f0907ecff0175d2ef4d92c4c71496a9406e589d9b7bf072b.png)
+[Contexto 8](../../assets/originals/25693b11a691ed90b74062e6c0ef1c98e7f6ae7276e529cc80644bde9a99180d.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f524b371dc39b308142a0b765082ac2995f403235731392cad8fa1597cd2273f.png)
+
+```text
+Guiomar Paiva, [2026.12.26 22:08]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.26 22:08]
+Consegui convidar um amigo para experimentar o equipamento T4 durante 3 dias.
+
+lucio, [2026.12.26 22:14]
+boa reunião...
+
+Denis Cabral, [2026.12.26 22:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.26 22:20]
+[ Foto ]
+
+Sousa, [2026.12.26 22:37]
+Boa noite a todos, tenho uma dúvida...
+A Timi passa faturas com contribuinte dos packs T3, T4, T5 que algum parceiro tenha adquirido?
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+
+Francisco, [2026.12.26 22:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25693b11a691ed90b74062e6c0ef1c98e7f6ae7276e529cc80644bde9a99180d.png)
+[Contexto 2](../../assets/originals/f08a90e9b7ad8d99fecb8a3f71d8a2089d9188dae9a2f50a702b7a5fa03d08db.png)
+[Contexto 3](../../assets/originals/65455e9c2d1f3d96e8be6aea40820c17695fb071f456f42ab135bc91bd4c021a.png)
+[Contexto 4](../../assets/originals/102ef1d36df7a6f57c12a0773b90fdb490fcb7ec37556c12e16b352ab2bd6d5f.png)
+[Contexto 5](../../assets/originals/53d86aaba41d571fa1559d00866031b510d43f2dd527378a7b0152e1a162f05d.png)
+[Contexto 6](../../assets/originals/64ba9f1dc78a7d512d2342c3cbe6570afed7a920c9989a7cd9c11b367b190b3e.png)
+[Contexto 7](../../assets/originals/fca1dd478737d28953919f31c4a763444a77c67a7df1535e82ea740147617398.png)
+[Contexto 8](../../assets/originals/f524b371dc39b308142a0b765082ac2995f403235731392cad8fa1597cd2273f.png)
+
