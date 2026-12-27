@@ -1,0 +1,109 @@
+{
+  "raw_text": "vanessa, [2026.12.26 16:16]\r\nok\r\n\r\nbeto, [2026.12.26 16:16]\r\nOk\r\n\r\nAlves, [2026.12.26 16:16]\r\nok\r\n\r\nTIMI, [2026.12.26 16:16]\r\nNúmero da sorte de hoje:  859326 \r\n\r\nNúmero da sorte especial de hoje: xx.96=10 USDT\r\n\r\nMarcelino, [2026.12.26 16:16]\r\ncerto\r\n\r\nNegrao, [2026.12.26 16:16]\r\nok\r\n\r\nLUZ, [2026.12.26 16:16]\r\nok\r\n\r\nFerMatos, [2026.12.26 16:16]\r\n[ Foto ]",
+  "raw_sha256": "c576263f121c6f3393ccdf7b00296ffd5faaceba90cc366ee0717fd85ecb4217",
+  "native_headers": [
+    {
+      "author": "vanessa",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 0
+    },
+    {
+      "author": "beto",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 35
+    },
+    {
+      "author": "Alves",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 67
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 100
+    },
+    {
+      "author": "Marcelino",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 214
+    },
+    {
+      "author": "Negrao",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 254
+    },
+    {
+      "author": "LUZ",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 288
+    },
+    {
+      "author": "FerMatos",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 319
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    536,
+    196
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-27T08:30:25.241948",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 8,
+      "visible_controls": 8,
+      "begin_elapsed_seconds": 1.2229863999964437,
+      "frame_hash": "1ff98e9037699bd60ffd4dbe030fc728ed5d88cb9620d5eae44283d351bdd1b0"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.001534900002298,
+  "elapsed_seconds": 5.256510700011859,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "19c412b6a39c1e494226fe678dcd319116b13dbaf73a6f91ae4f75bc2bac8196",
+    "after_sha256": "19c412b6a39c1e494226fe678dcd319116b13dbaf73a6f91ae4f75bc2bac8196"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "1ff98e9037699bd60ffd4dbe030fc728ed5d88cb9620d5eae44283d351bdd1b0",
+      "original_sha256": "d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941"
+    }
+  ],
+  "frame_hash": "1ff98e9037699bd60ffd4dbe030fc728ed5d88cb9620d5eae44283d351bdd1b0",
+  "original_sha256": "d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941",
+  "scan_key": "71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a",
+  "block_id": "7bae903c08a6cb12c0f2c546fd511f72cebe80b1a16e149d47a33afc15b66739",
+  "context_images": [
+    {
+      "frame_hash": "1ff98e9037699bd60ffd4dbe030fc728ed5d88cb9620d5eae44283d351bdd1b0",
+      "original_sha256": "d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941",
+      "image": "knowledge_base/assets/originals/d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d926f239b360676cddc1ac77118e62521ad2031ab68e5c1224d42219cc840941.png",
+  "context_image_kind": "conversation_screenshot"
+}
