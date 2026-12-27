@@ -7168,3 +7168,108 @@ João Batista, [2026.12.26 16:16]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e488a221d972d7b5f4f5bb851ffb89140c1a8cc41fd3152003cbc59206762723.png)
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/b3baa26c947c796cc78b15ef3acfd74c2372322d449fc0235dbb984bac7ca649.png)
+
+```text
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3baa26c947c796cc78b15ef3acfd74c2372322d449fc0235dbb984bac7ca649.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/7fcad9af1085ded3d6c9ac0122f1e2e81db7df154a4001ae52fce50364cace2c.png)
+
+```text
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fcad9af1085ded3d6c9ac0122f1e2e81db7df154a4001ae52fce50364cace2c.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/82d3580a68d2381a8041a34e25e812b0d75f4202d7cedd0d300becb9b721ee9b.png)
+
+```text
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82d3580a68d2381a8041a34e25e812b0d75f4202d7cedd0d300becb9b721ee9b.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/6008e78b86f3cb8b6aaee350c06be0eea6dc4e8f2bb88d8f97e891a1d5fe31dc.png)
+
+```text
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6008e78b86f3cb8b6aaee350c06be0eea6dc4e8f2bb88d8f97e891a1d5fe31dc.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/f1c5cc2f823fb482faeebd02f89acc49edf2000e92927e3ea7f4c5fa66908b0e.png)
+
+```text
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1c5cc2f823fb482faeebd02f89acc49edf2000e92927e3ea7f4c5fa66908b0e.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/aae2c5246c3e56a3055164fbe05aed68bd3f5323002f2b728e83e52aa695c41a.png)
+
+```text
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aae2c5246c3e56a3055164fbe05aed68bd3f5323002f2b728e83e52aa695c41a.png)
+
