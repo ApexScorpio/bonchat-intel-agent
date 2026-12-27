@@ -2426,3 +2426,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/60fec18f15fa25937eba88838dc16061f6c142fb15ffb197fb2256d900e643fd.png)
 [Contexto 8](../../assets/originals/59d333d13e9b870d038be12f61cfd1ee591f16eefdde3f589b890693806d0328.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/f124d9722c74923eaa14644adfe9c315c4b5018530c497caaf3b2f794e6a68b2.png)
+
+```text
+Ana Petrucci, [2026.12.26 20:57]
+[ Foto ]
+
+Yolanda, [2026.12.26 20:57]
+[ Foto ]
+
+Dionisia, [2026.12.26 20:57]
+[ Foto ]
+
+laura, [2026.12.26 20:57]
+[ Foto ]
+
+lidia, [2026.12.26 20:57]
+[ Foto ]
+
+Erica e Ralf, [2026.12.26 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f28df1da6d44222ea8b7764a1fcd4aa6b66f227aeac140ec9868550f069beba.png)
+[Contexto 2](../../assets/originals/6bbaa52fabc2e3dca2d2e314e230092906652ac8fc2febc3354d799f5ac890e1.png)
+[Contexto 3](../../assets/originals/a3f6ac6ddb3b03520aeaac7d530584b897e6c82f455055f7f797efc796d02246.png)
+[Contexto 4](../../assets/originals/c3e43dc2ff8a72048ba85a46fa94c230831741086317a51f26265fb1b98f33a4.png)
+[Contexto 5](../../assets/originals/a2604e99b82560e9f143244ed358d139cecb7649d4df9cbe85dc442b49c78021.png)
+[Contexto 6](../../assets/originals/f11d6ab3deb55fc365ad35c269f7d2e1eaedb955c4089a514a451a57756a7ea6.png)
+[Contexto 7](../../assets/originals/29fd0575cc605a16c00674acc0c54c54afc86a1f137d4483005d05b37299c804.png)
+[Contexto 8](../../assets/originals/f124d9722c74923eaa14644adfe9c315c4b5018530c497caaf3b2f794e6a68b2.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/5f45ea861c6ecc5edb670f845428016b5371cd0151307c23becf0eb7947f9475.png)
+
+```text
+Carla Ferreira, [2026.12.26 20:57]
+[ Foto ]
+
+Dalva stehlgens, [2026.12.26 20:57]
+apoiamos Alexey
+
+Vitorino, [2026.12.26 20:57]
+[ Foto ]
+
+Dionisia, [2026.12.26 20:57]
+[ Foto ]
+
+Ana Petrucci, [2026.12.26 20:57]
+[ Foto ]
+
+Yolanda, [2026.12.26 20:57]
+[ Foto ]
+
+Dionisia, [2026.12.26 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f124d9722c74923eaa14644adfe9c315c4b5018530c497caaf3b2f794e6a68b2.png)
+[Contexto 2](../../assets/originals/b66ec8ffa96b4cfdf842fd2cf90ef7b4f893ea3a0c479ed506c31055d80a3aee.png)
+[Contexto 3](../../assets/originals/728caa5fe4eac5555313c33fb7d7b5de9e20a3d0b6b68d56345381123f73522a.png)
+[Contexto 4](../../assets/originals/fb72e353271eefec10ca83ceb249f453a4e4567c182cc28df70ac1798b4912ca.png)
+[Contexto 5](../../assets/originals/8454a936d3005784aa3a0f2e50743ed630dde341ed4eae6cc0a9d164044ba756.png)
+[Contexto 6](../../assets/originals/d498dd51050ca828cc1a025cb6eb9fd94b0195ed116975e54d84045ac2116a61.png)
+[Contexto 7](../../assets/originals/680da5b253ec6569360f89b226c3b99bd1db159b52863e2cef313823a458a58a.png)
+[Contexto 8](../../assets/originals/5f45ea861c6ecc5edb670f845428016b5371cd0151307c23becf0eb7947f9475.png)
+
