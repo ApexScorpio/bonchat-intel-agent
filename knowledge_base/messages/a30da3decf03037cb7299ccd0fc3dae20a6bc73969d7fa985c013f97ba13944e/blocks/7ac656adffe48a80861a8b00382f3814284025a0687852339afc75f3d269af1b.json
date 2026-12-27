@@ -1,0 +1,73 @@
+{
+  "raw_text": "TIMI, [2026.12.26 21:12]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.26 21:13]\r\nMercearia NO.1198\r\n\r\nNome: Timi-no 1198 material de construção\r\n\r\nEndereço Google: https://maps.app.goo.gl/UKkUk3JzpGF5qUWQA?g_st=iw\r\n\r\nRegião: Brasil",
+  "raw_sha256": "ba20f0bfc8ac4ce443a834ad175f826889887ae50a82761113d58e9afa9e8e30",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-26",
+      "time": "21:12",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-26",
+      "time": "21:13",
+      "offset": 38
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    730,
+    224
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-27T00:04:42.467394",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 3.8346981999929994,
+      "frame_hash": "f0af7af3f2dc07ff4b78b6946124db518dfd62f010eb58a07237d4932991a0f7"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9253040000039618,
+  "elapsed_seconds": 6.644698299991433,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "ad4a22957ee7499a2a4e3fd2bc911dc2a0356cc13e4deaccbc61ddd3290804e1",
+    "after_sha256": "ad4a22957ee7499a2a4e3fd2bc911dc2a0356cc13e4deaccbc61ddd3290804e1"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f0af7af3f2dc07ff4b78b6946124db518dfd62f010eb58a07237d4932991a0f7",
+      "original_sha256": "40ef4c4c41b3dad96e6726f365b122f456e0c9ad763da01f73df14db7c1d59b2"
+    }
+  ],
+  "frame_hash": "f0af7af3f2dc07ff4b78b6946124db518dfd62f010eb58a07237d4932991a0f7",
+  "original_sha256": "40ef4c4c41b3dad96e6726f365b122f456e0c9ad763da01f73df14db7c1d59b2",
+  "scan_key": "a30da3decf03037cb7299ccd0fc3dae20a6bc73969d7fa985c013f97ba13944e",
+  "block_id": "7ac656adffe48a80861a8b00382f3814284025a0687852339afc75f3d269af1b",
+  "context_images": [
+    {
+      "frame_hash": "f0af7af3f2dc07ff4b78b6946124db518dfd62f010eb58a07237d4932991a0f7",
+      "original_sha256": "40ef4c4c41b3dad96e6726f365b122f456e0c9ad763da01f73df14db7c1d59b2",
+      "image": "knowledge_base/assets/originals/40ef4c4c41b3dad96e6726f365b122f456e0c9ad763da01f73df14db7c1d59b2.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/40ef4c4c41b3dad96e6726f365b122f456e0c9ad763da01f73df14db7c1d59b2.png",
+  "context_image_kind": "conversation_screenshot"
+}
