@@ -3434,3 +3434,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06aa17f530b180e61bd24bc116458c2457c7281ffe274fda0a4722c76b1bac31.png)
 [Contexto 8](../../assets/originals/34ec41d0aaa4d732fd0ab43ecdf8fe0ae8f7008c3eaa0f4646a68d80602c5fa9.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/9196e59c00710b762e29819cb3d330dca3af3792241d445353876e7a5e083af3.png)
+
+```text
+Sara Santos, [2026.12.26 21:32]
+já vai abalar ,do seu carrão
+
+Teixeira, [2026.12.26 21:32]
+Claro!!
+
+MLAurich, [2026.12.26 21:32]
+[ Foto ]
+
+Rui Santos, [2026.12.26 21:33]
+tiraste foto do meu carro?
+
+Boy on Fleek, [2026.12.26 21:33]
+yessss
+
+Abreu, [2026.12.26 21:33]
+concordo
+
+Arlete, [2026.12.26 21:33]
+sim
+
+Odália, [2026.12.26 21:33]
+Vomos Sim. Portugal
+
+Sílvia Diogo, [2026.12.26 21:33]
+Pode ficar cá em casa se vier ao Algarve 🥰
+
+costa, [2026.12.26 21:33]
+👏👏👏👏😂
+
+cintia cortes, [2026.12.26 21:33]
+😂😂
+
+Ferr.:, [2026.12.26 21:33]
+[ Vídeo ]
+
+Cláudia, [2026.12.26 21:33]
+Boa Noite!
+
+Bruno, [2026.12.26 21:33]
+😂😂😂😂
+
+Nunes, [2026.12.26 21:33]
+com certeza
+
+Solange, [2026.12.26 21:33]
+Com certeza !!!!
+
+Vanessa Cardoso, [2026.12.26 21:33]
+podes vir a serra da estrela
+
+Helenice, [2026.12.26 21:33]
+Vem sim que pago seu jantar
+
+heliodoro, [2026.12.26 21:33]
+Theodore primeiro vem conhecer a Praia da Rocha
+
+Ferr.:, [2026.12.26 21:33]
+O carro já está aí 
+Vamos
+Busca-lo
+Ao aeroporto
+
+Carlos Brandão, [2026.12.26 21:33]
+😅😅😅😅💪💪
+
+fernanda, [2026.12.26 21:33]
+✌SIM
+
+Fabiana, [2026.12.26 21:33]
+tas a ser forreta
+
+Denis Cabral, [2026.12.26 21:33]
+Sim! Terá ganho os 400mil 🤑
+
+RBP, [2026.12.26 21:33]
+😅😅😅😅😅
+
+jociel soares, [2026.12.26 21:33]
+Theodore, vcvtem que vi em Portimão
+
+Marisa, [2026.12.26 21:33]
+1000%
+
+Daisy, [2026.12.26 21:33]
+Boa
+
+Sara Santos, [2026.12.26 21:33]
+Sr.Theodore a Portimão
+
+Tuany, [2026.12.26 21:33]
+também é bem vindo lá em casa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34ec41d0aaa4d732fd0ab43ecdf8fe0ae8f7008c3eaa0f4646a68d80602c5fa9.png)
+[Contexto 2](../../assets/originals/18226693b8b52087561b86181a0cb82cd2ed1baa6243c10b30c71dc5531e9d0b.png)
+[Contexto 3](../../assets/originals/9b1224383e79eb3e2f2a7f56bbcae6e6b1062167bdf589a1cd5f0876f615b338.png)
+[Contexto 4](../../assets/originals/15beb5f165a3d0d688007e05d762e691cab2fa52b9fdcf1b3837eee0b11059b8.png)
+[Contexto 5](../../assets/originals/4be412d3b62de396c43f05aaa59244a72c7b51e4480f383f6c3ae3c305f54579.png)
+[Contexto 6](../../assets/originals/4afd6657a28d9c1f24d55c3af1b5b063f0191eb6af6548694a02858103eda3e7.png)
+[Contexto 7](../../assets/originals/5a7bc76ac89efe3b269c337416818dadb8a7b15bd58298bc128233997b3f0d28.png)
+[Contexto 8](../../assets/originals/9196e59c00710b762e29819cb3d330dca3af3792241d445353876e7a5e083af3.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/5171cf64a341a310803b256d433f00470732bfbde054504e0ee472d066ebf365.png)
+
+```text
+rego, [2026.12.26 21:32]
+sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+carvalho, [2026.12.26 21:32]
+Sim
+
+luiza, [2026.12.26 21:32]
+sim
+
+Fernando, [2026.12.26 21:32]
+Boss, está convidado para jantar aqui em casa.
+
+teresa, [2026.12.26 21:32]
+Sim
+
+MLAurich, [2026.12.26 21:32]
+sim
+
+Alicia, [2026.12.26 21:32]
+Não só de portugal, mas do Brasil também
+
+Joel ferros, [2026.12.26 21:32]
+sim
+
+maria quintinhas, [2026.12.26 21:32]
+💪
+
+edgar, [2026.12.26 21:32]
+Si
+
+joao pedro, [2026.12.26 21:32]
+Sim
+
+Ilto, [2026.12.26 21:32]
+😃😃😃
+
+Jacyra Sebastião, [2026.12.26 21:32]
+😂😂
+
+Marta Domingos, [2026.12.26 21:32]
+sim
+
+Nuno Ferreira TIMI, [2026.12.26 21:32]
+[ Foto ]
+
+Daisy, [2026.12.26 21:32]
+Sim, estamos ansiosos pela vinda do Theodore
+
+natalia, [2026.12.26 21:32]
+Sim
+
+Bruno Ferreira, [2026.12.26 21:32]
+sim
+
+cintia cortes, [2026.12.26 21:32]
+Kkkkk
+
+Rafaela, [2026.12.26 21:32]
+Sim
+
+Theodore, [2026.12.26 21:32]
+Então já não vou.
+
+Helia Correia, [2026.12.26 21:32]
+sim
+
+Sara Santos, [2026.12.26 21:32]
+já vai abalar ,do seu carrão
+
+Teixeira, [2026.12.26 21:32]
+Claro!!
+
+MLAurich, [2026.12.26 21:32]
+[ Foto ]
+
+Rui Santos, [2026.12.26 21:33]
+tiraste foto do meu carro?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9196e59c00710b762e29819cb3d330dca3af3792241d445353876e7a5e083af3.png)
+[Contexto 2](../../assets/originals/62c1c3091dbf5a464d45948f8330326d98f9ff34855fb8d9b76fea0aae0fa9e9.png)
+[Contexto 3](../../assets/originals/2b4aa1742fcd657d8fadcd3b28987e9ff43fc40c545a8e57c210e455dc7c5048.png)
+[Contexto 4](../../assets/originals/27db7324937c31c748f3406155400046ff975fc44091295cccec86a3c2b5e8e6.png)
+[Contexto 5](../../assets/originals/33a93d9f22e0b264adde9ec852475b73b4c88f95ae4fd58f5f79565a932b907d.png)
+[Contexto 6](../../assets/originals/05a76ed36a0ac2c1d2d1ebf787142a2c48ead559d144a70bb5f52bab0d636d8f.png)
+[Contexto 7](../../assets/originals/6a08502c49a6659c241b0ebaf088653f4eb87fe29fd85d8d3ab27b876ef3a993.png)
+[Contexto 8](../../assets/originals/5171cf64a341a310803b256d433f00470732bfbde054504e0ee472d066ebf365.png)
+
