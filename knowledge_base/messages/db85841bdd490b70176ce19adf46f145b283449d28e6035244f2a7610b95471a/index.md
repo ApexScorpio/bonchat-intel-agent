@@ -1527,3 +1527,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e1b1843655e79718502b656ff9e4a2c3e8a099713d6b09eacf256e03841c7e3c.png)
 [Contexto 8](../../assets/originals/b83a165cf0e97502b6b0316f0de5c25098369ed1dab90d7cd6ef67e1972ea522.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/c37af21704ff50c126e634cef47b31d2135c741b5bb3fffaa5b028f7f429c57d.png)
+
+```text
+Odália, [2026.12.26 21:09]
+[ Foto ]
+
+Meury, [2026.12.26 21:10]
+todos gestores estão de parabéns porém só um irar ganha o prêmio mais isso não quer dizer que um e melhor que o outro que Deus abençoe a todos ❤️🥹
+
+Pedro Santos, [2026.12.26 21:10]
+boa noite
+
+Luís Palmilha, [2026.12.26 21:10]
+Ola
+
+Rodrigues, [2026.12.26 21:11]
+presente
+
+Luhelen, [2026.12.26 21:11]
+presente
+
+Luhelen, [2026.12.26 21:11]
+boa noite
+
+Conceição, [2026.12.26 21:11]
+[ Foto ]
+
+Joana Rocha, [2026.12.26 21:11]
+Boa noite
+
+ekira, [2026.12.26 21:11]
+[ Foto ]
+
+Gray Mercer, [2026.12.26 21:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/439ead85263772667bf13918ffcbf009cc64d08b3c333175bc2c11643d2d6af9.png)
+[Contexto 2](../../assets/originals/fefb91505efc7c5a25115dfa20b8ed4dbc4489a6c73af45d3711f1abd6eecd0e.png)
+[Contexto 3](../../assets/originals/06da7b2f290c868120142d9f38cc3fb5c382c592426f4061d28c43cafb8b66b0.png)
+[Contexto 4](../../assets/originals/f8ea8ce0cbc21125d3d8330e15e730e524a28db8d8664b0f10fd7798fc8f5149.png)
+[Contexto 5](../../assets/originals/c7aa1a46484929fd2099acc3967ec3005e0cafb682332f08b3a3e93f6cf86fb7.png)
+[Contexto 6](../../assets/originals/a91ebce425d4f610bdf0c051b3c8a7db07b8e39820199bfd0ef19372aa164823.png)
+[Contexto 7](../../assets/originals/e15ca95a460146e9c892fa6847c672ef34aca3e28cfdae6948a90e1e23b6ae63.png)
+[Contexto 8](../../assets/originals/fe1c83271826da214b51a0597094993c1a910612e1071c43489231b59f12c4b9.png)
+[Contexto 9](../../assets/originals/c37af21704ff50c126e634cef47b31d2135c741b5bb3fffaa5b028f7f429c57d.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/ff168aadbd187f11dfe2d632978f3ed39f4d92394e552b1effe7a13372584bf9.png)
+
+```text
+Marcos, [2026.12.26 21:08]
+[ Foto ]
+
+Mara caseiro, [2026.12.26 21:08]
+[ Foto ]
+
+Marcos, [2026.12.26 21:08]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Cleitin, [2026.12.26 21:09]
+Obrigado
+
+Miguel, [2026.12.26 21:09]
+Obrigado
+
+Roseli, [2026.12.26 21:09]
+0.52
+
+ira, [2026.12.26 21:09]
+[ Foto ]
+
+Odália, [2026.12.26 21:09]
+[ Foto ]
+
+Meury, [2026.12.26 21:10]
+todos gestores estão de parabéns porém só um irar ganha o prêmio mais isso não quer dizer que um e melhor que o outro que Deus abençoe a todos ❤️🥹
+
+Pedro Santos, [2026.12.26 21:10]
+boa noite
+
+Luís Palmilha, [2026.12.26 21:10]
+Ola
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb3ab2fedd5601abd9385a89650d4c8affc2c536123c4f165fd7f8fa937c1999.png)
+[Contexto 2](../../assets/originals/740c964bc3189fbe921bab774c250f901c42eec690a57acc164b324189041acb.png)
+[Contexto 3](../../assets/originals/d8b1b74e6821c6101fbc77fa626f58325aaf57d574d96f35a2ba185834286d39.png)
+[Contexto 4](../../assets/originals/b054f92cdaffe91111744064bfe7bb73e0c327bd959bf116601c6f570f6b9f4c.png)
+[Contexto 5](../../assets/originals/00e632c3bae89ca61c92efc1e05ff2aa03df73afb5a56cfe9e30cfdfc6db5b2e.png)
+[Contexto 6](../../assets/originals/38331977cc141682d5ae9dec9cc5b32f0e516197de91d4a8a7fea0c5754b9981.png)
+[Contexto 7](../../assets/originals/91be0b36bba5b77b19b8fad80cebf370c972799fd941f9e2256bdbb63617f341.png)
+[Contexto 8](../../assets/originals/38efb62f3a16d0d29ccdfc84347b0667bb0fd633059eda8556acecde5ca01aa4.png)
+[Contexto 9](../../assets/originals/ff168aadbd187f11dfe2d632978f3ed39f4d92394e552b1effe7a13372584bf9.png)
+
