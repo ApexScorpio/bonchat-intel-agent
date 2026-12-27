@@ -2926,3 +2926,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1776f0c5aadde64dcb7255d632228983462d95b9be3e7a6eeb5dfd52d274db1a.png)
 [Contexto 8](../../assets/originals/c3e4e2cb64fa4076559ca105eca8a319a48c8efe9dce0bebd89395cd3371c6f5.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/a6dee8aee7a64ebdd0d043eadd35e2717302d28a9a95b6f7f8c33aad6f2bd2e8.png)
+
+```text
+laura, [2026.12.26 20:52]
+[ Foto ]
+
+laura, [2026.12.26 20:53]
+[ Foto ]
+
+Duarte, [2026.12.26 20:53]
+[ Foto ]
+
+laura, [2026.12.26 20:53]
+[ Foto ]
+
+Brys177, [2026.12.26 20:53]
+[ Foto ]
+
+Duarte, [2026.12.26 20:53]
+Ajudei um amigo a participar no período de experiência da TIMI
+
+Valentyn, [2026.12.26 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36d2ae62503bb2d20312baa43f9f2d77864aafed3389c97b71742c28ce0bb7d6.png)
+[Contexto 2](../../assets/originals/db67784c492711824bd7a7706e9338c0441ec9e5cef08a2fbb1e20895b5e84f1.png)
+[Contexto 3](../../assets/originals/55324bd5135972f843d03022e9decb4630b0145b78f2b70b8d3e53ebd522cb14.png)
+[Contexto 4](../../assets/originals/60e50fba57a5c9722a14b75691344f56741643690d451969ae7ab332a635bd15.png)
+[Contexto 5](../../assets/originals/c6a9677543cf8c17a1439466ea62b05aa0c093a54269a29285308a17dbf05c98.png)
+[Contexto 6](../../assets/originals/7caca9d953e7ad61cf0238d60a8551bb577fab20bf98c08531536c6893de6307.png)
+[Contexto 7](../../assets/originals/2aa17e762adc7b168f32a2e9b8a7e81dea7f43f085ed7d344ac37adbf6765787.png)
+[Contexto 8](../../assets/originals/a6dee8aee7a64ebdd0d043eadd35e2717302d28a9a95b6f7f8c33aad6f2bd2e8.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/529015c048e970025c348ea34882476a3ef3f4a82d60dc2df837f75312ad3176.png)
+
+```text
+Emanoelle, [2026.12.26 20:50]
+[ Foto ]
+
+Solange, [2026.12.26 20:51]
+[ Foto ]
+
+Fran, [2026.12.26 20:52]
+[ Foto ]
+
+kawã, [2026.12.26 20:52]
+boa noite
+
+sirlene, [2026.12.26 20:52]
+[ Foto ]
+
+laura, [2026.12.26 20:52]
+[ Foto ]
+
+laura, [2026.12.26 20:53]
+[ Foto ]
+
+Duarte, [2026.12.26 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6dee8aee7a64ebdd0d043eadd35e2717302d28a9a95b6f7f8c33aad6f2bd2e8.png)
+[Contexto 2](../../assets/originals/6897ba9ac7b7877dfcc92c04419270af92317584b846c5e484bafe498a5efc0c.png)
+[Contexto 3](../../assets/originals/e6ff2b0406cdc42d0b02508695510e2b9b5837166633668e460bec5b06a095d7.png)
+[Contexto 4](../../assets/originals/7bd753d78768adde7e950367f34d7b6639158f45f226c299c0961e127a8a6abe.png)
+[Contexto 5](../../assets/originals/3b154a28e8243f8a0b83e42f9a9d1034b151d98c2265d96e95cbe24c09628a59.png)
+[Contexto 6](../../assets/originals/bc9a080b11b32cbd6278e0665453ebc3720e1c24772b55a1e90b913e6075160f.png)
+[Contexto 7](../../assets/originals/554a15e83160f496def07497e1ce4be9f372ec2fa4dbadb11002c5761a46fe6c.png)
+[Contexto 8](../../assets/originals/529015c048e970025c348ea34882476a3ef3f4a82d60dc2df837f75312ad3176.png)
+
