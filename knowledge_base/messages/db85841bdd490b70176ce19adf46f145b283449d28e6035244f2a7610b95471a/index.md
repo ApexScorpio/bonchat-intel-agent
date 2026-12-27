@@ -4299,3 +4299,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2fe8b6180963323b012cab21464860aa2c73e1244739542b0be7cd22457ff823.png)
 [Contexto 8](../../assets/originals/8b9fdbbe34672917a1bc36ea2ebe44d2f722151689cecc31f4cbda6796fc80ad.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/80864fe1e28dc1d80adb00d7aad5ff1dc236d43fdad8be42ab4d24d24afee35b.png)
+
+```text
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+TIMI, [2026.12.26 18:41]
+[ Foto ]
+
+TIMI, [2026.12.26 18:41]
+🎄 Uma prenda pode aproximar as pessoas, e um gesto de carinho pode aquecer o coração!
+
+🌟 Vamos partilhar ativamente as prendas de Natal e levar a alegria aos amigos!
+
+❤️ Que o calor da TIMI chegue a cada recanto que merece ser valorizado!
+
+viana, [2026.12.26 18:42]
+[ Foto ]
+
+pedrini, [2026.12.26 18:44]
+boa noite Família timi
+
+José, [2026.12.26 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd83a2da03b45a578438c1b2e322c8f3a0ac2d5b16cf24a77194da557bca0a6b.png)
+[Contexto 2](../../assets/originals/ed2743a44a179db67e8e64e3d01a7e27d9fa2fa06618ac8940f99f375b69c6ae.png)
+[Contexto 3](../../assets/originals/5f1af3c5a7a975f1eab4b27f9571c820cbeffb1a85bc43326d58ec2e4e20d368.png)
+[Contexto 4](../../assets/originals/5bd9b2d2412dd1cfc2d2793a4cf6330865d9431431d1158a03ba9d40ef25797d.png)
+[Contexto 5](../../assets/originals/b4d5e5aaee0970e38896370664ffd050073c71dcd4518e176fc903aa348dd5d6.png)
+[Contexto 6](../../assets/originals/8e96dea0f9ec9ffc0d0e16aa22382487c14d0b9fb4f5e4892f3a163b868b7c5e.png)
+[Contexto 7](../../assets/originals/10d5dea357bd4c37acbe23064e2884d0497c7d0a5771154b4da06b56ba624a6e.png)
+[Contexto 8](../../assets/originals/80864fe1e28dc1d80adb00d7aad5ff1dc236d43fdad8be42ab4d24d24afee35b.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/f6d9a55aec9532a3f0707cd4767347adbdb7814aa8ff5ec8bc0078d45700a655.png)
+
+```text
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+
+PROSPERA, [2026.12.26 18:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f8bc41ff1eb4028cfca9e2f3611c51baa8fb419abc368cfc49307880bd36506.png)
+[Contexto 2](../../assets/originals/fffa2e2f1e6b8777b788ef8876e5031ca910f475193157500573c8325a15cd98.png)
+[Contexto 3](../../assets/originals/bbb93511ad6bde0073669c373d6855b63ca219fa9e68fdbad6a316b38f4802e0.png)
+[Contexto 4](../../assets/originals/b321938eb14a13f7c7ee2d4183ba48ce7f7a91be7950a11c83b61b5273d4e78f.png)
+[Contexto 5](../../assets/originals/efe74f7e779ae3e64793b42e1d8a2ed3f32deed577eecc2e2da272a7dee50c27.png)
+[Contexto 6](../../assets/originals/fbf2d3678d853081bb7a042c8e53e3a8be4fa26488b57fdda4a41872b7f2760a.png)
+[Contexto 7](../../assets/originals/2df00b5b4a222cbd16ddf4e05df0c50551f86607f96d2330d48642262397647d.png)
+[Contexto 8](../../assets/originals/f6d9a55aec9532a3f0707cd4767347adbdb7814aa8ff5ec8bc0078d45700a655.png)
+
