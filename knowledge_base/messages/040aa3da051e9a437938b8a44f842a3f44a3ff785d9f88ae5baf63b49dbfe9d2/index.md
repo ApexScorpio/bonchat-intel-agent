@@ -6438,3 +6438,72 @@ keliane, [2026.12.26 16:16]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/dc775bc36692a7d18da78ffaece4e88a5436c285f524baf011f5455fcf265366.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/b0257de059dce564af1f1f52ee42c9a804a1f5f63e117c68d875c55e2af8bdb1.png)
+
+```text
+Alves, [2026.12.26 16:16]
+ok
+
+TIMI, [2026.12.26 16:16]
+Número da sorte de hoje:  859326 
+
+Número da sorte especial de hoje: xx.96=10 USDT
+
+Marcelino, [2026.12.26 16:16]
+certo
+
+Negrao, [2026.12.26 16:16]
+ok
+
+LUZ, [2026.12.26 16:16]
+ok
+
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+
+penhor, [2026.12.26 16:16]
+0,34$
+
+Duda, [2026.12.26 16:16]
+0.29 obrigada
+
+João Batista, [2026.12.26 16:16]
+1.03
+
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc775bc36692a7d18da78ffaece4e88a5436c285f524baf011f5455fcf265366.png)
+[Contexto 2](../../assets/originals/673cc3dbb75de17c62572c07b38139c549a3824bbbd68a3ff9a4d3f48ab27f13.png)
+[Contexto 3](../../assets/originals/fc74eb42d08383a76a11025d801e380458bfbd87953d2f301515b38e75ea17c3.png)
+[Contexto 4](../../assets/originals/30dfd230b7209c2b87b5420dcd3c87b2a6d342dfa9f3bdb87e6b9b4258dd2d7f.png)
+[Contexto 5](../../assets/originals/55d531cafda06886d49ddf53ce6398eb7a5f528818ed0f7c53383017368989b9.png)
+[Contexto 6](../../assets/originals/a02e432bd3d6d491011e95c8b7b767d99f8b0da85af9c6b71103d31731b6bd7b.png)
+[Contexto 7](../../assets/originals/dc1ca6dc156c43dc7b8fda7fc8bb64c7619fdd2d3becabc8ab8e287322ae79ef.png)
+[Contexto 8](../../assets/originals/b0257de059dce564af1f1f52ee42c9a804a1f5f63e117c68d875c55e2af8bdb1.png)
+
