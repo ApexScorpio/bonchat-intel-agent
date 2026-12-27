@@ -2565,3 +2565,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/291abc4b84be2a01a7efaf5493ec06990eaf48d42207f15b2852a9ec68e8a1ae.png)
 [Contexto 8](../../assets/originals/0495ca7bd00c43b7fa6a2653cb9b773fc9671236652ed63e618a77298c6dcb59.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/b72879ac92332fea172b99bb65a2e7f6a058cf6de377e384dcc5a9ac702445d6.png)
+
+```text
+lidia, [2026.12.26 20:56]
+[ Foto ]
+
+Nádia, [2026.12.26 20:56]
+[ Foto ]
+
+kelsonn, [2026.12.26 20:56]
+[ Foto ]
+
+Dionisia, [2026.12.26 20:56]
+[ Foto ]
+
+Carla Ferreira, [2026.12.26 20:56]
+[ Foto ]
+
+kelsonn, [2026.12.26 20:56]
+[ Foto ]
+
+mariocosta, [2026.12.26 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0495ca7bd00c43b7fa6a2653cb9b773fc9671236652ed63e618a77298c6dcb59.png)
+[Contexto 2](../../assets/originals/43669ce9d77a516fc02d7b98043911c089db30dd5eded833fe86c448f8063961.png)
+[Contexto 3](../../assets/originals/9abba2b8d4ed3c217859cdfae0cfa9f1d13883e1e7b7314f942a455cec276af8.png)
+[Contexto 4](../../assets/originals/3d007d3ecddff94ca2c92c78402ae397e2ac6395ba2bdd81ae75214656ae3960.png)
+[Contexto 5](../../assets/originals/eb601666a8b140317f4229ad3c4f53110fc16446b7f249b26569a2404394b15a.png)
+[Contexto 6](../../assets/originals/5409daeed14d3fc1d592d1c384e47cce03238c1cea971104835f7c708bb16b62.png)
+[Contexto 7](../../assets/originals/14c58d914c8a2570e82d82a9a14a414804d005974928a4df0bd9077c477fca96.png)
+[Contexto 8](../../assets/originals/2dd66c5cb7034976821d8d7fe9aec6f9fff4eb873c9cf345f93508e5af8e2171.png)
+[Contexto 9](../../assets/originals/b72879ac92332fea172b99bb65a2e7f6a058cf6de377e384dcc5a9ac702445d6.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/a1a2ae58c1936812b7174bbdd12be9d0dfe63b99f9003148e59c7bd28d91d242.png)
+
+```text
+kelsonn, [2026.12.26 20:56]
+[ Foto ]
+
+kelsonn, [2026.12.26 20:56]
+[ Foto ]
+
+Dionisia, [2026.12.26 20:56]
+[ Foto ]
+
+lidia, [2026.12.26 20:56]
+[ Foto ]
+
+Nádia, [2026.12.26 20:56]
+[ Foto ]
+
+kelsonn, [2026.12.26 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b72879ac92332fea172b99bb65a2e7f6a058cf6de377e384dcc5a9ac702445d6.png)
+[Contexto 2](../../assets/originals/828cf9b61a70d78534eac44bca79cb97b721070a1bbe071d54891958037acf6e.png)
+[Contexto 3](../../assets/originals/c5dde7127d5bc12ff669c1ee492a014176dd362ae71820cc1ea5c29fd39f674d.png)
+[Contexto 4](../../assets/originals/b8150562a927af9fb3b4219d8792c9ae19c48444251df5774b0f571c066b5768.png)
+[Contexto 5](../../assets/originals/64c92a6b993cfcc0dca852cca53ba26b99722327e66bd412cf2ebf74220ed716.png)
+[Contexto 6](../../assets/originals/5918d6df9319645c0d8c5fa1b8188769c45aff228aa01ed2fb40b6fbe128e648.png)
+[Contexto 7](../../assets/originals/6a257c1e21016138ee875eee7b8e40e35b821124b2446fcce4315064c22c96eb.png)
+[Contexto 8](../../assets/originals/a1a2ae58c1936812b7174bbdd12be9d0dfe63b99f9003148e59c7bd28d91d242.png)
+
