@@ -2292,3 +2292,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/75e7f7ee3fcce224ebc4da20b14e9e509538e85b0832bed59bdb671e47f31433.png)
 [Contexto 8](../../assets/originals/7a05ed840ed1dd1e117047c005fcaec7453026209865e4df847409346aec456a.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/e7c6ebcc3f7eb0d26ef1916c46e4882c4f4ebf42663c78df0ccc616b8ffc8e2e.png)
+
+```text
+Beatriz, [2026.12.26 11:34]
+[ Foto ]
+
+Beatriz, [2026.12.26 11:35]
+Está tudo pronto. Dentro de momentos já se pode comprar o pacote de boas-vindas para novos membros.
+
+Bruno, [2026.12.26 11:35]
+[ Foto ]
+
+Fátima Pires, [2026.12.26 11:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 11:41]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 11:41]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.26 11:46]
+primeiro tem de levantar da Timi para sua carteira pessoal e depois recarregar no Timi mall
+
+Saninho, [2026.12.26 11:46]
+Pro seu OKX Kraken ou outro. Ao sacar "perde" 25% de taxa de levantamento depois recarrega na timi mall
+
+Marcos, [2026.12.26 11:56]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 12:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a05ed840ed1dd1e117047c005fcaec7453026209865e4df847409346aec456a.png)
+[Contexto 2](../../assets/originals/74c227c8495dacff4a5980baca82dd5475da8d46727b67dae813e834c4b7f0e6.png)
+[Contexto 3](../../assets/originals/943f7833b4931665949833a68fb95df38f71f3e64984318071ae2eaa54bc942b.png)
+[Contexto 4](../../assets/originals/7498dd9d9e138eae31cd54638290400c9077943a3310ad02e0a3e6d59675d5e8.png)
+[Contexto 5](../../assets/originals/454e93ce2a5085d18f2cb3e5587cc479a18a9ec3922e3ba239aa38f8eca0301d.png)
+[Contexto 6](../../assets/originals/a7ac7241ecd78e52ec4b12eaab072d97228dd0e1208395ea0c2b8b69989b36c7.png)
+[Contexto 7](../../assets/originals/a16f1e4300951f74705ffc554c1dc8117490b8027a335751b6a5f62bbe45c1c8.png)
+[Contexto 8](../../assets/originals/e7c6ebcc3f7eb0d26ef1916c46e4882c4f4ebf42663c78df0ccc616b8ffc8e2e.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/45555e37141384a057972708e0711ca9f0ad8fb925eaf6cf04beeda206a20479.png)
+
+```text
+Eunice, [2026.12.26 11:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 11:23]
+Pode primeiro levantar os fundos e depois depositá-los na TIMI Mall.
+
+Cátia, [2026.12.26 11:28]
+[ Foto ]
+
+Cátia, [2026.12.26 11:29]
+[ Foto ]
+
+paka, [2026.12.26 11:30]
+Olá, boa tarde a todos. 
+é possível carregar a MALL com valores que está na TIMI?
+
+Rivane, [2026.12.26 11:31]
+Não! Você precisa fazer o levantamento da TIMI e depois colocar na MALL
+
+Saninho, [2026.12.26 11:31]
+Bom dia tens que o sacar e voltar a recarregar na MALL
+
+Andreia, [2026.12.26 11:31]
+Bom dia, tem de fazer primeiro o levantamento e depois carregar  a Mall
+
+paka, [2026.12.26 11:34]
+Tenho de levantar para minha carteira digital? ou para minha conta pessoal?
+
+Beatriz, [2026.12.26 11:34]
+[ Foto ]
+
+Beatriz, [2026.12.26 11:35]
+Está tudo pronto. Dentro de momentos já se pode comprar o pacote de boas-vindas para novos membros.
+
+Bruno, [2026.12.26 11:35]
+[ Foto ]
+
+Fátima Pires, [2026.12.26 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7c6ebcc3f7eb0d26ef1916c46e4882c4f4ebf42663c78df0ccc616b8ffc8e2e.png)
+[Contexto 2](../../assets/originals/dad50a2e6096b7bebdec86edc93e3199478153bc1fc3f035a4a98ef762ae1bc4.png)
+[Contexto 3](../../assets/originals/5cd45965745ed5c73f9b3cc6de7495878dad1702f403be3ee790752f2c996211.png)
+[Contexto 4](../../assets/originals/a44ec3ed9fc0220a7cd29ef66f7319a16a03cd09496741d349b30044bebbc179.png)
+[Contexto 5](../../assets/originals/2d7c920cd5713163498d7a0404b0aebfd200a202bb99495942f3a85a5c9c2636.png)
+[Contexto 6](../../assets/originals/a85d982f9b058e7b84c233a8643b3b3cdf2b1540d7b773345405513bd56b35b9.png)
+[Contexto 7](../../assets/originals/5b0dfdb52edcdf0de1e6a61f5395cbe07f97dcd13870e633555547a2aaba6a24.png)
+[Contexto 8](../../assets/originals/45555e37141384a057972708e0711ca9f0ad8fb925eaf6cf04beeda206a20479.png)
+
