@@ -4244,3 +4244,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77845be7740f0fc0d57e712d08c69c599743ab52ea121e151b08e50496450e21.png)
 [Contexto 8](../../assets/originals/449c48779f5697d58cea4ab0a6e553cb732ec424240b46a6abe6d7cf5e95a86e.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/cd87b1da6bd8945fb7f1f898d88894ae40feb8798b249121b77c2cca3224c0b5.png)
+
+```text
+costa, [2026.12.26 21:31]
+Sim
+
+Jacyra Sebastião, [2026.12.26 21:31]
+Temos sim
+
+Martins, [2026.12.26 21:31]
+sim
+
+Ferr.:, [2026.12.26 21:31]
+Show
+
+Abreu, [2026.12.26 21:31]
+sim
+
+Miguel Libanio, [2026.12.26 21:31]
+Lets goooo
+
+Vanessa Cardoso, [2026.12.26 21:31]
+sim
+
+Ncono, [2026.12.26 21:31]
+sim
+
+Irailde, [2026.12.26 21:31]
+sim
+
+Lucas, [2026.12.26 21:31]
+sem duvida
+
+Dennis Adones, [2026.12.26 21:31]
+Simm
+
+Juliana, [2026.12.26 21:31]
+claro que sim
+
+Marco, [2026.12.26 21:31]
+claro
+
+Laura, [2026.12.26 21:31]
+sim
+
+Helenice, [2026.12.26 21:31]
+sim
+
+Cleitin, [2026.12.26 21:31]
+sim
+
+Agnalda, [2026.12.26 21:31]
+sim
+
+Nuno Ferreira TIMI, [2026.12.26 21:31]
+100%
+
+melo, [2026.12.26 21:31]
+Vamos com tudo
+
+Bruna, [2026.12.26 21:31]
+sim
+
+RBP, [2026.12.26 21:31]
+Simmmmmmm
+
+Boni, [2026.12.26 21:31]
+sim
+
+Ferr.:, [2026.12.26 21:31]
+Sim
+
+cintia cortes, [2026.12.26 21:31]
+Sim
+
+Cristina, [2026.12.26 21:31]
+sim
+
+Angela Sousa, [2026.12.26 21:31]
+Sim
+
+Nuno, [2026.12.26 21:31]
+sim
+
+Olga, [2026.12.26 21:31]
+sim
+
+Dayellen, [2026.12.26 21:31]
+Sim
+
+Lopes, [2026.12.26 21:31]
+sim
+
+Nini, [2026.12.26 21:31]
+sim
+
+Ivonice, [2026.12.26 21:31]
+sim
+
+Pedro Azevedo, [2026.12.26 21:31]
+sim
+
+Osvaldo Neto, [2026.12.26 21:31]
+sim
+
+Ilto, [2026.12.26 21:31]
+sem dúvidas
+
+jprm, [2026.12.26 21:31]
+Sim
+
+Max, [2026.12.26 21:31]
+sim
+
+Janaina Cordeiro, [2026.12.26 21:31]
+sim
+
+Zuleica, [2026.12.26 21:31]
+sim
+
+Marlon Domingues, [2026.12.26 21:31]
+sim
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:31]
+sim
+
+Alis, [2026.12.26 21:31]
+sim
+
+Sílvia Diogo, [2026.12.26 21:31]
+simmmmmmmmm
+
+kaue, [2026.12.26 21:31]
+Sim
+
+Suely Domingues, [2026.12.26 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/449c48779f5697d58cea4ab0a6e553cb732ec424240b46a6abe6d7cf5e95a86e.png)
+[Contexto 2](../../assets/originals/9d076b3846a7506dd2d4125b1a3873ed786ac19ccf810aa605af5f9f0989365f.png)
+[Contexto 3](../../assets/originals/84f9447cafbf889f9ef1c74063583073500a9667d9bb225bc2f75c6410ea2af1.png)
+[Contexto 4](../../assets/originals/882fd8946df84308e729e9543af48868e4bc6c331eb063bd0ae093d05ad319a5.png)
+[Contexto 5](../../assets/originals/2f2a71868cab3642cf2868bebb3b279cda951413886212b908b3a8527086376c.png)
+[Contexto 6](../../assets/originals/849dc70337aacd880621d734b5341831cfc99cad68ecc8e02c009439f4bd9d2b.png)
+[Contexto 7](../../assets/originals/f78150a1012869692858ad113d7de6c506358f36e716fcbc460003631c305b0e.png)
+[Contexto 8](../../assets/originals/cd87b1da6bd8945fb7f1f898d88894ae40feb8798b249121b77c2cca3224c0b5.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/a8ce58fd0f4fa52ae12e9f87ee8543e3a392174e1d31307f1842c587c0771885.png)
+
+```text
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+
+Theodore, [2026.12.26 21:26]
+O horário das reuniões do grupo e o horário de interação também têm de ser transmitidos a todos.
+
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+
+Theodore, [2026.12.26 21:27]
+Os contactos e recursos que todos acumulam normalmente não devem ficar apenas parados. Só com partilha e comunicação proativas é que mais pessoas podem ver a oportunidade.
+
+Theodore, [2026.12.26 21:28]
+Uma verdade muito simples. Convida amigos a participar na atividade de 100 dólares. Depois de três dias de experiência, podem ganhar 90 dólares, num total de 190 dólares. Podem optar por fazer o levantamento, que chega à conta em 30 minutos. Se quiserem aderir à empresa, só precisam de completar a diferença.
+
+Theodore, [2026.12.26 21:28]
+Quanto mais pessoas participarem na experiência, mais membros aderirão à equipa e mais rapidamente a equipa se desenvolverá. Depois aproveita-se o bónus de passo e os prémios de elite, e ganha-se facilmente mais de 300 dólares por dia.
+
+Theodore, [2026.12.26 21:29]
+Muitos agentes optam por emprestar dinheiro aos membros da equipa para participarem na atividade de 100 dólares. Isso é muito bom. Mas antes de emprestarem, avisem-me. Eu garanto a segurança dos vossos fundos. Se a outra pessoa fugir, eu assumo os custos.
+
+Theodore, [2026.12.26 21:30]
+O novo ano está quase a chegar. Espero que todos não esperem até ao início de 2027 para pensar em desenvolver-se, mas que se preparem já a partir de agora. Aproveitem bem a atividade de experiência de 100 dólares, desenvolvam ativamente a equipa, ajudem com seriedade os novos membros, para que cada passo do esforço possa tornar-se a base do desenvolvimento futuro.
+
+Theodore, [2026.12.26 21:31]
+Ganhem mais dinheiro. Num futuro próximo, quando eu chegar a Portugal, só assim terão dinheiro para me convidar a gastar. Hahaha. Senão, quando eu chegar a Portugal, só me podem levar à beira-mar apanhar vento noroeste.
+
+Theodore, [2026.12.26 21:31]
+Todos têm confiança de que podemos tornar-nos a primeira equipa de Portugal?
+
+Rui Santos, [2026.12.26 21:31]
+sim
+
+Alexandre Souza - Brasil, [2026.12.26 21:31]
+sim
+
+Iwurgue, [2026.12.26 21:31]
+sim
+
+Muller, [2026.12.26 21:31]
+Sim
+
+carolina, [2026.12.26 21:31]
+Sim
+
+Nini, [2026.12.26 21:31]
+dim
+
+costa, [2026.12.26 21:31]
+Sim
+
+Jacyra Sebastião, [2026.12.26 21:31]
+Temos sim
+
+Martins, [2026.12.26 21:31]
+sim
+
+Ferr.:, [2026.12.26 21:31]
+Show
+
+Abreu, [2026.12.26 21:31]
+sim
+
+Miguel Libanio, [2026.12.26 21:31]
+Lets goooo
+
+Vanessa Cardoso, [2026.12.26 21:31]
+sim
+
+Ncono, [2026.12.26 21:31]
+sim
+
+Irailde, [2026.12.26 21:31]
+sim
+
+Lucas, [2026.12.26 21:31]
+sem duvida
+
+Dennis Adones, [2026.12.26 21:31]
+Simm
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd87b1da6bd8945fb7f1f898d88894ae40feb8798b249121b77c2cca3224c0b5.png)
+[Contexto 2](../../assets/originals/a44b070e080afaaad5ea6a56af2c52584b7757f0a060ea27373064f35ea53715.png)
+[Contexto 3](../../assets/originals/919d0e0a90dee6684063ba43796ca55b95a58960fb19cea4a9fa049adde24b0e.png)
+[Contexto 4](../../assets/originals/e44eff031b86ba9f4e16feac903e7c70c1cbbed061c9f5d846aaf7783b39a902.png)
+[Contexto 5](../../assets/originals/8941e57b392c9ec97d173b8f69b9f90266fb02c7bb5ad130ffc061f9e3334797.png)
+[Contexto 6](../../assets/originals/10b1af834cc4fdfc4c714d6ff68226b1271f2702e14d8f639d4b10a149da35f3.png)
+[Contexto 7](../../assets/originals/41ca5df7a7a162cb3c14205153e3956f0ee1edb14eb416f0ad41c79646f17282.png)
+[Contexto 8](../../assets/originals/a8ce58fd0f4fa52ae12e9f87ee8543e3a392174e1d31307f1842c587c0771885.png)
+
