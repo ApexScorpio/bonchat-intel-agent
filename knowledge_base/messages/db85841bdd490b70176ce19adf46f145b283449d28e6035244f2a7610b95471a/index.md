@@ -322,3 +322,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3af64f4537148f42bd0fb97d6942d1b98ca0aa400af3aa86a5e0a59277caefa.png)
 [Contexto 8](../../assets/originals/90e6f2aa3a080963a6bc0199f4963019680aa4c01181e25abe0db71d40f32ed1.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/d0f300e9e36d43ed07c0708eab62ed5ff69e549da5be191df459afe08a62f136.png)
+
+```text
+Fernando, [2026.12.26 22:05]
+[ Foto ]
+
+kelsonn, [2026.12.26 22:05]
+[ Foto ]
+
+Sol, [2026.12.26 22:06]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.26 22:08]
+[ Foto ]
+
+Afonso Manuel, [2026.12.26 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2a01766de1e4c8290768a354e93a58d89c97b3493958c17e9622942459dd223.png)
+[Contexto 2](../../assets/originals/53a2a6ee8e26cbc529c4b14a31b50514286f5fc1385bfd86c1751b18c46e00b6.png)
+[Contexto 3](../../assets/originals/526960bd154313087c7f80242b88e52c6effe405eda1b5eff7aadf578caedffb.png)
+[Contexto 4](../../assets/originals/9c7a04c393a6ff5545b7ad9d95f22de49e76784cee96fa9ac6801b7f1a7980ce.png)
+[Contexto 5](../../assets/originals/255bc844da44c249cad6ad0408443bbee95634f98dc861d985e4c512b1cf3a1a.png)
+[Contexto 6](../../assets/originals/18446a36aa197acf29d0554649481b28523a907e2b2d55245d66bfb420421ed5.png)
+[Contexto 7](../../assets/originals/2dee4a0df22b036b8d21cdff8c238ad53906e72a629a4e9175a354313aec4e2c.png)
+[Contexto 8](../../assets/originals/d0f300e9e36d43ed07c0708eab62ed5ff69e549da5be191df459afe08a62f136.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/72514536adb292f7f1402331003f97121bc9c8160a8b82e25e8ba1ebc13eb34e.png)
+
+```text
+carla, [2026.12.26 22:03]
+[ Foto ]
+
+carla, [2026.12.26 22:03]
+Meu rendimento de hoje 🙏, a preparar a minha compra do equipamento T4 antes do ano novo 💪🚴‍♀️, obrigada ao Theodore e a toda a equipa
+
+A.D, [2026.12.26 22:04]
+Fantástico realmente um bom rendimento 👏🏻👏🏻
+
+carla, [2026.12.26 22:04]
+Um dos meus objetivos
+
+MayaCesar, [2026.12.26 22:04]
+[ Foto ]
+
+Gonçalves, [2026.12.26 22:05]
+[ Foto ]
+
+Fernando, [2026.12.26 22:05]
+[ Foto ]
+
+kelsonn, [2026.12.26 22:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6166dbe8b42df520805d7ecb4148423f573baed3d48376074cc602f4d2e73a18.png)
+[Contexto 2](../../assets/originals/95971cc3059b88d6037d78b6377b9cd6a904760100e63fe01c69e85e351c5ad6.png)
+[Contexto 3](../../assets/originals/1acbc3f5d34d0b94338d0963639b615147702733eccf2adcf12b5cf4c6a01008.png)
+[Contexto 4](../../assets/originals/02bd9e08d995e5eb385d96b437143ce41c2a2d3c48cf3a25ca101de039e77799.png)
+[Contexto 5](../../assets/originals/8e43a1557764a1f83559c544bf100c6f7d0c78fd20c8416b9c14c951ba4df4df.png)
+[Contexto 6](../../assets/originals/a19367e7dd23c76a158831d77931c04794a7fa51e505ab8a311f992a5720cdda.png)
+[Contexto 7](../../assets/originals/66549eb086a3d0fbbbaa6a74f611b7aedcf18727c034ae27be3307234b9e8ca6.png)
+[Contexto 8](../../assets/originals/b9bb928fcef69b6592c8a4f9c7c271ade1844eb562eba89a45f045f3db38c75c.png)
+[Contexto 9](../../assets/originals/72514536adb292f7f1402331003f97121bc9c8160a8b82e25e8ba1ebc13eb34e.png)
+
