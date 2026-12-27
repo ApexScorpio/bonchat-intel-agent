@@ -7331,3 +7331,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9864052ce5a7d34c65f7c0991bf83fdd13767e2356779fa7c2f5db7f10026744.png)
 [Contexto 8](../../assets/originals/964395f0fdbfc6488f441678e2c633978fd6af81f2db81212a1828861102a4e8.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/bde6ffc8e19512bd04266692aab29bd6098b2533e02b4b3a31a5f1d922dd6b57.png)
+
+```text
+Theodore, [2026.12.26 21:12]
+O próximo prémio de sorte tem como número principal os últimos dígitos 44. Que presente é que todos querem? No valor de 80 dólares.
+
+Nuno, [2026.12.26 21:13]
+36
+
+Teixeira, [2026.12.26 21:13]
+Um lego
+
+Ciso, [2026.12.26 21:13]
+19
+
+Pedro Peters, [2026.12.26 21:13]
+Perfume mais caro
+
+Lilia, [2026.12.26 21:13]
+24
+
+Martins, [2026.12.26 21:13]
+cash
+
+Lets, [2026.12.26 21:13]
+roupa
+
+OC, [2026.12.26 21:13]
+Um casaco
+
+RBP, [2026.12.26 21:13]
+Pulseira
+
+Paula Ferreira, [2026.12.26 21:13]
+Um perfume
+
+Juliana, [2026.12.26 21:13]
+roupa
+
+Said Ali, [2026.12.26 21:13]
+17
+
+Lucas Santos, [2026.12.26 21:13]
+Quero em dinheiro 💰
+
+susana, [2026.12.26 21:13]
+perfume caro
+
+costa, [2026.12.26 21:13]
+Perfume
+
+Carlos Brandão, [2026.12.26 21:13]
+Viagem
+
+Bruna, [2026.12.26 21:13]
+dólar
+
+melo, [2026.12.26 21:13]
+Bolsa
+
+Odália, [2026.12.26 21:13]
+Dinheiro
+
+Iwurgue, [2026.12.26 21:13]
+si
+
+irina, [2026.12.26 21:13]
+uma pandora
+
+MORETTO, [2026.12.26 21:13]
+Um monitor de PC
+
+agomedes, [2026.12.26 21:13]
+um relogio de marca
+
+Fatima Carvalho, [2026.12.26 21:13]
+Tenis
+
+Max, [2026.12.26 21:13]
+dinheiro
+
+simone, [2026.12.26 21:13]
+Perfume
+
+Lopes, [2026.12.26 21:13]
+tênis
+
+Pedro Azevedo, [2026.12.26 21:13]
+dinheiro para dispositivo subir
+
+Diego Lopes, [2026.12.26 21:13]
+o dinheiro mesmo ahahah
+
+Manoel, [2026.12.26 21:13]
+perfume
+
+cintia cortes, [2026.12.26 21:13]
+Pode ser Perfume
+
+Zuleica, [2026.12.26 21:13]
+um casaco
+
+Lorenzo, [2026.12.26 21:13]
+casaco
+
+Preciosa Correia, [2026.12.26 21:13]
+dinheiro
+
+João Batista, [2026.12.26 21:13]
+monitor pc
+
+Maczuel, [2026.12.26 21:13]
+Gta vi
+
+Irailde, [2026.12.26 21:13]
+um aquecedor
+
+yhan, [2026.12.26 21:13]
+camisa do palmeiras
+
+Nuno Rebelo, [2026.12.26 21:13]
+dinheiro
+
+Tiago, [2026.12.26 21:13]
+Notas
+
+jefferson neves, [2026.12.26 21:13]
+Cash
+
+mary, [2026.12.26 21:13]
+Dinheiro
+
+Cristina, [2026.12.26 21:13]
+Usdt para subir a bicicleta
+
+António Matias, [2026.12.26 21:13]
+relógio
+
+João Victor, [2026.12.26 21:13]
+dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/964395f0fdbfc6488f441678e2c633978fd6af81f2db81212a1828861102a4e8.png)
+[Contexto 2](../../assets/originals/07a3a46977f4471f140bb310efa9f3a49d117988fc54c2c3b7d10fac2a64ebd0.png)
+[Contexto 3](../../assets/originals/3794a1b767fa5b3d8b902d6fbdca1edd6e3ce677aaf0bf948b97d7ece194e679.png)
+[Contexto 4](../../assets/originals/3905f6d049401ef41cc57cf2dcba07dd82a2ba6a622a5c166eef28cfb91890bf.png)
+[Contexto 5](../../assets/originals/39f59eeeef76c44c43c52774b03eb93b5d39f95fc0b31b96336761d3a124c5c9.png)
+[Contexto 6](../../assets/originals/737c3501f776f713abecd350412dc333775fd91be09093089235f142561dea93.png)
+[Contexto 7](../../assets/originals/b2c9a1cb18e98a311415684470c7bf941e2b49d93c3a0c15931078024e447f92.png)
+[Contexto 8](../../assets/originals/bde6ffc8e19512bd04266692aab29bd6098b2533e02b4b3a31a5f1d922dd6b57.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/6bc54527eb4e0327965854a5417de513f08b664ff15829cb80db808787e3e2fa.png)
+
+```text
+Solange, [2026.12.26 21:12]
+52
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:12]
+20
+
+Samuel, [2026.12.26 21:12]
+74
+
+Theodore, [2026.12.26 21:12]
+OK
+
+Nuno Rebelo, [2026.12.26 21:12]
+meu 12
+
+jefferson neves, [2026.12.26 21:12]
+77
+
+Cátia, [2026.12.26 21:12]
+94
+
+Denis Cabral, [2026.12.26 21:12]
+01
+
+cintia cortes, [2026.12.26 21:12]
+24
+
+PLK2, [2026.12.26 21:12]
+50
+
+Fernando, [2026.12.26 21:12]
+já coloquei o 33.
+
+Yuliia, [2026.12.26 21:12]
+42
+
+Lana, [2026.12.26 21:12]
+61
+
+Nayane, [2026.12.26 21:12]
+68
+
+Baio, [2026.12.26 21:12]
+19
+
+borges, [2026.12.26 21:12]
+3
+
+Donay, [2026.12.26 21:12]
+23
+
+maria quintinhas, [2026.12.26 21:12]
+0.10 eu tenho o 10
+
+Armando, [2026.12.26 21:12]
+76
+
+Albertino Costa, [2026.12.26 21:12]
+64
+
+Snejana, [2026.12.26 21:12]
+71
+
+Adaisa, [2026.12.26 21:12]
+72
+
+Denis Cabral, [2026.12.26 21:12]
+28
+
+Sandra sousa, [2026.12.26 21:12]
+2
+
+joao pedro, [2026.12.26 21:12]
+O número oito sou eu
+
+Carlos Brandão, [2026.12.26 21:12]
+69
+
+Pedro Peters, [2026.12.26 21:12]
+Malta so ganha quem por o codigo de resgate e acabar em 44 por amor de deus
+
+Ilto, [2026.12.26 21:12]
+44 ok
+
+Samuel jr, [2026.12.26 21:12]
+77
+
+Vanessa Cardoso, [2026.12.26 21:12]
+13
+
+susana, [2026.12.26 21:12]
+66
+
+Arlete, [2026.12.26 21:12]
+03
+
+Lilia, [2026.12.26 21:12]
+81
+
+Martins, [2026.12.26 21:12]
+2 e meu
+
+Theodore, [2026.12.26 21:12]
+O próximo prémio de sorte tem como número principal os últimos dígitos 44. Que presente é que todos querem? No valor de 80 dólares.
+
+Nuno, [2026.12.26 21:13]
+36
+
+Teixeira, [2026.12.26 21:13]
+Um lego
+
+Ciso, [2026.12.26 21:13]
+19
+
+Pedro Peters, [2026.12.26 21:13]
+Perfume mais caro
+
+Lilia, [2026.12.26 21:13]
+24
+
+Martins, [2026.12.26 21:13]
+cash
+
+Lets, [2026.12.26 21:13]
+roupa
+
+OC, [2026.12.26 21:13]
+Um casaco
+
+RBP, [2026.12.26 21:13]
+Pulseira
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bde6ffc8e19512bd04266692aab29bd6098b2533e02b4b3a31a5f1d922dd6b57.png)
+[Contexto 2](../../assets/originals/879ee650756f615cd915b5632588389ba3b666d78b837087a1b6d8fa2ad83af2.png)
+[Contexto 3](../../assets/originals/311d84e4fdcd764fc1a50fab4fb95e6b572a0d2109c171400d7d85ceced4163c.png)
+[Contexto 4](../../assets/originals/3e96a1659133472afbb47ce54d6a807502b7f5945dad7574ea58acb11a7adfb7.png)
+[Contexto 5](../../assets/originals/1ed4eb0aae0e0ea3cfa9e233bf23da29cd2fcb194c16406485d9159e72110846.png)
+[Contexto 6](../../assets/originals/5e352f9e6c8798c7e5d4d093e22b6541b360e108aba2c3a204f10edc2089b566.png)
+[Contexto 7](../../assets/originals/6f48bc9d8dd28f0940689bfe30e49bad2c5e00abf08878b383028d86a5e41853.png)
+[Contexto 8](../../assets/originals/6bc54527eb4e0327965854a5417de513f08b664ff15829cb80db808787e3e2fa.png)
+
