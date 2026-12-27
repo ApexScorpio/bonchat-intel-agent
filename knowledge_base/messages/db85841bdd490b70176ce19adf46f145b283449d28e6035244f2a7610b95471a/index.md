@@ -111,3 +111,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/521577c26c0f1b50177fe2b63658fca438f1a38269d431c4ef5906e1aceecdf9.png)
 [Contexto 8](../../assets/originals/b2a869fc046d4a9a9874263b33bd624684b0fcbd0aef16d18d6512f4e211859b.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/8b269d3b72e8976f4d35ae145ea3380c1608eb66cba89132c0f8909dfc12b54c.png)
+
+```text
+Alejandra, [2026.12.26 22:23]
+Quero agradecer ao Theodore! 🫶🏼
+
+Hoje recebi um secador de cabelo no valor de 100 dólares, depois de ter ganho o número da sorte numa das reuniões.
+
+Muito obrigada, Theodore, pelo prémio 🫶🏼
+
+Alejandra, [2026.12.26 22:23]
+[ Foto ]
+
+ROBERTA BALESTRA, [2026.12.26 22:23]
+[ Foto ]
+
+ROBERTA BALESTRA, [2026.12.26 22:23]
+[ Foto ]
+
+Eunice, [2026.12.26 22:24]
+Podes partilhar esta captura de ecrã com o teu gestor e vais receber uma recompensa de 10 USDT
+
+Mr.Cavalcante, [2026.12.26 22:26]
+O horário é sempre de Portugal?
+
+Infinity, [2026.12.26 22:27]
+👍🏻😉😘
+
+João Victor, [2026.12.26 22:28]
+boa noite a todos!!!
+
+Leninha, [2026.12.26 22:28]
+boa noite
+
+Infinity, [2026.12.26 22:28]
+Olá Roberta
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Eduardo, [2026.12.26 22:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2a869fc046d4a9a9874263b33bd624684b0fcbd0aef16d18d6512f4e211859b.png)
+[Contexto 2](../../assets/originals/1d0a406876d3eb978e01fa9e8804b3747ab661d02b1ea44477be969048601d70.png)
+[Contexto 3](../../assets/originals/a21076d7cd32aa82530a7b8cb0298c9629df1f8798771702112852c6561862c2.png)
+[Contexto 4](../../assets/originals/f433498c586a65f30d1c38e652e2edcee74baaf3495229629e8b84a2d8eb2bb6.png)
+[Contexto 5](../../assets/originals/0b7f7a00ad7ba5b48c1eed591bddd0969f03f382a99f8043a3ed4f1cfc11a0e9.png)
+[Contexto 6](../../assets/originals/faec9b730b384f1fa847038b2314ec0a58fc6e3f18999d7c2d06ab5ec66feb54.png)
+[Contexto 7](../../assets/originals/805aa1ce32249bb79c521ef12537d8586ae6e88d2f97a460c7fc5f64b00c07c2.png)
+[Contexto 8](../../assets/originals/97b8e92ffac9c9f3bc6bd43c0a51ee0172d3c49f74b032ec69df2109b6322fd3.png)
+[Contexto 9](../../assets/originals/8b269d3b72e8976f4d35ae145ea3380c1608eb66cba89132c0f8909dfc12b54c.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/cd52c1e530362921f93b16d610eedd1222324357862698791f183794db9ca7c9.png)
+
+```text
+Infinity, [2026.12.26 22:14]
+[ Foto ]
+
+Infinity, [2026.12.26 22:14]
+top 😉👍🏻
+
+Cátia, [2026.12.26 22:15]
+[ Foto ]
+
+Cátia, [2026.12.26 22:15]
+Parabéns ao novo membro por ter passado o período de experiência e comprado o equipamento para se juntar à minha equipa 👍🏻👍🏻
+
+Cátia, [2026.12.26 22:15]
+[ Foto ]
+
+Infinity, [2026.12.26 22:16]
+Boa Cátia.
+Muito bom.
+Parabéns 👍🏻😉
+
+Denis Cabral, [2026.12.26 22:18]
+[ Foto ]
+
+Cátia, [2026.12.26 22:19]
+@Infinity Obrigada 😘😘
+
+Santiago, [2026.12.26 22:21]
+Olá a todos! Sou a Sebastião.
+
+Hoje, consegui ajudar o meu colega de equipa Egidio a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 300 USDT pela formação de uma equipa Elite SS! 💰
+
+Alejandra, [2026.12.26 22:23]
+Quero agradecer ao Theodore! 🫶🏼
+
+Hoje recebi um secador de cabelo no valor de 100 dólares, depois de ter ganho o número da sorte numa das reuniões.
+
+Muito obrigada, Theodore, pelo prémio 🫶🏼
+
+Alejandra, [2026.12.26 22:23]
+[ Foto ]
+
+ROBERTA BALESTRA, [2026.12.26 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b269d3b72e8976f4d35ae145ea3380c1608eb66cba89132c0f8909dfc12b54c.png)
+[Contexto 2](../../assets/originals/028331459f0bb4e8a8e672d749f681aaee66fd5c203ca3a303c056bec287a58d.png)
+[Contexto 3](../../assets/originals/fb3b94e14afbad3d5e2d86c3df8f6b576d4081afe2970ea63a9c1d9d1726157d.png)
+[Contexto 4](../../assets/originals/7516e83d1420b802fa11f6690f71c8feb008a82c7aba18d754baf84134ed06bf.png)
+[Contexto 5](../../assets/originals/b901567ce21d6b214289a8ce7ecfd2d283d87e21d38c925b6b9ec304cadf2925.png)
+[Contexto 6](../../assets/originals/474ffb2a15504cc0c69f11a819eed171fa513a18b95242f9fad74daf31eddbbd.png)
+[Contexto 7](../../assets/originals/b1fe60a5bab5fb7eda5b059c9ee99d3fd3435b5c293ace8dd835f2d9ce998252.png)
+[Contexto 8](../../assets/originals/cd52c1e530362921f93b16d610eedd1222324357862698791f183794db9ca7c9.png)
+
