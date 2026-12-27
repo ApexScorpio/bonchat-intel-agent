@@ -7633,3 +7633,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6f48bc9d8dd28f0940689bfe30e49bad2c5e00abf08878b383028d86a5e41853.png)
 [Contexto 8](../../assets/originals/6bc54527eb4e0327965854a5417de513f08b664ff15829cb80db808787e3e2fa.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/9c23c8d8a480f9481433c9ba26d7b467d4904935c3ddbb74a4ca8cedf687659e.png)
+
+```text
+Max, [2026.12.26 21:11]
+84
+
+Laura, [2026.12.26 21:11]
+55
+
+Patinhas, [2026.12.26 21:11]
+18
+
+Angela Sousa, [2026.12.26 21:11]
+26
+
+borges, [2026.12.26 21:11]
+3
+
+Ferr.:, [2026.12.26 21:11]
+75
+
+Nayane, [2026.12.26 21:11]
+7
+
+Lorenzo, [2026.12.26 21:11]
+77
+
+mota, [2026.12.26 21:11]
+54
+
+Michele, [2026.12.26 21:11]
+2
+
+AntonioBarreto, [2026.12.26 21:11]
+77
+
+Ana Petrucci, [2026.12.26 21:11]
+29
+
+Marcia, [2026.12.26 21:11]
+78
+
+Vanessa Cardoso, [2026.12.26 21:12]
+13
+
+Irailde, [2026.12.26 21:12]
+99
+
+Alexandre Souza - Brasil, [2026.12.26 21:12]
+85
+
+Preciosa Correia, [2026.12.26 21:12]
+33
+
+joao pedro, [2026.12.26 21:12]
+8
+
+Zuleica, [2026.12.26 21:12]
+24
+
+Tiago, [2026.12.26 21:12]
+89
+
+Tiago, [2026.12.26 21:12]
+27
+
+Jesselainy Quaresma, [2026.12.26 21:12]
+100
+
+Martins, [2026.12.26 21:12]
+2 e meu
+
+kaue, [2026.12.26 21:12]
+28
+
+Sónia, [2026.12.26 21:12]
+45
+
+Gisela Soares, [2026.12.26 21:12]
+21
+
+Manel, [2026.12.26 21:12]
+65
+
+Lopes, [2026.12.26 21:12]
+44
+
+Edgar Afonso, [2026.12.26 21:12]
+12
+
+Denis Cabral, [2026.12.26 21:12]
+44
+
+irina, [2026.12.26 21:12]
+tambem nao consegui
+
+Luisa, [2026.12.26 21:12]
+29
+
+Richar, [2026.12.26 21:12]
+45
+
+angelo, [2026.12.26 21:12]
+23
+
+Alessandra, [2026.12.26 21:12]
+80
+
+heliodoro, [2026.12.26 21:12]
+33
+
+Solange, [2026.12.26 21:12]
+52
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:12]
+20
+
+Samuel, [2026.12.26 21:12]
+74
+
+Theodore, [2026.12.26 21:12]
+OK
+
+Nuno Rebelo, [2026.12.26 21:12]
+meu 12
+
+jefferson neves, [2026.12.26 21:12]
+77
+
+Cátia, [2026.12.26 21:12]
+94
+
+Denis Cabral, [2026.12.26 21:12]
+01
+
+cintia cortes, [2026.12.26 21:12]
+24
+
+PLK2, [2026.12.26 21:12]
+50
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/644e915b69f480ba31c10156a9a2d59342b9fa26b53be73ec3169dec2aaf2eaa.png)
+[Contexto 2](../../assets/originals/37a83dc5394620e1fd172faf694cc6dfbd528c5a17b67b4135a343a94b376925.png)
+[Contexto 3](../../assets/originals/abd98c177df9597a25b77be56fb831853ed039cc2777e12b2f953784a5a9df93.png)
+[Contexto 4](../../assets/originals/e34abfcbf88eb342ec4765184abd787831284a387edd00be0c21c59e15713875.png)
+[Contexto 5](../../assets/originals/c4ee0a9b4405847145eb34db9f9a69e92b493350b1996d0dbaeb4ee4729659c4.png)
+[Contexto 6](../../assets/originals/254317e38cfa26e31fd314a4011a80a0a380fcb6e1cdf963da91b4c17a6f2531.png)
+[Contexto 7](../../assets/originals/c84c38a999154c234a72e9988f0c054402d1c66676264f4b81180eda084a92d4.png)
+[Contexto 8](../../assets/originals/9c23c8d8a480f9481433c9ba26d7b467d4904935c3ddbb74a4ca8cedf687659e.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/7a45b491991f3be586048d744ce3ca55fa63edbfe8901ef696e3de2f4f599eb0.png)
+
+```text
+fil4u, [2026.12.26 21:11]
+22
+
+Luciano, [2026.12.26 21:11]
+3
+
+Fernando, [2026.12.26 21:11]
+33
+
+Santiago, [2026.12.26 21:11]
+24
+
+João Victor, [2026.12.26 21:11]
+24
+
+Ncono, [2026.12.26 21:11]
+0.44
+
+Fabiana, [2026.12.26 21:11]
+55
+
+Pedro Santos, [2026.12.26 21:11]
+vou tentar os proximos
+
+Paula Silva, [2026.12.26 21:11]
+54
+
+jbezerra, [2026.12.26 21:11]
+24
+
+AMuller, [2026.12.26 21:11]
+8
+
+NENA, [2026.12.26 21:11]
+1
+
+mary, [2026.12.26 21:11]
+28
+
+T.A, [2026.12.26 21:11]
+53
+
+Hugo, [2026.12.26 21:11]
+3
+
+Carmen, [2026.12.26 21:11]
+88
+
+Dayane, [2026.12.26 21:11]
+15
+
+Osvaldo Neto, [2026.12.26 21:11]
+100
+
+Pedro Azevedo, [2026.12.26 21:11]
+90
+
+Denis Cabral, [2026.12.26 21:11]
+11
+
+João Batista, [2026.12.26 21:11]
+98
+
+lopes, [2026.12.26 21:11]
+95
+
+PLK2, [2026.12.26 21:11]
+50
+
+jprm, [2026.12.26 21:11]
+77
+
+João Batista, [2026.12.26 21:11]
+92
+
+Cristina, [2026.12.26 21:11]
+22
+
+Ramos, [2026.12.26 21:11]
+99
+
+Marlon Domingues, [2026.12.26 21:11]
+68
+
+Edgar Afonso, [2026.12.26 21:11]
+5
+
+Dayellen, [2026.12.26 21:11]
+23
+
+Arlinda, [2026.12.26 21:11]
+47
+
+Martins, [2026.12.26 21:11]
+2
+
+yhan, [2026.12.26 21:11]
+97
+
+Gilberto, [2026.12.26 21:11]
+91
+
+Martinho, [2026.12.26 21:11]
+15
+
+Max, [2026.12.26 21:11]
+84
+
+Laura, [2026.12.26 21:11]
+55
+
+Patinhas, [2026.12.26 21:11]
+18
+
+Angela Sousa, [2026.12.26 21:11]
+26
+
+borges, [2026.12.26 21:11]
+3
+
+Ferr.:, [2026.12.26 21:11]
+75
+
+Nayane, [2026.12.26 21:11]
+7
+
+Lorenzo, [2026.12.26 21:11]
+77
+
+mota, [2026.12.26 21:11]
+54
+
+Michele, [2026.12.26 21:11]
+2
+
+AntonioBarreto, [2026.12.26 21:11]
+77
+
+Ana Petrucci, [2026.12.26 21:11]
+29
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c23c8d8a480f9481433c9ba26d7b467d4904935c3ddbb74a4ca8cedf687659e.png)
+[Contexto 2](../../assets/originals/617372f7863a24411fc52b7c082e22006c5c4a12ff354f40f200323f95f7247b.png)
+[Contexto 3](../../assets/originals/fc37ddd6228d65c217ac5802310dae1cfdc5270d67f77766252286fb424b646a.png)
+[Contexto 4](../../assets/originals/b528338c8cf3a6f76416ecc69382f6a3c801b57fce010db8f58ad063f938e718.png)
+[Contexto 5](../../assets/originals/45468e856a86da830e156e8d67baeb491a1ec938832b3c36123c33ed81d6bad7.png)
+[Contexto 6](../../assets/originals/4876c4c092e141792e1ffb261d0261adce69c8f9cc219bb23348d015704d3e12.png)
+[Contexto 7](../../assets/originals/6f83901271a12f6a47f406fa26c03b02a771c0b83f6b235b2257d23b0eb02942.png)
+[Contexto 8](../../assets/originals/7a45b491991f3be586048d744ce3ca55fa63edbfe8901ef696e3de2f4f599eb0.png)
+
