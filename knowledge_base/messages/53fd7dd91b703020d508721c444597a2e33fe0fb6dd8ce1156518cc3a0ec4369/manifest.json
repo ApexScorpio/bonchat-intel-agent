@@ -14,17 +14,19 @@
   "captured_at": "2026-12-27T00:51:22.396099",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-26"
     ],
-    "continuity_confirmed_pairs": 14,
+    "continuity_confirmed_pairs": 17,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "failed_frame_hash": "49af93e1035c1eb034de93b7acb3141a8f90e621d411e06968bdca26aeb7d1fe",
+    "resume_frame_hash": "36b8db92f9207c126e538f2fb3cab55c34ecf6ab95b6c0ed779c30d7a7655ee0"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -7463,10 +7465,26 @@
       "frame_hash": "36b8db92f9207c126e538f2fb3cab55c34ecf6ab95b6c0ed779c30d7a7655ee0",
       "original_sha256": "ac4baf358ef23eb9a7007112503ad2916b2e9ade7c1622450b248feb35066b7f",
       "image": "knowledge_base/assets/originals/ac4baf358ef23eb9a7007112503ad2916b2e9ade7c1622450b248feb35066b7f.png"
+    },
+    {
+      "frame_hash": "8b17039c0754dbafbb638607ecf50ed36efca5016a95b7732cd0475742df56d6",
+      "original_sha256": "0c1819f29f5ead1a36b43e6a62f46eb1ef5996edfaf95b9d988502a41146b2cb",
+      "image": "knowledge_base/assets/originals/0c1819f29f5ead1a36b43e6a62f46eb1ef5996edfaf95b9d988502a41146b2cb.png"
+    },
+    {
+      "frame_hash": "49af93e1035c1eb034de93b7acb3141a8f90e621d411e06968bdca26aeb7d1fe",
+      "original_sha256": "61e92b45f13d522e00339b331b769bd2959b994f8b56962e1b2155f4cb6e6bb3",
+      "image": "knowledge_base/assets/originals/61e92b45f13d522e00339b331b769bd2959b994f8b56962e1b2155f4cb6e6bb3.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "49af93e1035c1eb034de93b7acb3141a8f90e621d411e06968bdca26aeb7d1fe",
+    "8b17039c0754dbafbb638607ecf50ed36efca5016a95b7732cd0475742df56d6"
+  ],
+  "incomplete_native_frames": [
+    "49af93e1035c1eb034de93b7acb3141a8f90e621d411e06968bdca26aeb7d1fe",
+    "8b17039c0754dbafbb638607ecf50ed36efca5016a95b7732cd0475742df56d6"
+  ],
   "copy_confirmations": [],
   "native_errors": [],
   "normal_message_copy_complete": false,
