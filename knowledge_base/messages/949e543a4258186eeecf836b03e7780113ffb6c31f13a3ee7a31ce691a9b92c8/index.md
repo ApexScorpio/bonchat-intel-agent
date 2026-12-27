@@ -9737,3 +9737,154 @@ Gostava de poder comprar um Lego, ha muito tempo que não monto um
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/754f8570a703eb9440ce14770f5eb81c7e8f558fe76fcf9bf5f4b63e819a180d.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/dff57b034e7b45660d73fe78da60a433af37822c4b1b5f17396b2bb2f62c8c61.png)
+
+```text
+carvalho, [2026.12.26 21:05]
+Viagem
+
+ISAArtes, [2026.12.26 21:06]
+iPhone 18
+
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+
+Samuel jr, [2026.12.26 21:06]
+dólares
+
+Carlos Pereira, [2026.12.26 21:06]
+saúde
+
+Patinhas, [2026.12.26 21:06]
+dinheiro
+
+Sandra Silva, [2026.12.26 21:06]
+Um carro ☺️
+
+Rosamila, [2026.12.26 21:06]
+dinheiro
+
+heliodoro, [2026.12.26 21:06]
+perfume
+
+MGouveia, [2026.12.26 21:06]
+Sim
+
+Nuno Ferreira TIMI, [2026.12.26 21:06]
+Tecnologia
+
+Alicia, [2026.12.26 21:06]
+Dinheiro kkkk
+
+Solange de Sousa, [2026.12.26 21:06]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:06]
+viagem
+
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+
+Teixeira, [2026.12.26 21:06]
+Gostava de poder comprar um Lego, ha muito tempo que não monto um
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/754f8570a703eb9440ce14770f5eb81c7e8f558fe76fcf9bf5f4b63e819a180d.png)
+[Contexto 2](../../assets/originals/ab339f7e16890ea55287e81dc935e258aa8769168a66dc91929d0d3fe7c33e2e.png)
+[Contexto 3](../../assets/originals/5e8cd6b1d1d72b160384f80a52bda426e7347e52dea8fc437720cbde37460481.png)
+[Contexto 4](../../assets/originals/1e0344e0b46f52cfd572fcdffd50a8b0eeece6f2c61278977056923e7f21eb9a.png)
+[Contexto 5](../../assets/originals/903c72ce2a39f30268e3ef9af72289c5b4df9291b5cfba7b18a5ef65c77dd03f.png)
+[Contexto 6](../../assets/originals/2e9f447ab60571fb91d0b78b11ef7d343bae1486afde024c746d3d45173e6aa6.png)
+[Contexto 7](../../assets/originals/bd95fdecf37e40130676db41c69ddd1dfb9304df21be7fade1ef91e69968b4a8.png)
+[Contexto 8](../../assets/originals/dff57b034e7b45660d73fe78da60a433af37822c4b1b5f17396b2bb2f62c8c61.png)
+
