@@ -9155,3 +9155,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a56dbbcf04458b30e70c9347773d768541e5d938b2681904a9df4a90d54eadd4.png)
 [Contexto 8](../../assets/originals/3fe65c8479f964cd90e4000dc00ed9c25dadbd71633d5ec7bee6925b1daa9d0f.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/d557ed665f1c574dd8a603912d6c83bcfa0a709b866215fc93a7511b5ecb9458.png)
+
+```text
+Nuno Rebelo, [2026.12.26 21:07]
+[ Foto ]
+
+Fernando, [2026.12.26 21:07]
+um carro novo.
+
+Ana, [2026.12.26 21:07]
+Roupas 😊
+
+Ricardo Santos, [2026.12.26 21:07]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar, estou a preparar-me para a minha família também comprar um equipamento e ganhar rendimentos na TIMI. 😊
+
+Bruno, [2026.12.26 21:07]
+[ Foto ]
+
+Isabel Duarte, [2026.12.26 21:07]
+hahahahaha
+
+F.lopes, [2026.12.26 21:07]
+roupas
+
+Theodore, [2026.12.26 21:07]
+Oferecer um frasco de perfume no valor de 50 dólares, com os últimos dígitos 20. O que acham?
+
+João Batista, [2026.12.26 21:07]
+roupas
+
+Zuleica, [2026.12.26 21:07]
+compra um t4
+
+Sandra sousa, [2026.12.26 21:07]
+dinheiro
+
+Paula Ferreira, [2026.12.26 21:07]
+Bom
+
+Daisy, [2026.12.26 21:07]
+🫶🏼
+
+João Batista, [2026.12.26 21:08]
+otimo
+
+Ilto, [2026.12.26 21:08]
+good ideia
+
+enddy, [2026.12.26 21:08]
+Booom
+
+Nuno Ferreira TIMI, [2026.12.26 21:08]
+Boa
+
+OC, [2026.12.26 21:08]
+Pode ser
+
+YARA VARELA, [2026.12.26 21:08]
+boa
+
+Max, [2026.12.26 21:08]
+ok
+
+Lorenzo Barili, [2026.12.26 21:08]
+interessante
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fe65c8479f964cd90e4000dc00ed9c25dadbd71633d5ec7bee6925b1daa9d0f.png)
+[Contexto 2](../../assets/originals/227ec0d1d7d5fb86194f57c2d8b3df984a6566f39313a958d0f477841e858d6e.png)
+[Contexto 3](../../assets/originals/2820bdd0eb9505b031d452c443e9d0beb63622007b288f02645a3aac1ff7e544.png)
+[Contexto 4](../../assets/originals/2de74394013dce9032a65518af5bedf510488dd5bbf3669d0800473980481456.png)
+[Contexto 5](../../assets/originals/bd04f67c057643eb69e2d5dbe7f0b181e9905a621d3beb5701be07dedaedf199.png)
+[Contexto 6](../../assets/originals/1172e52d2a0b64f7782af621839f31a5ab2c4add9fcc657d7bf2a8430237ad27.png)
+[Contexto 7](../../assets/originals/31087506239f4ea21364975c9a5433e34f9b024f13c098163a3767a940095d2a.png)
+[Contexto 8](../../assets/originals/d557ed665f1c574dd8a603912d6c83bcfa0a709b866215fc93a7511b5ecb9458.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/77fcbbb00096a00466222e0ca25b3d7275fbfa3c79e0797ae7c8e0096fb5be82.png)
+
+```text
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+
+maria quintinhas, [2026.12.26 21:07]
+boa noite
+
+Lorenzo Barili, [2026.12.26 21:07]
+sim!
+
+mary, [2026.12.26 21:07]
+sim
+
+Nuno Rebelo, [2026.12.26 21:07]
+[ Foto ]
+
+Cristiano, [2026.12.26 21:07]
+sim subir para t4
+
+Nuno Rebelo, [2026.12.26 21:07]
+[ Foto ]
+
+Fernando, [2026.12.26 21:07]
+um carro novo.
+
+Ana, [2026.12.26 21:07]
+Roupas 😊
+
+Ricardo Santos, [2026.12.26 21:07]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar, estou a preparar-me para a minha família também comprar um equipamento e ganhar rendimentos na TIMI. 😊
+
+Bruno, [2026.12.26 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/392be3e5487024e64a134e2b7a35d7108a21d33c423fa4ca3c79aab1608214f9.png)
+[Contexto 2](../../assets/originals/89fbdacbaa012997a347ee50dcec00e42051cf82a47bba189d84bfdb06927ec7.png)
+[Contexto 3](../../assets/originals/c74abbf6a60b666860c9d5cb04f0d54f81531e973f41ad86824c49513de55858.png)
+[Contexto 4](../../assets/originals/ef9d906133a776d6180621e4606a43fbd3611a0c38804b03cc125acb68e08fb7.png)
+[Contexto 5](../../assets/originals/3e56184a8f0aeafbca6ebf26945eb260c26c9754312e194ccfceaf97d3040ed8.png)
+[Contexto 6](../../assets/originals/146ea1030530f13f9d2274f7ab37fa180ebe4cbcde16de42517883c926253926.png)
+[Contexto 7](../../assets/originals/446e3d956ad8dbd3e939c15c853a1efe17f7b14def2d9a49c6a948e23ca43034.png)
+[Contexto 8](../../assets/originals/b20a3750c0c39c6e1874fc33fe4855064229ac6c9e69eb4eb8664054bd476636.png)
+[Contexto 9](../../assets/originals/77fcbbb00096a00466222e0ca25b3d7275fbfa3c79e0797ae7c8e0096fb5be82.png)
+
