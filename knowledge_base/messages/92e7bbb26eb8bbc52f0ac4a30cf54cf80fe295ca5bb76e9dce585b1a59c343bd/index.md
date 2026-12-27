@@ -9284,3 +9284,150 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/b20a3750c0c39c6e1874fc33fe4855064229ac6c9e69eb4eb8664054bd476636.png)
 [Contexto 9](../../assets/originals/77fcbbb00096a00466222e0ca25b3d7275fbfa3c79e0797ae7c8e0096fb5be82.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/310d4beb9cb139410b52efc6b0b6e6bfe5ec463942f3135d71f399a38d852de0.png)
+
+```text
+Ricardo Santos, [2026.12.26 21:07]
+[ Foto ]
+
+Ana Petrucci, [2026.12.26 21:07]
+dinheiro
+
+enddy, [2026.12.26 21:07]
+Uma sandália
+
+ligiapaulo, [2026.12.26 21:07]
+boa noite
+
+Rick, [2026.12.26 21:07]
+roupas
+
+Ana, [2026.12.26 21:07]
+Tênis 👟
+
+Nini, [2026.12.26 21:07]
+dolares
+
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+
+Marisa, [2026.12.26 21:07]
+Um Árabe Rico para a minha amiga Svet
+
+Santiago, [2026.12.26 21:07]
+50usdt in cash
+
+yhan, [2026.12.26 21:07]
+quero uma camisa do palmeiras
+
+Issac Velozo, [2026.12.26 21:07]
+tenis
+
+agomedes, [2026.12.26 21:07]
+relogio
+
+Zuleica, [2026.12.26 21:07]
+flores
+
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+
+joao pedro, [2026.12.26 21:07]
+Boa noite
+
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+
+maria quintinhas, [2026.12.26 21:07]
+boa noite
+
+Lorenzo Barili, [2026.12.26 21:07]
+sim!
+
+mary, [2026.12.26 21:07]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77fcbbb00096a00466222e0ca25b3d7275fbfa3c79e0797ae7c8e0096fb5be82.png)
+[Contexto 2](../../assets/originals/691a7bc09440022c3ad9632aefb4aa0bfd7ab595ed47c7248feeedbcc1f245ef.png)
+[Contexto 3](../../assets/originals/57a36266360f100b1987204f9e940f87dc89a7b300adfa2b0d78a2df04fb23e5.png)
+[Contexto 4](../../assets/originals/2139b1447a64dffb461f26c24ff05fe27e53c8e0bac359efcf73a6493387a3ac.png)
+[Contexto 5](../../assets/originals/ae16b51640da70fff8b6f9f58efac6244c4672117d7dee144c8f49719851d22d.png)
+[Contexto 6](../../assets/originals/1ec9929e532739040740ef571a5174e4a2dcce26456189a42db7b925010639b6.png)
+[Contexto 7](../../assets/originals/60a403a3a5163b152528a516ae76289e968fbdc15b4d156020238181ee6b6431.png)
+[Contexto 8](../../assets/originals/310d4beb9cb139410b52efc6b0b6e6bfe5ec463942f3135d71f399a38d852de0.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/50133ed5d9e94a4ee632b52bc9b43d9d24d55fb6dcaa95d903ce05a7012a54cd.png)
+
+```text
+Fatima Carvalho, [2026.12.26 21:06]
+Sapatos
+
+Anna Patterson, [2026.12.26 21:06]
+[ Foto ]
+
+Nayane, [2026.12.26 21:06]
+Dólares para dar um Up grade na minha bike
+
+Nuno Rebelo, [2026.12.26 21:06]
+eu gostaria de uma T6
+
+karen, [2026.12.26 21:07]
+iPhone 18
+
+Alis, [2026.12.26 21:07]
+alguma coisa 🙏
+
+Helenice, [2026.12.26 21:07]
+Upgrade para T4
+
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+
+ISAArtes, [2026.12.26 21:07]
+ps5
+
+jbezerra, [2026.12.26 21:07]
+subir pra T4
+
+Ricardo Santos, [2026.12.26 21:07]
+[ Foto ]
+
+Ana Petrucci, [2026.12.26 21:07]
+dinheiro
+
+enddy, [2026.12.26 21:07]
+Uma sandália
+
+ligiapaulo, [2026.12.26 21:07]
+boa noite
+
+Rick, [2026.12.26 21:07]
+roupas
+
+Ana, [2026.12.26 21:07]
+Tênis 👟
+
+Nini, [2026.12.26 21:07]
+dolares
+
+Anna Patterson, [2026.12.26 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/310d4beb9cb139410b52efc6b0b6e6bfe5ec463942f3135d71f399a38d852de0.png)
+[Contexto 2](../../assets/originals/1ae70b42211f7a300d5314b0e48bc2ac3c04337b689f5056618e19fd4d6cf118.png)
+[Contexto 3](../../assets/originals/4993fc11017022ab8d2b520031fc56272a25630b58f191623d27e82a9bfce5ee.png)
+[Contexto 4](../../assets/originals/5fb8ea5a7c7a2d8ab9858200abab0c92dbc279e7ba4427c6234669cbb29386ed.png)
+[Contexto 5](../../assets/originals/259445d21b1e7c1902b0a42acdfec77d7fc3c68fbb58a47c683ef3e408e399b0.png)
+[Contexto 6](../../assets/originals/0b1495ede0f764fa1ede28bb0267bb019760120941ce067e1cc9bf9453f9ca8d.png)
+[Contexto 7](../../assets/originals/fee6c9d3710003712cf15e2a044bc7b845e4a038063bfbd9d73a1f414848dd69.png)
+[Contexto 8](../../assets/originals/3dd6a57b11629d70419b93f53288c72e0a2816367e5935de63bc7f20aaff4a35.png)
+[Contexto 9](../../assets/originals/50133ed5d9e94a4ee632b52bc9b43d9d24d55fb6dcaa95d903ce05a7012a54cd.png)
+
