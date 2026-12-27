@@ -3792,3 +3792,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/76a2381fb0f08f6018a1ba53b37fbf76fed9d8c7c707eabff8ebce0476da8e69.png)
 [Contexto 8](../../assets/originals/2793df99926b3e2eebe1a2cc11b023fef3a05e1f8c4e4b80e53d4dd363ef7478.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/f13042432e07839afeb5c38cb07a0b9113d6eab203dff61c94dba02ca0d2a08c.png)
+
+```text
+IA, [2026.12.26 19:35]
+[ Foto ]
+
+Lillian, [2026.12.26 19:36]
+[ Foto ]
+
+Lillian, [2026.12.26 19:38]
+Já carreguei a conta TIMI do meu amigo e ele comprou o equipamento T4, tornando-se parceiro TIMI. ☺️
+
+TIMI, [2026.12.26 19:39]
+[ Foto ]
+
+TIMI, [2026.12.26 19:39]
+🎁 Cada época festiva merece ficar marcada por boas recordações.
+
+🎅 Esperamos que todos contactem ativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e preparem uma surpresa natalícia significativa para os amigos.
+
+❤️ Vamos, através da partilha e do cuidado, criar mais momentos bonitos que vale a pena guardar!
+
+Iulian ghet, [2026.12.26 19:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2793df99926b3e2eebe1a2cc11b023fef3a05e1f8c4e4b80e53d4dd363ef7478.png)
+[Contexto 2](../../assets/originals/361ab7ba2e6a14cd35fcbbd33a4fb2215642e3c50635b0e7194a71c678344053.png)
+[Contexto 3](../../assets/originals/936add911e4084f0540227d24cb91f229e13fd55a45c2d7c34ca434564f358c5.png)
+[Contexto 4](../../assets/originals/e4306c4b10b0a479fac1ebde4957a2b9db2a0af8d517c471ae062778d6542e59.png)
+[Contexto 5](../../assets/originals/dfdcf668215e82e9d070ad4107f5cee1939fe88e112fdfdf8d8f19170816d610.png)
+[Contexto 6](../../assets/originals/2ed3c41e2d28bbbd51b6123190df753bc765b08275489341b78aad1307b63fac.png)
+[Contexto 7](../../assets/originals/edfcd096c051f0dfdc93fa269078c7c4c266244832760882f0368f5924a27243.png)
+[Contexto 8](../../assets/originals/f13042432e07839afeb5c38cb07a0b9113d6eab203dff61c94dba02ca0d2a08c.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/a6000eedd5ac7393c7efdaa924df43c88ca1712e6af8e4eacaaa2c6b3150c917.png)
+
+```text
+TIMI, [2026.12.26 19:32]
+[ Foto ]
+
+TIMI, [2026.12.26 19:32]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+FerMatos, [2026.12.26 19:32]
+[ Foto ]
+
+FerMatos, [2026.12.26 19:32]
+[ Foto ]
+
+Madre deus, [2026.12.26 19:33]
+Boa noite família TIMI
+
+tavares, [2026.12.26 19:33]
+Boa noite
+
+IA, [2026.12.26 19:35]
+Falta apenas um 1 para a inauguração 👏🏻👏🏻🥰
+
+IA, [2026.12.26 19:35]
+[ Foto ]
+
+Lillian, [2026.12.26 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9470b9ca0df06a9f444abb8f85710bb74782c44a7f8e5ea5e1f2d79a5555eb8e.png)
+[Contexto 2](../../assets/originals/0e0a56f852e2821ebab179b0e4cfea8d6eed67a7c9c4a1aabad5cdf5686bb500.png)
+[Contexto 3](../../assets/originals/8af543be6fd018e71e7a85bc4e8fbce92b43867692bd32c48c5517ad5f6ea7d9.png)
+[Contexto 4](../../assets/originals/35d1feefb2a8d1f40b0b4f9938b1e7016fdfc37293fd0d389caf57e484749ff7.png)
+[Contexto 5](../../assets/originals/a6457bad93fa3cf5420f66e04d851f6091e8b728fee808aeab179f1696cb13a3.png)
+[Contexto 6](../../assets/originals/b3dea6d7df6bd175f11b39a8e98e64c19660a48d480d69a9c7666a701e483922.png)
+[Contexto 7](../../assets/originals/9da5df66732b72d16c24924aab87304525befd3ac5932ded6f43a4a72e3f41b9.png)
+[Contexto 8](../../assets/originals/a6000eedd5ac7393c7efdaa924df43c88ca1712e6af8e4eacaaa2c6b3150c917.png)
+
