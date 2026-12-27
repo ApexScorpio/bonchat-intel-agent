@@ -1629,3 +1629,110 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/38efb62f3a16d0d29ccdfc84347b0667bb0fd633059eda8556acecde5ca01aa4.png)
 [Contexto 9](../../assets/originals/ff168aadbd187f11dfe2d632978f3ed39f4d92394e552b1effe7a13372584bf9.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/24360fd191f5787630a98bf0a4287b347efe031053d5d6e3d653221f130b8d11.png)
+
+```text
+mariocosta, [2026.12.26 21:07]
+[ Foto ]
+
+Infinity, [2026.12.26 21:07]
+[ Foto ]
+
+gabiakerman, [2026.12.26 21:07]
+Boa noite
+
+Mairte, [2026.12.26 21:07]
+Presente
+
+carvalho, [2026.12.26 21:07]
+Presente
+
+J.Silvano, [2026.12.26 21:07]
+[ Foto ]
+
+carvalho, [2026.12.26 21:08]
+Presente
+
+Ivonice, [2026.12.26 21:08]
+presente
+
+Joao Pereira, [2026.12.26 21:08]
+Presente
+
+nando, [2026.12.26 21:08]
+Presente
+
+Ferreira, [2026.12.26 21:08]
+Presente
+
+Aynara, [2026.12.26 21:08]
+presente
+
+RPM, [2026.12.26 21:08]
+Presente
+
+Marcos, [2026.12.26 21:08]
+[ Foto ]
+
+Mara caseiro, [2026.12.26 21:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff168aadbd187f11dfe2d632978f3ed39f4d92394e552b1effe7a13372584bf9.png)
+[Contexto 2](../../assets/originals/5ea3ae4717553d8b63cf405b8107d6218a7e1dbec427cb4be803ef678e94dca1.png)
+[Contexto 3](../../assets/originals/da3a4d64aa5f74c1ee60042fd91bcb5354fa145de1e71a4e7a78257807f4fed2.png)
+[Contexto 4](../../assets/originals/3ff6c83c7ee7b21ff6a4eeb767fb31188d5b1fb529dd5743bf93b43b176a4cda.png)
+[Contexto 5](../../assets/originals/e25a16b98ca2734857cb56e31478781d20ce4bd7172da41a1ebbe8fc5cf18c02.png)
+[Contexto 6](../../assets/originals/9e1171eacf6b48fc1d06d1155a6987fd2186ac9bd45f426372b55c3d0c153fc3.png)
+[Contexto 7](../../assets/originals/8daf8078aa9b23f3697e148f8527e6775db62b6805a66a7ed1ac43373440b112.png)
+[Contexto 8](../../assets/originals/24360fd191f5787630a98bf0a4287b347efe031053d5d6e3d653221f130b8d11.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/4df5827a44e76b4d6902a2a87fe44cb32cc29f4681a1e84fb556021d08da5694.png)
+
+```text
+Ricardo Santos, [2026.12.26 21:07]
+[ Foto ]
+
+Neydynha, [2026.12.26 21:07]
+Presente
+
+Meury, [2026.12.26 21:07]
+[ Foto ]
+
+Ricardo Santos, [2026.12.26 21:07]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar, estou a preparar-me para a minha família também comprar um equipamento e ganhar rendimentos na TIMI. 😊
+
+carvalho, [2026.12.26 21:07]
+Presente
+
+mariocosta, [2026.12.26 21:07]
+[ Foto ]
+
+Infinity, [2026.12.26 21:07]
+[ Foto ]
+
+gabiakerman, [2026.12.26 21:07]
+Boa noite
+
+Mairte, [2026.12.26 21:07]
+Presente
+
+carvalho, [2026.12.26 21:07]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24360fd191f5787630a98bf0a4287b347efe031053d5d6e3d653221f130b8d11.png)
+[Contexto 2](../../assets/originals/aa57ace48f74ba0604f5d0c4f7c0dd00fafbfa937a73efd073fcb406725318b3.png)
+[Contexto 3](../../assets/originals/9a5cf241f3623851d88fbf261dcd4e73b39b05a6b0150d6215435026bfaf39ac.png)
+[Contexto 4](../../assets/originals/a11f1fe840d085beb9fced6bd9ed511ca4a8244d8651e5831715d89cc08db587.png)
+[Contexto 5](../../assets/originals/7304c1be7e1ba8cddc0b8015c68f363db13592a3515ca737eb79cf7953e0ee6f.png)
+[Contexto 6](../../assets/originals/3e544a54cd0f9bc718e111f300602b6137da1eabe20dda546f0027820c5ea2d0.png)
+[Contexto 7](../../assets/originals/955ae811b658d037571ebb362602341539365a521f6c5e0a2e10d65d6b795a06.png)
+[Contexto 8](../../assets/originals/4df5827a44e76b4d6902a2a87fe44cb32cc29f4681a1e84fb556021d08da5694.png)
+
