@@ -7430,3 +7430,100 @@ Alessandra, [2026.12.26 16:16]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/036c6af1f0113a8e401e8489fb37ba193eebf25a6c4aaa984c30884f8a997435.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/d83bad448b34a4b30e1197f9a7a39e23fe8b7db395cebf62696abe23e5a69ecf.png)
+
+```text
+Negrao, [2026.12.26 16:16]
+ok
+
+LUZ, [2026.12.26 16:16]
+ok
+
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+
+Laissa, [2026.12.26 16:16]
+[ Foto ]
+
+Alessandra, [2026.12.26 16:16]
+0,34 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/036c6af1f0113a8e401e8489fb37ba193eebf25a6c4aaa984c30884f8a997435.png)
+[Contexto 2](../../assets/originals/6b515c7d67c2c68f70470f56bb2bbfd9e85cf9858d3249937acf053f5eee8cfc.png)
+[Contexto 3](../../assets/originals/b6f3bb2d2bca7961ab5d8b2761de851daea644098b4b7194c8c07613f2addb8a.png)
+[Contexto 4](../../assets/originals/fcb846d1a5042e0c376b99b2f90714970618556b573f8c2b49c5ffe099bd5d9a.png)
+[Contexto 5](../../assets/originals/3b0250b6dec19395c0fbd4ba12b7d7b16e5aad7f4db45514eed66b0d802c4c20.png)
+[Contexto 6](../../assets/originals/9d82c1cded90944bbb31b3f758bf1a153bdd4b6cc31ea6a830d6900882acd65e.png)
+[Contexto 7](../../assets/originals/c047402c46caf93605152652f00ade33d93037a509d4a5d9246e2d11b72e9454.png)
+[Contexto 8](../../assets/originals/d83bad448b34a4b30e1197f9a7a39e23fe8b7db395cebf62696abe23e5a69ecf.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/34b33f1c6bbe233c52f8b7de8b72fd6649c361282f5ced90e19426aa54ea4657.png)
+
+```text
+Lidi Tavares, [2026.12.26 16:16]
+Ok
+
+24998386699, [2026.12.26 16:16]
+ok
+
+Almeida, [2026.12.26 16:16]
+ok
+
+Sol, [2026.12.26 16:16]
+Ok
+
+Carlos Fonseca, [2026.12.26 16:16]
+ok
+
+Dinis, [2026.12.26 16:16]
+ok
+
+vanessa, [2026.12.26 16:16]
+ok
+
+beto, [2026.12.26 16:16]
+Ok
+
+Alves, [2026.12.26 16:16]
+ok
+
+TIMI, [2026.12.26 16:16]
+Número da sorte de hoje:  859326 
+
+Número da sorte especial de hoje: xx.96=10 USDT
+
+Marcelino, [2026.12.26 16:16]
+certo
+
+Negrao, [2026.12.26 16:16]
+ok
+
+LUZ, [2026.12.26 16:16]
+ok
+
+FerMatos, [2026.12.26 16:16]
+[ Foto ]
+
+ira, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d83bad448b34a4b30e1197f9a7a39e23fe8b7db395cebf62696abe23e5a69ecf.png)
+[Contexto 2](../../assets/originals/59963df683f022550f3788f0142de58db111a3cb4c9d3a2fa5840cb90fa31944.png)
+[Contexto 3](../../assets/originals/f51a5d43d7d16714a57500ba39e1bb52b12d47fabf4d9375717fe812ca685abd.png)
+[Contexto 4](../../assets/originals/a365fc42fc3371fcba00539e4145c9594842ca822855e8bb27c9837f4bd51b16.png)
+[Contexto 5](../../assets/originals/1f6e29405cb08e864d9b2711b5583b21fe0b1128ffd9a176b3732a39320e9eec.png)
+[Contexto 6](../../assets/originals/f1cf2e8d1538478f0b91270e4665a7ef344b07b4ac3bbded5cc1398791286757.png)
+[Contexto 7](../../assets/originals/bebca3d4963079b3f9b106643ec242a9684298b9fb62f8512fbd12ffe6620f92.png)
+[Contexto 8](../../assets/originals/34b33f1c6bbe233c52f8b7de8b72fd6649c361282f5ced90e19426aa54ea4657.png)
+
