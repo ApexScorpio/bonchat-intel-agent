@@ -8507,3 +8507,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/894d60437f55dc71908933a997bda9b0bd65d4a0259f2b0fffbe5da24d71267a.png)
 [Contexto 8](../../assets/originals/3bc01859c7db79fde58721792e951519da571c5f82f44d2be9aa9315bd41adc2.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/1f947cf4d2e9e38145c7793c72327fac0b498d17c622c09a037095c6dbbf9557.png)
+
+```text
+Elizângela 0linda, [2026.12.26 21:09]
+0.68
+
+Lucas Santos, [2026.12.26 21:09]
+Obrigado! 🙏🏾
+
+Sandra Silva, [2026.12.26 21:09]
+0.60
+
+jbezerra, [2026.12.26 21:09]
+0.4
+
+Ion Ursu, [2026.12.26 21:09]
+0,24
+
+Nuno, [2026.12.26 21:09]
+[ Foto ]
+
+Lopes, [2026.12.26 21:09]
+muito rápido
+
+maria quintinhas, [2026.12.26 21:09]
+0.10
+
+Bica, [2026.12.26 21:09]
+Nada
+
+Lorenzo, [2026.12.26 21:09]
+00000000000
+
+ISAArtes, [2026.12.26 21:09]
+[ Foto ]
+
+Pedro Santos, [2026.12.26 21:10]
+Mal cliquei deu esgotado..
+
+Carlos Brandão, [2026.12.26 21:10]
+😅😅😅
+
+Lorenzo, [2026.12.26 21:10]
+fogo
+
+Max, [2026.12.26 21:10]
+ganhou
+
+Daisy, [2026.12.26 21:10]
+Ainda tem mais rondas gente
+
+Fernando, [2026.12.26 21:10]
+pra variar: esgotado.
+
+Denis Cabral, [2026.12.26 21:10]
+bugou pra mim 🫤
+
+Lana, [2026.12.26 21:10]
+O.61
+
+Sara Santos, [2026.12.26 21:10]
+nem consegui
+
+Alicia, [2026.12.26 21:10]
+Manda outro 😂
+
+PLK2, [2026.12.26 21:10]
+esgotado
+
+Ramos, [2026.12.26 21:10]
+temos de ser realmente rapidos 😂😂
+
+Fernanda, [2026.12.26 21:10]
+segundos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bc01859c7db79fde58721792e951519da571c5f82f44d2be9aa9315bd41adc2.png)
+[Contexto 2](../../assets/originals/c8e14c5060728acccaf88965871e7d4338936def578735368a34050b1082269d.png)
+[Contexto 3](../../assets/originals/e00ea29185dc067fb212f1ec4fd3c74a7ee5579ad4d032b42201af4398559730.png)
+[Contexto 4](../../assets/originals/11f5f09864be88e11a3166d8a42a9d6a0c2eb3ed972d14153306c23eb8f34f3c.png)
+[Contexto 5](../../assets/originals/46f4518b2e066a8377b43aa131c56ba7cecf4e5404a01eefa7571c02cb6af0f1.png)
+[Contexto 6](../../assets/originals/9e19468a91b7b4dfcf7cb107ae20edc25e0ca2c248b0a0bf8e9c4f9deb80f588.png)
+[Contexto 7](../../assets/originals/18bc45599be22c0487ee1e54105699ad2f427de60e6554d36cf2783704dc074b.png)
+[Contexto 8](../../assets/originals/1f947cf4d2e9e38145c7793c72327fac0b498d17c622c09a037095c6dbbf9557.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/5144d3354391d09dc6029ab8779f6b66708b4665ac421f47ffe39b9301f02aed.png)
+
+```text
+Irailde, [2026.12.26 21:09]
+0.5
+
+Nuno Ferreira TIMI, [2026.12.26 21:09]
+0.08
+
+Patinhas, [2026.12.26 21:09]
+1,08
+
+Hugo, [2026.12.26 21:09]
+Obrigado
+
+Manoel, [2026.12.26 21:09]
+0,03
+
+João Batista, [2026.12.26 21:09]
+0.04
+
+Gilberto, [2026.12.26 21:09]
+0.08 obrigado Theodore
+
+Alessandra, [2026.12.26 21:09]
+0.78
+
+Laura, [2026.12.26 21:09]
+Obrigado
+
+Paula Ferreira, [2026.12.26 21:09]
+0,09
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:09]
+0.2
+
+Ilto, [2026.12.26 21:09]
+0.03 muita grana kkkk
+
+Bruna, [2026.12.26 21:09]
+0,37
+
+Michele, [2026.12.26 21:09]
+Obrigado
+
+lopes, [2026.12.26 21:09]
+Nada xD
+
+Alicia, [2026.12.26 21:09]
+Esgotou muito rápido
+
+Patinhas, [2026.12.26 21:09]
+obrigada
+
+Marlon Domingues, [2026.12.26 21:09]
+deu esgotado aqui pra mim
+
+melo, [2026.12.26 21:09]
+0,82
+
+Richar, [2026.12.26 21:09]
+0,29
+
+Iwurgue, [2026.12.26 21:09]
+0,15
+
+Nuno Rebelo, [2026.12.26 21:09]
+obrigado Theodore ✨️🙏🏼💫🍀
+
+YARA VARELA, [2026.12.26 21:09]
+esfotado
+
+Faria, [2026.12.26 21:09]
+1.06
+
+cintia cortes, [2026.12.26 21:09]
+0.02 theodore ☹️
+
+Alicia, [2026.12.26 21:09]
+😭😭😭
+
+heliodoro, [2026.12.26 21:09]
+0.72
+
+Carlos Fernandes, [2026.12.26 21:09]
+zero 😓😓😓
+
+fil4u, [2026.12.26 21:09]
+0.92
+
+Arlete, [2026.12.26 21:09]
+89
+
+Lopes, [2026.12.26 21:09]
+esgotado
+
+Theodore, [2026.12.26 21:09]
+[ Foto ]
+
+Lets, [2026.12.26 21:09]
+ganhou
+
+Elizângela 0linda, [2026.12.26 21:09]
+0.68
+
+Lucas Santos, [2026.12.26 21:09]
+Obrigado! 🙏🏾
+
+Sandra Silva, [2026.12.26 21:09]
+0.60
+
+jbezerra, [2026.12.26 21:09]
+0.4
+
+Ion Ursu, [2026.12.26 21:09]
+0,24
+
+Nuno, [2026.12.26 21:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f947cf4d2e9e38145c7793c72327fac0b498d17c622c09a037095c6dbbf9557.png)
+[Contexto 2](../../assets/originals/37a66f2902bf1823a50d47ebd086f72996091f440bcb98711e81edb34b9e530d.png)
+[Contexto 3](../../assets/originals/6f81cb50fdc4da0ff6bf58ce925f6aed2901a0b28f9301c9ecfa2a653f8913c6.png)
+[Contexto 4](../../assets/originals/151e577ba2088ffc40efa4fc44109c8a033e78d848e4aabcf6226e8084da650e.png)
+[Contexto 5](../../assets/originals/8c6183f895bc35b3bbb32e0f5c354229b22ad044c85f2a6a8aea0d7382ae8ab7.png)
+[Contexto 6](../../assets/originals/86483e774d5dd1f770fba27407a46914186e028969adf62adff38643dc9a1739.png)
+[Contexto 7](../../assets/originals/ee6419f10eb9eff52626aa25967b68f94c23c4203841c7ced04a2187bce2c31a.png)
+[Contexto 8](../../assets/originals/5144d3354391d09dc6029ab8779f6b66708b4665ac421f47ffe39b9301f02aed.png)
+
