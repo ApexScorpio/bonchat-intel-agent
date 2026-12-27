@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scan_key": "97384a2305ca4288c684083ca05e41124fd7fbfdf475fe62f954d2b2f3d187b4",
+  "channel": "Theodore.Grupo de Agentes20",
+  "target_date": "2026-12-26",
+  "scan_since": "2026-12-26",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-27T00:08:46.199691",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-26"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "cea2e0397ff220f4098b0c81002a4f67e6e3e7c147392f3b49d836733fd2c4c9",
+      "file": "blocks/cea2e0397ff220f4098b0c81002a4f67e6e3e7c147392f3b49d836733fd2c4c9.json",
+      "raw_sha256": "010b59eae9321070e65b71fbc7c9825f188182f8dc79bc032df10d0a4fa74bcf",
+      "frame_hash": "d1d07f2f077946d1a86ff2b315a0bcee0717caba325df2e939dc7823c1211999",
+      "context_frames": [
+        "d1d07f2f077946d1a86ff2b315a0bcee0717caba325df2e939dc7823c1211999"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "d1d07f2f077946d1a86ff2b315a0bcee0717caba325df2e939dc7823c1211999",
+      "original_sha256": "ca444be00ee22e52edea68128c67f8f83ec705f9182ba55cf382865fdb08f9bd",
+      "image": "knowledge_base/assets/originals/ca444be00ee22e52edea68128c67f8f83ec705f9182ba55cf382865fdb08f9bd.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
