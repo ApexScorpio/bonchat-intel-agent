@@ -4205,3 +4205,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/537505ad2496da57a88f35edfe88b5b493aecd5f0c3834825a459bdce15f75c9.png)
 [Contexto 8](../../assets/originals/721c8e4dd32cfcd7cd9728e79585a3796e8259cb4a1132dae88a17fb4e630a3c.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/11a77a91ecddb399dd565498fe9345cd9f6d9e5141436e5851903f1f399cf4fa.png)
+
+```text
+José, [2026.12.26 18:48]
+[ Foto ]
+
+José, [2026.12.26 18:49]
+Obrigada TIMI gosto muito do prémio desta vez 😜😜
+
+Nayra Andrade, [2026.12.26 18:51]
+Boa noite
+
+l, [2026.12.26 18:54]
+Os código da que só dia 28 certo
+
+Marcos, [2026.12.26 19:01]
+[ Foto ]
+
+Marcos, [2026.12.26 19:01]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Tiago, [2026.12.26 19:02]
+[ Foto ]
+
+Sara Santos, [2026.12.26 19:05]
+boas noites
+
+Infinity, [2026.12.26 19:06]
+[ Foto ]
+
+Francisco, [2026.12.26 19:06]
+boa noite
+
+Junior, [2026.12.26 19:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4cfb951cfdd6e0f4457c3cf42cc26031ff0adc4e7324b222a0dbb851401aa53d.png)
+[Contexto 2](../../assets/originals/2b4bdd97582d16f4f5fe686fd057c4484ea9629e6191890a6da093c0244b3d34.png)
+[Contexto 3](../../assets/originals/88918160c1d523e9af25d9230d60791146151929bb241bd084ae44daeaa4f5c2.png)
+[Contexto 4](../../assets/originals/a0b3b98322938bb2bdb95792922b1997f227a6cb583e854f1b9b82a0553d437b.png)
+[Contexto 5](../../assets/originals/d33906d188f7296932d5a67e0d942862fc27a590cf910f07d2c8d3bdde71e7bb.png)
+[Contexto 6](../../assets/originals/57aec5d74645db78d37f1f18a96286ce5e7b25ec21f6b202d88391614ba8c067.png)
+[Contexto 7](../../assets/originals/14195be29a1cda808aa95c7b03e937fd3cc144d3003af12f78dcd9043f373b0c.png)
+[Contexto 8](../../assets/originals/11a77a91ecddb399dd565498fe9345cd9f6d9e5141436e5851903f1f399cf4fa.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/8b9fdbbe34672917a1bc36ea2ebe44d2f722151689cecc31f4cbda6796fc80ad.png)
+
+```text
+viana, [2026.12.26 18:42]
+[ Foto ]
+
+pedrini, [2026.12.26 18:44]
+boa noite Família timi
+
+José, [2026.12.26 18:47]
+[ Foto ]
+
+José, [2026.12.26 18:47]
+[ Foto ]
+
+José, [2026.12.26 18:48]
+[ Foto ]
+
+José, [2026.12.26 18:49]
+Obrigada TIMI gosto muito do prémio desta vez 😜😜
+
+Nayra Andrade, [2026.12.26 18:51]
+Boa noite
+
+l, [2026.12.26 18:54]
+Os código da que só dia 28 certo
+
+Marcos, [2026.12.26 19:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6faf7f9c47fadac90a582aaa16b251e081b95cd5385273bac3d55e7384772652.png)
+[Contexto 2](../../assets/originals/32cfcac088fb22d6548139e37970fe29abf57af5a5db9efd70630121f38ed507.png)
+[Contexto 3](../../assets/originals/5ab6fc0a26d38f771abbe304c6e8e8d2b3c12f742e940c61429ece6fd2115a18.png)
+[Contexto 4](../../assets/originals/5374256fcdda2a5acda9bd9ace2756fedb17bb1200df94306c934097e57e33b2.png)
+[Contexto 5](../../assets/originals/c8fffc6bc965babffddcba70cd9a7e1bab61ec2477571d3a864b0b3c955bf30a.png)
+[Contexto 6](../../assets/originals/6b50545b8f8876b031e71baa2a92253975f218b7cb695e72c624cdf92e7cf29a.png)
+[Contexto 7](../../assets/originals/2fe8b6180963323b012cab21464860aa2c73e1244739542b0be7cd22457ff823.png)
+[Contexto 8](../../assets/originals/8b9fdbbe34672917a1bc36ea2ebe44d2f722151689cecc31f4cbda6796fc80ad.png)
+
