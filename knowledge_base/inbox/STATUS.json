@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T08:56:12.191275",
+  "at": "2026-12-27T08:56:32.463703",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -169,7 +169,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "NATIVE_BATCH_LINK_NOT_CONFIRMED"
+      "error_code": "NATIVE_BATCH_LINK_NOT_CONFIRMED",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f/index.md",
+      "remote_commit": "ff811f44bc8b6340bcc0cc7500655f613503317c"
     }
   },
   "complete": false,
@@ -184,7 +188,8 @@
     "97384a2305ca4288c684083ca05e41124fd7fbfdf475fe62f954d2b2f3d187b4",
     "b3ce6b649a3b529ddd3e5b9f770f22251eda4d41709deb168d71747934022aee",
     "27337c09b40dc01e99295ad85a7380808d9922c38ad0a6845ce977e6bee898c3",
-    "71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a"
+    "71abaaa7e50aeac729f310d6bea39a8608f5dfa80311d9fefbf697f3a2987e4a",
+    "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -193,7 +198,7 @@
     "native_copy_seconds": 175.555,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2399.969,
+    "elapsed_seconds": 2420.235,
     "native_batch_elapsed_seconds": 335.996,
     "native_batch_views": 64,
     "native_batch_messages": 537
@@ -3288,13 +3293,7 @@
       "channel": "TIMI--NO.08",
       "frames": 996,
       "captured_at": "2026-12-27T00:51:22.396099"
-    },
-    {
-      "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
-      "channel": "TIMI-68",
-      "frames": 631,
-      "captured_at": "2026-12-27T03:09:52.865012"
     }
   ],
-  "latest_native_commit": "3a6bdf2a8ab563f0dbba11ad078a4f5fae7feb5f"
+  "latest_native_commit": "ff811f44bc8b6340bcc0cc7500655f613503317c"
 }
