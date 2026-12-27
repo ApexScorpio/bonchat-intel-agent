@@ -245,3 +245,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b1fe60a5bab5fb7eda5b059c9ee99d3fd3435b5c293ace8dd835f2d9ce998252.png)
 [Contexto 8](../../assets/originals/cd52c1e530362921f93b16d610eedd1222324357862698791f183794db9ca7c9.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/fe9ed67e6560dd2bc71701d6dabcc7b23deb0350083372ae54f3ece85efd9d23.png)
+
+```text
+Denis Cabral, [2026.12.26 22:13]
+[ Foto ]
+
+Alice, [2026.12.26 22:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.26 22:14]
+😍
+
+Alice, [2026.12.26 22:14]
+Também já preparei a experiência de 3 dias do equipamento T4 para a minha família.
+
+Infinity, [2026.12.26 22:14]
+[ Foto ]
+
+Infinity, [2026.12.26 22:14]
+top 😉👍🏻
+
+Cátia, [2026.12.26 22:15]
+[ Foto ]
+
+Cátia, [2026.12.26 22:15]
+Parabéns ao novo membro por ter passado o período de experiência e comprado o equipamento para se juntar à minha equipa 👍🏻👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd52c1e530362921f93b16d610eedd1222324357862698791f183794db9ca7c9.png)
+[Contexto 2](../../assets/originals/fd3ed0458bc627d0aa26f9f89ac17183ee005fb896f2026f3500a62611184b95.png)
+[Contexto 3](../../assets/originals/c508a8fd473cf78b4a828d7b2a5462a78329137cdda235627c703706e5f75caa.png)
+[Contexto 4](../../assets/originals/f29838099174b04ee9657ecbb19aa47a6907786df2cef7aa784531cc15159c43.png)
+[Contexto 5](../../assets/originals/cfb8a6e2fb14b7ec9535916a00eba7fb56e08edee477191df51ff68954e4109b.png)
+[Contexto 6](../../assets/originals/bfb8ef00f6c393ce2355413a277c42c0b882dc3f8888cf93db676b0a7724995f.png)
+[Contexto 7](../../assets/originals/86c4e6f865ff6adfc0f8355cfd849ff5a9550c63813678fa80880810942b7f6f.png)
+[Contexto 8](../../assets/originals/fe9ed67e6560dd2bc71701d6dabcc7b23deb0350083372ae54f3ece85efd9d23.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/90e6f2aa3a080963a6bc0199f4963019680aa4c01181e25abe0db71d40f32ed1.png)
+
+```text
+Guiomar Paiva, [2026.12.26 22:08]
+[ Foto ]
+
+Afonso Manuel, [2026.12.26 22:08]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.26 22:09]
+Consegui convidar um amigo para experimentar o equipamento T4 durante 3 dias.
+
+Marcos, [2026.12.26 22:10]
+👏🏻👏🏻
+
+Denis Cabral, [2026.12.26 22:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.26 22:13]
+[ Foto ]
+
+Alice, [2026.12.26 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23bb256e3d617c706ba90dc92cea45166f7f3a65e780c320decec86c750df099.png)
+[Contexto 2](../../assets/originals/ef47b19df985350e53f43d37edc91e2c724c12c156e9e4f8f74bad5a6992d80a.png)
+[Contexto 3](../../assets/originals/6bdaeb55195933fca2b882a26749f62b867d043f23941d852bbf8fbea6bb464f.png)
+[Contexto 4](../../assets/originals/c454b61658be6fa69109b6358880f502553f3c247311d41c91c44206f934664a.png)
+[Contexto 5](../../assets/originals/55adc626e3df646148142f696b3500a2fc40dbdf512aa465039b4f12c8b30875.png)
+[Contexto 6](../../assets/originals/37f638bd10eea13ebfcdc50ed63c96a63bf0c0dba56a7d2582c26cb284d0d4a9.png)
+[Contexto 7](../../assets/originals/e3af64f4537148f42bd0fb97d6942d1b98ca0aa400af3aa86a5e0a59277caefa.png)
+[Contexto 8](../../assets/originals/90e6f2aa3a080963a6bc0199f4963019680aa4c01181e25abe0db71d40f32ed1.png)
+
