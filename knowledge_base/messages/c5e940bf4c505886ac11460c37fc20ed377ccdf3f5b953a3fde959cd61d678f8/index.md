@@ -1503,3 +1503,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d16d57b4e7508c86393dd663136fb3603fd28a99dd65b687f9c05416f5a98260.png)
 [Contexto 8](../../assets/originals/a18e1f57b88e94760c1fbb4d34be4ebe1aaff50de363edc8629f05e158a81c41.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c005e60404d1d0db47b5363301acf66dcdc1c70e5ba3c836646c6aa5d6df3c18.png)
+
+```text
+Lana, [2026.12.26 21:38]
+Esgotado
+
+Boy on Fleek, [2026.12.26 21:38]
+😂😂😂😂
+
+Luciana Monteiro, [2026.12.26 21:38]
+esgotado
+
+Helenice, [2026.12.26 21:38]
+😭
+
+Avelina Cobn8, [2026.12.26 21:38]
+seja bem-vindo
+
+Richar, [2026.12.26 21:38]
+[ Foto ]
+
+Roberta, [2026.12.26 21:38]
+Hoje to devagar, mas 1 esgotado😂😂😂😂
+
+Sara Santos, [2026.12.26 21:38]
+[ Foto ]
+
+Abreu, [2026.12.26 21:38]
+tudo esgotado
+
+carla, [2026.12.26 21:38]
+0.22
+
+jociel soares, [2026.12.26 21:38]
+deu esgotado
+
+Ferr.:, [2026.12.26 21:38]
+Ufa
+
+Fernando, [2026.12.26 21:38]
+0.4
+
+enddy, [2026.12.26 21:38]
+0.02
+
+cintia cortes, [2026.12.26 21:38]
+😂😂
+
+Tiago, [2026.12.26 21:38]
+[ Foto ]
+
+Rosamila, [2026.12.26 21:38]
+61
+
+Pedro Azevedo, [2026.12.26 21:38]
+quem ganhou 0.01 ganhou o premio
+
+Guilherme, [2026.12.26 21:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a18e1f57b88e94760c1fbb4d34be4ebe1aaff50de363edc8629f05e158a81c41.png)
+[Contexto 2](../../assets/originals/f15ff80f71b3c8257316192afc3c5016b154ee881a093c958704cfa8c5439fea.png)
+[Contexto 3](../../assets/originals/f3d0a8625f10f372314df64621e47ca0ebaa4a1d5623c22a93e71c91976f78c7.png)
+[Contexto 4](../../assets/originals/a523a6ba806669813664510ba6a693dc41680ad4044ee24691b40e8ffd4faa0d.png)
+[Contexto 5](../../assets/originals/ac19b31956f2d96f04807e34cc6b7cf6ad4c23182f80356631455887e218d2b6.png)
+[Contexto 6](../../assets/originals/c037d4e066f27dc133841900152fbd84db061fc38b6e577563b94d34fa9e7ee4.png)
+[Contexto 7](../../assets/originals/6f8c636d6896a5ecfe806489e3a8bdc5a7ebbb4a154cefe14cefbe3f5c6722aa.png)
+[Contexto 8](../../assets/originals/c005e60404d1d0db47b5363301acf66dcdc1c70e5ba3c836646c6aa5d6df3c18.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/1ec20dd7739f8b6b0ffd5a5a9240a84f5d42c18b9283ee0611aedcd37edd9306.png)
+
+```text
+Laura, [2026.12.26 21:38]
+assim não vale está log esgotado
+
+Michele, [2026.12.26 21:38]
+obrigado
+
+costa, [2026.12.26 21:38]
+⚡️
+
+Theodore, [2026.12.26 21:38]
+KKK
+
+Snejana, [2026.12.26 21:38]
+Esgotado
+
+João Batista, [2026.12.26 21:38]
+[ Foto ]
+
+Marco, [2026.12.26 21:38]
+esgotado
+
+Tiago, [2026.12.26 21:38]
+Tamos na mesma amigo
+
+Solange, [2026.12.26 21:38]
+[ Foto ]
+
+Armando, [2026.12.26 21:38]
+Estão a enviar número de forma desorganizado
+
+Alexandra, [2026.12.26 21:38]
+Esgotado 🥲
+
+Santiago, [2026.12.26 21:38]
+é o esgotado
+
+Lana, [2026.12.26 21:38]
+Esgotado
+
+Boy on Fleek, [2026.12.26 21:38]
+😂😂😂😂
+
+Luciana Monteiro, [2026.12.26 21:38]
+esgotado
+
+Helenice, [2026.12.26 21:38]
+😭
+
+Avelina Cobn8, [2026.12.26 21:38]
+seja bem-vindo
+
+Richar, [2026.12.26 21:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c005e60404d1d0db47b5363301acf66dcdc1c70e5ba3c836646c6aa5d6df3c18.png)
+[Contexto 2](../../assets/originals/a9032adf1664f8780a2f30bb0609fdf5271adeee0729fc49a24094bdb64ddcc9.png)
+[Contexto 3](../../assets/originals/c3d1d950c448ac9eb5c4f1bb5eb0ddb91aeb5911ab1c82dce5842a511a580bd2.png)
+[Contexto 4](../../assets/originals/1700f425843b8e89edd3a92f5395335221efaa4879721f0c77083ba23e8af8f2.png)
+[Contexto 5](../../assets/originals/721f696d11ab4a6f909beb5f4185085b7c0ead9457d3f3ed833a9b14c7bf1d9a.png)
+[Contexto 6](../../assets/originals/bbdcee7adb9006723ceead45e32f4414e084a4b3a9737ab523b533440c6ddd14.png)
+[Contexto 7](../../assets/originals/da28166328618ce640ba8402ee2df4d3afc7b7c648409edaca435e51dbd0f59a.png)
+[Contexto 8](../../assets/originals/1ec20dd7739f8b6b0ffd5a5a9240a84f5d42c18b9283ee0611aedcd37edd9306.png)
+
