@@ -4567,3 +4567,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a03c87e2a0c20481745a7ddf65270197097ed8f6b2eefb73a05785b0e915829.png)
 [Contexto 8](../../assets/originals/1db6a20e1bc5fa874fd4589f261fc58d2631f888f004b7b5ec080a38856607b7.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/d22856e4586f2cae7d11cba7a856616f829438f9dfef2b8a864493a0957c2b11.png)
+
+```text
+Diogo, [2026.12.26 18:14]
+[ Foto ]
+
+Diogo, [2026.12.26 18:14]
+[ Foto ]
+
+Diogo, [2026.12.26 18:16]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 845 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Rodrigo, [2026.12.26 18:19]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:19]
+[ Foto ]
+
+Sandra, [2026.12.26 18:19]
+Olá
+
+Rodrigo, [2026.12.26 18:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40e538bd5a80407733b86280611761ea22c6b558bb6a41156de6e1f0f27bd85b.png)
+[Contexto 2](../../assets/originals/04d66b0fab307a49a475d077fc8d145e80d534c9d2a153223af7d716c43a03c4.png)
+[Contexto 3](../../assets/originals/724e5bc1930e3624018a8e8cd7f36a09da630a1e0465a0508b38dbd4fa0ed45c.png)
+[Contexto 4](../../assets/originals/4c849d9c2dcfaece8006a7523a185ac45180bd2552190bdedb047ee01e702aec.png)
+[Contexto 5](../../assets/originals/60373fd8548e525064e15f61ae81e3dda81eaa984a974e6fb27563a9040eadd3.png)
+[Contexto 6](../../assets/originals/25340668954c992e6d90d0e0ca9c7c36c0f74b0ba5c71746f61477c69b7c92ca.png)
+[Contexto 7](../../assets/originals/7c23297d7c5e5fd90bf1654f4f9bf7658a0b03b9da1d5a36a740dfad93bb6640.png)
+[Contexto 8](../../assets/originals/d22856e4586f2cae7d11cba7a856616f829438f9dfef2b8a864493a0957c2b11.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/63a4da0e536bf413a394965e75f659808a63cbcbf0b3d49959336ae1f1ae152f.png)
+
+```text
+Diogo, [2026.12.26 18:11]
+[ Foto ]
+
+Rodrigo, [2026.12.26 18:11]
+Obrigada pela orientação do gestor já ajudei os membros da minha equipa a concluir a compra do equipamento
+
+Rodrigo, [2026.12.26 18:12]
+[ Foto ]
+
+TIMI, [2026.12.26 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:14]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+Diogo, [2026.12.26 18:14]
+[ Foto ]
+
+Diogo, [2026.12.26 18:14]
+[ Foto ]
+
+Diogo, [2026.12.26 18:14]
+[ Foto ]
+
+Diogo, [2026.12.26 18:16]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 845 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d22856e4586f2cae7d11cba7a856616f829438f9dfef2b8a864493a0957c2b11.png)
+[Contexto 2](../../assets/originals/a20ca98e2e332d0a8ace8432aa759b622c224339eb59a3d24bbc95efeba500fb.png)
+[Contexto 3](../../assets/originals/2fa19deac8797d2b9cc5d8e178f198762ef74da7198f9943f0fb97836f809c4f.png)
+[Contexto 4](../../assets/originals/3de4324dbd11f53eb395cdb67c0ef819bad9306ad75288dd91beecfb80e44d3b.png)
+[Contexto 5](../../assets/originals/995d69e709f78d2c98468726fcbea0960a0afdb95ad6acb9f727a1f1a90f2906.png)
+[Contexto 6](../../assets/originals/47ae40150d0d1152de05f7cf3a48f4ab3bada41074623744de4dee49ec0a5fdf.png)
+[Contexto 7](../../assets/originals/f62d670a2110e8da8b4130c390c5fcfe0fe4e0b85a735c0ccfba4ea40090e2b9.png)
+[Contexto 8](../../assets/originals/63a4da0e536bf413a394965e75f659808a63cbcbf0b3d49959336ae1f1ae152f.png)
+
