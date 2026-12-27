@@ -6805,3 +6805,180 @@ nuñez, [2026.12.26 16:17]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/bba602586db78e81dde99f0c1adbe06e4cae3724dd585251dc1e5848982edee0.png)
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/db74d9207d976cd66dd0c9a0be0ec2268dd1fc1d85543bbcb0aee5676fdf21c5.png)
+
+```text
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+
+Jessica, [2026.12.26 16:16]
+Ok
+
+Pedro Tiago, [2026.12.26 16:16]
+agradeço
+
+simone, [2026.12.26 16:17]
+0.93
+
+Manoel, [2026.12.26 16:17]
+0,69
+
+Marcinha, [2026.12.26 16:17]
+o.88
+
+nuñez, [2026.12.26 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db74d9207d976cd66dd0c9a0be0ec2268dd1fc1d85543bbcb0aee5676fdf21c5.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b3809ad305be6a0510f32852d8f03753441667512e4c7c1a5d12f1cf28448c78.png)
+
+```text
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+
+Jessica, [2026.12.26 16:16]
+Ok
+
+Pedro Tiago, [2026.12.26 16:16]
+agradeço
+
+simone, [2026.12.26 16:17]
+0.93
+
+Manoel, [2026.12.26 16:17]
+0,69
+
+Marcinha, [2026.12.26 16:17]
+o.88
+
+nuñez, [2026.12.26 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3809ad305be6a0510f32852d8f03753441667512e4c7c1a5d12f1cf28448c78.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/6b2d25ae6efa6f3eb80ace882efad8d575bb03645c5cdd4c175a8e658ac607ca.png)
+
+```text
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+
+Jessica, [2026.12.26 16:16]
+Ok
+
+Pedro Tiago, [2026.12.26 16:16]
+agradeço
+
+simone, [2026.12.26 16:17]
+0.93
+
+Manoel, [2026.12.26 16:17]
+0,69
+
+Marcinha, [2026.12.26 16:17]
+o.88
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b2d25ae6efa6f3eb80ace882efad8d575bb03645c5cdd4c175a8e658ac607ca.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/dc9b35508fc207f05db402a822a919ccf5eaba840036c0b8a96a34885ce8726a.png)
+
+```text
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+
+Jessica, [2026.12.26 16:16]
+Ok
+
+Pedro Tiago, [2026.12.26 16:16]
+agradeço
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc9b35508fc207f05db402a822a919ccf5eaba840036c0b8a96a34885ce8726a.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/2a2e78a000c970f08677e88f13983d0abb7f52c98e6d01abe0372347e4d42920.png)
+
+```text
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.26 16:16]
+boa tarde pessoal Timi
+
+Cido, [2026.12.26 16:16]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a2e78a000c970f08677e88f13983d0abb7f52c98e6d01abe0372347e4d42920.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/e8e92c6846b9cc99f8dcb0088558b4740a2629538683f3aeae975521051dde7c.png)
+
+```text
+Laissa, [2026.12.26 16:16]
+obrigada 😊
+
+Alicia, [2026.12.26 16:16]
+Obrigada
+
+Galyna, [2026.12.26 16:16]
+1.05 obrigada😊
+
+Ilto, [2026.12.26 16:16]
+Apoio Theodore
+
+keliane, [2026.12.26 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8e92c6846b9cc99f8dcb0088558b4740a2629538683f3aeae975521051dde7c.png)
+
