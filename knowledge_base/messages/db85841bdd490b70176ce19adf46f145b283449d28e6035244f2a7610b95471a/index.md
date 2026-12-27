@@ -3252,3 +3252,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/88c516849bfb821bbbc6bd60bdf388e13c8017aaf5e007327474937a6a1a5069.png)
 [Contexto 8](../../assets/originals/e6115c7742a3550b2695bb5129380e352dc05865e7ef46fcd6af153b548518cd.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/b79c9c8c9095f74b054111c7427768b0d52c555cb9f432e5fb0a33b02009c672.png)
+
+```text
+Gaspar, [2026.12.26 20:20]
+[ Foto ]
+
+ramonsampaio, [2026.12.26 20:20]
+[ Foto ]
+
+ramonsampaio, [2026.12.26 20:20]
+Falta apenas um 1 dia para a inauguração 👏🏻👏🏻🥰
+
+Jean Farias, [2026.12.26 20:24]
+[ Foto ]
+
+barros, [2026.12.26 20:24]
+sim
+
+pedrini, [2026.12.26 20:25]
+ok
+
+nunes, [2026.12.26 20:25]
+sim
+
+Marie, [2026.12.26 20:27]
+❤️🌹
+
+gege, [2026.12.26 20:29]
+Que live
+
+gege, [2026.12.26 20:30]
+????
+
+Alexandre, [2026.12.26 20:30]
+[ Foto ]
+
+Pedro, [2026.12.26 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3143aedf75372d96a9c8353807467f4d9527bbc9507ddb301ac523ee594224e.png)
+[Contexto 2](../../assets/originals/a7f409a4d6d850ac568dd44706c6654d304fcf22e9a591dfce1672991a070317.png)
+[Contexto 3](../../assets/originals/ddd68b318d95e7ce4998af042f44b71cb18be22cf43c0365d6c89dc8854a11ee.png)
+[Contexto 4](../../assets/originals/9e756a5196d45ad32778631e6e15891406ad55fdc9180c3eee29ac671514705a.png)
+[Contexto 5](../../assets/originals/715b0ed24aa5903101649267d7b1267d76fae73b5397895a520b7b5e55d6a5e4.png)
+[Contexto 6](../../assets/originals/c36a78053a4bf2bf2ef193548715f1b863aa3bfe2c50a9af44ba2f19e46b3c8c.png)
+[Contexto 7](../../assets/originals/aad486e0e8a737606c5ce17eb47741db54079e95029c3534c24b7bda3c5e6625.png)
+[Contexto 8](../../assets/originals/b79c9c8c9095f74b054111c7427768b0d52c555cb9f432e5fb0a33b02009c672.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/2a9b8de7953052def745d764c7c8f801f7e3645bc413c8bbb4f766b9826ae76a.png)
+
+```text
+Silva, [2026.12.26 20:10]
+Reembolso das prendas de Natal da TIMI
+
+Silva, [2026.12.26 20:10]
+obrigado Theodore ☺️
+
+Ediney007, [2026.12.26 20:12]
+boa noite
+
+mari, [2026.12.26 20:13]
+Obrigada Theodore!!!
+
+Fevia, [2026.12.26 20:14]
+Bonoite
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+
+maria quintinhas, [2026.12.26 20:15]
+boa noite
+
+barros, [2026.12.26 20:16]
+ola
+
+Vander, [2026.12.26 20:16]
+boa noite
+
+barata, [2026.12.26 20:16]
+Boa noite
+
+gabiakerman, [2026.12.26 20:17]
+Boa noite
+
+Gaspar, [2026.12.26 20:20]
+[ Foto ]
+
+Gaspar, [2026.12.26 20:20]
+[ Foto ]
+
+ramonsampaio, [2026.12.26 20:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68868a4b246d03cb569f842ab8edb7c0e2c8c971866ebe6447a11229c6d58543.png)
+[Contexto 2](../../assets/originals/5c297522047a0d2a58d63c99e420c949922d900743dde0592f8fe6d8f928ba1c.png)
+[Contexto 3](../../assets/originals/eb43bd4431a965dcc63a32a8e47091658a68ba3ab4a3c2de34239adae7e9fcbc.png)
+[Contexto 4](../../assets/originals/ebddecae9d230448050793cda439f0d9e527f30118a645df65a48993182e3456.png)
+[Contexto 5](../../assets/originals/8ee31eea9eb5676731bb9ed8ff69b89bda6ba176eeb66ad7d180f49a841743ad.png)
+[Contexto 6](../../assets/originals/1b5b0ee0d9f058826f9cfba44a7e310c61da8ea7571382381a00b62f84f7d6a9.png)
+[Contexto 7](../../assets/originals/4b5d72da2a30292be467e165211c2cfbfae038b4cbc1d42ce48351075cc948f5.png)
+[Contexto 8](../../assets/originals/2a9b8de7953052def745d764c7c8f801f7e3645bc413c8bbb4f766b9826ae76a.png)
+
