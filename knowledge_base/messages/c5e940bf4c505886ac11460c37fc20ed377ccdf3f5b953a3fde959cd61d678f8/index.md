@@ -2346,3 +2346,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5662d1ef9a9c4fab5d178ad59c29c2fe5b0d3562112f928afc73e4761a73a15.png)
 [Contexto 8](../../assets/originals/23cff0fe2471b40fda81859ddf9039a4cb7962e8dd020a7b45d378913b386565.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a5ccced08daba2d74d0b0717d31e61ad1cef48e9373dae8bb1c96f75d5e48a9b.png)
+
+```text
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:36]
+1
+
+Preciosa Correia, [2026.12.26 21:36]
+32
+
+Issac Velozo, [2026.12.26 21:36]
+82
+
+carvalho, [2026.12.26 21:36]
+28
+
+Hugo, [2026.12.26 21:36]
+30
+
+carvalho, [2026.12.26 21:36]
+87
+
+Denis Cabral, [2026.12.26 21:36]
+5
+
+mary, [2026.12.26 21:36]
+77
+
+natalia, [2026.12.26 21:36]
+34
+
+carvalho, [2026.12.26 21:36]
+77
+
+Cristina, [2026.12.26 21:36]
+21
+
+Moraes, [2026.12.26 21:36]
+77
+
+thiagopetrucci, [2026.12.26 21:36]
+56
+
+carvalho, [2026.12.26 21:36]
+77
+
+Boy on Fleek, [2026.12.26 21:36]
+23
+
+Tiago, [2026.12.26 21:36]
+40
+
+carvalho, [2026.12.26 21:36]
+77
+
+carvalho, [2026.12.26 21:36]
+77
+
+Ana Silva, [2026.12.26 21:36]
+09
+
+Marcia, [2026.12.26 21:36]
+88
+
+Dayane, [2026.12.26 21:36]
+15
+
+Laura, [2026.12.26 21:36]
+21
+
+carvalho, [2026.12.26 21:36]
+77
+
+Cláudia, [2026.12.26 21:36]
+13
+
+carvalho, [2026.12.26 21:36]
+66
+
+carvalho, [2026.12.26 21:36]
+55
+
+ISAArtes, [2026.12.26 21:36]
+19
+
+Iwurgue, [2026.12.26 21:36]
+15
+
+alan, [2026.12.26 21:36]
+99
+
+MORETTO, [2026.12.26 21:36]
+37
+
+Michele, [2026.12.26 21:36]
+5
+
+Ana, [2026.12.26 21:36]
+01
+
+carvalho, [2026.12.26 21:36]
+44
+
+Sara Santos, [2026.12.26 21:36]
+27
+
+carvalho, [2026.12.26 21:36]
+84
+
+Paula Ferreira, [2026.12.26 21:36]
+[ Foto ]
+
+simone, [2026.12.26 21:36]
+82
+
+Salomé, [2026.12.26 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa94190e990e120f18d66f01a96743e73555f1c233276bb3dce4d28cc5d299b9.png)
+[Contexto 2](../../assets/originals/b7d90ece19f6c28f8a228487a2f64da8717613f56059e8dd59db40fcee866bac.png)
+[Contexto 3](../../assets/originals/eff0dfb02b0cc295eb358cdd0d51ca45b155a33e6cb42aaf8879da6fa4be8b7e.png)
+[Contexto 4](../../assets/originals/ab5dcbcee3921d471f29ccd07c395a21e04abe98b93280316181227587a38154.png)
+[Contexto 5](../../assets/originals/3c480d11f4ecc0a00e24c27573d2e1239178d5abc9f8816f6487e98dc842221c.png)
+[Contexto 6](../../assets/originals/01d23e1b6f08c394239b577a2228ac016d0c5ef63aa1ed4b9849669fb414309a.png)
+[Contexto 7](../../assets/originals/4f24f1ea47ac9f093b88d58482d32c1d587388c82643b8da4d045af51c11e289.png)
+[Contexto 8](../../assets/originals/a5ccced08daba2d74d0b0717d31e61ad1cef48e9373dae8bb1c96f75d5e48a9b.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/076a500cef21a086c84bbb7c0cb40adf20c65223ade23118fcea7ee0976ccc19.png)
+
+```text
+Lucas Santos, [2026.12.26 21:36]
+24
+
+Lets, [2026.12.26 21:36]
+15
+
+Lucas Santos, [2026.12.26 21:36]
+24
+
+carvalho, [2026.12.26 21:36]
+33
+
+Lucas Santos, [2026.12.26 21:36]
+24
+
+Lucas Santos, [2026.12.26 21:36]
+24
+
+Lucas Santos, [2026.12.26 21:36]
+24
+
+heitor, [2026.12.26 21:36]
+77
+
+Manoel, [2026.12.26 21:36]
+23
+
+Guilherme, [2026.12.26 21:36]
+14
+
+Marta Domingos, [2026.12.26 21:36]
+001
+
+João Victor, [2026.12.26 21:36]
+72
+
+Sérgio Manuel, [2026.12.26 21:36]
+88
+
+costa, [2026.12.26 21:36]
+49
+
+carvalho, [2026.12.26 21:36]
+77
+
+Nuno Ferreira TIMI, [2026.12.26 21:36]
+76
+
+stanley alberto, [2026.12.26 21:36]
+50
+
+Denis Cabral, [2026.12.26 21:36]
+4
+
+Leandro, [2026.12.26 21:36]
+57
+
+mary, [2026.12.26 21:36]
+27
+
+Ion Ursu, [2026.12.26 21:36]
+0001
+
+Cido, [2026.12.26 21:36]
+56
+
+Tiago, [2026.12.26 21:36]
+56
+
+carvalho, [2026.12.26 21:36]
+77
+
+Guilherme, [2026.12.26 21:36]
+12
+
+Alberto, [2026.12.26 21:36]
+65
+
+carla, [2026.12.26 21:36]
+50
+
+keily, [2026.12.26 21:36]
+95
+
+Miguel Libanio, [2026.12.26 21:36]
+1
+
+Ludmila, [2026.12.26 21:36]
+12
+
+Cristina, [2026.12.26 21:36]
+20
+
+Guilherme, [2026.12.26 21:36]
+12
+
+carvalho, [2026.12.26 21:36]
+88
+
+Bruno Ferreira, [2026.12.26 21:36]
+00001
+
+carvalho, [2026.12.26 21:36]
+23
+
+Max, [2026.12.26 21:36]
+84
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:36]
+1
+
+Preciosa Correia, [2026.12.26 21:36]
+32
+
+Issac Velozo, [2026.12.26 21:36]
+82
+
+carvalho, [2026.12.26 21:36]
+28
+
+Hugo, [2026.12.26 21:36]
+30
+
+carvalho, [2026.12.26 21:36]
+87
+
+Denis Cabral, [2026.12.26 21:36]
+5
+
+mary, [2026.12.26 21:36]
+77
+
+natalia, [2026.12.26 21:36]
+34
+
+carvalho, [2026.12.26 21:36]
+77
+
+Cristina, [2026.12.26 21:36]
+21
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5ccced08daba2d74d0b0717d31e61ad1cef48e9373dae8bb1c96f75d5e48a9b.png)
+[Contexto 2](../../assets/originals/3b10af36ad2900a312d0b76edf49333f3372adf674f60174d937ac8727679979.png)
+[Contexto 3](../../assets/originals/164c434a65ef0ceb346661e3995cecced7eb1cd03170accc9b694499d916f36a.png)
+[Contexto 4](../../assets/originals/a27c0694dddf910eaf44fdbf2a3393b49f9ba86e4592becc170362c860245c63.png)
+[Contexto 5](../../assets/originals/7e15cbf64ea76c1eb588d09c72cfe9cb97e7a2c9a71728bf0481933ec4d226c8.png)
+[Contexto 6](../../assets/originals/b9c4a51465d3c080624d4e378f964ee8ddff480f3a4a00a4ce3c59e0c63495b0.png)
+[Contexto 7](../../assets/originals/1cd63fc5b91f274b11f7638198bf43bef6964860abaa72703fdad1ff0274efeb.png)
+[Contexto 8](../../assets/originals/076a500cef21a086c84bbb7c0cb40adf20c65223ade23118fcea7ee0976ccc19.png)
+
