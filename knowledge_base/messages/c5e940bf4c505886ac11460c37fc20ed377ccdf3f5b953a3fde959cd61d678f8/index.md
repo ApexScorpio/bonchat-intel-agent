@@ -1086,3 +1086,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2b6b50eb8d08a006d2b1ad59f1bd78080957593d733296ba5a9ca938f5498d66.png)
 [Contexto 8](../../assets/originals/203edfcbee01129df4b3f233933bc5aa55b776defb72f167df4dcdbdee494579.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3b01a945482cad5b7bfc31b3f13c32b5fee8cc785e6ae063c6b5d3bdcd620800.png)
+
+```text
+Said Ali, [2026.12.26 21:40]
+😊👌
+
+Rui Santos, [2026.12.26 21:40]
+[ Foto ]
+
+Miguel, [2026.12.26 21:40]
+😅
+
+Theodore, [2026.12.26 21:40]
+Amanhã à noite é o sorteio, um momento emocionante e intenso. Todos têm de avisar os membros da equipa para virem participar juntos.
+
+Snejana, [2026.12.26 21:40]
+Concordo
+
+Claudilene, [2026.12.26 21:40]
+👏🏾
+
+Tiago, [2026.12.26 21:40]
+@Said Ali kkkk
+
+PLK2, [2026.12.26 21:40]
+boa ideia
+
+Santiago, [2026.12.26 21:40]
+esse não conta
+
+Moraes, [2026.12.26 21:40]
+Okk
+
+Daisy, [2026.12.26 21:40]
+🫢
+
+Ana, [2026.12.26 21:40]
+👍👍
+
+Anabela Maria, [2026.12.26 21:40]
+😂
+
+Aliona, [2026.12.26 21:41]
+OK
+
+Ferr.:, [2026.12.26 21:41]
+👏👏👏👏👏👏🥂🍾🌿
+
+maria quintinhas, [2026.12.26 21:41]
+ok
+
+Brice Cunha, [2026.12.26 21:41]
+18
+
+carvalho, [2026.12.26 21:41]
+Ok
+
+Junior Almeida, [2026.12.26 21:41]
+Faz uma agora meu Gestor 😁😁😁
+
+Lucas, [2026.12.26 21:41]
+👍
+
+Dayellen, [2026.12.26 21:41]
+👍🏽👍🏽
+
+Agnalda, [2026.12.26 21:41]
+confirmado
+
+Salomé, [2026.12.26 21:41]
+lá estaremos 💰
+
+simone, [2026.12.26 21:41]
+ok
+
+Junior Almeida, [2026.12.26 21:41]
+Você é generoso
+
+Olga, [2026.12.26 21:41]
+ok
+
+Boy on Fleek, [2026.12.26 21:41]
+😂😂😂
+
+Daisy, [2026.12.26 21:41]
+🫡
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/203edfcbee01129df4b3f233933bc5aa55b776defb72f167df4dcdbdee494579.png)
+[Contexto 2](../../assets/originals/4976c696a5e1d14f3f64ddea557ca1b8bee3815133bfa865e2ee2675f264a327.png)
+[Contexto 3](../../assets/originals/b53e9468d70c228853e34d89d1d848fd3798a4d32ab60c1ddaa05bc147dd8f07.png)
+[Contexto 4](../../assets/originals/611841cfb4acc9eff6ec28864c8a0f1f4daa62ad3299bbc9fc948ae22d9b7e4e.png)
+[Contexto 5](../../assets/originals/66058b2dd3e6745326498a4a2603dd500b8a0caf575e37b752a65f59c127ed9a.png)
+[Contexto 6](../../assets/originals/21254348aaa264eca9476a013f903be5ab9263fb5a8e815d9b494da565d10c6d.png)
+[Contexto 7](../../assets/originals/f27dd5ce43c422b3351a43449cded699c7a1695a17dc3812496f18726ecb8154.png)
+[Contexto 8](../../assets/originals/3b01a945482cad5b7bfc31b3f13c32b5fee8cc785e6ae063c6b5d3bdcd620800.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/1c64df250a38f7bfffecc0a46db657bba6b896f0193b306723017073392a67d5.png)
+
+```text
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:39]
+o primeiro 0.2 
+segundo esgotado 
+terceiro esgotado
+
+Sonia, [2026.12.26 21:39]
+Esgotou rápido
+
+natalia, [2026.12.26 21:39]
+0,0 😂
+
+Ferr.:, [2026.12.26 21:39]
+Kkkk
+
+Richar, [2026.12.26 21:39]
+🤪🤪
+
+CordeiroElizeu, [2026.12.26 21:39]
+esgotado
+
+maria quintinhas, [2026.12.26 21:39]
+esgotado
+
+Leonor, [2026.12.26 21:39]
+esgotado 😔
+
+Junior Almeida, [2026.12.26 21:39]
+Theodoro, faz igual ao sorteio de domingo! Cada um fala um número de 001 a 100 e você escolhe o número ganhador de 100$ dólares hahaha
+
+Silvio, [2026.12.26 21:39]
+Bem rapidinho mesmo
+
+Ferr.:, [2026.12.26 21:39]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.26 21:39]
+muito rápido
+
+mychel, [2026.12.26 21:40]
+Esgotado muito rápido
+
+Tiago, [2026.12.26 21:40]
+Hoje tá difícil
+
+Ana Clara, [2026.12.26 21:40]
+peguei nada hoje 😭
+
+Santiago, [2026.12.26 21:40]
+@Richar
+
+Lana, [2026.12.26 21:40]
+Vamos viajar muito 🤣🤣🤣
+
+mychel, [2026.12.26 21:40]
+Sim
+
+maria quintinhas, [2026.12.26 21:40]
+e melhor pontos
+
+Junior Almeida, [2026.12.26 21:40]
+Kkkkk
+
+Junior Almeida, [2026.12.26 21:40]
+[ Foto ]
+
+Marlon Domingues, [2026.12.26 21:40]
+muitas pessoas na reunião hj
+
+Moraes, [2026.12.26 21:40]
+[ Foto ]
+
+Said Ali, [2026.12.26 21:40]
+😊👌
+
+Rui Santos, [2026.12.26 21:40]
+[ Foto ]
+
+Miguel, [2026.12.26 21:40]
+😅
+
+Theodore, [2026.12.26 21:40]
+Amanhã à noite é o sorteio, um momento emocionante e intenso. Todos têm de avisar os membros da equipa para virem participar juntos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b01a945482cad5b7bfc31b3f13c32b5fee8cc785e6ae063c6b5d3bdcd620800.png)
+[Contexto 2](../../assets/originals/4a04c438f5cb36a7beff40ee0aaf5e2006a552e566af1438dd4ac2e112dc495d.png)
+[Contexto 3](../../assets/originals/4816157174730bf4301dfc870e160fedf90711955f9b4951d99944732983be6d.png)
+[Contexto 4](../../assets/originals/79d42835e3ba5973c62f6196f0f56e6109b33b5a4439dd4cfa551be89a7cf4e9.png)
+[Contexto 5](../../assets/originals/beb1f3646a99e56522675a13eca30edc49d4071d1c8f806446f5fc67a93affa4.png)
+[Contexto 6](../../assets/originals/99b93f9122ee9e399c9a97f9db19b043a729dd182c2870ee4b22729ece1c8a4d.png)
+[Contexto 7](../../assets/originals/712b69e2d2fe6fbadb1ec22b07e1e5f7157762aa7fd5f89398a36043ba532d19.png)
+[Contexto 8](../../assets/originals/1c64df250a38f7bfffecc0a46db657bba6b896f0193b306723017073392a67d5.png)
+
