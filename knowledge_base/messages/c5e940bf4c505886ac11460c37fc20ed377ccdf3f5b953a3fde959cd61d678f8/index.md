@@ -2947,3 +2947,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ff54a4652b686bcf44faf13e5e083c8fde210576feb90382eeb3aa4688ac4723.png)
 [Contexto 8](../../assets/originals/29cd2cc168d5fe08708913eedad400fe442a08f105b7610e58f915b502352584.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/d153a64ddaf33d8a732544514f209fe2b99aa71fd809a04642acf194fd54238d.png)
+
+```text
+António Matias, [2026.12.26 21:35]
+30
+
+Nayane, [2026.12.26 21:35]
+45
+
+Luciano, [2026.12.26 21:35]
+33
+
+Bruna, [2026.12.26 21:35]
+22
+
+costa, [2026.12.26 21:35]
+45
+
+susana, [2026.12.26 21:35]
+33
+
+Gisela Soares, [2026.12.26 21:35]
+35
+
+herik, [2026.12.26 21:35]
+14
+
+Vady, [2026.12.26 21:35]
+77
+
+Dayellen, [2026.12.26 21:35]
+49
+
+cintia cortes, [2026.12.26 21:35]
+24
+
+Patinhas, [2026.12.26 21:35]
+18
+
+Ciso, [2026.12.26 21:35]
+67
+
+Angela Sousa, [2026.12.26 21:35]
+70
+
+heliodoro, [2026.12.26 21:35]
+53
+
+Kabi Isabel, [2026.12.26 21:35]
+78
+
+Vanessa Cardoso, [2026.12.26 21:35]
+88
+
+Lucília, [2026.12.26 21:35]
+13
+
+Yuliia, [2026.12.26 21:35]
+13
+
+Cido, [2026.12.26 21:35]
+55
+
+Luciana Monteiro, [2026.12.26 21:35]
+será muito bem vindo
+
+Daisy, [2026.12.26 21:35]
+Muito bem
+
+Ncono, [2026.12.26 21:35]
+100
+
+Marco, [2026.12.26 21:35]
+01
+
+Sandra Silva, [2026.12.26 21:35]
+55
+
+jbezerra, [2026.12.26 21:35]
+24
+
+Guilherme, [2026.12.26 21:35]
+9
+
+Jesselainy Quaresma, [2026.12.26 21:35]
+100
+
+carvalho, [2026.12.26 21:35]
+77
+
+Lucas, [2026.12.26 21:35]
+12
+
+Junior Almeida, [2026.12.26 21:35]
+38
+
+Laura, [2026.12.26 21:35]
+67
+
+Gilberto, [2026.12.26 21:35]
+04
+
+Edgar Afonso, [2026.12.26 21:35]
+11
+
+Muller, [2026.12.26 21:35]
+88
+
+Eduardo Viegas, [2026.12.26 21:35]
+4
+
+Issac Velozo, [2026.12.26 21:35]
+1
+
+Pedro Azevedo, [2026.12.26 21:35]
+a parte boa em pt muita gente fala inglês
+
+Sónia, [2026.12.26 21:35]
+33
+
+carvalho, [2026.12.26 21:35]
+88
+
+Zuleica, [2026.12.26 21:35]
+67
+
+Joel ferros, [2026.12.26 21:35]
+45
+
+Arlinda, [2026.12.26 21:35]
+50
+
+Paulo, [2026.12.26 21:35]
+31
+
+Yuliia, [2026.12.26 21:35]
+12
+
+carvalho, [2026.12.26 21:35]
+45
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29cd2cc168d5fe08708913eedad400fe442a08f105b7610e58f915b502352584.png)
+[Contexto 2](../../assets/originals/465349253c3410a7b9d22cfcd79a459b871b1c7cf135a6a2a6bec6ba71ba4c96.png)
+[Contexto 3](../../assets/originals/0bb6a86cce1279784dcdcff996f1262a3024905d740cc0e36234cf416a06195e.png)
+[Contexto 4](../../assets/originals/863ddfbaad7ac008d1ae7e181334038eff9fe03351e73ce6ac6f3a41f7dedf04.png)
+[Contexto 5](../../assets/originals/43149e92ec98719448e29c0ed9d9d2bc9c528287fe827ab882c0a798dc8ba82f.png)
+[Contexto 6](../../assets/originals/133ba888d2f0c04af71512a4628d2792bad7a48a3fc792ee8e548dacacfcae5c.png)
+[Contexto 7](../../assets/originals/38b2875e5becc0c36d60c70700fc85735fd206544f68a14ec563454e31fc96f6.png)
+[Contexto 8](../../assets/originals/d153a64ddaf33d8a732544514f209fe2b99aa71fd809a04642acf194fd54238d.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/02270201884c492f026ed47d032f359a7477fd998ecadf269a7b284ef650ec17.png)
+
+```text
+Ana Clara, [2026.12.26 21:34]
+sim kk
+
+cintia cortes, [2026.12.26 21:34]
+Vai gostar do Algarve Theodore muitas praias 😀
+
+Dayellen, [2026.12.26 21:34]
+Uberlândia, pão de queijo com café e queijo e torrar nesse sol de 50 graus
+
+jociel soares, [2026.12.26 21:34]
+ele tem que prova é o a ai  do Brasil, que ele vai gosta
+
+Santiago, [2026.12.26 21:34]
+Publicidade
+
+agomedes, [2026.12.26 21:35]
+tem q vim a NATAL
+
+Daisy, [2026.12.26 21:35]
+Pois, são muitos convites 😁
+
+Vanessa Cardoso, [2026.12.26 21:35]
+então vamos todos
+
+PLK2, [2026.12.26 21:35]
+kkkkkk é aqui tá quente msm
+
+Ludmila, [2026.12.26 21:35]
+Será muito bem vindo e bem recebido em Portugal. 👍
+
+carvalho, [2026.12.26 21:35]
+T
+
+Zuleica, [2026.12.26 21:35]
+😃😃😃😃😃
+
+carvalho, [2026.12.26 21:35]
+Será muito bem vindo Theodore
+
+Vanessa Cardoso, [2026.12.26 21:35]
+e vamos leva ló a serra
+
+Marlon Domingues, [2026.12.26 21:35]
+verdade kkkkk
+
+Theodore, [2026.12.26 21:35]
+Enviem mais um prémio de sorte. O prémio de valor mais baixo é uma sessão de spa no valor de 50 dólares.
+
+Denis Cabral, [2026.12.26 21:35]
+Carcavelos ti espera, amigo... 🙌 🤙🤙🤙
+
+Salomé, [2026.12.26 21:35]
+Theodore, vais ter de ir a Sintra comer travesseiros
+
+Tiago, [2026.12.26 21:35]
+Theodore o melhor gestor do ano
+
+yhan, [2026.12.26 21:35]
+bora no Nu bank park ver jogo do verdão
+
+Nuno Rebelo, [2026.12.26 21:35]
+64
+
+Juliana, [2026.12.26 21:35]
+84
+
+Ferr.:, [2026.12.26 21:35]
+33
+
+agomedes, [2026.12.26 21:35]
+1
+
+Cláudia, [2026.12.26 21:35]
+Em João Pessoa / Brasil
+
+carvalho, [2026.12.26 21:35]
+67
+
+Lucas Santos, [2026.12.26 21:35]
+24
+
+Theodore, [2026.12.26 21:35]
+Há fotos? Deixa-me ver.
+
+António Matias, [2026.12.26 21:35]
+30
+
+Nayane, [2026.12.26 21:35]
+45
+
+Luciano, [2026.12.26 21:35]
+33
+
+Bruna, [2026.12.26 21:35]
+22
+
+costa, [2026.12.26 21:35]
+45
+
+susana, [2026.12.26 21:35]
+33
+
+Gisela Soares, [2026.12.26 21:35]
+35
+
+herik, [2026.12.26 21:35]
+14
+
+Vady, [2026.12.26 21:35]
+77
+
+Dayellen, [2026.12.26 21:35]
+49
+
+cintia cortes, [2026.12.26 21:35]
+24
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31322213552d5d345f0b52477977155b8df5e30c53ad5197ce42066c62607292.png)
+[Contexto 2](../../assets/originals/cbb90405fd82ec88a1520ddd35364d9fb652b384fe6000ea13c9f50fc20f7118.png)
+[Contexto 3](../../assets/originals/b17f126a1d441ff713b5fbdae01722278c6c9a1fa47d01cde1da7b7e82b70fd2.png)
+[Contexto 4](../../assets/originals/ec449ef42974a735ea17b141d939d369c2996fbe00c039c9f8255efbb1413dc1.png)
+[Contexto 5](../../assets/originals/096c8f9b8f4bf70befb0383bc2ff2dc72af1d8ba6ddfe096236b953ab8e07fda.png)
+[Contexto 6](../../assets/originals/2c426b577d8b7cb818c76cb1fe93dd1c3463e433ec3e1cdeaf4733c18d529182.png)
+[Contexto 7](../../assets/originals/4d0af0c818f24128d7440b66756bfd99bcee966b47b17111484382ad1ea656a8.png)
+[Contexto 8](../../assets/originals/02270201884c492f026ed47d032f359a7477fd998ecadf269a7b284ef650ec17.png)
+
