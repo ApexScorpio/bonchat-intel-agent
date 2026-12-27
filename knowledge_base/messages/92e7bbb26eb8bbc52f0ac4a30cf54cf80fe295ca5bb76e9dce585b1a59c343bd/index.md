@@ -9431,3 +9431,267 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/3dd6a57b11629d70419b93f53288c72e0a2816367e5935de63bc7f20aaff4a35.png)
 [Contexto 9](../../assets/originals/50133ed5d9e94a4ee632b52bc9b43d9d24d55fb6dcaa95d903ce05a7012a54cd.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/f5bb1d9110ba2616c44ba3a2061fee0a34ffef4569b4588ccda170a1dc6b6f48.png)
+
+```text
+Santiago, [2026.12.26 21:06]
+de brincar
+
+Abreu, [2026.12.26 21:06]
+jantar
+
+Adaisa, [2026.12.26 21:06]
+iPhone 18
+
+monteiro dos reis, [2026.12.26 21:06]
+telecomandado
+
+Irailde, [2026.12.26 21:06]
+dinheiro
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+evoluir minha bicicleta para t4
+
+Lucas, [2026.12.26 21:06]
+ténis
+
+luciana, [2026.12.26 21:06]
+livros
+
+Fabiana, [2026.12.26 21:06]
+relógio
+
+Laura, [2026.12.26 21:06]
+dolares
+
+Érica, [2026.12.26 21:06]
+bmw
+
+Ana, [2026.12.26 21:06]
+Perfumes 😍
+
+Lucília, [2026.12.26 21:06]
+dinheiro
+
+Richar, [2026.12.26 21:06]
+5 equipamento T3
+
+Olga, [2026.12.26 21:06]
+iPhone18
+
+Alberto, [2026.12.26 21:06]
+dolares
+
+Angela Sousa, [2026.12.26 21:06]
+Dinheiro
+
+Gilberto, [2026.12.26 21:06]
+Quero um microondas
+
+Alexandre, [2026.12.26 21:06]
+perfumes
+
+Dennis Adones, [2026.12.26 21:06]
+Um tênis
+
+Deus, [2026.12.26 21:06]
+50 dólares pode ser de brinquedo
+
+Anna Patterson, [2026.12.26 21:06]
+[ Foto ]
+
+Patrício, [2026.12.26 21:06]
+Boa noite
+
+Solange, [2026.12.26 21:06]
+Dólares 💵
+
+Nini, [2026.12.26 21:06]
+ola
+
+Cido, [2026.12.26 21:06]
+dinheiro
+
+Dulce, [2026.12.26 21:06]
+iPhone 18
+
+jprm, [2026.12.26 21:06]
+Usdt
+
+Fatima Carvalho, [2026.12.26 21:06]
+Sapatos
+
+Anna Patterson, [2026.12.26 21:06]
+[ Foto ]
+
+Nayane, [2026.12.26 21:06]
+Dólares para dar um Up grade na minha bike
+
+Nuno Rebelo, [2026.12.26 21:06]
+eu gostaria de uma T6
+
+karen, [2026.12.26 21:07]
+iPhone 18
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50133ed5d9e94a4ee632b52bc9b43d9d24d55fb6dcaa95d903ce05a7012a54cd.png)
+[Contexto 2](../../assets/originals/77652b620122a812898479fabd11c5dd6f34b76aea89ae544d26cb95b65326db.png)
+[Contexto 3](../../assets/originals/d5d8952f02a704a19b5490ec91a400a17857570fb0dc76220f5d912614edbeb9.png)
+[Contexto 4](../../assets/originals/e796bce4f5b09256a2854106d88bb9a0e5a38567fda45b075a9bea2f42da9088.png)
+[Contexto 5](../../assets/originals/55e5749d4a1541d0f60ca77fb9989f5788e56343d0f52aa5b8b936278e2c570c.png)
+[Contexto 6](../../assets/originals/274ea4141c8aed225daf5a2c982bc13afdc53145c13a1016d52a8118f5a8e2e7.png)
+[Contexto 7](../../assets/originals/95540349ea5dbe381df24a678db2853d9747ead7765220ab4f1cd71b7c555017.png)
+[Contexto 8](../../assets/originals/f5bb1d9110ba2616c44ba3a2061fee0a34ffef4569b4588ccda170a1dc6b6f48.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/c3d5de919b57de248ab1421dc2b5e44c3cae771c1f9d76a2e6296cd70ff6a5fc.png)
+
+```text
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+
+Teixeira, [2026.12.26 21:06]
+Gostava de poder comprar um Lego, ha muito tempo que não monto um
+
+Adaisa, [2026.12.26 21:06]
+iPhone
+
+Daisy, [2026.12.26 21:06]
+Relógio
+
+Lorenzo, [2026.12.26 21:06]
+notas de 100
+
+Alexandre Souza - Brasil, [2026.12.26 21:06]
+dolares
+
+Denis Cabral, [2026.12.26 21:06]
+Dinheiro
+
+Vera Marteniano, [2026.12.26 21:06]
+carro
+
+Lana, [2026.12.26 21:06]
+Dinheiro
+
+Samuel, [2026.12.26 21:06]
+dolares
+
+Carlos Brandão, [2026.12.26 21:06]
+😅😅
+
+João Victor, [2026.12.26 21:06]
+Dinheiro
+
+Cristina, [2026.12.26 21:06]
+dolares
+
+Vady, [2026.12.26 21:06]
+Um telemóvel
+
+Elizângela 0linda, [2026.12.26 21:06]
+dinheiro 💰
+
+Priscila, [2026.12.26 21:06]
+Sim
+
+Laura, [2026.12.26 21:06]
+dolares
+
+Morais.H, [2026.12.26 21:06]
+um Mercedes
+
+Michele, [2026.12.26 21:06]
+sim
+dolares
+
+Lucas, [2026.12.26 21:06]
+roupa
+
+Santiago, [2026.12.26 21:06]
+de brincar
+
+Abreu, [2026.12.26 21:06]
+jantar
+
+Adaisa, [2026.12.26 21:06]
+iPhone 18
+
+monteiro dos reis, [2026.12.26 21:06]
+telecomandado
+
+Irailde, [2026.12.26 21:06]
+dinheiro
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+evoluir minha bicicleta para t4
+
+Lucas, [2026.12.26 21:06]
+ténis
+
+luciana, [2026.12.26 21:06]
+livros
+
+Fabiana, [2026.12.26 21:06]
+relógio
+
+Laura, [2026.12.26 21:06]
+dolares
+
+Érica, [2026.12.26 21:06]
+bmw
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5bb1d9110ba2616c44ba3a2061fee0a34ffef4569b4588ccda170a1dc6b6f48.png)
+[Contexto 2](../../assets/originals/bb31928ce896716686e0aae9cbfbe7f1def1e8110b8c4d5a40e4209bdf49582f.png)
+[Contexto 3](../../assets/originals/4b361d28c3605411405b8b732147d67e0266a4a9083dcab43d9a41bb1962942c.png)
+[Contexto 4](../../assets/originals/f7ded43a9a9c670a4299c53c4b97108c2a876e6ee92799ff4b1dd06a07c4a343.png)
+[Contexto 5](../../assets/originals/71b24da0b723dbc4df97d4fc5d91b4fc0a5f92fea7017ccde6e99e1d7df2f7e0.png)
+[Contexto 6](../../assets/originals/9c76871f9237c13ef598d5cb678e67323c267f709edd2404f9e37e0732b1fcbe.png)
+[Contexto 7](../../assets/originals/f42f984d82cd1a58b58cbf418ae5e861ad77c1a322e317f7494ad3172a34c440.png)
+[Contexto 8](../../assets/originals/c3d5de919b57de248ab1421dc2b5e44c3cae771c1f9d76a2e6296cd70ff6a5fc.png)
+
