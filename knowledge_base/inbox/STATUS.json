@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T08:55:34.863001",
+  "at": "2026-12-27T08:55:50.065724",
   "mode": "text_only",
   "shift": "MANUAL",
   "target_date": "2026-12-26",
@@ -156,15 +156,16 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
-      "frames": 630,
+      "frames": 631,
       "native_blocks": 119,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false
+      "normal_message_copy_complete": false,
+      "error_code": "NATIVE_BATCH_LINK_NOT_CONFIRMED"
     }
   },
   "complete": false,
@@ -187,7 +188,7 @@
     "native_copy_seconds": 175.555,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2362.641,
+    "elapsed_seconds": 2377.844,
     "native_batch_elapsed_seconds": 335.996,
     "native_batch_views": 64,
     "native_batch_messages": 537
@@ -3292,9 +3293,9 @@
     {
       "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
       "channel": "TIMI-68",
-      "frames": 630,
+      "frames": 631,
       "captured_at": "2026-12-27T03:09:52.865012"
     }
   ],
-  "latest_native_commit": "84b6d47a09094ff169fd553ff36d7f0cccbcefc8"
+  "latest_native_commit": "99cc7e1d09b34f36ddced858abb5eb647d7b77c5"
 }
