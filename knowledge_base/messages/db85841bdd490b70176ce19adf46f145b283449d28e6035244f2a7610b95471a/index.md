@@ -4996,3 +4996,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4a18aff9a5d1566e1190216e9247da7eee16af62babacb9c6c064745b96fff49.png)
 [Contexto 8](../../assets/originals/e5cb079a44e5088498dc58b0d058e86c04e480405d1376091e860b8408f0e1d1.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/201a40413e6480250de687a7fb8ee9aabad256b2cd6514192595b522290740f1.png)
+
+```text
+Sandra Filipa, [2026.12.26 16:59]
+[ Foto ]
+
+Sandra Filipa, [2026.12.26 16:59]
+[ Foto ]
+
+Sandra Filipa, [2026.12.26 17:03]
+Sou a Sandra Filipa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 695 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Odália, [2026.12.26 17:04]
+Olá pessoal boa tarde
+
+sayuri, [2026.12.26 17:05]
+📢 **COMUNICADO IMPORTANTE – REUNIÃO TIMI**
+
+Pessoal, passando para avisar que hoje, às 21h teremos uma reunião especial com o nosso gestor **Theodore**, no grupo **Arca de Noé** 35.
+
+Contamos com a participação de todos! É muito importante que entrem pontualmente para não perder nenhuma informação.
+
+🎁 Durante a reunião, também haverá **recompensas de USDT da sorte** para os participantes!
+
+Conto com todos vocês. Não percam! 🚀
+
+TIMI, [2026.12.26 17:06]
+[ Foto ]
+
+TIMI, [2026.12.26 17:06]
+🎁 Neste Natal, que o calor comece ao nosso lado!
+
+👏 Tomemos a iniciativa de oferecer aos amigos uma prenda festiva e partilhemos a alegria da época!
+
+❤️ Que o amor se transmita na equipa TIMI e que o calor chegue a mais famílias!
+
+Aliona, [2026.12.26 17:06]
+Boa tarde
+
+edmar, [2026.12.26 17:09]
+aki sim,a maioria do pessoal come aqui,aquele trailer perto onde nos montamos móveis
+
+edmar, [2026.12.26 17:09]
+rodoviaria
+
+Aliona, [2026.12.26 17:09]
+Mais á reunião vai ser nó N 68 ou aqui nó N 08
+
+Gênero da Cruz, [2026.12.26 17:12]
+também
+
+Emanuel Q, [2026.12.26 17:13]
+Boa tarde equipa TIMI
+
+Emanuel Q, [2026.12.26 17:14]
+Espero que tenham PEDALADO MUITO neste Natal...
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/101dea9439cbbed94f69e86a91947deb9994679bc68f941bc068929b080195cd.png)
+[Contexto 2](../../assets/originals/495e20a1e2fa3c6e4cb06072d535b7628c0985f13aeea773226317fae241101d.png)
+[Contexto 3](../../assets/originals/4c465455bf9e81d66fe19574438e12fa0de3c83b0ee1891b188a77d0ca65b26e.png)
+[Contexto 4](../../assets/originals/12a643397d9ed6c8c9e01cd7d4bd32c6cef9a0e712143971f3b8ff1fcd8a15b1.png)
+[Contexto 5](../../assets/originals/9eaaf5a1b4bcc77b2b6993f35c4bdbf28b66636448f82dc18bc4f52fb8589910.png)
+[Contexto 6](../../assets/originals/6109ddbd9d43ec44af96bd49092d1f7336c1077b273632ffc8d2b45d6f6f88f3.png)
+[Contexto 7](../../assets/originals/65c8e08fe3b5622133d924fa774e47285cd8c72813d2dfb01709c3ead4ec8b3b.png)
+[Contexto 8](../../assets/originals/201a40413e6480250de687a7fb8ee9aabad256b2cd6514192595b522290740f1.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/e5a4f05bf3f0aa0ba92c50df87c9d3b59381d62c9c1fbf0d5f199d6e206597c3.png)
+
+```text
+Gervásio, [2026.12.26 16:53]
+[ Foto ]
+
+Gervásio, [2026.12.26 16:54]
+[ Foto ]
+
+Sandra Filipa, [2026.12.26 16:57]
+[ Foto ]
+
+Paulo Jorge, [2026.12.26 16:57]
+hoje não tem código
+
+Sandra Filipa, [2026.12.26 16:59]
+[ Foto ]
+
+Sandra Filipa, [2026.12.26 16:59]
+[ Foto ]
+
+Sandra Filipa, [2026.12.26 16:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba28ccd9a4a95025d355b30557ce8e83b9e670256b3c36b1352b31aa0220901b.png)
+[Contexto 2](../../assets/originals/684982a967908507131a6cd0c1376eabc498ee8352b3fc5588dd1ce7609a876c.png)
+[Contexto 3](../../assets/originals/844a578562e6cfe13a86cf9a78de21a29c354b3a059031b35bcb51899e8a17ec.png)
+[Contexto 4](../../assets/originals/cc22cdb9cd034ecbb96061618769fb9bf2ab1ea93ccc4b9eba24cfbdcb610af6.png)
+[Contexto 5](../../assets/originals/beb18c256bffeb3eeb6a316f1598bf1b8ea00103fcf9ecb0ae67a9b14fed9cd3.png)
+[Contexto 6](../../assets/originals/5c81c193ec4a4bbd6fa848726f0f0e4bacb9b686d7508bfb65542a25db0bf488.png)
+[Contexto 7](../../assets/originals/282f227328ed30755a0ce717b8e0775db0b327d328455386f17f103f5d62ad9e.png)
+[Contexto 8](../../assets/originals/e5a4f05bf3f0aa0ba92c50df87c9d3b59381d62c9c1fbf0d5f199d6e206597c3.png)
+
