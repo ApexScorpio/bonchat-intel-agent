@@ -985,3 +985,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47466d3409bee9c9b102ead2a97e997617bf707a67ce6590ddf5e9d40503c2f4.png)
 [Contexto 8](../../assets/originals/cf2777dd18b34c268253d432daa144aaeb9970d2c1d9db656097bba59978d277.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/e9f75bcbd0fc67ad3c798e9bbd3305287925e5f33d5e8bb648021a24f2ecc2b8.png)
+
+```text
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+sirlene, [2026.12.26 13:15]
+Hoje quero agradecer a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal  fomos todos abraçados com um gesto muito lindo que a Timi oferece aos seus colaboradores.
+Que possamos todos juntos abraçar esse projeto e desenvolver cada vez mais, com parceiros dedicado e disposto a crescer e fazer da Timi uma oportunidade expandida a mais pessoas e nessa jornada sigo apoiando ao nosso melhor gestor @Alexey e conquistar ao título e prêmio de melhor gestor do ano 🏆🎁🚀💎👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6213f0aa10a740512a5665cd31bc3936c5f4bed6df205b80712fa15012d9292.png)
+[Contexto 2](../../assets/originals/7e3b4ceb093f61851274acacf89ec84c762149676682fa8348fd22bb6080e72b.png)
+[Contexto 3](../../assets/originals/b26c2cc470342de6bd51a9a7b5ba61a95dbd7b691a9954e71c8309bb379e4df4.png)
+[Contexto 4](../../assets/originals/44b57364ceee30d3a3c5ce57f8117d82fec61f6ef849c93840e21631dce4989b.png)
+[Contexto 5](../../assets/originals/4bb1003f2cf75fbbe0452a134044033a7eeb5d6a98258a68ff9ceed490bfdf3f.png)
+[Contexto 6](../../assets/originals/caf39285a471efbf7636fb26c474138684e439b7be1c7ea0d78ceaa60ed7ab17.png)
+[Contexto 7](../../assets/originals/ec231bf3f09bc47e64963fb045c5d42a66c42a56add8eddf86d4b09797db5030.png)
+[Contexto 8](../../assets/originals/e9f75bcbd0fc67ad3c798e9bbd3305287925e5f33d5e8bb648021a24f2ecc2b8.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/4a83402ecb0509079777223335483e93a26916a829011cb9aee1932e491da8a4.png)
+
+```text
+TIMI, [2026.12.26 11:28]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Marco Cattoi, [2026.12.26 11:47]
+esperamo
+
+Ferr.:, [2026.12.26 12:39]
+Show
+
+Gisele, [2026.12.26 12:41]
+Obrigada a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal todos fomos abraçados com um gesto muito lindo e que a Timi todos os anos oferece aos seus colaboradores.
+Que possamos todos juntos abraçar o projeto e desenvolver cada vez mais parceiros com determinação de crescer e fazer da Timi uma oportunidade expandida a mais pessoas.
+🎄🎉🎁🎉🌲
+
+Gisele, [2026.12.26 12:41]
+Obrigada a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal todos fomos abraçados com um gesto muito lindo e que a Timi todos os anos oferece aos seus colaboradores.
+Que possamos todos juntos abraçar o projeto e desenvolver cada vez mais parceiros com determinação de crescer e fazer da Timi uma oportunidade expandida a mais pessoas.
+🎄🎉🎁🎉🌲
+
+Gisele, [2026.12.26 12:41]
+[ Foto ]
+
+TIMI, [2026.12.26 12:52]
+[ Vídeo ]
+
+TIMI, [2026.12.26 12:52]
+🎉🎉🎉A excelente agente Cintia, do Porto, obteve o apoio do gestor James, assumiu a gestão de um Centro de Experiência e recebeu 12000 USDT de verba para o Centro de Experiência.
+
+Aguardamos juntos com expectativa a inauguração, o mais breve possível, do Centro de Experiência do Porto!
+
+Esperamos que mais parceiros acompanhem ativamente e participem nas atividades seguintes, para impulsionar em conjunto o desenvolvimento da equipa e dar a conhecer a TIMI a mais pessoas, experimentando a mobilidade verde!
+
+Moraes, [2026.12.26 12:56]
+[ Vídeo ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+
+Semedo, [2026.12.26 13:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9f75bcbd0fc67ad3c798e9bbd3305287925e5f33d5e8bb648021a24f2ecc2b8.png)
+[Contexto 2](../../assets/originals/d132d71a12f26e9f45dfd784aad0a8f3908babdc7b8fd26eefb969f81e276573.png)
+[Contexto 3](../../assets/originals/f9f30f288e4a4c1b033a5b926209d555e390f5ccbe65723608cd2e646ed1d4b2.png)
+[Contexto 4](../../assets/originals/a31492dd9035feaf3c2977877a203be5d0d0576fe1b89988d4fd4bfcbd866181.png)
+[Contexto 5](../../assets/originals/1eef9d143c8941f714c10b2adb855e3eb6d26234b3f371c0afca9f6f311b0b16.png)
+[Contexto 6](../../assets/originals/9ab77c0d14ceb8c234e8f19a1029950227ae6332bb52cd7554e9f36ad7c232cf.png)
+[Contexto 7](../../assets/originals/759334a74192e341d1c481249284a932a8e6919ff35a8892380229059cd5813b.png)
+[Contexto 8](../../assets/originals/4a83402ecb0509079777223335483e93a26916a829011cb9aee1932e491da8a4.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3d11a149477edace7ef5d9c41b4a470196407b88b6f5ad254b0174f7c3ada1b2.png)
+
+```text
+Alex Novais, [2026.12.26 10:19]
+[ Foto ]
+
+Alex Novais, [2026.12.26 10:20]
+Bom dia. Se alguém tiver pessoas dessa região em Contagem , Minas Gerais e quiser enviar meu convite. Basta avisar que estarei pessoalmente e terei esse evento para receber a todos e apresentar a empresa, mas agradeço que avise com antecedência por favor. 
+
+Obrigado a todos !
+
+Vânia, [2026.12.26 10:29]
+[ Foto ]
+
+Vânia, [2026.12.26 10:29]
+[ Foto ]
+
+Vânia, [2026.12.26 10:29]
+Obg Timi
+
+Pedro Santos, [2026.12.26 10:42]
+Vamos à luta final do ano e cumprir objetivos
+
+Nuno Rebelo, [2026.12.26 10:44]
+Bom dia agentes TIMI'S 💫🪬🍀✨️
+
+TIMI, [2026.12.26 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.26 10:51]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+TIMI, [2026.12.26 11:28]
+[ Vídeo ]
+
+TIMI, [2026.12.26 11:28]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Marco Cattoi, [2026.12.26 11:47]
+esperamo
+
+Ferr.:, [2026.12.26 12:39]
+Show
+
+Gisele, [2026.12.26 12:41]
+Obrigada a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal todos fomos abraçados com um gesto muito lindo e que a Timi todos os anos oferece aos seus colaboradores.
+Que possamos todos juntos abraçar o projeto e desenvolver cada vez mais parceiros com determinação de crescer e fazer da Timi uma oportunidade expandida a mais pessoas.
+🎄🎉🎁🎉🌲
+
+Gisele, [2026.12.26 12:41]
+Obrigada a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal todos fomos abraçados com um gesto muito lindo e que a Timi todos os anos oferece aos seus colaboradores.
+Que possamos todos juntos abraçar o projeto e desenvolver cada vez mais parceiros com determinação de crescer e fazer da Timi uma oportunidade expandida a mais pessoas.
+🎄🎉🎁🎉🌲
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a83402ecb0509079777223335483e93a26916a829011cb9aee1932e491da8a4.png)
+[Contexto 2](../../assets/originals/720c333dbc7444ad5601adb2a742e0d0eca9218bb7ffd365ba052dfd87d75368.png)
+[Contexto 3](../../assets/originals/9c723086b3d82ce684df71a7aa2df1c36adc437bbf08c70148c92d0788b90b9b.png)
+[Contexto 4](../../assets/originals/fdc46667b9644d84a4b7c40f7166f8c48bbe1ead278a4d0185c7ca46ece9352e.png)
+[Contexto 5](../../assets/originals/ffa87901a0a45fb076b797db80c5ad9bad8050c11b0f3f2efb8883dcd60fcf90.png)
+[Contexto 6](../../assets/originals/4a2168b372cc88bf9453a56686563ab5b64cb088c260c69e18f197b2c9cf5116.png)
+[Contexto 7](../../assets/originals/55852bd005b129ecbce9064d4f1129eeffcf36f66e52becce5249f7e170272e6.png)
+[Contexto 8](../../assets/originals/3d11a149477edace7ef5d9c41b4a470196407b88b6f5ad254b0174f7c3ada1b2.png)
+
