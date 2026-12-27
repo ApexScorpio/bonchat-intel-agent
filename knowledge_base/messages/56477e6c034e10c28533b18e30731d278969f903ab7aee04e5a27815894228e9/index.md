@@ -9737,3 +9737,154 @@ Relógio
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/beb1d447c77181922da30af5b8d0e2b05e3a704d55a5a76b48b53aa22b983576.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/5883493b7988c64894d80968a4cf4b48f2e0add8d08861231924f8b5914a6c8a.png)
+
+```text
+RBP, [2026.12.26 21:06]
+Perfume
+
+guerreirofrancisco77@gmail.com, [2026.12.26 21:06]
+iPhone
+
+Cristina, [2026.12.26 21:06]
+Brincos
+
+António Matias, [2026.12.26 21:06]
+telemóvel
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:06]
+perfume
+
+carla, [2026.12.26 21:06]
+Dinheiro
+
+Samuel jr, [2026.12.26 21:06]
+dólares
+
+Carlos Pereira, [2026.12.26 21:06]
+saúde
+
+Patinhas, [2026.12.26 21:06]
+dinheiro
+
+Sandra Silva, [2026.12.26 21:06]
+Um carro ☺️
+
+Rosamila, [2026.12.26 21:06]
+dinheiro
+
+heliodoro, [2026.12.26 21:06]
+perfume
+
+MGouveia, [2026.12.26 21:06]
+Sim
+
+Nuno Ferreira TIMI, [2026.12.26 21:06]
+Tecnologia
+
+Alicia, [2026.12.26 21:06]
+Dinheiro kkkk
+
+Solange de Sousa, [2026.12.26 21:06]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:06]
+viagem
+
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+
+Lamy, [2026.12.26 21:06]
+iphone 18 pro max um sonho
+
+simone, [2026.12.26 21:06]
+sim
+
+Raul Ramos, [2026.12.26 21:06]
+Dinheiro
+
+Gil, [2026.12.26 21:06]
+Dinheiro
+
+Catarina, [2026.12.26 21:06]
+iPhone 18
+
+Manuel Duarte, [2026.12.26 21:06]
+tecnologia
+
+Deus, [2026.12.26 21:06]
+sim
+
+Suely Domingues, [2026.12.26 21:06]
+Estou precisando de um telemóvel
+
+Isabel Duarte, [2026.12.26 21:06]
+Bmw
+
+NENA, [2026.12.26 21:06]
+macbook
+
+Teixeira, [2026.12.26 21:06]
+Gostava de poder comprar um Lego, ha muito tempo que não monto um
+
+Adaisa, [2026.12.26 21:06]
+iPhone
+
+Daisy, [2026.12.26 21:06]
+Relógio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/beb1d447c77181922da30af5b8d0e2b05e3a704d55a5a76b48b53aa22b983576.png)
+[Contexto 2](../../assets/originals/a0cca8aa9cc7fb05180c3eec9b823984af4861e3c5d0eea3bdf94116afa9cd76.png)
+[Contexto 3](../../assets/originals/e128ac7636d2e97c34bcd555e7cd45123decb51504a7235882a164b9b090308e.png)
+[Contexto 4](../../assets/originals/ebb825eeccca4e3ce20be3f0c80baa5c408dd84d92de10a24c62c81236d088c2.png)
+[Contexto 5](../../assets/originals/ee35f8eed740f2405e1813366d080336232938273fb031c39bb99a7542b7b657.png)
+[Contexto 6](../../assets/originals/96f2a7fd07369d48bdfd6a652e5ffababc64af3e87bcc03d0099f00b3d35ecc0.png)
+[Contexto 7](../../assets/originals/da679df1f544d8e38e68b12d813b5f46b8412c383d3474d49c952414bd79c7cf.png)
+[Contexto 8](../../assets/originals/5883493b7988c64894d80968a4cf4b48f2e0add8d08861231924f8b5914a6c8a.png)
+
