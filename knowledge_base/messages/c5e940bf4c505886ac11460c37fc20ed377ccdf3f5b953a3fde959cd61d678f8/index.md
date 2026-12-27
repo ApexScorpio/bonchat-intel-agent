@@ -456,3 +456,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64f5eacaade012a34006df962abd2a8d3b9850c89768388bfa55fc79a0d708e8.png)
 [Contexto 8](../../assets/originals/ca8b9e64a2fb58a929a30a401ee91ba8930866dfe73b06b62ed351c9e3fd426b.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/74bd5b859c8581dec023892d43c992ef67f77ebaedb455f2aeb737a33519a1dc.png)
+
+```text
+Maria, [2026.12.26 21:46]
+[ Foto ]
+
+Ferreira, [2026.12.26 21:46]
+Good evening, everyone.
+
+Ferreira, [2026.12.26 21:46]
+Todos conseguem perceber?
+
+Juvenil, [2026.12.26 21:46]
+não tem codigo
+
+Rui Santos, [2026.12.26 21:47]
+[ Foto ]
+
+Rui Santos, [2026.12.26 21:47]
+meu rendimento de hoje
+
+Maria, [2026.12.26 21:47]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias. O meu amigo disse que, depois de terminar a experiência, vai juntar-se oficialmente à TIMI como parceiro TIMI.
+
+Leonor, [2026.12.26 21:47]
+Du bist wunderschön.
+
+F.lopes, [2026.12.26 21:47]
+famosa frase de chinês hahaha, é sobre os códigos estão sempre esgotados
+
+Rui Santos, [2026.12.26 21:47]
+1 centimo
+
+Said Ali, [2026.12.26 21:47]
+Obrigada pela reunião 👏👌🙋
+até amanhã boa noite 😊
+
+Aliona, [2026.12.26 21:48]
+Obrigada Theodore pêlo reunião
+
+Denis Cabral, [2026.12.26 21:48]
+[ Foto ]
+
+Mariana Paladii, [2026.12.26 21:48]
+Obrigada Theodore pela reunião 😊
+
+F.lopes, [2026.12.26 21:49]
+obrigado boa noite 🌃
+
+Santiago, [2026.12.26 21:49]
+kokoroko
+
+Richar, [2026.12.26 21:49]
+0,01 hoje foi muito bom 🤪
+
+Diego Lopes, [2026.12.26 21:49]
+obrigado pela reunião 🫂
+
+enddy, [2026.12.26 21:49]
+👏🏽👏🏽
+
+Santiago, [2026.12.26 21:49]
+😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca8b9e64a2fb58a929a30a401ee91ba8930866dfe73b06b62ed351c9e3fd426b.png)
+[Contexto 2](../../assets/originals/7c2a73ec45f695b55e39fce742ff05a3a16233e7e79542eb6075dafad205381b.png)
+[Contexto 3](../../assets/originals/6d2771ac732d6cda80432e6c304ada0d6a5cfe8e76b32a689d63286cc3d0d022.png)
+[Contexto 4](../../assets/originals/115de029b5dc072c71abfe8ed7a2a5ff29efe2a729894770d5afecd4ff463215.png)
+[Contexto 5](../../assets/originals/c4a62ece0fdec792c8bf6bcea205f925f96b409638af33fcc5c30725e9b1b13b.png)
+[Contexto 6](../../assets/originals/e5fbc413156a3953ae987ee632c3069ce45b074922d399da0a01f29e96b9834f.png)
+[Contexto 7](../../assets/originals/3d2d037a14f3e3f4f9ea229cfb6936edcce246f1220b40aee2a628d8b92b677d.png)
+[Contexto 8](../../assets/originals/74bd5b859c8581dec023892d43c992ef67f77ebaedb455f2aeb737a33519a1dc.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/787c5b23a922f64e3ac8dd1b2eb57902b0c197edf9d08fa2a2e1085586594a1d.png)
+
+```text
+Rui Santos, [2026.12.26 21:44]
+igual Santiago kkk
+
+Marisa, [2026.12.26 21:44]
+Feliz Natal😂
+
+Pedro Azevedo, [2026.12.26 21:44]
+espero subir t4 este ano
+
+Jacyra Sebastião, [2026.12.26 21:44]
+Vou sair
+Hj não consegui nada de resgate 🤑
+
+Iwurgue, [2026.12.26 21:44]
+boa noite
+
+Santiago, [2026.12.26 21:44]
+我们团结一心，一定会登上山顶。
+
+silvia marcelino, [2026.12.26 21:44]
+Obrigada pela reunião
+
+Marlon Domingues, [2026.12.26 21:44]
+vai sim Pedro eu espero tbm
+
+Santiago, [2026.12.26 21:44]
+😎
+
+Pedro Azevedo, [2026.12.26 21:44]
+2 meses juntando
+
+Said Ali, [2026.12.26 21:45]
+já vi😂🙈🙈
+
+Rui Santos, [2026.12.26 21:45]
+proverbio chinês
+
+Carlos Fernandes, [2026.12.26 21:45]
+Feliz Natal😂
+
+Xinha, [2026.12.26 21:45]
+😂😂
+
+Santiago, [2026.12.26 21:45]
+😎
+
+F.lopes, [2026.12.26 21:45]
+如果你是自己购买的，就没有保修。
+
+Marlon Domingues, [2026.12.26 21:45]
+Bora que amanhã tem mais pessoal não desanimem
+
+Rui Santos, [2026.12.26 21:45]
+Se permanecermos unidos, certamente alcançaremos o cume.
+
+Preciosa Correia, [2026.12.26 21:46]
+de salário mensal recebe 90 dólares , o resto depende do equipamento que tenha
+
+Alis, [2026.12.26 21:46]
+Juntos somos mais fortes.
+
+Said Ali, [2026.12.26 21:46]
+👏👏👌😊🙌
+
+Manel, [2026.12.26 21:46]
+Obrigado Theodore
+
+Santiago, [2026.12.26 21:46]
+Quem te disse que não há Garantias???
+
+Maria, [2026.12.26 21:46]
+[ Foto ]
+
+Ferreira, [2026.12.26 21:46]
+Good evening, everyone.
+
+Ferreira, [2026.12.26 21:46]
+Todos conseguem perceber?
+
+Juvenil, [2026.12.26 21:46]
+não tem codigo
+
+Rui Santos, [2026.12.26 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14fb2ef99c1139cf4a17c1c34693f981762c4ea76e6bcde484e53f358284e946.png)
+[Contexto 2](../../assets/originals/d46e4c0baca8f30b9775331516a8a95ff117b5d2d93ba15f67fcff3b8b12395e.png)
+[Contexto 3](../../assets/originals/a98499779c25c1f63430638c21622808a17e0e5447147dcb5ee15778d6318db0.png)
+[Contexto 4](../../assets/originals/61a9fd039f217c036bc54aed18e7e857dede740996597a9fbd9b30631e688036.png)
+[Contexto 5](../../assets/originals/1d808dad33ef8233ff0bdf2715f385e20256db78facd10c60838b8ade88b9d4c.png)
+[Contexto 6](../../assets/originals/3200df135a9f354bff6e127cfd807e55dc310f9ccf0c032e477397ce0bbe45af.png)
+[Contexto 7](../../assets/originals/f4171ff247ff639da4c5edaef8df25dc03e2732bc19dd4af06c679675b9b3b90.png)
+[Contexto 8](../../assets/originals/787c5b23a922f64e3ac8dd1b2eb57902b0c197edf9d08fa2a2e1085586594a1d.png)
+
