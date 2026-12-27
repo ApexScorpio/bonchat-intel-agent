@@ -1170,3 +1170,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/87fddb5aa9f3e7036dc6a86a3086c683ee01e93489e655b257c812b1e206747f.png)
 [Contexto 8](../../assets/originals/394c67edb65235827e03b064c5c9588d6572009c7400695d1a90f832717d7d8b.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/247717fd45b1fa59487180bada00cbf0e652e863dc3951ca4a9f3c9d24fd3ecd.png)
+
+```text
+Sergio Santos, [2026.12.26 21:20]
+[ Foto ]
+
+LUZ, [2026.12.26 21:21]
+[ Foto ]
+
+Cleitin, [2026.12.26 21:22]
+8
+
+Miguel, [2026.12.26 21:22]
+3
+
+Cida, [2026.12.26 21:22]
+[ Foto ]
+
+Junior, [2026.12.26 21:23]
+[ Foto ]
+
+Junior, [2026.12.26 21:23]
+presente
+
+Simone Duarte, [2026.12.26 21:23]
+👍🏻
+
+gleide, [2026.12.26 21:23]
+Presente
+
+Cristina Rocha, [2026.12.26 21:23]
+presente
+
+Thiago Madeira, [2026.12.26 21:23]
+Presente
+
+Isis, [2026.12.26 21:23]
+😍😍😍😍😍
+
+Lucas Santos, [2026.12.26 21:24]
+Presente
+
+Daniele, [2026.12.26 21:24]
+presente
+
+Mário costa, [2026.12.26 21:24]
+👍
+
+Yolanda, [2026.12.26 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/394c67edb65235827e03b064c5c9588d6572009c7400695d1a90f832717d7d8b.png)
+[Contexto 2](../../assets/originals/232c7a5f799500fbe382b1b184037ea39455986f669ef2334014c8dddde1856d.png)
+[Contexto 3](../../assets/originals/9c93942c9521fb0c9ef625ad01fa0c68deabfa844583564d90f81c1091beb531.png)
+[Contexto 4](../../assets/originals/f89c3125259168336f3f029164db7d6a7182a2ebfd9aca89a5809e2d56df65d8.png)
+[Contexto 5](../../assets/originals/775ff0ef5b60637206fdb2e8ef1a62357507b15df923264613c0c4f98a8a03a1.png)
+[Contexto 6](../../assets/originals/c4b6b9e266cb6075c365cf4bb4cb8bc178d2cadfcbdef9f2f26a9f5e7cb3c28b.png)
+[Contexto 7](../../assets/originals/9f66841014baeb191c10465dc0788946429f27f2d5ff4b61b34b884f72c359f5.png)
+[Contexto 8](../../assets/originals/247717fd45b1fa59487180bada00cbf0e652e863dc3951ca4a9f3c9d24fd3ecd.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/192ac496c7a89f3e9d16e9e4817a1cbe67ac2114119eadf9620ca6449af50aec.png)
+
+```text
+Infinity, [2026.12.26 21:19]
+[ Foto ]
+
+ira, [2026.12.26 21:20]
+[ Foto ]
+
+eduardo, [2026.12.26 21:20]
+[ Foto ]
+
+vihmorais, [2026.12.26 21:20]
+presente
+
+Diego, [2026.12.26 21:20]
+boa noite
+
+Sergio Santos, [2026.12.26 21:20]
+[ Foto ]
+
+LUZ, [2026.12.26 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/247717fd45b1fa59487180bada00cbf0e652e863dc3951ca4a9f3c9d24fd3ecd.png)
+[Contexto 2](../../assets/originals/498f7eae1e2fca1a3a599364cfac4bf873d5f12bfd4b3ab38c621d4eb1ddf864.png)
+[Contexto 3](../../assets/originals/a644846a66b194171cb63c4deb6439ab81589d8fda0114b6250a2c68327f3493.png)
+[Contexto 4](../../assets/originals/43070ab95ece4356b7fcf6022252991d8fdb7d46722c21908a46f37666fc9047.png)
+[Contexto 5](../../assets/originals/14189810f00d8d775c984633545333ddb698d07115ee29465b08cc2b59d0ecc3.png)
+[Contexto 6](../../assets/originals/da509408cbdc5a1ec6e29c00fdd3c2c72a81121f960695ce8206fa4eaea979a6.png)
+[Contexto 7](../../assets/originals/4e906f1940d3f8a9000aea1af7be331495e550f0ab99260ab385ffbc94324f38.png)
+[Contexto 8](../../assets/originals/192ac496c7a89f3e9d16e9e4817a1cbe67ac2114119eadf9620ca6449af50aec.png)
+
