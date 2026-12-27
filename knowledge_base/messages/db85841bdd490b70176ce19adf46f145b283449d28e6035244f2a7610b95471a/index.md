@@ -5527,3 +5527,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e22b85bc55ae89a276a41d121e693b7186f14e3c665dac52d22e8ff958c4e49d.png)
 [Contexto 8](../../assets/originals/6b53f02879bab123888e8dc3ba9d8dd172bc791af95fba0ca688e609c5e452dc.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/15b014cc4e06afd23a93e434009df93245b919ed8424a843ed6f258b8619c0a4.png)
+
+```text
+Infinity, [2026.12.26 16:19]
+[ Foto ]
+
+Infinity, [2026.12.26 16:19]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,12$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Marcelino, [2026.12.26 16:19]
+0.27 obrigado
+
+Sol, [2026.12.26 16:19]
+Muito obrigado!
+
+Mónica Amaral, [2026.12.26 16:19]
+Último fim de semana de mercadinho de Natal
+
+Fernanda, [2026.12.26 16:19]
+estou triste com Theodore  cortou  estes dias regaste nem faz segund
+
+Yolanda, [2026.12.26 16:19]
+menos de 1 minuto e esgotou
+
+Mayara, [2026.12.26 16:20]
+estou muito feliz pois hoje que eu consegui pegar o resgate
+
+Tamang, [2026.12.26 16:20]
+10sec
+
+iza emidio, [2026.12.26 16:20]
+tava na na arca i o código não saiu
+
+ira, [2026.12.26 16:20]
+esgota muito rápido isso
+
+Thailla, [2026.12.26 16:20]
+[ Foto ]
+
+iza emidio, [2026.12.26 16:20]
+aí perdi
+
+Junior, [2026.12.26 16:20]
+[ Foto ]
+
+Mota, [2026.12.26 16:21]
+[ Foto ]
+
+Mota, [2026.12.26 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b53f02879bab123888e8dc3ba9d8dd172bc791af95fba0ca688e609c5e452dc.png)
+[Contexto 2](../../assets/originals/b8b5bbb36a9da4d05416e81c3bb78eab9706436fc2aaeb48223a6acef73d234c.png)
+[Contexto 3](../../assets/originals/33f867d8e5e8ced15572e5ad5f68c3b78b9d111e76e2612c46ee8b8dbea69bc1.png)
+[Contexto 4](../../assets/originals/0360c85928d03623a49b33088b38544d3247fc75f9f5a32916c534e959e06973.png)
+[Contexto 5](../../assets/originals/bc244d9aa4326eea56fd94b89503246420d41c5095192c6bad568dc97f45a188.png)
+[Contexto 6](../../assets/originals/aebb10c2be96407f6ae2e11cbea285ffd814dbe79006fb14459f5f309ab6858e.png)
+[Contexto 7](../../assets/originals/086d15e16bc63a75fd651f327cdca919035b450507164fceb5f4488d26a42187.png)
+[Contexto 8](../../assets/originals/15b014cc4e06afd23a93e434009df93245b919ed8424a843ed6f258b8619c0a4.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/928acafa8fc3b1f173ae1856e65ab9cb104b51640986402ce1e3a7455f8a6562.png)
+
+```text
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Vídeo ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Vídeo ]
+
+Infinity, [2026.12.26 16:19]
+[ Foto ]
+
+Infinity, [2026.12.26 16:19]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,12$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Marcelino, [2026.12.26 16:19]
+0.27 obrigado
+
+Sol, [2026.12.26 16:19]
+Muito obrigado!
+
+Mónica Amaral, [2026.12.26 16:19]
+Último fim de semana de mercadinho de Natal
+
+Fernanda, [2026.12.26 16:19]
+estou triste com Theodore  cortou  estes dias regaste nem faz segund
+
+Yolanda, [2026.12.26 16:19]
+menos de 1 minuto e esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15b014cc4e06afd23a93e434009df93245b919ed8424a843ed6f258b8619c0a4.png)
+[Contexto 2](../../assets/originals/7d16c47a268dd72ff616844cd507ff56e24d1e93fba6794b2eabe0ea52d13371.png)
+[Contexto 3](../../assets/originals/1175229cd8eff5fe5cc16ce95e65a44bbb282dcfd9cf50e764fa3ca876cdf005.png)
+[Contexto 4](../../assets/originals/467baeee51a0abdcf7811f13ef5824871af1417d9f2a7cb9ac15c9f2017cfde0.png)
+[Contexto 5](../../assets/originals/e6c942cd0329a1cee7d95feea1009e43e0683b97ca5976ba52987197446d56ef.png)
+[Contexto 6](../../assets/originals/7145bd1846dcacc9e40f06b1056415c660c9f7b6d04e76d410b01ab7793b13b8.png)
+[Contexto 7](../../assets/originals/47e694beba59b27403add2d5df14038c42ad81031bdebe87ff7ec28324556b5e.png)
+[Contexto 8](../../assets/originals/928acafa8fc3b1f173ae1856e65ab9cb104b51640986402ce1e3a7455f8a6562.png)
+
