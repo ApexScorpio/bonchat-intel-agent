@@ -390,3 +390,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd4a7b694ec90ec1e203c8fbf3c47e230ac67e1647723430c6e885b0b7b48b0d.png)
 [Contexto 8](../../assets/originals/b97106f30efe1a0940cc57847baa230f5693e777561cbb054815bb7d92ab9e99.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/07a8e3cffa4a88d04d6a50689f62b0f8e3e0aa3ace4fcaf545cde85bd828951f.png)
+
+```text
+svitlana, [2026.12.26 20:59]
+[ Foto ]
+
+sara, [2026.12.26 21:00]
+Parabéns
+
+svitlana, [2026.12.26 21:01]
+[ Foto ]
+
+António Vicente, [2026.12.26 21:02]
+[ Foto ]
+
+António Vicente, [2026.12.26 21:02]
+Mais um levantamento efetuado com sucesso. Obrigada Alexey. Obrigada Timi.
+
+António Vicente, [2026.12.26 21:02]
+[ Foto ]
+
+Yolanda, [2026.12.26 21:03]
+[ Foto ]
+
+Fábio Renan, [2026.12.26 21:15]
+[ Foto ]
+
+keliane, [2026.12.26 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b97106f30efe1a0940cc57847baa230f5693e777561cbb054815bb7d92ab9e99.png)
+[Contexto 2](../../assets/originals/ccca0a6a3bf2b47c7c44908f5030a3eb03b62b1cdbd3166b5fde5ff57b894262.png)
+[Contexto 3](../../assets/originals/1cf9cf9f55ae7aa29f31c0bc995adf2d6d778ce77a766f314d496c6b664f1b55.png)
+[Contexto 4](../../assets/originals/2d792951cf47f3ec9cf519e6de5558075b42522ff7f658ee55d30804558fdc34.png)
+[Contexto 5](../../assets/originals/0ad9b2357522fb91edb3f640af8064829d5474ebca7eef6391c3f02fb48e452d.png)
+[Contexto 6](../../assets/originals/2d243d9b9958ddc8e3e360e124fb96d056f9d1ddafd03e895a4aa3fa65d7761f.png)
+[Contexto 7](../../assets/originals/e0eefb5e37a3ab7a7a73936b74d99cb1dce03e8db67f402944c808d2c63d11ce.png)
+[Contexto 8](../../assets/originals/07a8e3cffa4a88d04d6a50689f62b0f8e3e0aa3ace4fcaf545cde85bd828951f.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b6da2a251aeed4bc6568b952f8fe1cac3fa8603e0f935dd842975441aa081805.png)
+
+```text
+Regina, [2026.12.26 20:49]
+[ Foto ]
+
+Sanley Souza, [2026.12.26 20:53]
+Olá a todos, sou o Sanley. Completei o desafio e recebi um iPhone 18 + 1000 USDT de recompensa 💪✨
+
+Situação da equipa: 100 pessoas 👥
+Projeto do desafio: 32 membros da equipa → chegar a 100 pessoas
+Duração do desafio: em 30 dias ⏳
+Recompensa do desafio: 1000 + iPhone 18 🎁
+
+Consegui completar o desafio com a minha própria ação e recebi a recompensa 🏆, e evoluí junto com a equipa, a crescer juntos. 🌱🔥
+
+Fernanda, [2026.12.26 20:54]
+Boa noite.
+
+Emanoelle, [2026.12.26 20:58]
+🎉🎉🎉🎉🎉🎉🫂🫂🫂🫂
+
+Yolanda, [2026.12.26 20:58]
+[ Foto ]
+
+sirlene, [2026.12.26 20:59]
+parabéns 👏🏻👏🏻👏🏻
+
+iris, [2026.12.26 20:59]
+[ Foto ]
+
+svitlana, [2026.12.26 20:59]
+[ Foto ]
+
+sara, [2026.12.26 21:00]
+Parabéns
+
+svitlana, [2026.12.26 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07a8e3cffa4a88d04d6a50689f62b0f8e3e0aa3ace4fcaf545cde85bd828951f.png)
+[Contexto 2](../../assets/originals/d89a8a262030103eba090ad604c36b21031050f033c63a8380a99def68b85025.png)
+[Contexto 3](../../assets/originals/511c5d2acd16011d6f852d085eb044dcc27d56f822c1ac9a8b467dacf28a2353.png)
+[Contexto 4](../../assets/originals/154ccb0cbc67ea847cde411baed0378fe3cae22a0a0feaa20e3674f1237480b7.png)
+[Contexto 5](../../assets/originals/7b6683a9f793c086b9e5c5158ded4f4845a752cd15e3fe720f6b02520667fee9.png)
+[Contexto 6](../../assets/originals/6ccc89d813500d92ef58d98936e29359a854be383cf45fa9a5f84adda17bbdcc.png)
+[Contexto 7](../../assets/originals/469a7d988d14a39fde535374cfc462f14e5c14c872b615a95f6ad51b03b84fd5.png)
+[Contexto 8](../../assets/originals/b6da2a251aeed4bc6568b952f8fe1cac3fa8603e0f935dd842975441aa081805.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/178cf5c061598a67b242584cfa9c114a65425949792f0425be6a2bfb71cd0cb5.png)
+
+```text
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Emanoelle, [2026.12.26 20:28]
+https://vm.tiktok.com/ZGdVhUTvu/
+
+Maria Vani, [2026.12.26 20:38]
+[ Vídeo ]
+
+Santiago, [2026.12.26 20:39]
+Boa noite a todos
+
+Neto, [2026.12.26 20:45]
+boa noite
+
+António Vicente, [2026.12.26 20:47]
+[ Foto ]
+
+Regina, [2026.12.26 20:49]
+[ Foto ]
+
+Sanley Souza, [2026.12.26 20:53]
+Olá a todos, sou o Sanley. Completei o desafio e recebi um iPhone 18 + 1000 USDT de recompensa 💪✨
+
+Situação da equipa: 100 pessoas 👥
+Projeto do desafio: 32 membros da equipa → chegar a 100 pessoas
+Duração do desafio: em 30 dias ⏳
+Recompensa do desafio: 1000 + iPhone 18 🎁
+
+Consegui completar o desafio com a minha própria ação e recebi a recompensa 🏆, e evoluí junto com a equipa, a crescer juntos. 🌱🔥
+
+Fernanda, [2026.12.26 20:54]
+Boa noite.
+
+Emanoelle, [2026.12.26 20:58]
+🎉🎉🎉🎉🎉🎉🫂🫂🫂🫂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6da2a251aeed4bc6568b952f8fe1cac3fa8603e0f935dd842975441aa081805.png)
+[Contexto 2](../../assets/originals/b95819536f90be7d0cd88b253dcc7869b20e7ba8ca15da347688d6a84d29ccfc.png)
+[Contexto 3](../../assets/originals/5a6b83943f1bf40469f8a9bb6a976b66918043e738b91d1ba666cbfe73944a1b.png)
+[Contexto 4](../../assets/originals/dda404b3d33d3913680ebcb5abd93c42a90a6348ab023f1e21d51a1946ce4c09.png)
+[Contexto 5](../../assets/originals/f8587d2f5bbd9aac636f3bc374be4abe1974e4bc82e95ae75a7ce65bfb992c55.png)
+[Contexto 6](../../assets/originals/54d5742940c0ac322a1d9fe17e63199a73124345c444be5a0ab7f3aa219e2916.png)
+[Contexto 7](../../assets/originals/f7b69d1d3f4ad76703a14d0b74a946496f31bcbfabe5a3db7acac7ee70d1d078.png)
+[Contexto 8](../../assets/originals/178cf5c061598a67b242584cfa9c114a65425949792f0425be6a2bfb71cd0cb5.png)
+
