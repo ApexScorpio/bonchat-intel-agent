@@ -1,0 +1,92 @@
+{
+  "raw_text": "Alicia, [2026.12.26 16:16]\r\nObrigada\r\n\r\nGalyna, [2026.12.26 16:16]\r\n1.05 obrigada😊\r\n\r\nIlto, [2026.12.26 16:16]\r\nApoio Theodore\r\n\r\nkeliane, [2026.12.26 16:16]\r\n[ Foto ]\r\n\r\nGênero da Cruz, [2026.12.26 16:16]\r\nboa tarde pessoal Timi",
+  "raw_sha256": "3a1d316dd35c52d950107a9c609f0b4ab1a8b4e1fc3731a6bb96792413907f6d",
+  "native_headers": [
+    {
+      "author": "Alicia",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 0
+    },
+    {
+      "author": "Galyna",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 40
+    },
+    {
+      "author": "Ilto",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 86
+    },
+    {
+      "author": "keliane",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 130
+    },
+    {
+      "author": "Gênero da Cruz",
+      "date": "2026-12-26",
+      "time": "16:16",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    203
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-27T05:17:48.054137",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 5,
+      "begin_elapsed_seconds": 1.196805499988841,
+      "frame_hash": "2874efa5126c41c9b6627c0a62159f8cf07281d07914eea34944c9c60be1f611"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0470218999980716,
+  "elapsed_seconds": 4.207441000005929,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e335c55705e8ea17a60b42d133033fbdc80df3ebfd262ddf46c4892ece523a42",
+    "after_sha256": "e335c55705e8ea17a60b42d133033fbdc80df3ebfd262ddf46c4892ece523a42"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "2874efa5126c41c9b6627c0a62159f8cf07281d07914eea34944c9c60be1f611",
+      "original_sha256": "0427af77f457310b47ba1be4989f1d4e0a3f4cc8b4c94fb46d2031a7f28d85e0"
+    }
+  ],
+  "frame_hash": "2874efa5126c41c9b6627c0a62159f8cf07281d07914eea34944c9c60be1f611",
+  "original_sha256": "0427af77f457310b47ba1be4989f1d4e0a3f4cc8b4c94fb46d2031a7f28d85e0",
+  "scan_key": "6defd107ff744df23f71ed323c39b6c594e82622623dfb866c267c574df61d51",
+  "block_id": "ac30906e69857d889f10f6388479edd27dd2e6f7985905d2eecdfb464b3f637e",
+  "inherited_from_scan": "d17ff3c8c3db1ce2fb3c40a4ec8e18e0f6d5866d52083317623acaa6fb1d4961",
+  "context_images": [
+    {
+      "frame_hash": "2874efa5126c41c9b6627c0a62159f8cf07281d07914eea34944c9c60be1f611",
+      "original_sha256": "0427af77f457310b47ba1be4989f1d4e0a3f4cc8b4c94fb46d2031a7f28d85e0",
+      "image": "knowledge_base/assets/originals/0427af77f457310b47ba1be4989f1d4e0a3f4cc8b4c94fb46d2031a7f28d85e0.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/0427af77f457310b47ba1be4989f1d4e0a3f4cc8b4c94fb46d2031a7f28d85e0.png",
+  "context_image_kind": "conversation_screenshot"
+}
