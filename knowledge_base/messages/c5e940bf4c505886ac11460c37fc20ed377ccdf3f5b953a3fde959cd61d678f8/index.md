@@ -1898,3 +1898,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9b25ea65dae18ecca962719975cf7743c42d5a997204cf244858b8169a327c8f.png)
 [Contexto 8](../../assets/originals/86ece64eaaa0c966156c51fe1de22b146c10acd267752d0084a2ef0033d4fd9d.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/bf0170af4deadb9b6bdbe64280bfb99ac25b9b5a1d8c2d502b79576a9f83fd61.png)
+
+```text
+Irailde, [2026.12.26 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.26 21:37]
+91
+
+António Matias, [2026.12.26 21:37]
+melhor que nada 😁😃😁😃
+
+herik, [2026.12.26 21:37]
+0,23
+
+Dulce, [2026.12.26 21:37]
+Esgotado
+
+Dennis Adones, [2026.12.26 21:37]
+0.74
+
+Cido, [2026.12.26 21:37]
+1,32 obaaaa
+
+Angela Sousa, [2026.12.26 21:37]
+32
+
+Elizângela 0linda, [2026.12.26 21:37]
+0.71
+
+Patrício, [2026.12.26 21:37]
+Esgotado
+
+Amanda, [2026.12.26 21:37]
+0.05
+
+Vady, [2026.12.26 21:37]
+0,65
+
+Ligia, [2026.12.26 21:37]
+esgotado
+
+Agnalda, [2026.12.26 21:37]
+0,08 🤷🏾
+
+heliodoro, [2026.12.26 21:37]
+esgotado
+
+Manoel, [2026.12.26 21:37]
+0,38
+
+enddy, [2026.12.26 21:37]
+0.02
+
+Ludmila, [2026.12.26 21:37]
+[ Foto ]
+
+YARA VARELA, [2026.12.26 21:37]
+esgotado
+
+Marisa, [2026.12.26 21:37]
+[ Foto ]
+
+Lucas, [2026.12.26 21:37]
+0,72
+
+Bruna, [2026.12.26 21:37]
+0,26
+
+Laura, [2026.12.26 21:37]
+esgotado
+
+Makii, [2026.12.26 21:37]
+esgotdo
+
+Jesselainy Quaresma, [2026.12.26 21:37]
+95
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d662c243e6299616be3329ea2aee9ed8335c0d8355aab0102e6c334f7a65184c.png)
+[Contexto 2](../../assets/originals/e3d38f2bd9ae6b04038ebff9eaa634c2f1be9b8f3e508dd60e88b1918a18366b.png)
+[Contexto 3](../../assets/originals/55531d269368c98ce22a57aa7e5af62950fda5876facef24f7569132c07dab7d.png)
+[Contexto 4](../../assets/originals/d400ee2235adbbcf8b75f5a272ac0940871440bce780bd72666ad3e4bb838e37.png)
+[Contexto 5](../../assets/originals/afd689e11d3fde6d4750f852ee86fba9553571d5f94fab9afef15710340ff2ad.png)
+[Contexto 6](../../assets/originals/e8ff58d056f78f25e110b188b108ed54811eaf3af970b2c2a147f954870129a2.png)
+[Contexto 7](../../assets/originals/50dd3652c0b1071294ec49e42b1abb6e79916a83547c50710242c5975ceba560.png)
+[Contexto 8](../../assets/originals/bf0170af4deadb9b6bdbe64280bfb99ac25b9b5a1d8c2d502b79576a9f83fd61.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6b27466a9e2839ee2267845592fe5f061939add6469734c7bb4436fe2fa39d7a.png)
+
+```text
+Teixeira, [2026.12.26 21:37]
+0.46 🥰
+
+Tiago, [2026.12.26 21:37]
+015
+
+Zuleica, [2026.12.26 21:37]
+0.42
+
+Vanessa Cardoso, [2026.12.26 21:37]
+já tinha escolhido o 13
+
+Alicia, [2026.12.26 21:37]
+Não pode ser
+
+Lucas Santos, [2026.12.26 21:37]
+😂😂😂😂
+
+Lopes, [2026.12.26 21:37]
+0.14
+
+Sérgio Manuel, [2026.12.26 21:37]
+0,28
+
+Muller, [2026.12.26 21:37]
+Obrigada 🙏
+
+Amanda, [2026.12.26 21:37]
+[ Arquivo : Screenshot_20261226_183649_TIMI.jpg ]
+
+Leandro, [2026.12.26 21:37]
+0.8
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:37]
+esgotado
+
+Paulo, [2026.12.26 21:37]
+1,05
+
+Junior Almeida, [2026.12.26 21:37]
+Já tá esgotado! Misericórdia
+
+Iwurgue, [2026.12.26 21:37]
+97
+
+Gilberto, [2026.12.26 21:37]
+0.85
+
+melo, [2026.12.26 21:37]
+0,53
+
+Carlos, [2026.12.26 21:37]
+25
+
+Maczuel, [2026.12.26 21:37]
+0,35
+
+Ivonice, [2026.12.26 21:37]
+esgotado
+
+carvalho, [2026.12.26 21:37]
+Esgotado
+
+Pedro Azevedo, [2026.12.26 21:37]
+0.79
+
+Tiago, [2026.12.26 21:37]
+0.15
+
+Alberto, [2026.12.26 21:37]
+0.44
+
+Faria, [2026.12.26 21:37]
+0.17
+
+Irailde, [2026.12.26 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.26 21:37]
+91
+
+António Matias, [2026.12.26 21:37]
+melhor que nada 😁😃😁😃
+
+herik, [2026.12.26 21:37]
+0,23
+
+Dulce, [2026.12.26 21:37]
+Esgotado
+
+Dennis Adones, [2026.12.26 21:37]
+0.74
+
+Cido, [2026.12.26 21:37]
+1,32 obaaaa
+
+Angela Sousa, [2026.12.26 21:37]
+32
+
+Elizângela 0linda, [2026.12.26 21:37]
+0.71
+
+Patrício, [2026.12.26 21:37]
+Esgotado
+
+Amanda, [2026.12.26 21:37]
+0.05
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1526e5468a3de936cab3c484f353197f13e7f55a7cba06f6fb112dbbb9b992d6.png)
+[Contexto 2](../../assets/originals/b1a149b76df45070491dc9eea47d58a255c69c5a8da358a139decf4190cf821f.png)
+[Contexto 3](../../assets/originals/aaa9e63c2d80d546c956819d886c0f5db71985378c3fb73a4ec378aedc67e1d1.png)
+[Contexto 4](../../assets/originals/ea17e00b4a1fe6a471a147c96d0c9baf5dfdcb84dc43308267d4d89c9b63ac1d.png)
+[Contexto 5](../../assets/originals/a8cf1eb5e9424301c4afcc34927b6f43dae9f3f1ca198b60c1043c8a1bc2f04a.png)
+[Contexto 6](../../assets/originals/f27b9a8dd6e37bb85c6e48fcbbb68a9e3e66a3cb0e68d11126b7b8a8ef67b2a7.png)
+[Contexto 7](../../assets/originals/eb5acde59cdd949565b703c2a9bdf500c4ee9f75f0ecf57a92318412250900b3.png)
+[Contexto 8](../../assets/originals/6b27466a9e2839ee2267845592fe5f061939add6469734c7bb4436fe2fa39d7a.png)
+
