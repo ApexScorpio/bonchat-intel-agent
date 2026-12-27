@@ -10061,3 +10061,237 @@ sim
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c091bc3435618a97078b924c0de525ecae578d873b598f7671bcb42a85068f69.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15.png)
+
+```text
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+
+Denis Cabral, [2026.12.26 21:06]
+de certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/ebb825eeccca4e3ce20be3f0c80baa5c408dd84d92de10a24c62c81236d088c2.png)
+
+```text
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+
+Joao Ursu, [2026.12.26 21:06]
+T6
+
+YARA VARELA, [2026.12.26 21:06]
+Dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ebb825eeccca4e3ce20be3f0c80baa5c408dd84d92de10a24c62c81236d088c2.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/1e0344e0b46f52cfd572fcdffd50a8b0eeece6f2c61278977056923e7f21eb9a.png)
+
+```text
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+
+melo, [2026.12.26 21:06]
+iPhone 17
+
+Miguel Ferreira, [2026.12.26 21:06]
+iphone
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e0344e0b46f52cfd572fcdffd50a8b0eeece6f2c61278977056923e7f21eb9a.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/e78118357400566578f1b44140d678e3ddfa0fb7a325b9c02c2b0a4bdb3cacc4.png)
+
+```text
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+
+Maczuel, [2026.12.26 21:06]
+T7
+
+Grazielle Chaves, [2026.12.26 21:06]
+iPhone
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e78118357400566578f1b44140d678e3ddfa0fb7a325b9c02c2b0a4bdb3cacc4.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f.png)
+
+```text
+Solange de Sousa, [2026.12.26 21:06]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:06]
+viagem
+
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+
+Theodore, [2026.12.26 21:06]
+Hahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/21d93e4be96c7c2fea126689f7c6b3cd60d814a2038c70ff9bb8a968c869da56.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.26 21:06]
+Tecnologia
+
+Alicia, [2026.12.26 21:06]
+Dinheiro kkkk
+
+Solange de Sousa, [2026.12.26 21:06]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:06]
+viagem
+
+Snejana, [2026.12.26 21:06]
+Dinheiro
+
+Pedro Peters, [2026.12.26 21:06]
+Perfume
+
+Zuleica, [2026.12.26 21:06]
+uma Tv
+
+Marlon Domingues, [2026.12.26 21:06]
+sim dinheiro
+
+Santos, [2026.12.26 21:06]
+dinheito
+
+jbezerra, [2026.12.26 21:06]
+dinheiro.
+
+Ion Ursu, [2026.12.26 21:06]
+T7
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21d93e4be96c7c2fea126689f7c6b3cd60d814a2038c70ff9bb8a968c869da56.png)
+

@@ -1,0 +1,121 @@
+{
+  "raw_text": "Solange de Sousa, [2026.12.26 21:06]\r\nViagem\r\n\r\nCarlos Brandão, [2026.12.26 21:06]\r\nviagem\r\n\r\nSnejana, [2026.12.26 21:06]\r\nDinheiro\r\n\r\nPedro Peters, [2026.12.26 21:06]\r\nPerfume\r\n\r\nZuleica, [2026.12.26 21:06]\r\numa Tv\r\n\r\nMarlon Domingues, [2026.12.26 21:06]\r\nsim dinheiro\r\n\r\nSantos, [2026.12.26 21:06]\r\ndinheito\r\n\r\njbezerra, [2026.12.26 21:06]\r\ndinheiro.\r\n\r\nIon Ursu, [2026.12.26 21:06]\r\nT7\r\n\r\nTheodore, [2026.12.26 21:06]\r\nHahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.",
+  "raw_sha256": "fff54ce2e82e557268f9103235211a38c6c10afe17df90751955826c583cb98c",
+  "native_headers": [
+    {
+      "author": "Solange de Sousa",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 0
+    },
+    {
+      "author": "Carlos Brandão",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 48
+    },
+    {
+      "author": "Snejana",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 94
+    },
+    {
+      "author": "Pedro Peters",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 135
+    },
+    {
+      "author": "Zuleica",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 180
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 219
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 273
+    },
+    {
+      "author": "jbezerra",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 313
+    },
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 356
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 392
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    552,
+    198
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-27T08:52:12.176102",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 10,
+      "begin_elapsed_seconds": 1.2793025999999372,
+      "frame_hash": "de08ad68091e0e587348af76c1f574a89977e8f6b220dbe6155168d75731d7a3"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.5386147999961395,
+  "elapsed_seconds": 4.969130500001484,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "916cf4dde4b44b4fc8669d48ab6772371675d093046fa979405c0f16e96c7f59",
+    "after_sha256": "916cf4dde4b44b4fc8669d48ab6772371675d093046fa979405c0f16e96c7f59"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "de08ad68091e0e587348af76c1f574a89977e8f6b220dbe6155168d75731d7a3",
+      "original_sha256": "415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f"
+    }
+  ],
+  "frame_hash": "de08ad68091e0e587348af76c1f574a89977e8f6b220dbe6155168d75731d7a3",
+  "original_sha256": "415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f",
+  "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
+  "block_id": "4b23efb9e9bba623d13ac5ab69b61d7ab5124aab0212b1285c0d21ae74d70914",
+  "context_images": [
+    {
+      "frame_hash": "de08ad68091e0e587348af76c1f574a89977e8f6b220dbe6155168d75731d7a3",
+      "original_sha256": "415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f",
+      "image": "knowledge_base/assets/originals/415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/415b6aa4215f73b3538a6ac979e06642c49ed49ef43f422a7239acbd6b2d044f.png",
+  "context_image_kind": "conversation_screenshot"
+}

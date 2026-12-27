@@ -1,0 +1,115 @@
+{
+  "raw_text": "Ion Ursu, [2026.12.26 21:06]\r\nT7\r\n\r\nTheodore, [2026.12.26 21:06]\r\nHahaha. Com 50 dólares, que carro se pode comprar? Compra-me alguns, preciso de os oferecer a alguém.\r\n\r\nMaczuel, [2026.12.26 21:06]\r\nT7\r\n\r\nGrazielle Chaves, [2026.12.26 21:06]\r\niPhone\r\n\r\nmelo, [2026.12.26 21:06]\r\niPhone 17\r\n\r\nMiguel Ferreira, [2026.12.26 21:06]\r\niphone\r\n\r\nJoao Ursu, [2026.12.26 21:06]\r\nT6\r\n\r\nYARA VARELA, [2026.12.26 21:06]\r\nDinheiro\r\n\r\nDenis Cabral, [2026.12.26 21:06]\r\nde certeza mas com tempo curto pois trabalhei às 06:30 dia 25! 💪🙏",
+  "raw_sha256": "f3d56953142f21a3bcc65137c1ceb4973f5a5e538d1f859fb969026d940d5e36",
+  "native_headers": [
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 36
+    },
+    {
+      "author": "Maczuel",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 171
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 206
+    },
+    {
+      "author": "melo",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 254
+    },
+    {
+      "author": "Miguel Ferreira",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 293
+    },
+    {
+      "author": "Joao Ursu",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 340
+    },
+    {
+      "author": "YARA VARELA",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 377
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 422
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    536,
+    188
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-27T08:51:32.413711",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 9,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.2552993999997852,
+      "frame_hash": "38f18a638e1fbfca5d80861cac1726c21688377e1b416d0828017b935b900c2c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.4962040000100387,
+  "elapsed_seconds": 4.877838799991878,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "707d50b603338d34872bd0e7963e7cf26d692406c654fc1882368a280cb3e6f4",
+    "after_sha256": "707d50b603338d34872bd0e7963e7cf26d692406c654fc1882368a280cb3e6f4"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "38f18a638e1fbfca5d80861cac1726c21688377e1b416d0828017b935b900c2c",
+      "original_sha256": "2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15"
+    }
+  ],
+  "frame_hash": "38f18a638e1fbfca5d80861cac1726c21688377e1b416d0828017b935b900c2c",
+  "original_sha256": "2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15",
+  "scan_key": "4925b6ee6fa3808067c5d9a2811e6d80f1a749441de57d55772ce5bbbcc4949f",
+  "block_id": "0f6870bb8eb8dc984a306614497fcf2e911700d38d365ff4b5e0bd4fe2e7d40d",
+  "context_images": [
+    {
+      "frame_hash": "38f18a638e1fbfca5d80861cac1726c21688377e1b416d0828017b935b900c2c",
+      "original_sha256": "2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15",
+      "image": "knowledge_base/assets/originals/2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2d2a54cd7a72bb0e144392a9554f55817fea2acfdb70536f960a478e8aca7f15.png",
+  "context_image_kind": "conversation_screenshot"
+}
