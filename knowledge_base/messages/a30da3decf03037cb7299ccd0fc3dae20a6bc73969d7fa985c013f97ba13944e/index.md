@@ -456,3 +456,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a8b174e8bc4668e89d90416182f9a9b6dae7ef7ae498d731068776007a7f70d.png)
 [Contexto 8](../../assets/originals/4d4255abf2026ed3e5dfcd6154ff58500369860f5f5567344bcf6565abcd404b.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/aef92c2f8d01b0cbe0afbb7f87ead0d884e2b538cf27542473143ae6a06b8b10.png)
+
+```text
+TIMI, [2026.12.25 19:40]
+[ Foto ]
+
+TIMI, [2026.12.25 19:40]
+🎁 Uma prenda transmite um gesto de bondade, uma partilha traz uma dose de alegria!
+
+🎊 Vamos participar ativamente na atividade de oferta de prendas de Natal e aquecer os amigos próximos!
+
+❤️ Que a equipa TIMI se torne uma grande família cheia de amor e bondade!
+
+TIMI, [2026.12.25 20:40]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:40]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+TIMI, [2026.12.25 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.25 22:49]
+Convidamos todos os parceiros e amigos próximos a estar presentes na cerimónia de inauguração da loja conceito TIMI 4S, para testemunharmos juntos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Endereço: Rua Benjamin Constant
+Bairro: Centro
+Cidade/Estado: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a virem ao local com familiares e amigos, para sentirem a cultura de marca da TIMI e a filosofia de mobilidade verde, e testemunharem juntos este momento há muito esperado!
+
+TIMI Mall — Administrador, [2026.12.26 10:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 10:20]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 1 hora e 40 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI, [2026.12.26 11:29]
+[ Vídeo ]
+
+TIMI, [2026.12.26 11:29]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.26 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d4255abf2026ed3e5dfcd6154ff58500369860f5f5567344bcf6565abcd404b.png)
+[Contexto 2](../../assets/originals/7446bf3b5f2e562de54aaf5eb2efd4c9b5b35028f920f375453d18874c928cb9.png)
+[Contexto 3](../../assets/originals/f61f9c009fd969f8f0a9865625ce7c3f19d84e0661c884d2a3b76aea14d98b4f.png)
+[Contexto 4](../../assets/originals/8a7963fb642c9ea49e237efd3b0d35070c2b66d9267915e1e20039d0f71d4e31.png)
+[Contexto 5](../../assets/originals/9933da473df828e7503be7538362fbcac82dc0f57ff36e378691253e9123f6c4.png)
+[Contexto 6](../../assets/originals/c3182e73cf2d47a96a32b8a3d1a1b4469c22b6392014b6a54135c1abe10be654.png)
+[Contexto 7](../../assets/originals/2e793a11592ad03be847462ad9c86060838e237729e9c9e9fc407f43ac8822a0.png)
+[Contexto 8](../../assets/originals/aef92c2f8d01b0cbe0afbb7f87ead0d884e2b538cf27542473143ae6a06b8b10.png)
+
