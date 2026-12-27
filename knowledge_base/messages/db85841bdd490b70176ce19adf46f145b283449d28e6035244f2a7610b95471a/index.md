@@ -4130,3 +4130,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01251b8e8257a4ae9f417f05372a09922e958efe531fa797046563e973882024.png)
 [Contexto 8](../../assets/originals/2f72fa6e4d510d9c58c537964f7651e41103beb51b1eac56795e2a2138a5e155.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/1523c7b5740a299a2f8aa84a4383f2ed797f9b01dafceacf6775c6c357a62fd6.png)
+
+```text
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f72fa6e4d510d9c58c537964f7651e41103beb51b1eac56795e2a2138a5e155.png)
+[Contexto 2](../../assets/originals/1da590fc04058c8fc7dc4bef20ae2360aa7711b3d0b814b7faff2bf7d9467379.png)
+[Contexto 3](../../assets/originals/7e08a996f4cf135edea609c9ff81e103a953cc705d0df356201c4b78081c1c8b.png)
+[Contexto 4](../../assets/originals/23dea8043c6ea47c43fccf884ceaee6e613cf67f18febb7ee906f04e0e7d57a7.png)
+[Contexto 5](../../assets/originals/65031265435d53c79c160303b6abe15bb86606574cd71be0a424e3406e2990b5.png)
+[Contexto 6](../../assets/originals/37d9f82ae5a9cfe0a0bb6eef5993b18e0b73a22ad5e040d64e94e3bf79cb22f2.png)
+[Contexto 7](../../assets/originals/db9d167ad36c5587ec58519ce73293fd4966a34e6fcbaa34443853bb20937f13.png)
+[Contexto 8](../../assets/originals/d0e3237c6e7aff8f178b04a586c7ef746bd24fe4c645d2b910ca87d672e5983e.png)
+[Contexto 9](../../assets/originals/1523c7b5740a299a2f8aa84a4383f2ed797f9b01dafceacf6775c6c357a62fd6.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/721c8e4dd32cfcd7cd9728e79585a3796e8259cb4a1132dae88a17fb4e630a3c.png)
+
+```text
+Infinity, [2026.12.26 19:06]
+[ Foto ]
+
+Francisco, [2026.12.26 19:06]
+boa noite
+
+Junior, [2026.12.26 19:07]
+[ Foto ]
+
+Denise, [2026.12.26 19:08]
+boa tarde a todos
+
+Emilia Verão, [2026.12.26 19:10]
+[ Vídeo ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1523c7b5740a299a2f8aa84a4383f2ed797f9b01dafceacf6775c6c357a62fd6.png)
+[Contexto 2](../../assets/originals/302e11839153b3647d3c15013d413296b28252512568d6a2efaa5af1fec691a6.png)
+[Contexto 3](../../assets/originals/761499b01b2bd7fecf334482cf00cfc77d102e790e352000a6dc95890808ee33.png)
+[Contexto 4](../../assets/originals/322b4741fc694c8fd54b11502a5d9b00573c6284b39c5d17b648c7620202d034.png)
+[Contexto 5](../../assets/originals/d8f0c8428a47ea4f9186deb76e54f5dea756253c47adcd4f9905b3c0407d72ff.png)
+[Contexto 6](../../assets/originals/2e9038786aa670c1a7d08391ab319c0288d179cc64106740cc591c89a8f2bb48.png)
+[Contexto 7](../../assets/originals/537505ad2496da57a88f35edfe88b5b493aecd5f0c3834825a459bdce15f75c9.png)
+[Contexto 8](../../assets/originals/721c8e4dd32cfcd7cd9728e79585a3796e8259cb4a1132dae88a17fb4e630a3c.png)
+
