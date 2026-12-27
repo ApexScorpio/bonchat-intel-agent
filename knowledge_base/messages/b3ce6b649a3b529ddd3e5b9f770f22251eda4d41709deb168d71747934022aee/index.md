@@ -725,3 +725,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2c511d918e1d6f7940b46ac40f39853237194b14d784ec95569824af1a9a9738.png)
 [Contexto 8](../../assets/originals/66717410315080923e339f20a1b36bd9514bee6cfb71474aa25e45ad52de826b.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/76907c48015ccef77743d2afcd8b6ce79028fdb87ef5c9ab237ad9b7d263dc61.png)
+
+```text
+Miguel, [2026.12.26 20:13]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+Ajudei o meu amigo a concluir com sucesso a compra relâmpago.
+
+TIMI Mall — Administrador, [2026.12.26 20:14]
+Podes partilhar estas informações com os membros da tua equipa. Afinal, ganhar 208 USDT também é motivo de alegria, e podes até usar este dinheiro para oferecer uma boa prenda aos teus entes queridos.❤️❤️❤️
+
+iris, [2026.12.26 20:14]
+[ Foto ]
+
+Manuel, [2026.12.26 20:14]
+[ Foto ]
+
+Manuel, [2026.12.26 20:15]
+[ Foto ]
+
+iris, [2026.12.26 20:15]
+partilho todos os meus investimento. quero que todos não tenha medo ...pois vale muito apena os investimento
+
+Pedro, [2026.12.26 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66717410315080923e339f20a1b36bd9514bee6cfb71474aa25e45ad52de826b.png)
+[Contexto 2](../../assets/originals/76078799cbfe3e222ee21bf5b594aca08402fa3cddcabef3313e8242036043d7.png)
+[Contexto 3](../../assets/originals/4c8b072c8c21ba74974db7cd88baf82306408ccc84d3c17454ecb5fb760f2dec.png)
+[Contexto 4](../../assets/originals/7f4cd4aab02cd71648134766eb2d8ca2cb1e0fd9e467d7ba4be25c0feb3e269e.png)
+[Contexto 5](../../assets/originals/30f6ff97c2c9040f262fdde033a425c5ad98d8b81614dc34070eb4b231f2e6e7.png)
+[Contexto 6](../../assets/originals/9ed68df0553472ee3fc3799829f6e7498385156b44513a3411e6e6453a863933.png)
+[Contexto 7](../../assets/originals/09c28112108a3b609fb34bdd476446e4f3403615f166ad011fe4d99046c90455.png)
+[Contexto 8](../../assets/originals/76907c48015ccef77743d2afcd8b6ce79028fdb87ef5c9ab237ad9b7d263dc61.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/446e4352833ac1b9f70ba3fff6f1bd2a8ff0b0e32d08b29998669b51446ef477.png)
+
+```text
+Leo Olive, [2026.12.26 20:11]
+troquei senha
+
+Leo Olive, [2026.12.26 20:11]
+[ Foto ]
+
+Helena, [2026.12.26 20:12]
+[ Foto ]
+
+Helena, [2026.12.26 20:12]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+[ Foto ]
+
+Miguel, [2026.12.26 20:13]
+Ajudei o meu amigo a concluir com sucesso a compra relâmpago.
+
+TIMI Mall — Administrador, [2026.12.26 20:14]
+Podes partilhar estas informações com os membros da tua equipa. Afinal, ganhar 208 USDT também é motivo de alegria, e podes até usar este dinheiro para oferecer uma boa prenda aos teus entes queridos.❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76907c48015ccef77743d2afcd8b6ce79028fdb87ef5c9ab237ad9b7d263dc61.png)
+[Contexto 2](../../assets/originals/71d639fe6572535685896ebca4c1231aef095be3f6c49ce8fc7ca2925446fd14.png)
+[Contexto 3](../../assets/originals/0666f12129e6cc83b6427ee7b9eb2fc3992f71465386e60735f9efc7dd0067c1.png)
+[Contexto 4](../../assets/originals/9cf67853091f443ad9a807b9be5f306334973fc30109163ef50ade373fe977f1.png)
+[Contexto 5](../../assets/originals/45610c3432a5b66d5fd82ae12138ebdc1e7e42bcb1794b6ba422d8117bfc1d28.png)
+[Contexto 6](../../assets/originals/ba52f9f44dc370f779fa24dee3698d3ad67d48f42d47f1283c8ff03e1e93f0ba.png)
+[Contexto 7](../../assets/originals/cd1349405cc68aa68ffbe1a465ea7952200019315946b3edb5c04485398300d4.png)
+[Contexto 8](../../assets/originals/446e4352833ac1b9f70ba3fff6f1bd2a8ff0b0e32d08b29998669b51446ef477.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1ffc6d769bf1946b49f5e63a98361e289f25c106d73d9898f0495fdd8535e0f2.png)
+
+```text
+Eunice, [2026.12.26 20:10]
+[ Foto ]
+
+Eunice, [2026.12.26 20:10]
+[ Foto ]
+
+Miguel, [2026.12.26 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  50 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+iris, [2026.12.26 20:11]
+agradeço meu gestor theodore por estas oportunidades.
+
+Leo Olive, [2026.12.26 20:11]
+foi
+
+Leo Olive, [2026.12.26 20:11]
+troquei senha
+
+Leo Olive, [2026.12.26 20:11]
+[ Foto ]
+
+Helena, [2026.12.26 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/446e4352833ac1b9f70ba3fff6f1bd2a8ff0b0e32d08b29998669b51446ef477.png)
+[Contexto 2](../../assets/originals/46a2c983fdf666ccfe90df7b030221de8427bc0d9000a936af7745896ebab6a0.png)
+[Contexto 3](../../assets/originals/93b925a72afb96f5d84d2952db461d7afed6cf35fbd4824b81801c2596333b54.png)
+[Contexto 4](../../assets/originals/1e8869f714c4c380982734e8713046300a2785c8ab56b6723697cc5b15a7cb5f.png)
+[Contexto 5](../../assets/originals/5a5dd5d85a5eb61f6d315861ecb57c40d7ed964bfdc83cc1ced3553feefc5b3d.png)
+[Contexto 6](../../assets/originals/c5d69be03a8202e150894541ee9a1ee59396f56c73d95e24c471fd7b8cb9a044.png)
+[Contexto 7](../../assets/originals/6ebaf4b333608e581ef5e8d484e0e074f7cd34801f96e3ca1e75c88e05432c86.png)
+[Contexto 8](../../assets/originals/1ffc6d769bf1946b49f5e63a98361e289f25c106d73d9898f0495fdd8535e0f2.png)
+
