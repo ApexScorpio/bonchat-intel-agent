@@ -1,0 +1,104 @@
+{
+  "raw_text": "Issac Velozo, [2026.12.26 21:20]\r\nTheodore vamos agora de 82\r\n\r\nNayane, [2026.12.26 21:20]\r\nIsso\r\n\r\nRBP, [2026.12.26 21:20]\r\nSim 🥰\r\n\r\nDaisy, [2026.12.26 21:20]\r\nSim\r\n\r\nLana, [2026.12.26 21:20]\r\n🤣🤣🤣\r\n\r\nCarmine, [2026.12.26 21:20]\r\ntambem nao\r\n\r\nmary, [2026.12.26 21:20]\r\nIsso não está certo, eu deveria fechar as mensagens assim que envio o número da sorte, porque passa muito rápido e com tantas mensagens você não consegue vê-las.",
+  "raw_sha256": "73eb7490fc06b7cbe2afb34588021655ec0067d3e0329c5008603ff81b5b8b7d",
+  "native_headers": [
+    {
+      "author": "Issac Velozo",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 0
+    },
+    {
+      "author": "Nayane",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 64
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 100
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 134
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 168
+    },
+    {
+      "author": "Carmine",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 201
+    },
+    {
+      "author": "mary",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "offset": 244
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    613,
+    198
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-27T03:42:54.999435",
+  "clipboard_owner_pid": 25108,
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 7,
+      "visible_controls": 7,
+      "begin_elapsed_seconds": 1.1231043000007048,
+      "frame_hash": "373a955455fdf74712c52512a8e8108462cac4325bd5ee360aa0c204aa1cbd18"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.1011096000002,
+  "elapsed_seconds": 4.143173599994043,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d3e959a7f13afb87a225c1cdeda48d969a32be47a091c2dd0efd67a4a27ab309",
+    "after_sha256": "d3e959a7f13afb87a225c1cdeda48d969a32be47a091c2dd0efd67a4a27ab309"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "373a955455fdf74712c52512a8e8108462cac4325bd5ee360aa0c204aa1cbd18",
+      "original_sha256": "c7229a169a2d8baaca1b8cf9a95b22a4d0ce3d78a47d9930c44fc2cc5ca8a5cf"
+    }
+  ],
+  "frame_hash": "373a955455fdf74712c52512a8e8108462cac4325bd5ee360aa0c204aa1cbd18",
+  "original_sha256": "c7229a169a2d8baaca1b8cf9a95b22a4d0ce3d78a47d9930c44fc2cc5ca8a5cf",
+  "scan_key": "000b0561226200fc60e92ccc3d8e5ed252494e55624cc9e5a67ec651364b8f64",
+  "block_id": "5553a38cfd7be7062c58b65bcd7878043c1039146116854cb5d2a765beb03ab0",
+  "inherited_from_scan": "ed877f25a8d17deb2ba5ea1f7c18b951b9b812e06d908b34c671ec7ff647c27e",
+  "context_images": [
+    {
+      "frame_hash": "373a955455fdf74712c52512a8e8108462cac4325bd5ee360aa0c204aa1cbd18",
+      "original_sha256": "c7229a169a2d8baaca1b8cf9a95b22a4d0ce3d78a47d9930c44fc2cc5ca8a5cf",
+      "image": "knowledge_base/assets/originals/c7229a169a2d8baaca1b8cf9a95b22a4d0ce3d78a47d9930c44fc2cc5ca8a5cf.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c7229a169a2d8baaca1b8cf9a95b22a4d0ce3d78a47d9930c44fc2cc5ca8a5cf.png",
+  "context_image_kind": "conversation_screenshot"
+}
