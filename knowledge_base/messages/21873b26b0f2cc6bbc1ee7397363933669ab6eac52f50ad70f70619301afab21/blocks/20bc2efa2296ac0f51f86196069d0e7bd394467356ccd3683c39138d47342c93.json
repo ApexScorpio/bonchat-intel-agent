@@ -1,0 +1,121 @@
+{
+  "raw_text": "MGouveia, [2026.12.26 21:06]\r\nSim\r\n\r\nNuno Ferreira TIMI, [2026.12.26 21:06]\r\nTecnologia\r\n\r\nAlicia, [2026.12.26 21:06]\r\nDinheiro kkkk\r\n\r\nSolange de Sousa, [2026.12.26 21:06]\r\nViagem\r\n\r\nCarlos Brandão, [2026.12.26 21:06]\r\nviagem\r\n\r\nSnejana, [2026.12.26 21:06]\r\nDinheiro\r\n\r\nPedro Peters, [2026.12.26 21:06]\r\nPerfume\r\n\r\nZuleica, [2026.12.26 21:06]\r\numa Tv\r\n\r\nMarlon BRASIL, [2026.12.26 21:06]\r\nsim dinheiro\r\n\r\nSantos, [2026.12.26 21:06]\r\ndinheito",
+  "raw_sha256": "859be3629010db67b84614a12f2232a2e71ea943090f553ce9f7276943048340",
+  "native_headers": [
+    {
+      "author": "MGouveia",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 37
+    },
+    {
+      "author": "Alicia",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 91
+    },
+    {
+      "author": "Solange de Sousa",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 136
+    },
+    {
+      "author": "Carlos Brandão",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 184
+    },
+    {
+      "author": "Snejana",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 230
+    },
+    {
+      "author": "Pedro Peters",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 271
+    },
+    {
+      "author": "Zuleica",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 316
+    },
+    {
+      "author": "Marlon BRASIL",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 355
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-26",
+      "time": "21:06",
+      "offset": 406
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    197
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-27T11:13:16.769867",
+  "clipboard_owner_pid": 23576,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 10,
+      "begin_elapsed_seconds": 1.056657000008272,
+      "frame_hash": "0fe29de38010cda6f29f20df6e2bd6884e68ca7358102aa6b1e06b4b5331f771"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.021253600003547,
+  "elapsed_seconds": 4.2693728000012925,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c0b515c3506dc1fe27875992f1936a403cfb4b66de0bb8f974923c0616124753",
+    "after_sha256": "c0b515c3506dc1fe27875992f1936a403cfb4b66de0bb8f974923c0616124753"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "0fe29de38010cda6f29f20df6e2bd6884e68ca7358102aa6b1e06b4b5331f771",
+      "original_sha256": "f74bd98f2d5f9c10fb39c2b7229372c3a8a803e51c14cffb15b785433ff2525e"
+    }
+  ],
+  "frame_hash": "0fe29de38010cda6f29f20df6e2bd6884e68ca7358102aa6b1e06b4b5331f771",
+  "original_sha256": "f74bd98f2d5f9c10fb39c2b7229372c3a8a803e51c14cffb15b785433ff2525e",
+  "scan_key": "21873b26b0f2cc6bbc1ee7397363933669ab6eac52f50ad70f70619301afab21",
+  "block_id": "20bc2efa2296ac0f51f86196069d0e7bd394467356ccd3683c39138d47342c93",
+  "context_images": [
+    {
+      "frame_hash": "0fe29de38010cda6f29f20df6e2bd6884e68ca7358102aa6b1e06b4b5331f771",
+      "original_sha256": "f74bd98f2d5f9c10fb39c2b7229372c3a8a803e51c14cffb15b785433ff2525e",
+      "image": "knowledge_base/assets/originals/f74bd98f2d5f9c10fb39c2b7229372c3a8a803e51c14cffb15b785433ff2525e.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f74bd98f2d5f9c10fb39c2b7229372c3a8a803e51c14cffb15b785433ff2525e.png",
+  "context_image_kind": "conversation_screenshot"
+}
