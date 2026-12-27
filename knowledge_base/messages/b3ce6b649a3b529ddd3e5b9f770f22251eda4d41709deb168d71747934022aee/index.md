@@ -1630,3 +1630,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/943368b8520525a8607b277d734b0f4b043411ff43b5f80fb3c6f73b3565d45d.png)
 [Contexto 8](../../assets/originals/db28016a12bfb251f155aec8d8f1b061d527c410d007946eb51dc07de62e2220.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/e3aa12399821e6ad91089322f1baa9bd8105fea679421113a2c696067741dcfb.png)
+
+```text
+Duarte, [2026.12.26 12:41]
+[ Foto ]
+
+Francisco, [2026.12.26 12:44]
+[ Foto ]
+
+Claret, [2026.12.26 12:45]
+[ Foto ]
+
+Claret, [2026.12.26 12:45]
+recibí el investimento del capacete
+
+Alexandre, [2026.12.26 12:46]
+[ Foto ]
+
+Alexandre, [2026.12.26 12:46]
+Já recarreguei o MALL porque é que não consigo comprar
+
+Silva, [2026.12.26 12:49]
+Bom dia
+
+Alex Novais, [2026.12.26 12:51]
+Já deve ter acabado
+
+TIMI Mall — Administrador, [2026.12.26 12:52]
+Aguarde pelas 20:00 de hoje para continuar a participar na compra.
+
+Eduardo, [2026.12.26 12:54]
+[ Foto ]
+
+mariocosta, [2026.12.26 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db28016a12bfb251f155aec8d8f1b061d527c410d007946eb51dc07de62e2220.png)
+[Contexto 2](../../assets/originals/b7ec881797d88b5cff2965182304447e578610fb01ac4ac6475cf90c67ac6c97.png)
+[Contexto 3](../../assets/originals/6f655a373030ec59ed143f150633545d07d698c80a821bb7d712bcbdc31fa6c0.png)
+[Contexto 4](../../assets/originals/70f2641a60c93ed917f0b57e71c4b5175cfa7f29819a88c08e84fa26fa0b7c14.png)
+[Contexto 5](../../assets/originals/bd341c96feb76a91f418c79da1d11776da5d6e86a3624c44324e693b7502cfdf.png)
+[Contexto 6](../../assets/originals/2475a0c84093b9b45f1b29fdd58768ab2dd85bf884a8646ba0c25da4c148452f.png)
+[Contexto 7](../../assets/originals/75611635a5ba179c4f364f88f61ab424157bc2c2b594511ee1daa08bfe6a71fb.png)
+[Contexto 8](../../assets/originals/e3aa12399821e6ad91089322f1baa9bd8105fea679421113a2c696067741dcfb.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/f7a1db756eed2f609bf4400283dbbc1c409a13a342ce824818e197adf14c0d3f.png)
+
+```text
+joao Dakosta, [2026.12.26 12:38]
+[ Foto ]
+
+joao Dakosta, [2026.12.26 12:38]
+[ Foto ]
+
+Francisco, [2026.12.26 12:38]
+[ Foto ]
+
+Francisco, [2026.12.26 12:38]
+[ Foto ]
+
+Davi, [2026.12.26 12:41]
+porque não aparece o pacote rebuçados de leite para mim?
+
+Duarte, [2026.12.26 12:41]
+[ Foto ]
+
+Francisco, [2026.12.26 12:44]
+[ Foto ]
+
+Claret, [2026.12.26 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3aa12399821e6ad91089322f1baa9bd8105fea679421113a2c696067741dcfb.png)
+[Contexto 2](../../assets/originals/5ebe23f9d5564ee560e92e384d349e676ff0c366c5619af0dd338ceb47116fb1.png)
+[Contexto 3](../../assets/originals/19fc620a33217e3e129fa5edb1f009baf61199a5051ae3dbe63f3ce28a315ab5.png)
+[Contexto 4](../../assets/originals/edf1b359899324007758c23a41e72abd609e05dfc11af3c6481bc027199b185a.png)
+[Contexto 5](../../assets/originals/44e26f6e3c91f2dc53fc139ea918ea57bbdabe192cb4f91f0a5f815155021390.png)
+[Contexto 6](../../assets/originals/4100c69b709f6794f60fdeb2300f6e19301012d6f82088173c826bf497d6949c.png)
+[Contexto 7](../../assets/originals/ca2285e701ebfcdfde56aa1f2ae57b10b230ebc5d7b2fcd0a8cc653bc3d63936.png)
+[Contexto 8](../../assets/originals/f7a1db756eed2f609bf4400283dbbc1c409a13a342ce824818e197adf14c0d3f.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/1919022ee0840e9680f4ff09ec047bc84d75b375c08054c19e948ec4cc09a3b6.png)
+
+```text
+Alex Novais, [2026.12.26 12:34]
+[ Foto ]
+
+Gisele, [2026.12.26 12:35]
+[ Foto ]
+
+Justino, [2026.12.26 12:36]
+[ Foto ]
+
+joao Dakosta, [2026.12.26 12:37]
+[ Foto ]
+
+joao Dakosta, [2026.12.26 12:37]
+Já recebi o meu rendimento da timi mall e já voltei a reinvestir. 
+Obrigado timi
+Obrigado theodore
+
+joao Dakosta, [2026.12.26 12:38]
+[ Foto ]
+
+joao Dakosta, [2026.12.26 12:38]
+[ Foto ]
+
+Francisco, [2026.12.26 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7a1db756eed2f609bf4400283dbbc1c409a13a342ce824818e197adf14c0d3f.png)
+[Contexto 2](../../assets/originals/f64e90e7230849773802a3d5853ea449ad4bb9817ceb5ab075d363c1bf67265a.png)
+[Contexto 3](../../assets/originals/fe17fb6fba701c3dd449e673d4f6ddd8e1ec67c702047ce4020d9560f463ba21.png)
+[Contexto 4](../../assets/originals/ce43a057ab3931e4cde112f91f935a9836893a7ccc0f33cbc7f8a8cc7b464a74.png)
+[Contexto 5](../../assets/originals/2a0d80fc38d07b0c883225fb391263f6dd289662c839e7953569638c1aee350b.png)
+[Contexto 6](../../assets/originals/aad24e2dc6f53f14cd84e2bdaed2059f5bdda2071e8b717f6fabcc180787f3a5.png)
+[Contexto 7](../../assets/originals/871715461580923d164fd16bcd4d1183c1765c49f4968ca22292d2026632397d.png)
+[Contexto 8](../../assets/originals/1919022ee0840e9680f4ff09ec047bc84d75b375c08054c19e948ec4cc09a3b6.png)
+
