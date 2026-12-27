@@ -5353,3 +5353,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50d92056ae18efe0764d02bb2fb54d18be69579c3f1d65a2b4a53e07d215d092.png)
 [Contexto 8](../../assets/originals/5f1fa0077ab443faeef8893c007ff1a0515acc800cded1a3f618ef12143183c3.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/761b83bfa9fcb6edac30edd9a9bb52b3ef3927c85d459ba99b9e854e6fc0efb2.png)
+
+```text
+CelinaG, [2026.12.26 16:23]
+[ Foto ]
+
+Luciana, [2026.12.26 16:23]
+Ok
+
+Rosélia, [2026.12.26 16:24]
+[ Foto ]
+
+TIMI, [2026.12.26 16:24]
+[ Foto ]
+
+TIMI, [2026.12.26 16:24]
+🎄 Neste jantar de Natal, não nos esqueçamos dos amigos ao nosso lado que merecem a nossa atenção!
+
+💐 Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte que transmite amor e calor!
+
+Rodrigues, [2026.12.26 16:26]
+obrigado.017
+
+gege, [2026.12.26 16:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f1fa0077ab443faeef8893c007ff1a0515acc800cded1a3f618ef12143183c3.png)
+[Contexto 2](../../assets/originals/1cd7186f27c8fbf188d93d59819978329d62b74aa84836444dc7d9ff1a824198.png)
+[Contexto 3](../../assets/originals/0a4582bfca367764284d8ed89ff55b15317975e50128fbe09f63e5e4185575a3.png)
+[Contexto 4](../../assets/originals/19b248dfc0ef54eec93b5b740aa4c7296383cc1e137f36c909122cd6664ab253.png)
+[Contexto 5](../../assets/originals/8d41424eaa97000fbddeb1179c3f08e064c144d87733865e9d4a0da4c50fb141.png)
+[Contexto 6](../../assets/originals/512f284b4fa0ea2456f93f07bae70571bfe5865b53f840e6ea6af98bfb6eb8aa.png)
+[Contexto 7](../../assets/originals/e2cb1af26e2e3e3b792a41480eff7abd101c2c3898a0c2c67c628077529d7237.png)
+[Contexto 8](../../assets/originals/30e19f8059560ae17e073b4355f6cda6dbb245b8087e09f2601de6b2226cb5a0.png)
+[Contexto 9](../../assets/originals/761b83bfa9fcb6edac30edd9a9bb52b3ef3927c85d459ba99b9e854e6fc0efb2.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/f34722a7134e1cd23f139f3c34722644567a9575ce43db4079a064eff8b715eb.png)
+
+```text
+Yolanda, [2026.12.26 16:22]
+Theodore 4000.000
+vencedor o Theodoro 💪
+
+ira, [2026.12.26 16:22]
+[ Foto ]
+
+Simoes1974, [2026.12.26 16:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,4 $
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e Abraços 😘
+
+Marcela, [2026.12.26 16:22]
+[ Foto ]
+
+Ana, [2026.12.26 16:23]
+0.84 obrigado 🙏
+
+CelinaG, [2026.12.26 16:23]
+[ Foto ]
+
+Luciana, [2026.12.26 16:23]
+Ok
+
+Rosélia, [2026.12.26 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/761b83bfa9fcb6edac30edd9a9bb52b3ef3927c85d459ba99b9e854e6fc0efb2.png)
+[Contexto 2](../../assets/originals/9f25fd6acac0dc576d1f7eb90ba53ab8fa69092e35bbf066ec34a4e93ec9aac1.png)
+[Contexto 3](../../assets/originals/d15455b3c40c6e679bba4a0eb3b716d1468a1b93bba5a8733ea6f58adbf73723.png)
+[Contexto 4](../../assets/originals/db030d6cdf6653a11d3ca267d63698abc908ded0af6215c2a43dec0843e563b8.png)
+[Contexto 5](../../assets/originals/100b2b4d3e1ac155f7070c7ec5cca6e378464d34ad3fd238817fc776f2560863.png)
+[Contexto 6](../../assets/originals/c9579e69afd5b94ef37a5d14c3cc56a31a7bd649e4a480d0a49c449402cff866.png)
+[Contexto 7](../../assets/originals/8c1bdec695ade62ac71ca84378bb3e48263c4ac4704e5fee8311d279bf3dd062.png)
+[Contexto 8](../../assets/originals/f34722a7134e1cd23f139f3c34722644567a9575ce43db4079a064eff8b715eb.png)
+
