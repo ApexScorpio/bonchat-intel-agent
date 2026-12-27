@@ -3163,3 +3163,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c1ba29f6d375624c9004b41bd8050ff4e1d28a1571bbae97f9642a5e5cdb732.png)
 [Contexto 8](../../assets/originals/0214af244a556764268ceba413b0586d58c7f83b41f9b0b382dd8a76a845c0fd.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/ea9ea68b9c9c80cad275dd174add5f01d175270ec5db5877e57551d1f354e3a9.png)
+
+```text
+Marie, [2026.12.26 20:38]
+[ Foto ]
+
+Marie, [2026.12.26 20:38]
+Apoio James
+
+Ricardo, [2026.12.26 20:38]
+[ Foto ]
+
+Manuela, [2026.12.26 20:38]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+ekira, [2026.12.26 20:39]
+[ Foto ]
+
+Maria Vani, [2026.12.26 20:39]
+[ Vídeo ]
+
+Andrade, [2026.12.26 20:39]
+Apoio o nosso grande chefe James! Sempre pronto para nos ajudar a conquistar cada vez mais o nosso lugar na TIMI. 💪🏻💪🏻
+
+Neto, [2026.12.26 20:45]
+boa noite
+
+ira, [2026.12.26 20:46]
+[ Foto ]
+
+António Vicente, [2026.12.26 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0214af244a556764268ceba413b0586d58c7f83b41f9b0b382dd8a76a845c0fd.png)
+[Contexto 2](../../assets/originals/1df137949e7432f49ea648b4286579187199816614487d623b4ddac8d6863aa2.png)
+[Contexto 3](../../assets/originals/c7ac3ce099fda1683ddc406fd357937078cd72c8affc77454b58dd710bb4770f.png)
+[Contexto 4](../../assets/originals/dabae475d401fa086dd85be631ef29fa2caf2bd7e8182b68db30880fb406c0c8.png)
+[Contexto 5](../../assets/originals/24c6753f4f5aa21338f5ab1bff39633b9f7a14ec4fa98cb1ec3b3affa03434f6.png)
+[Contexto 6](../../assets/originals/f7b57d0a62eeac5a493e0d1dba195610e93a54542448dd60b6bb7c5508226617.png)
+[Contexto 7](../../assets/originals/68d82536c2b7ceeb951c26a846ec40362eab1c4017aff5595a0716bfaf597ac4.png)
+[Contexto 8](../../assets/originals/ea9ea68b9c9c80cad275dd174add5f01d175270ec5db5877e57551d1f354e3a9.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/e6115c7742a3550b2695bb5129380e352dc05865e7ef46fcd6af153b548518cd.png)
+
+```text
+Alexandre, [2026.12.26 20:30]
+[ Foto ]
+
+Pedro, [2026.12.26 20:36]
+[ Foto ]
+
+Sandra, [2026.12.26 20:36]
+???
+
+Dionisia, [2026.12.26 20:37]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+Marie, [2026.12.26 20:38]
+[ Foto ]
+
+Marie, [2026.12.26 20:38]
+Apoio James
+
+Ricardo, [2026.12.26 20:38]
+[ Foto ]
+
+Manuela, [2026.12.26 20:38]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+ekira, [2026.12.26 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a32d0a1421e646b0a3e7f958dce740da6ce2cab2e2fd984ab77a31171f1f03ba.png)
+[Contexto 2](../../assets/originals/15b671c117f25a9c2bb52e807126a8cff656299c22a2022d28dcb90c127f8f42.png)
+[Contexto 3](../../assets/originals/5c0539c58be59a0750b3a43e8d898fdde8f2773d9d554d4b28b42d58c2373846.png)
+[Contexto 4](../../assets/originals/e9080c91065157677136bc0af957f9e42f3eb61d6ececc32dce79d102516da63.png)
+[Contexto 5](../../assets/originals/a1ed442457d608acad42bc6e73f70273d49c6ebdcb4637ef169f530e7f4b8dd1.png)
+[Contexto 6](../../assets/originals/997a4c0d49c36af46f9a225a78e112624e26eaa1b111bb867383ce0326d430dc.png)
+[Contexto 7](../../assets/originals/88c516849bfb821bbbc6bd60bdf388e13c8017aaf5e007327474937a6a1a5069.png)
+[Contexto 8](../../assets/originals/e6115c7742a3550b2695bb5129380e352dc05865e7ef46fcd6af153b548518cd.png)
+
