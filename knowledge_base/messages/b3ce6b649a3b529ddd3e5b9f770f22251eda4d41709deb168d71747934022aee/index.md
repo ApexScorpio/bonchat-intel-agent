@@ -319,3 +319,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9098c01d75402862d056f4bd0ae8ec8e30327f245baa175ce1d1576acd5dffc2.png)
 [Contexto 8](../../assets/originals/522146d27ce295282551e215ab00344bec2f12dbd92ad80d95d7f7b6c8029b06.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/865fc7438f2e371c3eb4991a6238943d7d0284d0b93f8abdec0dc16f1c5b2048.png)
+
+```text
+iris, [2026.12.26 20:37]
+não a contabilidade da empresa esta férias
+
+iris, [2026.12.26 20:37]
+mas dia 29 vc consegue
+
+Fernando, [2026.12.26 20:37]
+Recebi o benefício da compra dos sapatos: o capital de 1800 USDT e ainda 624 USDT de rendimento.
+
+TIMI Mall — Administrador, [2026.12.26 20:38]
+Fico feliz por ti. Espero que possas partilhar esta boa notícia com os membros da tua equipa.
+
+Carvalho, [2026.12.26 20:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:39]
+Podes contactar o teu gestor, ou o assistente do gestor na loja, e ele ajudar-te-á a resolver este problema.
+
+iris, [2026.12.26 20:39]
+hoje e sábado domingo não funciona
+
+Carvalho, [2026.12.26 20:40]
+aparece isso sempre que tento sacar..podem me esplicar
+
+Carvalho, [2026.12.26 20:40]
+[ Foto ]
+
+iris, [2026.12.26 20:42]
+os saques não esta disponivel no final de semana. e também não vai estar na segunda. so na terça feira.mas a mesma vc pode pedi ajuda ao teu gestor.
+
+iris, [2026.12.26 20:43]
+demora 72 horas para chegar na tua conta .medmo tempo da timi.
+
+Fernando, [2026.12.26 20:43]
+Já há muito que disse a todos os membros da minha equipa quais são as vantagens da TIMI Mall: desde o momento da compra, há rendimentos todos os dias, incluindo feriados, e a taxa de levantamento de fundos é de apenas 5%.
+
+Vailavai, [2026.12.26 20:44]
+Pois claro que aparece assim neste momento e periodo de pausas nao dá para sacar ou retirar nem aos sabados e domingos só em dias uteis .e também nao te podes esquecer da senha
+
+TIMI Mall — Administrador, [2026.12.26 20:44]
+Como já compraste anteriormente um produto no valor de 100 USDT, agora não podes continuar a comprar o pacote de boas-vindas para novos membros no valor de 100 USDT.
+
+António Vicente, [2026.12.26 20:44]
+Boa noite a todos. Não encontrei o pack de boas vindas quando entrei às 20h10 na aplicação. Será que já estava esgotado?
+
+LLkk, [2026.12.26 20:48]
+Não é isso hoje só se esgotou quase às 20h30
+
+iris, [2026.12.26 20:49]
+neste momento ja esgotou
+
+iris, [2026.12.26 20:49]
+Como já compraste anteriormente um produto no valor de 100 USDT, agora não podes continuar a comprar o pacote de boas-vindas para novos membros no valor de 100 USDT.
+
+iris, [2026.12.26 20:50]
+vc alguma vez ja comprou algum kit boas vindas?
+
+Arlete, [2026.12.26 20:51]
+não
+
+iris, [2026.12.26 20:51]
+se ja comprou ja não estará disponível para vc
+
+iris, [2026.12.26 20:51]
+🔥Atenção, parceiros: as 100 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar as 12:00 de amanhã para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/522146d27ce295282551e215ab00344bec2f12dbd92ad80d95d7f7b6c8029b06.png)
+[Contexto 2](../../assets/originals/f2d58032e30afecd4c0e630e2d2b8d99f85fb3d67ad81e2d35ff3881c913faf1.png)
+[Contexto 3](../../assets/originals/4adda430eff77127764c80637a15a8e90882827bb05c909a54a57c7535f5868c.png)
+[Contexto 4](../../assets/originals/3eb55eefffb4b986a2429e20e06d8636bd5718ba2edf2dff0ecfc3517a002dd4.png)
+[Contexto 5](../../assets/originals/4c8e8d2378069c56a104e5d00abf7e8752dc7b7cc2214a97e3514d3513f38072.png)
+[Contexto 6](../../assets/originals/53df4b893894930441877cd708eb3bb4247f6dc90b8aa636d2a60ee2434ecadd.png)
+[Contexto 7](../../assets/originals/5f0db73d914f3712ede67117006c4ee9e1e6defc87881a51cf2c56d0da18c5d3.png)
+[Contexto 8](../../assets/originals/865fc7438f2e371c3eb4991a6238943d7d0284d0b93f8abdec0dc16f1c5b2048.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a69acf9aa55fcd03905889456fa7b8f2065d4843a8e07b10bd11b5e1d16d2d35.png)
+
+```text
+Sandra, [2026.12.26 20:31]
+[ Foto ]
+
+Carvalho, [2026.12.26 20:32]
+Ja estou tentando comprar isso hoje faz dois dias que não consigo....isso porque a promoção não aparece pra mim....
+
+TIMI Mall — Administrador, [2026.12.26 20:32]
+[ Foto ]
+
+iris, [2026.12.26 20:33]
+se vc ja estiver comprado algum kit boas vindas. vc então ja não pode comprar este
+
+TIMI Mall — Administrador, [2026.12.26 20:33]
+🔥Atenção, parceiros: as 100 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar as 12:00 de amanhã para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+iris, [2026.12.26 20:33]
+este esta disponivel so para quem nunca comprou os kits anteriores
+
+Carvalho, [2026.12.26 20:35]
+Haaa ok nao sabia disso
+
+Carvalho, [2026.12.26 20:36]
+também não consigo sacar
+
+iris, [2026.12.26 20:36]
+👊👊👊👊👊
+
+Fernando, [2026.12.26 20:36]
+[ Foto ]
+
+iris, [2026.12.26 20:37]
+não a contabilidade da empresa esta férias
+
+iris, [2026.12.26 20:37]
+mas dia 29 vc consegue
+
+Fernando, [2026.12.26 20:37]
+Recebi o benefício da compra dos sapatos: o capital de 1800 USDT e ainda 624 USDT de rendimento.
+
+TIMI Mall — Administrador, [2026.12.26 20:38]
+Fico feliz por ti. Espero que possas partilhar esta boa notícia com os membros da tua equipa.
+
+Carvalho, [2026.12.26 20:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/865fc7438f2e371c3eb4991a6238943d7d0284d0b93f8abdec0dc16f1c5b2048.png)
+[Contexto 2](../../assets/originals/9635b9c2beba97727f177a6ad4c7d22406d4fd2ca52792a0a6840d0e485c3c55.png)
+[Contexto 3](../../assets/originals/59224ede6d43aa5cf80e49ff6a9095a7aa2c883bff038204ba41ffadd9af8288.png)
+[Contexto 4](../../assets/originals/4a9a95fd8ac3bd72d2b2ebf96eb4e1c06551f5f9d61292adfd1e10a777c15fec.png)
+[Contexto 5](../../assets/originals/5249755bb4cfebe3728938c271d9cfacd5918d405f309a4719efff0618ae69d1.png)
+[Contexto 6](../../assets/originals/202b2293f171e746e325bf206a88349bc93ff74d0b3cba7c551f978093cd6900.png)
+[Contexto 7](../../assets/originals/a8d9ed05c7c4afff2111dae95b61b9b731e30758d12d8ec2d717977288af116f.png)
+[Contexto 8](../../assets/originals/a69acf9aa55fcd03905889456fa7b8f2065d4843a8e07b10bd11b5e1d16d2d35.png)
+
