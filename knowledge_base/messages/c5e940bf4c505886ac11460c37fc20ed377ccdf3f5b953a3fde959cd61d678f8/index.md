@@ -4492,3 +4492,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41ca5df7a7a162cb3c14205153e3956f0ee1edb14eb416f0ad41c79646f17282.png)
 [Contexto 8](../../assets/originals/a8ce58fd0f4fa52ae12e9f87ee8543e3a392174e1d31307f1842c587c0771885.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/bc6f5c52217ec32a4bb6819524a28898a18c80bb768fa2f5e4e2f4f3943c9e11.png)
+
+```text
+Theodore, [2026.12.26 21:25]
+Além disso, a empresa está atualmente a realizar a atividade de sorteio de Natal. Todos podem estar atentos às imagens das atividades publicadas. Espero que, ao mesmo tempo que desfrutam do ambiente festivo, todos possam também participar plenamente nas diversas atividades que a empresa organizou para todos.
+
+Theodore, [2026.12.26 21:25]
+[ Foto ]
+
+Theodore, [2026.12.26 21:25]
+Ultimamente há muitos membros novos. Todos devem também perceber bem os diversos prémios e não deixar passar os prémios que vos pertencem.
+
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+
+Theodore, [2026.12.26 21:26]
+O horário das reuniões do grupo e o horário de interação também têm de ser transmitidos a todos.
+
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8ce58fd0f4fa52ae12e9f87ee8543e3a392174e1d31307f1842c587c0771885.png)
+[Contexto 2](../../assets/originals/15784b18a3b9728b131f76f6f20919c73a4492a2263f21835547cc2220d66fa5.png)
+[Contexto 3](../../assets/originals/ba8a786f0ff9b5ebcf7ce0620c9beb445a0ec05a1e5f7728034cecd513435bef.png)
+[Contexto 4](../../assets/originals/cc0561b7a910d2764dfd7c850030236ae144a2e5ca360b778c392d5148a8df15.png)
+[Contexto 5](../../assets/originals/20678276a309171699ba2abef611cabbab8928b9522200d1e29efa06622d3390.png)
+[Contexto 6](../../assets/originals/31ed3b1a13d06e7eccb37666c21e9b640f595fa9fab5ae5a5d3fefd7b5856073.png)
+[Contexto 7](../../assets/originals/041ecb700be22357ac1018dbeb457042b035a106a4a57361751cdf571ef66a52.png)
+[Contexto 8](../../assets/originals/bc6f5c52217ec32a4bb6819524a28898a18c80bb768fa2f5e4e2f4f3943c9e11.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/05fec630a8b84bb975d40a3ca7d324a41082d223b1d5e9d22d0788930c41856b.png)
+
+```text
+cintia cortes, [2026.12.26 21:22]
+55
+
+barata, [2026.12.26 21:22]
+Nada
+
+carvalho, [2026.12.26 21:22]
+79
+
+Martins, [2026.12.26 21:22]
+2 e meu
+
+Sandra sousa, [2026.12.26 21:22]
+12
+
+Nini, [2026.12.26 21:22]
+anen
+
+Theodore, [2026.12.26 21:22]
+Os vossos números já saíram do meu ecrã. Muito bem, agora vou dizer algumas palavras e depois continuo a enviar os prémios de sorte.
+
+Theodore, [2026.12.26 21:22]
+O Natal já terminou. Acredito que todos tenham passado estes dias muito bem. Os feriados permitiram-nos relaxar e também nos deram oportunidade de estar com a família e os amigos. Mas, depois das festas, temos de voltar a ajustar o estado de espírito e preparar-nos para o desenvolvimento que se segue.
+
+Theodore, [2026.12.26 21:23]
+O ano de 2026 está quase a chegar ao fim. Olhando para trás, para este ano, cada pessoa tem as suas conquistas e também alguns objetivos ainda não alcançados.
+
+Theodore, [2026.12.26 21:23]
+Os resultados do passado merecem ser reconhecidos, mas devemos olhar ainda mais para o futuro. Sobretudo os parceiros que já têm equipa devem planear com antecedência, não se limitar a manter a situação atual, mas arranjar forma de fazer a equipa crescer continuamente.
+
+Theodore, [2026.12.26 21:24]
+As equipas do James e do Alexey, que todos conhecem, desenvolveram-se muito rapidamente ultimamente. A minha pressão já é tão grande como o mar de Portugal.
+
+Theodore, [2026.12.26 21:24]
+Atualmente, a atividade de experiência de três dias com T4 por 100 dólares lançada pela empresa é uma oportunidade que vale a pena todos aproveitarem. Podemos usar esta atividade para dar a conhecer a TIMI a mais amigos à nossa volta, dar a conhecer o nosso negócio, e também deixar que as pessoas interessadas conheçam melhor o projeto através da experiência.
+
+Theodore, [2026.12.26 21:24]
+[ Foto ]
+
+Theodore, [2026.12.26 21:25]
+Além disso, a empresa está atualmente a realizar a atividade de sorteio de Natal. Todos podem estar atentos às imagens das atividades publicadas. Espero que, ao mesmo tempo que desfrutam do ambiente festivo, todos possam também participar plenamente nas diversas atividades que a empresa organizou para todos.
+
+Theodore, [2026.12.26 21:25]
+[ Foto ]
+
+Theodore, [2026.12.26 21:25]
+Ultimamente há muitos membros novos. Todos devem também perceber bem os diversos prémios e não deixar passar os prémios que vos pertencem.
+
+Theodore, [2026.12.26 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc6f5c52217ec32a4bb6819524a28898a18c80bb768fa2f5e4e2f4f3943c9e11.png)
+[Contexto 2](../../assets/originals/a595ee7fc9391a2e51943b246b03ff7c42a5e15759fb561cd2d56bc62ce67860.png)
+[Contexto 3](../../assets/originals/1d9025c811a8621592c3a3b5dd06e142ed50e9bc43f6b8bf189e5f905a4e44d4.png)
+[Contexto 4](../../assets/originals/dd24a0b710f9e39dabf611e04ffce3037b3aa3ae017f4ccb304e01c5831858d5.png)
+[Contexto 5](../../assets/originals/25b93e1b47a0aa4a574588f7f9c1f20cdad8d94861cd7beb5824befe19e4d4a9.png)
+[Contexto 6](../../assets/originals/6f03a36368b379e2308be505ce0493c4ad4393c86887008f0a5519f5516e3e04.png)
+[Contexto 7](../../assets/originals/991b0e5184e73036e1f2bf4020220313397130fa9e04151b85e7160cf8876dd4.png)
+[Contexto 8](../../assets/originals/05fec630a8b84bb975d40a3ca7d324a41082d223b1d5e9d22d0788930c41856b.png)
+
