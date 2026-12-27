@@ -3877,3 +3877,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9da5df66732b72d16c24924aab87304525befd3ac5932ded6f43a4a72e3f41b9.png)
 [Contexto 8](../../assets/originals/a6000eedd5ac7393c7efdaa924df43c88ca1712e6af8e4eacaaa2c6b3150c917.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/7f4e93bd4e7eb202cb0112b7f3ab873ed59a1677b3f4d5a653fd87eb83e974c1.png)
+
+```text
+Emilia Verão, [2026.12.26 19:29]
+[ Foto ]
+
+Tiago Oliveira, [2026.12.26 19:30]
+boa ta
+
+Juliana Fernandes, [2026.12.26 19:30]
+parabéns
+
+Eduardo, [2026.12.26 19:30]
+[ Foto ]
+
+TIMI, [2026.12.26 19:32]
+[ Foto ]
+
+TIMI, [2026.12.26 19:32]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+FerMatos, [2026.12.26 19:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6000eedd5ac7393c7efdaa924df43c88ca1712e6af8e4eacaaa2c6b3150c917.png)
+[Contexto 2](../../assets/originals/886e200464dadac69d431d93cce7a2a1a88e1722b8053a0756a5243f785ee810.png)
+[Contexto 3](../../assets/originals/b9f72bb80644e6d2e75dbb15b6ed59e53ccd8bfdea81f93372e398343e62572e.png)
+[Contexto 4](../../assets/originals/ae2b38078459fdad24daebdf5851996f955423e256f17561448622eb076e66fd.png)
+[Contexto 5](../../assets/originals/410c7c23189c4319e486d837ad23ac99a4360d63fe71d7db1a710bc8ce175119.png)
+[Contexto 6](../../assets/originals/0cfb7fe2cf81695c3cc81bdf9a7342b6f7bfe433f5d9a7e6365ac1375201f3c8.png)
+[Contexto 7](../../assets/originals/c5b847ec0884b82f1d28186b894b56928a5aaf3d7233e43512998719a5d77e8f.png)
+[Contexto 8](../../assets/originals/7f4e93bd4e7eb202cb0112b7f3ab873ed59a1677b3f4d5a653fd87eb83e974c1.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/30f6e992c561b331d3ab41e48c6f5b03369638f94e899a059efb51782efe667d.png)
+
+```text
+Neydynha, [2026.12.26 19:23]
+parabéns
+
+Carlos, [2026.12.26 19:24]
+[ Foto ]
+
+Carlos, [2026.12.26 19:25]
+[ Foto ]
+
+Carlos, [2026.12.26 19:26]
+Obrigada pela ajuda do gestor Alexey convidei com sucesso um amigo para comprar o equipamento T5 e ainda recebi três oportunidades de sorteio
+
+Carlos, [2026.12.26 19:26]
+[ Foto ]
+
+Emilia Verão, [2026.12.26 19:29]
+[ Foto ]
+
+Tiago Oliveira, [2026.12.26 19:30]
+boa ta
+
+Juliana Fernandes, [2026.12.26 19:30]
+parabéns
+
+Eduardo, [2026.12.26 19:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f420889fdab016ca879c72d2a42b5f38741dece10e13864efd33a22d56575f4f.png)
+[Contexto 2](../../assets/originals/aec1da1dedaad05c967f75c6844cbc2ce21a25e67393741868ce4906c90358f0.png)
+[Contexto 3](../../assets/originals/b5b45dc80a650c5dca8bb675941cda6133a51702e4cc1cd8d35346187978456d.png)
+[Contexto 4](../../assets/originals/b287d1c601fcc6a06ce5dc9a875ac14f717e45b1ff4cdc075dd9d84ed211dbbd.png)
+[Contexto 5](../../assets/originals/e0e15ef8ae07b996c9886e54b5f8bdc72c1c7b12fafd98c189e07b06ef25b232.png)
+[Contexto 6](../../assets/originals/ec70fd8a165cd35d65f1f69115045afe9b9caf0ef80a637297e2fdd46b3de84b.png)
+[Contexto 7](../../assets/originals/3ace32f599306009aa9221b26d9a31d571d6e938fdce56d93491251dab85b1c9.png)
+[Contexto 8](../../assets/originals/30f6e992c561b331d3ab41e48c6f5b03369638f94e899a059efb51782efe667d.png)
+
