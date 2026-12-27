@@ -4451,3 +4451,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1c6afe96768b1149f66adfa3e19777c3557e6453519f40b4fdfd025e6c800da7.png)
 [Contexto 8](../../assets/originals/a3f8886d3cc16bbfe0cfce10b8d337ceffce7ed111599bc57bc0f40ad55a3d32.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/fbc0112342e25465c53b1b1687696f219fe4d1067e3516cde1294409753124a1.png)
+
+```text
+TIMI, [2026.12.26 18:23]
+❤️❤️❤️TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!❤️❤️❤️
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação.
+
+Barbosa, [2026.12.26 18:32]
+Boa tarde pessoal
+
+Tico, [2026.12.26 18:32]
+[ Arquivo : comprovante2026-12-26_125659.pdf ]
+
+Infinity, [2026.12.26 18:34]
+[ Foto ]
+
+Infinity, [2026.12.26 18:34]
+Boa tarde gente linda
+Esta é a nova e doce campanha da Timi Mall, que tem como recompensa os rebuçados deliciosos de caramelo de leite.
+Não percam esta doce campanha.
+👍🏻😉😘
+
+José, [2026.12.26 18:35]
+[ Foto ]
+
+Aliona Frunza, [2026.12.26 18:35]
+[ Foto ]
+
+José, [2026.12.26 18:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3f8886d3cc16bbfe0cfce10b8d337ceffce7ed111599bc57bc0f40ad55a3d32.png)
+[Contexto 2](../../assets/originals/eff7f583069f27752a9a77ad2cc7d791c1187a0da349864b0f88b0316108d8d9.png)
+[Contexto 3](../../assets/originals/e3855ab9e15a6393141163261e356b40ad78a1e0d1a34823eba87373c529b654.png)
+[Contexto 4](../../assets/originals/7aad075f5b33cc8f3b333a24b118c8d8b2e55cce15e04c84580208eb5a0928f3.png)
+[Contexto 5](../../assets/originals/4718c6654c02a77b8ce55cf4f6d6e590eb788440241c1fe392f4ba87f9974401.png)
+[Contexto 6](../../assets/originals/6371a06aaab8d799caf39bcb8f61566a4506deb95b2e1c945d2f7bdcc55cc6ac.png)
+[Contexto 7](../../assets/originals/6e8e9d6e074a62696ce9060b73128721f653766451b1da2812103bd214e314b7.png)
+[Contexto 8](../../assets/originals/fbc0112342e25465c53b1b1687696f219fe4d1067e3516cde1294409753124a1.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/1db6a20e1bc5fa874fd4589f261fc58d2631f888f004b7b5ec080a38856607b7.png)
+
+```text
+Rodrigo, [2026.12.26 18:19]
+[ Foto ]
+
+Sandra, [2026.12.26 18:19]
+Olá
+
+Rodrigo, [2026.12.26 18:19]
+[ Foto ]
+
+João Dias, [2026.12.26 18:19]
+[ Vídeo ]
+
+Rodrigo, [2026.12.26 18:20]
+Sou o Rodrigo e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Obteve 3 sorteios: 30 USDT 20 USDT 20 USDT
+📈 Recompensa acumulada de hoje: 265 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Odália, [2026.12.26 18:20]
+Olá tudo bem
+
+Pedro, [2026.12.26 18:22]
+O novo parceiro da equipa já tem 100 USDT prontos na conta TIMI MALL. 👍
+
+TIMI, [2026.12.26 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:23]
+❤️❤️❤️TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!❤️❤️❤️
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação.
+
+Barbosa, [2026.12.26 18:32]
+Boa tarde pessoal
+
+Tico, [2026.12.26 18:32]
+[ Arquivo : comprovante2026-12-26_125659.pdf ]
+
+Infinity, [2026.12.26 18:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbc0112342e25465c53b1b1687696f219fe4d1067e3516cde1294409753124a1.png)
+[Contexto 2](../../assets/originals/5bc3f2355daf4425bf739bd436c37e794f36d8ee5856616f0e6a847d86094934.png)
+[Contexto 3](../../assets/originals/3d997143fea8d5fa60f61ee48b5ae934ac046800399a4cafe4beb008ef7d14ce.png)
+[Contexto 4](../../assets/originals/c56bac9a6ae3645569907cd75ed1f729597d3081d03a130768543fa434280a34.png)
+[Contexto 5](../../assets/originals/68a47cac01af900194cfd3a756ae2f81fcdf8410294e1934c337363292446aa8.png)
+[Contexto 6](../../assets/originals/ad1f530d673bf719fb7118dd0d618f6fc19edfaa311c99895874853fc3f0f136.png)
+[Contexto 7](../../assets/originals/9a03c87e2a0c20481745a7ddf65270197097ed8f6b2eefb73a05785b0e915829.png)
+[Contexto 8](../../assets/originals/1db6a20e1bc5fa874fd4589f261fc58d2631f888f004b7b5ec080a38856607b7.png)
+
