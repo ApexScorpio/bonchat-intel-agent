@@ -5655,3 +5655,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47e694beba59b27403add2d5df14038c42ad81031bdebe87ff7ec28324556b5e.png)
 [Contexto 8](../../assets/originals/928acafa8fc3b1f173ae1856e65ab9cb104b51640986402ce1e3a7455f8a6562.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/f24ea9a3a693df00d5bfdd09295aa1e6a26c8eb9013834fa400d91bc50a20c01.png)
+
+```text
+Leonor, [2026.12.26 16:18]
+Sou a Leonor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, cupão de redução de 5% de taxa de levantamento, 500 USDT
+📈 Recompensas acumuladas de hoje: 1005 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Jessica, [2026.12.26 16:18]
+0.63 
+Obrigada TImi
+
+sousa Pontes, [2026.12.26 16:18]
+Esgotado
+
+Erica, [2026.12.26 16:18]
+1,16
+
+Ale, [2026.12.26 16:18]
+Kkkkk os códigos estão esgotando muito rápido
+
+nunes, [2026.12.26 16:18]
+Assim não dá
+
+paka, [2026.12.26 16:18]
+Resgatei 1,08 obrigado
+
+Tyele, [2026.12.26 16:18]
+ok
+
+MORETTO, [2026.12.26 16:18]
+Valeu TIMI....aeuipe do Juniu, que tem eu e Markin semrpe estamos atentos ás informações aqui no BON Chat sobre como desenvolver o negócio TIMI tmj @TIMI
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Vídeo ]
+
+Mónica Amaral, [2026.12.26 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/928acafa8fc3b1f173ae1856e65ab9cb104b51640986402ce1e3a7455f8a6562.png)
+[Contexto 2](../../assets/originals/334b9b00471ac165bdf77713907e9a2ba58d68592e44cb341fa5b166c5a95c91.png)
+[Contexto 3](../../assets/originals/edc9ed80e3470e44aed85d98bd6597ebcfc6b3deec4235e373b77e5b4921a50e.png)
+[Contexto 4](../../assets/originals/e3f596d628735a2022413c50250a03974b535f809b06da4f0ee207542465e6d4.png)
+[Contexto 5](../../assets/originals/4da73ea19b6031b8667a09fe0cfb39f7a57a1c2847785e35a97100093d8d5478.png)
+[Contexto 6](../../assets/originals/0e86b87e8ef6e5f86126c86c4cc83de9298d61b27706cf4283c3eb46045cba76.png)
+[Contexto 7](../../assets/originals/c1ebc122713b7d150050367f77bf5c903a6ce0fbc23dd51e2a470c0e82f41d5c.png)
+[Contexto 8](../../assets/originals/f24ea9a3a693df00d5bfdd09295aa1e6a26c8eb9013834fa400d91bc50a20c01.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/6b5703f7f1355ee4d0b4db1748de38a542f4c71fea4086db4c224b53117b7d33.png)
+
+```text
+Fátima Pires, [2026.12.26 16:18]
+[ Foto ]
+
+Leonor, [2026.12.26 16:18]
+[ Foto ]
+
+Graça, [2026.12.26 16:18]
+Isso está muito rápido ultimamente
+
+Cristian, [2026.12.26 16:18]
+Valeu TIMI!
+
+Jacyra Sebastião, [2026.12.26 16:18]
+Esgotou bue rapido
+
+Leonor, [2026.12.26 16:18]
+[ Foto ]
+
+Cristian, [2026.12.26 16:18]
+Vamos a Live
+
+Cardoso, [2026.12.26 16:18]
+esgotou
+
+Ray, [2026.12.26 16:18]
+0.87 obg
+
+Mayara, [2026.12.26 16:18]
+oiê, hoje eu consegui
+
+Robson Sena, [2026.12.26 16:18]
+ok
+
+Leonor, [2026.12.26 16:18]
+Sou a Leonor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, cupão de redução de 5% de taxa de levantamento, 500 USDT
+📈 Recompensas acumuladas de hoje: 1005 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Jessica, [2026.12.26 16:18]
+0.63 
+Obrigada TImi
+
+sousa Pontes, [2026.12.26 16:18]
+Esgotado
+
+Erica, [2026.12.26 16:18]
+1,16
+
+Ale, [2026.12.26 16:18]
+Kkkkk os códigos estão esgotando muito rápido
+
+nunes, [2026.12.26 16:18]
+Assim não dá
+
+paka, [2026.12.26 16:18]
+Resgatei 1,08 obrigado
+
+Tyele, [2026.12.26 16:18]
+ok
+
+MORETTO, [2026.12.26 16:18]
+Valeu TIMI....aeuipe do Juniu, que tem eu e Markin semrpe estamos atentos ás informações aqui no BON Chat sobre como desenvolver o negócio TIMI tmj @TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f24ea9a3a693df00d5bfdd09295aa1e6a26c8eb9013834fa400d91bc50a20c01.png)
+[Contexto 2](../../assets/originals/1fae536288a72554198cd56cbc61d25e2c06a3d81f0a1f6062799464953591bf.png)
+[Contexto 3](../../assets/originals/7e5e43be5cc9eafe182a97e295cf03c63772c0d705e67a7763a6726dd51eb997.png)
+[Contexto 4](../../assets/originals/7180ad8834567f14d8c3e0aa8a5896e5c9f1d82f8ceb2c3c91ce849a35144787.png)
+[Contexto 5](../../assets/originals/0db7ba4d39ba15e203f67f10d81fc6f96273b84b94889b495e7f7e5514ca104e.png)
+[Contexto 6](../../assets/originals/b4720d53e02806a32000977b09877eab61c37b644c3ebd5517f6bf4a7c661a6c.png)
+[Contexto 7](../../assets/originals/67b5ac1d2d6c125c90b4dca81ccb4a41a601e0cc94979564d9a5ec94f67a202e.png)
+[Contexto 8](../../assets/originals/6b5703f7f1355ee4d0b4db1748de38a542f4c71fea4086db4c224b53117b7d33.png)
+
