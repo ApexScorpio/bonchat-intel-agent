@@ -542,3 +542,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7b69d1d3f4ad76703a14d0b74a946496f31bcbfabe5a3db7acac7ee70d1d078.png)
 [Contexto 8](../../assets/originals/178cf5c061598a67b242584cfa9c114a65425949792f0425be6a2bfb71cd0cb5.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/1b9d0791a80029168d1e3596244ce42f780984a0f40a03ef28be18199ee8aaca.png)
+
+```text
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7480863cc330df6e65ecefc56eb321b64615b68fba26531015e8c3a9314a1af.png)
+[Contexto 2](../../assets/originals/356851fe3f4800d1f25dec9fbb1dd3d2e90e359e4b302fa748ca5042d86722e8.png)
+[Contexto 3](../../assets/originals/5cd2bc9d4459f7721b72ee09d686e70a714d8d264a28500e9af54f3080e3993b.png)
+[Contexto 4](../../assets/originals/5821ac27e8880fc88d35780d3b44d7f8f7ffda25aa84c0f22a9dd30fa07d1e01.png)
+[Contexto 5](../../assets/originals/e8ea74f3934d9070513a4d885b9fb24c2a1a7f49499b21801c26809689b081f2.png)
+[Contexto 6](../../assets/originals/23b42ffc35e33b033247eba76934d18b16f18629c8531d77ec475898ac5be80a.png)
+[Contexto 7](../../assets/originals/d85b5d3b7b13fc3eff49abf11ad4fbab9cc899f6721dd7b7af8a7d11535e7763.png)
+[Contexto 8](../../assets/originals/1b9d0791a80029168d1e3596244ce42f780984a0f40a03ef28be18199ee8aaca.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/3ca5158181d3d5e58ca05543335e8f8e1e8f2142f34b376c7345d77d3e6952d9.png)
+
+```text
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b9d0791a80029168d1e3596244ce42f780984a0f40a03ef28be18199ee8aaca.png)
+[Contexto 2](../../assets/originals/c61d4db33e4c9f1b60745b3fda00fdc73313e315b1723dd3d463fba6a383c8e6.png)
+[Contexto 3](../../assets/originals/11c3e449da6a92d71a8ad6b8682e471bef9738725803d208740d8968097c1a20.png)
+[Contexto 4](../../assets/originals/28055b399b67f93987ea70a5ebfacb018fb6f5f81c71b05bd301df27f82858fe.png)
+[Contexto 5](../../assets/originals/c72b961dc8eca825c0182ff1793d5e50658b3e181edab931dc60e95d2b28ba96.png)
+[Contexto 6](../../assets/originals/03b0e34dc28fee1f60ad8c66f018162d9a789ebcc609fd2fe081ec4e46ab086d.png)
+[Contexto 7](../../assets/originals/286ecd2d8cd43bcf67cc0bbfcd24959e9d355f13a57a43dc49cd0961aa4c7ec7.png)
+[Contexto 8](../../assets/originals/3ca5158181d3d5e58ca05543335e8f8e1e8f2142f34b376c7345d77d3e6952d9.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/479d2df8574b2dc1755814a9dcd0a8fa1b949dc9a3d17e2c8d7dcaaa48b5729c.png)
+
+```text
+João Dias, [2026.12.26 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:23]
+❤️❤️❤️TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!❤️❤️❤️
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação.
+
+Aliona, [2026.12.26 18:24]
+Desculpa á reunião vai ser aqui nó grupo dê Agente?
+
+ekira, [2026.12.26 18:25]
+Será no grupo 14
+
+Aliona, [2026.12.26 18:27]
+Nó grupo 14 mais eu não tenho, só tenho 08 é -68 sou do Gestor Theodore
+
+Aliona, [2026.12.26 18:30]
+Íris desculpa são dó grupo dó gestor Theodore á reunião vai ser á onde?
+
+Carlos Brandão, [2026.12.26 19:05]
+Boa tarde , 
+Reunião às 21h no grupo 68
+
+iris, [2026.12.26 19:14]
+arca Noé
+
+iris, [2026.12.26 19:14]
+arca Noé 35
+
+OLIM, [2026.12.26 19:15]
+Theodore ...... a reunião  e na Arca de noe
+
+IA, [2026.12.26 19:36]
+Falta apenas um 1 para a inauguração 👏🏻👏🏻🥰
+
+IA, [2026.12.26 19:36]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+
+Monteiro, [2026.12.26 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81022ad577116ea35a3b992bfbccbb7fb84c747ace12ec3acbb1bba71d772729.png)
+[Contexto 2](../../assets/originals/62a6805178aa1ee15aaab1048fc2bea0161f87986d857c9f70e50f6961f625be.png)
+[Contexto 3](../../assets/originals/1942a2a1d6aca0019e593083c624cb559774f35263ad030ac8635dddf1594f28.png)
+[Contexto 4](../../assets/originals/1e779098ffa13fea6c30ca869ed3d0cf7e7ead98487c5c765d4bf8633a207970.png)
+[Contexto 5](../../assets/originals/f4e1ac128bd39cac796089cfa5c52115046f8a1860e3dd983ab669b09890e0f6.png)
+[Contexto 6](../../assets/originals/abdefbd20725eb5fd7602d41b6aeed33232c80006170c05951574de11175c934.png)
+[Contexto 7](../../assets/originals/a2bf64a11d31fee9ffcd81e0dc074964e64ce15eadf4b66226f5796065b1e77b.png)
+[Contexto 8](../../assets/originals/479d2df8574b2dc1755814a9dcd0a8fa1b949dc9a3d17e2c8d7dcaaa48b5729c.png)
+
