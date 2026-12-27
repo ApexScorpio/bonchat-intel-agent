@@ -7944,3 +7944,309 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6f83901271a12f6a47f406fa26c03b02a771c0b83f6b235b2257d23b0eb02942.png)
 [Contexto 8](../../assets/originals/7a45b491991f3be586048d744ce3ca55fa63edbfe8901ef696e3de2f4f599eb0.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/ab56a14e464f7540f723618f34293acbaf5c33f95700715924e34e439d1808d5.png)
+
+```text
+João Batista, [2026.12.26 21:11]
+67
+
+Alis, [2026.12.26 21:11]
+17
+
+Cristina, [2026.12.26 21:11]
+22
+
+Gilberto, [2026.12.26 21:11]
+05
+
+Arlete, [2026.12.26 21:11]
+65
+
+Laura, [2026.12.26 21:11]
+13
+
+Érica, [2026.12.26 21:11]
+55
+
+Olinda, [2026.12.26 21:11]
+13
+
+Salomé, [2026.12.26 21:11]
+90
+
+Pedro Azevedo, [2026.12.26 21:11]
+proximo prêmio 100 dolares na conta 😅😅
+
+Abreu, [2026.12.26 21:11]
+61
+
+Moraes, [2026.12.26 21:11]
+21
+
+Manoel, [2026.12.26 21:11]
+23
+
+Rafaela, [2026.12.26 21:11]
+67
+
+Said Ali, [2026.12.26 21:11]
+Boa noite Theodore, sim foi muito bom 🙋😊 obrigado
+
+Olga, [2026.12.26 21:11]
+37
+
+Morais.H, [2026.12.26 21:11]
+7
+
+António Matias, [2026.12.26 21:11]
+18
+
+Vady, [2026.12.26 21:11]
+33
+
+Manuel Duarte, [2026.12.26 21:11]
+54
+
+Nuno Ferreira TIMI, [2026.12.26 21:11]
+27
+
+Ncono, [2026.12.26 21:11]
+.44
+
+yhan, [2026.12.26 21:11]
+13
+
+Alberto, [2026.12.26 21:11]
+19
+
+melo, [2026.12.26 21:11]
+08
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.26 21:11]
+[ Arquivo : Screenshot_2026-12-26-21-09-12-042_uni.app.UNI04ED80F.jpg ]
+
+Marco, [2026.12.26 21:11]
+72
+
+Deus, [2026.12.26 21:11]
+4
+
+simone, [2026.12.26 21:11]
+30
+
+Ferr.:, [2026.12.26 21:11]
+75
+
+Borralho, [2026.12.26 21:11]
+15
+
+Cristina, [2026.12.26 21:11]
+10
+
+cintia cortes, [2026.12.26 21:11]
+24
+
+costa, [2026.12.26 21:11]
+45
+
+fil4u, [2026.12.26 21:11]
+22
+
+Luciano, [2026.12.26 21:11]
+3
+
+Fernando, [2026.12.26 21:11]
+33
+
+Santiago, [2026.12.26 21:11]
+24
+
+João Victor, [2026.12.26 21:11]
+24
+
+Ncono, [2026.12.26 21:11]
+0.44
+
+Fabiana, [2026.12.26 21:11]
+55
+
+Pedro Santos, [2026.12.26 21:11]
+vou tentar os proximos
+
+Paula Silva, [2026.12.26 21:11]
+54
+
+jbezerra, [2026.12.26 21:11]
+24
+
+AMuller, [2026.12.26 21:11]
+8
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a45b491991f3be586048d744ce3ca55fa63edbfe8901ef696e3de2f4f599eb0.png)
+[Contexto 2](../../assets/originals/f2e11a4628b4563cbdf8f96e8aa07c650354e9fb88b77b7e22b75d484c467ae9.png)
+[Contexto 3](../../assets/originals/30b59efd0fa2fe91ce3c49a0650bea857c19acc84228c67a8a9e8afa9c3cb068.png)
+[Contexto 4](../../assets/originals/27e912cceb352938e2c3f391162da169871ed0264fe7b75b27c3beb7f6c9a281.png)
+[Contexto 5](../../assets/originals/8627bf4e1a7fc24995cf640675814f9a9dd23b6444caa4cc2c10652650278bd8.png)
+[Contexto 6](../../assets/originals/96bdeecef9ba5630ffd459d6674e024bb41dd9aed6d620b2c76d640a094c0f6f.png)
+[Contexto 7](../../assets/originals/313487a138875b6d9445b76ee6729adc59f3dc4b25c7288657990bf43b628bb4.png)
+[Contexto 8](../../assets/originals/ab56a14e464f7540f723618f34293acbaf5c33f95700715924e34e439d1808d5.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/5e7f9546f2f5d3f137d0d26a099521b4e25af162421fabbff663de30b2a3773d.png)
+
+```text
+thiagopetrucci, [2026.12.26 21:11]
+68
+
+Fernanda, [2026.12.26 21:11]
+041
+
+Antonio, [2026.12.26 21:11]
+13
+
+Carlos Brandão, [2026.12.26 21:11]
+69
+
+OC, [2026.12.26 21:11]
+73
+
+Tuany, [2026.12.26 21:11]
+não consegui
+
+Ilto, [2026.12.26 21:11]
+39
+
+Denis Cabral, [2026.12.26 21:11]
+já vliquei 4x e nem esgotado apareceu 🙄😧
+
+Abreu, [2026.12.26 21:11]
+21
+
+Alicia, [2026.12.26 21:11]
+12
+
+Nuno Rebelo, [2026.12.26 21:11]
+12
+
+Zuleica, [2026.12.26 21:11]
+20
+
+Ana Petrucci, [2026.12.26 21:11]
+59
+
+Lucas Santos, [2026.12.26 21:11]
+97
+
+Paula Ferreira, [2026.12.26 21:11]
+71
+
+Cristina, [2026.12.26 21:11]
+7
+
+Juliana, [2026.12.26 21:11]
+7
+
+Lucas, [2026.12.26 21:11]
+88
+
+agomedes, [2026.12.26 21:11]
+62
+
+enddy, [2026.12.26 21:11]
+87
+
+Ana, [2026.12.26 21:11]
+71
+
+mary, [2026.12.26 21:11]
+17
+
+Maczuel, [2026.12.26 21:11]
+11
+
+cintia cortes, [2026.12.26 21:11]
+0.02 ☹️
+
+Dennis Adones, [2026.12.26 21:11]
+87
+
+Tiago, [2026.12.26 21:11]
+11
+
+Daisy, [2026.12.26 21:11]
+39
+
+Juliana, [2026.12.26 21:11]
+84
+
+Paula, [2026.12.26 21:11]
+50
+
+Leonor, [2026.12.26 21:11]
+73
+
+Boy on Fleek, [2026.12.26 21:11]
+Aqui é para ter os dedos rápidos..
+😂😂😂😂
+
+Lucília, [2026.12.26 21:11]
+26
+
+D. Reis, [2026.12.26 21:11]
+4
+
+Pedro Santos, [2026.12.26 21:11]
+está manipulado..
+
+João Batista, [2026.12.26 21:11]
+67
+
+Alis, [2026.12.26 21:11]
+17
+
+Cristina, [2026.12.26 21:11]
+22
+
+Gilberto, [2026.12.26 21:11]
+05
+
+Arlete, [2026.12.26 21:11]
+65
+
+Laura, [2026.12.26 21:11]
+13
+
+Érica, [2026.12.26 21:11]
+55
+
+Olinda, [2026.12.26 21:11]
+13
+
+Salomé, [2026.12.26 21:11]
+90
+
+Pedro Azevedo, [2026.12.26 21:11]
+proximo prêmio 100 dolares na conta 😅😅
+
+Abreu, [2026.12.26 21:11]
+61
+
+Moraes, [2026.12.26 21:11]
+21
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab56a14e464f7540f723618f34293acbaf5c33f95700715924e34e439d1808d5.png)
+[Contexto 2](../../assets/originals/652a77088c085ccba9915020357ecae7efc6f48666368442a874ddbc804abc63.png)
+[Contexto 3](../../assets/originals/d9d19d0d2fac94cae82b82125954ba768b417f671b92cbf8c30c82927980037f.png)
+[Contexto 4](../../assets/originals/92be5c213d80659ea05e34147a16940e7e654e89a65c497a998369eacfeb1e59.png)
+[Contexto 5](../../assets/originals/90ad31ba5b6f2b70bd24135d0ff977d024b38199cb79a4fe2ad08db9b590969c.png)
+[Contexto 6](../../assets/originals/1e73cb909b68605833cd0b725001734f4e331bb8324f3c4680d17a62d9dd48a4.png)
+[Contexto 7](../../assets/originals/309d18bf65a2a3bd18f725b68fe21e170e693307b2674385fae2703cf16ea681.png)
+[Contexto 8](../../assets/originals/5e7f9546f2f5d3f137d0d26a099521b4e25af162421fabbff663de30b2a3773d.png)
+
