@@ -679,3 +679,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2bf64a11d31fee9ffcd81e0dc074964e64ce15eadf4b66226f5796065b1e77b.png)
 [Contexto 8](../../assets/originals/479d2df8574b2dc1755814a9dcd0a8fa1b949dc9a3d17e2c8d7dcaaa48b5729c.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/faa4a95310221a7c8c80d0d1b4eda7a89f617c5668d12b7b8071995ee69f7c2b.png)
+
+```text
+sayuri, [2026.12.26 17:05]
+📢 **COMUNICADO IMPORTANTE – REUNIÃO TIMI**
+
+Pessoal, passando para avisar que hoje, às 21h teremos uma reunião especial com o nosso gestor **Theodore**, no grupo **Arca de Noé** 35.
+
+Contamos com a participação de todos! É muito importante que entrem pontualmente para não perder nenhuma informação.
+
+🎁 Durante a reunião, também haverá **recompensas de USDT da sorte** para os participantes!
+
+Conto com todos vocês. Não percam! 🚀
+
+Costalonga, [2026.12.26 17:30]
+estamos de férias, não?
+
+Pedro Bureman, [2026.12.26 17:34]
+Não estou fazendo parte desse grupo !!!!
+
+iris, [2026.12.26 17:34]
+nós não,...so jonathan pelos vistos,. kkkk,mas vai dá certo .
+
+Pedro Bureman, [2026.12.26 17:35]
+Se puderem me colocar por gentileza
+
+iris, [2026.12.26 17:35]
+qual grupo?
+
+iris, [2026.12.26 17:35]
+arca Noé 35?
+
+Pedro Bureman, [2026.12.26 17:35]
+Sim
+
+iris, [2026.12.26 17:36]
+qual o teu agente?
+
+Pedro Bureman, [2026.12.26 17:36]
+Alexey já irei falar com ele obrigado
+
+iris, [2026.12.26 17:37]
+pois este grupo é so dos parceiros do gestor theodore
+
+Elsa, [2026.12.26 17:37]
+[ Foto ]
+
+Pedro Bureman, [2026.12.26 17:37]
+Assim obrigado então
+
+iris, [2026.12.26 17:38]
+vc deve ter um grupo so alexey.que nós parceiros do theodore. Não temos acesso.
+
+Raquel Raimundo, [2026.12.26 17:38]
+Esse grupo não é o do nosso gestor Alexey.
+
+iris, [2026.12.26 17:39]
+assim como os parceiros de outros gestores  ,também não tem acesso.gestores diferentes,grupos diferentes. entendeu.?
+
+iris, [2026.12.26 17:40]
+Arca Noé. somente grupo parceiros theodore
+
+João Dias, [2026.12.26 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.26 18:23]
+❤️❤️❤️TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!❤️❤️❤️
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação.
+
+Aliona, [2026.12.26 18:24]
+Desculpa á reunião vai ser aqui nó grupo dê Agente?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f07e5dadc3898396cb6da5b2c474e0ce2ea5ad086df5cb6be5c3d6198cc3f5d5.png)
+[Contexto 2](../../assets/originals/d1729b033b0af25ed3e4ea549185261f4e61ef124f90b08ba6e1ac9ba599658d.png)
+[Contexto 3](../../assets/originals/16fd23c84d335d1e5ebdff767831d887502df3184e08235a96c3fc24c17297fa.png)
+[Contexto 4](../../assets/originals/be3d5b8f923fee89aa7a19269c9bb9d52854c9b968fea224b767f1de451ac647.png)
+[Contexto 5](../../assets/originals/b75e69cf593fa59415fb7662a48f140ddd8a25acb26ff1e634f7446b9d40e6a1.png)
+[Contexto 6](../../assets/originals/63e1cdc79ea42551699f2a7ed7cebf9dd642633c032b6154d474e476eb17f01c.png)
+[Contexto 7](../../assets/originals/f184615c06f9d06ccdcc877575b004b4ad5a52cb7e14766878f2ea9818caebff.png)
+[Contexto 8](../../assets/originals/faa4a95310221a7c8c80d0d1b4eda7a89f617c5668d12b7b8071995ee69f7c2b.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/54d9d3e041d2f8873a81f0ed159469211f79bfbf5e0650d6eafac543a9611924.png)
+
+```text
+João Dias, [2026.12.26 15:41]
+[ Foto ]
+
+Costalonga, [2026.12.26 16:27]
+Alguém poderia me ajudar a entender, como os agentes irão ganhar o cabaz de Natal?
+
+TIMI, [2026.12.26 16:31]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:31]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Paula, [2026.12.26 16:35]
+[ Foto ]
+
+Paula, [2026.12.26 16:35]
+obrigada James pela recompensa do número da sorte 👏
+
+TIMI, [2026.12.26 16:39]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:39]
+💰💰💰Como obter um rendimento mensal superior a 2500 euros ao juntar-se à TIMI.💰💰💰
+
+Através do vídeo, pode aprender que é, na verdade, muito simples: bastam três passos.
+
+TIMI, [2026.12.26 16:39]
+[ Vídeo ]
+
+TIMI, [2026.12.26 16:39]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+Maria Moitinho, [2026.12.26 16:42]
+Boa tarde
+
+sayuri, [2026.12.26 17:05]
+📢 **COMUNICADO IMPORTANTE – REUNIÃO TIMI**
+
+Pessoal, passando para avisar que hoje, às 21h teremos uma reunião especial com o nosso gestor **Theodore**, no grupo **Arca de Noé** 35.
+
+Contamos com a participação de todos! É muito importante que entrem pontualmente para não perder nenhuma informação.
+
+🎁 Durante a reunião, também haverá **recompensas de USDT da sorte** para os participantes!
+
+Conto com todos vocês. Não percam! 🚀
+
+Costalonga, [2026.12.26 17:30]
+estamos de férias, não?
+
+Pedro Bureman, [2026.12.26 17:34]
+Não estou fazendo parte desse grupo !!!!
+
+iris, [2026.12.26 17:34]
+nós não,...so jonathan pelos vistos,. kkkk,mas vai dá certo .
+
+Pedro Bureman, [2026.12.26 17:35]
+Se puderem me colocar por gentileza
+
+iris, [2026.12.26 17:35]
+qual grupo?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/faa4a95310221a7c8c80d0d1b4eda7a89f617c5668d12b7b8071995ee69f7c2b.png)
+[Contexto 2](../../assets/originals/18a1dba74462a2602687b59835321e028bf9d41658b869518511ed6f6143d923.png)
+[Contexto 3](../../assets/originals/c190b900316cbb2177c3b2246632afd56661e8d881013285a2a5b972527b1572.png)
+[Contexto 4](../../assets/originals/0dbdccd78bb9617d3e94fa865b74d44065c9e505a55de0340cc5ce8b1701896e.png)
+[Contexto 5](../../assets/originals/5b00fc7a37f45af130d9b3ae8362fb0caf90c395f2e44baf540277041fd07c04.png)
+[Contexto 6](../../assets/originals/92f92b86993e53530ee6d4d2d305865b01b3be68cb50340d442b433e5ef5384d.png)
+[Contexto 7](../../assets/originals/9ee29b372beb7a6922b5fd35985576295bdfd12045be3f0b42c016da2f49a30a.png)
+[Contexto 8](../../assets/originals/54d9d3e041d2f8873a81f0ed159469211f79bfbf5e0650d6eafac543a9611924.png)
+
