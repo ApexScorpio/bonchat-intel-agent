@@ -6474,3 +6474,268 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a6884dead3b1f8ea4e7c991c9296196e6ba288feee8ca5cfa5909605079c9f16.png)
 [Contexto 8](../../assets/originals/759c3690cc9547a2220f567aaa4d7a82740116f1fda0327b3edcabcc4857a294.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/5f484e0dcf5c5ac90b5dad7d9e091151127d2881a0290a8b73d47221ea7c6c63.png)
+
+```text
+Carlos Brandão, [2026.12.26 21:16]
+🤫🤫
+
+Carlos, [2026.12.26 21:16]
+kkkkk
+
+Ilto, [2026.12.26 21:16]
+só  não  comento também  porque é  perigoso kkkk
+
+Nayane, [2026.12.26 21:16]
+🤣
+
+Marta Domingos, [2026.12.26 21:16]
+ola a todos estou presente na reunião, preciso de um telemóvel
+
+PLK2, [2026.12.26 21:16]
+kkkkkkkk
+
+karen, [2026.12.26 21:16]
+Eu quero iPhone 18
+
+Gouveia, [2026.12.26 21:16]
+dinheiro
+
+Fernandes, [2026.12.26 21:16]
+guito guito guitinho
+
+Helenice, [2026.12.26 21:16]
+Tênis
+
+CordeiroElizeu, [2026.12.26 21:16]
+ir Portugal
+
+maria quintinhas, [2026.12.26 21:16]
+kkkkkkkk
+
+Tuany, [2026.12.26 21:16]
+quero dinheiro
+
+cintia cortes, [2026.12.26 21:16]
+😂😂😂
+
+Ferr.:, [2026.12.26 21:16]
+Carro 
+
+Bjcleta
+
+Boy on Fleek, [2026.12.26 21:16]
+😂😂😂😂👌🏾
+
+Zuleica, [2026.12.26 21:16]
+carregamento do passe
+
+Melissa, [2026.12.26 21:16]
+Tudo é bem vindo
+
+Tuany, [2026.12.26 21:16]
+kkkk
+
+Bruno, [2026.12.26 21:16]
+um capacete TIMI
+
+Agnalda, [2026.12.26 21:16]
+kkkkkkkkk
+
+Sara Santos, [2026.12.26 21:16]
+tenis
+
+Ferr.:, [2026.12.26 21:16]
+Bicicleta elétrica
+
+lucio, [2026.12.26 21:16]
+76
+
+Carlos Brandão, [2026.12.26 21:16]
+😅😅
+
+Carlos, [2026.12.26 21:16]
+T8
+
+Marlon Domingues, [2026.12.26 21:16]
+1 avião
+
+Rosamila, [2026.12.26 21:16]
+nem digo nada🤣
+
+barata, [2026.12.26 21:16]
+Eu quero dinheiro
+
+Aline, [2026.12.26 21:16]
+Bem material não preciso de nada, tendo casa para morar e comida na mesa já fico contente 😊
+
+Naryman, [2026.12.26 21:16]
+T7
+
+Santiago, [2026.12.26 21:16]
+garrafa de Champanhe
+
+ANGELINA GOMEZ, [2026.12.26 21:16]
+👍🏼
+
+Fernandes, [2026.12.26 21:16]
+kkkkk
+
+Nuno Rebelo, [2026.12.26 21:16]
+código
+
+Boy on Fleek, [2026.12.26 21:16]
+Dinheiro, para poder comprar um equipamento mais alto 😁
+
+Lucas Santos, [2026.12.26 21:16]
+Uma dentadura
+
+Marlon Domingues, [2026.12.26 21:16]
+kkkkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/759c3690cc9547a2220f567aaa4d7a82740116f1fda0327b3edcabcc4857a294.png)
+[Contexto 2](../../assets/originals/20509151b482fea2009799852c2ba5697873475e634e0e99db212ce75a40a377.png)
+[Contexto 3](../../assets/originals/11aad19d2c97ae2a805f9724536df27de0618e898e0de9c75a041869d283d260.png)
+[Contexto 4](../../assets/originals/4853f9c561ca5806ad275b79f5e13856f042617940cf5ed03f1a60a55c2fa0a3.png)
+[Contexto 5](../../assets/originals/b87cff8178b905d81a3e7c495e69d085cea397ad393f453a517c8ff2edc9152c.png)
+[Contexto 6](../../assets/originals/8a65c0e9a1c0a7554ddc9da6755214acc9f66c4cd7fa6d240b6b6655458070ba.png)
+[Contexto 7](../../assets/originals/faedca18ea7dd75bf5fb979ab1210967c1281eb957290a0a7f1e8dcc48742013.png)
+[Contexto 8](../../assets/originals/5f484e0dcf5c5ac90b5dad7d9e091151127d2881a0290a8b73d47221ea7c6c63.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/429973a5b39302625efd124470a3b72737d6572a07f63421498b6c80debcaf23.png)
+
+```text
+Fernando, [2026.12.26 21:15]
+qualquer coisa.
+
+Laura, [2026.12.26 21:15]
+dinheiro
+
+Lana, [2026.12.26 21:15]
+🤣🤪
+
+Daisy, [2026.12.26 21:15]
+😄😄😄
+
+Jacyra Sebastião, [2026.12.26 21:15]
+😂😂😂
+
+Michele, [2026.12.26 21:15]
+dinheiro
+
+Alexandre Souza - Brasil, [2026.12.26 21:15]
+dinheiro
+
+Paulo, [2026.12.26 21:15]
+dinheiro
+
+Helenice, [2026.12.26 21:15]
+😂😂
+
+Carlos Brandão, [2026.12.26 21:15]
+Eu também
+
+angelo, [2026.12.26 21:15]
+ou subir minha t3 para t4
+
+Samuel, [2026.12.26 21:15]
+dinheiro
+
+Natanael, [2026.12.26 21:15]
+100 dólares
+
+Odália, [2026.12.26 21:15]
+Trocar a T4 por a T5
+
+Pedro Azevedo, [2026.12.26 21:15]
+creditar na conta
+
+santos, [2026.12.26 21:15]
+subir bike
+
+jprm, [2026.12.26 21:15]
+Subir para T5
+
+RBP, [2026.12.26 21:15]
+O prémio é no valor de 80 dolares‼️‼️‼️‼️
+
+Nuno Rebelo, [2026.12.26 21:15]
+T5
+
+Adriano, [2026.12.26 21:15]
+Dinheiro
+
+Furtado, [2026.12.26 21:15]
+😱😱😱😱
+
+Nunes, [2026.12.26 21:15]
+T4
+
+Theodore, [2026.12.26 21:15]
+Provavelmente já deve dar para ir até meio caminho.
+
+herik, [2026.12.26 21:15]
+Máquina de café
+
+Neyara, [2026.12.26 21:15]
+Dinheiro
+
+NENA, [2026.12.26 21:15]
+gasolina
+
+enddy, [2026.12.26 21:15]
+Kkkk
+
+Bruno, [2026.12.26 21:15]
+sapatilhas novas
+
+Dennis Adones, [2026.12.26 21:15]
+Kkk
+
+Ana, [2026.12.26 21:16]
+Viagem
+
+Carlos Brandão, [2026.12.26 21:16]
+🤫🤫
+
+Carlos, [2026.12.26 21:16]
+kkkkk
+
+Ilto, [2026.12.26 21:16]
+só  não  comento também  porque é  perigoso kkkk
+
+Nayane, [2026.12.26 21:16]
+🤣
+
+Marta Domingos, [2026.12.26 21:16]
+ola a todos estou presente na reunião, preciso de um telemóvel
+
+PLK2, [2026.12.26 21:16]
+kkkkkkkk
+
+karen, [2026.12.26 21:16]
+Eu quero iPhone 18
+
+Gouveia, [2026.12.26 21:16]
+dinheiro
+
+Fernandes, [2026.12.26 21:16]
+guito guito guitinho
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f484e0dcf5c5ac90b5dad7d9e091151127d2881a0290a8b73d47221ea7c6c63.png)
+[Contexto 2](../../assets/originals/cbbbe129d0d61e5165c2aeff8d4a61fa4192b598afbe6d866620c6055674fe9b.png)
+[Contexto 3](../../assets/originals/0d561c500f9b45f777650c5ec7af3e76b6182dfc2187175514db6f4acf2d3746.png)
+[Contexto 4](../../assets/originals/608292da7dbdf04ba4936c47d84c8cbb4a7ac2c04196633024a7d4360d31b636.png)
+[Contexto 5](../../assets/originals/30a47ea0325aae7de11e336a9b9ebda78ef635cebc554e7844f499f77ec822cd.png)
+[Contexto 6](../../assets/originals/4c3466bbc0a4359a19dd6fec214bee13b93f41e8e8e43619f020e6a14599373c.png)
+[Contexto 7](../../assets/originals/2ed04ea4e517d9ffd01dfda3a2e77e50c24e5a5e1e049676f2b1b215470e3a80.png)
+[Contexto 8](../../assets/originals/429973a5b39302625efd124470a3b72737d6572a07f63421498b6c80debcaf23.png)
+
