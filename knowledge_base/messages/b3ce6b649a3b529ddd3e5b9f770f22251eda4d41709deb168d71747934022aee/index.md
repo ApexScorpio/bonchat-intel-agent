@@ -861,3 +861,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ebaf4b333608e581ef5e8d484e0e074f7cd34801f96e3ca1e75c88e05432c86.png)
 [Contexto 8](../../assets/originals/1ffc6d769bf1946b49f5e63a98361e289f25c106d73d9898f0495fdd8535e0f2.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ba4afab0410c49a908c5395e6e3953b1eb37b38af4d6a64818c2a8aba1811fba.png)
+
+```text
+LLkk, [2026.12.26 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:08]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  35 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Marcos, [2026.12.26 20:08]
+[ Foto ]
+
+Marcos, [2026.12.26 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:10]
+Por isso, deves agradecer ao teu gestor, porque foi ele que te disse para comprar estes ténis de fibra de carbono; no final do ciclo podes ganhar 208 USDT.😊
+
+Eunice, [2026.12.26 20:10]
+[ Foto ]
+
+Eunice, [2026.12.26 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80c7fd1572b4454dcca3082ab368bbaeb969f69047352f4bc2581d458b064db0.png)
+[Contexto 2](../../assets/originals/8db910ffb227cb261aceeddce77f23abde61c34c579fea74005ae61ff4f52c5c.png)
+[Contexto 3](../../assets/originals/cc78514fefef51ea9cc9f0b70871189b4f5f67754a6bccaca6a7c3eb4d1dc5a3.png)
+[Contexto 4](../../assets/originals/9004fca0232a4501dcfb99aa18617a315c01786df292f8ad77828a99357b8f8a.png)
+[Contexto 5](../../assets/originals/9348b71f22f750c29bd0f25cba952c66f1fbbf98a37c3766233e0c86ef3e5196.png)
+[Contexto 6](../../assets/originals/66f7d9a62ab6bbe37a63c2529f49b63a483ac4ceea8ab4912815edc93d05e505.png)
+[Contexto 7](../../assets/originals/df6891d2bb9971d9d6fde8f8dbef7eb233bdfd3a3926956315645b4e617c178a.png)
+[Contexto 8](../../assets/originals/ba4afab0410c49a908c5395e6e3953b1eb37b38af4d6a64818c2a8aba1811fba.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/70bf226287cf037604643e2170086fdf9107d59f75e088370be62379d5a35454.png)
+
+```text
+Anibel, [2026.12.26 20:05]
+[ Foto ]
+
+iris, [2026.12.26 20:06]
+[ Foto ]
+
+iris, [2026.12.26 20:06]
+[ Foto ]
+
+iris, [2026.12.26 20:06]
+investimento concluido com sucesso
+
+iris, [2026.12.26 20:06]
+venceu hoje as sapatilhas .investi 600 e recebi 808usdt
+
+iris, [2026.12.26 20:06]
+feliz feliz feliz
+
+LLkk, [2026.12.26 20:07]
+[ Foto ]
+
+LLkk, [2026.12.26 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:08]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  35 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba4afab0410c49a908c5395e6e3953b1eb37b38af4d6a64818c2a8aba1811fba.png)
+[Contexto 2](../../assets/originals/31a64a170184871a84f7c1d41b740787a6c7d26ea5276758aa9de03992a76b71.png)
+[Contexto 3](../../assets/originals/da9f4d9ea59e46240bff7e0682679c1c1c23c033beec994307f9077ec51f04c5.png)
+[Contexto 4](../../assets/originals/492c874c714857f27c8e57ea4a42c88621d158e0af2f1ffe64494fd8e1b67c25.png)
+[Contexto 5](../../assets/originals/b0fdcee29a012dc3fef7984543f86efd6d624e0bff27b028ece57ba80b058481.png)
+[Contexto 6](../../assets/originals/d5067b96854939a4d1d5f52ed6b41031c2bef4bf65738f77c0e96726d2c330da.png)
+[Contexto 7](../../assets/originals/f8e123ff17bd2537d15de7860071d46c9e1e3146b97f1d1a5dbdc04e2adb9ec7.png)
+[Contexto 8](../../assets/originals/70bf226287cf037604643e2170086fdf9107d59f75e088370be62379d5a35454.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/2fd7de555bd6c3856befa356837e2b56f911de0666624058ea1608e85e5264ca.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall já começou oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Leo Olive, [2026.12.26 20:00]
+erro
+
+Leo Olive, [2026.12.26 20:00]
+[ Foto ]
+
+Leo Olive, [2026.12.26 20:03]
+erro ao adquirir
+
+luis dias, [2026.12.26 20:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 20:04]
+Não se preocupe, aguarde com paciência, saia e atualize a rede.
+
+Fátima Pires, [2026.12.26 20:05]
+[ Foto ]
+
+Anibel, [2026.12.26 20:05]
+[ Foto ]
+
+iris, [2026.12.26 20:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70bf226287cf037604643e2170086fdf9107d59f75e088370be62379d5a35454.png)
+[Contexto 2](../../assets/originals/028f00f63cf6b431bb72c3086e1a8672dd7db1b485e3e5aaca3e44bc1f14d487.png)
+[Contexto 3](../../assets/originals/020146a451681de87f53199e454110e2c10c4d3f2b9b14391dc9538bd00db5f0.png)
+[Contexto 4](../../assets/originals/184097662783674a77bce505839e7d26aee46d88050167c5698291c2bc314a96.png)
+[Contexto 5](../../assets/originals/efc5c8f5625ccb53f18fef1033393fa5cefd63a5ba689543350d8440f19f9829.png)
+[Contexto 6](../../assets/originals/6891b8f93fc3610a55f620252d873ed6117e603c59ca9956678c876470d6dec0.png)
+[Contexto 7](../../assets/originals/37edb22d44af67ae74876ac8bb35846d97b723903c58daa528d69c28a8b391be.png)
+[Contexto 8](../../assets/originals/2fd7de555bd6c3856befa356837e2b56f911de0666624058ea1608e85e5264ca.png)
+
