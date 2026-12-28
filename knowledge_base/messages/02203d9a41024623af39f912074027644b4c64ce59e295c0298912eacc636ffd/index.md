@@ -5708,3 +5708,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a966eedb81651906f7e815e418bb2637a4ebd19cf32f93e3ec2b26c7e18f278.png)
 [Contexto 8](../../assets/originals/cad4a78b0e6ff18b2b2c0b5b90d55d4e77f5e6e4e4acfa52122e4fa90290d7bf.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/cf2aa71bd5f63b5add229d67526f8db76913a41a8808fc4c2af3f941a9138552.png)
+
+```text
+susana, [2026.12.27 20:52]
+[ Foto ]
+
+Hugo, [2026.12.27 20:52]
+Boa noite presente
+
+Carlos Sousa, [2026.12.27 20:53]
+Boa noite
+
+Elena, [2026.12.27 20:53]
+Boa noite pessoal presente
+
+Paula Morais, [2026.12.27 20:53]
+Bora lá!
+
+Sandra, [2026.12.27 20:53]
+presente
+
+maria quintinhas, [2026.12.27 20:53]
+presente
+
+Adib Junior, [2026.12.27 20:54]
+Presente aqui
+
+Sandra Pires, [2026.12.27 20:54]
+Presente
+
+Luís, [2026.12.27 20:54]
+Presente
+
+silva, [2026.12.27 20:54]
+Presente!
+
+Braz, [2026.12.27 20:54]
+😝
+
+luiza, [2026.12.27 20:54]
+boa noite
+
+Leticia, [2026.12.27 20:54]
+Boa noite
+
+Igor, [2026.12.27 20:54]
+Boa noite presente
+
+eunice, [2026.12.27 20:54]
+Boa noite
+
+Gilberto, [2026.12.27 20:55]
+Presente
+
+lucio, [2026.12.27 20:55]
+boa noite
+
+iris, [2026.12.27 20:55]
+Boa noite
+
+hellen, [2026.12.27 20:55]
+Presente
+
+Faria, [2026.12.27 20:55]
+Boa noite.
+
+Inês, [2026.12.27 20:55]
+boa noite
+
+Eva Horta, [2026.12.27 20:55]
+boa noite
+
+cavalcante, [2026.12.27 20:55]
+Boa noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cad4a78b0e6ff18b2b2c0b5b90d55d4e77f5e6e4e4acfa52122e4fa90290d7bf.png)
+[Contexto 2](../../assets/originals/e5356afbf2c0c966a6b6388466d2cacdbb9218d0b2b041bf2d2d6d8450a87f40.png)
+[Contexto 3](../../assets/originals/62b45a6cf2882b91f37ee81b5e18be64c996c46d7f2c581d6897f4c92fcc47f6.png)
+[Contexto 4](../../assets/originals/d789c44114a8ef312e3ce832abc43bce4449efe238e95e96c5e0978f09f4a3be.png)
+[Contexto 5](../../assets/originals/d42b1e76f2e6f2605c05cbc766fc0d04f724da2a2a51333a3d7714d2cb90731e.png)
+[Contexto 6](../../assets/originals/2bad4982726d5f54ebcdc38b6636f211b61ef441a7c4b1aa683c6d529da0310f.png)
+[Contexto 7](../../assets/originals/9c02f88382aeef36477e57d8550fbcee3941ae57ea2fa4182222e6cb2c958647.png)
+[Contexto 8](../../assets/originals/cf2aa71bd5f63b5add229d67526f8db76913a41a8808fc4c2af3f941a9138552.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/106df350b2be36c757bc1700a4e859e97175c7867a817fda80d879a6654fe585.png)
+
+```text
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+valderci, [2026.12.27 20:52]
+Olá boa noite
+
+susana, [2026.12.27 20:52]
+[ Foto ]
+
+Hugo, [2026.12.27 20:52]
+Boa noite presente
+
+Carlos Sousa, [2026.12.27 20:53]
+Boa noite
+
+Elena, [2026.12.27 20:53]
+Boa noite pessoal presente
+
+Paula Morais, [2026.12.27 20:53]
+Bora lá!
+
+Sandra, [2026.12.27 20:53]
+presente
+
+maria quintinhas, [2026.12.27 20:53]
+presente
+
+Adib Junior, [2026.12.27 20:54]
+Presente aqui
+
+Sandra Pires, [2026.12.27 20:54]
+Presente
+
+Luís, [2026.12.27 20:54]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efd8194aa3ab668bd896e23f490bbc8898ba757c6c66c7d888af8cd38bd2e8d2.png)
+[Contexto 2](../../assets/originals/70ddc66cd892c31f75c6ae8a4878618c243831f7694ae5fe775c65440799ced7.png)
+[Contexto 3](../../assets/originals/b8068779de4b820792e9c771c46d81b0cf251f61ca659bf379ffc6be18e4d4c0.png)
+[Contexto 4](../../assets/originals/e5d22e7d5ae4de24e5792beb931a1fa75c8934a955bbe214ba20bfa827427612.png)
+[Contexto 5](../../assets/originals/0cb5530f5034535f289da1e5b0425563036e944944164b19fdd3c121de110b75.png)
+[Contexto 6](../../assets/originals/95eadac55024d69d38d19ab9d16f01e503c4273aae4de669763ff0d819703c7f.png)
+[Contexto 7](../../assets/originals/2d3ff4845d37844c183d285c6200b85b092f9049816b2098eb08433da398eb25.png)
+[Contexto 8](../../assets/originals/106df350b2be36c757bc1700a4e859e97175c7867a817fda80d879a6654fe585.png)
+
