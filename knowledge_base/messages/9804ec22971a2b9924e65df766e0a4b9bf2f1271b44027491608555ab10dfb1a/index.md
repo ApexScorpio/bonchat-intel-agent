@@ -24265,3 +24265,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/62d9bc383e76b89d058dbca8498eb5dd6c1c1f654ce9be0e3bb83acb2cd4adf6.png)
 [Contexto 8](../../assets/originals/f7fc980dfcaba481423a8e4a1264d0e28d269d29b103a6892e0ca5071a4d8326.png)
 
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/72f6a7818f66fec1d1e181c07cf065cc174b20872f44a71f88c078d35c6fc822.png)
+
+```text
+Gabriel, [2026.12.27 11:25]
+[ Foto ]
+
+Gabriel, [2026.12.27 11:25]
+A equipa recebeu novamente um membro com dispositivo T5 em breve serei agente
+
+Gabriel, [2026.12.27 11:26]
+[ Foto ]
+
+Andrade, [2026.12.27 11:27]
+[ Foto ]
+
+Andrade, [2026.12.27 11:27]
+Adoro o novo layout de Natal
+
+Soares, [2026.12.27 11:28]
+bm dia
+
+TIMI, [2026.12.27 11:29]
+[ Foto ]
+
+TIMI, [2026.12.27 11:29]
+🎁 Que este Natal seja cheio de mais surpresas e sorrisos!
+
+💐 Preparemos uma prenda de Natal especial para os amigos ao nosso lado!
+
+❤️ Que o cuidado da TIMI se torne a felicidade festiva partilhada por todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7fc980dfcaba481423a8e4a1264d0e28d269d29b103a6892e0ca5071a4d8326.png)
+[Contexto 2](../../assets/originals/940338a041278120463c2e60bb7aef7cbfedc89a8c043226953fdebdd6058081.png)
+[Contexto 3](../../assets/originals/9f4ad7e29237ab8e35d62de125412ce47007e87acc785475538296780879a309.png)
+[Contexto 4](../../assets/originals/2d3d00c734934a2663b0d0f73e4f8746ad252d561dd1f75bbbf4bab87add291c.png)
+[Contexto 5](../../assets/originals/c8d92200a561764852119858225e90a79234a1143022ee70ebf3ec40749b17f4.png)
+[Contexto 6](../../assets/originals/4b296ee50c9f71fc4ecdcefd31c9ccb83bea6ab7b57d803eec488addf5b3e83f.png)
+[Contexto 7](../../assets/originals/1335a6cefac11817b32939f69677952e315e4b20b283cbcb3adea2b1ea6863d1.png)
+[Contexto 8](../../assets/originals/72f6a7818f66fec1d1e181c07cf065cc174b20872f44a71f88c078d35c6fc822.png)
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/3d8be7f1d17f74ae21feb5838f3b21dd05f567e89c28c657349db145510b9ee5.png)
+
+```text
+Sol, [2026.12.27 11:21]
+[ Arquivo : PHOTO-2026-12-26-22-13-06-1.jpg ]
+
+Gabriel, [2026.12.27 11:24]
+[ Foto ]
+
+Andrade, [2026.12.27 11:24]
+Bom dia equipa TIMI!
+
+Gabriel, [2026.12.27 11:25]
+[ Foto ]
+
+Gabriel, [2026.12.27 11:25]
+A equipa recebeu novamente um membro com dispositivo T5 em breve serei agente
+
+Gabriel, [2026.12.27 11:26]
+[ Foto ]
+
+Andrade, [2026.12.27 11:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5abd48c2aba1c93204f5d4718b721298ae01b8ca24db019441ef4e415b2c9224.png)
+[Contexto 2](../../assets/originals/6e8f09377b9ffc6277413a3abd24dc7891f4086cd955a09395305ab767bdafba.png)
+[Contexto 3](../../assets/originals/0dcc555f765da36d61454ac8ac0f20f824731feb1d2ac5df224d61ca7e4723bb.png)
+[Contexto 4](../../assets/originals/ae46e03e3d4824fe673245fdcf188786ce624dea35883105f44c07f8148f22bd.png)
+[Contexto 5](../../assets/originals/234d122241fef85bc414cd8fb7f34fd84619393a62d25be87b196c39179fe640.png)
+[Contexto 6](../../assets/originals/85985e17ece31b1dffa2e098c52c4b1560d43374ff1babc64c95838616f90f77.png)
+[Contexto 7](../../assets/originals/36917c08466a81abcda6754d649515974b74058e542248b65a7caf9b8c8ac86c.png)
+[Contexto 8](../../assets/originals/3d8be7f1d17f74ae21feb5838f3b21dd05f567e89c28c657349db145510b9ee5.png)
+
