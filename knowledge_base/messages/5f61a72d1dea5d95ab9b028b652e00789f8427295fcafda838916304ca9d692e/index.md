@@ -14793,3 +14793,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c3e8d90b3a4a3e4682f68a08252bbf763ccc29bbcc3c8022956e7472ae9be8f8.png)
 [Contexto 8](../../assets/originals/fd5d346bdeb1b71b2458159be460694ecbb5088793aa3101b52f53c874a690ba.png)
 
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/d5e56f4283e31b7049c9b0717fccf2711aeec807c12897ffbaecf784a0f70848.png)
+
+```text
+TIMI, [2026.12.27 16:08]
+Todos podem dar uma olhada no pacote de boas-vindas para novos membros que a TIMI Mall lançou desta vez.
+
+TIMI, [2026.12.27 16:08]
+[ Foto ]
+
+TIMI, [2026.12.27 16:08]
+Preço do caramelo: 100 dólares
+Ciclo: 5 dias
+Oferta na compra: 30 dólares
+Valor recebido no final do ciclo: 140 dólares
+Limite de compra por parceiro: 1 vez
+
+TIMI, [2026.12.27 16:08]
+Horário de início da compra relâmpago:
+Todos os dias, das 12h às 13h;
+Todos os dias, das 20h às 21h;
+100 vagas por vez;
+
+TIMI, [2026.12.27 16:09]
+Ao comprar este benefício de caramelo, pode ainda receber um cartão VIP no valor de 2888 dólares.
+
+TIMI, [2026.12.27 16:09]
+Agora gostaria de perguntar aos parceiros: alguém comprou os ténis de fibra de carbono do centro comercial?
+
+TIMI, [2026.12.27 16:09]
+Comprar 1 vez, capital de 600 USDT, rendimento de 208 USDT,
+Comprar 2 vezes, capital de 1200 USDT, rendimento de 418 USDT,
+Comprar 3 vezes, capital de 1800 USDT, rendimento de 624 USDT,
+
+TIMI, [2026.12.27 16:09]
+Confirma que o capital e o rendimento que recebeu agora são estes?
+
+Ferr.:, [2026.12.27 16:10]
+Sim
+
+Paula Marques, [2026.12.27 16:10]
+sim
+
+Mary B., [2026.12.27 16:10]
+sim
+
+vania, [2026.12.27 16:10]
+sim
+
+iris, [2026.12.27 16:10]
+sim
+
+Filipa Costa, [2026.12.27 16:10]
+Sim
+
+Olinda, [2026.12.27 16:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69ad7af47ac8afeb34d92af564aed21334b9099c7605e1db6b12931ec15171c2.png)
+[Contexto 2](../../assets/originals/b76a80e1d436460081b1ded16010b4768e80ad19b108a05c6040b4d3b6e19ea5.png)
+[Contexto 3](../../assets/originals/184c884cbf14ec9367e142ddbb1d0c96e15bef9c623f814f8ed4bb589cf0c1b7.png)
+[Contexto 4](../../assets/originals/3fe6eaf0070db0fa6083395fe6754f56a5bf7eee83ea66d29f41d0815781003f.png)
+[Contexto 5](../../assets/originals/e12db3f7cb2ab2dbb0f78e818917551f59a0f84590d23de4627bafa499d9a2a4.png)
+[Contexto 6](../../assets/originals/d1b43bff08eea1b0ac2437c39d1e28e074d35a81cb3ebec10abe609f8cb84b9b.png)
+[Contexto 7](../../assets/originals/a29cc176dae78c0fa1fb7227f75b18b9b02dd7fb9f24f836565d79b3c41a0ee4.png)
+[Contexto 8](../../assets/originals/d5e56f4283e31b7049c9b0717fccf2711aeec807c12897ffbaecf784a0f70848.png)
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/54ea1c9d861014b152f33c748acff5a19a493072eb22df52140dab17482f3250.png)
+
+```text
+Dias, [2026.12.27 16:07]
+c
+
+Lopes, [2026.12.27 16:07]
+c
+
+Gouveia, [2026.12.27 16:07]
+c
+
+E Neto, [2026.12.27 16:07]
+c
+
+Mónica, [2026.12.27 16:07]
+C
+
+Tamang, [2026.12.27 16:07]
+C
+
+lauri, [2026.12.27 16:07]
+C
+
+Amandinha, [2026.12.27 16:07]
+c
+
+Bruna de Lima, [2026.12.27 16:07]
+C
+
+PADRINHO, [2026.12.27 16:07]
+Eu apostaria na C mas estao sempre a repetir a mesma coisa
+
+thiagopetrucci, [2026.12.27 16:07]
+C
+
+sandracaldas, [2026.12.27 16:07]
+c
+
+Reis, [2026.12.27 16:07]
+c
+
+Martins, [2026.12.27 16:07]
+c
+
+TIMI, [2026.12.27 16:08]
+Todos podem dar uma olhada no pacote de boas-vindas para novos membros que a TIMI Mall lançou desta vez.
+
+TIMI, [2026.12.27 16:08]
+[ Foto ]
+
+TIMI, [2026.12.27 16:08]
+Preço do caramelo: 100 dólares
+Ciclo: 5 dias
+Oferta na compra: 30 dólares
+Valor recebido no final do ciclo: 140 dólares
+Limite de compra por parceiro: 1 vez
+
+TIMI, [2026.12.27 16:08]
+Horário de início da compra relâmpago:
+Todos os dias, das 12h às 13h;
+Todos os dias, das 20h às 21h;
+100 vagas por vez;
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5e56f4283e31b7049c9b0717fccf2711aeec807c12897ffbaecf784a0f70848.png)
+[Contexto 2](../../assets/originals/34350d9734483c0a78f2eb6f2f938259c866064f1b2285ef0f67dd8c5bd3c582.png)
+[Contexto 3](../../assets/originals/e2b6257f0475560617e0ce9944949759cb44522905c12bf16a365e8afbcaf28e.png)
+[Contexto 4](../../assets/originals/d068955c02284d718d386290f23e38b31204f8b316cfaa05148724289023a963.png)
+[Contexto 5](../../assets/originals/5b07d6f81ebbec7e9dc958483be408b09caf3e83ed4d0e246b3bfc19221e99be.png)
+[Contexto 6](../../assets/originals/ad2189caaf761af91a378cb7af240f6512b331498ec8404e007adffbf3d7c630.png)
+[Contexto 7](../../assets/originals/65a59856fe43bbf0cf825205bd817719dc954cb77db93c63b542627f18b1b90c.png)
+[Contexto 8](../../assets/originals/54ea1c9d861014b152f33c748acff5a19a493072eb22df52140dab17482f3250.png)
+
