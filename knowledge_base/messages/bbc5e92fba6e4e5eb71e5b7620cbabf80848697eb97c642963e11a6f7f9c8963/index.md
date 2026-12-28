@@ -2242,3 +2242,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c15ca989a1b39a20a942e6ab05e64ac6fe65b14b54511dde13c447da2189566.png)
 [Contexto 8](../../assets/originals/fc1fe00f96ef3d3326516d695734dea83b67c25605973aec3b85f9a5dae76fc0.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/1b7f200f3ea3263170e906bba94d732fc58b34c33f43bb69d4d2fbd89159a2e8.png)
+
+```text
+seven, [2026.12.27 21:15]
+bpa noite
+
+Mendes, [2026.12.27 21:15]
+Timii 27
+
+Sara Castanheira, [2026.12.27 21:15]
+Fixe
+
+Issac Velozo, [2026.12.27 21:15]
+TIMI014
+
+maria quintinhas, [2026.12.27 21:15]
+parabens
+
+YARA VARELA, [2026.12.27 21:15]
+Parabéns
+
+Marcia, [2026.12.27 21:15]
+TIMI009
+
+Paula, [2026.12.27 21:15]
+cheguei agora!
+
+oliveira, [2026.12.27 21:15]
+TIMI055
+
+Nelson Ramos, [2026.12.27 21:15]
+Parabéns
+
+Junior Almeida, [2026.12.27 21:15]
+Não e mais pra mandar número! Quem mandou mandou quem não mandou não manda de novo
+
+Moura, [2026.12.27 21:15]
+Parabéns, Sara!
+Excelente! 👍
+
+Paula Morais, [2026.12.27 21:15]
+parabéns
+
+simone, [2026.12.27 21:15]
+parabéns
+
+Suely Domingues, [2026.12.27 21:15]
+TIMI001
+
+MORETTO, [2026.12.27 21:15]
+congratulations
+
+maria quintinhas, [2026.12.27 21:15]
+068
+
+isaias, [2026.12.27 21:15]
+eu não tinha dado o meu mas vou dar agora
+
+Agnalda, [2026.12.27 21:15]
+Parabéns
+
+Clara, [2026.12.27 21:15]
+parabéns
+
+Issac Velozo, [2026.12.27 21:15]
+TIMI014 JA É MEU EM GENTE
+
+Ilto, [2026.12.27 21:15]
+Parabéns  Sara
+
+Diego, [2026.12.27 21:15]
+TIMI030
+
+Andreia Lima, [2026.12.27 21:15]
+parabéns
+
+Afonso, [2026.12.27 21:15]
+parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc1fe00f96ef3d3326516d695734dea83b67c25605973aec3b85f9a5dae76fc0.png)
+[Contexto 2](../../assets/originals/7278c3350d36a31275fb502e0f6a9406bb3be042f7f2bab680df90e7c89d2b77.png)
+[Contexto 3](../../assets/originals/bb6ffefd9b891dc4e5759bc6ba41186ad9c697f80f4864bdf5fff825a2c6d3bc.png)
+[Contexto 4](../../assets/originals/488e25973b41fd8b20b69bea69f9926eae988d0d94edadbdd3e1a3f79d384e60.png)
+[Contexto 5](../../assets/originals/b24dcf5ad1a9173504697bef2a7cfe7941ec0e7e20790d1eb8b7bf6917998a22.png)
+[Contexto 6](../../assets/originals/9ba1b43ddee0141e78372a429d5d0bdeb02bc60e3b56648de247e89a0329a762.png)
+[Contexto 7](../../assets/originals/be81ae0201502a51da8c1158b93721e00f91f8b72039390cc1436b74d000276c.png)
+[Contexto 8](../../assets/originals/1b7f200f3ea3263170e906bba94d732fc58b34c33f43bb69d4d2fbd89159a2e8.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f5a326bd61c03721dd86836403989f9503dcc69bb1fa1f57419d0536379fc4a5.png)
+
+```text
+Márcia Pereira, [2026.12.27 21:12]
+TIMI007
+
+Aline, [2026.12.27 21:14]
+Sara Castanheira
+
+Fernanda, [2026.12.27 21:14]
+58
+
+João Olívio, [2026.12.27 21:15]
+boa noite
+
+Lorenzo, [2026.12.27 21:15]
+Timi010
+
+Márcia Pereira, [2026.12.27 21:15]
+[ Foto ]
+
+Carlos, [2026.12.27 21:15]
+parabéns
+
+Andreia Lima, [2026.12.27 21:15]
+timi098
+
+seven, [2026.12.27 21:15]
+bpa noite
+
+Mendes, [2026.12.27 21:15]
+Timii 27
+
+Sara Castanheira, [2026.12.27 21:15]
+Fixe
+
+Issac Velozo, [2026.12.27 21:15]
+TIMI014
+
+maria quintinhas, [2026.12.27 21:15]
+parabens
+
+YARA VARELA, [2026.12.27 21:15]
+Parabéns
+
+Marcia, [2026.12.27 21:15]
+TIMI009
+
+Paula, [2026.12.27 21:15]
+cheguei agora!
+
+oliveira, [2026.12.27 21:15]
+TIMI055
+
+Nelson Ramos, [2026.12.27 21:15]
+Parabéns
+
+Junior Almeida, [2026.12.27 21:15]
+Não e mais pra mandar número! Quem mandou mandou quem não mandou não manda de novo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b7f200f3ea3263170e906bba94d732fc58b34c33f43bb69d4d2fbd89159a2e8.png)
+[Contexto 2](../../assets/originals/f71c7293b7be4ae152ccfd922cb02fa3e2b81c30f1d39f6ca4320aa59253128d.png)
+[Contexto 3](../../assets/originals/9e9a67db66bbaed90ee0d19220ec93931da330a0914546f9c5b3dd59de0906cb.png)
+[Contexto 4](../../assets/originals/8ab26caa75c197af008ab91b1b7ea889f1782d5cb5f8ef129c48a1e9511afbc2.png)
+[Contexto 5](../../assets/originals/83223a44e46fe870a2fb2f347c2207f06c742b249ddeeafd632d22a2048b42f2.png)
+[Contexto 6](../../assets/originals/4dea9db3d82470245e8fadde40f7b2a812a872f6494cc563e71f96e982bc635b.png)
+[Contexto 7](../../assets/originals/7b2fba356f4f41d506576955de8366c6657283736b64177b17175a619dd17ac8.png)
+[Contexto 8](../../assets/originals/f5a326bd61c03721dd86836403989f9503dcc69bb1fa1f57419d0536379fc4a5.png)
+
