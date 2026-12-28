@@ -16392,3 +16392,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/22ff89f77b91deecc17b0a275a577d18bbd9519178a5aa58d433e5e2ffaa2e4d.png)
 [Contexto 8](../../assets/originals/7111c6fcc1aa361993475cf96f06b35e0f87719a37de28c302b04db08c5e847b.png)
 
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/7a61c5e4fc3d945e96be88c5281e139506881430d37a7e213303cb8304829b91.png)
+
+```text
+val, [2026.12.27 16:03]
+pouco
+
+mariocosta, [2026.12.27 16:03]
+Muito pouco
+
+marinho, [2026.12.27 16:03]
+pouco
+
+Jéssica Ramos, [2026.12.27 16:03]
+nada
+
+Ediney007, [2026.12.27 16:03]
+pouco
+
+Rita, [2026.12.27 16:03]
+pouco
+
+Iwurgue, [2026.12.27 16:03]
+100
+
+Lucas, [2026.12.27 16:03]
+nenhum!!!
+
+Guilherme, [2026.12.27 16:03]
+aq no brasil nao sobra nada
+
+susana, [2026.12.27 16:03]
+muito pouco
+
+Fénix Infinity, [2026.12.27 16:03]
+[ Foto ]
+
+Wilson, [2026.12.27 16:03]
+Pouco
+
+marcia almeida, [2026.12.27 16:03]
+Pouco ou quase nada!
+
+Flora, [2026.12.27 16:03]
+pouco
+
+Madalena Jaime, [2026.12.27 16:03]
+00
+
+Rozelia, [2026.12.27 16:03]
+pouco
+
+Lavres, [2026.12.27 16:03]
+pouco
+
+Balde, [2026.12.27 16:03]
+Olá boa tarde
+
+Alessandra, [2026.12.27 16:03]
+Nada
+
+Elaine, [2026.12.27 16:03]
+nada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f1509484146c62006bd89602f8b64293def0fe193f37f77b59cfc1a91382388.png)
+[Contexto 2](../../assets/originals/08484e9949753ce8c69f6e74fa66d895c572a0a62df44b5bbe8cfc48646d37c7.png)
+[Contexto 3](../../assets/originals/1ff7a6cd62860e86d563f87003b15773e5d338d64f8c555678cf3eada2983987.png)
+[Contexto 4](../../assets/originals/c3f3f8c8bea5e67eeacbf7cab8d426401b3497d2c0dc9de342c889a5e3ffd4b2.png)
+[Contexto 5](../../assets/originals/37f72952dcc585a93930b85b121efa18f5a3c0d376a344fcd7e0607953958077.png)
+[Contexto 6](../../assets/originals/b8dfef9883dab82f4b7b3ed9c0987a3a49dfd079059347e30c64377f92f84edb.png)
+[Contexto 7](../../assets/originals/64ac45d5c10361697d85901652f9fc80702824bb4329fb3f5aac918e1fe51389.png)
+[Contexto 8](../../assets/originals/7a61c5e4fc3d945e96be88c5281e139506881430d37a7e213303cb8304829b91.png)
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/3db4ea79ec7980f5766d3dbdef5cbfded64e11e371260c2237ade62025b95a00.png)
+
+```text
+susana, [2026.12.27 16:03]
+pouco
+
+Daisy, [2026.12.27 16:03]
+Muito pouco
+
+barata, [2026.12.27 16:03]
+Importantíssimo
+
+Patricia A, [2026.12.27 16:03]
+nada
+
+Rafaela, [2026.12.27 16:03]
+Nada
+
+Juliana, [2026.12.27 16:03]
+mt pouco
+
+ANELIZA RODRIGUES, [2026.12.27 16:03]
+Pouco ou nada
+
+Angela Sousa, [2026.12.27 16:03]
+Pouco
+
+Paula Ferreira, [2026.12.27 16:03]
+Quase nada
+
+Marcia, [2026.12.27 16:03]
+pouco
+
+ANGELINA GOMEZ, [2026.12.27 16:03]
+Falta
+
+Marques, [2026.12.27 16:03]
+Quase nada
+
+Antonio Jimenez, [2026.12.27 16:03]
+pouco
+
+pedrini, [2026.12.27 16:03]
+pouco
+
+val, [2026.12.27 16:03]
+pouco
+
+mariocosta, [2026.12.27 16:03]
+Muito pouco
+
+marinho, [2026.12.27 16:03]
+pouco
+
+Jéssica Ramos, [2026.12.27 16:03]
+nada
+
+Ediney007, [2026.12.27 16:03]
+pouco
+
+Rita, [2026.12.27 16:03]
+pouco
+
+Iwurgue, [2026.12.27 16:03]
+100
+
+Lucas, [2026.12.27 16:03]
+nenhum!!!
+
+Guilherme, [2026.12.27 16:03]
+aq no brasil nao sobra nada
+
+susana, [2026.12.27 16:03]
+muito pouco
+
+Fénix Infinity, [2026.12.27 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a61c5e4fc3d945e96be88c5281e139506881430d37a7e213303cb8304829b91.png)
+[Contexto 2](../../assets/originals/41d0db3d9488aa6c2ecf30905e097deaed2e32ac48d8f2d063ef0be70b064b6e.png)
+[Contexto 3](../../assets/originals/c941893a062094f70102dddba8a97bdd0d2047e2ddd1da5909c3e9c56237b5dc.png)
+[Contexto 4](../../assets/originals/159b9ab02c0d780aef1d5a569e530107e144470beb399d67f92d615736c2ed63.png)
+[Contexto 5](../../assets/originals/69df1138b181438b9738a67acc20a0036898231d399bb9e0046e48ec324e4ed7.png)
+[Contexto 6](../../assets/originals/076ae16c458963709d3b97d62698d9d8ee0ec88b845de747cd6f07d1d09c9577.png)
+[Contexto 7](../../assets/originals/f8f35247c24c1c85904801fdf0975708ded74d321aa55ecfe95bcc717ba86fee.png)
+[Contexto 8](../../assets/originals/3db4ea79ec7980f5766d3dbdef5cbfded64e11e371260c2237ade62025b95a00.png)
+
