@@ -21769,3 +21769,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4222adf9ad6ceb6d9bf5f7ac24232ef50b77cbbef0bf5b4850b50e002e35754f.png)
 [Contexto 8](../../assets/originals/573e18652a3663a8c9c338cd61963af2e72e918f500a0a460e218b225f481726.png)
 
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/7efe21b677c28571acfda08ae74f31cfb1edb0f022b88e1e385fada6e4060780.png)
+
+```text
+Lucas, [2026.12.27 13:05]
+temos que começar por algum lado
+
+Jessica, [2026.12.27 13:05]
+certo
+
+Marilda, [2026.12.27 13:05]
+conhecer
+
+Mayeuris, [2026.12.27 13:05]
+convidaria a esforçar para obter T4
+
+Tortosa, [2026.12.27 13:05]
+confianza
+
+Marcia, [2026.12.27 13:05]
+pq pode estar subindo, e depois q pega confiança
+
+Simoes1974, [2026.12.27 13:05]
+que leva algum tempo a atingir os objetivos
+
+Ediney007, [2026.12.27 13:05]
+ganhar confiança
+
+Duda, [2026.12.27 13:05]
+ok
+
+Bertha Perez Machiz, [2026.12.27 13:05]
+certo
+
+Mara, [2026.12.27 13:05]
+T03
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:05]
+Mas se a pessoa não pode pagar, eu falaria para ela começar de algum lugar
+
+Edu, [2026.12.27 13:05]
+para ir subindo passo a passo e ganhar confiança
+
+maria neves, [2026.12.27 13:05]
+Só se não tiver dinheiro para investir
+
+Marcelino, [2026.12.27 13:05]
+comecei t2 agora t4
+
+LuizJunior, [2026.12.27 13:05]
+Ganhar confiança e conhecer a empresa
+
+Lucília, [2026.12.27 13:05]
+T3 é uma fase de aprendizagem
+
+Nini, [2026.12.27 13:05]
+para saber como funciona a empresa
+
+Geny, [2026.12.27 13:05]
+ok
+
+Erica e Ralf, [2026.12.27 13:05]
+nem todos tem o valor de uma t4
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:05]
+Não pode perder a oportunidade
+
+ANELIZA RODRIGUES, [2026.12.27 13:05]
+Comecei com o que eu podia
+
+Di@n@ Ferreir@💖, [2026.12.27 13:05]
+para começar recomendo a tl3
+
+mariocosta, [2026.12.27 13:05]
+comprar oT4 ou 5
+
+TIMI, [2026.12.27 13:05]
+Todos os que se juntam à TIMI têm como objetivo ganhar rendimentos. Será que quer convidar o seu amigo para se juntar à TIMI apenas por diversão?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/573e18652a3663a8c9c338cd61963af2e72e918f500a0a460e218b225f481726.png)
+[Contexto 2](../../assets/originals/2e34c85ab01588ca2c6ec1a589130d9834f764711d5cba02da3726f62b380c6a.png)
+[Contexto 3](../../assets/originals/434786d07b76c9cca9ff5aeebaa06b7bbf0035c1767b8fdedebe0a39a5114de8.png)
+[Contexto 4](../../assets/originals/57088aa0bd3abf31ce29cb96965f0e45986bba96eb4935f930ad3e0a3719d842.png)
+[Contexto 5](../../assets/originals/2e4fdabcba42511ad48351fa7c4e19d42071411ae23b5be52f517bb99ddd46ed.png)
+[Contexto 6](../../assets/originals/044f5d07ffb047f5409718088d7b5ee17df815f013d4062fcf374fd2350c0796.png)
+[Contexto 7](../../assets/originals/ae6643d438cc9cd592d927e7e7a5f6c0b3ead8af4f2fd538d2ef399ce631fef9.png)
+[Contexto 8](../../assets/originals/7efe21b677c28571acfda08ae74f31cfb1edb0f022b88e1e385fada6e4060780.png)
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/31ee38541e30eff3a19ed828fa9dffc5f7ba7a094f04834a22989bb68ac11ba0.png)
+
+```text
+TIMI, [2026.12.27 13:04]
+Quero perguntar a todos: se agora têm um dispositivo T4 ou T5 e convidarem um colega para se juntar à TIMI, irão dizer-lhe que pode começar com o dispositivo T3 e que, dentro de 3 a 4 meses, poderá subir para o dispositivo T4?
+
+TIMI, [2026.12.27 13:04]
+Nessa altura, o seu amigo pergunta-lhe: porque é que você tem um dispositivo T4 ou T5 e me está a dizer para comprar o dispositivo T3? Como é que lhe responderia?
+
+Tiago, [2026.12.27 13:05]
+ok
+
+Alis, [2026.12.27 13:05]
+para ganhar confiança na empresa
+
+Antonio Jimenez, [2026.12.27 13:05]
+certo
+
+Sónia Leal assistente, [2026.12.27 13:05]
+Porque poderia não ter possibilidade financeira para a t4
+
+Alda, [2026.12.27 13:05]
+Ganhar confiança
+
+Cido, [2026.12.27 13:05]
+certo
+
+Mara, [2026.12.27 13:05]
+Eu diria começa com o que tiver
+
+eduardo, [2026.12.27 13:05]
+Por causa do investimento menor, é mais fácil de criar a confiança e subir
+
+Andreia B., [2026.12.27 13:05]
+para saber como funciona
+
+Yolanda, [2026.12.27 13:05]
+a T3 para iniciar e a melhor 
+pegas confiança na empresa
+
+Lucas, [2026.12.27 13:05]
+temos que começar por algum lado
+
+Jessica, [2026.12.27 13:05]
+certo
+
+Marilda, [2026.12.27 13:05]
+conhecer
+
+Mayeuris, [2026.12.27 13:05]
+convidaria a esforçar para obter T4
+
+Tortosa, [2026.12.27 13:05]
+confianza
+
+Marcia, [2026.12.27 13:05]
+pq pode estar subindo, e depois q pega confiança
+
+Simoes1974, [2026.12.27 13:05]
+que leva algum tempo a atingir os objetivos
+
+Ediney007, [2026.12.27 13:05]
+ganhar confiança
+
+Duda, [2026.12.27 13:05]
+ok
+
+Bertha Perez Machiz, [2026.12.27 13:05]
+certo
+
+Mara, [2026.12.27 13:05]
+T03
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:05]
+Mas se a pessoa não pode pagar, eu falaria para ela começar de algum lugar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7efe21b677c28571acfda08ae74f31cfb1edb0f022b88e1e385fada6e4060780.png)
+[Contexto 2](../../assets/originals/0f2796c834da30d701ed3d4752792820db77b2b034b9b05f60143fcd53df600a.png)
+[Contexto 3](../../assets/originals/a249f8b53df6a51fd09de2aff418cad98f723d618032725eaeb0c67bafea9496.png)
+[Contexto 4](../../assets/originals/1a32dd361c363212fb9f205dcc126fe8e96e60f41bba7dfb33438df73160aa82.png)
+[Contexto 5](../../assets/originals/3c5867b36b7f7e5d60eb76aed8b74287e228d3d2af9bdce6b1279736e4d8d8b0.png)
+[Contexto 6](../../assets/originals/a439854725f18e9508c10978c1a58248f31ac4c2bf444bcb7f4413cfb7e41eab.png)
+[Contexto 7](../../assets/originals/b06654dd7f6d721de726b61bd0c3678c0c086e0677215af9cb63daf1a22c5b23.png)
+[Contexto 8](../../assets/originals/31ee38541e30eff3a19ed828fa9dffc5f7ba7a094f04834a22989bb68ac11ba0.png)
+
