@@ -22106,3 +22106,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bddaa60a6833ba9be1ebe297de357467b24790c9a33e63c74439251ce4990ce5.png)
 [Contexto 8](../../assets/originals/17ea3985bb99f76d270ac0c4e7e17a65b3c4007748733881ed874ad0a0ffb8b7.png)
 
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/5ff4d0ec3ceee0ba36672acd71a683dd5df36d315de81025be3d9f4daf068161.png)
+
+```text
+Alda, [2026.12.27 13:03]
+Sim
+
+Denis Cabral, [2026.12.27 13:04]
+Não
+
+Balde, [2026.12.27 13:04]
+Olá
+
+nunes, [2026.12.27 13:04]
+Boas família
+
+Nascimento, [2026.12.27 13:04]
+sim
+
+OLIM, [2026.12.27 13:04]
+como a plataforma timi e segura sim
+
+figueira, [2026.12.27 13:04]
+sim
+
+João Batista, [2026.12.27 13:04]
+sim
+
+Lucília, [2026.12.27 13:04]
+entrei com t3
+
+Balde, [2026.12.27 13:04]
+Bom dia
+
+Fénix Infinity, [2026.12.27 13:04]
+não
+
+maria neves, [2026.12.27 13:04]
+Não, trabalhei para o que tenho
+
+Paula Marques, [2026.12.27 13:04]
+sim
+
+MORETTO, [2026.12.27 13:04]
+rss
+
+Edu, [2026.12.27 13:04]
+sim
+
+Meire, [2026.12.27 13:04]
+so se eu fosse obrigada kkkk
+
+sid, [2026.12.27 13:04]
+Sim
+
+Balde, [2026.12.27 13:04]
+Bom dia a todos
+
+Geny, [2026.12.27 13:04]
+sim
+
+mariocosta, [2026.12.27 13:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17ea3985bb99f76d270ac0c4e7e17a65b3c4007748733881ed874ad0a0ffb8b7.png)
+[Contexto 2](../../assets/originals/9b88387b4120e778fcaf95c3ab02ee6115556d0057e39730cd594383b7949d5b.png)
+[Contexto 3](../../assets/originals/83bfc168338459abac41862e979c4baf96819ee532449c1703a329362eccfaa6.png)
+[Contexto 4](../../assets/originals/0651e26e88972df7c2ac9911d11f58a0e2f7522269685897fd3ac35771eaac33.png)
+[Contexto 5](../../assets/originals/3e0cf4180298ece02af6e5ec5a13ed893e4f312e73c0056f1cfdbec9a3a34254.png)
+[Contexto 6](../../assets/originals/3213514dbf8036aa5179c86f3f7a0389c8640ccd87a6acab6cdd28b337852c8f.png)
+[Contexto 7](../../assets/originals/55c076d06ee1d4ca8ae906cc2853892019c533ed47dbb9af0ea6f2568b8c611e.png)
+[Contexto 8](../../assets/originals/5ff4d0ec3ceee0ba36672acd71a683dd5df36d315de81025be3d9f4daf068161.png)
+
+## Bloco 436
+
+[Imagem de contexto](../../assets/originals/29fb20b3c1f2310a5c7b9a2246cefc069ab4b8e3426919b1ebe93bab923c9af8.png)
+
+```text
+António Gomes, [2026.12.27 13:03]
+🚴🏼 T5
+
+Simoes1974, [2026.12.27 13:03]
+imagino
+
+Ediney007, [2026.12.27 13:03]
+sim
+
+Balde, [2026.12.27 13:03]
+Sim
+
+Juvenil, [2026.12.27 13:03]
+sim
+
+Daya, [2026.12.27 13:03]
+Não
+
+Dione, [2026.12.27 13:03]
+sim
+
+Andreia B., [2026.12.27 13:03]
+não
+
+Balde, [2026.12.27 13:03]
+Sim
+
+Joana Figueira, [2026.12.27 13:03]
+claro que não. ainda nem consegui chegar ao T5
+
+João Morrão, [2026.12.27 13:03]
+BOM dia caríssimo James
+
+Sónia Leal assistente, [2026.12.27 13:03]
+Eu ainda estou na t3😄
+
+Wellington, [2026.12.27 13:03]
+aceitaria
+
+Iolanda Gomes, [2026.12.27 13:03]
+sim
+
+Alda, [2026.12.27 13:03]
+Sim
+
+Denis Cabral, [2026.12.27 13:04]
+Não
+
+Balde, [2026.12.27 13:04]
+Olá
+
+nunes, [2026.12.27 13:04]
+Boas família
+
+Nascimento, [2026.12.27 13:04]
+sim
+
+OLIM, [2026.12.27 13:04]
+como a plataforma timi e segura sim
+
+figueira, [2026.12.27 13:04]
+sim
+
+João Batista, [2026.12.27 13:04]
+sim
+
+Lucília, [2026.12.27 13:04]
+entrei com t3
+
+Balde, [2026.12.27 13:04]
+Bom dia
+
+Fénix Infinity, [2026.12.27 13:04]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ff4d0ec3ceee0ba36672acd71a683dd5df36d315de81025be3d9f4daf068161.png)
+[Contexto 2](../../assets/originals/e3f4a12d55e833779daf1571ac866a47d588c400d8ab65db8fd6ef12f4ce7bd9.png)
+[Contexto 3](../../assets/originals/9da2975b842646fdf4dc4c3ac0e136feea5a4ac62c3ff6e053152c9f6b8e6807.png)
+[Contexto 4](../../assets/originals/319e7898f9b33e0ff88070ecdd2e7e984fa97c76e618b1d849c175340a0fde75.png)
+[Contexto 5](../../assets/originals/fd7a4d1db28fa4f22a604ec64804f84cd54ceb7fd5f96e4a0f2aca44c47ea838.png)
+[Contexto 6](../../assets/originals/f7f253ba283fab2c66ed88e49e72462b6552366e3876c922fa148504fc8c8c7e.png)
+[Contexto 7](../../assets/originals/0165ba6d0d39d41dd72c6ddb9dcefff328c695de3863b851385a378a38bb9a56.png)
+[Contexto 8](../../assets/originals/29fb20b3c1f2310a5c7b9a2246cefc069ab4b8e3426919b1ebe93bab923c9af8.png)
+
