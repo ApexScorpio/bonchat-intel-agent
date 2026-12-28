@@ -23525,3 +23525,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b9edb14d653ee7335d47f03a8f12300d89c9afae4e7f7420a600ba2143bd19f.png)
 [Contexto 8](../../assets/originals/d2f41af17266a957a346dee8e61e3a74118eaa3b410d5cdf0c14a777cae2f472.png)
 
+## Bloco 465
+
+[Imagem de contexto](../../assets/originals/be938183c13475de3926a999ee8c250aeb897367c814dcba5b075166d5bc2f1f.png)
+
+```text
+valerio Rosario Vaz, [2026.12.27 12:14]
+[ Foto ]
+
+Hugo, [2026.12.27 12:15]
+Boa tarde
+
+Geny, [2026.12.27 12:15]
+[ Foto ]
+
+kelsonn, [2026.12.27 12:17]
+[ Foto ]
+
+Silva, [2026.12.27 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51d4888bc3b6244c3c8537ed5d9d4a0b0e68ad148a7d547eda2ec632d9cc05a6.png)
+[Contexto 2](../../assets/originals/cd2c42fbf8c5612ad5d7cee2cede499cfdf3a1624d48d325e78ec44be288a8d3.png)
+[Contexto 3](../../assets/originals/f434b4eaa74811a80a1359a5b8b71fde4f538e2cdc1b11e43f6da2b61e52c238.png)
+[Contexto 4](../../assets/originals/47a4c8d4abc2a2a6237f9d565b0373817fd782e6297309224e659b1ffba9d4f7.png)
+[Contexto 5](../../assets/originals/7e0b122afc80242845f344a14699a23d03bdb30b5334e3909bbbef66c8973a21.png)
+[Contexto 6](../../assets/originals/b4cb1a87211b3fff6a0a75b8c98f13be6c2572e3d5ea6f05b7568c1a4126566e.png)
+[Contexto 7](../../assets/originals/58743c0bd64dc0d1c452727e49cba258093ad8450464a775aeb5e6b51d293708.png)
+[Contexto 8](../../assets/originals/be938183c13475de3926a999ee8c250aeb897367c814dcba5b075166d5bc2f1f.png)
+
+## Bloco 466
+
+[Imagem de contexto](../../assets/originals/4d81458cad3face7e7261b25c3ab0628895cf3f6a7febfba857b0b27d334b5f9.png)
+
+```text
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+pnoqq, [2026.12.27 12:11]
+[ Foto ]
+
+Djú, [2026.12.27 12:11]
+boa tarde
+
+valerio Rosario Vaz, [2026.12.27 12:14]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+valerio Rosario Vaz, [2026.12.27 12:14]
+[ Foto ]
+
+Hugo, [2026.12.27 12:15]
+Boa tarde
+
+Geny, [2026.12.27 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd1f71df202d403242d659550ea8d2007a612e41ef57d96176a9d2277745e237.png)
+[Contexto 2](../../assets/originals/34f95c48bdbd98ca907dede74734fd914386a740e5f745204a44372f09fc3aa7.png)
+[Contexto 3](../../assets/originals/6651a4176fc6378be42f067c6a6c55f5fbc693ca56491c90358cc5500da7b64b.png)
+[Contexto 4](../../assets/originals/2f2a09bab2fddc7c3b8c732e65dcab508589160bab508ba5ea29dad466886f38.png)
+[Contexto 5](../../assets/originals/1d864b07174460a9a65c30578e5813aff73fe3aa5fa2734fc66c822c8820b3b4.png)
+[Contexto 6](../../assets/originals/52f6d82d86f6905f7c6cfb139a3d640acb99e89ea21475c88e2fa0f7c983e94d.png)
+[Contexto 7](../../assets/originals/8105b3fa5b9375c6d0cf8f355164c140f134066893665e977a13675ac2a66c6f.png)
+[Contexto 8](../../assets/originals/4d81458cad3face7e7261b25c3ab0628895cf3f6a7febfba857b0b27d334b5f9.png)
+
