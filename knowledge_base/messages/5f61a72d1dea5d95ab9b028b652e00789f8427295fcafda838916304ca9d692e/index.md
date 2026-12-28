@@ -5203,3 +5203,66 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/166e078ee3b8f4354cf6015f84b328eb91b1f62452b5ac826e197db75d013f99.png)
 [Contexto 8](../../assets/originals/e344f2fb7debe2a4e2849805c53ce0a9597bd49cb309e04d59a52e2efa8c1a8f.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/54c231555a65b89c9d412033b17a1c12220db5c50c2c50946e69bf72d171e4d7.png)
+
+```text
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+O Natal acende a paz no peito, aproxima quem a vida espalhou, e renova a esperança para o novo ano. E com isso segue algumas fotos sobre nossa ceia de Natal. obrigado TIMI e obrigado meu gestor Alexey 
+vamos pra cima timi 🚀💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e344f2fb7debe2a4e2849805c53ce0a9597bd49cb309e04d59a52e2efa8c1a8f.png)
+[Contexto 2](../../assets/originals/377165fb7c84d0fbacc3d718c576b6e9778ef289d8ed11a322c33c44b9024ee9.png)
+[Contexto 3](../../assets/originals/4a9cce22fee016e59c44773c3ff09d84c02f9f1b9b3ecd87a1f99c2ba538dc6e.png)
+[Contexto 4](../../assets/originals/838c4eb0fa8ccd87a48c6c921f615eb8f8fbeea1e6208fda8312e121ef6dca0d.png)
+[Contexto 5](../../assets/originals/941efa3513d9dfb65a4d2cdbe30210c05eb5648aa88ef73fccf61f04270d6edd.png)
+[Contexto 6](../../assets/originals/9657f204fb9622977778dc1cd2c90781dd011f992f07d135b1ba290eff8ce85a.png)
+[Contexto 7](../../assets/originals/fa9038292a8b40c3afdf56622661e82a2f124e7a0937e9a81c1e775b89e409c6.png)
+[Contexto 8](../../assets/originals/54c231555a65b89c9d412033b17a1c12220db5c50c2c50946e69bf72d171e4d7.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/e079a4a46400e3814331028e8ea34a02898bb6ac2dba0c7c69e6bbdf808dcda4.png)
+
+```text
+Bacari, [2026.12.27 20:29]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54c231555a65b89c9d412033b17a1c12220db5c50c2c50946e69bf72d171e4d7.png)
+[Contexto 2](../../assets/originals/b523f852a0c0b6a75526f36f6f14c1c846cbbe27700e6643f7c808d675809968.png)
+[Contexto 3](../../assets/originals/4fa6048a4bcb651b7ec09f63b112011c994704874c9e44799fab554d6d8ce03d.png)
+[Contexto 4](../../assets/originals/d816c7ef530acfbddf24605e1ee03192f193915f6229c3215b220f53a3d66844.png)
+[Contexto 5](../../assets/originals/14e0dce8a678243824bb9390062f7a6cc565ad581ebe3b429c495083e64bafd8.png)
+[Contexto 6](../../assets/originals/b4b0baf7cb7a9122d54d0986f86aaf8b859e523c487af376a2f3ee9f255c489e.png)
+[Contexto 7](../../assets/originals/e7e4265922b878b65c2ba21535ff1efdd0790968643dc10b6499178a5e50a074.png)
+[Contexto 8](../../assets/originals/e079a4a46400e3814331028e8ea34a02898bb6ac2dba0c7c69e6bbdf808dcda4.png)
+
