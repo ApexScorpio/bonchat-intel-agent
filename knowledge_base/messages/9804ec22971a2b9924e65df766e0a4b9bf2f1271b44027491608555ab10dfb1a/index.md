@@ -23987,3 +23987,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e77042ab4e894e0453081b333369fe5dd3d1d0443a855a9cb1c12ccbb5ed43e.png)
 [Contexto 8](../../assets/originals/2fb7ec261ed129c20b480c6dbf68ce65349b989b15cad882ea787f9aad363d32.png)
 
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/debce2522a740e6b8ec7be124edebea8e0ecbff4affdbf6e7e3b3257ae7e1db3.png)
+
+```text
+Joyce, [2026.12.27 11:41]
+Bom dia
+
+Fernando Sá, [2026.12.27 11:41]
+bom dia
+
+lora, [2026.12.27 11:41]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2fb7ec261ed129c20b480c6dbf68ce65349b989b15cad882ea787f9aad363d32.png)
+[Contexto 2](../../assets/originals/313db8c25a97f827b93cb00e297f6cba0bb14d0ca2bcc23d77b01119f88c2e5a.png)
+[Contexto 3](../../assets/originals/a0f543e3bc2cc3abf08738da00b529c2801365bbab915b6af6a955660f72b8ae.png)
+[Contexto 4](../../assets/originals/2b2a6f23ef33ae45d86a3853a01705f472e9dd8fd3c228b57ddd3e47778ddb3b.png)
+[Contexto 5](../../assets/originals/85ec084abc94d2415fb118c7bf885e673623ee41489d0b2b1288bdefb283de90.png)
+[Contexto 6](../../assets/originals/cd9d7d681b8c7f6e4914de63219a4233704e3acfc9673a2ade5c144aab212b88.png)
+[Contexto 7](../../assets/originals/366678479811bec4cff28181c29def3dc732890b3a7e1f1f5edd960870ed2159.png)
+[Contexto 8](../../assets/originals/debce2522a740e6b8ec7be124edebea8e0ecbff4affdbf6e7e3b3257ae7e1db3.png)
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/a2541430dba9426bbeac7e6c744bfbbbd291c07d77749ff0fb5472d0ab38c068.png)
+
+```text
+Rosana Sousa, [2026.12.27 11:34]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Lainam, [2026.12.27 11:40]
+[ Foto ]
+
+lora, [2026.12.27 11:41]
+[ Foto ]
+
+lora, [2026.12.27 11:41]
+obrigado James
+
+Joyce, [2026.12.27 11:41]
+Bom dia
+
+Fernando Sá, [2026.12.27 11:41]
+bom dia
+
+lora, [2026.12.27 11:41]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/debce2522a740e6b8ec7be124edebea8e0ecbff4affdbf6e7e3b3257ae7e1db3.png)
+[Contexto 2](../../assets/originals/28cb2f0d6b1826eada757717239550a5b2a5d11332faf9d5cea403907ac22f2d.png)
+[Contexto 3](../../assets/originals/873ee865294bc72b48f8cdd7b54fde7930b8da5f35b31f62edd76513a5c4a0e4.png)
+[Contexto 4](../../assets/originals/47f07bd95a51b23d184b2f9481af6b73c21be47ae6a9acae134be05116dede41.png)
+[Contexto 5](../../assets/originals/1a93e13c5d6e9bf6d0f84b7982df5f77cf38777158895ee4312a4ca28f9eacb2.png)
+[Contexto 6](../../assets/originals/0401d2e6147f62f3f5f95b38cd581c8d00dc78c60f9da2c0a7320957a1bb45bc.png)
+[Contexto 7](../../assets/originals/2cfc6cec249a82665623b4d2391a9739336cc83e0c9fca3086caf866575cb6b4.png)
+[Contexto 8](../../assets/originals/a2541430dba9426bbeac7e6c744bfbbbd291c07d77749ff0fb5472d0ab38c068.png)
+
