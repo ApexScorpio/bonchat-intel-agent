@@ -1703,3 +1703,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/937aada9f2342ebd4213af5e1944bb94f02883147cdd61abec025fb6ffb55385.png)
 [Contexto 8](../../assets/originals/bc920175b58bf71e1f70b2e0ba1f1860e8c91b33f34d81bfaaf0b37f90790396.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/4464ea68b2d05e3fbb2d7644a9bacc99773b79d8fb87eef38020eb611c24db7c.png)
+
+```text
+Mara, [2026.12.27 22:07]
+[ Foto ]
+
+Samuel, [2026.12.27 22:07]
+https://www.instagram.com/leury.lima/live/1748243719965956?gwpx=MTZ3OXoxbmRwY203aw==
+
+Furtado, [2026.12.27 22:07]
+[ Foto ]
+
+Licita, [2026.12.27 22:08]
+[ Foto ]
+
+Samuel, [2026.12.27 22:08]
+https://www.instagram.com/leury.lima/live/1748243719965956?lqvp=MTZ3OXoxbmRwY203aw==
+
+Botelho, [2026.12.27 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6e5ab60aada4855a0486210e4e596bb83cefc9b4e71f5d2283bd40f0ef9b304.png)
+[Contexto 2](../../assets/originals/c49a309589093569bc4880b2873fcde9c8979eddd507010d254d0c4f66958ff4.png)
+[Contexto 3](../../assets/originals/d306a5592506cbd7a0fd33fd5192b06e066320d2370f81225c3a2a8fbf2a01a1.png)
+[Contexto 4](../../assets/originals/036076060665c81b866ba77bf437a87882fb00825cac0df97010aa0f31e1b9ae.png)
+[Contexto 5](../../assets/originals/96250fd613b7684a437483a492c018bc3642e11b781e488c11a136cabb7d9caa.png)
+[Contexto 6](../../assets/originals/64cf87737e59f3e51f8f1e1344a0f0c4361133cbc365c434e4aba5b8441b18b8.png)
+[Contexto 7](../../assets/originals/478e7b8530f78fed27d293ddd9ef95d554daf32857b69c2f899c3f481c0bfb9b.png)
+[Contexto 8](../../assets/originals/4464ea68b2d05e3fbb2d7644a9bacc99773b79d8fb87eef38020eb611c24db7c.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/976021f915fa634d07d4851fa31a01b5afe479509e0804b9570a3d9b3d2bdce3.png)
+
+```text
+Carlos, [2026.12.27 22:06]
+[ Foto ]
+
+Jose Antonio, [2026.12.27 22:06]
+[ Foto ]
+
+Osvaldo Silva Neto, [2026.12.27 22:07]
+boas
+
+Mara, [2026.12.27 22:07]
+[ Foto ]
+
+Samuel, [2026.12.27 22:07]
+https://www.instagram.com/leury.lima/live/1748243719965956?gwpx=MTZ3OXoxbmRwY203aw==
+
+Furtado, [2026.12.27 22:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dddff96e81558d40aa79eda0df053094e26c6efeb74232d92b96e360894df056.png)
+[Contexto 2](../../assets/originals/fa5b0da3e07754c9ee061da773f5029d92ed6bee7cf7c538c486c9b0e331e1d3.png)
+[Contexto 3](../../assets/originals/f42c95bfd362d8e09c0310f1049c57fafbc6a0ce99d1ceb51a213d14497cde0b.png)
+[Contexto 4](../../assets/originals/fa8ff6f0b7ae08618f58d73f347714b74c27a9059c3caa544c467c65b1d5b6f1.png)
+[Contexto 5](../../assets/originals/f176281bfae2e415d3d9677c6fe318996c6b747feb429e6c4ef1d36e98c2a6b2.png)
+[Contexto 6](../../assets/originals/08eca2d3de3ff49af005fccee3b39ceb3318ca6313f5d76353cc46a10ad75a46.png)
+[Contexto 7](../../assets/originals/834c55f7c02833a06366d4cb806db58f83936badf24730ab174898a3eca570c3.png)
+[Contexto 8](../../assets/originals/976021f915fa634d07d4851fa31a01b5afe479509e0804b9570a3d9b3d2bdce3.png)
+
