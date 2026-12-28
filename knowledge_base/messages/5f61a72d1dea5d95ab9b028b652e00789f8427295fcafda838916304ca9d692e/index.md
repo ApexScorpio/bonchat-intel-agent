@@ -826,3 +826,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/acd9b07bec03149e0c1d5655b9acc21629f838106aa8004c63a70aab9ae8b570.png)
 [Contexto 8](../../assets/originals/1ad1f5d6f966cc83b32040d1066ed37b2c357d48783cf6edabbd08546b6072b8.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/0c5fab0132742e10e5c73ba85c6b8880faa031065b36815283aa13a2e9161452.png)
+
+```text
+Ciara, [2026.12.27 22:18]
+[ Foto ]
+
+Epinto, [2026.12.27 22:18]
+[ Foto ]
+
+maltego, [2026.12.27 22:18]
+Sou Maltego  hoje consegui recrutar com sucesso 1 novo membro para a equipa. recebi comisão de recrutamento muito obrigado Carla Loth por convite
+
+maltego, [2026.12.27 22:18]
+[ Foto ]
+
+Antunes, [2026.12.27 22:19]
+[ Foto ]
+
+Karyn, [2026.12.27 22:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff0f2a05800b9d1783e0bb588500dda24ebc174c6c3c283eb75c674d33263466.png)
+[Contexto 2](../../assets/originals/c763b4bb06f90c3fdabbaa677b1b859614f6557f88f6a4421865e49dbb74164a.png)
+[Contexto 3](../../assets/originals/c9e0a72d09dbff878b28cb543fac73f4532817ca268ab6cb8a41036636d2c5be.png)
+[Contexto 4](../../assets/originals/d978e0e493e0d292d1fc8b9f24591cab84c4b573e61661c5f82d2d4f42bce81a.png)
+[Contexto 5](../../assets/originals/4563420d054cc490cd600792f61b60c0b35713518e4b5300f1780ed0782dc11a.png)
+[Contexto 6](../../assets/originals/b894027b6efa7accd28ee6bf3c7a7c26ae76bdd4e18ea161f22a090819d08aef.png)
+[Contexto 7](../../assets/originals/3be7206600fcfe80febf20c2f1d125748a44d2e6ed177ebc4441ec6542905971.png)
+[Contexto 8](../../assets/originals/0c5fab0132742e10e5c73ba85c6b8880faa031065b36815283aa13a2e9161452.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/bf86777d74189915c1d74c649ff5cafb32a53feb7f97b734956a8879e56b37ae.png)
+
+```text
+Gelci, [2026.12.27 22:17]
+[ Foto ]
+
+TIMI, [2026.12.27 22:17]
+[ Vídeo ]
+
+Ciara, [2026.12.27 22:18]
+[ Foto ]
+
+Epinto, [2026.12.27 22:18]
+[ Foto ]
+
+maltego, [2026.12.27 22:18]
+Sou Maltego  hoje consegui recrutar com sucesso 1 novo membro para a equipa. recebi comisão de recrutamento muito obrigado Carla Loth por convite
+
+maltego, [2026.12.27 22:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c5fab0132742e10e5c73ba85c6b8880faa031065b36815283aa13a2e9161452.png)
+[Contexto 2](../../assets/originals/ad8328d88ee2c821e50a24b3ec4c53d79d7e9f46f9705571c1d49fb240277250.png)
+[Contexto 3](../../assets/originals/b38793ec37133bab298534feb5ec023d7651dbd3b59e17f9050f342d4c832826.png)
+[Contexto 4](../../assets/originals/d9ff0539f93712dc43ba52d0dd55ff37e073d423e45a5fcb4bf3136115b43a26.png)
+[Contexto 5](../../assets/originals/936f653c7582df1cdc29ccb074e20cf0fe4fcfa81bf0252bdfb6ae5bed5822cd.png)
+[Contexto 6](../../assets/originals/91f8f4d91360eb70e44e0f7cf23c9edaea956cf45e95472669b73f9bd8a0e460.png)
+[Contexto 7](../../assets/originals/8f72d1a301b08605c670ff57a36a5677bc2bf52ea8c0c35ecbdf7ee185cebc1f.png)
+[Contexto 8](../../assets/originals/bf86777d74189915c1d74c649ff5cafb32a53feb7f97b734956a8879e56b37ae.png)
+
