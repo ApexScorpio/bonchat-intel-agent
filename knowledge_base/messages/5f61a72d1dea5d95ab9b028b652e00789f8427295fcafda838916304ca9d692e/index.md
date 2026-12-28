@@ -9383,3 +9383,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f071113288736f0ef1dc599a67b81fba49c7b6647e836e160cc5276ef1242cb.png)
 [Contexto 8](../../assets/originals/af1c6fab74fe6cbbf9294903b1a5eca185f163602a11cbc249462c2e503b6303.png)
 
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/ff4095309f5b071c4d0820b1f01a966d67615fc9cc9ed197e264a19af0fa696f.png)
+
+```text
+Vieira, [2026.12.27 16:22]
+ok
+
+Joelma, [2026.12.27 16:22]
+Boa tarde
+
+pereira, [2026.12.27 16:22]
+👍
+
+Joelma, [2026.12.27 16:22]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 16:22]
+ok, está bem
+
+ira, [2026.12.27 16:22]
+ok
+
+Licita, [2026.12.27 16:22]
+Ok
+
+Hernâni, [2026.12.27 16:22]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.27 16:23]
+ok
+
+ira, [2026.12.27 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8231e353a8374ece163168e90457239a1b05b10d6177a58d79f86c3622ef255.png)
+[Contexto 2](../../assets/originals/5eb73324fdcfcd03415c142495b1a4e0fe998bbcdad440792dfd568e08d3a0d8.png)
+[Contexto 3](../../assets/originals/70b0dae83d42c54bafe80f0e7083dba2f0299c524f1222323909bd3f6f964c39.png)
+[Contexto 4](../../assets/originals/dbe0862bcc158f034e39f80981397c7e1ef7230802ff8a969a11f4d77fb6dd43.png)
+[Contexto 5](../../assets/originals/291922f208b51ad03ed85541a5ecbfb210a5f4bc597b59047c6e11207539944e.png)
+[Contexto 6](../../assets/originals/9631d4f2e9f0aca23ab0481a5332538a03e612dcf04fdc02fbda15d66fcfa653.png)
+[Contexto 7](../../assets/originals/3cd263b1c61fa7070e6fac8b67f3b51f7bdd5041c196f7f50d671326a06ef24b.png)
+[Contexto 8](../../assets/originals/ff4095309f5b071c4d0820b1f01a966d67615fc9cc9ed197e264a19af0fa696f.png)
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/2328a9ae65c77c35f2c1b60336c376d28b3deb37a46ae9b7cfeaf9894965b086.png)
+
+```text
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Diane, [2026.12.27 16:22]
+Ok
+
+Eduardo, [2026.12.27 16:22]
+ok
+
+Genuino, [2026.12.27 16:22]
+Nosso Gestor é James Vick
+
+quaresma, [2026.12.27 16:22]
+ok
+
+Vieira, [2026.12.27 16:22]
+ok
+
+Joelma, [2026.12.27 16:22]
+Boa tarde
+
+pereira, [2026.12.27 16:22]
+👍
+
+Joelma, [2026.12.27 16:22]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 16:22]
+ok, está bem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff4095309f5b071c4d0820b1f01a966d67615fc9cc9ed197e264a19af0fa696f.png)
+[Contexto 2](../../assets/originals/d7fbb8644bd1581aa1320f7a1013780c3ebba7a1c7de1b082819a0f0228824a4.png)
+[Contexto 3](../../assets/originals/136c1416efc57d1b1d90754e21347f62bfd5e0d615513facf6a3c015bbc898b1.png)
+[Contexto 4](../../assets/originals/2a1a276e77b14bbbc5b6db6c7486e4f689a3902824e5118773ffb3b64acea278.png)
+[Contexto 5](../../assets/originals/321f734951d614ef770b2af306992ae9301dff20cec751627c3e69ff929553a0.png)
+[Contexto 6](../../assets/originals/1534434b530ae9cfd9a32f4ebc915e0366035ad5978c06cf057e4167f8ca383c.png)
+[Contexto 7](../../assets/originals/f2a2510036a38a91ded1650069a1c2338159aad0b1f0e6b3f8c548bfa5bb127f.png)
+[Contexto 8](../../assets/originals/2328a9ae65c77c35f2c1b60336c376d28b3deb37a46ae9b7cfeaf9894965b086.png)
+
