@@ -18123,3 +18123,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd45026eb66be450c09b49816b15ce71e2fec4040d07934a399a83ac710522be.png)
 [Contexto 8](../../assets/originals/3b2763e6c5956d40682b4d5fb363ab23af3af09df2a6c474610b3c6121df977c.png)
 
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/91a43609427848f7a7e2398f3ba114b5f49a9839247eb267013beb297b5db16a.png)
+
+```text
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:25]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:25]
+Boa tarde gente linda
+
+Esta atividade estabeleceu vários tipos de recompensas, incluindo:
+
+20, 30, 50, 100, 200, 500 USDT
+Cupão de desconto de 10% em dispositivos
+Recompensa de isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência de 3 dias para dispositivos T7 e T8
+iPhone 18
+iPhone Duo
+
+TIMI, [2026.12.27 14:29]
+[ Foto ]
+
+TIMI, [2026.12.27 14:29]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉 Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+Daniel, [2026.12.27 14:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73b8a3963059c8964ef9f133b3c1a30400a74fa313b1084bdedfddca96b4c7e2.png)
+[Contexto 2](../../assets/originals/e6fd931fdea2127ea33aab6b97c7b2c4f384bd99ec8aceb15daac6a23f666748.png)
+[Contexto 3](../../assets/originals/d14400d1c3dfb2706e385faa240d3865c7774e5a85c285aa906e6e236453af1f.png)
+[Contexto 4](../../assets/originals/c98cf2d22c8d263322639cb3e15f2b69366047654ce1040c341f366610e4041e.png)
+[Contexto 5](../../assets/originals/e1d7805de94c19af0c7653a0c84dda381d8653c0b6aa3a0a9eb2850c24954605.png)
+[Contexto 6](../../assets/originals/3b597dbac1b10e26347f6782d92cfab8c9fe2be0f02aff73b368add30d5f24d3.png)
+[Contexto 7](../../assets/originals/05d4869b73bded17e3be4e97f719df3fcc40274dfe3e2ec225b944f67a732654.png)
+[Contexto 8](../../assets/originals/91a43609427848f7a7e2398f3ba114b5f49a9839247eb267013beb297b5db16a.png)
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/956e090780a915c266b20b168fe908bf9017ec28b031b5fab5f00e8782c8ca34.png)
+
+```text
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:25]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:25]
+Boa tarde gente linda
+
+Esta atividade estabeleceu vários tipos de recompensas, incluindo:
+
+20, 30, 50, 100, 200, 500 USDT
+Cupão de desconto de 10% em dispositivos
+Recompensa de isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência de 3 dias para dispositivos T7 e T8
+iPhone 18
+iPhone Duo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91a43609427848f7a7e2398f3ba114b5f49a9839247eb267013beb297b5db16a.png)
+[Contexto 2](../../assets/originals/af894f9a3794d435434085f9c1d4defe9b76fa9521f7f6117762614eba2f2e1e.png)
+[Contexto 3](../../assets/originals/2194dc14b5e986adb45eb76dc881944fe571e29a9c47a51c982a6a8ea8160929.png)
+[Contexto 4](../../assets/originals/d516fe38be004d62860bed1cc6d3ffd1e4f46ec239b5612d3891280b8257df3a.png)
+[Contexto 5](../../assets/originals/fbb1c44c4bc7436cc18deef2e2d64510fd91011ff086e15407cca7c3b492ddb7.png)
+[Contexto 6](../../assets/originals/5aac69d4a57459e011df0ec16a8f5b7c6e0f08457799d83f235fd76c206c5e35.png)
+[Contexto 7](../../assets/originals/b5923fc1f91864462af96a4e62de15be7e7b69ef63f243060eb7793ac26b70bf.png)
+[Contexto 8](../../assets/originals/956e090780a915c266b20b168fe908bf9017ec28b031b5fab5f00e8782c8ca34.png)
+
