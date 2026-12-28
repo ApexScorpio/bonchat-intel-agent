@@ -5601,3 +5601,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20025bc58431dbbe88acd1e0b34b7b22009ab241b79c39a103f93a91ebfb448d.png)
 [Contexto 8](../../assets/originals/39abc0df1812527ed2a2d020bcf800cf4b957720e3d2ab224a3235be2ae7db7e.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/dc4b01c3504e73b56c1d72ecce32edf8aca4163c8262e82ed1b5fa16adec0dc8.png)
+
+```text
+Pedro Tomas, [2026.12.27 20:56]
+[ Foto ]
+
+sofia, [2026.12.27 20:56]
+boa noite
+
+Cristina, [2026.12.27 20:56]
+[ Foto ]
+
+António Matias, [2026.12.27 20:56]
+boa noite
+
+silvia marcelino, [2026.12.27 20:56]
+Boa noite
+
+YARA VARELA, [2026.12.27 20:56]
+Boa noite
+
+Mily, [2026.12.27 20:57]
+[ Foto ]
+
+Aliona, [2026.12.27 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39abc0df1812527ed2a2d020bcf800cf4b957720e3d2ab224a3235be2ae7db7e.png)
+[Contexto 2](../../assets/originals/08b0b3581a5764b739f0ee93e377ba5ef8081b8e0826af085948c126f495db26.png)
+[Contexto 3](../../assets/originals/084d10f65ce8ff1e212bcd2ed92735ecc9784ffad67b073580c54b5451d16817.png)
+[Contexto 4](../../assets/originals/f2b0e6e176b1b314fb0c4e455c9dfc6b25b034a77afa856382697fb68d41d781.png)
+[Contexto 5](../../assets/originals/3865eca53ea88af8925de588c8a04f07926cef9a5e8bbda9001c2a14c1b4f0d1.png)
+[Contexto 6](../../assets/originals/71ee4fdf73378e249bdadc02d3c7bd1f2a36d6df6e4c1ecec5372be6f2a429eb.png)
+[Contexto 7](../../assets/originals/42a3d28021698c7688fc015044c9510b5eb73e563c83c7803c52dcec217e2638.png)
+[Contexto 8](../../assets/originals/dc4b01c3504e73b56c1d72ecce32edf8aca4163c8262e82ed1b5fa16adec0dc8.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/cad4a78b0e6ff18b2b2c0b5b90d55d4e77f5e6e4e4acfa52122e4fa90290d7bf.png)
+
+```text
+luiza, [2026.12.27 20:54]
+boa noite
+
+Leticia, [2026.12.27 20:54]
+Boa noite
+
+Igor, [2026.12.27 20:54]
+Boa noite presente
+
+eunice, [2026.12.27 20:54]
+Boa noite
+
+Gilberto, [2026.12.27 20:55]
+Presente
+
+lucio, [2026.12.27 20:55]
+boa noite
+
+iris, [2026.12.27 20:55]
+Boa noite
+
+hellen, [2026.12.27 20:55]
+Presente
+
+Faria, [2026.12.27 20:55]
+Boa noite.
+
+Inês, [2026.12.27 20:55]
+boa noite
+
+Eva Horta, [2026.12.27 20:55]
+boa noite
+
+cavalcante, [2026.12.27 20:55]
+Boa noite a todos
+
+João Victor, [2026.12.27 20:55]
+boa noite
+
+nuñez, [2026.12.27 20:56]
+boa noite
+
+Pedro Tomas, [2026.12.27 20:56]
+[ Foto ]
+
+sofia, [2026.12.27 20:56]
+boa noite
+
+Cristina, [2026.12.27 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a92bec1da12ad428725e1049ab936e0f2644b128947446b299d2c3f8865a8ed0.png)
+[Contexto 2](../../assets/originals/f7047a068be728365c342537e86d9b422d44d7a1751057b0ef346022cdd64113.png)
+[Contexto 3](../../assets/originals/aeaa8424e338f0c8995eda29381d2eede4c498a46690b8ea9ea9ffcde3f7703f.png)
+[Contexto 4](../../assets/originals/01313c937fca514b88f2704615e94c67f90edf95a2258b71dd7daa78beef75a7.png)
+[Contexto 5](../../assets/originals/1f477bd7189f092b267b81f87562016e459ed1f361c6abc89e811cc82d94b685.png)
+[Contexto 6](../../assets/originals/e89a93c75dc3d27a80413658695861b5940ccbc536f66f70649897dcfbffbdd4.png)
+[Contexto 7](../../assets/originals/2a966eedb81651906f7e815e418bb2637a4ebd19cf32f93e3ec2b26c7e18f278.png)
+[Contexto 8](../../assets/originals/cad4a78b0e6ff18b2b2c0b5b90d55d4e77f5e6e4e4acfa52122e4fa90290d7bf.png)
+
