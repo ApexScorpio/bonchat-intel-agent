@@ -1251,3 +1251,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a484f0a6c8e433a34d85f27ffa7314d12d0738d4e5f3644f253409b3203f78dd.png)
 [Contexto 8](../../assets/originals/b082e0a3a3af5adb84e18eb73f6a837f5ec589a322fff774c4e7fc5c6eab2313.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/348c43423435fbb5a7293a538a41a66ccde678aa1331bef6fb4582985ef947ad.png)
+
+```text
+Joana, [2026.12.27 15:02]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+Já preparei 100 USDT para o parceiro da equipa.
+
+mastafex, [2026.12.27 15:16]
+Alguém sabe porque não deixa sacar um investimento já concluído ?
+
+mastafex, [2026.12.27 15:17]
+“Não dentro do prazo de retirada”??
+
+Neves, [2026.12.27 15:21]
+só podes fazer retirada em dias úteis
+
+Neves, [2026.12.27 15:21]
+ao fim de semana e feriados não dá
+
+Liliana_Leal 🥰❤️, [2026.12.27 15:22]
+[ Foto ]
+
+mastafex, [2026.12.27 15:23]
+Obrigado
+
+Maria, [2026.12.27 15:26]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.27 15:39]
+só  na terça feira, dia 29 pode sacar agora!
+
+MartinhoVicente, [2026.12.27 15:49]
+[ Foto ]
+
+MartinhoVicente, [2026.12.27 15:49]
+hoje foi assim
+
+So, [2026.12.27 15:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66e7fd54c7e4d6b9a181d0241d5a6e03482b6cfe9691542aac29d2ad09592cc6.png)
+[Contexto 2](../../assets/originals/cbd61aefe2fe9c39223a9e2ab865fbc8e36fb6245c35e94339a238dea5c91721.png)
+[Contexto 3](../../assets/originals/bd8364a1471705ae4c50f3814e4d51a721d46debd574a3b6baf294fa661e31f9.png)
+[Contexto 4](../../assets/originals/1cecedccbca2d147fe98de630934601c588e40e9626fe2d9dcb12d7bf975c6ba.png)
+[Contexto 5](../../assets/originals/4cf99b9451244741ff4a3e13b874afd5dad2c21363495b4a0c6b70ea345e7ace.png)
+[Contexto 6](../../assets/originals/853383f42930341da4a37bf555dac390837e11e611ff6042a2b6d7d2ecbaf6a7.png)
+[Contexto 7](../../assets/originals/5b8b81e088277a74352c645cab3370c8e20a261315398960b690909775d216d6.png)
+[Contexto 8](../../assets/originals/f0a52eb827682612aef9558e76f05fd6b41ad5f55ce10537b0c33d98de170d09.png)
+[Contexto 9](../../assets/originals/348c43423435fbb5a7293a538a41a66ccde678aa1331bef6fb4582985ef947ad.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/60a6c55dbc967f2e9a366458da2115ae0e8598c4e069b907a09188f8e95aae93.png)
+
+```text
+Daniel, [2026.12.27 14:29]
+[ Foto ]
+
+Matilde, [2026.12.27 14:31]
+[ Foto ]
+
+Matilde, [2026.12.27 14:32]
+Já recebi os ténis, o capital + os rendimentos, 1616 USDT.
+
+Pedro Morais, [2026.12.27 14:38]
+[ Foto ]
+
+Alice, [2026.12.27 14:48]
+[ Foto ]
+
+Joana, [2026.12.27 15:02]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+Já preparei 100 USDT para o parceiro da equipa.
+
+mastafex, [2026.12.27 15:16]
+Alguém sabe porque não deixa sacar um investimento já concluído ?
+
+mastafex, [2026.12.27 15:17]
+“Não dentro do prazo de retirada”??
+
+Neves, [2026.12.27 15:21]
+só podes fazer retirada em dias úteis
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/348c43423435fbb5a7293a538a41a66ccde678aa1331bef6fb4582985ef947ad.png)
+[Contexto 2](../../assets/originals/7fa6f43d2e01f6029c4afb4ab25c997b4c071c9a4a473c8f06efd70c537afcc7.png)
+[Contexto 3](../../assets/originals/f5eded2a1ff362afbbdbb4570e191605cdd66213521c186de915ea3554d841c6.png)
+[Contexto 4](../../assets/originals/be86e6499fa61b28bf2056ec217bea9cf852dcf7de00c9be2b7ad1803c4a6334.png)
+[Contexto 5](../../assets/originals/7e9b8fb92a53327a0a127c208f979accb6ed8d2fedecfe6dfccbd5c146048c32.png)
+[Contexto 6](../../assets/originals/32141d06621f886050253eb123bc55461f1fe33b64392e2a2be7660182e6ae08.png)
+[Contexto 7](../../assets/originals/571ac934fd1b4d584dab6addf7d8a32ee84d3eecf4c96ef1f1f6bd30302385bf.png)
+[Contexto 8](../../assets/originals/60a6c55dbc967f2e9a366458da2115ae0e8598c4e069b907a09188f8e95aae93.png)
+
