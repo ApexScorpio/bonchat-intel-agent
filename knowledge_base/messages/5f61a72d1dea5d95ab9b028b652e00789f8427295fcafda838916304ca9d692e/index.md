@@ -11588,3 +11588,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12afe7b3b8fbdff3436d9574c85a3b57393eefbffa16eea22d13be93d8ca6c21.png)
 [Contexto 8](../../assets/originals/adb52226934b520a4200ba52452574d0aed57d9e3e54205de44b9bea95fc3bfb.png)
 
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/5105183737bcde79fe533b4f9e405829ce1049f20ab0d879ee80b15a4121ae68.png)
+
+```text
+Yolanda, [2026.12.27 16:13]
+[ Foto ]
+
+Rosi Soares, [2026.12.27 16:13]
+b
+
+Nascimento, [2026.12.27 16:13]
+C
+
+Jorginho, [2026.12.27 16:13]
+Cc
+
+Omar, [2026.12.27 16:13]
+Fodas
+
+Natalya 🌺, [2026.12.27 16:13]
+a.b.c
+
+Ciara, [2026.12.27 16:13]
+Bbb
+
+Quintino, [2026.12.27 16:13]
+A, B e C
+
+TIMI, [2026.12.27 16:14]
+Caros parceiros, não podemos mudar o passado, mas podemos, a partir de hoje, fazer um planeamento mais inteligente para o nosso futuro.
+
+TIMI, [2026.12.27 16:14]
+Outros podem gastar 600 USDT, 1200 USDT ou até 1800 USDT para comprar ténis de fibra de carbono e ganhar 208, 416 ou 624 USDT. Que perda teríamos nós ao gastar 100 USDT para comprar o pacote de caramelo?
+
+TIMI, [2026.12.27 16:14]
+A decisão que tomar hoje determina se, daqui a 5 dias, será alguém que vê os outros partilharem e levanta o capital de 100 USDT + 40 USDT de rendimento, ou alguém que partilha esse rendimento com os outros.
+
+TIMI, [2026.12.27 16:15]
+A interação de hoje termina aqui.
+Para garantir a justiça,
+por favor, não façam capturas de ecrã para partilhar com parceiros que não participaram na interação. Agradeço a compreensão de todos.
+
+moreira, [2026.12.27 16:15]
+Ok
+
+Lopes, [2026.12.27 16:15]
+ok
+
+Sergio Santos, [2026.12.27 16:15]
+ok
+
+K Ferreira, [2026.12.27 16:15]
+Certo
+
+Gilberto, [2026.12.27 16:15]
+Ok
+
+MurilloCosta, [2026.12.27 16:15]
+Ok
+
+Ferr.:, [2026.12.27 16:15]
+Ok
+
+Tiago, [2026.12.27 16:15]
+ok
+
+moreira, [2026.12.27 16:15]
+Obrigado
+
+Lorenzo, [2026.12.27 16:15]
+un yeok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adb52226934b520a4200ba52452574d0aed57d9e3e54205de44b9bea95fc3bfb.png)
+[Contexto 2](../../assets/originals/2d575be6bcc81ad44fa421e6875452daf4f2b92998a83e1b909d05a5d952d58b.png)
+[Contexto 3](../../assets/originals/9131c757a1ec39c4a5fccf5560ec861f54b3321bd744263a05c22deee0206479.png)
+[Contexto 4](../../assets/originals/ee69cdf4ae9a8a91c4bd3fa1b2ebe8397607781fdf8d55466c5c27233bbf6163.png)
+[Contexto 5](../../assets/originals/20fffe455e6618c8d88a2f183dbbf5b57906abdd29b177cee206e041b393591e.png)
+[Contexto 6](../../assets/originals/beacd3f4b0561c8072ab9ed70001b8b5f3282feab0c7f4eb70213c5fb917732e.png)
+[Contexto 7](../../assets/originals/34a4f5856738fae22d4381d8b8add0962fab603cc6cf70fb425bae5660a484ac.png)
+[Contexto 8](../../assets/originals/5105183737bcde79fe533b4f9e405829ce1049f20ab0d879ee80b15a4121ae68.png)
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/38e0c519e1b2e5cd69864782496c69129e7e59404948b86205c1c0c3ccee764e.png)
+
+```text
+dg, [2026.12.27 16:13]
+C
+
+edmar, [2026.12.27 16:13]
+cb
+
+Rafaela Gonçalves, [2026.12.27 16:13]
+todos
+
+laura, [2026.12.27 16:13]
+abc
+
+Marcia, [2026.12.27 16:13]
+c
+
+pedrini, [2026.12.27 16:13]
+todos
+
+Maria Santos, [2026.12.27 16:13]
+B
+
+Juliana, [2026.12.27 16:13]
+b e c
+
+Yolanda, [2026.12.27 16:13]
+[ Foto ]
+
+Rosi Soares, [2026.12.27 16:13]
+b
+
+Nascimento, [2026.12.27 16:13]
+C
+
+Jorginho, [2026.12.27 16:13]
+Cc
+
+Omar, [2026.12.27 16:13]
+Fodas
+
+Natalya 🌺, [2026.12.27 16:13]
+a.b.c
+
+Ciara, [2026.12.27 16:13]
+Bbb
+
+Quintino, [2026.12.27 16:13]
+A, B e C
+
+TIMI, [2026.12.27 16:14]
+Caros parceiros, não podemos mudar o passado, mas podemos, a partir de hoje, fazer um planeamento mais inteligente para o nosso futuro.
+
+TIMI, [2026.12.27 16:14]
+Outros podem gastar 600 USDT, 1200 USDT ou até 1800 USDT para comprar ténis de fibra de carbono e ganhar 208, 416 ou 624 USDT. Que perda teríamos nós ao gastar 100 USDT para comprar o pacote de caramelo?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5105183737bcde79fe533b4f9e405829ce1049f20ab0d879ee80b15a4121ae68.png)
+[Contexto 2](../../assets/originals/91a9e0cec1a67c7df1e06367c61d48be4144c484e28753b989bedf09f5a0e597.png)
+[Contexto 3](../../assets/originals/04b719557b6f216b73ab86267b70b4e21fd4d4336f7f1c43695fc41fe8a4d715.png)
+[Contexto 4](../../assets/originals/42e42d071eb19f1fee05c34b570c3bdb677edd02ce1573da1190adba6148ee61.png)
+[Contexto 5](../../assets/originals/4a14cdcae4fedc2df0c88c9fbd421e0ad7ad834eadc225592f6036bbdb643e13.png)
+[Contexto 6](../../assets/originals/ad1ba9e70f37482757554025f88a8543e4a8927553ead73e04744763e201d435.png)
+[Contexto 7](../../assets/originals/6835d05a48dad2c19d575fc2c84bb1bf3103d72c44bab42c8864119e1bb81c7c.png)
+[Contexto 8](../../assets/originals/38e0c519e1b2e5cd69864782496c69129e7e59404948b86205c1c0c3ccee764e.png)
+
