@@ -6390,3 +6390,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67c1d83df3874eb6ec0647404ae3f28eb8c1623cb7234535246bdf525a0e1617.png)
 [Contexto 8](../../assets/originals/c3374ad6cd11342d3714389161274ad8af7189bc4ed1829034b2ac87fd8dc247.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/89e51fa066b785ab919907674c981a9c438bd42290626d8c43c7422a6b75ea43.png)
+
+```text
+Anna Patterson, [2026.12.27 19:57]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.27 19:58]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Malik, [2026.12.27 20:04]
+Boa noite
+
+dania maia, [2026.12.27 20:06]
+Boa noite
+
+wander paquete, [2026.12.27 20:06]
+Boa noite pessoal.
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3374ad6cd11342d3714389161274ad8af7189bc4ed1829034b2ac87fd8dc247.png)
+[Contexto 2](../../assets/originals/c555303c5403e4e89851d941b5dfd1055adb71c3ce72ac1b11fa812cbefa381d.png)
+[Contexto 3](../../assets/originals/abc27730965c3cd4748edccb4507e495df6169ad779dc09f60d8ec2728b5a426.png)
+[Contexto 4](../../assets/originals/6cbe3b00fc80dc77206f18643ec2448b232564d1b794f65ecdb01f04ad793633.png)
+[Contexto 5](../../assets/originals/69946212a1503d3c670995118f647dbfec646d4e5785c8f5d85deaa20c276bd6.png)
+[Contexto 6](../../assets/originals/d31810a9774ca4c988e2050ead0fb5f44a552bc02bc9028171c9b74523e12a4c.png)
+[Contexto 7](../../assets/originals/8f43fb24d92aa5c0bf15bfee276cde040319db310d5c97a503f9abc6b02601da.png)
+[Contexto 8](../../assets/originals/89e51fa066b785ab919907674c981a9c438bd42290626d8c43c7422a6b75ea43.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/5bde695e799127257369735fe570ab45540d3a52fe9c902c9900437ea5e6d377.png)
+
+```text
+Margarida, [2026.12.27 19:42]
+[ Foto ]
+
+Margarida, [2026.12.27 19:42]
+Está tudo pronto. Assim que chegar a hora, ajudo os membros da equipa a comprar o pacote de boas-vindas para novos membros.
+
+Santinho, [2026.12.27 19:44]
+[ Foto ]
+
+Anna Patterson, [2026.12.27 19:57]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.27 19:58]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89e51fa066b785ab919907674c981a9c438bd42290626d8c43c7422a6b75ea43.png)
+[Contexto 2](../../assets/originals/4674820532c07449d48af1b5cdb14e759f9bfc4e2c3e979437c070c1e32b368b.png)
+[Contexto 3](../../assets/originals/88fb086d5db10de736aea1f60b65cf948791b0bcb0225044a4d9fc7b4376d028.png)
+[Contexto 4](../../assets/originals/05882d0179bf8a4c0c360bbfd81233cdf549ed71f016490ec5dd3cd0fa7df4c3.png)
+[Contexto 5](../../assets/originals/dd3560d7289a8d0dc44673e83efb86083e217fd334de1ff21d889555ed9e9951.png)
+[Contexto 6](../../assets/originals/ab2053fd6f9a8aa2689669f53e0529780ef0578ce7cd335fd1bdab809200acd1.png)
+[Contexto 7](../../assets/originals/0fef91f0aa72fe5d69323a248912ca5d8ccc3a0e976080d9e12ecc7296a0ec6b.png)
+[Contexto 8](../../assets/originals/5bde695e799127257369735fe570ab45540d3a52fe9c902c9900437ea5e6d377.png)
+
