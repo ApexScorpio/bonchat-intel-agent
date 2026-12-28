@@ -1744,3 +1744,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/49a3afd6b3cfb22e0c2c36506ae2f442b3c27f1f0f5ae76015bad319eca41878.png)
 [Contexto 8](../../assets/originals/54a04898dbe1ecee9d789bb8d32e4bee03f120fa8734c9e34410e2a9bde7c2ab.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/b5ea45357a460b0b47043576065708a01cb239c03458ed3a503d68cc66d48bf7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 12:15]
+Sim.
+
+Jsilva, [2026.12.27 12:15]
+ou é p todos?
+
+Artur Semedo, [2026.12.27 12:15]
+[ Foto ]
+
+Artur Semedo, [2026.12.27 12:15]
+[ Foto ]
+
+Jsilva, [2026.12.27 12:15]
+quem já investiu em mais produtos Timi mall ,não está disponível, é isso?
+
+TIMI Mall — Administrador, [2026.12.27 12:16]
+Todos devem ter atenção: se já compraram o produto de benefício no valor de 100 USDT, então não podem comprar o produto de benefício de caramelo desta edição.
+
+Jsilva, [2026.12.27 12:16]
+ok
+
+Raul Carvalho, [2026.12.27 12:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:17]
+Se comprou outros produtos, por exemplo, de 200 USDT ou 250 USDT, mas nunca comprou o produto no valor de 100 USDT, então pode contactar já o seu gestor e dizer-lhe que não comprou o produto de benefício de 100 USDT. O seu gestor irá ajudá-lo a candidatar-se a uma vaga para comprar o benefício de caramelo.
+
+MiGo, [2026.12.27 12:18]
+[ Foto ]
+
+maltego, [2026.12.27 12:19]
+quem pode me ajudar com informação,a minha dúvida é seguinte para nós membros de TIMI MALL que não conseguimos oportunidade na primeira promoção para cartão VIP como podemos conseguir este cartão?
+
+Suzana Alcantara, [2026.12.27 12:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4d84b98f88048d0f6bd0c7ee940b4ba55ec98dcf52332d7842c413ce689633f.png)
+[Contexto 2](../../assets/originals/1e304578fac74c15c6baa0596c6dd1751e6f83c2dcfdf679da5f5d44da1f0a1d.png)
+[Contexto 3](../../assets/originals/c6e0d9610e7c6c43b6b3bdc73b635d4be380f1dfd11c8e4f20336beefef13f69.png)
+[Contexto 4](../../assets/originals/ef667245c9d55c3cbdddc86c861aec4548a7976827611e90974e74960b8de0aa.png)
+[Contexto 5](../../assets/originals/1643919d82a2c99b832a0303c9e423a5fd21530d494fab5f2dbe150e9c5c4d6f.png)
+[Contexto 6](../../assets/originals/73a2f309b1c54ebd002e6afbbf227df41130e039da97a2c0f11a75b1619f56c7.png)
+[Contexto 7](../../assets/originals/a540b057a4c90863984c7db3620b91e5e8c5226da05d9b36e2e1759e61ae11df.png)
+[Contexto 8](../../assets/originals/b5ea45357a460b0b47043576065708a01cb239c03458ed3a503d68cc66d48bf7.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e2d260fa110eb17e6cee64e80fd61a171565a9ffbcdf3387aa2285eb7e0e1518.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 12:13]
+Pode enviar-me uma captura de ecrã para eu ver.
+
+Jsilva, [2026.12.27 12:14]
+aparece todos os restantes produtos menos os rebuçados
+
+TIMI Mall — Administrador, [2026.12.27 12:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:14]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  60.98 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+PROSPERA, [2026.12.27 12:14]
+Bom dia queridos!
+Ajudei meus diretos a comprar o pacote de boas vindas com sucesso.
+
+PROSPERA, [2026.12.27 12:14]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:14]
+[ Foto ]
+
+Jsilva, [2026.12.27 12:15]
+mas este pack é só p novos?
+
+TIMI Mall — Administrador, [2026.12.27 12:15]
+Sim.
+
+Jsilva, [2026.12.27 12:15]
+ou é p todos?
+
+Artur Semedo, [2026.12.27 12:15]
+[ Foto ]
+
+Artur Semedo, [2026.12.27 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5ea45357a460b0b47043576065708a01cb239c03458ed3a503d68cc66d48bf7.png)
+[Contexto 2](../../assets/originals/27beae2720fe6a42f1c5a21ef7089270a64096acd4a0fadf856f29d3b6e26df1.png)
+[Contexto 3](../../assets/originals/083682a04fd378ed18f3677343fc5e3dd50b32b16faac3ba9478aa5df192efbf.png)
+[Contexto 4](../../assets/originals/21549476f4accfa501888856a9a50e4936c74394056fb21f6a4a413997461588.png)
+[Contexto 5](../../assets/originals/db5d66ad994383a50daac7265856650fb55f0d83697ce2fd4a1200ed86c1728e.png)
+[Contexto 6](../../assets/originals/19949ea6215f07c459869e5a2a8c688a94e86087b0c34742aeb1452a8ef5018c.png)
+[Contexto 7](../../assets/originals/db526afd58ce6de428d1e4f55b0ed86a50849b632fc4fb9e255e436089aa57c1.png)
+[Contexto 8](../../assets/originals/e2d260fa110eb17e6cee64e80fd61a171565a9ffbcdf3387aa2285eb7e0e1518.png)
+
