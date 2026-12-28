@@ -1413,3 +1413,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/949fa6aa46f1744b19111665714eaa2acae6ebc4808e7f11a7d3e3e0cd3aeb6a.png)
 [Contexto 8](../../assets/originals/915e55b4431f08f83248e2b9099e751e43ffc881a084c9f49d97c00ea593c005.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e8c8564da34da77b16e3834accf5f91ff5974bb19165bf238b16e2b8dcfa2d27.png)
+
+```text
+Lana, [2026.12.27 21:20]
+Parabéns
+
+Marcia, [2026.12.27 21:20]
+obrigada
+
+Junior Almeida, [2026.12.27 21:20]
+Ixi, é mesmo tem alguma coisa a ver letras pequenas ou grandes??
+
+Tatss, [2026.12.27 21:20]
+Parabéns
+
+Diego, [2026.12.27 21:20]
+TIMI030
+
+Márcia Pereira, [2026.12.27 21:20]
+Timi006
+
+Elizângela 0linda, [2026.12.27 21:20]
+TlMlo8
+
+Márcia Pereira, [2026.12.27 21:21]
+Pode ser é letras maisculas ou minúsculas. 
+Já disse várias vezes
+
+Márcia Pereira, [2026.12.27 21:22]
+Parabéns Dani ganhas te o primeiro prémio de 100 usdt
+
+Márcia Pereira, [2026.12.27 21:22]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:22]
+A roda da sorte terminou
+
+Márcia Pereira, [2026.12.27 21:22]
+Antes de irem embora quero dizer uma coisa
+
+Márcia Pereira, [2026.12.27 21:24]
+Ultimamente a timi tem sofrido muito constrangimentos em relação a muitas burlas, tenham muito cuidado. Cada vez mais andam pessoas a fazer se passar por membros oficiais da timi. 
+Tenham muita atenção.
+
+Márcia Pereira, [2026.12.27 21:26]
+Quem receber uma mensagems de pessoas a fazer se passar por parceiros oficiais da timi que vejam que é burla, pfv tiram fotos mostrem ao nosso gestor que ele irá dar uma recompensa.
+
+Márcia Pereira, [2026.12.27 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/119e6f5d6d305516f91779bc1c4875b73d074b7cb7d76b795f9cd61aafb19749.png)
+[Contexto 2](../../assets/originals/a08d6b029f3bba7af6a24a852e464e2b1d5c82022cb7a7ebe1fc928c3cfbce30.png)
+[Contexto 3](../../assets/originals/31bf0ddb918af46003714b2206622a3d6f5663ecff915c52bc84a22ef597c833.png)
+[Contexto 4](../../assets/originals/8cfb769196c9b3a39610133a5349d6b2cb84c5dfdf39934d32492a51cd1b53a6.png)
+[Contexto 5](../../assets/originals/d8522aaf0752d1664026d962596a64fece58f90f4c2af13c945a7bf5cf322d98.png)
+[Contexto 6](../../assets/originals/46ab0c6cd70cb26bbadec64a251f50f3d6c639959d115dbc861e54b195d69788.png)
+[Contexto 7](../../assets/originals/aaec7ba049044bc1df5f19160fb31d4e849c7e9097de72bef9cdc70b6a7f7d2d.png)
+[Contexto 8](../../assets/originals/e8c8564da34da77b16e3834accf5f91ff5974bb19165bf238b16e2b8dcfa2d27.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/3aad40260cb40c3170e4831677da29e6a316e84cc0499bb1078abb20e669b6b0.png)
+
+```text
+Helenice, [2026.12.27 21:20]
+Timi 17
+
+Santos, [2026.12.27 21:20]
+TIMI021
+
+lucio, [2026.12.27 21:20]
+Timi076
+
+Andreia, [2026.12.27 21:20]
+é importante as regras serem para todos
+
+Sónia Santos, [2026.12.27 21:20]
+TIMI014
+
+Nuno Ferreira TIMI, [2026.12.27 21:20]
+O número que saiu foi com letra minúscula
+
+luiza, [2026.12.27 21:20]
+TIMI058
+
+mota, [2026.12.27 21:20]
+TiMi 003
+
+Márcia Pereira, [2026.12.27 21:20]
+[ Vídeo ]
+
+armelys, [2026.12.27 21:20]
+TIMI0048
+
+Ligia, [2026.12.27 21:20]
+timi 089
+
+Ferr.:, [2026.12.27 21:20]
+TIMI 06
+
+Lana, [2026.12.27 21:20]
+Parabéns
+
+Marcia, [2026.12.27 21:20]
+obrigada
+
+Junior Almeida, [2026.12.27 21:20]
+Ixi, é mesmo tem alguma coisa a ver letras pequenas ou grandes??
+
+Tatss, [2026.12.27 21:20]
+Parabéns
+
+Diego, [2026.12.27 21:20]
+TIMI030
+
+Márcia Pereira, [2026.12.27 21:20]
+Timi006
+
+Elizângela 0linda, [2026.12.27 21:20]
+TlMlo8
+
+Márcia Pereira, [2026.12.27 21:21]
+Pode ser é letras maisculas ou minúsculas. 
+Já disse várias vezes
+
+Márcia Pereira, [2026.12.27 21:22]
+Parabéns Dani ganhas te o primeiro prémio de 100 usdt
+
+Márcia Pereira, [2026.12.27 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8c8564da34da77b16e3834accf5f91ff5974bb19165bf238b16e2b8dcfa2d27.png)
+[Contexto 2](../../assets/originals/b62aa489f2bad720287b3a4b3cda5954caea29bd94d1bbdfb2d7e57753ceb4d0.png)
+[Contexto 3](../../assets/originals/627738dac63776722d68883b2205aeb44e8e3d1340f2ae99f78eecf0d7943b85.png)
+[Contexto 4](../../assets/originals/c996239fe57d0774a60633abacbba27e10d06290c969ab62ebb3264b0374f76a.png)
+[Contexto 5](../../assets/originals/4a50d46305b4ef3038d21ba2655ee326c672bf017ee6f939b89aac3d4c632efa.png)
+[Contexto 6](../../assets/originals/8d596bab57c4cc70ec359b67ad5bce291bb8caad14f4ba6e739077c28b74a806.png)
+[Contexto 7](../../assets/originals/06d75422c2963d4fb3ae0f33f87eab681b50f0543aeab92c6320f6db0ad9c6b2.png)
+[Contexto 8](../../assets/originals/3aad40260cb40c3170e4831677da29e6a316e84cc0499bb1078abb20e669b6b0.png)
+
