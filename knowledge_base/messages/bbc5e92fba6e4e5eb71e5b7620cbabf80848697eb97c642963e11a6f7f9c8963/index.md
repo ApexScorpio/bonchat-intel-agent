@@ -854,3 +854,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e19f9e7af9731ef04f1208926f7c309c476a12ea8fc4d64f2d7a0c266cd37bc.png)
 [Contexto 8](../../assets/originals/fbe22af7be681e099102e837d9f85c5d36843b4a00b323d349859e98e8ed3b70.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0edefacdce67f8df0256685d1b0624c0b9c63ce50183e91411b2d49b3e31b238.png)
+
+```text
+Fernando, [2026.12.27 21:31]
+Valeu, Márcia.
+
+Dani, [2026.12.27 21:31]
+obrigado, ganhei o primeiro premio
+
+Aline, [2026.12.27 21:31]
+🙌 Falha minha, por isso fui perguntar no nosso grupo.
+Erro meu pessoal, é válido maiúsculas ou minúsculas, desde que esteja escrito : TIMI001 ou timi001...
+Não pode é ser por exemplo : timi01, ou 01...
+
+Abreu, [2026.12.27 21:31]
+concordo
+
+Márcia Pereira, [2026.12.27 21:32]
+obrigada
+
+Alexandra, [2026.12.27 21:32]
+Marcia Eu tive na roleta TIMI 100 e não me disse NADA
+
+Clara, [2026.12.27 21:32]
+certo
+
+Francisco, [2026.12.27 21:32]
+Respeita as regras do sorteio do grupo.
+
+Diogo Salvado, [2026.12.27 21:32]
+comédia.
+
+Igor, [2026.12.27 21:32]
+Pois á mim também
+
+Nelson Ramos, [2026.12.27 21:32]
+ta explicando
+
+Sílvia Diogo, [2026.12.27 21:32]
+qual a sua dúvida?
+
+Aline, [2026.12.27 21:32]
+Vimos tudo. Estamos atentas e falamos entre nós, antes de ser divulgado o vencedor.
+
+Rui Santos, [2026.12.27 21:33]
+Temos varias pessoas a fazerem o teste
+
+Rui Santos, [2026.12.27 21:33]
+com 100$ de entrada
+
+Rosilene, [2026.12.27 21:33]
+Se escreveu dessa forma, já está errado
+
+Andrei Marjineanu, [2026.12.27 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbe22af7be681e099102e837d9f85c5d36843b4a00b323d349859e98e8ed3b70.png)
+[Contexto 2](../../assets/originals/104510288d2a25b2353514880b76896539b4bb2bec395059febdaa09c7ea93fb.png)
+[Contexto 3](../../assets/originals/0539477ab4e3f9edb9ac545369a25f4e99d45800c7b6b3472271bd8fd1de4b23.png)
+[Contexto 4](../../assets/originals/3e5b5fc379a612014de256df7e54cd2444fb274c31fdbc080f90a9fd3ac0f293.png)
+[Contexto 5](../../assets/originals/22bef7030fdb5f2088076526365f15109e3fce40d030544c11144d92659a208f.png)
+[Contexto 6](../../assets/originals/a31d7ea307c8719c727b2194646bb7e9bd7d78527da3b4c2a47bc28d7e1574b8.png)
+[Contexto 7](../../assets/originals/94cbe1f7090fe49c1899b686e0e0a8e6a030143cc8baaa3b8185af3f801bd597.png)
+[Contexto 8](../../assets/originals/0edefacdce67f8df0256685d1b0624c0b9c63ce50183e91411b2d49b3e31b238.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/5e6a9cdb407619629cd055fd4c8e6cf4ca422dfb41b6ec62f771d3ee5c1fdc0e.png)
+
+```text
+Junior Almeida, [2026.12.27 21:29]
+Vídeo do que está rolando agora na inauguração da segunda loja TIMI no Brasil - Londrina PR
+
+Suely Domingues, [2026.12.27 21:29]
+Obrigada Márcia pela reunião e as informações.
+
+Igor, [2026.12.27 21:29]
+Márcia desculpa pára que estão na reunião sê á roda saiu prêmio 100 é vose não mé diz nada então outros têm direito é eu não
+
+Jessica, [2026.12.27 21:29]
+Ridículo
+
+susana, [2026.12.27 21:29]
+obrigada
+
+Juvenil, [2026.12.27 21:29]
+reunião acabou não tem codigo
+
+joao pedro, [2026.12.27 21:30]
+Obrigada por todas as informações
+
+Juliana, [2026.12.27 21:30]
+obrigada,  Marcia
+
+Igor, [2026.12.27 21:30]
+Vose pergunta dê quem é número eu tive já escrever nó 08 que é meu, é á suas ajudantes não tiveram á ver
+
+Joao Ursu, [2026.12.27 21:31]
+Ridiculo
+
+Sílvia Diogo, [2026.12.27 21:31]
+as ajudantes viram tudo, não se preocupe
+
+Igor, [2026.12.27 21:31]
+É ágora á Aline não me pôde dar á resposta
+
+Fernando, [2026.12.27 21:31]
+Valeu, Márcia.
+
+Dani, [2026.12.27 21:31]
+obrigado, ganhei o primeiro premio
+
+Aline, [2026.12.27 21:31]
+🙌 Falha minha, por isso fui perguntar no nosso grupo.
+Erro meu pessoal, é válido maiúsculas ou minúsculas, desde que esteja escrito : TIMI001 ou timi001...
+Não pode é ser por exemplo : timi01, ou 01...
+
+Abreu, [2026.12.27 21:31]
+concordo
+
+Márcia Pereira, [2026.12.27 21:32]
+obrigada
+
+Alexandra, [2026.12.27 21:32]
+Marcia Eu tive na roleta TIMI 100 e não me disse NADA
+
+Clara, [2026.12.27 21:32]
+certo
+
+Francisco, [2026.12.27 21:32]
+Respeita as regras do sorteio do grupo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0edefacdce67f8df0256685d1b0624c0b9c63ce50183e91411b2d49b3e31b238.png)
+[Contexto 2](../../assets/originals/724da8b909527c209070a14f6079459e625545d2c7c172ac4dae4e3a2f3b6ffb.png)
+[Contexto 3](../../assets/originals/f6d81297e72a3c3a0657ef2498e65006b1af75df7c87c010bf51b2bb4f46b1b9.png)
+[Contexto 4](../../assets/originals/90a0a647c20f6038b2d9c4d192dc46f433b86d4351b179a641e2def57aa47831.png)
+[Contexto 5](../../assets/originals/b11814e23de4ebd6f1e187bcafeaa13d19f5f73df3c513d493ecc0c40362b007.png)
+[Contexto 6](../../assets/originals/875b200ead58cdd998ed7230ce4b37e7152366c3aca01f475e12926afe004cb1.png)
+[Contexto 7](../../assets/originals/6fb1105a430236cfdd919e158eb7366d9b87c89e48731e21e1126536a90f19e5.png)
+[Contexto 8](../../assets/originals/5e6a9cdb407619629cd055fd4c8e6cf4ca422dfb41b6ec62f771d3ee5c1fdc0e.png)
+
