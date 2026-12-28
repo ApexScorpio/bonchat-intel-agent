@@ -7536,3 +7536,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94f9c1e2029b0aca49b6eb465ff565aef5315a1a8eb967ba7e8b4ef1cc0e6933.png)
 [Contexto 8](../../assets/originals/8ad688eb9b62e826d8170b785a18099658197434bb03f982a836fc03b36cba8a.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/99e3c298774d5af9dde6cefa4d771d0ef837b519a38bc0ee0da99070940c242b.png)
+
+```text
+IA, [2026.12.27 18:16]
+[ Foto ]
+
+Sol, [2026.12.27 18:18]
+Brasil crescendo com a TIMI magnífico 💚💚
+
+TIMI, [2026.12.27 18:22]
+[ Foto ]
+
+TIMI, [2026.12.27 18:22]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Carlos, [2026.12.27 18:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ad688eb9b62e826d8170b785a18099658197434bb03f982a836fc03b36cba8a.png)
+[Contexto 2](../../assets/originals/dc0c8d7c8e8b316a774cbd18078f4d930381f4ee75d13229faf38b77d108a4b9.png)
+[Contexto 3](../../assets/originals/d8f641500df50bf9c2b6ee2f228553f5a73394ebfe510e21925d802d061abfc3.png)
+[Contexto 4](../../assets/originals/312c54fc0c9cf982dc1e031007724b033b550b0ddeba6a2a9d805d0f6521d2fd.png)
+[Contexto 5](../../assets/originals/c3ff245180b9e70d60ac52d733a07e4930e0abc01ff9e3c73e8c05632a4a8452.png)
+[Contexto 6](../../assets/originals/46f6a44cce0e08bd34819d69c292bf13dc7a4b72b29e181961b6951ba4851f5c.png)
+[Contexto 7](../../assets/originals/4469f7f72ef46c28db41b97b31f14372f00cd7fc97409e8484fb28794e8bd6b7.png)
+[Contexto 8](../../assets/originals/99e3c298774d5af9dde6cefa4d771d0ef837b519a38bc0ee0da99070940c242b.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/6489b3e3fa1248cb5212f0d48392039fd6bc2aac4684e0f4bf8236cbe22692bd.png)
+
+```text
+Aan, [2026.12.27 18:10]
+Sou a Aan e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de redução de 5% de taxa de levantamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Sol, [2026.12.27 18:11]
+Parabéns Aan sucesso sempre 👏👏
+
+Filipa, [2026.12.27 18:14]
+[ Foto ]
+
+Filipa, [2026.12.27 18:14]
+Ajudei o meu amigo a experimentar o equipamento T4 durante 3 dias para ganhar 90 USDT de rendimento. Os 100 USDT já estão preparados para o meu amigo.
+
+IA, [2026.12.27 18:16]
+[ Foto ]
+
+Sol, [2026.12.27 18:18]
+Brasil crescendo com a TIMI magnífico 💚💚
+
+TIMI, [2026.12.27 18:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42dd94176bcd6d5083c39755aa08e06e71f79b441e1ec8a625b5cec810b3c684.png)
+[Contexto 2](../../assets/originals/8e281cf94ce741ce35737092db704e927f77bce4c7fd2cd45aaa3c0f0be8b931.png)
+[Contexto 3](../../assets/originals/0d9e0156a6c9420abb7a257253bf05105871256c5b79a49449899ac52c0ffbc0.png)
+[Contexto 4](../../assets/originals/4d107128847567657cb54c8198532172af0bf7eac8c7b9132ab53ec27cdcf777.png)
+[Contexto 5](../../assets/originals/23e6ea382b72a066f7fd35b47db109f57716292c263f3effe4c039e424a7b6d4.png)
+[Contexto 6](../../assets/originals/ace2711aaafda9a49cc27e0aac88aa7db2b10b0fb7746167a6a739f794b254ed.png)
+[Contexto 7](../../assets/originals/3677f5de362cfa2b69c1f19bdefde4aa6015d4aa6064965e5bfaeb3caf757f67.png)
+[Contexto 8](../../assets/originals/6489b3e3fa1248cb5212f0d48392039fd6bc2aac4684e0f4bf8236cbe22692bd.png)
+
