@@ -6227,3 +6227,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa69945a5470293d1c70c566912d46984baebc5bb7d4d702766d3912584c215c.png)
 [Contexto 8](../../assets/originals/b2bab3740fc7417f84001c43b392ae1d9c6a443c324d24c0506a73ade870c064.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/e5312f6c393ab6475c76aafc0feeb43acc6d67ac130a590dfc85ab97ba3cd290.png)
+
+```text
+Catarina, [2026.12.27 20:23]
+[ Foto ]
+
+Catarina, [2026.12.27 20:23]
+[ Foto ]
+
+Catarina, [2026.12.27 20:23]
+O meu amigo ficou muito satisfeito por ter recebido o presente de Natal da TIMI. Primeiro convidei-os a experimentar o dispositivo T4.
+
+MLAurich, [2026.12.27 20:23]
+[ Foto ]
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:26]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ad18c1fcf931308c1fe330614932b5ef03761b1045c78db374b4706226fda67.png)
+[Contexto 2](../../assets/originals/42f3d58f2ab6fd0ae9bb3b9a6e9450a447dabef0cf333f14b39b49381c6c2bc3.png)
+[Contexto 3](../../assets/originals/60137123fce166a8f85a2830aeca3b81efa22cf0ca54e2e899a3ccde3f3f4e3b.png)
+[Contexto 4](../../assets/originals/f59041daf44859b03bbb0a100f4cfcf275062aedf74f86b7b66c02db8059b79c.png)
+[Contexto 5](../../assets/originals/8a5c952979b19af921725c87725f590c71ee3c35909f50c944f3db05c177e2ae.png)
+[Contexto 6](../../assets/originals/91d32098b8ed5ed213b3fbe35bd0a3407bac45fcf746a1674e4979286b6bc0c1.png)
+[Contexto 7](../../assets/originals/087dc9d505d24d1b2e5c9c9b916aed76010d5925abe170fef4f340d41e366c90.png)
+[Contexto 8](../../assets/originals/e5312f6c393ab6475c76aafc0feeb43acc6d67ac130a590dfc85ab97ba3cd290.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/6024fde2ffc9a3ecb79568314898703a5a109c5e06687d2eab5932bca08b6e5d.png)
+
+```text
+Liliana, [2026.12.27 20:18]
+[ Foto ]
+
+Solange, [2026.12.27 20:18]
+👏🏻👏🏻👏🏻👏🏻
+
+roxana montes, [2026.12.27 20:20]
+Boa noite presente
+
+Catarina, [2026.12.27 20:23]
+[ Foto ]
+
+Catarina, [2026.12.27 20:23]
+[ Foto ]
+
+Catarina, [2026.12.27 20:23]
+O meu amigo ficou muito satisfeito por ter recebido o presente de Natal da TIMI. Primeiro convidei-os a experimentar o dispositivo T4.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56bb8ec9db2837fe069173bbc5a5748eccbf25dde27bcfedea81f93fa7806ab3.png)
+[Contexto 2](../../assets/originals/d3e4d885bf5d1b14f502c6b68ea0ed025a5b61a917a41eebdc57bd3b572855f7.png)
+[Contexto 3](../../assets/originals/c13187e4cb49ecd58fe010d1e5d244af691c309477969d0c6d5f98948ed824d3.png)
+[Contexto 4](../../assets/originals/518aa2fda776802e4e0684786fe72afd61c649bb3480cd3d8f1467d42c8aeb02.png)
+[Contexto 5](../../assets/originals/39946babd72bda0fee8b9b88a9f4b73abc282bd1bfec79ec645f2aaadac262fc.png)
+[Contexto 6](../../assets/originals/3a9dfba69e36d9593b0abdffc01a022af506821acf49ff4d0ab2a1bc82941361.png)
+[Contexto 7](../../assets/originals/16ae6ce9c283fdf0db3cfa3521ce1181e5c596ff7c5ed7e4712378bb09024aee.png)
+[Contexto 8](../../assets/originals/6024fde2ffc9a3ecb79568314898703a5a109c5e06687d2eab5932bca08b6e5d.png)
+
