@@ -22932,3 +22932,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0498588bccdabd78ba43ee88ba4ac8c822539a7e4cefd91cc3b25a666ccd4de7.png)
 [Contexto 8](../../assets/originals/929005b744aabdd765ca0c5182b5ed94e54d2888a67a11419785890a86fdbc14.png)
 
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/f27c7afc98fd833175a7ef90291bf410b6ebfb43284edc225b74afb7de8ff83d.png)
+
+```text
+Tamires Lorrany, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:53]
+[ Vídeo ]
+
+mariocosta, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:53]
+🎉🎉Parabéns à Teresa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+miss, [2026.12.27 12:53]
+[ Foto ]
+
+miss, [2026.12.27 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/929005b744aabdd765ca0c5182b5ed94e54d2888a67a11419785890a86fdbc14.png)
+[Contexto 2](../../assets/originals/5ecbe69e3edb9c5f77bd11c23ea4250c0f4eaa3f5170e4e23c6676e25a69e537.png)
+[Contexto 3](../../assets/originals/fe8239795c8689ed2a118a70e019106d60177710c6568b2517e3b5e12f937cae.png)
+[Contexto 4](../../assets/originals/b8c17ba682e27278c8d5ce64c33a5bbf04b2fe4eda2f1ed9c51a568669d01992.png)
+[Contexto 5](../../assets/originals/2cef29b6e9fa279231e88bd47da12bd8c68e096ad0ab7360cb6f9b4a8b9c30c3.png)
+[Contexto 6](../../assets/originals/e2f7bb71703e599655bfba202ff2b677f03004c953ddcb0f57b393900a7e37d5.png)
+[Contexto 7](../../assets/originals/e425cc8874ca41f9cafaaa6e05d154c73c221586632e3515e4e386e5c40bdf78.png)
+[Contexto 8](../../assets/originals/f27c7afc98fd833175a7ef90291bf410b6ebfb43284edc225b74afb7de8ff83d.png)
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/218b10d7d2438cce72f238eae19e3ea83c2f5d9450f360c7febef4d293fe533e.png)
+
+```text
+Pedro, [2026.12.27 12:52]
+[ Foto ]
+
+Gilberto, [2026.12.27 12:52]
+Presente
+
+Guilherme, [2026.12.27 12:53]
+Um bom dia galera
+
+Tamires Lorrany, [2026.12.27 12:53]
+[ Foto ]
+
+Leopoldino, [2026.12.27 12:53]
+Bom dia
+
+Tamires Lorrany, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:53]
+[ Vídeo ]
+
+mariocosta, [2026.12.27 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b06dc60c35651ff01f347a3d37867cb1cd9a01a91308d2269b055dd04bd15ce.png)
+[Contexto 2](../../assets/originals/2b358fd1f943cb225621ea4ec0f2de37bc723fba3702f3665b8ab9ff1f21abe2.png)
+[Contexto 3](../../assets/originals/7078d2db05d8b409c699677015dc00f7d33a60cedc2031ae2b0631f59e13e132.png)
+[Contexto 4](../../assets/originals/d267bd5a28ce470f41f3ace1c32a89d8e91fd7dc0e450bcd1a7bc0ec1682cc99.png)
+[Contexto 5](../../assets/originals/4ea37878f04ac39d0010daf700b0a9d0b7c6db107ed2fd1f53356a1559e7913c.png)
+[Contexto 6](../../assets/originals/1cef74e81f09676dea7e7d4892686bb21c6e55bd6efc7a37e42d9183a8af6148.png)
+[Contexto 7](../../assets/originals/9c3ba831bbc998c2ab9f4350c172aae4a948dd2c85c94b71cc85698701767493.png)
+[Contexto 8](../../assets/originals/218b10d7d2438cce72f238eae19e3ea83c2f5d9450f360c7febef4d293fe533e.png)
+
