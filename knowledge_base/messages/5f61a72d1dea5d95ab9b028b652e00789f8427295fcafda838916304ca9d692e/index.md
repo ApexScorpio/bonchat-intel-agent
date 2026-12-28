@@ -10125,3 +10125,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee9798c94eaef02ff8fd5dbc441f0fd81eb4aee5cec3c8b4de00bdbfe6d61fdb.png)
 [Contexto 8](../../assets/originals/efd6b1059a396a9b954b8798fe3ff74cadff6a9dfb2dbe2e8eccee994862f9ee.png)
 
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/f582f0e2afdc1b70a537f96c317db02dffcfa37b87a795ed33299c07b09089b2.png)
+
+```text
+YuliaChu, [2026.12.27 16:17]
+1,14
+
+Robenilza, [2026.12.27 16:17]
+Obrigada
+
+susana, [2026.12.27 16:17]
+[ Foto ]
+
+Robenilza, [2026.12.27 16:17]
+0.59
+
+Hernâni, [2026.12.27 16:17]
+[ Foto ]
+
+MORETTO, [2026.12.27 16:17]
+💸💸💸
+
+Afonso Freitas, [2026.12.27 16:17]
+melhor plantar batatas
+
+Eduardo, [2026.12.27 16:17]
+obrigado
+
+MBarber, [2026.12.27 16:17]
+Código nem fez 1 minuto já esgotado?
+
+Gustavo Gomes, [2026.12.27 16:17]
+que isso nem 30 segundos já acabou
+
+Pereira, [2026.12.27 16:17]
+A
+
+Gustavo Gomes, [2026.12.27 16:17]
+poxa manda outro esse não valeu
+
+MORETTO, [2026.12.27 16:17]
+💸💸💸rssss
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efd6b1059a396a9b954b8798fe3ff74cadff6a9dfb2dbe2e8eccee994862f9ee.png)
+[Contexto 2](../../assets/originals/c541157d193005c86459f9facca501f6a0cc2909e01692b1fed73fa92d1548fa.png)
+[Contexto 3](../../assets/originals/7c9c172c418294d8e7f79acf6b6a538415a504cea9e40ee38fba13123623494a.png)
+[Contexto 4](../../assets/originals/d15449ef75e37e6bd38151142c5f1ed8eec3790df68bc19b9f7b5d6bd6a1447b.png)
+[Contexto 5](../../assets/originals/58e2829eaa59ce8e7e5855eba363dbcb132bb36ee0ab733723f1b719b0ecbc5a.png)
+[Contexto 6](../../assets/originals/26bef8355019d0f026b65e994aab1bd5d0635f643022d52107f17a62e1045522.png)
+[Contexto 7](../../assets/originals/7a5430d5440391df838a783bff2d774f420a0e42c48d808aa15ad28b961041ff.png)
+[Contexto 8](../../assets/originals/f582f0e2afdc1b70a537f96c317db02dffcfa37b87a795ed33299c07b09089b2.png)
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/43d076fa5b778834dc96501950b32b12b2b069c7e682f64dc236588054844ab5.png)
+
+```text
+Paula Nunes, [2026.12.27 16:17]
+[ Foto ]
+
+Rita, [2026.12.27 16:17]
+[ Foto ]
+
+Ricardo92, [2026.12.27 16:17]
+nem deu tempo 🤭🤣
+
+MORETTO, [2026.12.27 16:17]
+💸💸💸
+
+Manoel, [2026.12.27 16:17]
+0,01
+
+YuliaChu, [2026.12.27 16:17]
+1,14
+
+Robenilza, [2026.12.27 16:17]
+Obrigada
+
+susana, [2026.12.27 16:17]
+[ Foto ]
+
+Robenilza, [2026.12.27 16:17]
+0.59
+
+Hernâni, [2026.12.27 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f582f0e2afdc1b70a537f96c317db02dffcfa37b87a795ed33299c07b09089b2.png)
+[Contexto 2](../../assets/originals/09f8a28b8cb65df67cbc44792f96c551c8a400ff2c2010f0613071daf913b8e7.png)
+[Contexto 3](../../assets/originals/7bb96245bf9c5a069e5913c106aed59bb4cef696c68feb6dab1e4bdac7af6cc2.png)
+[Contexto 4](../../assets/originals/c8514e984c09ceab1c0ebe82f39e21906ed08f6e74233863aaa0c56f7ecb4428.png)
+[Contexto 5](../../assets/originals/c4390e6798c2bf934499fa16ab1395b72018e636c2bebf36d0bd1675807c38f2.png)
+[Contexto 6](../../assets/originals/fa40b42a22c7e2dde5d048781b387bbf9195c8231069e6b0d0c60f1f3e43882f.png)
+[Contexto 7](../../assets/originals/54dccc40daf5febb011e68960f572ce089444216567ef21a393961589e8c0168.png)
+[Contexto 8](../../assets/originals/43d076fa5b778834dc96501950b32b12b2b069c7e682f64dc236588054844ab5.png)
+
