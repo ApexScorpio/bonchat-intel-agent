@@ -8855,3 +8855,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2ee79b157e7e0cc5a180bac8bf2b8ca6bee888937d2dd6238a562122288ed0c.png)
 [Contexto 8](../../assets/originals/dce8e85f43ada9a961350692c2d97006d30ce1c1579d3712bf564fffc39f5a1d.png)
 
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/31ada48eeb92eab03bd4853d77402f12c221a5fe6c6283a6f31b7cf79f1f04b8.png)
+
+```text
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Licita, [2026.12.27 16:42]
+Ok
+
+Elisabete Fernanda, [2026.12.27 16:43]
+ok
+
+mariocosta, [2026.12.27 16:44]
+Também penso que é uma injustiça, pois quem estiver interessado nos códigos deve assistir à interação no grupo.
+
+Ferr.:, [2026.12.27 16:44]
+[ Foto ]
+
+Lisa, [2026.12.27 16:45]
+Acho justo não partilhar
+
+Lisa, [2026.12.27 16:45]
+Quem quer venha até aq
+
+gelcripto, [2026.12.27 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dbff6366076979757af967f86c7a5d88ba21f4464a3324f937f19319494787d.png)
+[Contexto 2](../../assets/originals/ab0733b02787a7558340ed5326d41a4480118a2f2fcfeaf9a29c88e6023a8410.png)
+[Contexto 3](../../assets/originals/b93094c7c5590decdea59a6dedee05944d7e0e3a0684e836d5adc34ae846d355.png)
+[Contexto 4](../../assets/originals/6ed34daf34274782fd729e3c30af0ea1164c897cf9b8a665c32a8cd81a86d433.png)
+[Contexto 5](../../assets/originals/88f127dde4b82425b64e0fc8c3620bbe49128aeae07fc3022a09bb766544e438.png)
+[Contexto 6](../../assets/originals/23711518bf5147fbc3a5b6ce4a252bc27887ca74973f2e9d9a32ebcbd126827b.png)
+[Contexto 7](../../assets/originals/38ed8c43d8c0f4229b2a034e57cef15699abb24321a9d55dc1e5674010fa7ab2.png)
+[Contexto 8](../../assets/originals/31ada48eeb92eab03bd4853d77402f12c221a5fe6c6283a6f31b7cf79f1f04b8.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/53fd4c7f54397a3adcbf0ea19a5ce03aaa3656448fd65b110f43474bef68348f.png)
+
+```text
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Simoes1974, [2026.12.27 16:41]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Licita, [2026.12.27 16:42]
+Ok
+
+Elisabete Fernanda, [2026.12.27 16:43]
+ok
+
+mariocosta, [2026.12.27 16:44]
+Também penso que é uma injustiça, pois quem estiver interessado nos códigos deve assistir à interação no grupo.
+
+Ferr.:, [2026.12.27 16:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31ada48eeb92eab03bd4853d77402f12c221a5fe6c6283a6f31b7cf79f1f04b8.png)
+[Contexto 2](../../assets/originals/4b21b48513c1fd2ccb95bccb67db139ecf39c1e5e3713dc03932ad2f7a8a4648.png)
+[Contexto 3](../../assets/originals/eafc77473b6668e2085b3016b9a908988b143ae4f1a2c4a4cacc95661f7dbdcd.png)
+[Contexto 4](../../assets/originals/56393c50d95f49a285a45ead024b1655321974e883e2856c8505f0452cb94633.png)
+[Contexto 5](../../assets/originals/235a7754d6590e4d1b2c307bda100788028f3cd1ffe81e9dd20f322d8ef6fd9d.png)
+[Contexto 6](../../assets/originals/3fa6a88294cf4e1b043f0cc08baef1365659a548781aba7d9851691a03e64047.png)
+[Contexto 7](../../assets/originals/1db425512d9075d92912f208d9f20e0117c27f97768cc7d887f29fa1662fff24.png)
+[Contexto 8](../../assets/originals/53fd4c7f54397a3adcbf0ea19a5ce03aaa3656448fd65b110f43474bef68348f.png)
+
