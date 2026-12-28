@@ -8249,3 +8249,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5e1b8791cdd727a08293543a3b7b1cada3596499f0b8a8692fa68af49e790feb.png)
 [Contexto 8](../../assets/originals/738e372fc654fa114426bb020c723f21724a502eb515f47d366c300948a0ff8e.png)
 
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/6fdc1d9b0b15d1d1a295d54769a6154f011332f7a413caef44aea1269abaa019.png)
+
+```text
+Carla, [2026.12.27 17:35]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.27 17:36]
+[ Foto ]
+
+Aline, [2026.12.27 17:36]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.27 17:36]
+Em alinhamento 🤝
+
+Fernando, [2026.12.27 17:36]
+[ Foto ]
+
+Aline, [2026.12.27 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/738e372fc654fa114426bb020c723f21724a502eb515f47d366c300948a0ff8e.png)
+[Contexto 2](../../assets/originals/40d57e367f712af35c13875a1fe771f8ed8ba41c7bdc64778a0a54ec7d66dce7.png)
+[Contexto 3](../../assets/originals/b2baf22007a1ce9b243aefd401ab1d09680681d0af788bfeca1f58613ed79e91.png)
+[Contexto 4](../../assets/originals/0b218817cbfea5e0cebc8f40211bca1609145023e289337bd1e2e86c5efdd8ed.png)
+[Contexto 5](../../assets/originals/c8d1f9b1c3924ed68e3c8a3903963370a79e221948cdcb29df23b6f9f0acc4e2.png)
+[Contexto 6](../../assets/originals/3f6bb4d786b963bb8d94ba9882c61d375033d417810d103f169ff3fa2fac6195.png)
+[Contexto 7](../../assets/originals/10602dad36781d4b00c3bb9742c9c8565b4fe57d48c4865d67c29a597ac5b86d.png)
+[Contexto 8](../../assets/originals/6fdc1d9b0b15d1d1a295d54769a6154f011332f7a413caef44aea1269abaa019.png)
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/e45fad28bfcce87b6894c7b5040ad6b5f067ac4173cec5d132e7a06c583ff928.png)
+
+```text
+Aires, [2026.12.27 17:30]
+[ Foto ]
+
+Aires, [2026.12.27 17:31]
+Um novo membro acabou de aderir aos três dias da TIMI
+
+Carla, [2026.12.27 17:32]
+Ajudei o meu amigo a comprar o equipamento T5. Ele ficou muito contente por finalmente se ter juntado à TIMI como parceiro TIMI, e eu também ganhei oportunidades de sorteio.
+
+Carla, [2026.12.27 17:35]
+[ Foto ]
+
+Carla, [2026.12.27 17:35]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.27 17:36]
+[ Foto ]
+
+Aline, [2026.12.27 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fdc1d9b0b15d1d1a295d54769a6154f011332f7a413caef44aea1269abaa019.png)
+[Contexto 2](../../assets/originals/8ef990e5cc3f3a3bebdad6c5cf88c973d393f06a0f74dd5b47b9e8e0c0562bb1.png)
+[Contexto 3](../../assets/originals/5070a0c2bb04f42c549739f5cf9570980f329263cf5220d49dfd2fe1da579b7f.png)
+[Contexto 4](../../assets/originals/b6fc181395996e6dbba5dbb1fd2a67773e200e5cb77176f7c12e4908d3cb3854.png)
+[Contexto 5](../../assets/originals/6e9663d4919664b852f8d228af35cb02536d1f02d6fed4e1df9aadda47734deb.png)
+[Contexto 6](../../assets/originals/7acdcc6bdcecadbdf07b844b6d4dd5655a748c85d4d840ef0f72ecbb8059e95b.png)
+[Contexto 7](../../assets/originals/313ed4ee40cecad96e627b6d52dc2d45aa1d43a2a33c204cec2390c892ada5a9.png)
+[Contexto 8](../../assets/originals/e45fad28bfcce87b6894c7b5040ad6b5f067ac4173cec5d132e7a06c583ff928.png)
+
