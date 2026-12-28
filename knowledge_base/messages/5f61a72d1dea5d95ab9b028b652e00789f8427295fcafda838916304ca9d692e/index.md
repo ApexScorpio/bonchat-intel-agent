@@ -138,3 +138,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae2b9a3b97247c3870c11ca5270cc3f91021e846c479d8af23e5f776e2e08288.png)
 [Contexto 8](../../assets/originals/6395183d5887b10247907103941d9629bf0be763286e0497bd130f65ab73df59.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/97b4979fdf010f65fd5e18a5873997dfc30022e4ca612572791d964c037a5287.png)
+
+```text
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+🎄 TIMI — Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um presente e encurtar distâncias com um jantar. Convidem os amigos à volta a reunirem-se e a partilharem cara a cara as suas experiências reais na TIMI,
+
+para que mais pessoas conheçam a TIMI e se juntem à TIMI! Cada partilha sincera é o melhor presente de Natal para os amigos. Passem à ação e tornem este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.27 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:47]
+❤️Um parceiro excelente, em apenas um dia, ajudou com sucesso dois parceiros da equipa a promoverem-se a elite SS, e ele próprio promoveu-se sem problemas a agente de nível 3!
+
+❤️Esperamos que todos tomem este parceiro como exemplo, partilhem ativamente as suas experiências e ajudem os membros da equipa a melhorar as suas capacidades, para que, ao mesmo tempo que ajudam os outros a alcançar êxito, realizem o seu próprio crescimento e superação! 🚀
+
+TIMI, [2026.12.27 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:47]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.27 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:48]
+💰💰💰Como obter um rendimento mensal superior a 2500 euros ao juntar-se à TIMI.💰💰💰
+
+Através do vídeo, pode aprender que é, na verdade, muito simples: bastam três passos.
+
+TIMI, [2026.12.27 22:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6395183d5887b10247907103941d9629bf0be763286e0497bd130f65ab73df59.png)
+[Contexto 2](../../assets/originals/dcbf15170ccf71712d5e263fd2bf93e5589f18e3b56ada559dab5f94a2ae3a63.png)
+[Contexto 3](../../assets/originals/befc53eebfb24d6db4e0838b62556a1a99e4b3472f9c4ffafa06f87b6db973c5.png)
+[Contexto 4](../../assets/originals/3489561a08db0ba35c248c933b0ead5d1b8bea4f2e7ae1d7d9af0e0e5e11f9d4.png)
+[Contexto 5](../../assets/originals/9f793a373c8003abfd0d65368000310c67172924aea0a06a6d83414fd2392e50.png)
+[Contexto 6](../../assets/originals/3ff3e7bb3cb21a329c4d7a337658128c8a7c32a1523b54ebdb8359c5c1e9398f.png)
+[Contexto 7](../../assets/originals/33cc5f7beb216181a154410aa4f5cdfae05ca8bb588519d6767c8f5758aeff31.png)
+[Contexto 8](../../assets/originals/97b4979fdf010f65fd5e18a5873997dfc30022e4ca612572791d964c037a5287.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/98e02a4f33833907f262766952f421742a899c56a027aabaf38ae8de3ea7c87c.png)
+
+```text
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+🎄 TIMI — Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um presente e encurtar distâncias com um jantar. Convidem os amigos à volta a reunirem-se e a partilharem cara a cara as suas experiências reais na TIMI,
+
+para que mais pessoas conheçam a TIMI e se juntem à TIMI! Cada partilha sincera é o melhor presente de Natal para os amigos. Passem à ação e tornem este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.27 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:47]
+❤️Um parceiro excelente, em apenas um dia, ajudou com sucesso dois parceiros da equipa a promoverem-se a elite SS, e ele próprio promoveu-se sem problemas a agente de nível 3!
+
+❤️Esperamos que todos tomem este parceiro como exemplo, partilhem ativamente as suas experiências e ajudem os membros da equipa a melhorar as suas capacidades, para que, ao mesmo tempo que ajudam os outros a alcançar êxito, realizem o seu próprio crescimento e superação! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97b4979fdf010f65fd5e18a5873997dfc30022e4ca612572791d964c037a5287.png)
+[Contexto 2](../../assets/originals/4dc8f5cbec082000225b51c3fdab218f264425d74040861a7a48384093ffa40e.png)
+[Contexto 3](../../assets/originals/27a757b3cf6af3a7f252ac1612f1519b593db5902c0e657992cc58f2a5b7788e.png)
+[Contexto 4](../../assets/originals/5627e195b4940739abe636678193e390a8c531db65b460423f41494d740680bb.png)
+[Contexto 5](../../assets/originals/f954388e3ec1fd65f555578b9c03e92f6830850649a2ae6bc9b8892a4819be59.png)
+[Contexto 6](../../assets/originals/03aa0b732d47a0abf5ef6d49a3c1211c0d02d000e73476475688095c597f8e12.png)
+[Contexto 7](../../assets/originals/23ff72501e887ec79775ba23e1c383040b3b4eefc087a2eca1df035b8d5bcd36.png)
+[Contexto 8](../../assets/originals/98e02a4f33833907f262766952f421742a899c56a027aabaf38ae8de3ea7c87c.png)
+
