@@ -22273,3 +22273,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0165ba6d0d39d41dd72c6ddb9dcefff328c695de3863b851385a378a38bb9a56.png)
 [Contexto 8](../../assets/originals/29fb20b3c1f2310a5c7b9a2246cefc069ab4b8e3426919b1ebe93bab923c9af8.png)
 
+## Bloco 437
+
+[Imagem de contexto](../../assets/originals/0a5dc0115f3aa7f1dee271d45fe8595c650798f101f20094854767d9113c9061.png)
+
+```text
+Neca, [2026.12.27 13:03]
+bao
+
+iris, [2026.12.27 13:03]
+nunca
+
+António Gomes, [2026.12.27 13:03]
+T5
+
+Aline, [2026.12.27 13:03]
+sim
+
+Mayeuris, [2026.12.27 13:03]
+certeza
+
+Neca, [2026.12.27 13:03]
+não
+
+Mara, [2026.12.27 13:03]
+Sim
+
+Marques, [2026.12.27 13:03]
+não
+
+Wellington, [2026.12.27 13:03]
+sim
+
+Vitorino, [2026.12.27 13:03]
+não
+
+Misael Machado, [2026.12.27 13:03]
+Não
+
+José Gonçalves, [2026.12.27 13:03]
+Sim
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:03]
+claro que sim
+
+Afelhado, [2026.12.27 13:03]
+nao
+
+António Gomes, [2026.12.27 13:03]
+🚴🏼 T5
+
+Simoes1974, [2026.12.27 13:03]
+imagino
+
+Ediney007, [2026.12.27 13:03]
+sim
+
+Balde, [2026.12.27 13:03]
+Sim
+
+Juvenil, [2026.12.27 13:03]
+sim
+
+Daya, [2026.12.27 13:03]
+Não
+
+Dione, [2026.12.27 13:03]
+sim
+
+Andreia B., [2026.12.27 13:03]
+não
+
+Balde, [2026.12.27 13:03]
+Sim
+
+Joana Figueira, [2026.12.27 13:03]
+claro que não. ainda nem consegui chegar ao T5
+
+João Morrão, [2026.12.27 13:03]
+BOM dia caríssimo James
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29fb20b3c1f2310a5c7b9a2246cefc069ab4b8e3426919b1ebe93bab923c9af8.png)
+[Contexto 2](../../assets/originals/106c55c87be3d0c24d20dbcc9ec8bb87e219b4c5bdbadc87b1fd6915931fafb2.png)
+[Contexto 3](../../assets/originals/6518e5baaaf4b2bd789cc3ace7eb5fe974131a70d0f0cd3acdc64a21725387f7.png)
+[Contexto 4](../../assets/originals/afbb0023220690ff86138af90b058b78f282397149f4c7884ec2befb957d8758.png)
+[Contexto 5](../../assets/originals/8556b7a6b1e11f84ba9af22c2659c2c609b7bdaaa7eccae7a110aebcb628a114.png)
+[Contexto 6](../../assets/originals/774d68acd1cdc36bf22a7f2d24d952f5545ac9382cde89d7cf7ac1892799e123.png)
+[Contexto 7](../../assets/originals/7c4819b9ba1b58b335f2ae86de8442c3907e73164397cc9e9dfd6ceedc1fbb82.png)
+[Contexto 8](../../assets/originals/0a5dc0115f3aa7f1dee271d45fe8595c650798f101f20094854767d9113c9061.png)
+
+## Bloco 438
+
+[Imagem de contexto](../../assets/originals/e684ccab4f266947f95f4582e275146a5b4b83124bbbac358d9c6255cc51241f.png)
+
+```text
+maria neves, [2026.12.27 13:02]
+6 meses
+
+TIMI, [2026.12.27 13:02]
+❤️❤️❤️❤️❤️
+
+ANELIZA RODRIGUES, [2026.12.27 13:02]
+Imagino
+
+Meire, [2026.12.27 13:02]
+eu comecei com 5 hoje ganho 30
+
+beto, [2026.12.27 13:02]
+Bom dia
+
+Simoes1974, [2026.12.27 13:02]
+sou recente aqui... cálculo que muito tempo
+
+OLIM, [2026.12.27 13:02]
+eu 1.8 por dia
+
+Amadeu, [2026.12.27 13:02]
+5 meses ou mais
+
+Jessica, [2026.12.27 13:02]
+6 messes
+
+Marilia, [2026.12.27 13:02]
+Bom dia
+
+TIMI, [2026.12.27 13:02]
+Acredito que, se começou com o dispositivo T1 ou T2, deve ter levado 4 a 5 meses a subir para o dispositivo T4 ou T5, não é verdade?
+
+TIMI, [2026.12.27 13:03]
+Então hoje quero perguntar a todos: se agora têm um dispositivo T4 ou T5 e vos fosse dada uma oportunidade de começarem a partir do dispositivo T3, aceitariam?
+
+Neca, [2026.12.27 13:03]
+bao
+
+iris, [2026.12.27 13:03]
+nunca
+
+António Gomes, [2026.12.27 13:03]
+T5
+
+Aline, [2026.12.27 13:03]
+sim
+
+Mayeuris, [2026.12.27 13:03]
+certeza
+
+Neca, [2026.12.27 13:03]
+não
+
+Mara, [2026.12.27 13:03]
+Sim
+
+Marques, [2026.12.27 13:03]
+não
+
+Wellington, [2026.12.27 13:03]
+sim
+
+Vitorino, [2026.12.27 13:03]
+não
+
+Misael Machado, [2026.12.27 13:03]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a5dc0115f3aa7f1dee271d45fe8595c650798f101f20094854767d9113c9061.png)
+[Contexto 2](../../assets/originals/92298aedcbd3ce3dbbf4df0a79e21f44d197c8afef89770bd693d7cee05762d6.png)
+[Contexto 3](../../assets/originals/a255a1102cb3104705afaa2722e0eb7c013dbd66d0cc06c7f4c905a6744f3e32.png)
+[Contexto 4](../../assets/originals/e4821a334851b099535e5e8e4cf48b7da1ba8c1ed398bd60b32269d497396b6a.png)
+[Contexto 5](../../assets/originals/c3ed3bd9d2e79ae3ecc633d36128c10d921b4396e6c3d65423ed400a23996680.png)
+[Contexto 6](../../assets/originals/e327d57cc36ee3f9ff20e22d8db141bf160e2ca75b8a52ff6963977c679b19c6.png)
+[Contexto 7](../../assets/originals/d8e29b9ecea75204f3eef3aee5e44e5bd77955681515b654478ca229f73bc5ec.png)
+[Contexto 8](../../assets/originals/e684ccab4f266947f95f4582e275146a5b4b83124bbbac358d9c6255cc51241f.png)
+
