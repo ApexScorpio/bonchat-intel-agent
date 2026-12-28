@@ -3420,3 +3420,94 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/dd767882009d0cebef5b992e4dfe2642e027367aefe2be0e71bc2f0a7de7ca79.png)
 [Contexto 10](../../assets/originals/706f0f6facbca41cb4de9f1afd4c843573dbb0ac91aa4d926888a248abca0916.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/1c4d8636fdd23a4f5717a034c18d1a9832a75bbfed6ee07c4b33726cdeca843b.png)
+
+```text
+FerMatos, [2026.12.27 21:25]
+[ Foto ]
+
+Junior Almeida, [2026.12.27 21:26]
+https://youtu.be/lkTkD95rIZQ?si=y5lTjk9347lQoNAI
+
+Junior Almeida, [2026.12.27 21:26]
+Inauguração que está acontecendo agora na TIMI em Londrina PR
+
+Junior Almeida, [2026.12.27 21:26]
+Deem uma conferida comentem e compartilhem
+
+Erica, [2026.12.27 21:27]
+👏👏👏👏
+
+Pedro, [2026.12.27 21:27]
+muito top 😃
+
+Patrício, [2026.12.27 21:27]
+Boa noite Theodore
+
+Drica, [2026.12.27 21:28]
+Boa noite
+
+Denise, [2026.12.27 21:28]
+boa noite
+
+Jorginho, [2026.12.27 21:28]
+[ Foto ]
+
+Eduardo, [2026.12.27 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/706f0f6facbca41cb4de9f1afd4c843573dbb0ac91aa4d926888a248abca0916.png)
+[Contexto 2](../../assets/originals/729e4064b07497c274c03955f79b65dfed9b52cdf199226bd1f41c9bbd6e78de.png)
+[Contexto 3](../../assets/originals/fbad2a8ecea4173d4548b8f634cf5980e64fb12e339f9d13118c1ed18016b88c.png)
+[Contexto 4](../../assets/originals/e2d835396754247c652a2d0e55eec5d7857f1967410ec603917a13ae7b8c33d6.png)
+[Contexto 5](../../assets/originals/f7639382f7b9e78ab803fa675de35bf461c2f9d483a44f779052d98e080549f0.png)
+[Contexto 6](../../assets/originals/1a5d4471b7cb72aeadfc10e0f1bbc7961730f26c94626b2fae2676e737816994.png)
+[Contexto 7](../../assets/originals/2a01c255d1019617dab096a5298f2abec3990b85ddfe733a2b9cb32f940a1d8d.png)
+[Contexto 8](../../assets/originals/1c4d8636fdd23a4f5717a034c18d1a9832a75bbfed6ee07c4b33726cdeca843b.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/2837a75d8ca4450751fe05d45c29fb8d2ae8c58e85c924da587613c431b1075e.png)
+
+```text
+maltego, [2026.12.27 21:23]
+[ Foto ]
+
+maltego, [2026.12.27 21:23]
+[ Foto ]
+
+Catarina, [2026.12.27 21:24]
+Convidei um amigo para se juntar à TIMI e ter o equipamento T4, tornando-se parceiro. A recompensa da comissão de convite de 195 USDT já está na minha conta TIMI.
+
+FerMatos, [2026.12.27 21:25]
+[ Foto ]
+
+Junior Almeida, [2026.12.27 21:26]
+https://youtu.be/lkTkD95rIZQ?si=y5lTjk9347lQoNAI
+
+Junior Almeida, [2026.12.27 21:26]
+Inauguração que está acontecendo agora na TIMI em Londrina PR
+
+Junior Almeida, [2026.12.27 21:26]
+Deem uma conferida comentem e compartilhem
+
+Erica, [2026.12.27 21:27]
+👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a937fe0a811b99826cf76f78e5b587daeab40fcbec218cfc926a126689a2b32.png)
+[Contexto 2](../../assets/originals/773d5eb824fb9ff86f1979169ad57ea3fdede40ec536c82f12a010e37d7be963.png)
+[Contexto 3](../../assets/originals/5e017e3ef44955230d324806e75b6c5d13e366708f862123cdcb765dd3f50d1d.png)
+[Contexto 4](../../assets/originals/276243dc344b56d5d4bc9087c75283f7da720ba2beddb9b1c355877edbf49aab.png)
+[Contexto 5](../../assets/originals/ab2282372cb876a967750687bf7ab27516492904e2bae7062c4c5dc4affad738.png)
+[Contexto 6](../../assets/originals/b70ad503a21094d30d287fdd5164cff3490b73fc4e8e37744f3ab2f00397f7df.png)
+[Contexto 7](../../assets/originals/d81b25d37ae5e9796fcded8b39ee820adb1999b2ef10cfa3d0edeec5c8f269dc.png)
+[Contexto 8](../../assets/originals/3f78981f16b84817f5789a442ccc0528b3752471c0ae9a654260be8413c0b041.png)
+[Contexto 9](../../assets/originals/aabe2c73c2075050abd6257900c20ccc5431820da0f2ea6020a8f4c8312b57ed.png)
+[Contexto 10](../../assets/originals/2837a75d8ca4450751fe05d45c29fb8d2ae8c58e85c924da587613c431b1075e.png)
+
