@@ -8419,3 +8419,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7454803026f2655189dfe2a96d9ec2d713a5029c3801f0fef878b187b14cd366.png)
 [Contexto 8](../../assets/originals/b9fdf936affe39fc0768f4c28f01f3f537a7d0311ed5a2bb7a1fc4cddb789f0a.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/a71292979ae74e93a058769e3587c1a1ae910c372e6e648e2a13b8d9f33168ee.png)
+
+```text
+Daniel, [2026.12.27 12:06]
+[ Foto ]
+
+pnoqq, [2026.12.27 12:11]
+[ Foto ]
+
+TIMI, [2026.12.27 12:30]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:31]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Alexandra Salvador, [2026.12.27 12:31]
+[ Foto ]
+
+João silva, [2026.12.27 12:37]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9fdf936affe39fc0768f4c28f01f3f537a7d0311ed5a2bb7a1fc4cddb789f0a.png)
+[Contexto 2](../../assets/originals/ab5466b713559badb57b363e496113283fee91ee48a0e181dcf6a5607a8bd15d.png)
+[Contexto 3](../../assets/originals/725363baca3ace98669d1e51098f2b3151f5043c15c89bbd598f1976e50c58a3.png)
+[Contexto 4](../../assets/originals/33e84a9c9cb5ffc3e410ad8643a0be523e536c09396a95b0d37b205f015b2db7.png)
+[Contexto 5](../../assets/originals/c85c8332db342699034abd2503657d8b9b3ef4e7b129e6f12f07a51913172a9a.png)
+[Contexto 6](../../assets/originals/22f58a39bbe310d413915a851330dd80fe9f8d97fa88eefd8ccb454a74a0fe97.png)
+[Contexto 7](../../assets/originals/625c795945a37c02a6bfd0290cbc4902da29195f50958ae58546afc0f75b48e5.png)
+[Contexto 8](../../assets/originals/a71292979ae74e93a058769e3587c1a1ae910c372e6e648e2a13b8d9f33168ee.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/d8e6361be8a53d5ae5220918e0b2d7b5ed3a3e5c4aa772d005dac90ddd9a8b24.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 12:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Mary, [2026.12.27 12:01]
+Carreguei 100 USDT para o meu colega experimentar o equipamento T4 durante 3 dias. O meu colega disse que, depois de terminar a experiência do equipamento, vai juntar-se à TIMI como parceiro. 😊
+
+Nadisonc7, [2026.12.27 12:05]
+bom dia
+
+Daniel, [2026.12.27 12:06]
+[ Foto ]
+
+pnoqq, [2026.12.27 12:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e06180977dff08005f5e5523bd46a11f3dae6d9457c6a66ee99724fa9768043b.png)
+[Contexto 2](../../assets/originals/2914ffffcdfefb944e03dce40f6fc5139c4d8f726f52db8c159719eaa20027da.png)
+[Contexto 3](../../assets/originals/7fca0fac819ef63f00bc4ad7b02212f2b0b24da202b707e4ba2ce87bfa0a5ce3.png)
+[Contexto 4](../../assets/originals/afede5563ced678c035e056cf42af38f0aa0192c026912746225734f2fe9c458.png)
+[Contexto 5](../../assets/originals/e6735b2c66ad31d08f804968119b2f31644968271b93cbe9528abc835a16e189.png)
+[Contexto 6](../../assets/originals/4fb218f025f9cf3c65fe48162b2fb68278b540842c44ed90bdc24b24bb3518a8.png)
+[Contexto 7](../../assets/originals/33efea646a1504ff7443f1f0c1a7a37f7c7d666fa5d5f438f6327fac11e69e4f.png)
+[Contexto 8](../../assets/originals/d8e6361be8a53d5ae5220918e0b2d7b5ed3a3e5c4aa772d005dac90ddd9a8b24.png)
+
