@@ -23245,3 +23245,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/df7d1cc94835c34e6cd255e7012a5be5244a469a68a1e77f747d4a5da2220b19.png)
 [Contexto 8](../../assets/originals/96084bf5b85a79cc3a280c45b41076adeb6570402a737f5ebde365816d0bb9f5.png)
 
+## Bloco 457
+
+[Imagem de contexto](../../assets/originals/ba8730ebdc3fe25b4dd9d019d54be693724b04a592b1a88c5ef576dba4fea2f7.png)
+
+```text
+MORETTO, [2026.12.27 12:39]
+[ Foto ]
+
+Alzira, [2026.12.27 12:40]
+O meu amigo juntou-se à TIMI com sucesso como parceiro TIMI e depois vai ganhar rendimentos na TIMI.
+
+MORETTO, [2026.12.27 12:41]
+Bom dia pessoal....Bônus por ter cadastrado pela primeira vez reccebido.....Brigado Theodore e TIMI \Õ/\Õ/\Õ/
+
+MORETTO, [2026.12.27 12:42]
+👏
+
+Alzira, [2026.12.27 12:43]
+[ Foto ]
+
+Alzira, [2026.12.27 12:43]
+[ Foto ]
+
+Alzira, [2026.12.27 12:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f8d8dc3e7846ebee5662617550ff305285cc32d6c2bfc0b8c93ef940c28332c.png)
+[Contexto 2](../../assets/originals/b8b63b0beea3a50030fdc503f8a7b5d4747257471aac7ddad5f6d0f63e7505df.png)
+[Contexto 3](../../assets/originals/364eae58cec2c1b27f32469bb2e530ffa633bd74ede96508dd9418a2d7d268f0.png)
+[Contexto 4](../../assets/originals/5eecc6bed0b86d3cf30d6d5154ab4dda4536a2535e23cf7c1b6953ec2709e2d0.png)
+[Contexto 5](../../assets/originals/e81a721df462669abb7c3ac3c61e070c75e76e0ebb6d846aa7f9023d810701e5.png)
+[Contexto 6](../../assets/originals/ddc1cdd2b43575c75551ce434e31fc21717fd65727921d1199f3a863993aa064.png)
+[Contexto 7](../../assets/originals/cc06440c83654bb8ddbe5a22df2724ffbd6db4613f6ab6ecaa00918a32ce5c36.png)
+[Contexto 8](../../assets/originals/ba8730ebdc3fe25b4dd9d019d54be693724b04a592b1a88c5ef576dba4fea2f7.png)
+
+## Bloco 458
+
+[Imagem de contexto](../../assets/originals/e1b71ec82c527800f984e218b9a5e2dcab6ef6b30459aa62b37637055b76ca37.png)
+
+```text
+Alzira, [2026.12.27 12:38]
+[ Foto ]
+
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+MORETTO, [2026.12.27 12:39]
+[ Foto ]
+
+Alzira, [2026.12.27 12:40]
+O meu amigo juntou-se à TIMI com sucesso como parceiro TIMI e depois vai ganhar rendimentos na TIMI.
+
+MORETTO, [2026.12.27 12:41]
+Bom dia pessoal....Bônus por ter cadastrado pela primeira vez reccebido.....Brigado Theodore e TIMI \Õ/\Õ/\Õ/
+
+MORETTO, [2026.12.27 12:42]
+👏
+
+Alzira, [2026.12.27 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba8730ebdc3fe25b4dd9d019d54be693724b04a592b1a88c5ef576dba4fea2f7.png)
+[Contexto 2](../../assets/originals/4dda35a69bfb5b6272c508e3ad209b8740b4a03dca8aa5e1678b99c067e09ca1.png)
+[Contexto 3](../../assets/originals/481498910ac124af1a3faa4df87d2eb03d5c89bef9de26da77a11105c7499e09.png)
+[Contexto 4](../../assets/originals/6ce63bf49bac28e2ab52ceb546214e4bedd3bf2521f904f0e537a75a8fad4c38.png)
+[Contexto 5](../../assets/originals/c4f61b6941f46724067ee5cf28611595e76f3d75911765c35789e77bdf6100af.png)
+[Contexto 6](../../assets/originals/f5e141b5e08b9cbea9504c4b812ee328f186cf145908f748a0ab2319e755b32b.png)
+[Contexto 7](../../assets/originals/35609a303512207fa5c881f523b4660b9976eb7fdd28626588a665ac8bd9943d.png)
+[Contexto 8](../../assets/originals/3d7051b5fc6549e8b016f0b42a51b346b6f47ddf84c2c3e11bb3a3ce6efc3189.png)
+[Contexto 9](../../assets/originals/493ee214de0bebb501197a67e379d59b1233fec796c7f19ee12807a6bba25123.png)
+[Contexto 10](../../assets/originals/e1b71ec82c527800f984e218b9a5e2dcab6ef6b30459aa62b37637055b76ca37.png)
+
