@@ -3601,3 +3601,92 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/c91d7d51596fb2b7b673ac032640d604ae931f34c78263319923dce685333299.png)
 [Contexto 11](../../assets/originals/9e62a9b51e7689eb021be62d651387d5629cac429ce76da0206dd87e4f87be50.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/a1b559280c3192dfc33547ea35d20a29143c1c38a3b96b37444ebf2bd07cbe54.png)
+
+```text
+Jhenifer, [2026.12.27 21:17]
+[ Arquivo : VID_20261227_181546.mp4 ]
+
+Luciana, [2026.12.27 21:17]
+Olá
+
+Igor, [2026.12.27 21:17]
+100 sou eu Igor
+
+PCDL, [2026.12.27 21:17]
+[ Foto ]
+
+Erica, [2026.12.27 21:18]
+👏👏
+
+Igor, [2026.12.27 21:18]
+Marsia sou eu Igor
+
+Rui, [2026.12.27 21:19]
+Excelente parabéns pela abertura da primeira loja de experiência 4S da TIMI no Brasil 👏🏻👏🏻
+
+priscila, [2026.12.27 21:20]
+Boa noite
+
+TIMI, [2026.12.27 21:21]
+[ Foto ]
+
+TIMI, [2026.12.27 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e62a9b51e7689eb021be62d651387d5629cac429ce76da0206dd87e4f87be50.png)
+[Contexto 2](../../assets/originals/a08af9245de83e7c1be285cec678a4bc78085177654c15ff6553782e28431a13.png)
+[Contexto 3](../../assets/originals/f4fa7de2600ad08e3be50bc3078e41cc01f88dd2824708399029cf7d6f41aa67.png)
+[Contexto 4](../../assets/originals/7da9d3906938268587a42a1410f4047322dcf2c15c0b04c97f3d715d4e1d6e36.png)
+[Contexto 5](../../assets/originals/889881a2b2fac36a185900adb7f1b4b8164a4ecafc66e72ae33b711da627e6dd.png)
+[Contexto 6](../../assets/originals/99ad1420ffcd43a8ea14292cc648d37b0a19c7e5cb4c4ea46ca90124033fdfa8.png)
+[Contexto 7](../../assets/originals/2444a056a6ea29ef1170e10da71b2b05f7a84b323cd8671b8430043f14b31fa1.png)
+[Contexto 8](../../assets/originals/a1b559280c3192dfc33547ea35d20a29143c1c38a3b96b37444ebf2bd07cbe54.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8d3ab8a5afcf5b30bb9d72fc02de33263f8f80b2ad975f2d7fefe359a74e7943.png)
+
+```text
+Jhenifer, [2026.12.27 21:13]
+[ Foto ]
+
+spagolla, [2026.12.27 21:14]
+[ Vídeo ]
+
+spagolla, [2026.12.27 21:14]
+[ Foto ]
+
+Derick Mendes, [2026.12.27 21:16]
+Boa noite
+
+Jhenifer, [2026.12.27 21:17]
+[ Arquivo : VID_20261227_181546.mp4 ]
+
+Luciana, [2026.12.27 21:17]
+Olá
+
+Igor, [2026.12.27 21:17]
+100 sou eu Igor
+
+PCDL, [2026.12.27 21:17]
+[ Foto ]
+
+Erica, [2026.12.27 21:18]
+👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1b559280c3192dfc33547ea35d20a29143c1c38a3b96b37444ebf2bd07cbe54.png)
+[Contexto 2](../../assets/originals/a3130210d9f88aec58118917ff3d9c5a85f9d8ab59bf73ebae85bc73ad511d43.png)
+[Contexto 3](../../assets/originals/8e0d7bb709aa93a57dfc494581ec11d09474cc81ae0a73d671c559970fa34f5f.png)
+[Contexto 4](../../assets/originals/1dfa07be60e64b02acd419fc4c7a7d730a2eef8a72277f1e1e7e787f6b8d4a32.png)
+[Contexto 5](../../assets/originals/77883547da1ff05b8f52a529758a0f9f5a5faea22c1d4423523b872589d940b6.png)
+[Contexto 6](../../assets/originals/c73f3aa630ad83e1a01ea13f766d065b80b3b6f0fce0ff05a30ccb68520a57cc.png)
+[Contexto 7](../../assets/originals/58762aefa56c2288a6cc7df11183273ad26f9d87565bb256b824039002a96f10.png)
+[Contexto 8](../../assets/originals/8d3ab8a5afcf5b30bb9d72fc02de33263f8f80b2ad975f2d7fefe359a74e7943.png)
+
