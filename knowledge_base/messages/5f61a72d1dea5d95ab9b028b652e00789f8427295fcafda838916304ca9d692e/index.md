@@ -9951,3 +9951,177 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2df498e962c6465f24721584cdab859d9d48a4fc09aac81668f8ac0f9e22f977.png)
 [Contexto 8](../../assets/originals/6adb5b9229939e85f338a441844705599d841ae4e62d90d6780c81820fe1ff8e.png)
 
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/cbe1f11fb1d44c4f7279b128d0f130d3272193bac5e9494307034d37cb45624a.png)
+
+```text
+Fénix Infinity, [2026.12.27 16:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 0,24$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Quintino, [2026.12.27 16:17]
+Esgotado de imediato!
+
+Negrao, [2026.12.27 16:17]
+obrigado
+
+Gustavo Gomes, [2026.12.27 16:17]
+só o tempo que demora já não carrega
+
+ARL &ALA&JP, [2026.12.27 16:18]
+já esgotou
+
+PADRINHO, [2026.12.27 16:18]
+0.92 + os 10 de premio  Parabens
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Fernanda, [2026.12.27 16:18]
+ja esgostou
+
+Licita, [2026.12.27 16:18]
+Esgotado
+
+Gustavo Gomes, [2026.12.27 16:18]
+manda outro
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+ekira, [2026.12.27 16:18]
+Obrigada
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+mariocosta, [2026.12.27 16:18]
+Obrigado    0.02
+
+Marcella Carvalho, [2026.12.27 16:18]
+Não consegui, app demorou muito pra abrir
+
+Fénix Infinity, [2026.12.27 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6adb5b9229939e85f338a441844705599d841ae4e62d90d6780c81820fe1ff8e.png)
+[Contexto 2](../../assets/originals/80664263b46bdb693d6708779fc6e0715ae76d92b02f694a00fa86192e29b833.png)
+[Contexto 3](../../assets/originals/c550641132921e716c1cb9d164e6552ea8db9febba213a1974062de7b31f5303.png)
+[Contexto 4](../../assets/originals/8085fb41eff8ca637a1eed75859a8519ffe675f0f423c67541620e7005bc71e2.png)
+[Contexto 5](../../assets/originals/0db48a38ce29f48adb72fffe11c0dc790ed80e8232a1d5dfa72dad5c719c7e3c.png)
+[Contexto 6](../../assets/originals/27fc7f0b8bfc59d375d844cc235a83689f96fb3d49a5255ed3905a1b4d5c7ba6.png)
+[Contexto 7](../../assets/originals/1d2c7559f2f39784264bd4954b3d09408ea9d2e44257afb8667da9caf1a4401a.png)
+[Contexto 8](../../assets/originals/cbe1f11fb1d44c4f7279b128d0f130d3272193bac5e9494307034d37cb45624a.png)
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/efd6b1059a396a9b954b8798fe3ff74cadff6a9dfb2dbe2e8eccee994862f9ee.png)
+
+```text
+Hernâni, [2026.12.27 16:17]
+[ Foto ]
+
+MORETTO, [2026.12.27 16:17]
+💸💸💸
+
+Afonso Freitas, [2026.12.27 16:17]
+melhor plantar batatas
+
+Eduardo, [2026.12.27 16:17]
+obrigado
+
+MBarber, [2026.12.27 16:17]
+Código nem fez 1 minuto já esgotado?
+
+Gustavo Gomes, [2026.12.27 16:17]
+que isso nem 30 segundos já acabou
+
+Pereira, [2026.12.27 16:17]
+A
+
+Gustavo Gomes, [2026.12.27 16:17]
+poxa manda outro esse não valeu
+
+MORETTO, [2026.12.27 16:17]
+💸💸💸rssss
+
+Lopes, [2026.12.27 16:17]
+esgotado 😅😅
+
+Afonso Freitas, [2026.12.27 16:17]
+meia hora espera e nem 1 cêntimo da
+
+Fénix Infinity, [2026.12.27 16:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 0,24$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Quintino, [2026.12.27 16:17]
+Esgotado de imediato!
+
+Negrao, [2026.12.27 16:17]
+obrigado
+
+Gustavo Gomes, [2026.12.27 16:17]
+só o tempo que demora já não carrega
+
+ARL &ALA&JP, [2026.12.27 16:18]
+já esgotou
+
+PADRINHO, [2026.12.27 16:18]
+0.92 + os 10 de premio  Parabens
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d6924389e8a5eb4e9efb0b546b280a3b690a9119c16ed82d36a4c5b3fec43b6.png)
+[Contexto 2](../../assets/originals/43b5777f68659b77a04489c2a0fdd036a8d62cc177d449f264ded551595c2964.png)
+[Contexto 3](../../assets/originals/0fcb94f95db5e06b0c56cf6dfa12eb1ecf53612cbd9edabb63275e6a93af5b86.png)
+[Contexto 4](../../assets/originals/b96cfa036cdc4c12c191df8fc5e138b40cb7daa94e8b6779b35eed860e0e17f7.png)
+[Contexto 5](../../assets/originals/7812acb7db1b92367e6cd124fb856a52c6af24bae727685fa7341456643d9a01.png)
+[Contexto 6](../../assets/originals/a98cf88793bb50be62d14ba5a7d900b926c270c5258a9b0e571ed22e5065e390.png)
+[Contexto 7](../../assets/originals/ee9798c94eaef02ff8fd5dbc441f0fd81eb4aee5cec3c8b4de00bdbfe6d61fdb.png)
+[Contexto 8](../../assets/originals/efd6b1059a396a9b954b8798fe3ff74cadff6a9dfb2dbe2e8eccee994862f9ee.png)
+
