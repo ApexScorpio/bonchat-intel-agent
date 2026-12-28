@@ -8337,3 +8337,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dea7b00892e4ac4f18553b6789441b740c8a225c01a0e4e8f6f700b85774edbe.png)
 [Contexto 8](../../assets/originals/1c690fecf1f94808484880dba56a32f2b80f9a791801dda91c8b479fa0b457e0.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/47f34f6bd19b63ea8bc55f1f793944ffddaf5a7c6bb7aeaf297b4c376335b3c3.png)
+
+```text
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+Tania Martins, [2026.12.27 12:39]
+obrigada 😃
+
+Alzira, [2026.12.27 12:40]
+O meu amigo juntou-se à TIMI com sucesso como parceiro TIMI e depois vai ganhar rendimentos na TIMI.
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c690fecf1f94808484880dba56a32f2b80f9a791801dda91c8b479fa0b457e0.png)
+[Contexto 2](../../assets/originals/f51a4a54ce0df3f05f91956c6a226ab1cc6a0f4015c54eec8a4633f0ff249e81.png)
+[Contexto 3](../../assets/originals/fe4e43ff69afcfeb11a39fe09a1fda7d5ef3d656802367e0916beb7631a49c51.png)
+[Contexto 4](../../assets/originals/8842d0a7ea447cf1f76f2d3cc1177ada9c0144e9f71bea8b1993273fe7695846.png)
+[Contexto 5](../../assets/originals/57a711470969c42673fb4c64a00fe8c2b96b5645dbc903074b2a908bb705bbd7.png)
+[Contexto 6](../../assets/originals/88493be7011c80c081e28180469dc654bc98b06cc59cf538f6b8d17ea62d53d8.png)
+[Contexto 7](../../assets/originals/56fe599c9dbe73437de0a3e86457c825504ea32b56a2a2acf32898f473a67c1e.png)
+[Contexto 8](../../assets/originals/69371734cd1cc4c4e99596fd7a6f899219c4b6b55b6591f893d5b967cf3c8f13.png)
+[Contexto 9](../../assets/originals/e70a4491e949678bb59bee9ae961697dfb5a9edefaafe568fa639e630dcd4621.png)
+[Contexto 10](../../assets/originals/47f34f6bd19b63ea8bc55f1f793944ffddaf5a7c6bb7aeaf297b4c376335b3c3.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/b9fdf936affe39fc0768f4c28f01f3f537a7d0311ed5a2bb7a1fc4cddb789f0a.png)
+
+```text
+TIMI, [2026.12.27 12:30]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:31]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Alexandra Salvador, [2026.12.27 12:31]
+[ Foto ]
+
+João silva, [2026.12.27 12:37]
+bom dia
+
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+Tania Martins, [2026.12.27 12:39]
+obrigada 😃
+
+Alzira, [2026.12.27 12:40]
+O meu amigo juntou-se à TIMI com sucesso como parceiro TIMI e depois vai ganhar rendimentos na TIMI.
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47f34f6bd19b63ea8bc55f1f793944ffddaf5a7c6bb7aeaf297b4c376335b3c3.png)
+[Contexto 2](../../assets/originals/49183345ad33e0c722ee7413d065000575e79dd15b062b58ca12a3066d9510d8.png)
+[Contexto 3](../../assets/originals/576de6305e53a438a14180186498ce5e22b7b156fd37d1285d61c8c440f30d0e.png)
+[Contexto 4](../../assets/originals/644cd0525359fbfa8c0dcfd47a7f6b8bfb24cea39b66240c7da9ba4f6ccbc0fa.png)
+[Contexto 5](../../assets/originals/31f2ce6f8e11ea383d8965a6e4f2036d455bff79866dd31e5a307f1a2eae0b55.png)
+[Contexto 6](../../assets/originals/260c799c230d964c6ecaa1cc0916c2b9d5d80d9bce696cd970c7bbaecb09f109.png)
+[Contexto 7](../../assets/originals/7454803026f2655189dfe2a96d9ec2d713a5029c3801f0fef878b187b14cd366.png)
+[Contexto 8](../../assets/originals/b9fdf936affe39fc0768f4c28f01f3f537a7d0311ed5a2bb7a1fc4cddb789f0a.png)
+
