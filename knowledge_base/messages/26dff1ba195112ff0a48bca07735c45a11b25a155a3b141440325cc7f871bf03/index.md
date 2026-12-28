@@ -930,3 +930,110 @@ Helena, [2026.12.27 19:26]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/dc50a30ac9d83b2fcda66728a39841c593b916403a9d6c4a87e75121147fe16a.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/42d75781f82ddcb41a4f60565d8b934c8e7425fc2f1b94b7594a897c573c9bf0.png)
+
+```text
+Aires, [2026.12.27 18:42]
+[ Foto ]
+
+Aires, [2026.12.27 18:42]
+Ajudei um membro da equipa a carregar para comprar no MALL
+
+Rodrigo, [2026.12.27 18:58]
+Isso ae
+
+marcus, [2026.12.27 19:01]
+Parabéns
+
+Guilherme, [2026.12.27 19:05]
+ajudei um membro da equipa recarregar para comprar no mall, eu ganho alguma recompensa?
+
+OLIM, [2026.12.27 19:13]
+si deste o teu link para se inscrever  sim
+
+OLIM, [2026.12.27 19:15]
+[ Foto ]
+
+OLIM, [2026.12.27 19:16]
+vai onde diz convite e vai aparecer  ai
+
+RPM, [2026.12.27 19:18]
+[ Foto ]
+
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+Diana, [2026.12.27 19:25]
+[ Foto ]
+
+Diana, [2026.12.27 19:26]
+O novo parceiro da equipa já está pronto para comprar o pacote de boas-vindas para novos membros
+
+Helena, [2026.12.27 19:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc50a30ac9d83b2fcda66728a39841c593b916403a9d6c4a87e75121147fe16a.png)
+[Contexto 2](../../assets/originals/b1f71a8844875408e62175f69095e5a60b104a1677381d64cf925278c28fb5d7.png)
+[Contexto 3](../../assets/originals/51043ed877333c8ab5b934ed8df70fc7cbdc3a7f183a5bf451f64b8e081266c1.png)
+[Contexto 4](../../assets/originals/661d9d8b0d5c0fd9047218fb6af86bfc390274b6d55cf497576f5ce2b862b065.png)
+[Contexto 5](../../assets/originals/18412d094eec1bb3f544ac97eb852b46682cd537964ece863beb3b323d95fe96.png)
+[Contexto 6](../../assets/originals/7b6e9d2e9f43ff9be0a0e30b9198e9a81935299bb6bcd1eab55bcd8caf5d17dc.png)
+[Contexto 7](../../assets/originals/d51daab408e516a62d63a8f57c0becac62658ffef6f3aa1c63b80af2726691b4.png)
+[Contexto 8](../../assets/originals/42d75781f82ddcb41a4f60565d8b934c8e7425fc2f1b94b7594a897c573c9bf0.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/df5317d2c88635d028a6d447bd83278e344b828d4cc91239f8a4725d7b8ced53.png)
+
+```text
+Madalena, [2026.12.27 18:19]
+[ Foto ]
+
+Madalena, [2026.12.27 18:19]
+[ Foto ]
+
+Madalena, [2026.12.27 18:19]
+[ Foto ]
+
+Madalena, [2026.12.27 18:19]
+Olá a todos, quero partilhar uma boa notícia: o meu gestor Alexey notificou-me para comprar os ténis de fibra de carbono. Comprei 2 vezes e hoje vi que o meu capital de 1200 USDT, mais o rendimento de 416 USDT, entrou todo na minha conta. Muito obrigado, Alexey. Os parceiros que ainda não compraram o pacote de boas-vindas para novos membros podem comprá-lo o quanto antes; dentro de 5 dias também poderão receber o capital de 100 USDT mais o rendimento de 40 USDT.
+
+Ana, [2026.12.27 18:34]
+[ Foto ]
+
+Nadisonc7, [2026.12.27 18:42]
+boa tarde
+
+Aires, [2026.12.27 18:42]
+[ Foto ]
+
+Aires, [2026.12.27 18:42]
+Ajudei um membro da equipa a carregar para comprar no MALL
+
+Rodrigo, [2026.12.27 18:58]
+Isso ae
+
+marcus, [2026.12.27 19:01]
+Parabéns
+
+Guilherme, [2026.12.27 19:05]
+ajudei um membro da equipa recarregar para comprar no mall, eu ganho alguma recompensa?
+
+OLIM, [2026.12.27 19:13]
+si deste o teu link para se inscrever  sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fff3c7376f0b553501d163a20a8042c427a2e7312fbb743019ad4cae7f9ff265.png)
+[Contexto 2](../../assets/originals/dae7052d2d690eec2fd2ee1a315593c32dcaa16082069abdcb1d0b8967955469.png)
+[Contexto 3](../../assets/originals/9714b0174b9139d6a42551cba389de499f5b38895c2f6b9e10dbffb6844a5a04.png)
+[Contexto 4](../../assets/originals/fd2dce7ffd4555af0422b8df24fc9d368d10af742c6ac79aad2eba3164f454f7.png)
+[Contexto 5](../../assets/originals/a49e91a19e5838b3a97ec43004cb2d9fdb053d1117854cebc8e7edb98f3598e4.png)
+[Contexto 6](../../assets/originals/68dea06e21d5252eb1e05be5d4235b00138a3c79ccd545124493b938009fec7d.png)
+[Contexto 7](../../assets/originals/426b67720d1001c7f6f2cea61bf9bcc3c8c3405c69fb86fdbd675508b814559e.png)
+[Contexto 8](../../assets/originals/df5317d2c88635d028a6d447bd83278e344b828d4cc91239f8a4725d7b8ced53.png)
+
