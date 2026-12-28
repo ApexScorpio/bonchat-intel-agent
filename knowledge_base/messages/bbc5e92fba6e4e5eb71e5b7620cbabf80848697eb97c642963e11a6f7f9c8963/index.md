@@ -2553,3 +2553,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d462bfca2a44feaad1d1368b5242d6f6b9aea8a6583c28fa62467393971cefc7.png)
 [Contexto 8](../../assets/originals/7201575155d51d75ce753c6247ec223eadaf7013c6e93606a9df4ae1eb7fbb60.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/83488ce3937d007c0061020be3a5fb12a7ed0385a9897cc6e9fd13d6356c0a7d.png)
+
+```text
+Andreia Marques, [2026.12.27 21:08]
+timi086
+
+Aline, [2026.12.27 21:08]
+NÃO PODE SER LETRAS  MINÚSCULAS.
+
+Marlon, [2026.12.27 21:08]
+TIMI002
+
+Vitorino, [2026.12.27 21:08]
+TIMI 097
+
+luiza, [2026.12.27 21:08]
+TIMI016
+
+MGouveia, [2026.12.27 21:08]
+Timi02
+
+Diego, [2026.12.27 21:08]
+TIMI030
+
+Gonçalo, [2026.12.27 21:08]
+TIMI099
+
+maria quintinhas, [2026.12.27 21:08]
+eu  fui a primeira psoa a por 068
+
+Melissa, [2026.12.27 21:08]
+TIMI099
+
+Boy on Fleek, [2026.12.27 21:08]
+Esse número é meu 😅
+
+Sonia, [2026.12.27 21:08]
+Timi032
+
+Daisy, [2026.12.27 21:08]
+TIMI013
+
+MORETTO, [2026.12.27 21:08]
+TIMI040
+
+Denny, [2026.12.27 21:08]
+12
+
+LenaMoreira, [2026.12.27 21:09]
+TIMI001
+
+Igor, [2026.12.27 21:09]
+Timi100
+
+Frank, [2026.12.27 21:09]
+TIMI 018
+
+luiza, [2026.12.27 21:09]
+TIMI062
+
+Márcia Pereira, [2026.12.27 21:09]
+[ Vídeo ]
+
+Sandra Silva, [2026.12.27 21:09]
+TIMI25
+
+Pedro, [2026.12.27 21:09]
+TIME069
+
+Sónia Santos, [2026.12.27 21:09]
+TIMI077
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7201575155d51d75ce753c6247ec223eadaf7013c6e93606a9df4ae1eb7fbb60.png)
+[Contexto 2](../../assets/originals/f0d9df6eccd7a6555edf9a3ede74f3d5d46d21dfda36e564b6abb3a100f05b8a.png)
+[Contexto 3](../../assets/originals/75ce18b925fd189471c09c9c1981c2de734fbf5eab766a8b38780a20efc0b5d8.png)
+[Contexto 4](../../assets/originals/e4987b2b7e6f9098ac1b8f5b33aa8777fe8fcebfb6de652e431b7e353a2206e5.png)
+[Contexto 5](../../assets/originals/5ca1096d5dd3e27db1d1e958d4ee172b22a12135a183aec813db26a929c8d4ac.png)
+[Contexto 6](../../assets/originals/a2e5381ad7f57141a2281047b39e1a46cc1318fe016571c710c408cc088d9ffb.png)
+[Contexto 7](../../assets/originals/9d88bb323aee0343c4a4c30c64ad8ca14a2adf61eb28221e78182e331e72bcdf.png)
+[Contexto 8](../../assets/originals/83488ce3937d007c0061020be3a5fb12a7ed0385a9897cc6e9fd13d6356c0a7d.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/de28086c6f62980d786093edd7daaae20c2facb6dd2b91c49c9520db2fa7d995.png)
+
+```text
+Adaisa, [2026.12.27 21:08]
+timi035
+
+Isaías Jose, [2026.12.27 21:08]
+timi
+
+Ferreira, [2026.12.27 21:08]
+timi68
+
+luiza, [2026.12.27 21:08]
+TIMI037
+
+Elizângela 0linda, [2026.12.27 21:08]
+TiMi004
+
+Nillander, [2026.12.27 21:08]
+TIMI087
+
+simone, [2026.12.27 21:08]
+TIMI100
+
+Costa, [2026.12.27 21:08]
+Já esta escolhido
+
+Lucas, [2026.12.27 21:08]
+TIMI23
+
+ANGELINA GOMEZ, [2026.12.27 21:08]
+TIMI024
+
+maria, [2026.12.27 21:08]
+TIMI068
+
+Olga, [2026.12.27 21:08]
+timi 066
+
+Faria, [2026.12.27 21:08]
+TIMI099
+
+Andreia Marques, [2026.12.27 21:08]
+timi086
+
+Aline, [2026.12.27 21:08]
+NÃO PODE SER LETRAS  MINÚSCULAS.
+
+Marlon, [2026.12.27 21:08]
+TIMI002
+
+Vitorino, [2026.12.27 21:08]
+TIMI 097
+
+luiza, [2026.12.27 21:08]
+TIMI016
+
+MGouveia, [2026.12.27 21:08]
+Timi02
+
+Diego, [2026.12.27 21:08]
+TIMI030
+
+Gonçalo, [2026.12.27 21:08]
+TIMI099
+
+maria quintinhas, [2026.12.27 21:08]
+eu  fui a primeira psoa a por 068
+
+Melissa, [2026.12.27 21:08]
+TIMI099
+
+Boy on Fleek, [2026.12.27 21:08]
+Esse número é meu 😅
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83488ce3937d007c0061020be3a5fb12a7ed0385a9897cc6e9fd13d6356c0a7d.png)
+[Contexto 2](../../assets/originals/49b0171f759f21c9902f0bfd0cdfa820d18424d43033a4e5ccb1afdb4a31386f.png)
+[Contexto 3](../../assets/originals/1fd6b8feebdf0f484ac41e1a25c7a407547e55ea564a66a682a172fb9d2d3979.png)
+[Contexto 4](../../assets/originals/bf069e108eff8019916f7668c6aa4877e6c992b0f8f8be1372e28f9e281015ba.png)
+[Contexto 5](../../assets/originals/99f3b2a5ea6b3957201f930797230b916ca799bc2ce6952a83c3d0c568e8dc96.png)
+[Contexto 6](../../assets/originals/8a2317b24a123e2c28c01c5b7df02fa4a99aab25361682f1bca43d73ed7f86ad.png)
+[Contexto 7](../../assets/originals/5b6ca1c229ed0149eda8054596ece878b96d8007e2764347c70ca39c9edcffcc.png)
+[Contexto 8](../../assets/originals/de28086c6f62980d786093edd7daaae20c2facb6dd2b91c49c9520db2fa7d995.png)
+
