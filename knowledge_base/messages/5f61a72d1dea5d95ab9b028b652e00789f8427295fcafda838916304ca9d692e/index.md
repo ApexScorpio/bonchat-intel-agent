@@ -12759,3 +12759,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/68b64cfa83834f6534caf60c7b35666afc9043258a9c56cc78b3c041c8097d2e.png)
 [Contexto 8](../../assets/originals/805914586ac35ee6e6220b0b31feec171dd4a59c3c8506a9f3dee3fc91edf27c.png)
 
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/1dfcdec9ef1df5fa7d85a5bf526a8f6e0508ad901e78f7cad36db616cb670cfb.png)
+
+```text
+Guilherme, [2026.12.27 16:13]
+c
+
+Aline Brandão, [2026.12.27 16:13]
+B
+
+Gabriel Freitas, [2026.12.27 16:13]
+c
+
+Ana Clara, [2026.12.27 16:13]
+B
+
+Edu, [2026.12.27 16:13]
+c
+
+Karyn, [2026.12.27 16:13]
+c
+
+Bruno Cardoso, [2026.12.27 16:13]
+a..b .c
+
+Tortosa, [2026.12.27 16:13]
+B
+
+Simoes1974, [2026.12.27 16:13]
+C
+
+Dione, [2026.12.27 16:13]
+c
+
+Ferr.:, [2026.12.27 16:13]
+Todos
+
+cardoso, [2026.12.27 16:13]
+A
+
+Telma, [2026.12.27 16:13]
+C
+
+Hugo C., [2026.12.27 16:13]
+Todas
+
+ekira, [2026.12.27 16:13]
+Os 3
+
+FSousa, [2026.12.27 16:13]
+a e c
+
+Tiago, [2026.12.27 16:13]
+A
+
+Ana Mafalda, [2026.12.27 16:13]
+C
+
+Negrao, [2026.12.27 16:13]
+c
+
+Omar, [2026.12.27 16:13]
+B
+
+Neia, [2026.12.27 16:13]
+C
+
+godoi, [2026.12.27 16:13]
+B
+
+Cardoso, [2026.12.27 16:13]
+b
+
+Paula, [2026.12.27 16:13]
+Todas
+
+Hernani, [2026.12.27 16:13]
+A B C
+
+Zuleica, [2026.12.27 16:13]
+a
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/805914586ac35ee6e6220b0b31feec171dd4a59c3c8506a9f3dee3fc91edf27c.png)
+[Contexto 2](../../assets/originals/4944d5a5ece73fa3d291877d99209f13e770d9c9bb02c6bcfebba0aefbd69fb4.png)
+[Contexto 3](../../assets/originals/bde5a5a27a9b747d110a701ed0fad39f0bd5be5345410e775219e0a092ef95a0.png)
+[Contexto 4](../../assets/originals/dc585672d0cf199ae891a71211ce95e25f86c20615f6ec888b5b7f871e445834.png)
+[Contexto 5](../../assets/originals/23b09eae7372278ada7211e98433cc8de4ed1760e489544214a2b9a8cdadca87.png)
+[Contexto 6](../../assets/originals/fe0eb0c124dcf7ac9db31df952719dfe348aa3813189ac6fea22734b1bde93ed.png)
+[Contexto 7](../../assets/originals/20843c343346c4a11f93988d40129c68275f991f31e43109139760c64cf1d467.png)
+[Contexto 8](../../assets/originals/1dfcdec9ef1df5fa7d85a5bf526a8f6e0508ad901e78f7cad36db616cb670cfb.png)
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/2bff143d9237fe83b4c72a6729ad8823ef5b1d94edc6e83bb96b5244a71d0cbb.png)
+
+```text
+figueira, [2026.12.27 16:13]
+b
+
+MJ Pires, [2026.12.27 16:13]
+B
+
+Mily, [2026.12.27 16:13]
+C
+
+Anabela Pires, [2026.12.27 16:13]
+C
+
+Sergio Santos, [2026.12.27 16:13]
+B
+
+Tiago Vila Nova, [2026.12.27 16:13]
+B
+
+monteiro dos reis, [2026.12.27 16:13]
+c
+
+costa, [2026.12.27 16:13]
+A
+
+Alicia, [2026.12.27 16:13]
+C
+
+Jesus, [2026.12.27 16:13]
+A
+
+ira, [2026.12.27 16:13]
+c
+
+Rosani, [2026.12.27 16:13]
+c
+
+Joana Figueira, [2026.12.27 16:13]
+b
+
+rhuan, [2026.12.27 16:13]
+c
+
+Guilherme, [2026.12.27 16:13]
+c
+
+Aline Brandão, [2026.12.27 16:13]
+B
+
+Gabriel Freitas, [2026.12.27 16:13]
+c
+
+Ana Clara, [2026.12.27 16:13]
+B
+
+Edu, [2026.12.27 16:13]
+c
+
+Karyn, [2026.12.27 16:13]
+c
+
+Bruno Cardoso, [2026.12.27 16:13]
+a..b .c
+
+Tortosa, [2026.12.27 16:13]
+B
+
+Simoes1974, [2026.12.27 16:13]
+C
+
+Dione, [2026.12.27 16:13]
+c
+
+Ferr.:, [2026.12.27 16:13]
+Todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43dec4738e7966ef4cdab4b8e149eafcc82e91501da855057f5b5e4abe7d5163.png)
+[Contexto 2](../../assets/originals/11734d28498dce66938d377fe355fd02357b0240476440f854f16ecb1df7ff41.png)
+[Contexto 3](../../assets/originals/0c589429cbd1ee09061566fb75f5d4ff9ccd59b36b6ac1dba2335821f5696c26.png)
+[Contexto 4](../../assets/originals/d5d6bc51c80ea9e9974f0990e2b74f240ab9696af2168accf1f76332a5688863.png)
+[Contexto 5](../../assets/originals/9970998a2d5115f48c4d555ff32fdc4b035d0b119aae2b5ca33f231cdb347192.png)
+[Contexto 6](../../assets/originals/657af8b95754c3e64b1af01d4a463af778e4f95178c353a0525173136c615c7c.png)
+[Contexto 7](../../assets/originals/a619eb0b0874c88e676babec270ad0128d2511ffd5c1cc7f932fc4cb1a264b86.png)
+[Contexto 8](../../assets/originals/2bff143d9237fe83b4c72a6729ad8823ef5b1d94edc6e83bb96b5244a71d0cbb.png)
+
