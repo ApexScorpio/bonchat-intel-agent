@@ -4922,3 +4922,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc2fd8dd6f3a347fd3e8a958349d827e077841887f8286c1ef59b93f08ac30a7.png)
 [Contexto 8](../../assets/originals/a55023d759ef9ec5b5117b797539afb56adb942ba93a9626157bdd7d2df82023.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/5af919b89d822dce9ebaf93e096352bb910be2a35a52ed54ff2d7b42d60216af.png)
+
+```text
+lucio, [2026.12.27 21:01]
+presente para mais uma reunião
+
+Vady, [2026.12.27 21:01]
+Boa noite
+
+Elizângela 0linda, [2026.12.27 21:01]
+boa noite
+
+Samuel, [2026.12.27 21:01]
+boa noite, presente
+
+Laura, [2026.12.27 21:01]
+boa noite
+
+Sílvia Diogo, [2026.12.27 21:01]
+Atenção 
+Vamos a mais uma roda da sorte?
+Não se esqueçam a ver como é para escrever corretamente o número para ser válido.
+Tenham atenção ao que a Márcia escreve 
+Boa sorte a todos 🍀
+
+Michele, [2026.12.27 21:01]
+boa noite, presente
+
+Laura, [2026.12.27 21:01]
+boa noite, presente
+
+Hugo, [2026.12.27 21:01]
+boa noite, presente
+
+Afonso, [2026.12.27 21:01]
+ola
+
+Cristina, [2026.12.27 21:01]
+boa noite, presente
+
+Afonso, [2026.12.27 21:01]
+ca estou
+
+Naldo Souza, [2026.12.27 21:01]
+boa noite
+
+Kees, [2026.12.27 21:01]
+Presente.
+
+Aliona, [2026.12.27 21:01]
+Eu também estão
+
+Zuleica, [2026.12.27 21:01]
+Boa noite
+
+Adaisa, [2026.12.27 21:02]
+boa noite
+
+fernanda, [2026.12.27 21:02]
+Boa noite
+
+catia, [2026.12.27 21:02]
+boa noite
+
+Andreia Lima, [2026.12.27 21:02]
+boa noite
+
+Max, [2026.12.27 21:02]
+presente
+
+Irailde, [2026.12.27 21:02]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/376136470cee2aa59c7053a8b5202405de74697fd11bfd265e237572a3656bc3.png)
+[Contexto 2](../../assets/originals/ac77806e5cf71cfd134ea1fe7e0dd252b01ae24e3c2f1c1c8cd881aa78880aa0.png)
+[Contexto 3](../../assets/originals/b205f5867fa53b25b6da17a66dbfab70d4e739476248b081e01946136bc1db13.png)
+[Contexto 4](../../assets/originals/3ab4c215b346e73c6fe9ae868c8406953475b415fc5b047789d0491ba326a8aa.png)
+[Contexto 5](../../assets/originals/e5fc110676ad1b7177b39904f069a9b87c62c79072466772796f67028d4da7b0.png)
+[Contexto 6](../../assets/originals/bc0d410b530fb459349d2e413244229f0f7845073c06d067b879e6388ce54f67.png)
+[Contexto 7](../../assets/originals/236ab597b554c1feb2c4d44258a5c12c0bdcac078c1ae07b5ab0eaa540a1c586.png)
+[Contexto 8](../../assets/originals/5af919b89d822dce9ebaf93e096352bb910be2a35a52ed54ff2d7b42d60216af.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/e88667db9e69cf79ac618ec402fab48d6de4bfd6b56010e0cf3daef8463d6be4.png)
+
+```text
+TIMI, [2026.12.27 21:01]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+
+isabel pereira, [2026.12.27 21:01]
+Presente
+
+Nuno Ferreira TIMI, [2026.12.27 21:01]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.27 21:01]
+boa noite, presente
+
+Sílvia Diogo, [2026.12.27 21:01]
+é diferente
+
+Avelina Cobn8, [2026.12.27 21:01]
+Boa noite
+
+Max, [2026.12.27 21:01]
+diferente...segue as regras q a Márcia vai dar
+
+lucio, [2026.12.27 21:01]
+presente para mais uma reunião
+
+Vady, [2026.12.27 21:01]
+Boa noite
+
+Elizângela 0linda, [2026.12.27 21:01]
+boa noite
+
+Samuel, [2026.12.27 21:01]
+boa noite, presente
+
+Laura, [2026.12.27 21:01]
+boa noite
+
+Sílvia Diogo, [2026.12.27 21:01]
+Atenção 
+Vamos a mais uma roda da sorte?
+Não se esqueçam a ver como é para escrever corretamente o número para ser válido.
+Tenham atenção ao que a Márcia escreve 
+Boa sorte a todos 🍀
+
+Michele, [2026.12.27 21:01]
+boa noite, presente
+
+Laura, [2026.12.27 21:01]
+boa noite, presente
+
+Hugo, [2026.12.27 21:01]
+boa noite, presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3676c364ae38169f3e5e9275857994a3fb131943aa9903aa03fdb9c1e95262c.png)
+[Contexto 2](../../assets/originals/a1653e539ae5bfb704b272e1ad58e31fc291f711c3554dfbf970b3ddb8ac5f5b.png)
+[Contexto 3](../../assets/originals/c779c52c150846e2245c0a19dc4300912c8d165c2e50053030e31cbb0fadcc75.png)
+[Contexto 4](../../assets/originals/d35ab753d40251122f8d39a2ba8d477cf2fe80b9a6bd77301662bccc527040d5.png)
+[Contexto 5](../../assets/originals/220e87e5ea191e267dc1b3af7975c8c461d98f630d2038c0ab2afd93f4dec7d3.png)
+[Contexto 6](../../assets/originals/691fe1de879d9ead1d857e8a81f9a02d22f5a17f746e8038ebe10617dabafcc1.png)
+[Contexto 7](../../assets/originals/6f42ea2d7585519ba3da91499adf063c9e5285439f2118f315517467ff68cb45.png)
+[Contexto 8](../../assets/originals/e88667db9e69cf79ac618ec402fab48d6de4bfd6b56010e0cf3daef8463d6be4.png)
+
