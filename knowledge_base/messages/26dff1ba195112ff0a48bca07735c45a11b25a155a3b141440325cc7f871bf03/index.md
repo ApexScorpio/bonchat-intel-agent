@@ -2046,3 +2046,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/363336690584a2f649ebb62f32130cf9cc0e837f6349fe07d9562c2e282b2100.png)
 [Contexto 8](../../assets/originals/3e43dc943fbee614e6f2b129d29e49b6909cff3d5325690ed593c4e777bb4811.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/37f20f7d1b191d00f98711bd0e8be7cdffca79ef27867171e7d65854c7b36a33.png)
+
+```text
+PROSPERA, [2026.12.27 12:05]
+[ Foto ]
+
+Idalina, [2026.12.27 12:05]
+[ Arquivo : photo_2026-12-27_12-02-42.jpg ]
+
+PROSPERA, [2026.12.27 12:05]
+Preciso de ajuda
+
+TIMI Mall — Administrador, [2026.12.27 12:06]
+Pode dizer-me qual é a sua questão.
+
+PROSPERA, [2026.12.27 12:06]
+Meu gestor é o James VoiceOver
+
+Rosana Sousa, [2026.12.27 12:06]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:06]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:06]
+[ Foto ]
+
+Matilde, [2026.12.27 12:07]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:07]
+Aparece não concluído
+
+TIMI Mall — Administrador, [2026.12.27 12:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e43dc943fbee614e6f2b129d29e49b6909cff3d5325690ed593c4e777bb4811.png)
+[Contexto 2](../../assets/originals/a48174300415e81b7a1fc872dd5a28cf0380d9e3138737e5f9bbac4ea0dfa4ed.png)
+[Contexto 3](../../assets/originals/51fdcc9c53d6728c61e835df1f2d19d0028115870ed78c87eaa5c294464925c2.png)
+[Contexto 4](../../assets/originals/37a3881c286629a46a960f530c0469c0090611340b05da427e25cb1149e319a3.png)
+[Contexto 5](../../assets/originals/f8f3e43c0fa140b31e5e8924963293c7b42ec92fbbf050f173c4593a968f29a9.png)
+[Contexto 6](../../assets/originals/dff2952d9d63f1ba10b594e2f769b29b51f6425ae0e6f229fb5ef905eb2579a6.png)
+[Contexto 7](../../assets/originals/48dedeaee0f3ee00def1b40a87ee0e672ed0a09f7fd4625fbb98169d7716fdff.png)
+[Contexto 8](../../assets/originals/37f20f7d1b191d00f98711bd0e8be7cdffca79ef27867171e7d65854c7b36a33.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/d58d01ae7d2c9f47d1d56e953a564fe39b47412aa0f3a5e7d910eaa0d9eef4c7.png)
+
+```text
+Alzira, [2026.12.27 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:04]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:05]
+Por favor bom dia
+
+PROSPERA, [2026.12.27 12:05]
+O
+Meu deu errado
+
+PROSPERA, [2026.12.27 12:05]
+Alguém
+Pode me ajudar
+
+Daniel, [2026.12.27 12:05]
+[ Foto ]
+
+Idalina, [2026.12.27 12:05]
+[ Arquivo : photo_2026-12-27_12-02-41.jpg ]
+
+Idalina, [2026.12.27 12:05]
+Emprestei 100 USDT ao meu L1 para ajudá-lo a comprar o pacote de boas-vindas para novos membros.
+
+PROSPERA, [2026.12.27 12:05]
+[ Foto ]
+
+Idalina, [2026.12.27 12:05]
+[ Arquivo : photo_2026-12-27_12-02-42.jpg ]
+
+PROSPERA, [2026.12.27 12:05]
+Preciso de ajuda
+
+TIMI Mall — Administrador, [2026.12.27 12:06]
+Pode dizer-me qual é a sua questão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35cba20e4387c21de168126a32c0d546e84819f0de34e34ef6abe887ce798c8e.png)
+[Contexto 2](../../assets/originals/9255583842aeb95c4319bdbf34c93a651f692d5f4ab3c3024c9fcb590670cc94.png)
+[Contexto 3](../../assets/originals/960f69db0924ffedf6b1a7c8731b626767d307e809af2f77dd22bdc6f0786034.png)
+[Contexto 4](../../assets/originals/e0915801cf08c5737ceeed4e46f14f73cee29e0706c8538a9a4cf20900a9f734.png)
+[Contexto 5](../../assets/originals/ba47dac02063331488ba0477b64e28cbea3cd500581a88adfd7a88774e0c570f.png)
+[Contexto 6](../../assets/originals/d2c703b0f1a615cdeabae3ab365a15461119e83955eb6182163a21cf348937a0.png)
+[Contexto 7](../../assets/originals/07c9ab503db4a908488476796bbf271737dc7aae8039ad1a5e02aee58a694a02.png)
+[Contexto 8](../../assets/originals/d58d01ae7d2c9f47d1d56e953a564fe39b47412aa0f3a5e7d910eaa0d9eef4c7.png)
+
