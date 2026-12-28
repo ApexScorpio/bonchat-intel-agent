@@ -4617,3 +4617,89 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/3b08b8529cc1d3000f0ce84e3ab525df6400f8ad1afc411f5d8dc280ac0e5000.png)
 [Contexto 10](../../assets/originals/4f5cef62e830c98b5098db0581209876fb4b5134a5245a222c95e742f3a7a0d5.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/91951f4547909257f04e121aa89c8036d908f5f0e948e1dd9aa28f3bb6b6d1a7.png)
+
+```text
+Carol, [2026.12.27 20:51]
+[ Foto ]
+
+iris, [2026.12.27 20:51]
+👏👏👏👏👏
+
+Diego, [2026.12.27 20:51]
+boa noite
+
+Mily, [2026.12.27 20:51]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f5cef62e830c98b5098db0581209876fb4b5134a5245a222c95e742f3a7a0d5.png)
+[Contexto 2](../../assets/originals/b86c6fd73f5efe69ee33fb00892019fbbfa11c095e7803f1d34889c2728cce63.png)
+[Contexto 3](../../assets/originals/61b44808d46ba17796b2bd4e7e438159678a73114670054bb7ff006d14d33a81.png)
+[Contexto 4](../../assets/originals/5e9e9614d061964f0c122f11cb8dc30a411eec14e9b293f607d2546353efb85d.png)
+[Contexto 5](../../assets/originals/e20abfb203e9c1d13202a307288b986cdde341f6f5ff0dbad090b58dd06f93ab.png)
+[Contexto 6](../../assets/originals/22b431e001835197ba0a5894f037ee13a2d9014730a8be7960032e2c8344bfe9.png)
+[Contexto 7](../../assets/originals/6f919f4e0119718cef9d2186227f1e18e8c217357f5cc9ab008f1f82eb99b932.png)
+[Contexto 8](../../assets/originals/91951f4547909257f04e121aa89c8036d908f5f0e948e1dd9aa28f3bb6b6d1a7.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/a7c26d7f37b9a8749c1be5c401ed2d3fb13a984a389284cacc97e4ac72260212.png)
+
+```text
+Eduardo, [2026.12.27 20:50]
+[ Foto ]
+
+marcus, [2026.12.27 20:50]
+Boa noite
+
+Mariana, [2026.12.27 20:50]
+alguém sabe me informar se é preciso declarar o dinheiro da TIMI para o governo?
+
+pedrini, [2026.12.27 20:50]
+boa noite
+
+Mily, [2026.12.27 20:50]
+[ Foto ]
+
+Santos, [2026.12.27 20:51]
+boa noite
+
+Carol, [2026.12.27 20:51]
+[ Foto ]
+
+iris, [2026.12.27 20:51]
+👏👏👏👏👏
+
+Diego, [2026.12.27 20:51]
+boa noite
+
+Mily, [2026.12.27 20:51]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91951f4547909257f04e121aa89c8036d908f5f0e948e1dd9aa28f3bb6b6d1a7.png)
+[Contexto 2](../../assets/originals/835dbea8fe6d67b2ea718ffc4791385334deb3c07c93d0f27a54c98015628fd6.png)
+[Contexto 3](../../assets/originals/2ff62091b38c62f77e43404b2548fb416bd2a02dcb410911c3f69589837787f4.png)
+[Contexto 4](../../assets/originals/04a43f409f6f607fdf9fab6206590b724f12b9385d3e0c36930f0b2dc2a46641.png)
+[Contexto 5](../../assets/originals/aa0379b9bbbfa936c957bcb8ab49649e686a51748d9317578df90e7c130b7594.png)
+[Contexto 6](../../assets/originals/a845b66b61e5fb996a66959b0d50d67a168ad3b53bde482d902bfcbb13d21ddd.png)
+[Contexto 7](../../assets/originals/b06e7fce246dfc8686d3637976143816d7ce5737af059a3c691f3f77571d7e16.png)
+[Contexto 8](../../assets/originals/a7c26d7f37b9a8749c1be5c401ed2d3fb13a984a389284cacc97e4ac72260212.png)
+
