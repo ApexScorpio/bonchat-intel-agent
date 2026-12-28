@@ -5809,3 +5809,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2f4b62485b39db64cad63fe26b78b539dd6e56b7d3d9ef1e1746e6487affb3a.png)
 [Contexto 8](../../assets/originals/21d9459d98f230a89ba7f71594101d92ce4a883ef0a9a1408b461d23ff37c05e.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/feb97936b6023658d1bcb3abc52716be8f12cdde90a2b75a342e493f2968f2f5.png)
+
+```text
+nunes, [2026.12.27 20:08]
+[ Foto ]
+
+Silva, [2026.12.27 20:08]
+presente
+
+nunes, [2026.12.27 20:08]
+boa noite
+
+Inaldo Paquete, [2026.12.27 20:08]
+Boa noite a todos da equipe TIMI
+
+MLAurich, [2026.12.27 20:08]
+[ Foto ]
+
+Ncono, [2026.12.27 20:09]
+presente
+
+Francisco, [2026.12.27 20:09]
+presente
+
+Hernane paquete, [2026.12.27 20:09]
+Olá, boa noite
+
+Carlosh3, [2026.12.27 20:09]
+presente
+
+gleide, [2026.12.27 20:09]
+Presente
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21d9459d98f230a89ba7f71594101d92ce4a883ef0a9a1408b461d23ff37c05e.png)
+[Contexto 2](../../assets/originals/032d97171627fc09e2b4034f115dd39d1afffc47c582bb9be56da938e09fb8e4.png)
+[Contexto 3](../../assets/originals/963f8893ad8366f530c4bb6081a95a92e396d28dee99bca2938b4aefee6c6708.png)
+[Contexto 4](../../assets/originals/81e0d85e043257607883dd3b9a8edb51e09c9e1aa2c0a8c16396554b15c953ff.png)
+[Contexto 5](../../assets/originals/24388c61d3a84649a5e5234ccc0d95b43553ba9df788424131942926e2780a7e.png)
+[Contexto 6](../../assets/originals/cb052d4e2c26dca13a56a8422835033b3355d031faca9d8d526e19c39acc739d.png)
+[Contexto 7](../../assets/originals/94778ed6567a2436fafe79eac3dd1ffc80a43c1e3ecf2e335e8427617a58728e.png)
+[Contexto 8](../../assets/originals/feb97936b6023658d1bcb3abc52716be8f12cdde90a2b75a342e493f2968f2f5.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/30267812dc7494bfa8a7724e00741ec8651e618c984204614c623d1b3112ea2b.png)
+
+```text
+Maria Eduarda, [2026.12.27 20:07]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:07]
+presente
+
+Eduardo, [2026.12.27 20:08]
+[ Foto ]
+
+nunes, [2026.12.27 20:08]
+[ Foto ]
+
+Silva, [2026.12.27 20:08]
+presente
+
+nunes, [2026.12.27 20:08]
+boa noite
+
+Inaldo Paquete, [2026.12.27 20:08]
+Boa noite a todos da equipe TIMI
+
+MLAurich, [2026.12.27 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38aa794a1f346216fc1cd53df19e7687014e7cec2c0afc2c8c9274b7b5d965c6.png)
+[Contexto 2](../../assets/originals/71065853d05796c981d4267291578af1a889dba99eca6f687fbd8f57b03ad9e8.png)
+[Contexto 3](../../assets/originals/55486e64b933419f9f42a60771babe74c3564b9dd777c03450dfb24058150661.png)
+[Contexto 4](../../assets/originals/e20ef66280db8d10d731698dba36a5dedd5b5300ea9fc96b0249261938a2b222.png)
+[Contexto 5](../../assets/originals/e7cd84779e880bcfc4b04aa28d0e05e93ce8d2cc814a72530df3753e20c7f49a.png)
+[Contexto 6](../../assets/originals/6c953fb7e83a5ea15d6aa4774b9767ec96e88b79c06798ad0603e1624d161d9b.png)
+[Contexto 7](../../assets/originals/08b0a796910220404e4dec06702db72e26c2154d2a3d3aa3c242f80946b33cb8.png)
+[Contexto 8](../../assets/originals/30267812dc7494bfa8a7724e00741ec8651e618c984204614c623d1b3112ea2b.png)
+
