@@ -10886,3 +10886,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d002ec8ab1df627280336aea6da2e35c8ded6951ff8bb4ee7b10b04385f5a749.png)
 [Contexto 8](../../assets/originals/fd0f435a9c9c2c01c8fa944bb558c4280db6dea5ecb90fe5dcb01a7f0ec22b9e.png)
 
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/b78669720edea4a91789a8225252f77d6a9b469bc360ae47d4cf4021fc2d39f1.png)
+
+```text
+vinicius, [2026.12.27 16:15]
+Ok
+
+IA, [2026.12.27 16:15]
+Ok
+
+costa, [2026.12.27 16:15]
+Certo
+
+nunes, [2026.12.27 16:15]
+Ok
+
+MBarber, [2026.12.27 16:15]
+Ok
+
+TIMI, [2026.12.27 16:15]
+Número da sorte de hoje:  698369 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Jessica, [2026.12.27 16:15]
+Ok
+
+Paula Ferreira, [2026.12.27 16:15]
+É pena não podermos comprar novamente o pacote de boas vindas
+
+Moraes, [2026.12.27 16:15]
+Perfeito
+
+Max, [2026.12.27 16:15]
+ok
+
+edmundosacuienga, [2026.12.27 16:15]
+Ok
+
+Negrao, [2026.12.27 16:15]
+ok obrigado
+
+Diane, [2026.12.27 16:16]
+Ok
+
+Marie, [2026.12.27 16:16]
+Ok
+
+ARL &ALA&JP, [2026.12.27 16:16]
+ok
+
+Ketiene, [2026.12.27 16:16]
+1.19
+
+TIMI, [2026.12.27 16:16]
+😂😂😂😂
+
+Licita, [2026.12.27 16:16]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd0f435a9c9c2c01c8fa944bb558c4280db6dea5ecb90fe5dcb01a7f0ec22b9e.png)
+[Contexto 2](../../assets/originals/ad889a6b5cb727fdce54c9e535839410669c2755132a933cd8a570c5bfe36321.png)
+[Contexto 3](../../assets/originals/b044c52946ec13043f4772a75038eb3f9483e98a79117c9e015592988193a93c.png)
+[Contexto 4](../../assets/originals/8b711394891694572ad5f4150b5a1b2cd50cb93c027c86a7feb3fb417ae83fe7.png)
+[Contexto 5](../../assets/originals/3be5361e6a6e5af839fa7e15f4792816f3040474b439935beef0cc846a6a0fbe.png)
+[Contexto 6](../../assets/originals/d12cd289a00314a1ce12ed261f5e5381aab32c64072c09817f193607623234b7.png)
+[Contexto 7](../../assets/originals/96dfc2f491fd39f51defcb928ab777414da24de6406f20a739d933e0ed69c05e.png)
+[Contexto 8](../../assets/originals/b78669720edea4a91789a8225252f77d6a9b469bc360ae47d4cf4021fc2d39f1.png)
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/673eb2d9bbb84acf5345a4ea2ed90a2e816a03ea364b41847b193e69134ec9d4.png)
+
+```text
+Iwurgue, [2026.12.27 16:15]
+ok
+
+Ana Cunha, [2026.12.27 16:15]
+certo
+
+Afonso Freitas, [2026.12.27 16:15]
+ok
+
+MBarber, [2026.12.27 16:15]
+Pk
+
+Dias, [2026.12.27 16:15]
+ok
+
+TIMI, [2026.12.27 16:15]
+Número da sorte de hoje:  698369 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Lucas Santos, [2026.12.27 16:15]
+Obrigado 🙏🏾
+
+Macedo, [2026.12.27 16:15]
+Ok
+
+Edu, [2026.12.27 16:15]
+ik
+
+Psilva, [2026.12.27 16:15]
+ok
+
+MBarber, [2026.12.27 16:15]
+Ol
+
+figueira, [2026.12.27 16:15]
+compreendido
+
+vinicius, [2026.12.27 16:15]
+Ok
+
+IA, [2026.12.27 16:15]
+Ok
+
+costa, [2026.12.27 16:15]
+Certo
+
+nunes, [2026.12.27 16:15]
+Ok
+
+MBarber, [2026.12.27 16:15]
+Ok
+
+TIMI, [2026.12.27 16:15]
+Número da sorte de hoje:  698369 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Jessica, [2026.12.27 16:15]
+Ok
+
+Paula Ferreira, [2026.12.27 16:15]
+É pena não podermos comprar novamente o pacote de boas vindas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b78669720edea4a91789a8225252f77d6a9b469bc360ae47d4cf4021fc2d39f1.png)
+[Contexto 2](../../assets/originals/2e96b4018c8009140e49c1f295afe034a635fc72d2e89961644fa3faad0edf0a.png)
+[Contexto 3](../../assets/originals/a5c558391aa8ce14d132a5b9b852404a2aeee1387c794a2f90969f501ff6712c.png)
+[Contexto 4](../../assets/originals/eb15fbd5773627ca5cad384377a8261d9473766d0bfaf13ead7b4f91f5c8cd62.png)
+[Contexto 5](../../assets/originals/594d369d57e2f86f0d50a42389b883d054b90d2b3abf0fd1af441a12fe35a986.png)
+[Contexto 6](../../assets/originals/6082e6b8916f73d1b74b9336768ff3ccba01a9a6633df72be652e4ce5ee3c3c7.png)
+[Contexto 7](../../assets/originals/6222a3986085fbf4baae885e2e374d70d310c508c37a8e4b101e707d9e682f14.png)
+[Contexto 8](../../assets/originals/673eb2d9bbb84acf5345a4ea2ed90a2e816a03ea364b41847b193e69134ec9d4.png)
+
