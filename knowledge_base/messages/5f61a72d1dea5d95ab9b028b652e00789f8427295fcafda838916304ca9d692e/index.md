@@ -1027,3 +1027,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4be1dbe71f39f4e92f993a766dcf56fe7ee60e7e67027fabb74bc80c09a64696.png)
 [Contexto 8](../../assets/originals/6e7e6b97b6b75553f25c551175c512d98e02c6fcf1c43b19a86bec092c0db85b.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4e70024ff00031057ea7f80050a3d6a8d597946afbae3311b813d53aa9e0f122.png)
+
+```text
+Ale, [2026.12.27 22:14]
+[ Foto ]
+
+Ale, [2026.12.27 22:14]
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+Continuamos a expandir a presença da TIMI no mercado, estabelecendo novas parcerias com os comerciantes locais e aumentando continuamente a notoriedade da nossa marca.
+
+Juntos, vamos trabalhar para dar à TIMI uma presença cada vez mais forte e criar novas oportunidades de desenvolvimento no mercado brasileiro! 🤝
+
+Sandro, [2026.12.27 22:14]
+Boa noite
+
+ianna, [2026.12.27 22:14]
+[ Foto ]
+
+Mateus, [2026.12.27 22:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c08fe0d73ad542bca12a0aa5a10b694817e8ee6f348338733e6d1db7476e2082.png)
+[Contexto 2](../../assets/originals/a13ed1af0449523ae570e3d60f268af433e863ec4700786689a8c6b9039add50.png)
+[Contexto 3](../../assets/originals/2d55fb5b79d69aefde1f1eb79ee370ed7c5fb1cf7517ec697bfe45e98dc767b0.png)
+[Contexto 4](../../assets/originals/0b4a9723e579281b4e60df7bdb4cb8e20955446ce1f06cfddc0d469ba789a225.png)
+[Contexto 5](../../assets/originals/eda838905a288803a5f2f82196f7c7de0af9896e747436dbd11c999f92161e6d.png)
+[Contexto 6](../../assets/originals/a636d64d024736e8ae9d6b3df1b20897425a7714f7f6bbce101168968d2f2801.png)
+[Contexto 7](../../assets/originals/b8517718e5eeef3891ddfb7da678d7eeb518bda759c8c70aab52925f8989d4cb.png)
+[Contexto 8](../../assets/originals/4e70024ff00031057ea7f80050a3d6a8d597946afbae3311b813d53aa9e0f122.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/90e865fdfb2d05e773f76350250da62a9b43fb4c3cbe78ced5bca6b8a6fc1ad3.png)
+
+```text
+Doriel, [2026.12.27 22:14]
+[ Foto ]
+
+Gomes Sanca, [2026.12.27 22:14]
+Como enviar mensagem no privado
+
+Macajo, [2026.12.27 22:14]
+[ Foto ]
+
+Ale, [2026.12.27 22:14]
+[ Foto ]
+
+Ale, [2026.12.27 22:14]
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+Continuamos a expandir a presença da TIMI no mercado, estabelecendo novas parcerias com os comerciantes locais e aumentando continuamente a notoriedade da nossa marca.
+
+Juntos, vamos trabalhar para dar à TIMI uma presença cada vez mais forte e criar novas oportunidades de desenvolvimento no mercado brasileiro! 🤝
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2da961f089aa43971fd89d295b56a30f76c00d099b0e2888d9fdaada5817d4d8.png)
+[Contexto 2](../../assets/originals/94f84c73a6f8d5f5e645eb6a01ababd59f92b12c6f93fbf5d49d02146ce9e409.png)
+[Contexto 3](../../assets/originals/1c526ac9a502774f77ea43c2bc0870d7788c3d47b31ef952d232c7c1cd5ea997.png)
+[Contexto 4](../../assets/originals/0953a2686290de5ea7c6eb2349f352ba6b0fe97bf6d30e8a5a8d33e1d5c254c3.png)
+[Contexto 5](../../assets/originals/8823fb019b462d6b85f9fa4e67365e5ff8f3e42d2156d3c527641d39f401e23a.png)
+[Contexto 6](../../assets/originals/374ed152737dab9b9da0059151ae7f135affa0788535375dcc70204c86379b3f.png)
+[Contexto 7](../../assets/originals/885d17f927467d389fffaad18582a7cd497ff913cf7a97009e02181b43783692.png)
+[Contexto 8](../../assets/originals/90e865fdfb2d05e773f76350250da62a9b43fb4c3cbe78ced5bca6b8a6fc1ad3.png)
+
