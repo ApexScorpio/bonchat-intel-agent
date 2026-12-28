@@ -17647,3 +17647,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1e10e415c86c86bd703809cdca988e419bcb8d4802d404660ed964f6649cecfe.png)
 [Contexto 8](../../assets/originals/a9518ed447c46ef80c348ab06a36c5895117d94797b22fe3f67bae659ce233de.png)
 
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/1aac3882d27a86ed95664aa63ced1f7ed71a06e156eac1d72d95bf71954aa97f.png)
+
+```text
+Joana, [2026.12.27 15:03]
+[ Foto ]
+
+Joana, [2026.12.27 15:04]
+Já preparei 100 USDT para o parceiro da equipa.
+
+Lucas Passos, [2026.12.27 15:07]
+@Joana 👏🏻👏🏻
+
+TIMI, [2026.12.27 15:14]
+[ Vídeo ]
+
+maria quintinhas, [2026.12.27 15:14]
+Agora, os novos membros podem carregar 100 dólares para experimentar o equipamento T4 durante três dias. Ao fim de três dias, o saldo da conta fica em 190 dólares. O equipamento também pode ser ligado ao fim de semana e o pedido de levantamento pode ser submetido a qualquer momento, com chegada à conta em 30 minutos. Já partilhaste esta informação com o membro do teu L1?
+
+TIMI, [2026.12.27 15:14]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+maria quintinhas, [2026.12.27 15:15]
+Agora, os novos membros podem carregar 100 dólares para experimentar o equipamento T4 durante três dias. Ao fim de três dias, o saldo da conta fica em 190 dólares. O equipamento também pode ser ligado ao fim de semana e o pedido de levantamento pode ser submetido a qualquer momento, com chegada à conta em 30 minutos. Já partilhaste esta informação com o membro do teu L1?
+
+Nini, [2026.12.27 15:16]
+ola
+
+Maria, [2026.12.27 15:17]
+[ Foto ]
+
+Maria, [2026.12.27 15:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9518ed447c46ef80c348ab06a36c5895117d94797b22fe3f67bae659ce233de.png)
+[Contexto 2](../../assets/originals/495a8ed327827f16ee3eb39f797581ed711512f064c8935172347f7f7788c14b.png)
+[Contexto 3](../../assets/originals/8f74360c42479c614d3cd5ac248b41396b202486714d9966474755434bf647b3.png)
+[Contexto 4](../../assets/originals/84e423d5687eefe973b6e153556b4168854b77960718bae4bb3097ffb2c84dd3.png)
+[Contexto 5](../../assets/originals/23823af487e103a748af5708e7b5b30bc32eef5b8bed25baa4da92ffa3df377c.png)
+[Contexto 6](../../assets/originals/f99f92c6067546638adfd40a7143e25f2025e15757c91929296a47c20a471ec4.png)
+[Contexto 7](../../assets/originals/f60223a464e7a2efa0ecde27a7b7fb65e35758a1f887096ed7c25aa0a0f28309.png)
+[Contexto 8](../../assets/originals/1aac3882d27a86ed95664aa63ced1f7ed71a06e156eac1d72d95bf71954aa97f.png)
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/c904891d10f84854e2ab12a5acd9c5bb49691f1f1b6f92fc6d6a171d7632ed20.png)
+
+```text
+TIMI, [2026.12.27 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:03]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Gidaca, [2026.12.27 15:03]
+Sou castro e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 20 USDT 50 USDT 200 USDT
+
+Recompensa acumulada de hoje 465 USDT
+
+Agradeço especialmente ao gestor e a TIMI pelo apoio e orientação 🙏
+
+Joana, [2026.12.27 15:03]
+[ Foto ]
+
+Joana, [2026.12.27 15:04]
+Já preparei 100 USDT para o parceiro da equipa.
+
+Lucas Passos, [2026.12.27 15:07]
+@Joana 👏🏻👏🏻
+
+TIMI, [2026.12.27 15:14]
+[ Vídeo ]
+
+maria quintinhas, [2026.12.27 15:14]
+Agora, os novos membros podem carregar 100 dólares para experimentar o equipamento T4 durante três dias. Ao fim de três dias, o saldo da conta fica em 190 dólares. O equipamento também pode ser ligado ao fim de semana e o pedido de levantamento pode ser submetido a qualquer momento, com chegada à conta em 30 minutos. Já partilhaste esta informação com o membro do teu L1?
+
+TIMI, [2026.12.27 15:14]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1aac3882d27a86ed95664aa63ced1f7ed71a06e156eac1d72d95bf71954aa97f.png)
+[Contexto 2](../../assets/originals/b90a4d9226b960d7a310b9a64492da85186f08f173d76d0c69876ce3ff48809d.png)
+[Contexto 3](../../assets/originals/f2e6639e8ae392bb378a023eef952b7564ca486cbed2d76b807d44b2335617d4.png)
+[Contexto 4](../../assets/originals/d2c7821d57176fceeae3605bd685f903654e50e6b178427fc37a2c3f284a6fa3.png)
+[Contexto 5](../../assets/originals/1db557ae55e1ea81c6d347fb2b9c3bc682856a9c7ae9f0d7c618c7cc236712da.png)
+[Contexto 6](../../assets/originals/a4f67a6a95f1f660ba8fa27ce97d8c71824eef6d7ea528a5325d125e86decef6.png)
+[Contexto 7](../../assets/originals/c481fbcc98aca751a9a987ebae73fec308fc07910b65b26da2b1cb67e1579e38.png)
+[Contexto 8](../../assets/originals/c904891d10f84854e2ab12a5acd9c5bb49691f1f1b6f92fc6d6a171d7632ed20.png)
+
