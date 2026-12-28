@@ -1624,3 +1624,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/72a12c582eeff0d0e0e4d5d940a16e38bf9823152e53cc09c29e5fb2a6ed3727.png)
 [Contexto 8](../../assets/originals/9328f3ecc3c9b1f7b3faa2347a0fb6928a4e7b013f9d9e748908b03d3cc0aa64.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/c68e757eb8ea806f873fc52acdd98a4f515973ed990b0d7858030e9b4125d82b.png)
+
+```text
+Botelho, [2026.12.27 22:08]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 22:08]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+ramonsampaio, [2026.12.27 22:08]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 22:08]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.27 22:08]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.27 22:08]
+Este já é o segundo centro de experiência no Brasil. Aos poucos vão aparecer o terceiro, o quarto, e vocês só vão poder ver o mercado a ser tomado pelos outros.
+
+Samuel, [2026.12.27 22:08]
+inauguração loja Timi londrina
+
+Victória Alves ✨, [2026.12.27 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9328f3ecc3c9b1f7b3faa2347a0fb6928a4e7b013f9d9e748908b03d3cc0aa64.png)
+[Contexto 2](../../assets/originals/ee968c5fda6b1b9f7fd04edb884c3136ec6c4b3d492f68eadd83deccf178d507.png)
+[Contexto 3](../../assets/originals/bffa0d6a395e7da2f767fef64e45c6877bf80e7d58f910a7f580752026790963.png)
+[Contexto 4](../../assets/originals/a98e8c7059d410f15e06315f06d7b818edb47525babde92687c7ab22faa685f1.png)
+[Contexto 5](../../assets/originals/60ff91b8262ad2bcdaebe4dcb9141f7e3e3aa3f736faba86f469ab10d22038b0.png)
+[Contexto 6](../../assets/originals/e343f4cb5f8c676389f16da78f76f28b737d0626cbc77564c0ad598cc42c415c.png)
+[Contexto 7](../../assets/originals/7e255b70ca99bcaa33de54d9a62ba9f4dd765f863d09680e9d9b85462e679173.png)
+[Contexto 8](../../assets/originals/c68e757eb8ea806f873fc52acdd98a4f515973ed990b0d7858030e9b4125d82b.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/bc920175b58bf71e1f70b2e0ba1f1860e8c91b33f34d81bfaaf0b37f90790396.png)
+
+```text
+Licita, [2026.12.27 22:08]
+[ Foto ]
+
+Samuel, [2026.12.27 22:08]
+https://www.instagram.com/leury.lima/live/1748243719965956?lqvp=MTZ3OXoxbmRwY203aw==
+
+Botelho, [2026.12.27 22:08]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 22:08]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+ramonsampaio, [2026.12.27 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c68e757eb8ea806f873fc52acdd98a4f515973ed990b0d7858030e9b4125d82b.png)
+[Contexto 2](../../assets/originals/637c495aecb2168b6598cd39202290f0021dd170ee7041624cc04876ecb104ad.png)
+[Contexto 3](../../assets/originals/48b905340433c4fa255b3f700f70497423deed681632842104c4b314f88e4fe1.png)
+[Contexto 4](../../assets/originals/5a0dfa00cfacaab70d85f96867805926cb7b2ad220dd87664fcda5564c7a9d9b.png)
+[Contexto 5](../../assets/originals/4610ff3c4843426f5de64bdad840a826b2be7251f08ce882be372210be843016.png)
+[Contexto 6](../../assets/originals/4829cbf088586f80516267c8c27ba98de0675910657254680e85dac11fc9e2b3.png)
+[Contexto 7](../../assets/originals/937aada9f2342ebd4213af5e1944bb94f02883147cdd61abec025fb6ffb55385.png)
+[Contexto 8](../../assets/originals/bc920175b58bf71e1f70b2e0ba1f1860e8c91b33f34d81bfaaf0b37f90790396.png)
+
