@@ -2268,3 +2268,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9fb0df989812c96ac9fa8c83a166b73ba277783e5c4ab6924c6e35a5f4ced76.png)
 [Contexto 8](../../assets/originals/a7ba46f80b0b190576432f132eb08f5c0b7df8350c3ee2adbcb70af632aed5c9.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/547352d761ff4e67e3180666867d7044c4ba9a1beb8a576b34088cd64b48bca3.png)
+
+```text
+Maicon, [2026.12.27 11:12]
+[ Foto ]
+
+Saninho, [2026.12.27 11:14]
+Bom dia acabei de comprar o supporte timi ciclismo por uma quantia de 1000$
+
+Saninho, [2026.12.27 11:14]
+[ Foto ]
+
+Saninho, [2026.12.27 11:14]
+[ Foto ]
+
+Gabriel, [2026.12.27 11:29]
+[ Foto ]
+
+mimi, [2026.12.27 11:35]
+[ Foto ]
+
+Filipa, [2026.12.27 11:40]
+Nesta época festiva podíamos ter uma campanha para os restantes utilizadores 😍
+
+Rodrigo, [2026.12.27 11:41]
+Boa
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7ba46f80b0b190576432f132eb08f5c0b7df8350c3ee2adbcb70af632aed5c9.png)
+[Contexto 2](../../assets/originals/68cd060679c4685cff8fcef0a5a7c8afbeb1bd4b9ba42b0a9365248cba5a767c.png)
+[Contexto 3](../../assets/originals/553d8f85cf10ba8d251e8b57702e69689c35da59d89ffba77bc4feb3058cd700.png)
+[Contexto 4](../../assets/originals/c50fc894a02937897ae0a3391d10fc4c4a7f1acc89e41243e7cbb6a0af4533d7.png)
+[Contexto 5](../../assets/originals/4d3739fbf9e3e819273d56971195150dc2dbfb29eba0b353c3c60b1c34e35661.png)
+[Contexto 6](../../assets/originals/864ca12b1bbb4d0bb786ef128a3bc513bf0b07bfb415527b88fc0b48e2fa1564.png)
+[Contexto 7](../../assets/originals/4bcfc79c3e4462f3ac297e372028b965e72f9c82ac898d73701807f2331b9b84.png)
+[Contexto 8](../../assets/originals/547352d761ff4e67e3180666867d7044c4ba9a1beb8a576b34088cd64b48bca3.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/c75fb3c9d79acf2d5b648029a0fe2927ee55542d648f91877153ae4c881f85ea.png)
+
+```text
+Celeste, [2026.12.27 11:09]
+[ Foto ]
+
+Celeste, [2026.12.27 11:09]
+[ Foto ]
+
+Celeste, [2026.12.27 11:09]
+[ Foto ]
+
+Celeste, [2026.12.27 11:09]
+[ Foto ]
+
+Celeste, [2026.12.27 11:09]
+Gosto muito do TIMI Mall — não é preciso introduzir código de verificação nem ativar dispositivos e, mais importante ainda, há rendimentos mesmo nos feriados. Já recebi o meu capital de 1800 USDT e mais 624 USDT de rendimentos. Espero que os próximos produtos de benefício cheguem quanto antes.
+
+Maicon, [2026.12.27 11:12]
+[ Foto ]
+
+Saninho, [2026.12.27 11:14]
+Bom dia acabei de comprar o supporte timi ciclismo por uma quantia de 1000$
+
+Saninho, [2026.12.27 11:14]
+[ Foto ]
+
+Saninho, [2026.12.27 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/547352d761ff4e67e3180666867d7044c4ba9a1beb8a576b34088cd64b48bca3.png)
+[Contexto 2](../../assets/originals/f2eefd1a0613cdb59011cff855561a21d7310627ff193e8ca8e28c0f89416821.png)
+[Contexto 3](../../assets/originals/8601816516420e71d5f8186796f189820108e8ba4441ec230c4f46c76232cefd.png)
+[Contexto 4](../../assets/originals/4d2e586af2c53d517a88b96e57db7fc95f274bee78a4be1d4e49b6df4ba73d89.png)
+[Contexto 5](../../assets/originals/aa39fe5474f9a39c5e0732b1f432745181704abc36a6619bdca69ead38febde4.png)
+[Contexto 6](../../assets/originals/0e32bdb77ab57c842fc7e77203ce0c8759efb66e6caf24bd00c74d7594dffc8b.png)
+[Contexto 7](../../assets/originals/63ae9e4cdca3e731e97d8fff0ea7aae72c0b0ff8bd13511e52e41e35f0f3ef03.png)
+[Contexto 8](../../assets/originals/c75fb3c9d79acf2d5b648029a0fe2927ee55542d648f91877153ae4c881f85ea.png)
+
