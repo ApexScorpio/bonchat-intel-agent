@@ -2094,3 +2094,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/52e1c703732b9e76b4508e8cfa13165c085ea609c11e2fa09db5d45dc0b78bc5.png)
 [Contexto 8](../../assets/originals/a9ba5fed5f4d5dd0cff0979adc7ef2b66d164545063dddbd2fb2599eac87d1a8.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/c7b2dd5f9142cd3109f329ad9af8df72ed42abded2748097f87a278e3c9659f4.png)
+
+```text
+Helena, [2026.12.27 22:00]
+é para publicar no grupo 13 não aqui a que aguardar pela abertura do chat pelo menos foi assim que eu entendi do que estava lá a pedir pois assim só enche cada vez mais o grupo e os telemóveis não param de receber notificações e torna se chato ter de abrir a achar que é algo importante e na realidade não o é. vamos ter calma e aguardar
+
+costa, [2026.12.27 22:01]
+[ Foto ]
+
+tathy, [2026.12.27 22:01]
+[ Foto ]
+
+Lemis, [2026.12.27 22:01]
+[ Foto ]
+
+Lemis, [2026.12.27 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9ba5fed5f4d5dd0cff0979adc7ef2b66d164545063dddbd2fb2599eac87d1a8.png)
+[Contexto 2](../../assets/originals/ac77099cd47a7aed6a830e956dd1ebd2b9d432a8db30a2cba6f8b46604b17387.png)
+[Contexto 3](../../assets/originals/3f45dcfbd40957188ccd063baf345ccf2fd506c92a50842a71bc8bb857068b42.png)
+[Contexto 4](../../assets/originals/7c40199a64af4afefbea1ea1aac1d4fecb999011d817f31f8b042914f31300c8.png)
+[Contexto 5](../../assets/originals/68376cdd911ee80a0fbeac8c266d5a361b8fa617266c7b7ecf7fdbf845359c33.png)
+[Contexto 6](../../assets/originals/e142ea528659ad0065648fbebb1fc93d62dc3e5c42f2ef1ba4ad1639076ecf37.png)
+[Contexto 7](../../assets/originals/7e2aed8cd37f57ab909118e4e8d19e6fd87174dc00d9a211feeb83c12eb53255.png)
+[Contexto 8](../../assets/originals/c7b2dd5f9142cd3109f329ad9af8df72ed42abded2748097f87a278e3c9659f4.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/31c11561f91c464f25c8c346e1f53161ef5e1e8a22cd34e6b5b582faa236d874.png)
+
+```text
+caiohmarinho, [2026.12.27 21:59]
+[ Foto ]
+
+Neca, [2026.12.27 22:00]
+[ Foto ]
+
+Helena, [2026.12.27 22:00]
+é para publicar no grupo 13 não aqui a que aguardar pela abertura do chat pelo menos foi assim que eu entendi do que estava lá a pedir pois assim só enche cada vez mais o grupo e os telemóveis não param de receber notificações e torna se chato ter de abrir a achar que é algo importante e na realidade não o é. vamos ter calma e aguardar
+
+costa, [2026.12.27 22:01]
+[ Foto ]
+
+tathy, [2026.12.27 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7b2dd5f9142cd3109f329ad9af8df72ed42abded2748097f87a278e3c9659f4.png)
+[Contexto 2](../../assets/originals/263dbdbde02e3b6ddc8b544999ccef6d641dd504ad104c1efb6458d5937577de.png)
+[Contexto 3](../../assets/originals/6c80597b880e1620afbe4221fe1fb0a122d3318b6f9f0dd5bfe3841bc8606cb7.png)
+[Contexto 4](../../assets/originals/4c8032c643c2a2168c62037bafcb63b3a1df9c0b444347d8838ece62fcb3d6cf.png)
+[Contexto 5](../../assets/originals/0dac3fbf50d70cfa60bdf51dd34c417a7a16ee226570e658f025ce5837fec704.png)
+[Contexto 6](../../assets/originals/e3b902938502c43570f63f52ef833335373d56f59bc9838803e1c8730eb11efc.png)
+[Contexto 7](../../assets/originals/ac12c45329ce82faba863d57aae16e2cb50355daecff11e5a135d647e538d67b.png)
+[Contexto 8](../../assets/originals/31c11561f91c464f25c8c346e1f53161ef5e1e8a22cd34e6b5b582faa236d874.png)
+
