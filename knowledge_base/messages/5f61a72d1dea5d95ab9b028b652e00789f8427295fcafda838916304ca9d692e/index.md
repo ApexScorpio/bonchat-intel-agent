@@ -17181,3 +17181,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5c99d1dcb3f3a0f3cde80d2a1be0b5c4a3e8a5a238fba9ef2439e6848f444e3.png)
 [Contexto 8](../../assets/originals/a79b68e6975c56be1f375141422455980ea10d048059dcca72b3f72e90bb346c.png)
 
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/149a6a7b7dcc458548b95ac7bd33894e2800a6bb47aff18e1fa089b0416580a2.png)
+
+```text
+IA, [2026.12.27 15:58]
+[ Foto ]
+
+IA, [2026.12.27 15:58]
+Chegou o grande dia 🥰👏🏻👏🏻
+
+Sue, [2026.12.27 15:58]
+ok
+
+gela, [2026.12.27 15:58]
+[ Foto ]
+
+Cristiane, [2026.12.27 15:58]
+Olá
+
+Markinho, [2026.12.27 15:58]
+👏🏾👏🏾👏🏾👏🏾
+
+Silva, [2026.12.27 15:58]
+presente
+
+figueira, [2026.12.27 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a79b68e6975c56be1f375141422455980ea10d048059dcca72b3f72e90bb346c.png)
+[Contexto 2](../../assets/originals/32ac58156b5439e6d1783e1599d83434f22e73d88fdd9bb709c61030dc5b25b0.png)
+[Contexto 3](../../assets/originals/cc91bc74f328a4cfbf7431653566247dac5418bdc8b929cfac08161aec4a8c73.png)
+[Contexto 4](../../assets/originals/f289433f695da04e11aa3f4739fb24f99cfeac389d949a356700ad9bbfca06ed.png)
+[Contexto 5](../../assets/originals/e40ed77f9c20cf78443aa514dd6877794c99e7479e78922c8103cd061af417c5.png)
+[Contexto 6](../../assets/originals/47504e24fc2658dd23ae90cc5df03b6a02a7c03559e6179aba80bed03fb79e71.png)
+[Contexto 7](../../assets/originals/919263060d4daf790741720f39a36fcef267251d1f0b4303d34e6d0ec7d2f768.png)
+[Contexto 8](../../assets/originals/af7dc838bc8e4f0b0b51e259e8b4c2e9e7cc62badbc448048aeccd29858ed0da.png)
+[Contexto 9](../../assets/originals/149a6a7b7dcc458548b95ac7bd33894e2800a6bb47aff18e1fa089b0416580a2.png)
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/74b78d729f4726a253ce457559aef3ad358cb054488b2e24350f5c3ec01c17cd.png)
+
+```text
+So, [2026.12.27 15:51]
+[ Foto ]
+
+So, [2026.12.27 15:53]
+Ajudei o meu amigo a preparar-se para comprar na TIMI MALL às 20h desta noite. 😊
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🎉 Parabéns à Rozelia pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Gilberto, [2026.12.27 15:57]
+Presente
+
+Iwurgue, [2026.12.27 15:57]
+ok
+
+IA, [2026.12.27 15:58]
+[ Foto ]
+
+IA, [2026.12.27 15:58]
+Chegou o grande dia 🥰👏🏻👏🏻
+
+Sue, [2026.12.27 15:58]
+ok
+
+gela, [2026.12.27 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/149a6a7b7dcc458548b95ac7bd33894e2800a6bb47aff18e1fa089b0416580a2.png)
+[Contexto 2](../../assets/originals/1cbc98f6835462f941f4e9cea7534cc657bf9bfec724251b73571859edd72475.png)
+[Contexto 3](../../assets/originals/a55791609ab4654f1121760e806b97c935a33ddf51f96057919a15275394aa5c.png)
+[Contexto 4](../../assets/originals/22c6380bc1b2709bc356ed375a2434d5d9a754a816614249cd7c85764ebfc7dc.png)
+[Contexto 5](../../assets/originals/d9e111aaae4b4634141ef0de5489ae32e9397001d311a7aa3fef6b805e9992d1.png)
+[Contexto 6](../../assets/originals/c87bd4f4d9abeb8456418507755a9a8f67d1308ffc3c401ae68102b1392f9e49.png)
+[Contexto 7](../../assets/originals/0fba692e1530182563b914ad7013ed26c8844659c52b0077f288e27d5d55eef0.png)
+[Contexto 8](../../assets/originals/74b78d729f4726a253ce457559aef3ad358cb054488b2e24350f5c3ec01c17cd.png)
+
