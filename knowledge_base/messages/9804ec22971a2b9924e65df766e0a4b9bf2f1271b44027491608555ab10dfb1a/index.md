@@ -22598,3 +22598,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a6e124597b2f89b87377db5882bbc6b8d8398dc35f14a9f224e40baa815cf991.png)
 [Contexto 8](../../assets/originals/ff65fa7f0b6a9c4c1fd8e717fa90378a51da0e2df363fe37d2c6808e5a72e60d.png)
 
+## Bloco 441
+
+[Imagem de contexto](../../assets/originals/0654d6d19772427144405f94eb63445ab32b15434cbedde32a41d37f89fb9cb5.png)
+
+```text
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+
+TIMI, [2026.12.27 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.27 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ec88dd4203d19388dc954be5af0aa3f584a5fec3c468dbea7daec1369f97f66.png)
+[Contexto 2](../../assets/originals/aaa1de3d4ea7dea5f92ac5267bc305d3c2cf31733ce4082c35780c3dfe4e7471.png)
+[Contexto 3](../../assets/originals/a698ca2c52acb56c7715d7c6ce5d455e35d2c46d2b476f5529fcf58c7be6cf8c.png)
+[Contexto 4](../../assets/originals/436960a7a5c4bbb29397e66d63cf356d138db60402784f0d38f23a4024b959b1.png)
+[Contexto 5](../../assets/originals/c44cbd37e7a6b9fe897bb13efe2785d1498b0d58fc3778ef15c0dee833d492d2.png)
+[Contexto 6](../../assets/originals/1dbc5911d7eeed59952bd34a63439add967c52b2c6f30abca9b232dc2960392b.png)
+[Contexto 7](../../assets/originals/c36acf0bae4b39e1bbefb6b5174a23f22eeb189857a30fedc8dab5b49f8cdcd8.png)
+[Contexto 8](../../assets/originals/0654d6d19772427144405f94eb63445ab32b15434cbedde32a41d37f89fb9cb5.png)
+
+## Bloco 442
+
+[Imagem de contexto](../../assets/originals/f51680c5f77bf587c3584e450bba38435c7bfef1377edbe74d218300dec75c75.png)
+
+```text
+miss, [2026.12.27 13:00]
+Sou a miss e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 50 USDT 200 USDT 500 USDT
+
+Recompensa acumulada de hoje 945 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+
+TIMI, [2026.12.27 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0654d6d19772427144405f94eb63445ab32b15434cbedde32a41d37f89fb9cb5.png)
+[Contexto 2](../../assets/originals/1dc89066b3f2d64775cb371e16616dd2aca8bcc1cfb2509d9a5fec25d75b3278.png)
+[Contexto 3](../../assets/originals/795898663c22895f1bdd4e5d1f4ca3e714d6e21ca009bb55f4be1e2f69f61e56.png)
+[Contexto 4](../../assets/originals/1a1399160b4f7d61510f08c981df7abc02d87d94922c07fd68a8909b91f6dfcb.png)
+[Contexto 5](../../assets/originals/8915160570210bbd4f69de9865608e7214768679bf68775981f4cd154de5ac6b.png)
+[Contexto 6](../../assets/originals/34472e8fe7ce9d865cc523697838bb68e25d2cec014808a1873b63f1442112a3.png)
+[Contexto 7](../../assets/originals/eb980afb421c63313cace4bf373c07f8585651688f8329b8c8cdb4cfec61d628.png)
+[Contexto 8](../../assets/originals/f51680c5f77bf587c3584e450bba38435c7bfef1377edbe74d218300dec75c75.png)
+
