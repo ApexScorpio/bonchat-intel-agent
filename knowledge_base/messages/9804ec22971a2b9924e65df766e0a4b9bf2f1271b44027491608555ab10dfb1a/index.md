@@ -18783,3 +18783,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5a657444121e16f20b4941cceb7056591dde2a28b61d4fb6fef11652ef238e78.png)
 [Contexto 8](../../assets/originals/2a386b5c5713df5cc13ca82699281537692530ab3e343cf950d0e7327ea3131a.png)
 
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/330794924fed56c213270db4fa58663283e4c4af08cfface50bb1ee301468df9.png)
+
+```text
+EDILSON AMORIM, [2026.12.27 13:36]
+parabéns
+
+EDILSON AMORIM, [2026.12.27 13:36]
+ao convite
+
+EDILSON AMORIM, [2026.12.27 13:36]
+bem sucedido
+
+valdeck, [2026.12.27 13:36]
+kkkk
+
+EDILSON AMORIM, [2026.12.27 13:37]
+comecei assim hoje melhorou
+
+TIMI, [2026.12.27 13:37]
+[ Foto ]
+
+TIMI, [2026.12.27 13:37]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+💐Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Erica e Ralf, [2026.12.27 13:38]
+o codigo teria que ser lançado com o grupo fechado
+
+Erica e Ralf, [2026.12.27 13:39]
+pois as mensagem junto atrapalha muito
+
+vitorino, [2026.12.27 13:39]
+qual os codigo
+
+Erica e Ralf, [2026.12.27 13:39]
+da sorte
+
+Erica e Ralf, [2026.12.27 13:39]
+uma 💡
+
+Erica e Ralf, [2026.12.27 13:40]
+pois junto com as mensagens aleatórias se perde
+
+Suzana Alcantara, [2026.12.27 13:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a386b5c5713df5cc13ca82699281537692530ab3e343cf950d0e7327ea3131a.png)
+[Contexto 2](../../assets/originals/2ff85c932041a1a98892275423a409eeb5eda413ec4e6d251cd055a4688e15c8.png)
+[Contexto 3](../../assets/originals/ecfe5a62c6b4e02be3420d9c9aa74228627e3baa123733bc30d797d701b27a54.png)
+[Contexto 4](../../assets/originals/6afbb1ec53b9b210c8b4c997839e80a5b169260146d5b1baf618dafa43f6a550.png)
+[Contexto 5](../../assets/originals/f83a1079bffad35a24f398db7a34f6878547ee9529a75a7da2735de7f5945daf.png)
+[Contexto 6](../../assets/originals/c61c245452bc7cc7526b951f8724bc26e37c83f45d382d8c26b1c4216317bbbc.png)
+[Contexto 7](../../assets/originals/8e6b081b366de6ce50518942cec4fa9344b4846fd085513264836b979cfe9ef4.png)
+[Contexto 8](../../assets/originals/330794924fed56c213270db4fa58663283e4c4af08cfface50bb1ee301468df9.png)
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/1f307d72f4fd1f2a67026339b6d3000df51e7bf2cf9f3c5930743b2f05814c8a.png)
+
+```text
+EDILSON AMORIM, [2026.12.27 13:33]
+Nesta segunda creio q terei exito em colocar um amigo.
+
+marquinho, [2026.12.27 13:33]
+bom dia
+
+janete, [2026.12.27 13:33]
+bom dia
+
+Olivia, [2026.12.27 13:33]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 13:34]
+❤️
+
+Olivia, [2026.12.27 13:34]
+Convidei um amigo para experimentar o equipamento T4. Os 100 USDT já estão carregados na conta do meu amigo e estamos prontos para ativar o equipamento e começar a ganhar rendimentos.
+
+tinoco, [2026.12.27 13:35]
+0’01🤔🤣
+
+EDILSON AMORIM, [2026.12.27 13:36]
+parabéns
+
+EDILSON AMORIM, [2026.12.27 13:36]
+ao convite
+
+EDILSON AMORIM, [2026.12.27 13:36]
+bem sucedido
+
+valdeck, [2026.12.27 13:36]
+kkkk
+
+EDILSON AMORIM, [2026.12.27 13:37]
+comecei assim hoje melhorou
+
+TIMI, [2026.12.27 13:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/330794924fed56c213270db4fa58663283e4c4af08cfface50bb1ee301468df9.png)
+[Contexto 2](../../assets/originals/5c0b10808155f334588af220ce02d2d7fb1fb7016096be0a185404fdf20b6818.png)
+[Contexto 3](../../assets/originals/9152a7256e1178add4ac7e3b4a93f8b55d004cf3c488b77e3156b48140e3c028.png)
+[Contexto 4](../../assets/originals/3c265c6530d4745ead9dfc89d17e05f632d5922f3f455b2391abbaa17e51b1c6.png)
+[Contexto 5](../../assets/originals/8820dcd008516252962e9699360bec3277383593648d8d8783c4d63383d349cf.png)
+[Contexto 6](../../assets/originals/70042a082a7e4276dc6bc0052ff89e6687fe0d1d5bf23767d6cd195838743f47.png)
+[Contexto 7](../../assets/originals/f7ee8b964eb18c812b04fd37ed3d1e7d68566337ab575572e66d4acbdd8180ba.png)
+[Contexto 8](../../assets/originals/1f307d72f4fd1f2a67026339b6d3000df51e7bf2cf9f3c5930743b2f05814c8a.png)
+
