@@ -7893,3 +7893,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2bb8b3ad09814b15ad4f020341c5092b003da4631cef085d1b8f63fa1910df1f.png)
 [Contexto 8](../../assets/originals/662c2e8e12fad82d8048373b29321bfe8932a0850c671da487075d9622ba5776.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/d8fd126c2d3bb236f76cb690075b01acce33a48f9d8e3748e4eb7b7bfd098c0a.png)
+
+```text
+TIMI, [2026.12.27 14:06]
+[ Foto ]
+
+TIMI, [2026.12.27 14:06]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+
+TIMI, [2026.12.27 14:22]
+🎄 Uma prenda pode aproximar as pessoas, e um gesto de carinho pode aquecer o coração!
+
+🌟 Vamos partilhar ativamente as prendas de Natal e levar a alegria aos amigos!
+
+❤️ Que o calor da TIMI chegue a cada recanto que merece ser valorizado!
+
+TIMI, [2026.12.27 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/662c2e8e12fad82d8048373b29321bfe8932a0850c671da487075d9622ba5776.png)
+[Contexto 2](../../assets/originals/a37b3dd6470a0e81dba168115cc8dead6eb17d819df35b2cf6efc4616bc11fdd.png)
+[Contexto 3](../../assets/originals/6a9ba6e3681b3ddea290ce2495b4f0b7e669f6b6ff16e0bd06729e879e4cb794.png)
+[Contexto 4](../../assets/originals/6c6efcc2c8c2c19da6d62e5cb626eb1f3b1d48ef925b1c73b84c7ca5b52abfaf.png)
+[Contexto 5](../../assets/originals/3bed071513e04bdce07b166f9d3a9a974c8317b4583502e097eef79c9fe04686.png)
+[Contexto 6](../../assets/originals/5f002a0db3e29405f62b4def2d86774b395ead44abe522404576a7ba61372366.png)
+[Contexto 7](../../assets/originals/b58adc397df27ff630096011ce25121b4f8e9a396d82ae97192929dfad1664d5.png)
+[Contexto 8](../../assets/originals/d8fd126c2d3bb236f76cb690075b01acce33a48f9d8e3748e4eb7b7bfd098c0a.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/d5a41468d7606d43f0426044862f1fba39c025e14238fb3e898944c350de1c3d.png)
+
+```text
+TIMI, [2026.12.27 13:37]
+[ Foto ]
+
+TIMI, [2026.12.27 13:37]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+💐Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Mary, [2026.12.27 14:03]
+[ Foto ]
+
+TIMI, [2026.12.27 14:06]
+[ Foto ]
+
+TIMI, [2026.12.27 14:06]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5429d1bd664a69dfef23454933c87cdd27c9a3c4bb17ec2a1d604ab9245d6614.png)
+[Contexto 2](../../assets/originals/dc6ef3ce4578e285f5410a1c7cfea36dc4b348db905778f5a2e42651857cdfeb.png)
+[Contexto 3](../../assets/originals/5ca68a3af7a6b80dab5b07ab65862f767abb6f60e90939f1e02065d468fdbf3e.png)
+[Contexto 4](../../assets/originals/0ad79d79adf8f79744276e4debac0a853dc253b2b87176d678baff74cac9fbc2.png)
+[Contexto 5](../../assets/originals/f8b2207a9c5d62a97a16e4d9a1a30ff634b753bc50e2456ce9f9b8208facd588.png)
+[Contexto 6](../../assets/originals/c61dc64756302e40e55462d06bc462b1484974474d8dbf3bb41eb2d4adcde835.png)
+[Contexto 7](../../assets/originals/0b31dcb2edecd6c05e0153b4f11d37e174bf5cd552d80d7c61b4604d4c619249.png)
+[Contexto 8](../../assets/originals/d5a41468d7606d43f0426044862f1fba39c025e14238fb3e898944c350de1c3d.png)
+
