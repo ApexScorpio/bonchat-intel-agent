@@ -7710,3 +7710,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d88a64c7bd479b4eed3241276ac1004514d1c66b4625f6f9f0138493d5fa702.png)
 [Contexto 8](../../assets/originals/c08788d4c4fe428474f7d352a5c9110f7fa259fe35cd89060fdd27f7354d8655.png)
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/29aa650e998ad666a91346d2c18688c39fd5c63e7c4cae97ec177d22995f704a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 18:03]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Aan, [2026.12.27 18:03]
+Consegui ajudar o meu amigo a juntar-se e a ter o equipamento T4, tornando-se parceiro TIMI. Eu também ganhei 3 sorteios de sorte.
+
+Davi, [2026.12.27 18:04]
+boa noite
+
+Juliana Fernandes, [2026.12.27 18:08]
+Boa noite
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c08788d4c4fe428474f7d352a5c9110f7fa259fe35cd89060fdd27f7354d8655.png)
+[Contexto 2](../../assets/originals/680ed71ee003facf1a836c59c110a0316b90d733fd3c098ea87efb343febdffd.png)
+[Contexto 3](../../assets/originals/474bcf13c41ae11def59efa105fde4682ad6ba65bdef57f5f8180100d80128eb.png)
+[Contexto 4](../../assets/originals/2ee3627097167a5109f409fd009b364f5ff2f2d493bd47e255fab32f93cc1172.png)
+[Contexto 5](../../assets/originals/fc26da97ff1cad39192654c724773970d19511d1ff99e7e987f4089f2dbf4c03.png)
+[Contexto 6](../../assets/originals/4739d76f773dc05454df213592d2793b232ed04a37221e1853e169e42c283856.png)
+[Contexto 7](../../assets/originals/5144cecadb298823ef988bc0e27270b9721ec380626d2fe4e45da72f8ad21566.png)
+[Contexto 8](../../assets/originals/29aa650e998ad666a91346d2c18688c39fd5c63e7c4cae97ec177d22995f704a.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/33f6f0416386ec90796c9dec7fd73dd5421df4c205f99bf031fefd7eeafce853.png)
+
+```text
+isabelle, [2026.12.27 17:55]
+bonsoir
+
+pires, [2026.12.27 17:56]
+Bonsoir
+
+Aan, [2026.12.27 18:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 18:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 18:03]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Aan, [2026.12.27 18:03]
+Consegui ajudar o meu amigo a juntar-se e a ter o equipamento T4, tornando-se parceiro TIMI. Eu também ganhei 3 sorteios de sorte.
+
+Davi, [2026.12.27 18:04]
+boa noite
+
+Juliana Fernandes, [2026.12.27 18:08]
+Boa noite
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29aa650e998ad666a91346d2c18688c39fd5c63e7c4cae97ec177d22995f704a.png)
+[Contexto 2](../../assets/originals/7a12ae5b5861c6b2b0f1b54c96883dc9e7eb47eec01d458a7d3bf4e3b54536c3.png)
+[Contexto 3](../../assets/originals/35439bd08d479a769d991181fcd9b6571c953446c9a44eb88c2eb9cd0d92c624.png)
+[Contexto 4](../../assets/originals/3d66493f4221831a5eafaeeaf2d9a47cafc93d776038d0b5e9076029ac3d93e0.png)
+[Contexto 5](../../assets/originals/9b0fecb6b56c945e03a36e97f91b9fcf0d3b61912b9352a3e6661434b37e1269.png)
+[Contexto 6](../../assets/originals/17529fdb72d12ec3d68099e963be054e5944f6621b52dbf6fb462000b1350c7c.png)
+[Contexto 7](../../assets/originals/16449e4e4e37217acf64ef767b35dcc2b67e0d7fc0acf21fbf71e2337704a819.png)
+[Contexto 8](../../assets/originals/33f6f0416386ec90796c9dec7fd73dd5421df4c205f99bf031fefd7eeafce853.png)
+
