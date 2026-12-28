@@ -8414,3 +8414,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd4637fba48076e1ddc90c81051a9c557ef466ad12e56e4e40e859ca38646350.png)
 [Contexto 8](../../assets/originals/8e941d4c8f0c27e26acc62f64f14eb875d0aa94162fd91edb642c31a24508913.png)
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/636f8c18ab3f89cb43eeda758e65d1a07c1c39dacf8129df1fe993714206e541.png)
+
+```text
+Wesley, [2026.12.27 17:17]
+[ Foto ]
+
+Wesley, [2026.12.27 17:17]
+quero agradecer ao meu gestor James Vick pelo apoio
+
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ae614876f6e2b7fb991a75420af011f8d3b105c0ff848bbf03a9340dc9d8154.png)
+[Contexto 2](../../assets/originals/6c5fb029fbdac5ed691dbc5f441c0538e0039bbfaa505bc302f4bf9a71387317.png)
+[Contexto 3](../../assets/originals/d1fdba6b47128d31871279cf579e925ea24d808a220fe49d605ffba61001da7e.png)
+[Contexto 4](../../assets/originals/9f5501f730b4f8432537f0118756cd8a059b9e0fe52d52c2677a6e66d89868c0.png)
+[Contexto 5](../../assets/originals/45aeb24aec862abbbd9910e629b13dd73b3c3b970b2b511539c8876d08e5f97e.png)
+[Contexto 6](../../assets/originals/0d21bd94778174bf36d1f5bab9555e76e96ffdf0d11c0058e18b3425c0f8f923.png)
+[Contexto 7](../../assets/originals/d38fc9bb7be97e29fb0c9068e0f76d0bd6d4e159a9f92d6b0c2f8825a3bb81b6.png)
+[Contexto 8](../../assets/originals/636f8c18ab3f89cb43eeda758e65d1a07c1c39dacf8129df1fe993714206e541.png)
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/f6fb1538bf7b1c7b82b642e94f47a61472630eada659b380d4b38a2eae3b7b5d.png)
+
+```text
+Gabriel, [2026.12.27 17:16]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:16]
+A minha equipa está a crescer aos poucos
+
+Gabriel, [2026.12.27 17:16]
+[ Foto ]
+
+Marie, [2026.12.27 17:17]
+Olá boa tarde hoje acho que é domingo não
+
+Wesley, [2026.12.27 17:17]
+[ Foto ]
+
+Wesley, [2026.12.27 17:17]
+quero agradecer ao meu gestor James Vick pelo apoio
+
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d8fa4c1fff36ec1810e3f6e486a6be2c14a95d0eae635dbf6baab11e1d53928.png)
+[Contexto 2](../../assets/originals/7fcce9aa6041df861e6be84ab4de7dabb7a644c2d57cfbbf9556fd141d442783.png)
+[Contexto 3](../../assets/originals/45a03d59dd19ad90715b9edb5607ed7d48d55695775d80f6f6f2b55ee336a889.png)
+[Contexto 4](../../assets/originals/f24a541b30a84012edc94b381449c0053a6eb95975f8df8d4cbaad8fc001a3b0.png)
+[Contexto 5](../../assets/originals/f67ec456b7cd359249c266d8bbdc77c00436ac0196d02bef4139c385f0fa489a.png)
+[Contexto 6](../../assets/originals/718a83f3b85b5b265359b4581194c85d41909267ff5ca5b6295d2efc4f8ec830.png)
+[Contexto 7](../../assets/originals/08e1bfad512b283f33c10671223a6033b8697f1a48336ccc7e9fb3586f2658a4.png)
+[Contexto 8](../../assets/originals/f6fb1538bf7b1c7b82b642e94f47a61472630eada659b380d4b38a2eae3b7b5d.png)
+
