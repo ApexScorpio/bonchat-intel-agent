@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T00:22:19.324252",
+  "at": "2026-12-28T00:22:46.032556",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-27",
@@ -40,14 +40,21 @@
       "normal_message_copy_complete": true
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "11717142a1e5a9041d8fc0fe0517a30b27b10276a367afece0871e61a99e44d2",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 48.093,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/11717142a1e5a9041d8fc0fe0517a30b27b10276a367afece0871e61a99e44d2/index.md",
+      "remote_commit": "b940ef6aee2955342cc2a1cf0f0390604eb05c0d",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -83,7 +90,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "4e1aaf4dd25546b7af89e9f5a7253e1bade587f7f1116642f7d3fa4c9af81467",
-    "3653f9af9a35ae085ba3cbe07d8d370ae6177780adda01b04f52e2d8f6d9a431"
+    "3653f9af9a35ae085ba3cbe07d8d370ae6177780adda01b04f52e2d8f6d9a431",
+    "11717142a1e5a9041d8fc0fe0517a30b27b10276a367afece0871e61a99e44d2"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -92,7 +100,7 @@
     "native_copy_seconds": 7.234,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 419.266,
+    "elapsed_seconds": 445.985,
     "native_batch_elapsed_seconds": 37.972,
     "native_batch_views": 3,
     "native_batch_messages": 11
@@ -3385,13 +3393,7 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-28T00:09:37.661256"
-    },
-    {
-      "scan_key": "11717142a1e5a9041d8fc0fe0517a30b27b10276a367afece0871e61a99e44d2",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-28T00:21:39.302590"
     }
   ],
-  "latest_native_commit": "9fc9e785b1f28dcfa750397e799b48aa67a8287e"
+  "latest_native_commit": "b940ef6aee2955342cc2a1cf0f0390604eb05c0d"
 }
