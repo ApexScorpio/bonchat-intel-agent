@@ -110,3 +110,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c11e77e61c8cdaee2adbf571c2760c0e125f2810adf6141c49f382949ec2bfe8.png)
 [Contexto 8](../../assets/originals/fc636e35c01bd94f3c9cceb4f004252418234170826a3085d056a6266ed4df33.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/4d0561b93062e174fbd60d459325d789a86afa169ca4ef811aae218be75fd17d.png)
+
+```text
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Quaresma Vaz, [2026.12.27 22:51]
+[ Foto ]
+
+Costa, [2026.12.27 23:07]
+[ Foto ]
+
+igor Ferreira, [2026.12.27 23:10]
+mas como é que tu vais usar o dinheiro que recebes se não colocas na conta bancária
+
+Sacramento, [2026.12.27 23:12]
+[ Foto ]
+
+Yu, [2026.12.27 23:22]
+[ Foto ]
+
+Yu, [2026.12.27 23:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4b6471dd4ddc9c43641341ba8da6bdf7b06fe932d7c9431cfabd2dff82492f8.png)
+[Contexto 2](../../assets/originals/899711a1f1bb8bcddad4f5c71070195f9d4b95e14338e8383d392c2603d82236.png)
+[Contexto 3](../../assets/originals/ea36c84dca8081547f641bd4e94b17e79de3b60151ca81c63f2a9c67cf341bec.png)
+[Contexto 4](../../assets/originals/5da997adfe1d4928f443e86156cc547ed47205c42c54fcbad7067db63a77e8e3.png)
+[Contexto 5](../../assets/originals/421ffeec3bc767ed8bb475af9e0fae69c8b3ed66d178d60977bf11ea400a137b.png)
+[Contexto 6](../../assets/originals/d4c6a9e58378b1381c401458bddafd93a0a66ab23719ea461504ed3277941f91.png)
+[Contexto 7](../../assets/originals/c8a7c9193d671e49cd677e92e118afabd2d68ceffc36620d7f963395b75b2e35.png)
+[Contexto 8](../../assets/originals/4d0561b93062e174fbd60d459325d789a86afa169ca4ef811aae218be75fd17d.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7e497bca4c834b9524f90443b3e3b3293864490c322aff668050dd9dccf8ea8a.png)
+
+```text
+Nicoly Breve, [2026.12.27 22:46]
+[ Foto ]
+
+Nicoly Breve, [2026.12.27 22:46]
+[ Foto ]
+
+Nicoly Breve, [2026.12.27 22:46]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:46]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.27 22:47]
+[ Vídeo ]
+
+Quaresma Vaz, [2026.12.27 22:51]
+[ Foto ]
+
+Costa, [2026.12.27 23:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d0561b93062e174fbd60d459325d789a86afa169ca4ef811aae218be75fd17d.png)
+[Contexto 2](../../assets/originals/5b46f3b89a8c179a0be152a384e02068f3ccbfbcdf8bdb1fdd8b31b919acaba0.png)
+[Contexto 3](../../assets/originals/b1500481a9109c71c9bf0152a195260537854c2146a522a59b30f1bf9d50919c.png)
+[Contexto 4](../../assets/originals/7cec57b659aeff0ccac1e2b0d1142f3251dc151a2bd7fa391b219ba4e4d59dcb.png)
+[Contexto 5](../../assets/originals/7d79e1e0ae6eaa5127c72953025a0ffc99a379c38a29fe2f0b58de0ae66ae773.png)
+[Contexto 6](../../assets/originals/f8591417bf46fca1bb82f877b6902e150a6c1444dbc4a13b4de520559395215d.png)
+[Contexto 7](../../assets/originals/734213503eb8a53097b922cf10cfe428ff9f04be55cb553fb9575b0dca3b994e.png)
+[Contexto 8](../../assets/originals/7e497bca4c834b9524f90443b3e3b3293864490c322aff668050dd9dccf8ea8a.png)
+
