@@ -728,3 +728,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e4a93e4003176db3327678d9a4d134bb52908bc7881f60ba0613a960810902f.png)
 [Contexto 8](../../assets/originals/595d721b8ce626d1091bac7ac3db09e903f1a89295a7df0a1f9e613d096028af.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/05e3365f31cd23b5f5b81f21705b7cff96c87c5f2517d3d71aaf425de6aeb101.png)
+
+```text
+Andrei Marjineanu, [2026.12.27 21:33]
+[ Foto ]
+
+Andreia Lima, [2026.12.27 21:33]
+ok
+
+Igor, [2026.12.27 21:33]
+Francisco eu respeito claro
+
+Aline, [2026.12.27 21:34]
+Não foi a primeira pessoa a escolher. Simples.
+
+Adelino Sousa, [2026.12.27 21:34]
+Ok.
+
+Richar, [2026.12.27 21:34]
+amiga ganha é a primeira pessoa que ponha o número
+
+Ferreira, [2026.12.27 21:34]
+Por favor, usa linguagem civilizada, somos uma equipa.
+
+Márcia Pereira, [2026.12.27 21:34]
+Antes de ser divulgado o vencedor, eu a aline e a silvia reunimos e vemos quem faz o primeiro comentario com o respetivo numero.
+
+Márcia Pereira, [2026.12.27 21:34]
+é isso mesmo
+
+Alexandra, [2026.12.27 21:35]
+ok 
+obrigada Richar
+
+Igor, [2026.12.27 21:35]
+Pois é sim ganha quem pode
+
+Aliona, [2026.12.27 21:36]
+Boa noite pessoal
+
+Martim, [2026.12.27 21:36]
+Se houver algum problema, dá feedback a tempo, assim o Theodore consegue resolver melhor.
+
+Sandra sousa, [2026.12.27 21:36]
+boa noite
+
+Richar, [2026.12.27 21:36]
+de nada 🤗
+
+Clara, [2026.12.27 21:36]
+boa noite a todas
+
+Aline, [2026.12.27 21:36]
+Para a Marcia não faz diferença quem ganha ou perde. O dinheiro não vai pra ela, nem para nós. Fique descansado.
+
+Faria, [2026.12.27 21:36]
+boa noite 💤💤
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/595d721b8ce626d1091bac7ac3db09e903f1a89295a7df0a1f9e613d096028af.png)
+[Contexto 2](../../assets/originals/b37ce01aec12c1e527afa1c1f0288d64688d9bb587334b90dee46292ab28c8fc.png)
+[Contexto 3](../../assets/originals/5abab0c2b517b3f311434cb46767511bac04e15ec5235790ffdd00c72d9e02ec.png)
+[Contexto 4](../../assets/originals/551e9022192f40434d2adebca04cafb4894df2cd7a46e3328a338e643f33e5ab.png)
+[Contexto 5](../../assets/originals/ed31d2225949a840a5f37527b5dc0961abbe2f96c0c08380d8d8c8b1bd2dfa8f.png)
+[Contexto 6](../../assets/originals/ff745a7a1941d951cda668dcb21cfabd0a304542c42f5d938725d376e3fe6583.png)
+[Contexto 7](../../assets/originals/06e4de113e2345c097de0894bec4b72caf7de15ee8d7ca074135aea5fc381733.png)
+[Contexto 8](../../assets/originals/05e3365f31cd23b5f5b81f21705b7cff96c87c5f2517d3d71aaf425de6aeb101.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fbe22af7be681e099102e837d9f85c5d36843b4a00b323d349859e98e8ed3b70.png)
+
+```text
+Nelson Ramos, [2026.12.27 21:32]
+ta explicando
+
+Sílvia Diogo, [2026.12.27 21:32]
+qual a sua dúvida?
+
+Aline, [2026.12.27 21:32]
+Vimos tudo. Estamos atentas e falamos entre nós, antes de ser divulgado o vencedor.
+
+Rui Santos, [2026.12.27 21:33]
+Temos varias pessoas a fazerem o teste
+
+Rui Santos, [2026.12.27 21:33]
+com 100$ de entrada
+
+Rosilene, [2026.12.27 21:33]
+Se escreveu dessa forma, já está errado
+
+Andrei Marjineanu, [2026.12.27 21:33]
+[ Foto ]
+
+Andreia Lima, [2026.12.27 21:33]
+ok
+
+Igor, [2026.12.27 21:33]
+Francisco eu respeito claro
+
+Aline, [2026.12.27 21:34]
+Não foi a primeira pessoa a escolher. Simples.
+
+Adelino Sousa, [2026.12.27 21:34]
+Ok.
+
+Richar, [2026.12.27 21:34]
+amiga ganha é a primeira pessoa que ponha o número
+
+Ferreira, [2026.12.27 21:34]
+Por favor, usa linguagem civilizada, somos uma equipa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15134b7231c55838cdfa5388f7fc247aed002f5122322948cb9c7f395bc7808c.png)
+[Contexto 2](../../assets/originals/370cb8251e41302cdbacef61e00e23b5fe1c2ad090b40d515db8c6ef38f82d10.png)
+[Contexto 3](../../assets/originals/df8b6967ed30fca1fb15c803bfab83f2843ed1d3e019f5bdb1b3b83a5f9899af.png)
+[Contexto 4](../../assets/originals/2a9c959f888f2ec23d5672fff39d80ca132c1aeef871f5ea5738cf14752534b2.png)
+[Contexto 5](../../assets/originals/8799a275a44e2fc75d10d639b719f70de4df9d1937c318a96d657c3bcea8fc73.png)
+[Contexto 6](../../assets/originals/a70af4be55169698ee9215dcb52a195e6502e57d86b1b0da0f8aba662a418e30.png)
+[Contexto 7](../../assets/originals/3e19f9e7af9731ef04f1208926f7c309c476a12ea8fc4d64f2d7a0c266cd37bc.png)
+[Contexto 8](../../assets/originals/fbe22af7be681e099102e837d9f85c5d36843b4a00b323d349859e98e8ed3b70.png)
+
