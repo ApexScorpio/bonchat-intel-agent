@@ -16805,3 +16805,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/457bce9ce46c952fb0c2131170430c97c1a7c39f2c9258e5c8a0ccde897fdf08.png)
 [Contexto 8](../../assets/originals/f7a87d2e23947798029d9fa16157902e8aae5378d23d8ca58607a7ff5dc2a536.png)
 
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/5732d32147ec3bd6803615bb89a4bfff0b68af7d27d991db90fc1be8c25074cf.png)
+
+```text
+NadiyaR, [2026.12.27 16:01]
+[ Foto ]
+
+Rafaela, [2026.12.27 16:01]
+Boa tarde
+
+Karollayne, [2026.12.27 16:01]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Semedo, [2026.12.27 16:01]
+[ Foto ]
+
+NadiyaR, [2026.12.27 16:01]
+[ Foto ]
+
+Paula Nunes, [2026.12.27 16:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d1d815892e1a36a9d51b4ae3348473c403124c06e683d084b76a8e3960c47c6.png)
+[Contexto 2](../../assets/originals/45bce2333712b556b28f97d5d01f82e6ea1ba73a167dff5feedd9b134db5123b.png)
+[Contexto 3](../../assets/originals/83af627e275474ac118c5a14423bd770e6d07e4eb93f8fdb119dd28e2d7860c4.png)
+[Contexto 4](../../assets/originals/c2487177670e5159bc1d021699188797db36d06381c903c8754c3e16f6734712.png)
+[Contexto 5](../../assets/originals/a1137a865b44564eab1f83e985ce493de750f6e8b358214ddb84cbad04d937a0.png)
+[Contexto 6](../../assets/originals/4c4af2ae53b157ef60fe335aa243909ce4df0eb71d97eb5fdf08d6c33bc41124.png)
+[Contexto 7](../../assets/originals/6b4fc21326afe04a40b13b3f583ad1aa4ee9b704ca40f9675742613873b1ae7a.png)
+[Contexto 8](../../assets/originals/5732d32147ec3bd6803615bb89a4bfff0b68af7d27d991db90fc1be8c25074cf.png)
+
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/cd2955c8d507d39254ff9870fc45265ef25434bb1803ff4057856243c433abf4.png)
+
+```text
+sofia, [2026.12.27 16:01]
+[ Foto ]
+
+Meire, [2026.12.27 16:01]
+[ Foto ]
+
+nuñez, [2026.12.27 16:01]
+boa tarde
+
+NadiyaR, [2026.12.27 16:01]
+[ Foto ]
+
+Rafaela, [2026.12.27 16:01]
+Boa tarde
+
+Karollayne, [2026.12.27 16:01]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Semedo, [2026.12.27 16:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5732d32147ec3bd6803615bb89a4bfff0b68af7d27d991db90fc1be8c25074cf.png)
+[Contexto 2](../../assets/originals/62eafeca42f91e9090922190bca3376e5115d5f1bf66a30cac249a2d274f406c.png)
+[Contexto 3](../../assets/originals/acb2073f6e2456108a341cd1982012523714db103afed439fb32fa4e21ab1bb3.png)
+[Contexto 4](../../assets/originals/f869f3d9d03fbe73592a45a44dc15052d1cd3bdee1f966a39c63a4b748a5d377.png)
+[Contexto 5](../../assets/originals/c6cfdaf8840e3db5a3315b4732f06fce52d8dd678c0c24f06bd25542b68ebb22.png)
+[Contexto 6](../../assets/originals/139d6c18560a9eecebbe62b0332d29e5b20e061a04e434b537a18bf0589aad11.png)
+[Contexto 7](../../assets/originals/c06d5304c6e1675d621bba25c75e458bac668fca62a6eb369cef02f10131585a.png)
+[Contexto 8](../../assets/originals/cd2955c8d507d39254ff9870fc45265ef25434bb1803ff4057856243c433abf4.png)
+
