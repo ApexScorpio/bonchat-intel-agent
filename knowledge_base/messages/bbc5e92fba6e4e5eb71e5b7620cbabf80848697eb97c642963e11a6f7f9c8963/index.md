@@ -1559,3 +1559,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06d75422c2963d4fb3ae0f33f87eab681b50f0543aeab92c6320f6db0ad9c6b2.png)
 [Contexto 8](../../assets/originals/3aad40260cb40c3170e4831677da29e6a316e84cc0499bb1078abb20e669b6b0.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/05a377b66a9f97cf26c93b0fff1353598ce2d026a522b6f33bef7adb7a7c62af.png)
+
+```text
+Ludmila, [2026.12.27 21:19]
+TIMI0081
+
+Alexandra, [2026.12.27 21:19]
+TIMI 100 foi eu
+
+Samuel jr, [2026.12.27 21:19]
+TIMI0087
+
+Ciso, [2026.12.27 21:19]
+Parabéns
+
+Williams, [2026.12.27 21:19]
+parabéns
+
+Tiago, [2026.12.27 21:19]
+TIMI 99
+
+Adelino Sousa, [2026.12.27 21:20]
+TIMI003
+
+Paula, [2026.12.27 21:20]
+TIMI054
+
+Dulce, [2026.12.27 21:20]
+TIMI002
+
+mota, [2026.12.27 21:20]
+TiMi 054
+
+Fredgomes, [2026.12.27 21:20]
+Mas têm letras pequenas e não pode contar
+
+Ferr.:, [2026.12.27 21:20]
+56
+
+Aline, [2026.12.27 21:20]
+Afinal conta. Erro meu. Já falei com as meninas.
+
+Mily, [2026.12.27 21:20]
+Parabéns Márcia
+
+Helenice, [2026.12.27 21:20]
+Timi 17
+
+Santos, [2026.12.27 21:20]
+TIMI021
+
+lucio, [2026.12.27 21:20]
+Timi076
+
+Andreia, [2026.12.27 21:20]
+é importante as regras serem para todos
+
+Sónia Santos, [2026.12.27 21:20]
+TIMI014
+
+Nuno Ferreira TIMI, [2026.12.27 21:20]
+O número que saiu foi com letra minúscula
+
+luiza, [2026.12.27 21:20]
+TIMI058
+
+mota, [2026.12.27 21:20]
+TiMi 003
+
+Márcia Pereira, [2026.12.27 21:20]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0a08510704244f57ba31c1591c1ab777fad3622c7ab9b3fc6e2e6c00212d152.png)
+[Contexto 2](../../assets/originals/3ed583361442c738e38f1cf7ec6a8decefc9b44c8441cef2610301081afde8c5.png)
+[Contexto 3](../../assets/originals/bebc206c6dfd668f8eab1da79dae01433a921adf28c52d9f2cdfc9cce452ad89.png)
+[Contexto 4](../../assets/originals/8a4173f334f4ec57a7db970aa93a6a1861934b4894bc343719a8011286d02264.png)
+[Contexto 5](../../assets/originals/3e5322062b4044ca898ec5d8807cc2b9912d8605f83259432cd2a3e93789b2c0.png)
+[Contexto 6](../../assets/originals/71c91c19784410688944a77d5d5ee6230a94a4ed3601a5ab272fa68fc5187a06.png)
+[Contexto 7](../../assets/originals/0bb60087483ced49ea816117e13c3ae2a92862f95a38dc30f01bd199a14f0959.png)
+[Contexto 8](../../assets/originals/05a377b66a9f97cf26c93b0fff1353598ce2d026a522b6f33bef7adb7a7c62af.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/21d58bf99371c6b9c6127166be3898c5ac98d310693b6a58c206b08e0b62eaab.png)
+
+```text
+roxana montes, [2026.12.27 21:19]
+Pão
+
+miguel melgao, [2026.12.27 21:19]
+Eu escolhi o 100
+
+Igor, [2026.12.27 21:19]
+Eu também são 100
+
+maria quintinhas, [2026.12.27 21:19]
+Parabéns
+
+Paula Morais, [2026.12.27 21:19]
+parabéns
+
+Rodrigues, [2026.12.27 21:19]
+parabéns
+
+Ferr.:, [2026.12.27 21:19]
+Parabéns
+
+Agnalda, [2026.12.27 21:19]
+Parabéns
+
+Luciana Monteiro, [2026.12.27 21:19]
+TIMI-100
+
+Nuno Soares, [2026.12.27 21:19]
+parabéns
+
+carina, [2026.12.27 21:19]
+TIMI001
+
+roxana montes, [2026.12.27 21:19]
+Parabéns
+
+Junior Almeida, [2026.12.27 21:19]
+Parabéns Márcia
+
+Issac Velozo, [2026.12.27 21:19]
+congratular
+
+Ludmila, [2026.12.27 21:19]
+TIMI0081
+
+Alexandra, [2026.12.27 21:19]
+TIMI 100 foi eu
+
+Samuel jr, [2026.12.27 21:19]
+TIMI0087
+
+Ciso, [2026.12.27 21:19]
+Parabéns
+
+Williams, [2026.12.27 21:19]
+parabéns
+
+Tiago, [2026.12.27 21:19]
+TIMI 99
+
+Adelino Sousa, [2026.12.27 21:20]
+TIMI003
+
+Paula, [2026.12.27 21:20]
+TIMI054
+
+Dulce, [2026.12.27 21:20]
+TIMI002
+
+mota, [2026.12.27 21:20]
+TiMi 054
+
+Fredgomes, [2026.12.27 21:20]
+Mas têm letras pequenas e não pode contar
+
+Ferr.:, [2026.12.27 21:20]
+56
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05a377b66a9f97cf26c93b0fff1353598ce2d026a522b6f33bef7adb7a7c62af.png)
+[Contexto 2](../../assets/originals/043f948ce0ce48b3a61af3fe12c05bde009c627f686f1e619a29d5d2f9ebddc3.png)
+[Contexto 3](../../assets/originals/70c83155a6bc9bdc278a8974c75694a23bbdd80b3b4cf203a51d680a20625d48.png)
+[Contexto 4](../../assets/originals/4d2be6f485b74f5d4a4c6966c4e54131e59dfc23eb68fb3f2cbdfb11fac2eba1.png)
+[Contexto 5](../../assets/originals/a24f3cdfdca4eb29e128c9d17ca984d4e2be1b8b06f02cc83dd5e57f7d83ebef.png)
+[Contexto 6](../../assets/originals/df5c7565a34db7c59d7a6ab103933b8446c5eaba8903bc19930c67bc459afbab.png)
+[Contexto 7](../../assets/originals/a4bf7599d646fc1d54dfdbb3ed5728c27a2405438021ec296981b139cf7abea9.png)
+[Contexto 8](../../assets/originals/21d58bf99371c6b9c6127166be3898c5ac98d310693b6a58c206b08e0b62eaab.png)
+
