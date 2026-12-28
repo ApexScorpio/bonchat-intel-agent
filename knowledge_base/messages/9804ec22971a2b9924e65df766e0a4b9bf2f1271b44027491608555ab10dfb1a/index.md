@@ -18675,3 +18675,111 @@ Capturas adicionais deste lote:
 [Contexto 6](../../assets/originals/0e91b810702535b8d33d13570442d2283bec0dd6ae7978476053de3ce1b65ee8.png)
 [Contexto 7](../../assets/originals/f5b2c980c7cc453ff1b7e7d9e5648dc2fb832544d210f8bdb8d65b68fbfd8881.png)
 
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/fa8a0ed6197bcad288df452d202f6e5f1179d56082f2e9bc03294e9552b767f2.png)
+
+```text
+Suzana Alcantara, [2026.12.27 13:40]
+[ Foto ]
+
+Lainam, [2026.12.27 13:40]
+[ Foto ]
+
+Erica e Ralf, [2026.12.27 13:40]
+Como assim?
+O código foi lançado, e todos viram.
+Está entre as mensagens de resposta das pessoas.
+
+esse foi uma colega que indagou👆
+
+alexandre, [2026.12.27 13:41]
+[ Foto ]
+
+Jesus, [2026.12.27 13:41]
+0,52
+
+Lainam, [2026.12.27 13:42]
+Consegui ajudar o meu colega a carregar 100 USDT para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar a experiência, o meu amigo completa a diferença e já pode ter o equipamento T4, tornando-se parceiro TIMI.
+
+Lilly, [2026.12.27 13:42]
+Ok
+
+Daya, [2026.12.27 13:43]
+0.91
+
+Davi_MK, [2026.12.27 13:44]
+0.99
+
+Fénix Infinity, [2026.12.27 13:52]
+verdade, temos que estar atentos.
+😉👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/217e64726782f5408c0f2ac3264563df2f53a22b7f103386d894dd3610f73775.png)
+[Contexto 2](../../assets/originals/f2af86327385e8f9b1243b38fc29a8e9b87046edb8fc34964f849a0faf02ae63.png)
+[Contexto 3](../../assets/originals/ce078b87cad550f730c84d2f63919d97c41d415b13b7fee8b9bd1f963eaa80d2.png)
+[Contexto 4](../../assets/originals/45a3c8d48f2fb22d46ab754123ea4614a8c81f52415dc9bdaaa4cd4af013e411.png)
+[Contexto 5](../../assets/originals/1e0474599be78f71a5b65c32ff366fca853955c0b0fd8f45650e8c602f4951b7.png)
+[Contexto 6](../../assets/originals/07a1219b03323ffcd3a922ae8e0d3c7ceaa8d0be9a1db75842fa790734a9204a.png)
+[Contexto 7](../../assets/originals/ea14a5608d1586b4988a4528fb0550355d25b17e174261545996bf581cab694c.png)
+[Contexto 8](../../assets/originals/fa8a0ed6197bcad288df452d202f6e5f1179d56082f2e9bc03294e9552b767f2.png)
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/2a386b5c5713df5cc13ca82699281537692530ab3e343cf950d0e7327ea3131a.png)
+
+```text
+TIMI, [2026.12.27 13:37]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+💐Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Erica e Ralf, [2026.12.27 13:38]
+o codigo teria que ser lançado com o grupo fechado
+
+Erica e Ralf, [2026.12.27 13:39]
+pois as mensagem junto atrapalha muito
+
+vitorino, [2026.12.27 13:39]
+qual os codigo
+
+Erica e Ralf, [2026.12.27 13:39]
+da sorte
+
+Erica e Ralf, [2026.12.27 13:39]
+uma 💡
+
+Erica e Ralf, [2026.12.27 13:40]
+pois junto com as mensagens aleatórias se perde
+
+Suzana Alcantara, [2026.12.27 13:40]
+[ Foto ]
+
+Lainam, [2026.12.27 13:40]
+[ Foto ]
+
+Erica e Ralf, [2026.12.27 13:40]
+Como assim?
+O código foi lançado, e todos viram.
+Está entre as mensagens de resposta das pessoas.
+
+esse foi uma colega que indagou👆
+
+alexandre, [2026.12.27 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa8a0ed6197bcad288df452d202f6e5f1179d56082f2e9bc03294e9552b767f2.png)
+[Contexto 2](../../assets/originals/9948754664036196106d5ee92c4a78cad3bb7da1f7914be8751373ef82abfd6d.png)
+[Contexto 3](../../assets/originals/44ad0ada3d6309dc05abeee4bec71f3d243521640ff4b58e10f64be87e60d159.png)
+[Contexto 4](../../assets/originals/6b1fe1546224babc467c02ed47b69797392334eb213bfe02bf5a53a6be929b9f.png)
+[Contexto 5](../../assets/originals/202ca6ecb711da62ed5d9ef0a890bc0c7edf8f3255b6d1367e8e0d50fe790623.png)
+[Contexto 6](../../assets/originals/9b8a2bf627a3da58462a259bdabc41d09f888b3f321ae8934fd84154e718d5bf.png)
+[Contexto 7](../../assets/originals/5a657444121e16f20b4941cceb7056591dde2a28b61d4fb6fef11652ef238e78.png)
+[Contexto 8](../../assets/originals/2a386b5c5713df5cc13ca82699281537692530ab3e343cf950d0e7327ea3131a.png)
+
