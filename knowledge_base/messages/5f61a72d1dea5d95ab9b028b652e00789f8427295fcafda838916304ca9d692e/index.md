@@ -4973,3 +4973,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc874aa1f46f56eb5556c8246aad83941740dd6602e060c1b9fec54be606c0a4.png)
 [Contexto 8](../../assets/originals/a4b43846ffe80ee3aafab9d40720a08aedcaaf8eaeb8071e1061d52020f7568d.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/0255bbca63f88392be5fb925c2972280eecf683977c440c4b83f29eba9a86a73.png)
+
+```text
+Luiza, [2026.12.27 20:40]
+[ Foto ]
+
+MrPereira, [2026.12.27 20:41]
+parabéns e muito sucesso
+
+Rosélia, [2026.12.27 20:43]
+[ Foto ]
+
+Marisa Sousa, [2026.12.27 20:44]
+🙏🙏🙏
+
+rodrigues, [2026.12.27 20:44]
+Pus na minha televisão no tempo que a senhora diz é vi lá o anúncio da timi e por 20:14 na box tv record e vê
+
+Marisa Sousa, [2026.12.27 20:45]
+🙏🙏🙏
+
+Ediney007, [2026.12.27 20:46]
+boa noite
+
+manoel, [2026.12.27 20:47]
+Boa noite
+
+MLAurich, [2026.12.27 20:47]
+boa noite
+
+Armando, [2026.12.27 20:48]
+Boa noite
+
+Debora, [2026.12.27 20:48]
+Boa noite
+
+Kaue, [2026.12.27 20:48]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4b43846ffe80ee3aafab9d40720a08aedcaaf8eaeb8071e1061d52020f7568d.png)
+[Contexto 2](../../assets/originals/367316234d79e843f6d5827e9ce7ce3924e8199144a956adf8de0686c7164b55.png)
+[Contexto 3](../../assets/originals/ef16147e05ff8aa2efa8f9f9ce7885c03d2a8d23db1ed7e0ed755e98fc34266a.png)
+[Contexto 4](../../assets/originals/78b85000327e2b1b5f873b9d8ac55da127c1f81110d86fd6616a250a8f628e67.png)
+[Contexto 5](../../assets/originals/d0e769b14bea9b28e3a9de167ce9f49ba92bd6bb704f830e35a85530bab54726.png)
+[Contexto 6](../../assets/originals/4725edd92e951c8106f0f7ae856fc311ce9cbd7f600527e0632d7a0eaf100e9f.png)
+[Contexto 7](../../assets/originals/006fac696c09b1f86ab0b4dca89d40a107ea62dc0d3570a2f4d08bdb59528012.png)
+[Contexto 8](../../assets/originals/0255bbca63f88392be5fb925c2972280eecf683977c440c4b83f29eba9a86a73.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/4505ab65b49ccd367a75b10fbf81963d0d581c327b3cc0172190d974bc8c4d6c.png)
+
+```text
+Eduardo, [2026.12.27 20:38]
+[ Foto ]
+
+Mily, [2026.12.27 20:38]
+[ Foto ]
+
+Mily, [2026.12.27 20:39]
+Hoje a roda da sorte ?
+
+Engracia, [2026.12.27 20:40]
+[ Foto ]
+
+Luiza, [2026.12.27 20:40]
+[ Foto ]
+
+MrPereira, [2026.12.27 20:41]
+parabéns e muito sucesso
+
+Rosélia, [2026.12.27 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab55ff1a9bbb3cdc79b4a7bde584cc393f5c39545337edbb40ddd37ddc3bc7b3.png)
+[Contexto 2](../../assets/originals/346eaffde26ea41af479301af04d1c53c4944ed54bc19a9f7d2e8c7c8093fb79.png)
+[Contexto 3](../../assets/originals/e2cc471a461d68663d08f2c3a6cdc9c2cde4703f91c55904f82f3fd3dcf7835b.png)
+[Contexto 4](../../assets/originals/be6e904cefb2b198c94d65031a37e8b0d6cec3cd4f7e9591f00be1d50b1ad61b.png)
+[Contexto 5](../../assets/originals/887623c1e1fb7388fcc01c0c75969c8f197e0afde49df746faec42bc70c3174d.png)
+[Contexto 6](../../assets/originals/7d988ba3e3b684e8971074952d7edabe075f9b1baf324de3d98fdf5fe06dae74.png)
+[Contexto 7](../../assets/originals/012896dfd6fc192871cec10fc55dc1b07dc6b6c0fb4f529cab44107d9596bb35.png)
+[Contexto 8](../../assets/originals/4505ab65b49ccd367a75b10fbf81963d0d581c327b3cc0172190d974bc8c4d6c.png)
+
