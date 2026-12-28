@@ -17783,3 +17783,86 @@ Agradeço especialmente ao gestor e a TIMI pelo apoio e orientação 🙏
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/4e3f3280f58110574fbce76567a7a4f1eacecd2c1b60dc457ba5f4b0023ecad8.png)
 
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/8f73e212a1d080bdddbf3b839fecf7b15a0cf5527ca6bfafa2990166e3e8b300.png)
+
+```text
+Azorianguy, [2026.12.27 14:56]
+[ Foto ]
+
+Azorianguy, [2026.12.27 14:56]
+esgotado 6 ves sem parar par nada
+
+Rosa, [2026.12.27 14:56]
+[ Foto ]
+
+Rosa, [2026.12.27 14:58]
+Sou a Rosa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de redução de 5% de taxa
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:03]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Gidaca, [2026.12.27 15:03]
+Sou castro e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 20 USDT 50 USDT 200 USDT
+
+Recompensa acumulada de hoje 465 USDT
+
+Agradeço especialmente ao gestor e a TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e3f3280f58110574fbce76567a7a4f1eacecd2c1b60dc457ba5f4b0023ecad8.png)
+[Contexto 2](../../assets/originals/f52c4db18997f9d2530f8150a6abae92d31cd55ca20cf83c9ddd8fd9fd08e2e5.png)
+[Contexto 3](../../assets/originals/c4d62317d640bfe4963f0b56b896c8ce5137d913a0427459db6b34d92fef1407.png)
+[Contexto 4](../../assets/originals/55f56806a5d7769f5efe2310e35dda893dc0c918745df840868294d1279ff531.png)
+[Contexto 5](../../assets/originals/23f55ea1b25dd7fc7f56b364912d078efe99b1b4343cfb1a6dcaa8f787142a31.png)
+[Contexto 6](../../assets/originals/99dc754587488db71d6c9e58748c3dbef2592ec53397941fe830b99b6e6f5345.png)
+[Contexto 7](../../assets/originals/c4671e819f0fa9fb9dd5c04321fd6efafe98cff8f92856c218db27a3c75420bd.png)
+[Contexto 8](../../assets/originals/8f73e212a1d080bdddbf3b839fecf7b15a0cf5527ca6bfafa2990166e3e8b300.png)
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/b92a92e11d6a59702025eae203bcdbff7ac82073369c98c09f42d58185ae1ae2.png)
+
+```text
+Rosa, [2026.12.27 14:55]
+[ Foto ]
+
+Rosa, [2026.12.27 14:55]
+[ Foto ]
+
+Azorianguy, [2026.12.27 14:56]
+[ Foto ]
+
+Azorianguy, [2026.12.27 14:56]
+esgotado 6 ves sem parar par nada
+
+Rosa, [2026.12.27 14:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46f3e2c1c63a864023e4af2a2777785ab31f64c5efc8c5d3a008de39b1a131f4.png)
+[Contexto 2](../../assets/originals/25a9d9c17554a441b8b7fb0220675b04b7012d379a9ca789c82fc03cd76f4f45.png)
+[Contexto 3](../../assets/originals/e496b7c301c26560cc00b2732754a6141de58606ce117b31a014b74f27796815.png)
+[Contexto 4](../../assets/originals/2fdf85b5c877e071c3fbeac96bfcfc7bedfb08aafb5550ffd06590d352d3738f.png)
+[Contexto 5](../../assets/originals/10c11e379bd22ce582379f7c559d19660d9cd4932f1d04d3c1de7a7247edb6ad.png)
+[Contexto 6](../../assets/originals/b03ad45fc8d34dab1b44c256df8b8c0a0640aba97c010a8c098ef54bc3dd2272.png)
+[Contexto 7](../../assets/originals/a10df1208541fc48bed9170b3fb7600284ca120c7b3d2a08f4c50ff43deaac28.png)
+[Contexto 8](../../assets/originals/b92a92e11d6a59702025eae203bcdbff7ac82073369c98c09f42d58185ae1ae2.png)
+
