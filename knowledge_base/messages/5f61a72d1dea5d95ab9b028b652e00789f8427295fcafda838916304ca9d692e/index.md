@@ -13932,3 +13932,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd6bdfebcaacb112a354454b5fc6fef9367fa5a4845fdc25e93cff6172241588.png)
 [Contexto 8](../../assets/originals/4664972c4a6264faf0d537b93a479b8dd159e90fd0c65c520e1832a1b99e9cf4.png)
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/f975352bfed9ef9cc012031b1bebfa5bd4d76bada68881403c487db18c125120.png)
+
+```text
+Moji, [2026.12.27 16:11]
+[ Foto ]
+
+rosi, [2026.12.27 16:11]
+sim
+
+ira, [2026.12.27 16:11]
+não recebi
+
+Ciara, [2026.12.27 16:11]
+Não tenho capital suficiente
+
+TIMI, [2026.12.27 16:11]
+Então gostaria de perguntar aos parceiros: quando receberem o capital e o rendimento dos ténis de desporto, quem é a pessoa a quem mais gostariam de agradecer?
+
+TIMI, [2026.12.27 16:11]
+Foi o seu convidante que o ajudou a comprar, ou foi o seu gestor que o notificou para comprar? Teve alguma perda com isso?
+
+Neto, [2026.12.27 16:12]
+meu gestor alexy
+
+Ilto, [2026.12.27 16:12]
+Theodore
+
+iris, [2026.12.27 16:12]
+gestor
+
+Paula Marques, [2026.12.27 16:12]
+Diogo e André
+
+Tania Sanches, [2026.12.27 16:12]
+meu gestor Theodore
+
+Ferr.:, [2026.12.27 16:12]
+Gestor
+
+Joyce, [2026.12.27 16:12]
+Sim
+
+Olinda, [2026.12.27 16:12]
+aos dois
+
+Lisa, [2026.12.27 16:12]
+Ok
+
+Bruna de Lima, [2026.12.27 16:12]
+Jesus
+
+Paula Marques, [2026.12.27 16:12]
+obrigada
+
+mariocosta, [2026.12.27 16:12]
+Ao Gestor
+
+ira, [2026.12.27 16:12]
+gestor
+
+rosi, [2026.12.27 16:12]
+Alexey
+
+Guilherme, [2026.12.27 16:12]
+james
+
+iris, [2026.12.27 16:12]
+theodore
+
+Oliveira, [2026.12.27 16:12]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4664972c4a6264faf0d537b93a479b8dd159e90fd0c65c520e1832a1b99e9cf4.png)
+[Contexto 2](../../assets/originals/ac1ae278260b0e7ba954c712ef6691ecb7726cf8c90285f89daac7760ceb899d.png)
+[Contexto 3](../../assets/originals/9db1b4965a4e50b017bcd3163e3759a5168d50c76c434b469968b2f91c22ae17.png)
+[Contexto 4](../../assets/originals/f76488fc7a7e25a904e8f93e9388df89c8ce680d1abd83c033e1be8825958b58.png)
+[Contexto 5](../../assets/originals/6e0bbbac029ba3611a8d936f85e4888a36499146df4f3c9c7d9442ba10eb9c2e.png)
+[Contexto 6](../../assets/originals/f2261b279d189f8c251335b599f9c9402314acfcd3c7f70b86548813cab49cf4.png)
+[Contexto 7](../../assets/originals/8decccb6906fcea31a3ad5a4966660511e5c7a5481cacb8049ccdfe53d9b855a.png)
+[Contexto 8](../../assets/originals/f975352bfed9ef9cc012031b1bebfa5bd4d76bada68881403c487db18c125120.png)
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/16fd3741e52ecc134ee5364e51aec17d79f888a20d570214b35f78f2af785c60.png)
+
+```text
+Santos, [2026.12.27 16:11]
+c
+
+Omar, [2026.12.27 16:11]
+Não consegui
+
+Marilia, [2026.12.27 16:11]
+Ainda não recebi
+
+Bolama, [2026.12.27 16:11]
+sim
+
+Eduardo, [2026.12.27 16:11]
+não recebi
+
+Yolanda, [2026.12.27 16:11]
+não
+
+FSousa, [2026.12.27 16:11]
+não
+
+Francisco, [2026.12.27 16:11]
+não
+
+Lisley Silva, [2026.12.27 16:11]
+Não consegui
+
+Moji, [2026.12.27 16:11]
+[ Foto ]
+
+rosi, [2026.12.27 16:11]
+sim
+
+ira, [2026.12.27 16:11]
+não recebi
+
+Ciara, [2026.12.27 16:11]
+Não tenho capital suficiente
+
+TIMI, [2026.12.27 16:11]
+Então gostaria de perguntar aos parceiros: quando receberem o capital e o rendimento dos ténis de desporto, quem é a pessoa a quem mais gostariam de agradecer?
+
+TIMI, [2026.12.27 16:11]
+Foi o seu convidante que o ajudou a comprar, ou foi o seu gestor que o notificou para comprar? Teve alguma perda com isso?
+
+Neto, [2026.12.27 16:12]
+meu gestor alexy
+
+Ilto, [2026.12.27 16:12]
+Theodore
+
+iris, [2026.12.27 16:12]
+gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/feaae854eaca3816219521e19b0935f9bda5dca7bd7c2f21732b59655a65d059.png)
+[Contexto 2](../../assets/originals/c9befcc81d315f2f2b3e806892b30a8281d997e28f85cc98f884f66ffd190f1c.png)
+[Contexto 3](../../assets/originals/cc6d15ebc579d70601861686fcfd47e56dc343c87757bc29fe97582489ca7699.png)
+[Contexto 4](../../assets/originals/ce1cdb903246d6fa3eb73c7929b02c2c162ca9f2456e6c0e649a48d2b70afeec.png)
+[Contexto 5](../../assets/originals/48fdd841fbba8f9d108723f077e531120789ee43d85634f54bf5311851ccc52e.png)
+[Contexto 6](../../assets/originals/fc3c5ed65f2b057c792b5a95a946b0570869dd8135e546b125e8c434e6cf2230.png)
+[Contexto 7](../../assets/originals/0d2558c75b0f474aaa52fd331a045e92de7cafb58b75b8cfcf8aa201fa85fb33.png)
+[Contexto 8](../../assets/originals/16fd3741e52ecc134ee5364e51aec17d79f888a20d570214b35f78f2af785c60.png)
+
