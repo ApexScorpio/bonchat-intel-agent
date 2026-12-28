@@ -8482,3 +8482,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08e1bfad512b283f33c10671223a6033b8697f1a48336ccc7e9fb3586f2658a4.png)
 [Contexto 8](../../assets/originals/f6fb1538bf7b1c7b82b642e94f47a61472630eada659b380d4b38a2eae3b7b5d.png)
 
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/63cc6ff89ccb5c43aaedf12f13751a514a0893e70f1ff78fc196487e2d34b416.png)
+
+```text
+Bia, [2026.12.27 17:14]
+[ Foto ]
+
+Bia, [2026.12.27 17:15]
+Finalmente consegui ajudar o meu amigo. Ele vai experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT, depois completa a diferença e compra o equipamento T4, tornando-se parceiro TIMI. 👍😊
+
+Gabriel, [2026.12.27 17:15]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:16]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:16]
+A minha equipa está a crescer aos poucos
+
+Gabriel, [2026.12.27 17:16]
+[ Foto ]
+
+Marie, [2026.12.27 17:17]
+Olá boa tarde hoje acho que é domingo não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31c5a01ba618fe0beaa3b30a013592432bfcda3e54067922e2f40da4c7beb405.png)
+[Contexto 2](../../assets/originals/3857941f036ab7fde9f7de148ab01d69ac6c5a28621e8ae83ed31c4a9208944f.png)
+[Contexto 3](../../assets/originals/f85287e1522d2a82a271ff4864de2e24f4ae840c7888c5aa460101baa2b9b392.png)
+[Contexto 4](../../assets/originals/5083913a525e553ed57aa146706f12f38ea898af82ddb8fced9492cdddd50614.png)
+[Contexto 5](../../assets/originals/7bfa381a117a2ac33630c7729551e2d463003282eef57b926771191d3dc5b7f7.png)
+[Contexto 6](../../assets/originals/6d41c311f94c6ffee4d7a417844d8818c6a0ee935dc9739364344e1e9cc264ec.png)
+[Contexto 7](../../assets/originals/903035c25c0fa8ae36370eb808bd1b69ca7653c2f27bbf260eb62a61178770e7.png)
+[Contexto 8](../../assets/originals/63cc6ff89ccb5c43aaedf12f13751a514a0893e70f1ff78fc196487e2d34b416.png)
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/0a6840c17fe35e249929069d0b64b215ca6e28b72a4656e43dde1f597fb28f81.png)
+
+```text
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.27 17:13]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Ferr.:, [2026.12.27 17:13]
+[ Foto ]
+
+Bia, [2026.12.27 17:14]
+[ Foto ]
+
+Bia, [2026.12.27 17:15]
+Finalmente consegui ajudar o meu amigo. Ele vai experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT, depois completa a diferença e compra o equipamento T4, tornando-se parceiro TIMI. 👍😊
+
+Gabriel, [2026.12.27 17:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bae12e48a84a299a79f2a71c17463bf96dcb2678168d43783daab57a2da15053.png)
+[Contexto 2](../../assets/originals/15a392dac2c7c376297664f4daa0fce6dba8e37fcd62e33dc228630d049672eb.png)
+[Contexto 3](../../assets/originals/d833071a5979a3c977900055061f6c6d41d43b611fd45ce798222d4e8df2baaa.png)
+[Contexto 4](../../assets/originals/5ecbb1f7cb7fc7d34a9f4f0bdd9374769c03aff3cad97737490be00208460538.png)
+[Contexto 5](../../assets/originals/0ef158e4ce4b9d79fd1303edad7372634ebb15fb02856aab64e31abf2e05ba13.png)
+[Contexto 6](../../assets/originals/e5402aa2e7f9acd9a1c9ab5f98e0454e19bf83261da44dfbee785b70c951d6e5.png)
+[Contexto 7](../../assets/originals/94f3fdc510adac160817f8059d5e8b842eb53c96adc03627bfe92c60d9148fc0.png)
+[Contexto 8](../../assets/originals/0a6840c17fe35e249929069d0b64b215ca6e28b72a4656e43dde1f597fb28f81.png)
+
