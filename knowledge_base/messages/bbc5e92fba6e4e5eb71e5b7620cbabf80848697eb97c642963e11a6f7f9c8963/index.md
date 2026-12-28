@@ -1133,3 +1133,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5e5456d70dee98611b92551c43ecef6f825daa899126ca4e27b517700c0c8ab5.png)
 [Contexto 8](../../assets/originals/f317844b34ec6d5a64ee50e10449409acf61f873616dc4cf7ab966c7ae25654b.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/ec664e6ad12c89e343a957a60b72095fa303c214987728f0e3177ed56071bc48.png)
+
+```text
+Andreia, [2026.12.27 21:27]
+@Marcia Pereira desculpe mas a mensagem está bem clara acima.
+
+Elizângela 0linda, [2026.12.27 21:27]
+ok
+
+Clara, [2026.12.27 21:27]
+ok
+
+Agnalda, [2026.12.27 21:27]
+ok
+
+Margarida, [2026.12.27 21:27]
+certo
+
+maria quintinhas, [2026.12.27 21:27]
+ok
+
+Marcia, [2026.12.27 21:27]
+sim ,obrigada
+
+seven, [2026.12.27 21:27]
+ok.obrigada
+
+Edgar Afonso, [2026.12.27 21:27]
+ok
+
+Agnalda, [2026.12.27 21:27]
+Feliz noite
+
+Iwurgue, [2026.12.27 21:27]
+obrigado
+
+simone, [2026.12.27 21:27]
+ok
+
+Cabrita, [2026.12.27 21:27]
+ok
+
+Tati, [2026.12.27 21:27]
+obrigada nós Márcia
+
+Luise, [2026.12.27 21:27]
+obrigada
+
+Luciana Monteiro, [2026.12.27 21:27]
+obrigada pelo alerta
+
+Sónia Santos, [2026.12.27 21:27]
+ok. obrigada
+
+maria quintinhas, [2026.12.27 21:27]
+obrigada
+
+Andreia, [2026.12.27 21:27]
+@Marcia Pereira desculpe mas a mensagem está bem clara acima.
+
+Tatss, [2026.12.27 21:27]
+Obrigada
+
+Vitorino, [2026.12.27 21:27]
+ok
+
+lucio, [2026.12.27 21:27]
+Obrigada pela informação
+
+Alexandra, [2026.12.27 21:27]
+obrigada Marcia
+
+Ana Petrucci, [2026.12.27 21:28]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d4b55062ef55d801274d0e2d21dd7db77a52ed51b332ebcb0b37cc522f15dd5.png)
+[Contexto 2](../../assets/originals/76f069256277d3e690d94410e5ce28019c94b7720aee86639fdc7c685faf07d8.png)
+[Contexto 3](../../assets/originals/c2aa76f530835e4e222965f6bdd0af3f4d82a270afb685db6fefab8bf3924383.png)
+[Contexto 4](../../assets/originals/02ea1a475bf4848ab13584acfe335d09796363e1831444e5e1c40598a1d0cbcf.png)
+[Contexto 5](../../assets/originals/2c4b8d9ec51cd87f9dff0def401ba4c293056850c3c25242e5de4aec4fb3c965.png)
+[Contexto 6](../../assets/originals/0d5ff3fa524e1d099e6395545b32a57dbab06184d8cc037e47aa8d57e4f6353a.png)
+[Contexto 7](../../assets/originals/c72c27a9e9e5cf2c8e400521471450d3ad484ef14e1deb79625a703b1bcea329.png)
+[Contexto 8](../../assets/originals/ec664e6ad12c89e343a957a60b72095fa303c214987728f0e3177ed56071bc48.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/c54be9245ab9df61eb02b21cbf34a7207ccb0f726ab1ab49df16f6b589e01987.png)
+
+```text
+Afonso, [2026.12.27 21:27]
+está bem
+
+Márcia Pereira, [2026.12.27 21:27]
+Obrigada pela a vossa disponibilidade e pelo o vosso tempo.
+
+Teixeira, [2026.12.27 21:27]
+Ok, obrigada!
+
+Nuno Ferreira TIMI, [2026.12.27 21:27]
+Obrigado
+
+Luciana Monteiro, [2026.12.27 21:27]
+está bem
+
+miguel silva, [2026.12.27 21:27]
+ok
+
+Nelson Ramos, [2026.12.27 21:27]
+ok
+
+Andreia, [2026.12.27 21:27]
+[ Foto ]
+
+Andreia, [2026.12.27 21:27]
+@Marcia Pereira desculpe mas a mensagem está bem clara acima.
+
+Elizângela 0linda, [2026.12.27 21:27]
+ok
+
+Clara, [2026.12.27 21:27]
+ok
+
+Agnalda, [2026.12.27 21:27]
+ok
+
+Margarida, [2026.12.27 21:27]
+certo
+
+maria quintinhas, [2026.12.27 21:27]
+ok
+
+Marcia, [2026.12.27 21:27]
+sim ,obrigada
+
+seven, [2026.12.27 21:27]
+ok.obrigada
+
+Edgar Afonso, [2026.12.27 21:27]
+ok
+
+Agnalda, [2026.12.27 21:27]
+Feliz noite
+
+Iwurgue, [2026.12.27 21:27]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec664e6ad12c89e343a957a60b72095fa303c214987728f0e3177ed56071bc48.png)
+[Contexto 2](../../assets/originals/8438f9680fc21d0a170a45f1201ab821e0329076e3ca02546472cfe08577f6ba.png)
+[Contexto 3](../../assets/originals/1010dbfb5b858175d5f89df6ec88605ccd7db4dca7b4f04f444df4bff8da1cea.png)
+[Contexto 4](../../assets/originals/6eb32fc693a4332893ee2e1b1cda97a8cdfc050ab4e0105cd986132ab1f7c7c4.png)
+[Contexto 5](../../assets/originals/0c543548278f73898f164c046724bf75dc9a07978c5dd35542410f3e2e666553.png)
+[Contexto 6](../../assets/originals/63cf8f0297bbda9d823ab35bcd4d64e7f37289a4104a8ae625a6dd9fb5a3a7ef.png)
+[Contexto 7](../../assets/originals/9a5913e56a324b26a80acfb1652b20dc80a7e06a3299bd11db07af9027e60e86.png)
+[Contexto 8](../../assets/originals/c54be9245ab9df61eb02b21cbf34a7207ccb0f726ab1ab49df16f6b589e01987.png)
+
