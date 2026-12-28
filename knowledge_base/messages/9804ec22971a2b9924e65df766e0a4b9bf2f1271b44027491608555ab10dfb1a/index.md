@@ -23008,3 +23008,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9c3ba831bbc998c2ab9f4350c172aae4a948dd2c85c94b71cc85698701767493.png)
 [Contexto 8](../../assets/originals/218b10d7d2438cce72f238eae19e3ea83c2f5d9450f360c7febef4d293fe533e.png)
 
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/a70e91e38ef727f359f0eacd15724dd2c51b623eeee151cf278954f3daa6742b.png)
+
+```text
+juh, [2026.12.27 12:51]
+[ Foto ]
+
+Andreia B., [2026.12.27 12:51]
+[ Foto ]
+
+Santiago, [2026.12.27 12:51]
+Bom dia
+
+Pedro, [2026.12.27 12:52]
+[ Foto ]
+
+Gilberto, [2026.12.27 12:52]
+Presente
+
+Guilherme, [2026.12.27 12:53]
+Um bom dia galera
+
+Tamires Lorrany, [2026.12.27 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/218b10d7d2438cce72f238eae19e3ea83c2f5d9450f360c7febef4d293fe533e.png)
+[Contexto 2](../../assets/originals/4bc26e045590da7c30d6eca161d32990af2baab7cd17afb638b67647fc71f6f0.png)
+[Contexto 3](../../assets/originals/fe14d2e9fe662c68f9ba1b1bb65f56f455fa6982e69cf2d20b2e86c3a7387920.png)
+[Contexto 4](../../assets/originals/a24ca701d5ff6f3b369ba3552bb9aa0463edc38da3427606ab51adad49ee92e4.png)
+[Contexto 5](../../assets/originals/15f6c538398f601e3e900c94af118a5312157d6e15ed8a2186e2614aff4db959.png)
+[Contexto 6](../../assets/originals/38df0f070a43409c23000a625428d132ab2b05b76f810d8bab6f569d531dfc2c.png)
+[Contexto 7](../../assets/originals/1e906893b253cc005a58503f85c553b73eb563deb742ebde794c309296ba744f.png)
+[Contexto 8](../../assets/originals/4596eacfe19e5c9426adda501e926d3792831e632fbdad3b1b79e9441bd94757.png)
+[Contexto 9](../../assets/originals/a70e91e38ef727f359f0eacd15724dd2c51b623eeee151cf278954f3daa6742b.png)
+
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/a28d4f3b9a112d2c61b6c1455092557ba81c3b58a52a2c06421b945694996be7.png)
+
+```text
+Fénix Infinity, [2026.12.27 12:50]
+[ Foto ]
+
+Jô Menezes, [2026.12.27 12:50]
+[ Foto ]
+
+juh, [2026.12.27 12:51]
+[ Foto ]
+
+Andreia B., [2026.12.27 12:51]
+[ Foto ]
+
+Santiago, [2026.12.27 12:51]
+Bom dia
+
+Pedro, [2026.12.27 12:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e607d184fceeb576a8f37b223b4251308bfbd30b945c20d66942daf692ee5a47.png)
+[Contexto 2](../../assets/originals/5c5a0f4cbc94aded3deebf16a4b43b17263bd6733463f428fdeeb4991bde5828.png)
+[Contexto 3](../../assets/originals/bbfc3a291189ecc1dd5d899cf123f278a6221fbbaa44cf7b1f07ac3ca0c92dc6.png)
+[Contexto 4](../../assets/originals/bdcccfefff1138976a046efd8a622762e7f7d3d3f26572a0d4b49ebf82bef64f.png)
+[Contexto 5](../../assets/originals/7eeabbd0b5f980c86ce4f294dbebd9db1e37d0ed011062e56b3c61d1edb81320.png)
+[Contexto 6](../../assets/originals/5704ca2d665476ec7b671293845c5268ce11762f161e531943113dcaee5b3201.png)
+[Contexto 7](../../assets/originals/69417c7c2ca5715dd93eccc5198f4798e315620ee604a73e8cfed3f8de2bec16.png)
+[Contexto 8](../../assets/originals/a28d4f3b9a112d2c61b6c1455092557ba81c3b58a52a2c06421b945694996be7.png)
+
