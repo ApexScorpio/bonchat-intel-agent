@@ -8579,3 +8579,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea5c2389618ac5258c107929861bd757aa53b49b05574842aedefe4489fae230.png)
 [Contexto 8](../../assets/originals/a151aeaea64657609d1c19bbe9a0e85f82c140153218056fa135d53ca9c411dc.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/66876ea125c1dc5586c1b7586ddf24ac8f4e08a48a9a435ea4bfba814e0a3a46.png)
+
+```text
+ana martins, [2026.12.27 11:35]
+Bar da Mara
+
+Nome: Bar da Mara/TIMI NO 1167
+
+Endereço no Google: https://maps.app.goo.gl/WSxn5pDNhHWwabbT7
+
+Região: Brasil
+
+adalberto, [2026.12.27 11:38]
+Boa dia!
+me chamo Adalberto e sou da equipa do Theodore.
+
+Fui promovido a agende nivel 1 e S, ao adicionar mais 1 membro a minha equipa. Recebi o bônus de 120 usdt por subir a agente nivel 1 e 300 por me tornar S.
+
+As regras são claras, se tens 4 membros com T3, ao adicionar apenas mais 1 membro, recebes o bonus de 300 usdt, se tens 4 membros T4 e adicionar mais 1, recebes diretamente 1000 usdt. São ganhos realmente fantásticos. 
+
+Obrigado, Theodore.  Obrigado Timi.
+
+Fernando Sá, [2026.12.27 11:41]
+bom dia
+
+bruno silva, [2026.12.27 11:43]
+Bom dia
+
+Nuno, [2026.12.27 11:44]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Ferr.:, [2026.12.27 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8b654d3fb915e41985c152cb346d959c5fe59406907669a8e3d6f3a6d09cfe5.png)
+[Contexto 2](../../assets/originals/6b06c052d10fc25354b87f783cefea51b2949005dea6b5f82cb0dbc881000709.png)
+[Contexto 3](../../assets/originals/6edd1b1c2d0f6f4fc9c5d7911ef8cfef995765c37cff081018c5773e8b15670e.png)
+[Contexto 4](../../assets/originals/4eda62b0a9b3b0eb104e8889171d0c2247e5f7f00fe93899cf81f21661759150.png)
+[Contexto 5](../../assets/originals/ae1066c5be5ac91dd4b04f95ca8f0646fc33ab2bf69e299c99532393900b12e6.png)
+[Contexto 6](../../assets/originals/c7161f667b1161b54e7957e408f6a1063a56747abb7df417a139488ccc46c9c3.png)
+[Contexto 7](../../assets/originals/b2c81f592eb83954d7f7157f23a191395306d3518abe1c6de7ecfc55399f58a8.png)
+[Contexto 8](../../assets/originals/66876ea125c1dc5586c1b7586ddf24ac8f4e08a48a9a435ea4bfba814e0a3a46.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/fcccd9643864c4c930f53ae9cdbef74a6e7564a2a3e3ad6a5f057c20cf8890fb.png)
+
+```text
+ana martins, [2026.12.27 11:35]
+Mercearia NO.1198
+
+Nome: Timi-no 1198 material de construção
+
+Endereço Google: https://maps.app.goo.gl/UKkUk3JzpGF5qUWQA?g_st=iw
+
+Região: Brasil
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+
+ana martins, [2026.12.27 11:35]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+ana martins, [2026.12.27 11:35]
+[ Vídeo ]
+
+ana martins, [2026.12.27 11:35]
+Bar da Mara
+
+Nome: Bar da Mara/TIMI NO 1167
+
+Endereço no Google: https://maps.app.goo.gl/WSxn5pDNhHWwabbT7
+
+Região: Brasil
+
+adalberto, [2026.12.27 11:38]
+Boa dia!
+me chamo Adalberto e sou da equipa do Theodore.
+
+Fui promovido a agende nivel 1 e S, ao adicionar mais 1 membro a minha equipa. Recebi o bônus de 120 usdt por subir a agente nivel 1 e 300 por me tornar S.
+
+As regras são claras, se tens 4 membros com T3, ao adicionar apenas mais 1 membro, recebes o bonus de 300 usdt, se tens 4 membros T4 e adicionar mais 1, recebes diretamente 1000 usdt. São ganhos realmente fantásticos. 
+
+Obrigado, Theodore.  Obrigado Timi.
+
+Fernando Sá, [2026.12.27 11:41]
+bom dia
+
+bruno silva, [2026.12.27 11:43]
+Bom dia
+
+Nuno, [2026.12.27 11:44]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb2ceb81ef09c314e4f1f160cc7bca9338d80b1d802c4aaa0d85a62d238f90e2.png)
+[Contexto 2](../../assets/originals/3a7e0d1e72b8ddcb4692b4b4e451563dd155580f4570e4f79284a7150776e672.png)
+[Contexto 3](../../assets/originals/ea39f6a342917a1d03759e1cd38053b7efd6f8f44e45691c7d541c3b22a9c9f5.png)
+[Contexto 4](../../assets/originals/e01ffc8991f301b278aa1fac55b694a0276dd68833dd4d51fde100a13368904a.png)
+[Contexto 5](../../assets/originals/b9b5e5db731391f0af5fd6741ef7d069b4cab9f6289e21af4dab2c6422798b72.png)
+[Contexto 6](../../assets/originals/7ee0379c904bb89b91a88f7f3ab4e93f05739919dc536a6c72e0646bf2d39e7e.png)
+[Contexto 7](../../assets/originals/9b128b0069e97616ba59a59562d981510639eafe3c519b80814f035938daac8c.png)
+[Contexto 8](../../assets/originals/fcccd9643864c4c930f53ae9cdbef74a6e7564a2a3e3ad6a5f057c20cf8890fb.png)
+
