@@ -353,3 +353,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b563b4e7961e1d9807b850ad7f1a15cafb7bb072311d429f1a4f3238fd07fae2.png)
 [Contexto 8](../../assets/originals/ce2a4c9bc20d8b770167a46ceb5555a14d9426c9aef99e82eacbdc47b98ec164.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/5a6d19ce920280321128ab5dcf897a750fddf48821394287b1e51bf0891107e8.png)
+
+```text
+Yu, [2026.12.27 20:58]
+Olá a todos! Sou o Edmilton.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Esta recompensa inclui o meu bónus de comissão de recrutamento, o bónus de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total da recompensa: 326 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.27 21:00]
+[ Foto ]
+
+TIMI, [2026.12.27 21:00]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+
+igor Ferreira, [2026.12.27 21:02]
+Olá Agentes eu tenho uma pergunta o rendimento que recebemos da TIMI tem de se colocar no IRS, aqui em Portugal?
+
+Quibela, [2026.12.27 21:17]
+Boa Noite Igor
+
+Quibela, [2026.12.27 21:17]
+Sim tem que declarar sim no IRS
+
+Quibela, [2026.12.27 21:18]
+Mas informa-te com o responsável do centro de formação da tua zona, para teres a oportunidade de falar com o contabilista e poder ensinar a declarar os rendimentos da TIMI
+
+igor Ferreira, [2026.12.27 21:23]
+Obrigado era isso que precisava de saber
+
+Junior Almeida, [2026.12.27 21:27]
+https://youtu.be/lkTkD95rIZQ?si=y5lTjk9347lQoNAI
+
+Junior Almeida, [2026.12.27 21:27]
+Um pouco do que está rolando na inauguração da loja segunda loja da TIMI em Londrina PR
+
+Junior Almeida, [2026.12.27 21:27]
+Confiram, comentem e compartilhem
+
+Raquel Raimundo, [2026.12.27 21:29]
+Fico muito feliz, o Sanley é um presente de amigo que a TIMI me deu, mesmo sendo da equipa do Theodoro, reconhece a quem o ajudou na trajetória na TIMI, obrigado pelo carinho, sentimento de gratidão é para poucas pessoas.
+
+Edite, [2026.12.27 21:31]
+acho que não só se você quiser, só é obrigatório se você fizer transferências do dinheiro para a sua conta bancária 👌
+
+silva, [2026.12.27 21:33]
+👏👏👏👏
+
+João Dias, [2026.12.27 21:40]
+[ Foto ]
+
+Emanoelle, [2026.12.27 21:53]
+🎉🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db103c5ee5b211eadbf05b89e4f23c6c4d29793d8061ed3ccaf73271e9488f8a.png)
+[Contexto 2](../../assets/originals/d50c1238c401bbb235acc0f4e902641eeea72f81c15edaa7f5ec968cc1e23bf0.png)
+[Contexto 3](../../assets/originals/6b6d2c2336853fe6fad0d93757889bdf041a49bdfdc029697f06d12b942ebdcc.png)
+[Contexto 4](../../assets/originals/2956d66a6d00418d59b9b1eb768eeb8ad475ac8e571dd63d56c616f48b832a1a.png)
+[Contexto 5](../../assets/originals/2cd560f2536074f562f76ed2b19375b6f51bb267c5fa6887bdde385dc3f5621e.png)
+[Contexto 6](../../assets/originals/28d1f8e6d3060121850aa783112553c1e0ebafbca9e36b06592c0f6c2b467d38.png)
+[Contexto 7](../../assets/originals/7cc6341579ed15d0ab9c02c6a13c9f4fa1a6d894d39e17ec8069b7bf35c5f263.png)
+[Contexto 8](../../assets/originals/5a6d19ce920280321128ab5dcf897a750fddf48821394287b1e51bf0891107e8.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/bfc1dcd16f8b2f235697c28fd0694e4acea25ee2050e9e78b4d10ce512ee6905.png)
+
+```text
+carlos, [2026.12.27 20:55]
+[ Foto ]
+
+carlos, [2026.12.27 20:55]
+[ Foto ]
+
+carlos, [2026.12.27 20:55]
+[ Foto ]
+
+Pedro Tomas, [2026.12.27 20:55]
+[ Foto ]
+
+Yu, [2026.12.27 20:58]
+Olá a todos! Sou o Edmilton.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Esta recompensa inclui o meu bónus de comissão de recrutamento, o bónus de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total da recompensa: 326 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.27 21:00]
+[ Foto ]
+
+TIMI, [2026.12.27 21:00]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a6d19ce920280321128ab5dcf897a750fddf48821394287b1e51bf0891107e8.png)
+[Contexto 2](../../assets/originals/11910aeb96e2b33eed9085a2ee35d1f8c33022d7e67bbe04dfd928a4a2e8aff7.png)
+[Contexto 3](../../assets/originals/3f8893743217255eb4218baa754c5461c40c32f19d38b655637ce46974332837.png)
+[Contexto 4](../../assets/originals/b352da8beaab900d267d3211f076a954f31b31da6290b309334d6b95d09264e7.png)
+[Contexto 5](../../assets/originals/1c76e501ce534ed0d9eb11829596faa2ed9ded614dab1d7990be9e75835736f0.png)
+[Contexto 6](../../assets/originals/b3ce1dc8250028476890ebf0a66a7db8b7814ca61c6c56178ffa29c489b51e8b.png)
+[Contexto 7](../../assets/originals/84fb9d338ed73509093d7d0dfafe85184e5dccaf8fc80294fb4f24a8c21593bf.png)
+[Contexto 8](../../assets/originals/bfc1dcd16f8b2f235697c28fd0694e4acea25ee2050e9e78b4d10ce512ee6905.png)
+
