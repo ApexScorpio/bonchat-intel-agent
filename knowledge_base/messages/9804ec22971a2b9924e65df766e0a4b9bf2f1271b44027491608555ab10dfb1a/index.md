@@ -19278,3 +19278,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e49f2d9d863489054b7e898aafd8b970654ff085b0fadd636ca651e4dad5c13d.png)
 [Contexto 8](../../assets/originals/27e1ac1be13c82fccfd3b6a9a5e3247940e1408e0406212a83a7ac0892cca133.png)
 
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/e4f96a965976a3f5248a1d59692d0717224466be3aeb1b99c447fb4e2657c537.png)
+
+```text
+MiGo, [2026.12.27 13:23]
+[ Foto ]
+
+Selma Paz, [2026.12.27 13:23]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias e ajudei-o a carregar 100 USDT. Portanto seguindo o raciocínio da reunião, até que a gente gostaria que o amigo convidado adquirisse o T4 mas se já tivemos que emprestar o dinheiro é óbvio que ele não tem condições financeiras de adquirir o T4… portanto 🤷🏻‍♀️
+
+EDILSON AMORIM, [2026.12.27 13:23]
+Bom dia
+
+EDILSON AMORIM, [2026.12.27 13:23]
+consegui
+
+EDILSON AMORIM, [2026.12.27 13:24]
+1,28
+
+gigante, [2026.12.27 13:24]
+pq não jogaram o código pra todos verem?
+
+António, [2026.12.27 13:24]
+boa tarde
+
+Daniel, [2026.12.27 13:24]
+[ Foto ]
+
+Cristina, [2026.12.27 13:25]
+👍🏻
+
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+vania, [2026.12.27 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27e1ac1be13c82fccfd3b6a9a5e3247940e1408e0406212a83a7ac0892cca133.png)
+[Contexto 2](../../assets/originals/106947e0d616a5385ad4870e5ddc51b401d48a748c330bfa1dd598b1f955b39d.png)
+[Contexto 3](../../assets/originals/0cc403ac0d85e83e69fa88db2628e77b783d3d60bb01704316a8887d8e0c1a7f.png)
+[Contexto 4](../../assets/originals/f2b9afa33f0ed57d6639a35e825b113982cc0bd4c7d21846415e807a048a5e16.png)
+[Contexto 5](../../assets/originals/14003ad7475398466e2fd6d9fa30d621b78b287c925eecae191d2cad4ebf7e1d.png)
+[Contexto 6](../../assets/originals/8e04f08a551afdcb30998bac81283429a17e1cd4e0568ab369e8ae0c0e24ef3f.png)
+[Contexto 7](../../assets/originals/7de5fb603c762fd56bb2d511d0ad1082ef0c1b307f6676ae0baf217fc915fde1.png)
+[Contexto 8](../../assets/originals/e4f96a965976a3f5248a1d59692d0717224466be3aeb1b99c447fb4e2657c537.png)
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/de9f8a3561ba9ade941a69df4aa30a3bb612f06d99696333ea3c8c94a7776979.png)
+
+```text
+MiGo, [2026.12.27 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Paquete, [2026.12.27 13:22]
+obrigado
+
+MiGo, [2026.12.27 13:23]
+[ Foto ]
+
+Selma Paz, [2026.12.27 13:23]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias e ajudei-o a carregar 100 USDT. Portanto seguindo o raciocínio da reunião, até que a gente gostaria que o amigo convidado adquirisse o T4 mas se já tivemos que emprestar o dinheiro é óbvio que ele não tem condições financeiras de adquirir o T4… portanto 🤷🏻‍♀️
+
+EDILSON AMORIM, [2026.12.27 13:23]
+Bom dia
+
+EDILSON AMORIM, [2026.12.27 13:23]
+consegui
+
+EDILSON AMORIM, [2026.12.27 13:24]
+1,28
+
+gigante, [2026.12.27 13:24]
+pq não jogaram o código pra todos verem?
+
+António, [2026.12.27 13:24]
+boa tarde
+
+Daniel, [2026.12.27 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4f96a965976a3f5248a1d59692d0717224466be3aeb1b99c447fb4e2657c537.png)
+[Contexto 2](../../assets/originals/be1b2d7816d80596c95e71ead4c88c5e60ecd04a7b65f7152e17d98a33232da5.png)
+[Contexto 3](../../assets/originals/bd667f0d4f549f662d189493bd8929f74f8824cbc67d8c06b508544292dc5b41.png)
+[Contexto 4](../../assets/originals/57e4c94a243b9424d3d386c649c43980ca46cc291e7e5d179d7a70a400d412a2.png)
+[Contexto 5](../../assets/originals/bbcf22f2fdb16a9f06fe8c591363389ffca2b4606c2eb19154a675d66de273a9.png)
+[Contexto 6](../../assets/originals/058947f133605bbdb3f8b10a45b301256c2151c3005207841acf73d3d3f270ad.png)
+[Contexto 7](../../assets/originals/60426e4477a3ad06a5dc1d8c31287e559e540b84968ec84078991674be4bb80f.png)
+[Contexto 8](../../assets/originals/3d0177672a9e5cc3ee05ea1b4780b145e0d5c536a94daf896afac71b21b01413.png)
+[Contexto 9](../../assets/originals/ea3842fecd06f73a88defc810fd20a8d016011818604e76784d92ed3aeb8016f.png)
+[Contexto 10](../../assets/originals/140a4ef0e640b0f77a430731f4aa47f2ec5c7a8bb030368880bcce7e1c7f38d8.png)
+[Contexto 11](../../assets/originals/de9f8a3561ba9ade941a69df4aa30a3bb612f06d99696333ea3c8c94a7776979.png)
+
