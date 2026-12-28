@@ -14424,3 +14424,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a901f46d9d5c58f2c1b38f9339e270c278111b3a571da6916166d464cbc343d0.png)
 [Contexto 8](../../assets/originals/b2e3257d1765a179a8d3aeaa7b83c16de955fb729efdda263c927f1cf73478b3.png)
 
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/e457a23f24ffaa3846d1b6f8c3a0a45e383f804b9482f46cb0e1ccc77592237f.png)
+
+```text
+Ana Cunha, [2026.12.27 16:10]
+sim
+
+Rafaela Gonçalves, [2026.12.27 16:10]
+sim
+
+ramonsampaio, [2026.12.27 16:10]
+si.
+
+Daisy, [2026.12.27 16:10]
+Ainda não recebi
+
+Eduardo, [2026.12.27 16:10]
+sim
+
+Rita, [2026.12.27 16:10]
+sim
+
+Cardoso, [2026.12.27 16:10]
+sim
+
+Olga, [2026.12.27 16:10]
+sim
+
+Nobre, [2026.12.27 16:10]
+N comprei
+
+Ludovino, [2026.12.27 16:10]
+Sim confirmo
+
+Francisco, [2026.12.27 16:10]
+sim
+
+Flora, [2026.12.27 16:10]
+sim
+
+castanheira, [2026.12.27 16:10]
+não comprei
+
+beto, [2026.12.27 16:10]
+Sim
+
+pedrini, [2026.12.27 16:10]
+9k
+
+Angela Sousa, [2026.12.27 16:10]
+Sim
+
+Diane, [2026.12.27 16:10]
+Sim
+
+Max, [2026.12.27 16:10]
+sim
+
+Filipa Costa, [2026.12.27 16:10]
+Eu já recebi o meu
+
+Tiago, [2026.12.27 16:10]
+ok
+
+Ticiane, [2026.12.27 16:10]
+sim
+
+Hernani, [2026.12.27 16:10]
+sim
+
+Vjevo, [2026.12.27 16:10]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.27 16:10]
+Não consegui comprar
+
+Silva, [2026.12.27 16:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b0a6174fbe558ff3a1137704902d7e2634715b88451c4cf1b4411c4b6c949a2d.png)
+[Contexto 2](../../assets/originals/14a3af6fdf1802391465d7e85f8b0d08dd6c90bd0bb5761a1ef629cdf02cc27c.png)
+[Contexto 3](../../assets/originals/4540c8565d03ddcb89089dec466fd86d04fb7a6191061121a096cbc367d2923b.png)
+[Contexto 4](../../assets/originals/a6d18f325982ad4ffc1cf4d97b84ec3248be39242b1689b3a9463099b5fd4260.png)
+[Contexto 5](../../assets/originals/92ecac7879a20ff7df9537a76bd4a48cfe764714e616c4c1517d6262e34db0df.png)
+[Contexto 6](../../assets/originals/78b1708e3647e408be8a9dd34f96c0bcc97cb926ec201652bb91457e65397221.png)
+[Contexto 7](../../assets/originals/de4303b2b7f65177c816144c4bc4075b9777c2666190ebbc025f32a16595c69d.png)
+[Contexto 8](../../assets/originals/e457a23f24ffaa3846d1b6f8c3a0a45e383f804b9482f46cb0e1ccc77592237f.png)
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/e41e534d7cc40edcd1657e2f6380b1862d19f44c02bd065dda51bb07a1152602.png)
+
+```text
+Juvenil, [2026.12.27 16:10]
+sim
+
+Semedo, [2026.12.27 16:10]
+sim
+
+Fevia, [2026.12.27 16:10]
+Sim
+
+Ediney007, [2026.12.27 16:10]
+sim
+
+Anabela Pires, [2026.12.27 16:10]
+Sim
+
+Tiago Vila Nova, [2026.12.27 16:10]
+sim
+
+Lu, [2026.12.27 16:10]
+sim
+
+Iolanda Gomes, [2026.12.27 16:10]
+sim
+
+Sandra de Sá Pereira, [2026.12.27 16:10]
+Sim
+
+MBarber, [2026.12.27 16:10]
+Não
+
+K Ferreira, [2026.12.27 16:10]
+Não consegui comprar
+
+Eliana, [2026.12.27 16:10]
+sim
+
+marylene, [2026.12.27 16:10]
+sim
+
+barata, [2026.12.27 16:10]
+Sim
+
+Ana Cunha, [2026.12.27 16:10]
+sim
+
+Rafaela Gonçalves, [2026.12.27 16:10]
+sim
+
+ramonsampaio, [2026.12.27 16:10]
+si.
+
+Daisy, [2026.12.27 16:10]
+Ainda não recebi
+
+Eduardo, [2026.12.27 16:10]
+sim
+
+Rita, [2026.12.27 16:10]
+sim
+
+Cardoso, [2026.12.27 16:10]
+sim
+
+Olga, [2026.12.27 16:10]
+sim
+
+Nobre, [2026.12.27 16:10]
+N comprei
+
+Ludovino, [2026.12.27 16:10]
+Sim confirmo
+
+Francisco, [2026.12.27 16:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e457a23f24ffaa3846d1b6f8c3a0a45e383f804b9482f46cb0e1ccc77592237f.png)
+[Contexto 2](../../assets/originals/e0dee331151b7e6ba5ee1854f90d74d5cb843bbd68cf62c4095d2c45fe7e341e.png)
+[Contexto 3](../../assets/originals/65ff63a53df0f2bc4a9df061a35259d28fc5d478af551223082eb879b8e2dd8c.png)
+[Contexto 4](../../assets/originals/952db912f22b3d46cd0cbb9275893bba8c0bcc299db976fa0eadd0a169791886.png)
+[Contexto 5](../../assets/originals/2c7eb2d8b32c1c87663c54d714c7e84a10408ec42c0740e57182db7a6b3da8d2.png)
+[Contexto 6](../../assets/originals/cc4e24c41e6e447699dfaa372d84441f89516f60f4932e217a0488c45d3c3c50.png)
+[Contexto 7](../../assets/originals/7228d563c0dfcfe4d55f785aa0f2ac83949a86fe420f2d5582265c9e35101c8b.png)
+[Contexto 8](../../assets/originals/e41e534d7cc40edcd1657e2f6380b1862d19f44c02bd065dda51bb07a1152602.png)
+
