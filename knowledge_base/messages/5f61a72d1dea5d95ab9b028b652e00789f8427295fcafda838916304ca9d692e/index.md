@@ -13258,3 +13258,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50f07360c12bd3272872ba28ae57a89289012c6e25ac1da002d74262498992d5.png)
 [Contexto 8](../../assets/originals/d0b89110fe828eef776c69bf9e9abcf47ef41fb96be284d21da513c5c5e188b2.png)
 
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/bdd33da366d2f0bb98f69f200c05556318e84f52525fabbaec3e04a8b7269fe3.png)
+
+```text
+Fénix Infinity, [2026.12.27 16:12]
+[ Foto ]
+
+ekira, [2026.12.27 16:12]
+Alexey
+
+Wilson, [2026.12.27 16:12]
+Os dois
+
+Semedo, [2026.12.27 16:12]
+meu gestor Alexey
+
+Priscila, [2026.12.27 16:12]
+Alexey
+
+MBarber, [2026.12.27 16:12]
+Alexey
+
+Fernando B, [2026.12.27 16:12]
+Alexey sempre
+
+Lana, [2026.12.27 16:12]
+Theodore
+
+rhuan, [2026.12.27 16:12]
+alexey
+
+Ferr.:, [2026.12.27 16:12]
+[ Foto ]
+
+vania, [2026.12.27 16:12]
+James Vick
+
+Miranda, [2026.12.27 16:12]
+Alexei.
+
+RICKI PIRI, [2026.12.27 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0b89110fe828eef776c69bf9e9abcf47ef41fb96be284d21da513c5c5e188b2.png)
+[Contexto 2](../../assets/originals/62214dd631853221f3a2b4d17441d7ff5ca80ea819af1a0a22d92f584c22bc2f.png)
+[Contexto 3](../../assets/originals/d027b06be60084cf4cd7cc4d92d4256c9049ea685568f160a73a67a78e04a184.png)
+[Contexto 4](../../assets/originals/3d0786dbc384b21341682a7255b73e2d54ea7fe7a5ebda124fad6a939bb004c4.png)
+[Contexto 5](../../assets/originals/278bab89cba3f7d0186e6e14103efd0e68090fbc49ed32dfca165de400cbcfae.png)
+[Contexto 6](../../assets/originals/18c550fe96c62c4643005a71270ebf8c0c63014d73c835475a679a3f3fc4a28c.png)
+[Contexto 7](../../assets/originals/19d9b5380cd4dfdb97d8bec88b9b2f0a2cec6fd32cf29c0d5881ab72c7057c52.png)
+[Contexto 8](../../assets/originals/bdd33da366d2f0bb98f69f200c05556318e84f52525fabbaec3e04a8b7269fe3.png)
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/d5cead18467167abd0d3148b8470853bc3ed96146e05ba75368896916226b2e6.png)
+
+```text
+TIMI, [2026.12.27 16:12]
+❤️❤️❤️❤️❤️
+
+Marcelino, [2026.12.27 16:12]
+primeiro a mim, depois ao Tiago😆, por James
+
+FSousa, [2026.12.27 16:12]
+Alexey
+
+Cla, [2026.12.27 16:12]
+Alexey
+
+Joyce, [2026.12.27 16:12]
+Gestor
+
+Scila, [2026.12.27 16:12]
+Os dois
+
+Omar, [2026.12.27 16:12]
+Theodore
+
+Diego, [2026.12.27 16:12]
+Theodore
+
+Fénix Infinity, [2026.12.27 16:12]
+[ Foto ]
+
+ekira, [2026.12.27 16:12]
+Alexey
+
+Wilson, [2026.12.27 16:12]
+Os dois
+
+Semedo, [2026.12.27 16:12]
+meu gestor Alexey
+
+Priscila, [2026.12.27 16:12]
+Alexey
+
+MBarber, [2026.12.27 16:12]
+Alexey
+
+Fernando B, [2026.12.27 16:12]
+Alexey sempre
+
+Lana, [2026.12.27 16:12]
+Theodore
+
+rhuan, [2026.12.27 16:12]
+alexey
+
+Ferr.:, [2026.12.27 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bdd33da366d2f0bb98f69f200c05556318e84f52525fabbaec3e04a8b7269fe3.png)
+[Contexto 2](../../assets/originals/4f5234c06f0a484989e8ad3efa747b428c557fa18d4d88e5dc2a92daaa03c5e7.png)
+[Contexto 3](../../assets/originals/2b3d0afc6f907b7e99e3f57efef95ea64e18ae905829ccf75926e598bcfec62f.png)
+[Contexto 4](../../assets/originals/aa5d49fd65356b33fbda35773ecb0a5ce37000aa17f46e564a4f8fac74767144.png)
+[Contexto 5](../../assets/originals/f167d71d1a97a5b5712db570aa0c528b08345b7c6c905dffe3a06b7b0c594d73.png)
+[Contexto 6](../../assets/originals/80b040841528a1a111e2fc49aa7927a0b2461df51ef1fdb804e4891423ab4480.png)
+[Contexto 7](../../assets/originals/860911a4e63b4b69df365a785a3ab432f5e6d26f19998b8b5017bb6561ce7b59.png)
+[Contexto 8](../../assets/originals/d5cead18467167abd0d3148b8470853bc3ed96146e05ba75368896916226b2e6.png)
+
