@@ -9630,3 +9630,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/52a14d52d0bf8c7f3bd35b0a374ea0e76f2d82ef852842f4c3fd472c9b6bac5f.png)
 [Contexto 8](../../assets/originals/aec46ac93405b00dfb16c709636ebf43f7ec722bb941ee8984423853ddf66c43.png)
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/cd1243eee7767847b677a8291113df97415e1230110f5b50eaa17ecddae5a35b.png)
+
+```text
+Simoes1974, [2026.12.27 16:19]
+[ Foto ]
+
+vihmorais, [2026.12.27 16:19]
+0.96
+
+Simoes1974, [2026.12.27 16:19]
+[ Foto ]
+
+Agnalda, [2026.12.27 16:20]
+obrigada
+
+Eduardo, [2026.12.27 16:20]
+[ Foto ]
+
+Marie, [2026.12.27 16:20]
+[ Arquivo : PHOTO-2026-12-27-16-18-05.jpg ]
+
+Simoes1974, [2026.12.27 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aec46ac93405b00dfb16c709636ebf43f7ec722bb941ee8984423853ddf66c43.png)
+[Contexto 2](../../assets/originals/7ff7397ea8d07b1b06f64a378bd54304f82f8f6fa36bb2f37359e75b35ac4e7f.png)
+[Contexto 3](../../assets/originals/b81edaf5c93f9b0b7914fa9969df24522952ea8c7a8286af082a23712cfc6d1c.png)
+[Contexto 4](../../assets/originals/606e8fc0a5082bed7308985899f7252d59195fb18bb8b349ae5f7121bc816b40.png)
+[Contexto 5](../../assets/originals/fd04ab26f42ec50e612dc8354b52793057f13a8254050c587e010dbde17ae8ba.png)
+[Contexto 6](../../assets/originals/6c179d4cdc87af9a3d5fbef451905ab5a21d6fa005752d9b15d7aa836361f77f.png)
+[Contexto 7](../../assets/originals/9ffc984731d4b64f77e02e7d451b84243d7db070a6e155fa3ca69d3a15eab92b.png)
+[Contexto 8](../../assets/originals/cd1243eee7767847b677a8291113df97415e1230110f5b50eaa17ecddae5a35b.png)
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/cc3cebbc1efec0a74818d04b2edd36173b56469340d63beee5b028588d0fb597.png)
+
+```text
+Quintino, [2026.12.27 16:19]
+Somos agora muito mais e por isso o codigo de resgate esgota logo em segundos
+
+ARL &ALA&JP, [2026.12.27 16:19]
+esse código de agora esgotou muito rápido
+
+Cardoso, [2026.12.27 16:19]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Cardoso, [2026.12.27 16:19]
+[ Foto ]
+
+Simoes1974, [2026.12.27 16:19]
+[ Foto ]
+
+vihmorais, [2026.12.27 16:19]
+0.96
+
+Simoes1974, [2026.12.27 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e00e591fe992e6c8cac784f95e0799e117632812dc79f6dce394989fd454c346.png)
+[Contexto 2](../../assets/originals/e0c0b40b9a4d271c10725ef1b3ee93bda76d2fbbce7e921d02bae1de6bc2bf08.png)
+[Contexto 3](../../assets/originals/39b02b542751a8f3bfa71a10ec054ff38246350b3ed8f4c242fe6a427e317019.png)
+[Contexto 4](../../assets/originals/0cacd5b81cd1d6035cf53f0d0562160b5226e2570d249471cd10c9d6b978b7f9.png)
+[Contexto 5](../../assets/originals/1d17ae73928b817472eb3aaee7f09ccbb3c4b016605d2a9ea25c4c98d8e41339.png)
+[Contexto 6](../../assets/originals/45dd7252aece8cb93c579d0c9e2b6899033ecb7416761b8b053a224d02cafbae.png)
+[Contexto 7](../../assets/originals/381af0e10878fc5fb020ce0b2f8cc0869911eb858599c1b90d3d6a954bba4adf.png)
+[Contexto 8](../../assets/originals/cc3cebbc1efec0a74818d04b2edd36173b56469340d63beee5b028588d0fb597.png)
+
