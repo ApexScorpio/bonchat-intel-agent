@@ -18042,3 +18042,84 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e4a258f3fcb323d198a4c60389405d924d92433d41799f0f6d6851440ab8f71a.png)
 [Contexto 9](../../assets/originals/56347f680d895ea2f48e5da48b527e298a572a9565d0e19a34c9aeff1ae77c31.png)
 
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/ae5932711061e2cd4abc81f6f09492a6cf1bb90df9a9617c1c33c45e9e28a852.png)
+
+```text
+Daniel, [2026.12.27 14:30]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 14:31]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 14:31]
+Mais um novo membro a participar no período de experiência
+
+Suzana Alcantara, [2026.12.27 14:38]
+👏🏻👏🏻
+
+Alice, [2026.12.27 14:38]
+[ Foto ]
+
+Alice, [2026.12.27 14:39]
+[ Foto ]
+
+Alice, [2026.12.27 14:40]
+Ajudei novamente um membro que terminou o período de experiência a comprar um dispositivo
+
+Alice, [2026.12.27 14:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3f7b2c974c221b1657d19ba2b7437f9cc71e19899b2c89e99d588942feeab21.png)
+[Contexto 2](../../assets/originals/1c4109c3a11a62611b88bfa972adef47c5116c2d5e7c300f11090cb0fad7e74c.png)
+[Contexto 3](../../assets/originals/ccd4c0ce2f0d8e721c437f1ade36cee3682b0da3c6ce3fff9ade7c2eb2bcde43.png)
+[Contexto 4](../../assets/originals/52e049325e9cf33d01b51cae3974a0ad68fca366035df6bc28f876ff64901a66.png)
+[Contexto 5](../../assets/originals/cd1b810ed4b815877e0b4d104bca6355c6452002966afdb55c3a689fdabf2825.png)
+[Contexto 6](../../assets/originals/a55d48485872d18a8092bb7afed7fbc6596bf9e4ebbc025ac610a7b985f65547.png)
+[Contexto 7](../../assets/originals/6a145a18c2bdc70c8f6f2a30a97f53751ebf980fc38e00f52c1a16537160d99f.png)
+[Contexto 8](../../assets/originals/dcacb3a6cbf520d6747039509d91e4467d20b66008aa6a1f4a3be6d0e2b62ae7.png)
+[Contexto 9](../../assets/originals/da1a7ad9311e88a54c5b9a57d5222895ccd494825238928d5b613672d07323e5.png)
+[Contexto 10](../../assets/originals/e8e2657c5b9ac6cc088917de68e3463c3f6b999e79c0500f64743e283f8619c3.png)
+[Contexto 11](../../assets/originals/ae5932711061e2cd4abc81f6f09492a6cf1bb90df9a9617c1c33c45e9e28a852.png)
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/3b2763e6c5956d40682b4d5fb363ab23af3af09df2a6c474610b3c6121df977c.png)
+
+```text
+TIMI, [2026.12.27 14:29]
+[ Foto ]
+
+TIMI, [2026.12.27 14:29]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉 Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+Daniel, [2026.12.27 14:30]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 14:31]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 14:31]
+Mais um novo membro a participar no período de experiência
+
+Suzana Alcantara, [2026.12.27 14:38]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae5932711061e2cd4abc81f6f09492a6cf1bb90df9a9617c1c33c45e9e28a852.png)
+[Contexto 2](../../assets/originals/50484f6f417fbe88f9c722a9a4b7573ab294b4ea7fb2f9308bd4420efa87324c.png)
+[Contexto 3](../../assets/originals/095ae6587a93845c9d633bd78eb52b5364e8a463b8b649a018ea3dac25ce738f.png)
+[Contexto 4](../../assets/originals/3828c17fe87367901f06c96fad42349b6d2309d2ff02efc5a96ce09dd69661ac.png)
+[Contexto 5](../../assets/originals/6ae8f237bd0b0e3789c27cdcbb6421b626bb9c6ea7b341c3ba4565004fcb99b5.png)
+[Contexto 6](../../assets/originals/28578bbe374e053addca1fea584f5ab9ef2bbcf443203acd8e88d2fe5b752c65.png)
+[Contexto 7](../../assets/originals/bd45026eb66be450c09b49816b15ce71e2fec4040d07934a399a83ac710522be.png)
+[Contexto 8](../../assets/originals/3b2763e6c5956d40682b4d5fb363ab23af3af09df2a6c474610b3c6121df977c.png)
+
