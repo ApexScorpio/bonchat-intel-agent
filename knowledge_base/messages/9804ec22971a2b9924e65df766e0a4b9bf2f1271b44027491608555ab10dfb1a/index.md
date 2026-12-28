@@ -21093,3 +21093,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/73785122af5024e1982b9bb87d55179354c74b69ad027cebd32aa783367fffab.png)
 [Contexto 8](../../assets/originals/ccd77499b7e8e1bd91031cd331c14ad005404cb34ceeeba78551022f74d5eb1b.png)
 
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/87acd0d0610ac96009a023e5b1f8915db01485db18df77e698b7136507e2b789.png)
+
+```text
+Carlos, [2026.12.27 13:09]
+não a
+
+Lucília, [2026.12.27 13:09]
+só mesmo na timi
+
+Agnalda, [2026.12.27 13:09]
+TIMI
+
+Ana Cunha, [2026.12.27 13:09]
+Muito poucos só pessoas com chefias
+
+Azorianguy, [2026.12.27 13:09]
+timi
+
+Ion Ursu, [2026.12.27 13:09]
+algum
+
+joão miguel, [2026.12.27 13:09]
+nenhum
+
+Lucas, [2026.12.27 13:09]
+deve haver mas eu desconheço
+
+Sergio Santos, [2026.12.27 13:09]
+não
+
+Marcelino, [2026.12.27 13:09]
+poucos
+
+TIMI, [2026.12.27 13:09]
+Que tipo de trabalho em Portugal permite ganhar 2393 euros por mês?
+
+TIMI, [2026.12.27 13:09]
+Acredito que muitos parceiros, mesmo a fazer dois trabalhos por dia, nem sequer chegam a um salário de 2000 euros.
+
+TIMI, [2026.12.27 13:09]
+Por isso, só precisamos de dizer corretamente aos amigos à nossa volta quais são as vantagens de se juntarem à TIMI. Alguns amigos podem estar a pensar: o meu amigo não tem dinheiro, não consegue comprar um dispositivo T4, certo? Na verdade, não deve pensar assim; só precisa de lhe dizer a informação correta, e quanto à escolha, ele próprio tem capacidade de julgar.
+
+TIMI, [2026.12.27 13:09]
+Agora há uma excelente oportunidade.
+
+TIMI, [2026.12.27 13:10]
+[ Foto ]
+
+TIMI, [2026.12.27 13:10]
+Para convidar um novo amigo, basta depositar 100 USDT e ele pode usufruir de 3 dias de rendimento do dispositivo de bicicletas partilhadas T4, no valor de 90 USDT. No final do período de experiência, pode levantar os fundos livremente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccd77499b7e8e1bd91031cd331c14ad005404cb34ceeeba78551022f74d5eb1b.png)
+[Contexto 2](../../assets/originals/3fe3ec2ce4cc0a9c874eb70024e2026c9ddcacc4e24a5e1fa6f561dd053e1efc.png)
+[Contexto 3](../../assets/originals/e1cd681322d15f6e330b306b2dfb51c842b4ee3d1a9ad032ae2581a9899c61ea.png)
+[Contexto 4](../../assets/originals/edd67c73ebce4814d20f8457fd206c9e2c9723961f03cabc3d3e4e0e5d78f46f.png)
+[Contexto 5](../../assets/originals/0c00ce25f67c410966ef407156d21482d963e9df978117117037536b6e0caa56.png)
+[Contexto 6](../../assets/originals/3857ebb62369440e12bd90af2b5bf008b50c913a9301a6ff1d4b984786717461.png)
+[Contexto 7](../../assets/originals/0e42fabe6d0b4c8c2aa82f883f9575aff3623da34ca127531f6a9cc580c21c60.png)
+[Contexto 8](../../assets/originals/87acd0d0610ac96009a023e5b1f8915db01485db18df77e698b7136507e2b789.png)
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/b62a0147037169a6b1d73eba9c918a9e6eec9ee83878316051542a7dd598d577.png)
+
+```text
+Afelhado, [2026.12.27 13:08]
+Trader 😉
+
+Duda, [2026.12.27 13:08]
+timi
+
+Tiago, [2026.12.27 13:08]
+não conheço
+
+figueira, [2026.12.27 13:08]
+Quer dizer que a mas nao sao oara todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.27 13:08]
+em obra , restauração,  escritório,  depende
+
+António Gomes, [2026.12.27 13:08]
+T5 + Agente Nivel 1 = 1650 - 25% = 1237,50 USDT
+
+Jesselainy Quaresma, [2026.12.27 13:08]
+Timi
+
+Wilson, [2026.12.27 13:08]
+Poucos
+
+Alis, [2026.12.27 13:08]
+acho que nenhum
+
+Ncono, [2026.12.27 13:08]
+nenhum
+
+Kado, [2026.12.27 13:08]
+poucos
+
+Marilda, [2026.12.27 13:09]
+nem no Brasil
+
+Beatriz, [2026.12.27 13:09]
+Nenhum
+
+Carlos, [2026.12.27 13:09]
+não a
+
+Lucília, [2026.12.27 13:09]
+só mesmo na timi
+
+Agnalda, [2026.12.27 13:09]
+TIMI
+
+Ana Cunha, [2026.12.27 13:09]
+Muito poucos só pessoas com chefias
+
+Azorianguy, [2026.12.27 13:09]
+timi
+
+Ion Ursu, [2026.12.27 13:09]
+algum
+
+joão miguel, [2026.12.27 13:09]
+nenhum
+
+Lucas, [2026.12.27 13:09]
+deve haver mas eu desconheço
+
+Sergio Santos, [2026.12.27 13:09]
+não
+
+Marcelino, [2026.12.27 13:09]
+poucos
+
+TIMI, [2026.12.27 13:09]
+Que tipo de trabalho em Portugal permite ganhar 2393 euros por mês?
+
+TIMI, [2026.12.27 13:09]
+Acredito que muitos parceiros, mesmo a fazer dois trabalhos por dia, nem sequer chegam a um salário de 2000 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87acd0d0610ac96009a023e5b1f8915db01485db18df77e698b7136507e2b789.png)
+[Contexto 2](../../assets/originals/9c3eeaee854754a1d915d2d40f88aa44d894a0820d7e6975c5e07c180daf65c2.png)
+[Contexto 3](../../assets/originals/50642abb324fccf0465d350b474b011b537b9dfc459152559fb8c2de0abb1ef2.png)
+[Contexto 4](../../assets/originals/e7be6727d1e7d99d42f93f1481941b010013a493faff16f51485bd5277b66ee9.png)
+[Contexto 5](../../assets/originals/db87f12bc7f9eb95aa1a7711797a002ee420ce858b2dec4c35590a36746cfe5d.png)
+[Contexto 6](../../assets/originals/cbdc7eefb9fd6cf11a030de54a1e16c41679ef782b2dc8724949d70e7cf3caf1.png)
+[Contexto 7](../../assets/originals/bb2bfc61323a5a33aa943a29b5f63edd318239959195d4df0fb6661fb127fcac.png)
+[Contexto 8](../../assets/originals/b62a0147037169a6b1d73eba9c918a9e6eec9ee83878316051542a7dd598d577.png)
+
