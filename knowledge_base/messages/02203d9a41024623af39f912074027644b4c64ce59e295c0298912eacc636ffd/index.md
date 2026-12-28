@@ -8498,3 +8498,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/33efea646a1504ff7443f1f0c1a7a37f7c7d666fa5d5f438f6327fac11e69e4f.png)
 [Contexto 8](../../assets/originals/d8e6361be8a53d5ae5220918e0b2d7b5ed3a3e5c4aa772d005dac90ddd9a8b24.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/2c12d49f6306803cf51e30206b3d1e018aa21a55ba760494f0fd8370eb11be50.png)
+
+```text
+Ferr.:, [2026.12.27 11:50]
+[ Foto ]
+
+Mary, [2026.12.27 11:59]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Mary, [2026.12.27 12:01]
+Carreguei 100 USDT para o meu colega experimentar o equipamento T4 durante 3 dias. O meu colega disse que, depois de terminar a experiência do equipamento, vai juntar-se à TIMI como parceiro. 😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b5261af3534e483498bd0baa9e1fe99d9013b376a8aa73714b1ee4b07bd924c.png)
+[Contexto 2](../../assets/originals/1d34961faed023f0001712d4a1c0b48760076605d32b039f92c1c5047f5c3856.png)
+[Contexto 3](../../assets/originals/707b391cda5764096e9f67b53722a91e6ab597b47a527f29a2ecfd5fb41308bd.png)
+[Contexto 4](../../assets/originals/02c16c0a6949bae86d93e6e7a6dc2d87939de8b63c6f38d2634d3d0f807a0783.png)
+[Contexto 5](../../assets/originals/10c633014a1f035be4dd59a2240ab07012a6b0f2b32c1895f36e3ef388e8c374.png)
+[Contexto 6](../../assets/originals/42dbb680592c36cee1a0d1e7183521a105d3543ce6ca4f2a6fca4804395ecabc.png)
+[Contexto 7](../../assets/originals/43e866295388673014d21da8e49a93765d3108a8d4cd894626d2eb8456e141ce.png)
+[Contexto 8](../../assets/originals/2c12d49f6306803cf51e30206b3d1e018aa21a55ba760494f0fd8370eb11be50.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/a151aeaea64657609d1c19bbe9a0e85f82c140153218056fa135d53ca9c411dc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Ferr.:, [2026.12.27 11:50]
+[ Foto ]
+
+Mary, [2026.12.27 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dce2131d5eb50db35c6fef405f48e8f4ebc5ec76c30f1ec18d808120269cd7f.png)
+[Contexto 2](../../assets/originals/afb2f7407703b0025f1876db7771d2e5f448693b61f8b4e51bec67c910bd2096.png)
+[Contexto 3](../../assets/originals/4678866629d8014924dfad5c2b6fce25b8bea0b2d12818f3c761e0d135ef0b7d.png)
+[Contexto 4](../../assets/originals/c15f2f8409fb54a15a822a0af5e40ec4826fb8d3bee012829818bf70fa7bb85d.png)
+[Contexto 5](../../assets/originals/56f741ce4689440ed72806c444be2ec9762a0b7a6748aa3a0b7b1d2331630c01.png)
+[Contexto 6](../../assets/originals/ef426184488adf2e7800733285e892592f4befefa9a91760878d3a5809e2e154.png)
+[Contexto 7](../../assets/originals/ea5c2389618ac5258c107929861bd757aa53b49b05574842aedefe4489fae230.png)
+[Contexto 8](../../assets/originals/a151aeaea64657609d1c19bbe9a0e85f82c140153218056fa135d53ca9c411dc.png)
+
