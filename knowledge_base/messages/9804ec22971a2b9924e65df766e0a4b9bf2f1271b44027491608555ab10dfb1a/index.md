@@ -18443,3 +18443,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fae9a512efd580918c545d55a26002a214b13eefb410deb403e8120108f6120e.png)
 [Contexto 8](../../assets/originals/24e232d6b97b8dea0b8d766b24571f23d9f77c9b73f7dde9007bb93b0eccaa76.png)
 
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/8de284ec7bdfcd55f5fdd797771e1bfad508786c93af93a09dcfb6847f671a42.png)
+
+```text
+Gabriel, [2026.12.27 14:03]
+[ Foto ]
+
+Gabriel, [2026.12.27 14:04]
+Obrigado TIMI gosto muito deste prémio
+
+EDILSON AMORIM, [2026.12.27 14:05]
+muito obrigado timi por nos proporcionar belos e felizes momentos.
+
+PROSPERA, [2026.12.27 14:05]
+Bom dia
+
+PROSPERA, [2026.12.27 14:06]
+Está demais está TIMI
+
+TIMI, [2026.12.27 14:06]
+[ Foto ]
+
+TIMI, [2026.12.27 14:06]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Ivoneide, [2026.12.27 14:09]
+🙏
+
+goyo, [2026.12.27 14:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24e232d6b97b8dea0b8d766b24571f23d9f77c9b73f7dde9007bb93b0eccaa76.png)
+[Contexto 2](../../assets/originals/e008aadbaf0779c9f299c6afde7cfb6101800091acaa96e22f5f8a59ef124d98.png)
+[Contexto 3](../../assets/originals/f1047161986b45b92c3003d6ba3782fa2da4323459ef818e9db511d272661f11.png)
+[Contexto 4](../../assets/originals/e2fe6b94aa0cfd2348df4ccb34defd426ef75c3e13515e821c8dd238977c951d.png)
+[Contexto 5](../../assets/originals/ec0ebe69d397ea70538b0004410ed95f2b81626dec2209e73dc77af3227d8672.png)
+[Contexto 6](../../assets/originals/b2e4454d4f524beea3f7f14d8012bb636faf7c7d9c5a2b1234e0249775127be3.png)
+[Contexto 7](../../assets/originals/5622487ec2ea1ccefd24563d18aea9ab667af7c2fbe3671e8410ed8eff295b8d.png)
+[Contexto 8](../../assets/originals/8de284ec7bdfcd55f5fdd797771e1bfad508786c93af93a09dcfb6847f671a42.png)
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/e6696e79ebbf2ee72c9245812c15f78fb41d413664b7b7b5e02405229464acf1.png)
+
+```text
+Mary, [2026.12.27 14:02]
+[ Foto ]
+
+Gabriel, [2026.12.27 14:02]
+[ Foto ]
+
+Gabriel, [2026.12.27 14:03]
+[ Foto ]
+
+Gabriel, [2026.12.27 14:04]
+Obrigado TIMI gosto muito deste prémio
+
+EDILSON AMORIM, [2026.12.27 14:05]
+muito obrigado timi por nos proporcionar belos e felizes momentos.
+
+PROSPERA, [2026.12.27 14:05]
+Bom dia
+
+PROSPERA, [2026.12.27 14:06]
+Está demais está TIMI
+
+TIMI, [2026.12.27 14:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70bcf28b4022a45ff39b3d32195fa845077f66beb8ddab7dcaee7f55660c2ca6.png)
+[Contexto 2](../../assets/originals/d9e7318b98118222df49abaf02ac822f5e1f185857be61ef0e0a38c8467ddcae.png)
+[Contexto 3](../../assets/originals/2f74912c54166c49fb3bab3ef61e02a1470641c68ef321c50bb9d22824c37878.png)
+[Contexto 4](../../assets/originals/5152bb0360c9cba1cc213907a850731f371ac832dd37b08fd4aa7cf01bea7092.png)
+[Contexto 5](../../assets/originals/6da1d4ad8105f41fdaeeea4f812f32fddf37000cdf1c9161886fda1d7a8af433.png)
+[Contexto 6](../../assets/originals/c7db270297a9504142dd4e863d479909dea0c86e0d53d47ba5069b2cf951d28d.png)
+[Contexto 7](../../assets/originals/ee9bf8cfb4b88bbe2c587ccef29c8331e5f121c2abbe7a6cd0743e21a0b97667.png)
+[Contexto 8](../../assets/originals/e6696e79ebbf2ee72c9245812c15f78fb41d413664b7b7b5e02405229464acf1.png)
+
