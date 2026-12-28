@@ -24793,3 +24793,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/42c6f3ee1ba670e7470a5cdd9da374360d830889f483af292163a4d0b252931e.png)
 [Contexto 8](../../assets/originals/a56d95e4d70f627352562adec1b4e6f613fe31e45739c4757948e27457d98f4d.png)
 
+## Bloco 493
+
+[Imagem de contexto](../../assets/originals/3212cd482e58086439138abbd0c85dde19ba3af8da1c06fd8d8addefd9f5741b.png)
+
+```text
+TIMI, [2026.12.27 10:46]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Jose Oliveira, [2026.12.27 10:46]
+Bom dia
+
+Silvio Contreiras, [2026.12.27 10:47]
+[ Foto ]
+
+Silvio Contreiras, [2026.12.27 10:47]
+Bom dia 👋
+
+Rosana, [2026.12.27 10:48]
+O sector financeiro é que foi de férias.
+
+Cardoso, [2026.12.27 10:49]
+Bom dia,
+
+Pensei que não ia haver nada até dia 28
+
+Olivia, [2026.12.27 10:50]
+[ Foto ]
+
+Olivia, [2026.12.27 10:50]
+Convidei o meu colega a juntar-se à TIMI como parceiro TIMI e ele comprou o equipamento T4 para ganhar rendimentos na TIMI.
+
+Gênero da Cruz, [2026.12.27 10:51]
+bom dia pessoal Timi
+
+Silvio Contreiras, [2026.12.27 10:52]
+[ Foto ]
+
+Olivia, [2026.12.27 10:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a56d95e4d70f627352562adec1b4e6f613fe31e45739c4757948e27457d98f4d.png)
+[Contexto 2](../../assets/originals/c42cf6608abf987e65c0ac5049588949646320d60c7c923f1a0d95067e7cd0ab.png)
+[Contexto 3](../../assets/originals/13c472533e12a638b4a0b0e1e1e8031801ea6c052908e2bd1d3001e12d992e21.png)
+[Contexto 4](../../assets/originals/91c4f5cc9507e16f22b0f97204ad64d64643c3cfa76c86b0765dcffdde0083fc.png)
+[Contexto 5](../../assets/originals/d18d93b0396c00e06ff3e47d7becfade1df4f83e3d66ee56f59bd22ffa49b52f.png)
+[Contexto 6](../../assets/originals/7c227952c4c6d29b4942425fce8798d9cee7bbef51d9fa6adecbbb7eed5555bb.png)
+[Contexto 7](../../assets/originals/0a461d7dbc64d1c39af2585572e3a4a03f46ec598869b08f5da9e0725eded181.png)
+[Contexto 8](../../assets/originals/3212cd482e58086439138abbd0c85dde19ba3af8da1c06fd8d8addefd9f5741b.png)
+
+## Bloco 494
+
+[Imagem de contexto](../../assets/originals/90192c3605ad396a583c78e476b9223923223e33f71e72fcdbd17ce5a2f90674.png)
+
+```text
+Mariama, [2026.12.27 10:42]
+Bom dia
+
+João Victor, [2026.12.27 10:42]
+bom dia a todos!!!
+
+jociano lopes, [2026.12.27 10:42]
+Bom domingo família
+
+Suzana Alcantara, [2026.12.27 10:43]
+Embora hoje não seja feriado pergunto-te se hoje é fim de semana？
+
+mary, [2026.12.27 10:44]
+Bom dia
+
+Luisa, [2026.12.27 10:45]
+bom dia
+
+TIMI, [2026.12.27 10:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:46]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Jose Oliveira, [2026.12.27 10:46]
+Bom dia
+
+Silvio Contreiras, [2026.12.27 10:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3212cd482e58086439138abbd0c85dde19ba3af8da1c06fd8d8addefd9f5741b.png)
+[Contexto 2](../../assets/originals/7e26d39812b58ae97ff21b495263572bf0c2642d7a933275fdff58a6b984265b.png)
+[Contexto 3](../../assets/originals/3ffa5f93a748fdf866dd49a55a688a2ff0979a582ec43d88e6f94989cd5c7d59.png)
+[Contexto 4](../../assets/originals/300c8a3baa54dc2910932d4d091196a1763abcf1f9da5272db6671510df717d0.png)
+[Contexto 5](../../assets/originals/0b266197de2cd3b71eef372bad157c326deb43e7feb87ff8520618c08358f351.png)
+[Contexto 6](../../assets/originals/52538fa44fa35238595dcfb789f0ace345efa91cc76b1330e71afceb26241366.png)
+[Contexto 7](../../assets/originals/c32e85f69fa90ef1cd04a393f6cf8c95bcb7ae119fc7f04dea6adff8592a43b2.png)
+[Contexto 8](../../assets/originals/90192c3605ad396a583c78e476b9223923223e33f71e72fcdbd17ce5a2f90674.png)
+
