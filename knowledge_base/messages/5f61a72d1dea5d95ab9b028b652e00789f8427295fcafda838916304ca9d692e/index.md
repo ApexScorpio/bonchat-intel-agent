@@ -484,3 +484,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/82eabbbdbf0534da649b0ebb845d02e5bd6a409ded1e9523b5ffa6f07a61abc3.png)
 [Contexto 8](../../assets/originals/3d315e404e8605de1c701310fef21ecac6b614d131fb484cf5908f429742cbd0.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/dedeaa0197ec5bdc70d75d8d60a11787eff3006d1bd1307166104516d7b0b25f.png)
+
+```text
+Nizan, [2026.12.27 22:24]
+B
+
+MENTE MILIONÁRIA, [2026.12.27 22:24]
+e mande para quem.para ter a pontuação?
+
+Cauã, [2026.12.27 22:24]
+[ Foto ]
+
+lucas, [2026.12.27 22:24]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:24]
+há ta
+
+lucas, [2026.12.27 22:25]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:25]
+Maia eu sou James Vick
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b49fdc3815d2323633b9969be26a3bdbe0a467417683ca83272ec578e57cf1fb.png)
+[Contexto 2](../../assets/originals/2de5846100b1b7ecbe751d2aaeadbc6b390518a0e21aa305bf6d8d075af608d8.png)
+[Contexto 3](../../assets/originals/02d5e28059ca3fcb8b0ae403cf234e4a41d2720c8a6e10b9af9abff009811550.png)
+[Contexto 4](../../assets/originals/4d90504f18491791c2cb23a8a71ef99849a541648d8fee6deff856822dcb2e48.png)
+[Contexto 5](../../assets/originals/ec20f98403a4519745b2dad708dad923ab288303a9f803b46e2eb25feb7d6a62.png)
+[Contexto 6](../../assets/originals/42ffb6e65dae457ff95422e1b7fd1d0733fdf0185e91a415ce3406b25a89d975.png)
+[Contexto 7](../../assets/originals/4b74aef7aa37e58616dd773fddbd86bbed51c53ae6772913c6bbac5a5e101fdc.png)
+[Contexto 8](../../assets/originals/dedeaa0197ec5bdc70d75d8d60a11787eff3006d1bd1307166104516d7b0b25f.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/180879e89330d02c72148dbae657d523297945134cc693c274fbaad8e4c57268.png)
+
+```text
+Pereira, [2026.12.27 22:24]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:24]
+certo
+
+ana clara, [2026.12.27 22:24]
+[ Foto ]
+
+Nizan, [2026.12.27 22:24]
+B
+
+MENTE MILIONÁRIA, [2026.12.27 22:24]
+e mande para quem.para ter a pontuação?
+
+Cauã, [2026.12.27 22:24]
+[ Foto ]
+
+lucas, [2026.12.27 22:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dedeaa0197ec5bdc70d75d8d60a11787eff3006d1bd1307166104516d7b0b25f.png)
+[Contexto 2](../../assets/originals/f49f09e443ac4644776bec30efd10169441457418c46653478dced765cc2d8f3.png)
+[Contexto 3](../../assets/originals/400f8ced66f3687358a9b4a7fd05149d3b232683e4709c28be1dd52e41627f7a.png)
+[Contexto 4](../../assets/originals/e139fc566d69513e3ef0ab3eb6271accc876a342bd74791779c593810f257fc5.png)
+[Contexto 5](../../assets/originals/492489dbdb4c2dcbd4197ba1871911504973dc9bd2443dea61278cf9656f0c65.png)
+[Contexto 6](../../assets/originals/4cdba91736bbc8a9d52e6b3c2d3f9ff32801bdbf62e9eb85f3bea69bcca80db8.png)
+[Contexto 7](../../assets/originals/2bc55dbdc518352e6295c0fa874010171dbf0f865a4df2c1d9880c5ebf7f4605.png)
+[Contexto 8](../../assets/originals/180879e89330d02c72148dbae657d523297945134cc693c274fbaad8e4c57268.png)
+
