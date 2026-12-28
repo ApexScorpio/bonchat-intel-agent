@@ -1330,3 +1330,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/577d320370fe9c4bd91feb5d93817e1994297cd81854369feb60f6c919021c1d.png)
 [Contexto 8](../../assets/originals/10c545052c4c53fb08afdf055a3c39a3076aab4b4692ade8614fda596871ec11.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/37e98068363754a616855ed95a1f8c0af7dc9b33a01ed36bde7ad3b5318a3154.png)
+
+```text
+Débora, [2026.12.27 01:05]
+[ Foto ]
+
+Diana, [2026.12.27 01:14]
+[ Foto ]
+
+Ricardo, [2026.12.27 01:18]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+Fernando, [2026.12.27 01:55]
+[ Foto ]
+
+Ana Carolina, [2026.12.27 04:24]
+[ Foto ]
+
+Marcia, [2026.12.27 06:05]
+Sucesso🙏🙏
+
+António Gomes, [2026.12.27 08:46]
+Tenho muitos amig@s em Africa, posso convida-los para a mimha equipa?
+
+Carlos Samuel de Sousa, [2026.12.27 10:27]
+[ Foto ]
+
+Luisa, [2026.12.27 10:46]
+bom dia
+
+Carlos, [2026.12.27 11:17]
+eu fico muito feliz em saber que a TIMI não fica isolada do mundo afora e sim coloca o mundo dentro da TIMI 
+está empresa ajuda a ter um Natal diferente pra muitas famílias 
+Deus continue Abençoando está empresa poderosamente
+
+Aliona, [2026.12.27 11:23]
+Bom dia
+
+Marcio Souza, [2026.12.27 11:28]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10c545052c4c53fb08afdf055a3c39a3076aab4b4692ade8614fda596871ec11.png)
+[Contexto 2](../../assets/originals/651a364f1e2c50a5c7129d14eefad24889c20b3181f6b9ab600a8621070dac4a.png)
+[Contexto 3](../../assets/originals/59b03cebf1ea095f6c21ccb2005092557b461659a50b46e3cb213b2310c85b2f.png)
+[Contexto 4](../../assets/originals/53554dd6952c00aec54210ab232b42600f2f6240bf7161f99654a0671d167ca3.png)
+[Contexto 5](../../assets/originals/9a1db00b1f6054a6722849e4b482356e25dbaa41109ee1da8d26fd423d5cb872.png)
+[Contexto 6](../../assets/originals/2b1434ae6d8a1ea09b09069cf64bfbe154922fea4bd18eea0256f570713f45eb.png)
+[Contexto 7](../../assets/originals/f329923b10d906b464246cf931e41dc0b29ec631ecea4c1886752c0b33b49f89.png)
+[Contexto 8](../../assets/originals/37e98068363754a616855ed95a1f8c0af7dc9b33a01ed36bde7ad3b5318a3154.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/0864607690eb6b7f9e580eb0327a8c3a9bc73e345a59f27b8a6cccf884242cdf.png)
+
+```text
+Rafael Reis, [2026.12.26 22:55]
+Ação maravilhosa, Raquel. Meus parabéns a todos 👏🏼😍
+
+Fernando, [2026.12.26 23:03]
+👏👏👏👏👏👏👏👏👏
+
+Neves, [2026.12.26 23:05]
+excelente iniciativa parabéns pelo bom coração
+
+Raquel Raimundo, [2026.12.26 23:08]
+Gratidão meu amigo, essa semana também mudaremos a realidade de muitas casas na África 🙏🏼
+Passaram o final de ano com as panelas cheias 🙏🏼🙌🏽
+
+Ricardo92, [2026.12.26 23:08]
+parabéns pela excelente iniciativa Raquel essas coisas é que nos enchem o coração, quando vemos a gratidão nos olhos naqueles que ajudamos não há nada que pague isso.
+🙌👏😍
+
+Fernando, [2026.12.26 23:25]
+👏👏👏👏👏 sempre pronto a ajudar a quem mais precisa! Não somos ninguém sem amor ao próximo
+
+IA, [2026.12.26 23:34]
+[ Foto ]
+
+IA, [2026.12.26 23:34]
+Faltam poucas horas 🥰👏🏻
+
+Ricardo, [2026.12.27 01:03]
+[ Foto ]
+
+Débora, [2026.12.27 01:05]
+[ Foto ]
+
+Diana, [2026.12.27 01:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eba1dc1c2cc1c85bf0cbe879d29ed926a0b774dce82922d5875d69404ef6a2b7.png)
+[Contexto 2](../../assets/originals/5e1caa83e794e280ce5035015cae4c7627df4b04a38c07267c41ebcab658f1f8.png)
+[Contexto 3](../../assets/originals/9563e7ea4c34110209e302bb35afc4acc6a3cce4652f8d479e0f28546c59cc04.png)
+[Contexto 4](../../assets/originals/46ea63ffdbd7e3578a49bad603ab12ada0a2ba2066965b52af7fb1a42a677393.png)
+[Contexto 5](../../assets/originals/bec9bbba8b85ce3fb206031db284225fc5cb0f4983e7eee9cd54ad7aa8aea9e1.png)
+[Contexto 6](../../assets/originals/4856691e2190f571dd88ab3e1eb9c1ab2969df183495d77594b9fe4d53d1ddae.png)
+[Contexto 7](../../assets/originals/945d461c9a5354d4cff8cefbd6634d87b1e9d0a701be4e59c9fd85e6fd2f9649.png)
+[Contexto 8](../../assets/originals/0864607690eb6b7f9e580eb0327a8c3a9bc73e345a59f27b8a6cccf884242cdf.png)
+
