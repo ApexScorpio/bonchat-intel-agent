@@ -3067,3 +3067,84 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6034f5c79579614b8ce9f5865d40bb124fdc174faefea52cdc7e306d174c8999.png)
 [Contexto 9](../../assets/originals/c209c6378f7d6ff1502c88e6cd492543dc3799d863a709c88e18dff77c660073.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/c3e7cdaf93f0451089299f9a97b6906282cd2e9c6d6a58e725081c046debaa8d.png)
+
+```text
+Nuno Ferreira, [2026.12.27 21:34]
+[ Foto ]
+
+MLAurich, [2026.12.27 21:35]
+[ Arquivo : VID-20261227-WA0014(1).mp4 ]
+
+Luciene, [2026.12.27 21:36]
+profetizo que logo logo será no meu estado na 🇧🇷 minha cidade 🤩🌆  . bora equipa
+
+FerMatos, [2026.12.27 21:36]
+Parabéns Brasil...força aí 🤗
+
+nunes, [2026.12.27 21:37]
+[ Foto ]
+
+TIMI, [2026.12.27 21:37]
+[ Foto ]
+
+Luciene, [2026.12.27 21:37]
+🥰🥰🥰🥰🥰🥰🚀🇧🇷
+
+TIMI, [2026.12.27 21:37]
+Sim, já é agente agora. Pode definir um plano com o seu gestor; todos têm a oportunidade de obter este tipo de direito de gestão de loja.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c209c6378f7d6ff1502c88e6cd492543dc3799d863a709c88e18dff77c660073.png)
+[Contexto 2](../../assets/originals/1e4770b32c0417ad8fd9ba67e236eb592bafb3cbaf35336860074337cf4bc7c6.png)
+[Contexto 3](../../assets/originals/3ad759010843d52537fb46b4716eb58874a47de4b6f2fa099377f5c5ff55c4fc.png)
+[Contexto 4](../../assets/originals/0f0e87eb07e089c78b1b354f7918336ddab93a95952b43b344bd8e750d805ff5.png)
+[Contexto 5](../../assets/originals/65fa9d28c461b99a39b220ecf2002470898db9befa6c6bb33656211b0efb6114.png)
+[Contexto 6](../../assets/originals/b2661356cd264f6b2db957c855b87c9e403780380dad8e34b824783d071c29e8.png)
+[Contexto 7](../../assets/originals/27fe923490d7b581994056c909427e4f5ffb580306320b0f33a1151eb06853fa.png)
+[Contexto 8](../../assets/originals/c3e7cdaf93f0451089299f9a97b6906282cd2e9c6d6a58e725081c046debaa8d.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/f643ce27e9cf0cd3163c1beac27199b9a0cc603cc8a1534db1abf9b5186cf0de.png)
+
+```text
+TIMI, [2026.12.27 21:33]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+Nuno Ferreira, [2026.12.27 21:34]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.27 21:34]
+[ Foto ]
+
+MLAurich, [2026.12.27 21:35]
+[ Arquivo : VID-20261227-WA0014(1).mp4 ]
+
+Luciene, [2026.12.27 21:36]
+profetizo que logo logo será no meu estado na 🇧🇷 minha cidade 🤩🌆  . bora equipa
+
+FerMatos, [2026.12.27 21:36]
+Parabéns Brasil...força aí 🤗
+
+nunes, [2026.12.27 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3e7cdaf93f0451089299f9a97b6906282cd2e9c6d6a58e725081c046debaa8d.png)
+[Contexto 2](../../assets/originals/f959f137af24f263adc40afdd86a5fd51fa5d4f7a6664072e8f6f1f8e737ea47.png)
+[Contexto 3](../../assets/originals/a872694c863c283cc2e33b643191d794ffb1563d0558fe3290b7eff30c663732.png)
+[Contexto 4](../../assets/originals/f1270608fecfb656120544d9eff49f26530a40b7cddbf7009234e9f485b9aedd.png)
+[Contexto 5](../../assets/originals/488805f54080e5de30fb99b36903d38f94d0050d4c6fbe76ce39673ff7e8a97c.png)
+[Contexto 6](../../assets/originals/ccdcb62d0d5cda93cd12a9bd04ecac9800aacba6267cccee6ba19036b54c4f4d.png)
+[Contexto 7](../../assets/originals/063632aefb4e967911beeb0b0df8cd4edf2addfcd4450f8b809b5798a88ab16f.png)
+[Contexto 8](../../assets/originals/f643ce27e9cf0cd3163c1beac27199b9a0cc603cc8a1534db1abf9b5186cf0de.png)
+
