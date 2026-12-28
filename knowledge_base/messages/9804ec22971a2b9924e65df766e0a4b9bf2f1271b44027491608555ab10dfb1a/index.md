@@ -19767,3 +19767,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01a993369062d09a76d6289e15d0ffc8dfd8e554b5ee88c434f5158e0e086284.png)
 [Contexto 8](../../assets/originals/75036fab905b29dffc7e4c5871a710effd3d2cdac1f0a48456ea404adbdfb164.png)
 
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/3981f0e4c25dc2708d373a4f5175131373d31b04a87c4142f46ef7277db8c061.png)
+
+```text
+Neydynha, [2026.12.27 13:18]
+Que ódio eu nunca lembro
+
+JosFer, [2026.12.27 13:18]
+0.73
+
+TIMI, [2026.12.27 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:18]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+almada, [2026.12.27 13:18]
+0.38
+
+Rafael, [2026.12.27 13:18]
+boa tarde familia bom domingo a todos
+
+Issac Velozo, [2026.12.27 13:18]
+0.2
+
+Vitorino, [2026.12.27 13:18]
+0,31 obrigado
+
+Yolanda, [2026.12.27 13:18]
+obrigado
+
+RRego, [2026.12.27 13:18]
+[ Foto ]
+
+maria neves, [2026.12.27 13:18]
+1.08 obrigada
+
+Cido, [2026.12.27 13:18]
+1.06
+
+Vieira, [2026.12.27 13:18]
+0.66
+
+LUZ, [2026.12.27 13:18]
+1.08
+
+Joyce, [2026.12.27 13:18]
+0.85 Obrigado!!
+
+jana, [2026.12.27 13:18]
+0.75
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf1a40d7119e504e383f7c26f699043d16a2959a21609e8305008f28bd6d5a34.png)
+[Contexto 2](../../assets/originals/3de382d4e82dbc2bf0057efab436a7449cfc2168a793e4c5774992c4aaa40efa.png)
+[Contexto 3](../../assets/originals/be834422c476e7e6dcc3be67696bc28b56dd4ac6c9cec35cf15c331828395b49.png)
+[Contexto 4](../../assets/originals/08a8e31bb98879f63975982103df6417d5ead70e7dcc57ff4229968f4a3be9f8.png)
+[Contexto 5](../../assets/originals/bc12c247c155193d246b76b7725b0c21218a1a74a5c24e36b772e34d535eff0d.png)
+[Contexto 6](../../assets/originals/8d3126700713a783e356e29394b8bf0a7fd0f98d589ce5a3f8a7e4dce137b74b.png)
+[Contexto 7](../../assets/originals/752282d72e09f95aec80df661b4e9914a1207d88509669ede808dde77a89d045.png)
+[Contexto 8](../../assets/originals/3981f0e4c25dc2708d373a4f5175131373d31b04a87c4142f46ef7277db8c061.png)
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/c370b3ec27675ae9632c89a2f2c70f74f1f4050c0d35d447da583bc8e98b7cde.png)
+
+```text
+Anabela Pires, [2026.12.27 13:18]
+0.81 obrigada 🙏
+
+nunes, [2026.12.27 13:18]
+Obrigado Teodoro bom ano
+
+simone, [2026.12.27 13:18]
+esgotado
+
+Edu, [2026.12.27 13:18]
+0.39💚🙏💪
+
+Angela Sousa, [2026.12.27 13:18]
+1.19
+
+Azorianguy, [2026.12.27 13:18]
+esgotado 5x5 you suck
+
+Alberto, [2026.12.27 13:18]
+0.38 obrigado
+
+Mary B., [2026.12.27 13:18]
+1.16
+
+Lopes, [2026.12.27 13:18]
+0,12 obrigada.
+
+Sandra Pereira, [2026.12.27 13:18]
+1.14
+
+João Morrão, [2026.12.27 13:18]
+obrigado 0.98
+
+Ray, [2026.12.27 13:18]
+0.67 obg
+
+Bruno Ribeiro, [2026.12.27 13:18]
+cada vez menos números da sorte...
+
+Neydynha, [2026.12.27 13:18]
+Que ódio eu nunca lembro
+
+JosFer, [2026.12.27 13:18]
+0.73
+
+TIMI, [2026.12.27 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:18]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+almada, [2026.12.27 13:18]
+0.38
+
+Rafael, [2026.12.27 13:18]
+boa tarde familia bom domingo a todos
+
+Issac Velozo, [2026.12.27 13:18]
+0.2
+
+Vitorino, [2026.12.27 13:18]
+0,31 obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3981f0e4c25dc2708d373a4f5175131373d31b04a87c4142f46ef7277db8c061.png)
+[Contexto 2](../../assets/originals/a7c92517c2baa65c9802d39ccbd6112b814f4a3b0ca96b21ea4b87f4294bffa6.png)
+[Contexto 3](../../assets/originals/13d728d67d02354335ad8e015f1f955b9b76fad8d23109cbfc2781608dbbc042.png)
+[Contexto 4](../../assets/originals/d809355d58618310779b1b5b67b69b5b895e074c5f4a0fc780e439ae7f2fb649.png)
+[Contexto 5](../../assets/originals/b1d847cd3448dc41478a82ef668bcd50346ab1596755ea31abb8d110e7d68c5c.png)
+[Contexto 6](../../assets/originals/91a940abece242b53111e2881e1f48700a8f321bcb463c85af1e4efaa4e2f654.png)
+[Contexto 7](../../assets/originals/38962e81f395c9a64d0d20f848677be1bf4a0e928270f8d1d8809a80115e9294.png)
+[Contexto 8](../../assets/originals/c370b3ec27675ae9632c89a2f2c70f74f1f4050c0d35d447da583bc8e98b7cde.png)
+
