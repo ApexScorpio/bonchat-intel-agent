@@ -9481,3 +9481,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2a2510036a38a91ded1650069a1c2338159aad0b1f0e6b3f8c548bfa5bb127f.png)
 [Contexto 8](../../assets/originals/2328a9ae65c77c35f2c1b60336c376d28b3deb37a46ae9b7cfeaf9894965b086.png)
 
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/165db7491c2a6f0f9ccb94d9678b0f74bcf88242321b399edb10bb09ff709a39.png)
+
+```text
+Joana, [2026.12.27 16:20]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 16:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 16:21]
+698369
+
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+TIMI, [2026.12.27 16:21]
+Caros parceiros, atenção por favor: todos devem cumprir as regras e não fazer capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação. Se quiserem receber recompensas, podem vir participar na interação. Todos os dias envio recompensas de troca de números da sorte por USDT em número superior ao dos participantes online na interação, mas verifico que ainda há muitos parceiros que não receberam a recompensa da sorte. Por isso, para todos, isto é muito injusto. Espero que todos possam colaborar em conjunto para fazer bem esta questão. Não façam mesmo capturas de ecrã dos números da sorte para partilhar com parceiros que não participaram na interação.
+
+Diane, [2026.12.27 16:22]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2328a9ae65c77c35f2c1b60336c376d28b3deb37a46ae9b7cfeaf9894965b086.png)
+[Contexto 2](../../assets/originals/497b21ddc7206431267db05214afe79ca2c5ccd74b535ae50e76a772f93ff115.png)
+[Contexto 3](../../assets/originals/0a3968342049dae77f5eb2b400abc58e0da06e057ac3eccec232f93de5a8f1fc.png)
+[Contexto 4](../../assets/originals/6c7967f2c37a7c1397aa9e7726bcd4f88f74a77189c34ab4c2c9f0c131d0eede.png)
+[Contexto 5](../../assets/originals/0adc51a515d9a0d8363694964b39964beffe3d1029dc77df3b05f45d0d621ed4.png)
+[Contexto 6](../../assets/originals/bee6abf07323122e330edea857bd0fc683032eb528db7ce6c0340c1ad424f2ea.png)
+[Contexto 7](../../assets/originals/13d76fec3eb37f1c1bbc02834296e85039cca04ccd99e81561b797fb290e4f00.png)
+[Contexto 8](../../assets/originals/165db7491c2a6f0f9ccb94d9678b0f74bcf88242321b399edb10bb09ff709a39.png)
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/7933624462ed1304e3c2bc723039642394a776208fb9753220bff3899df92425.png)
+
+```text
+ira, [2026.12.27 16:20]
+[ Foto ]
+
+Elaine, [2026.12.27 16:20]
+[ Foto ]
+
+Joana, [2026.12.27 16:20]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 16:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 16:21]
+698369
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4ad3df88a0c7f956b9a2654ae919d4a7baf3ecd911f69f4be9208c69d4cccf5.png)
+[Contexto 2](../../assets/originals/560c038ac54070d5279acd7bfc74b4950febad7593443e3034da3d96018ab69c.png)
+[Contexto 3](../../assets/originals/bbbe023da4bc576197de106fc91da68f8856594c1aae789d7f391128f28e2afd.png)
+[Contexto 4](../../assets/originals/3c83786358d2465d82b532b163a2c94b1dcde86746cda12cd29a539a7da4c29e.png)
+[Contexto 5](../../assets/originals/3c45fc890009fdd3e68f7ee2a488961fc058378ffefeb45e7040b1a8310f69b1.png)
+[Contexto 6](../../assets/originals/32534e7293c87dc7e18210013e3a5b0aaeb1e4e9e1a135eb86b47e26645ea163.png)
+[Contexto 7](../../assets/originals/0225e553196f30d8f5fe89590a6afc0a6db13a50fa29105781debf4633011786.png)
+[Contexto 8](../../assets/originals/7933624462ed1304e3c2bc723039642394a776208fb9753220bff3899df92425.png)
+
