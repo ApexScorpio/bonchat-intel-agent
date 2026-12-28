@@ -10769,3 +10769,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd282022ce75603692ea00e66ba458d52e2d4544f8054fb5d74055ff71ca7590.png)
 [Contexto 8](../../assets/originals/6a21b526ba0aa24935ae4ab9bce64ecfc0f7d11d06f0705a6b9e5da3a4979bbe.png)
 
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/b46f8c39f4fb3dad85b5752df4ac44be9287464b283bf0a15b27cc19937ab9a1.png)
+
+```text
+TIMI, [2026.12.27 16:16]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.27 16:16]
+0,03
+
+val, [2026.12.27 16:16]
+0.51
+Obrigada
+
+Lisa, [2026.12.27 16:16]
+1,04 obg
+
+Almeida, [2026.12.27 16:16]
+obrigado
+
+figueira, [2026.12.27 16:16]
+[ Foto ]
+
+Junior, [2026.12.27 16:16]
+ok
+
+Mungongo, [2026.12.27 16:16]
+NAO
+
+Gilberto, [2026.12.27 16:16]
+0.13 obrigado
+
+simone, [2026.12.27 16:16]
+0.7
+
+Juliana, [2026.12.27 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a21b526ba0aa24935ae4ab9bce64ecfc0f7d11d06f0705a6b9e5da3a4979bbe.png)
+[Contexto 2](../../assets/originals/724a1aeab68751662a6210a48809a9f4f9103684e1f623eb8ee9c0d0d3f84005.png)
+[Contexto 3](../../assets/originals/4a283732bb3dfabb85f50cf6373b56ba9ebac1844a9fb4d1fffa25da9ab1863e.png)
+[Contexto 4](../../assets/originals/1af059cc5c415f468d82d66c5de2cf370d04c3767b9bd6f706d7a918748bf125.png)
+[Contexto 5](../../assets/originals/cbe55415619cfbf49014f4ae9e9e24e56be6341073228942442e93028a8712ef.png)
+[Contexto 6](../../assets/originals/629441450fc73b2231cbf28c605d1967b7a1d6e026ec1f7b6b5e633d378c5aa8.png)
+[Contexto 7](../../assets/originals/4936ee50802680e899e62783aa8faa0e6e90bd992b6a13d16a3d9e33e0a30dc0.png)
+[Contexto 8](../../assets/originals/b46f8c39f4fb3dad85b5752df4ac44be9287464b283bf0a15b27cc19937ab9a1.png)
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/fd0f435a9c9c2c01c8fa944bb558c4280db6dea5ecb90fe5dcb01a7f0ec22b9e.png)
+
+```text
+edmundosacuienga, [2026.12.27 16:15]
+Ok
+
+Negrao, [2026.12.27 16:15]
+ok obrigado
+
+Diane, [2026.12.27 16:16]
+Ok
+
+Marie, [2026.12.27 16:16]
+Ok
+
+ARL &ALA&JP, [2026.12.27 16:16]
+ok
+
+Ketiene, [2026.12.27 16:16]
+1.19
+
+TIMI, [2026.12.27 16:16]
+😂😂😂😂
+
+Licita, [2026.12.27 16:16]
+Ok
+
+Tamang, [2026.12.27 16:16]
+Obgg
+
+Wlad Pires, [2026.12.27 16:16]
+0.76
+
+obrigado
+
+TIMI, [2026.12.27 16:16]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.27 16:16]
+0,03
+
+val, [2026.12.27 16:16]
+0.51
+Obrigada
+
+Lisa, [2026.12.27 16:16]
+1,04 obg
+
+Almeida, [2026.12.27 16:16]
+obrigado
+
+figueira, [2026.12.27 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b46f8c39f4fb3dad85b5752df4ac44be9287464b283bf0a15b27cc19937ab9a1.png)
+[Contexto 2](../../assets/originals/b6095870c55245c3257dd374a04864c8a35aa1d8a4d4ffe007c378740d75c724.png)
+[Contexto 3](../../assets/originals/57787d9d15e9134465abc49c8fa5512aded4300c35e8ee9bee31efc79fc6ae6d.png)
+[Contexto 4](../../assets/originals/26358898900e65103aa4dfd64e3d700dbd8b3f05ed86fc7b3581c451ddd66ec7.png)
+[Contexto 5](../../assets/originals/ac11aabb3d32b221569c73ab539933f65f503e0296e014faef5c92920fd4a3b0.png)
+[Contexto 6](../../assets/originals/2db2e725d73d2819588632b538efe262db84a085b674a2ba1f5794dfd76cf47d.png)
+[Contexto 7](../../assets/originals/d002ec8ab1df627280336aea6da2e35c8ded6951ff8bb4ee7b10b04385f5a749.png)
+[Contexto 8](../../assets/originals/fd0f435a9c9c2c01c8fa944bb558c4280db6dea5ecb90fe5dcb01a7f0ec22b9e.png)
+
