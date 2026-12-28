@@ -6848,3 +6848,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/271b46fbad4df94786651d598e81d85220f4ae21c8c461830bdd075f5d36e488.png)
 [Contexto 8](../../assets/originals/6c9c81973826aad3d022bcddc87d5a27b3355d9e9d95df82e2e57083ac766265.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/8a3d8b0a67ff5cc620034d46413dcc5de449ee63df37f2f75413a1249a1f02d1.png)
+
+```text
+Aan, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🔥Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+
+Aan, [2026.12.27 18:10]
+Sou a Aan e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de redução de 5% de taxa de levantamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Junior Almeida, [2026.12.27 18:36]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI e meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c9c81973826aad3d022bcddc87d5a27b3355d9e9d95df82e2e57083ac766265.png)
+[Contexto 2](../../assets/originals/16fbde1f65899235e642296330de91a471ff8b9352aa54538f46e9cca9547f3b.png)
+[Contexto 3](../../assets/originals/86240ea88ba3574b380456832a97a6175b825ce11582a5e8ed5f69d16ded4e6a.png)
+[Contexto 4](../../assets/originals/73a6601c15b7ba4fb9489731daa12e40dda8e3a1b2f56930bfc0289f5c909cd1.png)
+[Contexto 5](../../assets/originals/e300ce72c0184d240313f7f8da38e7fb550686053cfc41628144cde2e0ddbe7d.png)
+[Contexto 6](../../assets/originals/a33b0c5e7189104165d17935b767e02b049c33e4dee3acb684c8647a25a6f3f4.png)
+[Contexto 7](../../assets/originals/a7ae80aa7117c132b1b97fedd148c9de1c0439dbfbe36a5892dcb4c6cee07bd5.png)
+[Contexto 8](../../assets/originals/8a3d8b0a67ff5cc620034d46413dcc5de449ee63df37f2f75413a1249a1f02d1.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/d8f2f540f4e2ef0de04b2c96600d7ab69b3a90b6a5b229607607582c3fce466a.png)
+
+```text
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🔥Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a3d8b0a67ff5cc620034d46413dcc5de449ee63df37f2f75413a1249a1f02d1.png)
+[Contexto 2](../../assets/originals/6c79dd10a4f4b45a9ed5b2c6f1208c033cfafffbfe88c80fa00c054c9b6036bf.png)
+[Contexto 3](../../assets/originals/fef7bdca5b18671f3bf079ca87a4b634c6f34c9f9c8b86879e00a6064f88484d.png)
+[Contexto 4](../../assets/originals/4d7891442319bf85bfe31488ad46a4a03a50bbdb0b105d8676d0f330ae800d78.png)
+[Contexto 5](../../assets/originals/0993528b89bb6fa032dfef69db95abadfe181274d1de58214bbc2978d6e17323.png)
+[Contexto 6](../../assets/originals/f267821d866bf3e5fed444587ab36f09b4f418cdf74ac432e5b92733ef7a58ea.png)
+[Contexto 7](../../assets/originals/9d0cd11b4d1f1df3fcb684627517bae6d3f1358ffba8f9f90aa20cdc456679f2.png)
+[Contexto 8](../../assets/originals/d8f2f540f4e2ef0de04b2c96600d7ab69b3a90b6a5b229607607582c3fce466a.png)
+
