@@ -23593,3 +23593,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8105b3fa5b9375c6d0cf8f355164c140f134066893665e977a13675ac2a66c6f.png)
 [Contexto 8](../../assets/originals/4d81458cad3face7e7261b25c3ab0628895cf3f6a7febfba857b0b27d334b5f9.png)
 
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/430b3f60fdd77f89e8c8bc78d6ab76c99ea5cfb127b824362402aed31cd06961.png)
+
+```text
+Balbina, [2026.12.27 12:06]
+[ Foto ]
+
+Alcina, [2026.12.27 12:10]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+pnoqq, [2026.12.27 12:11]
+[ Foto ]
+
+Djú, [2026.12.27 12:11]
+boa tarde
+
+valerio Rosario Vaz, [2026.12.27 12:14]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd932081f536ba510ad1a7a11e52eefea3944814de260ef14954ddeb2bddd6c5.png)
+[Contexto 2](../../assets/originals/6a2392873811ea7a83539d28a440d2c3ddfb1f6ff453cc6242daf01961a4e087.png)
+[Contexto 3](../../assets/originals/5891f60bd30b885115befc9e1fe87f93c6de09382e13f1c565bf56c3bf4fac22.png)
+[Contexto 4](../../assets/originals/463b977236b1df4c3ef3daff3d2dc09e3fdea62fdb97572818927497b988438e.png)
+[Contexto 5](../../assets/originals/3b2263bd5306a09410f3bc5dc4a36bdc0cda7b8d1458fecbdef0e54b61391f90.png)
+[Contexto 6](../../assets/originals/152092b4584946ca31bb5edfd49d75c5014dc037643a8ac1e2ab95b5856c5a11.png)
+[Contexto 7](../../assets/originals/d57f2bab5b8d02c46a154fd87b9ab9a4a38fd5ea9068abddaddff63319df671c.png)
+[Contexto 8](../../assets/originals/430b3f60fdd77f89e8c8bc78d6ab76c99ea5cfb127b824362402aed31cd06961.png)
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/0d24634a9d1b3de84d988fa77afa08d7f4493c7ad5dfd3d17a93bc2ecd51674d.png)
+
+```text
+Daniel, [2026.12.27 12:05]
+[ Foto ]
+
+Francisco, [2026.12.27 12:06]
+Bom dia a todos
+
+gabi, [2026.12.27 12:06]
+Bom día
+
+Balbina, [2026.12.27 12:06]
+[ Foto ]
+
+Alcina, [2026.12.27 12:10]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dd225080b86ec17a966f5959a97dd27b5477857c9af7547d71964637719ede2.png)
+[Contexto 2](../../assets/originals/38a6471c55ca2fbc83a5b92262aaea97f15eee6ac257d0910c54db5370a8da13.png)
+[Contexto 3](../../assets/originals/f69ca4edb3164e6e1ae825bf99f832adc3e942123a6b8e24d8c8d4373c669115.png)
+[Contexto 4](../../assets/originals/116b9aada9e50ca1c91c60d327b44b743deea41e6b2e7840fbad4e87cdf0a527.png)
+[Contexto 5](../../assets/originals/807371deb1191a25f70978fdfff064895879223dfaeacf6e8112f1a0db2233d4.png)
+[Contexto 6](../../assets/originals/ba3482455d0dda1cc6a75e132ebb794d85cb3ac9e250903cb7cbffe97366494f.png)
+[Contexto 7](../../assets/originals/396b5872ab0edd6a95ae95b32746c7d4d2dea7e7dbe8b609dcb2d09daac7739c.png)
+[Contexto 8](../../assets/originals/0d24634a9d1b3de84d988fa77afa08d7f4493c7ad5dfd3d17a93bc2ecd51674d.png)
+
