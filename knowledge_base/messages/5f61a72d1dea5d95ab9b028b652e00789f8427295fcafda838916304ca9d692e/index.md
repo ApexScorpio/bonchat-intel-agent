@@ -17018,3 +17018,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d1a378c51207ac97715e3c36df75f4f7668a4ac6add899aa4701e1f2a822e4a8.png)
 [Contexto 8](../../assets/originals/21c996da27ef51bca106703db81dda358805c868c75b656132eed75ee802660e.png)
 
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/1a53052f8dbed645be8a704599862ff8ac77837e9abd1d34d8c0dbcd9c820cf7.png)
+
+```text
+juh, [2026.12.27 16:00]
+[ Foto ]
+
+carla, [2026.12.27 16:00]
+[ Foto ]
+
+D. Reis, [2026.12.27 16:00]
+Theodore
+
+pedrini, [2026.12.27 16:00]
+boa tarde
+
+kelsonn, [2026.12.27 16:00]
+Alexey
+
+D. Reis, [2026.12.27 16:00]
+Theodore
+
+D. Reis, [2026.12.27 16:00]
+[ Foto ]
+
+mariocosta, [2026.12.27 16:00]
+[ Foto ]
+
+Richar, [2026.12.27 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21c996da27ef51bca106703db81dda358805c868c75b656132eed75ee802660e.png)
+[Contexto 2](../../assets/originals/7023bb1a67985e8ddd8bb916f2eb16fd36e5bfe736456c0ac96f7196f504f090.png)
+[Contexto 3](../../assets/originals/b060f344a6f5b1b80db6f50e0dc8590ed4d6a603a9f91ef2d175d201d52336c4.png)
+[Contexto 4](../../assets/originals/deddbd6381b5b0c2a35f07fab3d4cf99596c86a796308b935771a3f9c73afd11.png)
+[Contexto 5](../../assets/originals/9c74a969cf96c1e7ade5f6c8e0556745ae691d13d23eb462bcd5b327f635ea25.png)
+[Contexto 6](../../assets/originals/609a2577c8f9d6f6c654887ea3b9d3f2caa54ce5bacb69da70c71e65c9b26c66.png)
+[Contexto 7](../../assets/originals/6f689e5d423bb7c437f906ea13342ba1c0a365cb8316e5c19b9b77deb6a656bc.png)
+[Contexto 8](../../assets/originals/1a53052f8dbed645be8a704599862ff8ac77837e9abd1d34d8c0dbcd9c820cf7.png)
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/b00db0348ad93f1d7967cb05f37f40a2fa02c3176b705e2085b73fd3b1f5c282.png)
+
+```text
+kelsonn, [2026.12.27 15:59]
+[ Foto ]
+
+Ediney007, [2026.12.27 15:59]
+boa tarde
+
+PADRINHO, [2026.12.27 15:59]
+[ Foto ]
+
+Aline, [2026.12.27 16:00]
+😊
+
+juh, [2026.12.27 16:00]
+[ Foto ]
+
+carla, [2026.12.27 16:00]
+[ Foto ]
+
+D. Reis, [2026.12.27 16:00]
+Theodore
+
+pedrini, [2026.12.27 16:00]
+boa tarde
+
+kelsonn, [2026.12.27 16:00]
+Alexey
+
+D. Reis, [2026.12.27 16:00]
+Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72092f2ada1af4b3024dffb4f77a9036df5141d09ee064b5dcce9d4649603449.png)
+[Contexto 2](../../assets/originals/662864eb16a7e6d7646c0a42f627e385f7d0ae0208c53bce930689b6dafea514.png)
+[Contexto 3](../../assets/originals/135f29dcc0f44a1df668a07b202119f5aefd6809a0104f5242a99c87fff1e4ca.png)
+[Contexto 4](../../assets/originals/a60e76d42ee9b0da50646b9601a8e00c9d35ea8cb28f4bcfb391d9daec805243.png)
+[Contexto 5](../../assets/originals/031a507f3a1671f0964ad2d4019049a2e4ff81097a7d88a193bad0e4315da40f.png)
+[Contexto 6](../../assets/originals/d58dc41cf72ef067e08287dc4ea6a05b3b0dd55e857f5bcdc45e45d7dc12b6ff.png)
+[Contexto 7](../../assets/originals/2d03b04d0bcaedf2f7bcce4a89824d77dd92936c00a98728fa33d7ca261d124e.png)
+[Contexto 8](../../assets/originals/b00db0348ad93f1d7967cb05f37f40a2fa02c3176b705e2085b73fd3b1f5c282.png)
+
