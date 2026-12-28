@@ -9108,3 +9108,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4abb7e7c7b30221db6661b4da99fd19aed2ef00bc3bdca72b9eb876e30723c2.png)
 [Contexto 8](../../assets/originals/2c480ede8f392aa402e984b18c02ea3246f3432dec6ad9dfaa2ff059fff6a1b4.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/ef4f7d77fa9e33cda328fad7cbc79a8d1d2db60bfc77299dac69b840344cf1fd.png)
+
+```text
+AaA, [2026.12.27 16:27]
+[ Foto ]
+
+IA, [2026.12.27 16:27]
+[ Foto ]
+
+Afonso, [2026.12.27 16:28]
+Eu apoiao o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+AaA, [2026.12.27 16:28]
+Carreguei 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar, tenho a certeza de que o meu amigo vai juntar-se à TIMI como parceiro TIMI.
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c480ede8f392aa402e984b18c02ea3246f3432dec6ad9dfaa2ff059fff6a1b4.png)
+[Contexto 2](../../assets/originals/65b2749106a5bd75458d3eb424580e2e66efb0705e75c9c371f64db978eec2e7.png)
+[Contexto 3](../../assets/originals/957ed05dcf0b9c4a77a375fbe4e047f2be3ccb8093ff672439072ebab001516b.png)
+[Contexto 4](../../assets/originals/96015f13ac6a643ff41fb9656ce3c96dcaa01ddee4afcf3b59b39373252714aa.png)
+[Contexto 5](../../assets/originals/aee454b43a8bdcfdd62acaf53b415ba67b293cc28a1b234958fae0cc2eab8593.png)
+[Contexto 6](../../assets/originals/c37eb70cf09212a4c2f59d9cf3e805bf7f096cd3a584a1cb83ee9f267bcff3ba.png)
+[Contexto 7](../../assets/originals/f888e359f56c0cd8fc2654e0df8ac9e218c14de5997c20e8cffb0b00431e7947.png)
+[Contexto 8](../../assets/originals/ef4f7d77fa9e33cda328fad7cbc79a8d1d2db60bfc77299dac69b840344cf1fd.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/d370a0a372e12201e64ec7f957167e8c459a17049400aa053e3de8956264b4ad.png)
+
+```text
+Fatima Carvalho, [2026.12.27 16:26]
+[ Foto ]
+
+Paula, [2026.12.27 16:27]
+[ Foto ]
+
+AaA, [2026.12.27 16:27]
+[ Foto ]
+
+IA, [2026.12.27 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09bea1c2bb30e90b066694be826b1bd5d75bbefc60ab17741a42a04d8676e5fa.png)
+[Contexto 2](../../assets/originals/33f32437ae36f23f4bd443785fd6c4e6dfe86d3a105036c3f97b4e639b354cd2.png)
+[Contexto 3](../../assets/originals/e91a93dea178577823bf057fa40d78446f50b57d5549d7b614b9f1494939a9e0.png)
+[Contexto 4](../../assets/originals/b2c76d07f0443f14697691e3be3acc2f973843d08e6ac71ba0a2bfb16450ebfe.png)
+[Contexto 5](../../assets/originals/9294028a11b1af6d2d58ec3528b6370c40c00d0ec3614a0f389698d8bd4ecde2.png)
+[Contexto 6](../../assets/originals/ac404ffd5b5b742cb4feaba767a2a4ce4a5b8fa307de3dea53383358f604b0ac.png)
+[Contexto 7](../../assets/originals/0d43f90616caa3239ede289d6fafcff01a64dbb1a368b14ed6e4ff4860e29ba7.png)
+[Contexto 8](../../assets/originals/d370a0a372e12201e64ec7f957167e8c459a17049400aa053e3de8956264b4ad.png)
+
