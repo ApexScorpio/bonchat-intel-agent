@@ -8230,3 +8230,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a727c8a27bf8351de4b39650995c29b95c8e461a65a6c377822b89b39014e90a.png)
 [Contexto 8](../../assets/originals/43b275c4ec4bc7d673daf38484c480fc9f890e5062356e2b73528b702175add3.png)
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/ca8e36b7fc19c1c55fdf47719888f8e2f40a5029650291b08720e8e84ca1ed08.png)
+
+```text
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+Sou a Alzira e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:53]
+🎉🎉Parabéns à Teresa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.27 12:54]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:54]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+TIMI, [2026.12.27 12:58]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:58]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+TIMI, [2026.12.27 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:10]
+❤️❤️❤️Há um ano e dois meses que se juntou à TIMI, já fez 50 levantamentos e partilha uma experiência de rendimentos de quase 21 000 euros!
+
+Das dúvidas e hesitações iniciais até se tornar agente, que crescimento viveu a Branca?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43b275c4ec4bc7d673daf38484c480fc9f890e5062356e2b73528b702175add3.png)
+[Contexto 2](../../assets/originals/099bd1b804b1076bb43c4c5f22dcd77e76a912cd7b79fc7822d048e497f5e8ab.png)
+[Contexto 3](../../assets/originals/8b3db65055d81fa12635735c26f09bed0e8d60495114e1293857e4f8f53e0525.png)
+[Contexto 4](../../assets/originals/7fd90375980eaf6de69c74ef847548adfa2c49bb194221eb9108816f9022da2d.png)
+[Contexto 5](../../assets/originals/d52515a040f1155228cf7e90c2eca640d7ae55a62a8297facdc01af73e79e690.png)
+[Contexto 6](../../assets/originals/ebc69beefeb42936606275ef582c60aae2570b1091cee8878f33bab8655a89c5.png)
+[Contexto 7](../../assets/originals/7189c0519a3f3f9a6f4c591eda05694ed9e8fa185130f855ae0c9dee49531e7a.png)
+[Contexto 8](../../assets/originals/ca8e36b7fc19c1c55fdf47719888f8e2f40a5029650291b08720e8e84ca1ed08.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/1c690fecf1f94808484880dba56a32f2b80f9a791801dda91c8b479fa0b457e0.png)
+
+```text
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+[ Foto ]
+
+Alzira, [2026.12.27 12:45]
+Sou a Alzira e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:53]
+🎉🎉Parabéns à Teresa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.27 12:54]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca8e36b7fc19c1c55fdf47719888f8e2f40a5029650291b08720e8e84ca1ed08.png)
+[Contexto 2](../../assets/originals/f974b46dd5a8b3c5845134f4f86900c791912134d9400a22a16c3cadf37b9550.png)
+[Contexto 3](../../assets/originals/5445ec0aeb7454ef5379422527623278400c6a1c9f9067b5634abaf2ed63607d.png)
+[Contexto 4](../../assets/originals/1bc0b8d99e950e8b032012f39ff6f13f9e147f40b7d47a3096da87dfcb5b648f.png)
+[Contexto 5](../../assets/originals/ad56adfcc305b1a6308a808f82a2f0a577695c8aded9aae4f68fe63fca7ad0ab.png)
+[Contexto 6](../../assets/originals/15d01542fa1f1f34a407ab3ba4c7930281fd7bc353901a2f8ae761ac248d7d9b.png)
+[Contexto 7](../../assets/originals/dea7b00892e4ac4f18553b6789441b740c8a225c01a0e4e8f6f700b85774edbe.png)
+[Contexto 8](../../assets/originals/1c690fecf1f94808484880dba56a32f2b80f9a791801dda91c8b479fa0b457e0.png)
+
