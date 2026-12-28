@@ -19540,3 +19540,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b52fa0330b73d9ab817b92229ed9f21658bd2748586ac59f634f0ff97ccb686f.png)
 [Contexto 8](../../assets/originals/8382887a2fe1f35c717ff69c06ae92fbb2c759f4f279020a44ca4578a4a4f814.png)
 
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/ed4872bfa701e03d7b2a8c29b8b79cd816ae867702eb555efb17238fdb88a4e4.png)
+
+```text
+Nuno, [2026.12.27 13:19]
+0.87💪
+
+Inês, [2026.12.27 13:19]
+0.81 obrigado
+
+Arego, [2026.12.27 13:19]
+1,09$ obrigado
+
+Marcelino, [2026.12.27 13:19]
+1.17 obrigado
+
+YuliaChu, [2026.12.27 13:19]
+0,54
+
+Paquete, [2026.12.27 13:19]
+tenho o número da sorte
+
+Paquete, [2026.12.27 13:19]
+92
+
+Fénix Infinity, [2026.12.27 13:20]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 13:20]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 0,14$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+iris, [2026.12.27 13:20]
+Parabéns...tira captura e envie para teu gestor
+
+Karollayne, [2026.12.27 13:20]
+manda msg ao seu gestor
+
+Simoes1974, [2026.12.27 13:20]
+e continuam a fazer capturas de ecrã!!!!
+
+Junior, [2026.12.27 13:20]
+peguei 0.22 obrigado
+
+Cristian, [2026.12.27 13:20]
+somos vencedores
+
+Pandora, [2026.12.27 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8382887a2fe1f35c717ff69c06ae92fbb2c759f4f279020a44ca4578a4a4f814.png)
+[Contexto 2](../../assets/originals/d764ff889d973b6393dbcd1c4dfb15034e16040a9929a7bc30550fdf32b9144e.png)
+[Contexto 3](../../assets/originals/7f7ca1ec8fc0786db83a11494c61dcc8ce95d05a7afc2009da89ff9a5c9f3375.png)
+[Contexto 4](../../assets/originals/79d723f1486f677e6658fb33e2ee74bf3708f94cf13a1a143a66711b5a66c0a3.png)
+[Contexto 5](../../assets/originals/2eeaee5df9f164b401cf1fcdeae2b875e18740f12c760d4d3384b8a07667155e.png)
+[Contexto 6](../../assets/originals/798f3b89e8d7e998921d4021dbc559772de68f67c060dbf00e7a2476ffb943c4.png)
+[Contexto 7](../../assets/originals/cb161b96aed1548f8044ed14ee1fb7f41b447c830d22065a08a4bfdafd8516eb.png)
+[Contexto 8](../../assets/originals/ed4872bfa701e03d7b2a8c29b8b79cd816ae867702eb555efb17238fdb88a4e4.png)
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/4339caafc155ea3aa89be5ab254dbeacede39ec0743b449fee3c97a9f76b804c.png)
+
+```text
+Geny, [2026.12.27 13:18]
+1,19
+
+Joana, [2026.12.27 13:18]
+Obrigada
+
+Dario vicente, [2026.12.27 13:18]
+Obrigado ao gestor theodore pelo reembolso das prendas de Natal 🙏
+
+Elena, [2026.12.27 13:19]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.27 13:19]
+ok
+
+Alda, [2026.12.27 13:19]
+0.8
+
+LUZ, [2026.12.27 13:19]
+obrigado, TIMI
+
+Conceição, [2026.12.27 13:19]
+1.05
+Gratidão
+
+Nuno, [2026.12.27 13:19]
+0.87💪
+
+Inês, [2026.12.27 13:19]
+0.81 obrigado
+
+Arego, [2026.12.27 13:19]
+1,09$ obrigado
+
+Marcelino, [2026.12.27 13:19]
+1.17 obrigado
+
+YuliaChu, [2026.12.27 13:19]
+0,54
+
+Paquete, [2026.12.27 13:19]
+tenho o número da sorte
+
+Paquete, [2026.12.27 13:19]
+92
+
+Fénix Infinity, [2026.12.27 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed4872bfa701e03d7b2a8c29b8b79cd816ae867702eb555efb17238fdb88a4e4.png)
+[Contexto 2](../../assets/originals/1d5f6f6433e58c53d451971a75d39c6a456de532b32a19a7d6508194db247950.png)
+[Contexto 3](../../assets/originals/564e95bf2dcbd8ded6928afd91e4782b2b4bea0bec974beeff2719c98e03aef5.png)
+[Contexto 4](../../assets/originals/bf832c7d741318d2d549c234b465c59f5277a44385711242bf24780ab1c0a0e4.png)
+[Contexto 5](../../assets/originals/8da6d96e65243077d35a55e30e586c002c93cfc8902514639dcd754b2146731f.png)
+[Contexto 6](../../assets/originals/f960989f54f2fed5a6f2447484f9d1b3b91bad4957f9946738ac47d8776b37f3.png)
+[Contexto 7](../../assets/originals/e4542bd8975e1dd8d3a169513019c346f922c51310d2a6d712843a7c3b6a2c03.png)
+[Contexto 8](../../assets/originals/4339caafc155ea3aa89be5ab254dbeacede39ec0743b449fee3c97a9f76b804c.png)
+
