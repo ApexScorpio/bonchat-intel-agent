@@ -9026,3 +9026,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5295672775140c05b7578a069c180efc42d1a2d76f4fa4809f61ec76345a39f3.png)
 [Contexto 8](../../assets/originals/ef3047d65d428b801e6eced03765b28ed0a3950da2afb8a6d9d29d6863d0a59b.png)
 
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/c4f64f574676b636d49f1b4f9afbfacf1809edfd891bb57d16dee658d8400f88.png)
+
+```text
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:32]
+Ontem à noite convidei um amigo a comprar um dispositivo T4 e também ganhei três oportunidades de sorteio
+
+IA, [2026.12.27 16:32]
+[ Foto ]
+
+pires, [2026.12.27 16:35]
+Bravoooo
+
+Avelina Cobn8, [2026.12.27 16:36]
+muito bom
+
+EDILSON AMORIM, [2026.12.27 16:36]
+0,16
+
+Davi_MK, [2026.12.27 16:37]
+0.03
+
+TIMI, [2026.12.27 16:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:38]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9740a0b98d8d3bb37936fd5bb1821fbfc5dbdbca815cbaa67dee5324b11d6f6d.png)
+[Contexto 2](../../assets/originals/befd3c05aa44d55c6448316a4e324b0d018dca04ff2c515f5849963a1f553f3e.png)
+[Contexto 3](../../assets/originals/78c1c92c2ceac4f9370684e71a9eaf0c95152b85a0929a5ab51326c9203444bb.png)
+[Contexto 4](../../assets/originals/10fe7716e57759a8eba2d7fbdf9e69f12454447e77d57195ac4890df85c91759.png)
+[Contexto 5](../../assets/originals/cb60d896785b8e58a7229c219ac92142778dfbeb91dd1bce6c43c9e05cbbbea9.png)
+[Contexto 6](../../assets/originals/f7e939fbf76ebd79f64e907e3952a93393c25db2137e75fd128fe0bfd0b46886.png)
+[Contexto 7](../../assets/originals/9a53ce2991237c7bd8e99ad94b4c1f29bcee4750c78b98391f2aad73d2383b30.png)
+[Contexto 8](../../assets/originals/c4f64f574676b636d49f1b4f9afbfacf1809edfd891bb57d16dee658d8400f88.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/2c480ede8f392aa402e984b18c02ea3246f3432dec6ad9dfaa2ff059fff6a1b4.png)
+
+```text
+AaA, [2026.12.27 16:28]
+Carreguei 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar, tenho a certeza de que o meu amigo vai juntar-se à TIMI como parceiro TIMI.
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:31]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:32]
+Ontem à noite convidei um amigo a comprar um dispositivo T4 e também ganhei três oportunidades de sorteio
+
+IA, [2026.12.27 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4f64f574676b636d49f1b4f9afbfacf1809edfd891bb57d16dee658d8400f88.png)
+[Contexto 2](../../assets/originals/71bb52f7e16d5bb99cb0cb1e83796cb15d781e805ea21fc0534264b427970821.png)
+[Contexto 3](../../assets/originals/05ae2b556fe2fea62378c2400628ad2b62998194b5ad88ce7b1daa401becda8f.png)
+[Contexto 4](../../assets/originals/d2f815155df94eea31e7c70e6aa6d5abf485f2d8d144c2b9f7a054b1416df120.png)
+[Contexto 5](../../assets/originals/537823c9a35aaa2ea8dc719c290cbdf17b0bff66239ecf6adb96c56dd307b538.png)
+[Contexto 6](../../assets/originals/7dc26e8ba3d9f3281aef0ca1678ff797ee206cad820056aa4d04aca5c2bc70a1.png)
+[Contexto 7](../../assets/originals/c4abb7e7c7b30221db6661b4da99fd19aed2ef00bc3bdca72b9eb876e30723c2.png)
+[Contexto 8](../../assets/originals/2c480ede8f392aa402e984b18c02ea3246f3432dec6ad9dfaa2ff059fff6a1b4.png)
+
