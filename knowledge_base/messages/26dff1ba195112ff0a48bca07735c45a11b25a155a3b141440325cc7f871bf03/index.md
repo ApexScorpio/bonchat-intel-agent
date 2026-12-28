@@ -1153,3 +1153,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/98aac31b651cc745f854ef4acd91b70334d76370c110e923c79fa05fc74d3ffe.png)
 [Contexto 8](../../assets/originals/3be1a9e58328cf2d75731723e48ac4a69f8508ac1e54978be28d978f19314a0b.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/5621ef5902178f31de4dd8bf80cef0bbfa5ddd10029c96e8099f5a015ff75fde.png)
+
+```text
+mariocosta, [2026.12.27 16:20]
+Quando vai estar disponível a compra dos caramelos?
+
+Thiago Madeira, [2026.12.27 16:25]
+Fiz a compra de “boas vindas” de 100. Como faço pra ter o cartão?
+
+Guilherme, [2026.12.27 16:25]
+o horário da compra dos caramelo é do brasil ou Portugal?
+
+Marcella Carvalho, [2026.12.27 16:28]
+Tbm realizei a compra do pacote de boas vindas e tenho a mesma pergunta, como saberemos que temos direito ao cartão?
+
+MatildeM, [2026.12.27 16:33]
+[ Foto ]
+
+Cindy, [2026.12.27 17:12]
+[ Foto ]
+
+Cindy, [2026.12.27 17:12]
+Ajudei o novo membro da equipa a carregar os 100 USDT e às 20h ele vai comprar o pacote de boas-vindas para novos membros
+
+Gabriel, [2026.12.27 17:21]
+[ Foto ]
+
+Agostinho, [2026.12.27 17:43]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3be1a9e58328cf2d75731723e48ac4a69f8508ac1e54978be28d978f19314a0b.png)
+[Contexto 2](../../assets/originals/f063d16abb61ed632b57cae8d7bc253a034e0330a71d7ca9b822511f6def08b5.png)
+[Contexto 3](../../assets/originals/3103e2ae3cbd6971e5b5dfde88958d0062e35976187a584acccbdd5263659b3d.png)
+[Contexto 4](../../assets/originals/da0b63016b34a54845ba0d0cb828f151e9b621abe2ac2eb7e6b38057afc3a9e4.png)
+[Contexto 5](../../assets/originals/762092ccbe27965354c1a1711d158d007758ee3fb80ad067f8dab9dfdf3ce2a4.png)
+[Contexto 6](../../assets/originals/3899c7778960bd5bf3d1b8f42efa1f5863332b24d727c757fd49645ea330aa8b.png)
+[Contexto 7](../../assets/originals/fc8b3ba7da369362ae3cac633ec220a5c4950efd2d2a749e7f7b615bd836ad9f.png)
+[Contexto 8](../../assets/originals/5621ef5902178f31de4dd8bf80cef0bbfa5ddd10029c96e8099f5a015ff75fde.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b082e0a3a3af5adb84e18eb73f6a837f5ec589a322fff774c4e7fc5c6eab2313.png)
+
+```text
+MartinhoVicente, [2026.12.27 15:49]
+[ Foto ]
+
+MartinhoVicente, [2026.12.27 15:49]
+hoje foi assim
+
+So, [2026.12.27 15:51]
+[ Foto ]
+
+So, [2026.12.27 15:53]
+Ajudei o meu amigo a preparar-se para comprar na TIMI MALL às 20h desta noite. 😊
+
+MatildeM, [2026.12.27 15:53]
+[ Foto ]
+
+Moji, [2026.12.27 16:09]
+[ Foto ]
+
+Moji, [2026.12.27 16:11]
+O novo parceiro da equipa já recebeu ajuda para carregar 100 USDT na conta.
+
+mariocosta, [2026.12.27 16:20]
+Quando vai estar disponível a compra dos caramelos?
+
+Thiago Madeira, [2026.12.27 16:25]
+Fiz a compra de “boas vindas” de 100. Como faço pra ter o cartão?
+
+Guilherme, [2026.12.27 16:25]
+o horário da compra dos caramelo é do brasil ou Portugal?
+
+Marcella Carvalho, [2026.12.27 16:28]
+Tbm realizei a compra do pacote de boas vindas e tenho a mesma pergunta, como saberemos que temos direito ao cartão?
+
+MatildeM, [2026.12.27 16:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5621ef5902178f31de4dd8bf80cef0bbfa5ddd10029c96e8099f5a015ff75fde.png)
+[Contexto 2](../../assets/originals/527817db57b2cddd84479c9385a30e1f1c2a3fd8194dc78fbac9d70fbe57f2d5.png)
+[Contexto 3](../../assets/originals/383d9f1fc3c968505b26e91eba026cecac094bf192a42d79b6729b22f1e98b4f.png)
+[Contexto 4](../../assets/originals/823ec586264f93474942677b24602a3096f1ca5a7ee7f02196b65b8ff834b9ce.png)
+[Contexto 5](../../assets/originals/3c9dadd4df65894a35e39a54cab66b31edf09602f06c3149353bf493fc819110.png)
+[Contexto 6](../../assets/originals/2cf442f5c2e478683447a401912e6f37ed653c8e166770c4c5c283c75e7446f0.png)
+[Contexto 7](../../assets/originals/a484f0a6c8e433a34d85f27ffa7314d12d0738d4e5f3644f253409b3203f78dd.png)
+[Contexto 8](../../assets/originals/b082e0a3a3af5adb84e18eb73f6a837f5ec589a322fff774c4e7fc5c6eab2313.png)
+
