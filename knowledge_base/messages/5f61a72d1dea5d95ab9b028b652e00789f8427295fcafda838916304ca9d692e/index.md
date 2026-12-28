@@ -5062,3 +5062,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/012896dfd6fc192871cec10fc55dc1b07dc6b6c0fb4f529cab44107d9596bb35.png)
 [Contexto 8](../../assets/originals/4505ab65b49ccd367a75b10fbf81963d0d581c327b3cc0172190d974bc8c4d6c.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/78da0fecb93d4fa233175730d55df145eeeb5a7742962f5ef194f6fa8f930f80.png)
+
+```text
+Diego, [2026.12.27 20:37]
+[ Foto ]
+
+iris, [2026.12.27 20:37]
+não sei se vc mora em portugal? mas se sim hoje ja vi varias publicações na televisão. na rede record portugal.
+
+Eduardo, [2026.12.27 20:38]
+[ Foto ]
+
+Mily, [2026.12.27 20:38]
+[ Foto ]
+
+Mily, [2026.12.27 20:39]
+Hoje a roda da sorte ?
+
+Engracia, [2026.12.27 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4505ab65b49ccd367a75b10fbf81963d0d581c327b3cc0172190d974bc8c4d6c.png)
+[Contexto 2](../../assets/originals/cfdc059c22b4b22d480e2648594f58f12cea98c1a41bb2c5ed31122bc04f33c1.png)
+[Contexto 3](../../assets/originals/4dd36c2bb38b8a253b0c00aa3d7a7de47a297fad319e27ea999d8a907e03f1a5.png)
+[Contexto 4](../../assets/originals/dbbeefc624fd97329222417825e9abe71ff1368d262b36aebc34185d0583f772.png)
+[Contexto 5](../../assets/originals/6eb13feafa9b452e0782d5ccf612a1afaed5e6aaa353397f730af084e3dd1f82.png)
+[Contexto 6](../../assets/originals/a1a1be8e22e36b772dec0b1080d57c7d02f79012db2008c12faefc860c36960b.png)
+[Contexto 7](../../assets/originals/eaba83385fd92e2fed80f0560c693256e559f2a5ccc4f7ea4837b967a9d71e0e.png)
+[Contexto 8](../../assets/originals/822a49f7570a874c454b5cadc16198b99dda887ea34f37406f01f2278ca8e75a.png)
+[Contexto 9](../../assets/originals/78da0fecb93d4fa233175730d55df145eeeb5a7742962f5ef194f6fa8f930f80.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/25ed6175452ab0988fad9b650be6ec0130b7a8ae2e1ece2442012e1d210f2b0d.png)
+
+```text
+Eduardo, [2026.12.27 20:35]
+[ Foto ]
+
+iris, [2026.12.27 20:35]
+rede record de portugal .,passou as 20:14 hoje
+
+Eliana, [2026.12.27 20:36]
+[ Foto ]
+
+Diego, [2026.12.27 20:37]
+[ Foto ]
+
+iris, [2026.12.27 20:37]
+não sei se vc mora em portugal? mas se sim hoje ja vi varias publicações na televisão. na rede record portugal.
+
+Eduardo, [2026.12.27 20:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78da0fecb93d4fa233175730d55df145eeeb5a7742962f5ef194f6fa8f930f80.png)
+[Contexto 2](../../assets/originals/403cdbc10508a3eafd4659ae445c524a0097bb1d8c384411a4d2ffe561ad77c9.png)
+[Contexto 3](../../assets/originals/2851dce8cc0fdf43fcd38e51abff4fac8cee21577ee3a424b4b2a51e83e89b2f.png)
+[Contexto 4](../../assets/originals/a10bd7d97a31d315e8ad517249146b18de2e02747a417126870f49626db43bc6.png)
+[Contexto 5](../../assets/originals/19bc724512eecf6ce75fb25b920604bc23afc5ce981c9be0eb30f9888cd03d92.png)
+[Contexto 6](../../assets/originals/5163fde98a8db34cc8323ba5e941bb9834f9dc3d3c89ba1750739ae2d2b2a2c1.png)
+[Contexto 7](../../assets/originals/c1ace11da515de687570b5fd868a66b7f068e357fb433c4d5aa3fd4ce4ee6af1.png)
+[Contexto 8](../../assets/originals/25ed6175452ab0988fad9b650be6ec0130b7a8ae2e1ece2442012e1d210f2b0d.png)
+
