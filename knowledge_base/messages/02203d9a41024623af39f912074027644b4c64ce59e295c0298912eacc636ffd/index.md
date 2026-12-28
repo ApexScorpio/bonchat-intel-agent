@@ -7104,3 +7104,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/331ee9aa0615fe4ae83ac2f11217fa08cdee37420a244a08deadd91d53873c13.png)
 [Contexto 8](../../assets/originals/6b321caa01840e3787b216319dfdb63db21457449d06705267d8cfaaea0b1fc2.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/e8ab837907bae39e86404738dabc62580deed7782fed9c83c601a9f707dd1351.png)
+
+```text
+Bia, [2026.12.27 17:14]
+[ Foto ]
+
+Bia, [2026.12.27 17:15]
+Finalmente consegui ajudar o meu amigo. Ele vai experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT, depois completa a diferença e compra o equipamento T4, tornando-se parceiro TIMI. 👍😊
+
+YARA VARELA, [2026.12.27 17:16]
+👏👏👏
+
+TIMI, [2026.12.27 17:36]
+[ Foto ]
+
+TIMI, [2026.12.27 17:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Aline, [2026.12.27 17:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16f7d97832f2f04b8b6c7427d219b48794b92ffe2ceb7a064ac425f494599a71.png)
+[Contexto 2](../../assets/originals/9de2ff068ab82d8b1d260d937a2e5953a54b3aef16493c1040ec7b0d4d771abd.png)
+[Contexto 3](../../assets/originals/a6082d2e3a10262e8b7b67ad1363025628d75cc62dbeb2c6f3b545648a99ceda.png)
+[Contexto 4](../../assets/originals/aef77b2dd53df1ea73d4f40bf100b437f4a1be5a2182e56423a522b52fec878d.png)
+[Contexto 5](../../assets/originals/6aee6daf030b7ccf49584bd03f3917dfeb56f8d50f354ece73a1145f6ada1cad.png)
+[Contexto 6](../../assets/originals/511f0ff1af0be364e33e736c320c9376c7621b0c44be6dc451763e21b12d5d3c.png)
+[Contexto 7](../../assets/originals/20c27bddba8d46714170eb4d79153b3981e05e2b1a61133fdb9ce18b31063da5.png)
+[Contexto 8](../../assets/originals/e8ab837907bae39e86404738dabc62580deed7782fed9c83c601a9f707dd1351.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/650e99d3b5ad7fc66effb4d02f8b15a90f8f2897b8e73743e258c9aadacfeee2.png)
+
+```text
+Cindy, [2026.12.27 17:12]
+[ Foto ]
+
+Cindy, [2026.12.27 17:12]
+Ajudei o novo membro da equipa a carregar os 100 USDT e às 20h ele vai comprar o pacote de boas-vindas para novos membros
+
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.27 17:13]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Bia, [2026.12.27 17:14]
+[ Foto ]
+
+Bia, [2026.12.27 17:15]
+Finalmente consegui ajudar o meu amigo. Ele vai experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT, depois completa a diferença e compra o equipamento T4, tornando-se parceiro TIMI. 👍😊
+
+YARA VARELA, [2026.12.27 17:16]
+👏👏👏
+
+TIMI, [2026.12.27 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69060c3a1865d167938c61f6ea95b5509015f99c5bc2e92e90fd79ff857c39f1.png)
+[Contexto 2](../../assets/originals/5533c3cf723ecdc97c3053e9070a548f0bbd62ad8475e200544b6185c10863c3.png)
+[Contexto 3](../../assets/originals/dda3c0da2fd7a4fbce0fc51d1e7c3854f014b52a50032c7bc57e97bfbf972a97.png)
+[Contexto 4](../../assets/originals/399074d9493351a487d9f5e0990b56927eaa4151449bfd4e2b10f450172d0147.png)
+[Contexto 5](../../assets/originals/f13d6aa1ed2395e0d393a74f56a6b460c48ab2a3b5cbda8ea3a7800aa86a78c4.png)
+[Contexto 6](../../assets/originals/fc4edddcef3734fde40f4369f0522a58bc88ab87a8b6bef186f5874bbed79cbd.png)
+[Contexto 7](../../assets/originals/8354b5fc0b6feac665dcaa840a31558d26bf39360e13d11424b74367b9ea2d29.png)
+[Contexto 8](../../assets/originals/650e99d3b5ad7fc66effb4d02f8b15a90f8f2897b8e73743e258c9aadacfeee2.png)
+
