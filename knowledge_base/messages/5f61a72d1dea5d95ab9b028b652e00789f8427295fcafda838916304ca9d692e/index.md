@@ -6747,3 +6747,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/86979a5e23cd69557368d92bc675bfcf3c71d8b4c87cb72a497e1c09df91b4e7.png)
 [Contexto 8](../../assets/originals/e9f28c5ebf825813708aae3b82c9a8a0b7f445c8db6e024a308430d5987bf669.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/d5dba2b59309d583b5115d6c60db09b5a601fffbc134b1f3c9373e93508eee5a.png)
+
+```text
+paka, [2026.12.27 19:22]
+[ Foto ]
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+Helena, [2026.12.27 19:23]
+Sou a Helena e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1400 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 50 USDT 200 USDT 500 USDT
+
+Recompensa acumulada de hoje 945 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a4f45f887a8a9a64fb8538dc6f5fa1e5c4ca881ada8e4b3a8fbaae821fb7d0.png)
+[Contexto 2](../../assets/originals/ca833739becacd9d01747bd7dab6a22c64f9d38ea2bc04b8c3431ac93c3df76d.png)
+[Contexto 3](../../assets/originals/61969f12a8c6754f12423d0711f57fd9ddecd9c0f797fea20e58c44f401e441e.png)
+[Contexto 4](../../assets/originals/331df79eb1081f534376583a404017b587f1ae4b9a5f2077309635bece85c709.png)
+[Contexto 5](../../assets/originals/8a8298c5de1dc68a19d1b52a1fe62f096527a08253af5a329f5a81c86714a9af.png)
+[Contexto 6](../../assets/originals/feacd0ab80f2e3f3d9ffabe98bf8d4958d19fed59113fc5350d5efabd78a384e.png)
+[Contexto 7](../../assets/originals/aa034fe95c0b89403f7c13a74519256e9452cf13d7f1ef321fcf2af3d27d7e67.png)
+[Contexto 8](../../assets/originals/d5dba2b59309d583b5115d6c60db09b5a601fffbc134b1f3c9373e93508eee5a.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/780c411619835a411457647513edcae84eaab5f567666daf5d2ba8faaf2e3734.png)
+
+```text
+paka, [2026.12.27 19:22]
+[ Foto ]
+
+paka, [2026.12.27 19:22]
+[ Foto ]
+
+paka, [2026.12.27 19:22]
+[ Foto ]
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb862a5307e1ca3a3c0c6afc6f02cf4d4fbbfecac14f79ab25ed2808cdea2057.png)
+[Contexto 2](../../assets/originals/5d99ed88aef5b2c7b052c828a98c28eec3bf743f57213077c23a86dfb4b87098.png)
+[Contexto 3](../../assets/originals/b6b60bea6199a51b90ad27ab8539e9127a8b42aee72920728ea9b97d11ffc4eb.png)
+[Contexto 4](../../assets/originals/2f4b6bf5d1fdbb14a618b7eab7995c4776300d65e8e7e1cb3615e16f7037803f.png)
+[Contexto 5](../../assets/originals/5f7d4a9210f585128a93e0f229488f09c3d6186752f01a3a3b28f54e19844fdf.png)
+[Contexto 6](../../assets/originals/c694b45c30189fa31638533383ff32bf85c24bf997b703a474efeaa24e604252.png)
+[Contexto 7](../../assets/originals/ef2fa179fba835166df8d0ff39b07afd021a1c3960dd8394d62bf0fe03963015.png)
+[Contexto 8](../../assets/originals/780c411619835a411457647513edcae84eaab5f567666daf5d2ba8faaf2e3734.png)
+
