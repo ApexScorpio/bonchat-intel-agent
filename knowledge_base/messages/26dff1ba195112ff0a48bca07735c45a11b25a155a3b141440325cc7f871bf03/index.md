@@ -2152,3 +2152,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07c9ab503db4a908488476796bbf271737dc7aae8039ad1a5e02aee58a694a02.png)
 [Contexto 8](../../assets/originals/d58d01ae7d2c9f47d1d56e953a564fe39b47412aa0f3a5e7d910eaa0d9eef4c7.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6dd70589ab3f871181659988213b68e8ea791d4c081f5cbd9c200cf2a27a7e62.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 12:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Raul Carvalho, [2026.12.27 12:02]
+[ Foto ]
+
+Raul Carvalho, [2026.12.27 12:02]
+[ Foto ]
+
+Alzira, [2026.12.27 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d58d01ae7d2c9f47d1d56e953a564fe39b47412aa0f3a5e7d910eaa0d9eef4c7.png)
+[Contexto 2](../../assets/originals/a8b64c8a730ed2b9ffa641d8765e35948392588f5b0c8fd128acde7697351781.png)
+[Contexto 3](../../assets/originals/cfc8b4d67eb0c7406a110af00db0a8d538b6c7ebd9fcaf6f7527412db8f44e8d.png)
+[Contexto 4](../../assets/originals/890cc8e49c5108632623c3bab2a4707c7493068429038de6e3680932805a40fc.png)
+[Contexto 5](../../assets/originals/84d25732b4b93acd8ea321c425473156ebd9abe83615ba9ba3992745ad46edb5.png)
+[Contexto 6](../../assets/originals/4eff6f88037430f6fdb63f9d191d98c32fb0506a7fd44242666d5188e55c94df.png)
+[Contexto 7](../../assets/originals/d941cdd48ff7a573c5c8d9f5b845391ea18d388bee0dc11fa8d13573f5068911.png)
+[Contexto 8](../../assets/originals/6dd70589ab3f871181659988213b68e8ea791d4c081f5cbd9c200cf2a27a7e62.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/a7ba46f80b0b190576432f132eb08f5c0b7df8350c3ee2adbcb70af632aed5c9.png)
+
+```text
+Filipa, [2026.12.27 11:40]
+Nesta época festiva podíamos ter uma campanha para os restantes utilizadores 😍
+
+Rodrigo, [2026.12.27 11:41]
+Boa
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:49]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Ferr.:, [2026.12.27 11:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:52]
+Agradeço a sua sugestão. Vou transmitir a sua informação ao diretor-geral Jonathan.
+
+MiGo, [2026.12.27 11:55]
+[ Foto ]
+
+MiGo, [2026.12.27 11:55]
+Está quase na hora de começar a compra.
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:01]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dd70589ab3f871181659988213b68e8ea791d4c081f5cbd9c200cf2a27a7e62.png)
+[Contexto 2](../../assets/originals/788e6c8df5885d23bd9ca5adc0b3a112fb20289d18d6a4264f0f60e5994de903.png)
+[Contexto 3](../../assets/originals/8d5cf0527d96b22ed423c832b29b5b74cfc5e729f6a68cff516fd349cc115463.png)
+[Contexto 4](../../assets/originals/be21fdccf2f563ba74ccfa5888360dd4c46913ee54cad5753f9b7cb3d76db1b5.png)
+[Contexto 5](../../assets/originals/828dd25aa0cab346d5911f7c41451c0e828b0b61d43433eda626f61361d95c0d.png)
+[Contexto 6](../../assets/originals/0e5fdd533c8bf3b552699467f60c4a0e9a6b4e0f7a30659ba7a18260c9bc5a02.png)
+[Contexto 7](../../assets/originals/a9fb0df989812c96ac9fa8c83a166b73ba277783e5c4ab6924c6e35a5f4ced76.png)
+[Contexto 8](../../assets/originals/a7ba46f80b0b190576432f132eb08f5c0b7df8350c3ee2adbcb70af632aed5c9.png)
+
