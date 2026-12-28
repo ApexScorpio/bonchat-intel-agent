@@ -7287,3 +7287,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbbb0733de3dd4165efe9f32e8face0dcba0bd0df7cdf2064c0dd22339f11357.png)
 [Contexto 8](../../assets/originals/bd04e48c1f3375d8c4b51b127012eff56757f1788e38e6d0177ae08c926cbeb4.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/ce03d4ba1b04911e5b43d06295457cc097f76f67fde9d1641395cba451006b8e.png)
+
+```text
+AaA, [2026.12.27 16:27]
+[ Foto ]
+
+AaA, [2026.12.27 16:28]
+Carreguei 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar, tenho a certeza de que o meu amigo vai juntar-se à TIMI como parceiro TIMI.
+
+TIMI, [2026.12.27 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:48]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+Teresa, [2026.12.27 16:53]
+[ Foto ]
+
+Teresa, [2026.12.27 16:53]
+Consegui ajudar o meu amigo a carregar o valor e ele já começou a experiência de 3 dias do equipamento T4.
+
+Victor Bravo, [2026.12.27 16:57]
+Alguém aqui ainda usa a BINANCE?
+
+Flor, [2026.12.27 16:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd04e48c1f3375d8c4b51b127012eff56757f1788e38e6d0177ae08c926cbeb4.png)
+[Contexto 2](../../assets/originals/0bf1d91fdba6e701c526191d13ea125fa911214bea0b6cdd22c6047afaeabd00.png)
+[Contexto 3](../../assets/originals/3ce20995d13af8512fd9233c5cd88ca32cb8af0031e254c6e635dd617d455558.png)
+[Contexto 4](../../assets/originals/1ab0f036949140850c315583a77f0e62bd9d393a23931c68fedfd09e944306d6.png)
+[Contexto 5](../../assets/originals/d76f3549048f3088c1c6067774cb47b7656682be500245c9319d3e94bef69aff.png)
+[Contexto 6](../../assets/originals/3f701984b3089fa8eb4c0d11fb516a6983ce16a872e2971c916bb18b3181e896.png)
+[Contexto 7](../../assets/originals/5f0346e7e68d2707e99d33d33dcac4dc1a76de4d15874dcd2e5294dfdefefaf2.png)
+[Contexto 8](../../assets/originals/ce03d4ba1b04911e5b43d06295457cc097f76f67fde9d1641395cba451006b8e.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/b994a72431c1158677fe9838068920fc391c88d054c2279b689afbc590c0cc40.png)
+
+```text
+Joana, [2026.12.27 16:25]
+[ Foto ]
+
+Joana, [2026.12.27 16:26]
+Sou a Joana e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Andrea Bispo, [2026.12.27 16:26]
+Boa tarde TIMI. 🌻 
+Espero que estejam bem?
+Alguém poderá me informar,  como tenho acesso ao número de minha conta timi?
+Esqueci-me. 🫣
+
+Carolina, [2026.12.27 16:26]
+Boa tarde
+
+AaA, [2026.12.27 16:27]
+[ Foto ]
+
+AaA, [2026.12.27 16:28]
+Carreguei 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar, tenho a certeza de que o meu amigo vai juntar-se à TIMI como parceiro TIMI.
+
+TIMI, [2026.12.27 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:48]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66dffc6c5ab0b8e8c6d985f1ba9dfba76a6a0330161c36bba5f82d6089db147e.png)
+[Contexto 2](../../assets/originals/1e4b4bb901be05f473f15bbf5c4d911c89baac82e42af57149883a067bcf4fc4.png)
+[Contexto 3](../../assets/originals/2bf1c61e6aba572fe439e9a8eb3198fc7efe270b92fb0d4b01a1e7e13f249a50.png)
+[Contexto 4](../../assets/originals/fa781704e0f52e97b851a2ff8bdd328500e7652afdb156c075a4b1285f48a25f.png)
+[Contexto 5](../../assets/originals/3659d7acc4ed793a7d367a85d25c970824863798b1abbcbb1ed2978c7ed3617f.png)
+[Contexto 6](../../assets/originals/e7b3e170c4c222aee27b17e70cb0429ed08be0e374aab63c44366dfe4b7ec36d.png)
+[Contexto 7](../../assets/originals/e846c9169cb9018394e210248d75ad614e2ca8d0f851a7becbfb3f277a23c99c.png)
+[Contexto 8](../../assets/originals/b994a72431c1158677fe9838068920fc391c88d054c2279b689afbc590c0cc40.png)
+
