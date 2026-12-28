@@ -21949,3 +21949,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b06654dd7f6d721de726b61bd0c3678c0c086e0677215af9cb63daf1a22c5b23.png)
 [Contexto 8](../../assets/originals/31ee38541e30eff3a19ed828fa9dffc5f7ba7a094f04834a22989bb68ac11ba0.png)
 
+## Bloco 433
+
+[Imagem de contexto](../../assets/originals/29c8c024acc0ccbaf1ba973887cac4318e7048736073edb5d6c2e2a60c77b4df.png)
+
+```text
+Nini, [2026.12.27 13:04]
+não
+
+Silva, [2026.12.27 13:04]
+sim
+
+simone, [2026.12.27 13:04]
+sim
+
+MORETTO, [2026.12.27 13:04]
+Não
+
+Vieira, [2026.12.27 13:04]
+sim
+
+juh, [2026.12.27 13:04]
+entrei com t3
+
+Lucas, [2026.12.27 13:04]
+eu tou na t3
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:04]
+Eu comecei no T4
+
+Yuri, [2026.12.27 13:04]
+S
+
+Selma Paz, [2026.12.27 13:04]
+Sou recente
+
+Wellington, [2026.12.27 13:04]
+sim
+
+Luciane, [2026.12.27 13:04]
+Não
+
+TIMI, [2026.12.27 13:04]
+Acredito que ninguém aceitaria, porque todos sabem que os rendimentos dos dispositivos T4 ou T5 nos podem ajudar a melhorar a vida atual. Muitos parceiros com dispositivo T5, depois de se tornarem agentes, têm um rendimento mensal na TIMI de 2200 a 2400 euros.
+
+TIMI, [2026.12.27 13:04]
+Quero perguntar a todos: se agora têm um dispositivo T4 ou T5 e convidarem um colega para se juntar à TIMI, irão dizer-lhe que pode começar com o dispositivo T3 e que, dentro de 3 a 4 meses, poderá subir para o dispositivo T4?
+
+TIMI, [2026.12.27 13:04]
+Nessa altura, o seu amigo pergunta-lhe: porque é que você tem um dispositivo T4 ou T5 e me está a dizer para comprar o dispositivo T3? Como é que lhe responderia?
+
+Tiago, [2026.12.27 13:05]
+ok
+
+Alis, [2026.12.27 13:05]
+para ganhar confiança na empresa
+
+Antonio Jimenez, [2026.12.27 13:05]
+certo
+
+Sónia Leal assistente, [2026.12.27 13:05]
+Porque poderia não ter possibilidade financeira para a t4
+
+Alda, [2026.12.27 13:05]
+Ganhar confiança
+
+Cido, [2026.12.27 13:05]
+certo
+
+Mara, [2026.12.27 13:05]
+Eu diria começa com o que tiver
+
+eduardo, [2026.12.27 13:05]
+Por causa do investimento menor, é mais fácil de criar a confiança e subir
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31ee38541e30eff3a19ed828fa9dffc5f7ba7a094f04834a22989bb68ac11ba0.png)
+[Contexto 2](../../assets/originals/1bba69d85d549c1c816b2fec3bda8263d9d20853518db41cf511659e2fa0bc80.png)
+[Contexto 3](../../assets/originals/1569c1f521991b0342d279ce6741ad4524a054b3132ad7e18fd0d1e8b0ea2e77.png)
+[Contexto 4](../../assets/originals/a8fbf30b5b9dbb1ebe55ef2b2d517674db0ec8f9c8a69bdfe7212c3cb2263fe4.png)
+[Contexto 5](../../assets/originals/d81a106cb79af430b8473705f865bf7464447652d2b17daec12c9bcd4f05f69d.png)
+[Contexto 6](../../assets/originals/406df7ef569885ff49ca8917d80aae56003ffca4a40fbbf87de3ea5ac9af4a81.png)
+[Contexto 7](../../assets/originals/29c8c024acc0ccbaf1ba973887cac4318e7048736073edb5d6c2e2a60c77b4df.png)
+
+## Bloco 434
+
+[Imagem de contexto](../../assets/originals/17ea3985bb99f76d270ac0c4e7e17a65b3c4007748733881ed874ad0a0ffb8b7.png)
+
+```text
+MORETTO, [2026.12.27 13:04]
+rss
+
+Edu, [2026.12.27 13:04]
+sim
+
+Meire, [2026.12.27 13:04]
+so se eu fosse obrigada kkkk
+
+sid, [2026.12.27 13:04]
+Sim
+
+Balde, [2026.12.27 13:04]
+Bom dia a todos
+
+Geny, [2026.12.27 13:04]
+sim
+
+mariocosta, [2026.12.27 13:04]
+[ Foto ]
+
+Nini, [2026.12.27 13:04]
+não
+
+Silva, [2026.12.27 13:04]
+sim
+
+simone, [2026.12.27 13:04]
+sim
+
+MORETTO, [2026.12.27 13:04]
+Não
+
+Vieira, [2026.12.27 13:04]
+sim
+
+juh, [2026.12.27 13:04]
+entrei com t3
+
+Lucas, [2026.12.27 13:04]
+eu tou na t3
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:04]
+Eu comecei no T4
+
+Yuri, [2026.12.27 13:04]
+S
+
+Selma Paz, [2026.12.27 13:04]
+Sou recente
+
+Wellington, [2026.12.27 13:04]
+sim
+
+Luciane, [2026.12.27 13:04]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29c8c024acc0ccbaf1ba973887cac4318e7048736073edb5d6c2e2a60c77b4df.png)
+[Contexto 2](../../assets/originals/37ac960eb145e3216f8d00fc736c10f653eb0e3dc1692dc0c15ad8011c305e1e.png)
+[Contexto 3](../../assets/originals/5e02d7ddb1ba6ea355317ef2331a7ed964874806f10c61862c0bdc97bac058ad.png)
+[Contexto 4](../../assets/originals/9bd6a2d4e56e62a772deb1b43666f974fa96d6a96dcbd5e7db4005dcec2af9f1.png)
+[Contexto 5](../../assets/originals/139015a062b6228ac2db2664f7d41fa010520119f081680b3edf14dc49555a6c.png)
+[Contexto 6](../../assets/originals/bd4971639c5ff4a788805ca7f3a75908ec4012910990bef0da43c4729fcbdade.png)
+[Contexto 7](../../assets/originals/bddaa60a6833ba9be1ebe297de357467b24790c9a33e63c74439251ce4990ce5.png)
+[Contexto 8](../../assets/originals/17ea3985bb99f76d270ac0c4e7e17a65b3c4007748733881ed874ad0a0ffb8b7.png)
+
