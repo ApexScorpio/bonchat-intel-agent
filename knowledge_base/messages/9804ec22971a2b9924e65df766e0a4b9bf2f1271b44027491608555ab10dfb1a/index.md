@@ -25258,3 +25258,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/297883a71a839183fe76e4ade11f3a7f90f8fdd189c30a49a3cf5532deff5373.png)
 [Contexto 8](../../assets/originals/f2f1d42711953f0d5262f2f86d1fa18af0a3559bafac0bd36e2a5bd4397f34e6.png)
 
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/e640e989503acb3da2f7c95bfaf84659bfc56c2d48c7db3caeb7145b675dc70f.png)
+
+```text
+Pailam Kakdn, [2026.12.27 10:11]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.27 10:14]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.27 10:15]
+A recompensa da comissão de convite já está na minha conta TIMI. Obrigado à TIMI e ao meu gestor. 😊
+
+Diana Cunha, [2026.12.27 10:18]
+[ Foto ]
+
+Jalo, [2026.12.27 10:19]
+Bom dia a todos já mandaram código ?
+
+Diana Cunha, [2026.12.27 10:19]
+[ Foto ]
+
+val, [2026.12.27 10:20]
+bom dia
+
+Diana Cunha, [2026.12.27 10:20]
+Bemvindos novos membros à compra de um dispositivo T4
+
+Diana Cunha, [2026.12.27 10:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2f1d42711953f0d5262f2f86d1fa18af0a3559bafac0bd36e2a5bd4397f34e6.png)
+[Contexto 2](../../assets/originals/7750c163e8a90a117f07e32e53fba8457cf562c8f3710d6197227d295d4c6ce2.png)
+[Contexto 3](../../assets/originals/2cd72d515c1222a01ae7ac2f85d31363a530686cdd4ec727cf4dbcf6e6efe377.png)
+[Contexto 4](../../assets/originals/8cba4fdc65e94bd9159a221450dc91d58a12d4398ba534034401c8d4f5485a5a.png)
+[Contexto 5](../../assets/originals/85999dfc462f84e922be6f466f28e1d5caa931e2aa463c60c187bca43d8520d8.png)
+[Contexto 6](../../assets/originals/33b2d569ad145ae7cbe68853afcaa48d702ec78620cf3892eec30ec11ad4bfe3.png)
+[Contexto 7](../../assets/originals/40de54f10d5cbff038a1dee79c664e5d754b78096e3cf8665ea38501d4a3cd29.png)
+[Contexto 8](../../assets/originals/28fcd2f9ebc3b8f982614b024eac974508604cb937b725dee0e08159412b3311.png)
+[Contexto 9](../../assets/originals/cf8f8e02b741ad14600e6fe3ffeda507cf441235ccf98f15e7567d1af4ae949b.png)
+[Contexto 10](../../assets/originals/e640e989503acb3da2f7c95bfaf84659bfc56c2d48c7db3caeb7145b675dc70f.png)
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/6ed8144a4ccf1049cb6b415bb0ce8c74bd71158e9200d747324181bf41be979a.png)
+
+```text
+Rosana Sousa, [2026.12.27 10:10]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:10]
+[ Foto ]
+
+TIMI, [2026.12.27 10:11]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+
+Jalo, [2026.12.27 10:11]
+Bom dia a tds
+
+Guilherme, [2026.12.27 10:11]
+Bom dia família timi
+
+Pailam Kakdn, [2026.12.27 10:11]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.27 10:14]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.27 10:15]
+A recompensa da comissão de convite já está na minha conta TIMI. Obrigado à TIMI e ao meu gestor. 😊
+
+Diana Cunha, [2026.12.27 10:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e640e989503acb3da2f7c95bfaf84659bfc56c2d48c7db3caeb7145b675dc70f.png)
+[Contexto 2](../../assets/originals/a06c8a3a8f4c97b0a2dacc63ffd1c85348d7160e8ecaf5e2d86423a1be6324d1.png)
+[Contexto 3](../../assets/originals/adfb6fda1d4756943b6b7f72cb2cf478e02f74a25144f8d5a7f76de2745e1b92.png)
+[Contexto 4](../../assets/originals/fb051aadd835ff526f4299f9e40af5a10c4c24d7cd9caff29e2745a445fcb3e7.png)
+[Contexto 5](../../assets/originals/d6a6bb0b800f52ac9426f162d6d9f933c785aff0a9df015f2a50f1ea1837c544.png)
+[Contexto 6](../../assets/originals/206d1a8641788a55efe9deb431981e82fefa2a89c79757b725c0cb9d44adeb98.png)
+[Contexto 7](../../assets/originals/43bf99257e10633ba6ea52357b4c56ac16924559d0b174ee6575c3548710ec50.png)
+[Contexto 8](../../assets/originals/bce590a564634e4290f88c992f80a1d518a8542c952cf45a6dfc4cff68381927.png)
+[Contexto 9](../../assets/originals/6ed8144a4ccf1049cb6b415bb0ce8c74bd71158e9200d747324181bf41be979a.png)
+
