@@ -7187,3 +7187,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8354b5fc0b6feac665dcaa840a31558d26bf39360e13d11424b74367b9ea2d29.png)
 [Contexto 8](../../assets/originals/650e99d3b5ad7fc66effb4d02f8b15a90f8f2897b8e73743e258c9aadacfeee2.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/92f839c2282bf1577e68e62b740ee43e79bb0fbe9bc4d23a5b68f514213db232.png)
+
+```text
+Flor, [2026.12.27 16:57]
+[ Foto ]
+
+Victor Bravo, [2026.12.27 16:58]
+Não consigo retirar os meus valores na BINANCE. 😴
+
+Flor, [2026.12.27 16:58]
+Consegui ajudar o meu amigo a comprar o equipamento T4 e a juntar-se à TIMI. Não só recebo a recompensa da comissão de convite, como também ganho oportunidades de sorteio. 😊
+
+Flor, [2026.12.27 16:58]
+[ Foto ]
+
+Flor, [2026.12.27 17:09]
+[ Vídeo ]
+
+Flor, [2026.12.27 17:10]
+Sou a Flor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 20 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 745 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Cindy, [2026.12.27 17:12]
+[ Foto ]
+
+Cindy, [2026.12.27 17:12]
+Ajudei o novo membro da equipa a carregar os 100 USDT e às 20h ele vai comprar o pacote de boas-vindas para novos membros
+
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4cf311d76ba04bac3a6279391092b9d1a620271ded7e5c616416fd4b10918977.png)
+[Contexto 2](../../assets/originals/1f7a9e9edd99629600ded0e202e2a2b50451c6a5916ead69c40048a99867f0ff.png)
+[Contexto 3](../../assets/originals/8face0367c4f6eee430198e4ac532e20e327195aa16b56794707659e023f3d2d.png)
+[Contexto 4](../../assets/originals/acbdd3e24d0401a2b5a6ba745b63cf70a7bc228a89ec7c116bc3e852415ebd92.png)
+[Contexto 5](../../assets/originals/be960e8b06abb3e8761a8ec44c9c35688f0ae5771bcb0206175c35f97305c16d.png)
+[Contexto 6](../../assets/originals/4178026fb227c0a91868f6258cdbe76db9a0b88dccbe81b435ef8e8507291c43.png)
+[Contexto 7](../../assets/originals/99e04cbe72a4877a766018296f930e268130894c344e3b04ddbd25d9ca553a4f.png)
+[Contexto 8](../../assets/originals/92f839c2282bf1577e68e62b740ee43e79bb0fbe9bc4d23a5b68f514213db232.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/bd04e48c1f3375d8c4b51b127012eff56757f1788e38e6d0177ae08c926cbeb4.png)
+
+```text
+Teresa, [2026.12.27 16:53]
+[ Foto ]
+
+Teresa, [2026.12.27 16:53]
+Consegui ajudar o meu amigo a carregar o valor e ele já começou a experiência de 3 dias do equipamento T4.
+
+Victor Bravo, [2026.12.27 16:57]
+Alguém aqui ainda usa a BINANCE?
+
+Flor, [2026.12.27 16:57]
+[ Foto ]
+
+Victor Bravo, [2026.12.27 16:58]
+Não consigo retirar os meus valores na BINANCE. 😴
+
+Flor, [2026.12.27 16:58]
+Consegui ajudar o meu amigo a comprar o equipamento T4 e a juntar-se à TIMI. Não só recebo a recompensa da comissão de convite, como também ganho oportunidades de sorteio. 😊
+
+Flor, [2026.12.27 16:58]
+[ Foto ]
+
+Flor, [2026.12.27 17:09]
+[ Vídeo ]
+
+Flor, [2026.12.27 17:10]
+Sou a Flor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 20 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 745 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92f839c2282bf1577e68e62b740ee43e79bb0fbe9bc4d23a5b68f514213db232.png)
+[Contexto 2](../../assets/originals/876a2f3196ded5052d1e35928b9a1c78651503cdb17d07e5f9fe5b15b5d80d87.png)
+[Contexto 3](../../assets/originals/f9ae006c9f40aad32b1b5fa2848f25dc09f44f9e8cd60a858eba0a01be8a2530.png)
+[Contexto 4](../../assets/originals/932bcfcc210ef7e11fa90e9407a55cb988a7704ad940806e1f6d556e3525da7f.png)
+[Contexto 5](../../assets/originals/2635269d6a73bf206f42231d6ab91bd4fa1cc549b20c100db01bfd2c3c9ee2c6.png)
+[Contexto 6](../../assets/originals/5a9c937f9164900e1b1cccad0b3e589bd202b058b35c13561c8e6d1ee2d4f4b0.png)
+[Contexto 7](../../assets/originals/cbbb0733de3dd4165efe9f32e8face0dcba0bd0df7cdf2064c0dd22339f11357.png)
+[Contexto 8](../../assets/originals/bd04e48c1f3375d8c4b51b127012eff56757f1788e38e6d0177ae08c926cbeb4.png)
+
