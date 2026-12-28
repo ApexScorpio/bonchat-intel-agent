@@ -5706,3 +5706,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f0d9cb57ae27cf387c4e9eb26bda256e60ea7514cfe5802c92c7876ab8673d6a.png)
 [Contexto 8](../../assets/originals/3e6f6dffebd0e60e7de1f087c78c0fd5231496b7fa2ecb279bb9de0dd2817a2c.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/e92b6fd7aa431434f99b5ae3480e71b6f212d5d5a6e1a550ddcf6edb3317e6ed.png)
+
+```text
+Eduardo, [2026.12.27 20:09]
+[ Foto ]
+
+MLAurich, [2026.12.27 20:10]
+Boa noite
+
+Ricardo, [2026.12.27 20:10]
+[ Foto ]
+
+Le, [2026.12.27 20:10]
+Presente
+
+Gênero da Cruz, [2026.12.27 20:10]
+boa noite
+
+Neydynha, [2026.12.27 20:10]
+Vou no hospital
+
+Neydynha, [2026.12.27 20:10]
+meu netinho está mal
+
+Eduardo, [2026.12.27 20:11]
+[ Foto ]
+
+Francisca, [2026.12.27 20:11]
+presente
+
+MLAurich, [2026.12.27 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9981d32ffc43c91dbdbbc2a25ab4605773758783546d8b4b7efac5a0095fe78.png)
+[Contexto 2](../../assets/originals/efcfa93e9d7f50f7b78ceb29ba58dd7c9cb12387929b4b1a0d8ab39067503d17.png)
+[Contexto 3](../../assets/originals/354ebe6668d62148c30682b73e3564aa65898bb60eaff57b37198f3777c5b91f.png)
+[Contexto 4](../../assets/originals/810edd88df7530ef518cb186df97b5966f8fc21a3987fdbcae4dbc7d9e09855e.png)
+[Contexto 5](../../assets/originals/6130a3ce1f8e6f41b871337247645b8ac0ec0f21aee8641520a774130e855fbb.png)
+[Contexto 6](../../assets/originals/ebf6a0e76ed081f2adc81f6adbcd6f077a72f0ddb273cb91e6665523ff811484.png)
+[Contexto 7](../../assets/originals/34bcd1f6e3075c73fb87a208247956376913855a2794704ebbc2803794e976a0.png)
+[Contexto 8](../../assets/originals/e92b6fd7aa431434f99b5ae3480e71b6f212d5d5a6e1a550ddcf6edb3317e6ed.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/21d9459d98f230a89ba7f71594101d92ce4a883ef0a9a1408b461d23ff37c05e.png)
+
+```text
+MLAurich, [2026.12.27 20:08]
+[ Foto ]
+
+Ncono, [2026.12.27 20:09]
+presente
+
+Francisco, [2026.12.27 20:09]
+presente
+
+Hernane paquete, [2026.12.27 20:09]
+Olá, boa noite
+
+Carlosh3, [2026.12.27 20:09]
+presente
+
+gleide, [2026.12.27 20:09]
+Presente
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Eduardo, [2026.12.27 20:09]
+[ Foto ]
+
+MLAurich, [2026.12.27 20:10]
+Boa noite
+
+Ricardo, [2026.12.27 20:10]
+[ Foto ]
+
+Le, [2026.12.27 20:10]
+Presente
+
+Gênero da Cruz, [2026.12.27 20:10]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06ff50bb70da59deec34b065a7677e009b756536946d0cffac77aada5625d987.png)
+[Contexto 2](../../assets/originals/ede700b88d8aeed97209168f05d651e62c95625567ab802eba9e67b143965dde.png)
+[Contexto 3](../../assets/originals/91fc7e219b5a4d357b958bbb585171f7b5d42c61bd2e1d7ec9be5ce90cfacd25.png)
+[Contexto 4](../../assets/originals/156c6ecfd3ae3dcddd1e352387cae517ab04c12bdf35040d3691aa80ce220610.png)
+[Contexto 5](../../assets/originals/28d7bea68af5f66694ecb370a313b3e2f6e127988714541f7f9a7ee756eb574b.png)
+[Contexto 6](../../assets/originals/6f554a5dfaeeef00ccc910e1a981ca016493ccaef64f36501ed824fb5caaecf7.png)
+[Contexto 7](../../assets/originals/a2f4b62485b39db64cad63fe26b78b539dd6e56b7d3d9ef1e1746e6487affb3a.png)
+[Contexto 8](../../assets/originals/21d9459d98f230a89ba7f71594101d92ce4a883ef0a9a1408b461d23ff37c05e.png)
+
