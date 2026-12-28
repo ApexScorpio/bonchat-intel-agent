@@ -7974,3 +7974,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0b31dcb2edecd6c05e0153b4f11d37e174bf5cd552d80d7c61b4604d4c619249.png)
 [Contexto 8](../../assets/originals/d5a41468d7606d43f0426044862f1fba39c025e14238fb3e898944c350de1c3d.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/9e84e6e1b86db11dec4e3241a96987e1dd2578eb4d20f05730562c07966eb829.png)
+
+```text
+Olivia, [2026.12.27 13:33]
+[ Foto ]
+
+Olivia, [2026.12.27 13:34]
+Convidei um amigo para experimentar o equipamento T4. Os 100 USDT já estão carregados na conta do meu amigo e estamos prontos para ativar o equipamento e começar a ganhar rendimentos.
+
+TIMI, [2026.12.27 13:37]
+[ Foto ]
+
+TIMI, [2026.12.27 13:37]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+💐Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Mary, [2026.12.27 14:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5a41468d7606d43f0426044862f1fba39c025e14238fb3e898944c350de1c3d.png)
+[Contexto 2](../../assets/originals/49c96d0dd03d740e1d433c5be0b7b7f350d1e281e25eea0e37200dd314208d99.png)
+[Contexto 3](../../assets/originals/2d032ad07c0eb1dea430fb5bd1621f2b7b74ebd5f518953b2ad23fb623547435.png)
+[Contexto 4](../../assets/originals/c7ae5f720b34ed1938c42f11a4f4c782bd958451d6e63963d4a41a61ff7eb228.png)
+[Contexto 5](../../assets/originals/4c1ebb3e1a5b7d31dc6aa194033ac670fd1f1faffaa3f668608cd498164ad477.png)
+[Contexto 6](../../assets/originals/10ff31bcafd23fac1e7ccd5b45e2a35d3ba2124ecfba8694c4e57c75fbf918cd.png)
+[Contexto 7](../../assets/originals/d4162c0d8c63d9ed8f6b39a0bb82f6144808a95bcebc31183ea20932b8f88f55.png)
+[Contexto 8](../../assets/originals/9e84e6e1b86db11dec4e3241a96987e1dd2578eb4d20f05730562c07966eb829.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/f78798de956958df8c15ba8d51440181a52132115a350721c32ec9c923fb0124.png)
+
+```text
+Daniel, [2026.12.27 13:31]
+[ Foto ]
+
+TIMI, [2026.12.27 13:33]
+[ Foto ]
+
+TIMI, [2026.12.27 13:33]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🌟 Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+
+Olivia, [2026.12.27 13:33]
+[ Foto ]
+
+Olivia, [2026.12.27 13:34]
+Convidei um amigo para experimentar o equipamento T4. Os 100 USDT já estão carregados na conta do meu amigo e estamos prontos para ativar o equipamento e começar a ganhar rendimentos.
+
+TIMI, [2026.12.27 13:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1d449d808a5a3bb0138c88d5efc44b74e493d3d7e64ba04e0b217c99057df61.png)
+[Contexto 2](../../assets/originals/4378f0266cdd1112f321b53163c46eed4e45f298996863e4a8117a1d850818a0.png)
+[Contexto 3](../../assets/originals/a5cac98be6217f63fa2083bf18a93b6b7981ba064eff4641c93870e1a39c06f2.png)
+[Contexto 4](../../assets/originals/58d91a055a9ef5e5ae811b500b499a180441c39198257b86fc484692582fadb2.png)
+[Contexto 5](../../assets/originals/b247bb6aeb1358e4e85190d55779bea02de33de3fa03edd564e78105b0313f69.png)
+[Contexto 6](../../assets/originals/2e1d477d247c406064635a066b03b6164b4107d13327998740b5d2490a718848.png)
+[Contexto 7](../../assets/originals/f89ca4ebd4ef3a2e393964230a59c692baccacd917764e37002852ad19f722f1.png)
+[Contexto 8](../../assets/originals/f78798de956958df8c15ba8d51440181a52132115a350721c32ec9c923fb0124.png)
+
