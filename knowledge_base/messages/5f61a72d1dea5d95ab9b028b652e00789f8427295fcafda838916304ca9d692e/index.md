@@ -6124,3 +6124,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b423297f861ce56b9b32bdf132c178b7b45a59eb5f15906a2a9c2931a361e3c3.png)
 [Contexto 8](../../assets/originals/631c5c1e4fcfdd76b5c8f3cfc3025bf3b9f482123bcde4b8ef5d5d7986077ba2.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/5d04f89e0e64d2b0d23db4a30e44c457b97bf7e5ae2222086d2fcc3b365024ac.png)
+
+```text
+Iwurgue, [2026.12.27 19:55]
+boa noite
+
+vanessa, [2026.12.27 19:55]
+olá
+
+Simoes1974, [2026.12.27 19:56]
+Boa noite a todos!!!
+
+Simoes1974, [2026.12.27 19:56]
+[ Foto ]
+
+Eduardo, [2026.12.27 19:57]
+[ Foto ]
+
+Soares, [2026.12.27 19:57]
+boa noite
+
+Lisa, [2026.12.27 19:59]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9612c3d557b7f0e4a489b68ced181b232c423154fb0b1e0535d9e715fc790836.png)
+[Contexto 2](../../assets/originals/534a9c3dd15fe0f08f2b0549a031ff2043e41d72843820c7ee20e7b7513d43ae.png)
+[Contexto 3](../../assets/originals/efb98cff9e2c71cacd87e4f56c1b425d27c8fcd5d4df7e2f91b23ff1cd91c159.png)
+[Contexto 4](../../assets/originals/5268b511d407b720d87295f4fcf52cc17649ddd96fc739a691711d4d2549bd7e.png)
+[Contexto 5](../../assets/originals/34ac5f095f8d20e0b8b164820edcb008ca753922d53d60bfca85152971d4c8b1.png)
+[Contexto 6](../../assets/originals/09bd11e05ea88777fdb56f8782f8daa37c6c178ff9aaf4bc4e5d4b21aef85652.png)
+[Contexto 7](../../assets/originals/d9dc9f22cf73b629bf5dc84e9ac09fa8ec9bd9b806c6a429810b7833ae1612f1.png)
+[Contexto 8](../../assets/originals/5d04f89e0e64d2b0d23db4a30e44c457b97bf7e5ae2222086d2fcc3b365024ac.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/04a9259072d4c380d4e15265a24aeae7ddab9483304e41852cbbde3d23333b8b.png)
+
+```text
+Ferr.:, [2026.12.27 19:54]
+[ Foto ]
+
+sirlene, [2026.12.27 19:55]
+[ Foto ]
+
+sirlene, [2026.12.27 19:55]
+[ Foto ]
+
+Iwurgue, [2026.12.27 19:55]
+boa noite
+
+vanessa, [2026.12.27 19:55]
+olá
+
+Simoes1974, [2026.12.27 19:56]
+Boa noite a todos!!!
+
+Simoes1974, [2026.12.27 19:56]
+[ Foto ]
+
+Eduardo, [2026.12.27 19:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d04f89e0e64d2b0d23db4a30e44c457b97bf7e5ae2222086d2fcc3b365024ac.png)
+[Contexto 2](../../assets/originals/fbfb2a24d27eeed5e5ea11f01289fbc6319744980f52dc34216cc5577ee5501b.png)
+[Contexto 3](../../assets/originals/70c1709bb2643b954bdc2b655e6bc24abde0c08a8bcb239df5b92460030fd2fd.png)
+[Contexto 4](../../assets/originals/5a6b577f761a66e6e73f6c62b6be296d0abeb780907220f6614ff61baa42ad46.png)
+[Contexto 5](../../assets/originals/f47dc65c237d983105d0cd8c38f0c08d1477a56e9d610cab0144188bf4b26286.png)
+[Contexto 6](../../assets/originals/b005c6ccc510f9da9231241a1a4ec8abbb2870a27714c8fd3e3da1b82b56f72c.png)
+[Contexto 7](../../assets/originals/4c060649208353832c5f1d020e6d1a37ee0ab350d80e77b6b7e17fbee24b2cf4.png)
+[Contexto 8](../../assets/originals/04a9259072d4c380d4e15265a24aeae7ddab9483304e41852cbbde3d23333b8b.png)
+
