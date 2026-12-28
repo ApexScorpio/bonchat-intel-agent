@@ -321,3 +321,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ad8767f6305d713d64432ebcbf961439fce95029b42ba2ec07eda1a9093f1d69.png)
 [Contexto 8](../../assets/originals/f3635d70e1388885caefe3369e32aa3b784ef029999dafe7441c92febbfdff34.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/b794d645a1aca2ad7f8af40caca499020f2073e8640243b7cee213ca839c8332.png)
+
+```text
+Maria Eduarda, [2026.12.27 22:28]
+[ Foto ]
+
+Larissa da Silva, [2026.12.27 22:28]
+😉😉
+
+TIMI, [2026.12.27 22:39]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:43]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+
+TIMI, [2026.12.27 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:43]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+TIMI, [2026.12.27 22:45]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3635d70e1388885caefe3369e32aa3b784ef029999dafe7441c92febbfdff34.png)
+[Contexto 2](../../assets/originals/7b57399052479ac14143c8d1484c2f661286f777a0311c763fa19e41b47b6e30.png)
+[Contexto 3](../../assets/originals/8cfb58981d56c3b1c64d149bd41bd8c78656b9984bf09ef682be08b133e7143c.png)
+[Contexto 4](../../assets/originals/6ee85951fea41dd5470929854a92d0b30a07bf06ec58d1bd5c544d34f68987a1.png)
+[Contexto 5](../../assets/originals/e921da581daa4b95d3b74c04e2dfa0330d76cbd41ce3233d11b29da0d0b29cc0.png)
+[Contexto 6](../../assets/originals/562eb71c063a32ebdf84b21858bd7b56bf8a6410352c6f2da3d755e79c07d3af.png)
+[Contexto 7](../../assets/originals/3a269f1aec9d6dd1aa80847f7b8f327d0e802784fa96ff62fea5952de43dbb2b.png)
+[Contexto 8](../../assets/originals/b794d645a1aca2ad7f8af40caca499020f2073e8640243b7cee213ca839c8332.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6d1bc497e9a6ab23a474a69c7fcb5bc30c09858f4dbad8bc2abe916d40c250b0.png)
+
+```text
+Cristiane, [2026.12.27 22:26]
+[ Foto ]
+
+Larissa da Silva, [2026.12.27 22:27]
+[ Vídeo ]
+
+Larissa da Silva, [2026.12.27 22:27]
+postei o vídeo
+
+Paula Nunes, [2026.12.27 22:27]
+Não há link para a live da inauguração?
+
+Denis Cabral, [2026.12.27 22:28]
+[ Foto ]
+
+Íris Fernandes, [2026.12.27 22:28]
+Obrigada @Larissa da Silva 🙏🏼
+
+Maria Eduarda, [2026.12.27 22:28]
+[ Foto ]
+
+Larissa da Silva, [2026.12.27 22:28]
+😉😉
+
+TIMI, [2026.12.27 22:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79108cd6449b262b5e0a509a479d3b23a5ab9582231769ca7a747043289fb13d.png)
+[Contexto 2](../../assets/originals/49de8a50b83e52d367ddb3bb1d4d1dd340dc27aa41ba3c5ba75a84c7b6dbf737.png)
+[Contexto 3](../../assets/originals/a0e3e57c09a5932493dd8c3961e49c3a900fa973a99182041332a3cc059f074a.png)
+[Contexto 4](../../assets/originals/09514a44ccb2115da83e2e8628242d68c5780d5fad3f3c2a9967a23503d0975c.png)
+[Contexto 5](../../assets/originals/05785503a410ac527f4c240ac7cc83c67c2bea39c355c3204df10a7804ce9499.png)
+[Contexto 6](../../assets/originals/641bde75525e03d15d7073bbe8c017eb7cb4b94ed3d11c141678c44d05a83013.png)
+[Contexto 7](../../assets/originals/665a97cbcc1ed9dbf04a11de55ad564e143db2cb83af67cb929a160c2c43e4b0.png)
+[Contexto 8](../../assets/originals/6d1bc497e9a6ab23a474a69c7fcb5bc30c09858f4dbad8bc2abe916d40c250b0.png)
+
