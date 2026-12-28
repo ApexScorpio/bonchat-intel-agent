@@ -1950,3 +1950,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4cfd874cb28331a9b9ad0e22c11867b3d07816237b334e9aabf6b8f00dfd8264.png)
 [Contexto 8](../../assets/originals/4682e5edda464aaf7eba3ab59e3150acdb20acbe490bdbfa21091ebfc893e4ca.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/25b2975d110cf2e4bf31e1324a3da7bcc27eac030248cb2bde30600a9a0459ce.png)
+
+```text
+Lucas Passos, [2026.12.27 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:09]
+Como este benefício de caramelo começa a contar a partir do dia seguinte à sua compra, dentro de 5 dias poderá receber o capital de 100 USDT + 40 USDT de rendimento, num total de 140 USDT. Aguarde com paciência.
+
+PROSPERA, [2026.12.27 12:09]
+Então ficou certo?
+
+Leituga, [2026.12.27 12:09]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:09]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:09]
+Está correto?
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:10]
+[ Foto ]
+
+Leituga, [2026.12.27 12:10]
+Concluído com sucesso
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4682e5edda464aaf7eba3ab59e3150acdb20acbe490bdbfa21091ebfc893e4ca.png)
+[Contexto 2](../../assets/originals/6b7b398e6b7911939b4b8802b97c018064178dc8c93b39522f948fe91367468c.png)
+[Contexto 3](../../assets/originals/bfd2c732467b92042626e4ed5da8fcc323c935f688e16ab500d98e466c8f48c2.png)
+[Contexto 4](../../assets/originals/e81e0321936f0279147e4dcdedf7be6f7a455bee2aa2aca1c2041c20a82360a1.png)
+[Contexto 5](../../assets/originals/186305f66431b711ac5a4c37c98f132ae986ab810834db0ab01b5cac08eb1a6f.png)
+[Contexto 6](../../assets/originals/55905546c85dda4eeb27f46df040ddbe32855ba361bae6f3d1dfd04f6f328c45.png)
+[Contexto 7](../../assets/originals/0e42ef119d17078340c7af2dc008108665a97ccb661ca12cc44e6397472def1e.png)
+[Contexto 8](../../assets/originals/25b2975d110cf2e4bf31e1324a3da7bcc27eac030248cb2bde30600a9a0459ce.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/3e43dc943fbee614e6f2b129d29e49b6909cff3d5325690ed593c4e777bb4811.png)
+
+```text
+PROSPERA, [2026.12.27 12:06]
+[ Foto ]
+
+Matilde, [2026.12.27 12:07]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:07]
+Aparece não concluído
+
+TIMI Mall — Administrador, [2026.12.27 12:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  35.85 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Lucas Passos, [2026.12.27 12:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:09]
+Como este benefício de caramelo começa a contar a partir do dia seguinte à sua compra, dentro de 5 dias poderá receber o capital de 100 USDT + 40 USDT de rendimento, num total de 140 USDT. Aguarde com paciência.
+
+PROSPERA, [2026.12.27 12:09]
+Então ficou certo?
+
+Leituga, [2026.12.27 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25b2975d110cf2e4bf31e1324a3da7bcc27eac030248cb2bde30600a9a0459ce.png)
+[Contexto 2](../../assets/originals/16fa1a35dfd600f1fa836eaf044b87ec88ac4ee0dac77098cce03fd8258c6e1d.png)
+[Contexto 3](../../assets/originals/9475f53007819173f29d8c7d8da1d0283cdef6494362c58152957443ef4e6086.png)
+[Contexto 4](../../assets/originals/b04384a8ca1385d03908d5c83370cce20701a9ec9f0494c09ae4491fe315f3ca.png)
+[Contexto 5](../../assets/originals/eef68b7e528afb973dfcddb63c6824b0c7fb5d70a2e5b0ba8e47a3edbfdd1006.png)
+[Contexto 6](../../assets/originals/15c3538367288161979d838732347579919cd9c3862723997b1e6ecb3c43c37b.png)
+[Contexto 7](../../assets/originals/363336690584a2f649ebb62f32130cf9cc0e837f6349fe07d9562c2e282b2100.png)
+[Contexto 8](../../assets/originals/3e43dc943fbee614e6f2b129d29e49b6909cff3d5325690ed593c4e777bb4811.png)
+
