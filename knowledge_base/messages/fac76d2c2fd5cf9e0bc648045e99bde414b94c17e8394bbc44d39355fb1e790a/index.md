@@ -1007,3 +1007,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a894c78c03080e4dce7fe4a51bcfc23a4299f179223bd1ccbd9ee6877fa450b4.png)
 [Contexto 8](../../assets/originals/ce0cb898eef70f344b5250c536a7d982c096e335498438c9fb6800adf97031b3.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c2157c9864f28ee6ae7d298293e238e63139d98616de6dc05c5fd8f48dbf802c.png)
+
+```text
+IA, [2026.12.27 16:27]
+[ Foto ]
+
+sirlene, [2026.12.27 16:36]
+pessoa dedicada e fiel a empresa 👏🏻👏🏻👏🏻 excelente líder
+
+Paula, [2026.12.27 16:40]
+[ Foto ]
+
+Paula, [2026.12.27 16:40]
+obrigada James pela recompensa do número da sorte 👏🥳
+
+TIMI, [2026.12.27 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:48]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+marcia almeida, [2026.12.27 17:09]
+[ Foto ]
+
+marcia almeida, [2026.12.27 17:09]
+[ Vídeo ]
+
+marcia almeida, [2026.12.27 17:09]
+Gratidão a Timi e ao meu gestor Alexey 🚀💚🌲🫶
+
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.27 17:13]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Emanoelle, [2026.12.27 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce0cb898eef70f344b5250c536a7d982c096e335498438c9fb6800adf97031b3.png)
+[Contexto 2](../../assets/originals/f336e76f71b725dc5d2a7660f5a39bc3fd09a0e7e2c47d0b044952c7a7428b37.png)
+[Contexto 3](../../assets/originals/0eaa875f7dd1093c6a53920260c009eb30991fb735bac53e50c2bcc34b906bad.png)
+[Contexto 4](../../assets/originals/6d62b71376da862bb574d4aae609d8b5fc665cd5a2120fafa18c6286d16222a4.png)
+[Contexto 5](../../assets/originals/0443d370b5c0984daadf6549730ee9a0469e52b629b0162422dc539224a5d268.png)
+[Contexto 6](../../assets/originals/a2e1d92ce5c0e69bde7898894831047081d13771ed1b9072a09e8ec838f3e679.png)
+[Contexto 7](../../assets/originals/e780831922467d5b23563ecee8ded063fffb3f8092644b047565184a12493f2f.png)
+[Contexto 8](../../assets/originals/c2157c9864f28ee6ae7d298293e238e63139d98616de6dc05c5fd8f48dbf802c.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ea9ea883ae34ef2fe2582daafe17ba102f1fd0ca5add005e7a773bc566d29b5d.png)
+
+```text
+Paula, [2026.12.27 16:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.27 16:24]
+[ Foto ]
+
+Yolanda, [2026.12.27 16:24]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 16:26]
+[ Foto ]
+
+IA, [2026.12.27 16:27]
+[ Foto ]
+
+sirlene, [2026.12.27 16:36]
+pessoa dedicada e fiel a empresa 👏🏻👏🏻👏🏻 excelente líder
+
+Paula, [2026.12.27 16:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2157c9864f28ee6ae7d298293e238e63139d98616de6dc05c5fd8f48dbf802c.png)
+[Contexto 2](../../assets/originals/a670b1f565e241ca17903c076b75fc38a12a6fefc0fbf2ff332ae7628f5a7be1.png)
+[Contexto 3](../../assets/originals/0e60af919fc659a8463a27f5ada00079fe0c7cb4d8638979e9845a228b316e62.png)
+[Contexto 4](../../assets/originals/8a5ba75950ee7bc6e9db861c69724e2bedfaa6b27d25a56ceb163dd711a175d6.png)
+[Contexto 5](../../assets/originals/4ab8273f1c0d0f7b75248849b678220e7eb515e953a416f02abbac2fe67f9312.png)
+[Contexto 6](../../assets/originals/fe09d5e8c4f191cf924a92bc8248fc81b7e40372fd1d725a1ef08e236f4533e0.png)
+[Contexto 7](../../assets/originals/9e0f566e9cfda99770ded0f6f53e16e6e09d2e4bca2877d2b68647521afcf97f.png)
+[Contexto 8](../../assets/originals/ea9ea883ae34ef2fe2582daafe17ba102f1fd0ca5add005e7a773bc566d29b5d.png)
+
