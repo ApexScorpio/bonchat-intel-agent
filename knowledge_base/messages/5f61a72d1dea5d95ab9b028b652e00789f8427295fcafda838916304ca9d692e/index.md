@@ -17453,3 +17453,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a8607aec588695bf99fbf3e41f5059b9e33f7b65fd1f31a702a2fa9b7ea98363.png)
 [Contexto 8](../../assets/originals/409d2438b7a36eec7685ee77d773284139deccc0d91c8984cb9374089214f29f.png)
 
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/2b0ea4df2b6e0d2702e7f895e0e08e447f34420cd6b23a1a17b22415638a006d.png)
+
+```text
+Maria, [2026.12.27 15:22]
+[ Foto ]
+
+Maria, [2026.12.27 15:23]
+Nossa gosto mesmo muito do prémio obrigado TIMI
+
+Maria, [2026.12.27 15:25]
+Sou a Maria e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+Obteve 3 sorteios 100 USDT experiência T7 5% cupão de redução de levantamento
+
+Recompensa acumulada de hoje 505 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Scila, [2026.12.27 15:27]
+Ola.. bom dia! 
+Hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 560 USDT (T3)
+💵 Recompensa de convite obtida desta vez 50USDT
+💰 L1 recrutamento comissão: 56USDT
+Obteve 1 sorteios 20USDT 
+
+Recompensa acumulada de hoje 126 USDT
+
+Agradeço minha agente e ao meu gestor ao apoio e orientação da empresa TIMI 🙏
+
+Scila, [2026.12.27 15:27]
+[ Foto ]
+
+inara, [2026.12.27 15:28]
+Boa tarde a todos
+
+Aam, [2026.12.27 15:28]
+[ Vídeo ]
+
+Aam, [2026.12.27 15:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 805 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c52c78e8e82da61a995bb3d79c1a99f1901f0d1158e0b99c606ff6050f2b6a0f.png)
+[Contexto 2](../../assets/originals/14dad2ddb2793df602bfae73f739129c5e9dc8eec61e6c5bb9779fc77b5790d7.png)
+[Contexto 3](../../assets/originals/0ccd082d315a4168fdfeae6258ea58e47795220b412bc3462526799f0bded82c.png)
+[Contexto 4](../../assets/originals/c523f1a5a57851a198132ed1f7b86cd4e19cf218cd942119cd590a71b0060a4b.png)
+[Contexto 5](../../assets/originals/e961637febff90af13718670bca440b6eaaa23835ecdc7e9191a13f045a57ce8.png)
+[Contexto 6](../../assets/originals/107325f4d25afbf2e0f6d10b4e360d2d542d92a9b697ce03c696a3edd7e965f8.png)
+[Contexto 7](../../assets/originals/72e1865c16903515218c3eaf6193997bc295dc3528c355228a97e45816fd09b9.png)
+[Contexto 8](../../assets/originals/2b0ea4df2b6e0d2702e7f895e0e08e447f34420cd6b23a1a17b22415638a006d.png)
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/7c1065c8e45075f5403da1f1caa76e1fd0e871befa5b2b068dc2feb117b3f936.png)
+
+```text
+Maria, [2026.12.27 15:22]
+[ Foto ]
+
+Maria, [2026.12.27 15:22]
+[ Foto ]
+
+Aam, [2026.12.27 15:22]
+[ Foto ]
+
+Maria, [2026.12.27 15:22]
+[ Foto ]
+
+Maria, [2026.12.27 15:23]
+Nossa gosto mesmo muito do prémio obrigado TIMI
+
+Maria, [2026.12.27 15:25]
+Sou a Maria e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+Obteve 3 sorteios 100 USDT experiência T7 5% cupão de redução de levantamento
+
+Recompensa acumulada de hoje 505 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Scila, [2026.12.27 15:27]
+Ola.. bom dia! 
+Hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 560 USDT (T3)
+💵 Recompensa de convite obtida desta vez 50USDT
+💰 L1 recrutamento comissão: 56USDT
+Obteve 1 sorteios 20USDT 
+
+Recompensa acumulada de hoje 126 USDT
+
+Agradeço minha agente e ao meu gestor ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0eb3b0f31369200c3ddb7f3bea54c23ae7c6b3f62a1b1fc8a1bc0de3c5477dd.png)
+[Contexto 2](../../assets/originals/b3728cabd80b443ec66e8f2b403229f100dbf7526378d0db6e0ace6cd9b18619.png)
+[Contexto 3](../../assets/originals/b7796f8a80922f12be0f19042a178e701f58238c3d0f32ba178f12a5469c9b97.png)
+[Contexto 4](../../assets/originals/69ac18767c1276415d9e2434a6892f0784df685d623a50f42b1667b9c9658ff0.png)
+[Contexto 5](../../assets/originals/33f5faf1852718c355f895ca42a6c5ab420053ecb46c930acdef6ab823de6714.png)
+[Contexto 6](../../assets/originals/e5a97fd809929eaaf51ae060c55b2b5caad1088feb47c0b873cadf054d722a63.png)
+[Contexto 7](../../assets/originals/2893f6a00b1ef603b6b375620d03dcef9957a56c7f8f66fe6fba9cb50600655a.png)
+[Contexto 8](../../assets/originals/7c1065c8e45075f5403da1f1caa76e1fd0e871befa5b2b068dc2feb117b3f936.png)
+
