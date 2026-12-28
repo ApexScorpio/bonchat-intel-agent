@@ -17107,3 +17107,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d03b04d0bcaedf2f7bcce4a89824d77dd92936c00a98728fa33d7ca261d124e.png)
 [Contexto 8](../../assets/originals/b00db0348ad93f1d7967cb05f37f40a2fa02c3176b705e2085b73fd3b1f5c282.png)
 
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/c15098985ec3894c88fb260420bda4d7ea71724e37dead61375a6145b1568fd3.png)
+
+```text
+Jessica, [2026.12.27 15:59]
+[ Foto ]
+
+kelsonn, [2026.12.27 15:59]
+[ Foto ]
+
+Ediney007, [2026.12.27 15:59]
+boa tarde
+
+PADRINHO, [2026.12.27 15:59]
+[ Foto ]
+
+Aline, [2026.12.27 16:00]
+😊
+
+juh, [2026.12.27 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b00db0348ad93f1d7967cb05f37f40a2fa02c3176b705e2085b73fd3b1f5c282.png)
+[Contexto 2](../../assets/originals/c67733896b7d85aa1a6b6603990cd0c05a2a02897e49a321e1251cf1565d6c5f.png)
+[Contexto 3](../../assets/originals/d539ab9b83d629dc59183077453b1dd39c2776f40925a2478db56fb17ca53ddb.png)
+[Contexto 4](../../assets/originals/0ae8b1eec93539f2791b0fd2793342d2252408c989e3bf65c6ca8aad9429e280.png)
+[Contexto 5](../../assets/originals/4d946c2ba105422666671c8934a616382ef74851bf46895dc1012abe140ba2fb.png)
+[Contexto 6](../../assets/originals/ff42c9abb8d2440906bff81cad375d3b62eae0b4d61384df82491eaf40c69b24.png)
+[Contexto 7](../../assets/originals/13459c4b74d655ea04b2e91f40283296d412684c74af28f9b2e4055750a47d4c.png)
+[Contexto 8](../../assets/originals/c15098985ec3894c88fb260420bda4d7ea71724e37dead61375a6145b1568fd3.png)
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/a79b68e6975c56be1f375141422455980ea10d048059dcca72b3f72e90bb346c.png)
+
+```text
+gela, [2026.12.27 15:58]
+[ Foto ]
+
+Cristiane, [2026.12.27 15:58]
+Olá
+
+Markinho, [2026.12.27 15:58]
+👏🏾👏🏾👏🏾👏🏾
+
+Silva, [2026.12.27 15:58]
+presente
+
+figueira, [2026.12.27 15:59]
+[ Foto ]
+
+gela, [2026.12.27 15:59]
+Comprei o equipamento T4 para o meu amigo, que se tornou parceiro TIMI e vai ganhar rendimentos na TIMI. A recompensa da comissão de convite também já chegou.
+
+Jessica, [2026.12.27 15:59]
+[ Foto ]
+
+kelsonn, [2026.12.27 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a796a417faa9d2fb8dac09bb1cd64121864462809f38c52213029ffefcb17174.png)
+[Contexto 2](../../assets/originals/a6030c62c51592b9acab56df749181629995d12caa271191936593a7f0ab1a51.png)
+[Contexto 3](../../assets/originals/7621845bff25841a2fd0c037b10b27abd4ec8e05cd220c1c355a65ba0e8ba470.png)
+[Contexto 4](../../assets/originals/cf79ecd1f2ca26cf9dadf421400f6bb7658f1dca100ed509e652a30f24011e44.png)
+[Contexto 5](../../assets/originals/d9d790d4784635470ad1b4401766e779ffd797e5b1c7fb1feb4110551c53db9a.png)
+[Contexto 6](../../assets/originals/bd35f6b62c39ad218ad6803eff65ece1cb87990eb1b6adbd7b0af5cc76c4ec61.png)
+[Contexto 7](../../assets/originals/b5c99d1dcb3f3a0f3cde80d2a1be0b5c4a3e8a5a238fba9ef2439e6848f444e3.png)
+[Contexto 8](../../assets/originals/a79b68e6975c56be1f375141422455980ea10d048059dcca72b3f72e90bb346c.png)
+
