@@ -25084,3 +25084,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f8614b5f0403955428a2a9beb61c2f7388ce5d3f034ef9e4201561966e7e6a0e.png)
 [Contexto 8](../../assets/originals/373b6a36a5ef93810f6e11c62988fed1a1a667c51407a63a86abce530048c475.png)
 
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/c7e62ce79bcbc573994e0d45a91054e9f87a0f5494995b64ede7d84fa9bfde4e.png)
+
+```text
+Diana Cunha, [2026.12.27 10:26]
+[ Foto ]
+
+Diana Cunha, [2026.12.27 10:27]
+[ Foto ]
+
+mariocosta, [2026.12.27 10:27]
+Os códigos para acesso à dinâmica de colocar as bicicletas em funcionamento só vão voltar no próximo dia 29 de Dezembro, 11:00 às 13:00 e 19:00 às 22:00.
+
+Diana Cunha, [2026.12.27 10:27]
+[ Foto ]
+
+Diana Cunha, [2026.12.27 10:30]
+Sou Diana Cunha e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T3)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 50 USDT 200 USDT 5% cupão de redução de levantamento
+
+Recompensa acumulada de hoje 445 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/373b6a36a5ef93810f6e11c62988fed1a1a667c51407a63a86abce530048c475.png)
+[Contexto 2](../../assets/originals/bc054a1492b6966b29388a153576cf4c446b56181d76d47c1174cecf47f54bc4.png)
+[Contexto 3](../../assets/originals/7e5d1d23be43d09745033016a631a8ac41192b4d7f89bf1c2d9ca2560a8696cd.png)
+[Contexto 4](../../assets/originals/a0ae9717f5e547c687b78ff6afca29439372e3baabfe0b880733bac7c808c197.png)
+[Contexto 5](../../assets/originals/32869c45e64b189dd09d6743bcfb312e1d16ae6989fa582d063ca34a2bf7539f.png)
+[Contexto 6](../../assets/originals/52b0538cfb6f5b20e85a9b3ffcc8184d9b6dc77aca5a0ebaa0b1de474c1e1469.png)
+[Contexto 7](../../assets/originals/a280ef5754e67853ef534734acb09b88937a2c3e91222c196d461be71323217d.png)
+[Contexto 8](../../assets/originals/c7e62ce79bcbc573994e0d45a91054e9f87a0f5494995b64ede7d84fa9bfde4e.png)
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/57444a0f3d19a6faa55731b41369618545680266ca71b3ff5493b653b55b4400.png)
+
+```text
+Rosana Sousa, [2026.12.27 10:22]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 10:24]
+[ Foto ]
+
+Jalo, [2026.12.27 10:24]
+Obgd pelo informação
+
+Suzana Alcantara, [2026.12.27 10:24]
+Bemvindos novos membros à experiência TIMI
+
+Botelho, [2026.12.27 10:24]
+Obrigada ☺️
+
+Diana Cunha, [2026.12.27 10:26]
+[ Foto ]
+
+Diana Cunha, [2026.12.27 10:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/424fb7574fd55d5b2039051fa6c4024cddafbe992b0eb412e945f00e1c05bfd1.png)
+[Contexto 2](../../assets/originals/c19999f7f8de3631e13b09de74372b39ac6d600e6b91e0b802cda4c8be23f99a.png)
+[Contexto 3](../../assets/originals/14afa9a5b138bf017001969986ce7145e5dbb5d6b70704fadf7eeb3d11818833.png)
+[Contexto 4](../../assets/originals/aaa8e04fb978999b7cc13830a3b25e568b7ee680e7fcbbb879984fcfe5157585.png)
+[Contexto 5](../../assets/originals/e45ca570c30b909bdeee2f5bd3f7e86d070bff0045d9dc8c20b7b114e3a1ce4f.png)
+[Contexto 6](../../assets/originals/a3bf132188e42722129ea18d26d617e807b9ecb7ccd19e0f1af8c2af72810275.png)
+[Contexto 7](../../assets/originals/62d120aef7ac348d778624517d0197fd4f51a3166f1af49d86980782b634f9fb.png)
+[Contexto 8](../../assets/originals/57444a0f3d19a6faa55731b41369618545680266ca71b3ff5493b653b55b4400.png)
+
