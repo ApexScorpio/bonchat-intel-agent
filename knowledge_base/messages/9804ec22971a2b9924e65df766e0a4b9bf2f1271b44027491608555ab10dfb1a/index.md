@@ -21615,3 +21615,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1d2f903d6441fdd3eb2b34ca23703935cb151050f4e4abddfe7d88a49eb6daaa.png)
 [Contexto 8](../../assets/originals/0b79d10d61ca92399328637709c02544e958f2b0555d1249332fa7b30a005982.png)
 
+## Bloco 429
+
+[Imagem de contexto](../../assets/originals/812ea73ff0138673a367ff22b1b0a955ce829a286405f3b52ff2001eb8f11a58.png)
+
+```text
+TIMI, [2026.12.27 13:06]
+E, através da ação, também pode ganhar recompensas adicionais.
+
+TIMI, [2026.12.27 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:07]
+Tal como este parceiro, que se juntou à TIMI e em apenas um dia se ajudou a promover a agente de nível 1, acumulou 2175 USDT em recompensas, e tem um dispositivo T6. A partir de agora, o seu rendimento mensal será: 150 x 22 = 3300 USDT + 120 USDT de salário = 3420 USDT.
+
+TIMI, [2026.12.27 13:07]
+3420-25%=855USDT。
+3420-855=2565USDT
+
+TIMI, [2026.12.27 13:07]
+[ Foto ]
+
+TIMI, [2026.12.27 13:07]
+2565USDT=2393EUR
+
+TIMI, [2026.12.27 13:08]
+Que tipo de trabalho em Portugal permite ganhar 2393 euros por mês?
+
+carina almada, [2026.12.27 13:08]
+boa tarde
+
+Sónia Leal assistente, [2026.12.27 13:08]
+A TIMI
+
+Balde, [2026.12.27 13:08]
+Não a
+
+Yolanda, [2026.12.27 13:08]
+desconheço
+
+Victor De Avila, [2026.12.27 13:08]
+Caixa de supermercado
+
+Balde, [2026.12.27 13:08]
+Não tem
+
+figueira, [2026.12.27 13:08]
+nenhun
+
+nuñez, [2026.12.27 13:08]
+boa tarde
+
+quaresma, [2026.12.27 13:08]
+quase nenhum
+
+João Batista, [2026.12.27 13:08]
+timi
+
+Tortosa, [2026.12.27 13:08]
+ni un banco
+
+Gilberto, [2026.12.27 13:08]
+A timi
+
+Nini, [2026.12.27 13:08]
+a timi
+
+Wilson Ribeiro, [2026.12.27 13:08]
+Poucos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b86a1a6e2352c25b46e27c12a4ecf5496fce29ef99f24cbc74e249e0eeb7b284.png)
+[Contexto 2](../../assets/originals/9c4077eefe88f3c8d02e9855a98ccc0d1105da39db6b284a6b18ab9e862d7162.png)
+[Contexto 3](../../assets/originals/e49fd247fc1b173365905f8e096de5a0bd4f3d4471c712e58e7fa09b902bec2f.png)
+[Contexto 4](../../assets/originals/946ec955320904f657a17cb0f98d338ad227554c53a0963e4442e0e6422104af.png)
+[Contexto 5](../../assets/originals/cc20a618ffe11cb211adc0cad66f4ae2de33db1a6a0d7b4aed8c937ad0ee0c91.png)
+[Contexto 6](../../assets/originals/74b3bd7dd649afd91efe2fda919ce58df53c7b18ff20c52bb740aceb5d7e4b83.png)
+[Contexto 7](../../assets/originals/f926d188eaff4380616c747a9b485e53b08f08c6ccf5855e9db1ae7eea88282d.png)
+[Contexto 8](../../assets/originals/812ea73ff0138673a367ff22b1b0a955ce829a286405f3b52ff2001eb8f11a58.png)
+
+## Bloco 430
+
+[Imagem de contexto](../../assets/originals/573e18652a3663a8c9c338cd61963af2e72e918f500a0a460e218b225f481726.png)
+
+```text
+Marcelino, [2026.12.27 13:05]
+comecei t2 agora t4
+
+LuizJunior, [2026.12.27 13:05]
+Ganhar confiança e conhecer a empresa
+
+Lucília, [2026.12.27 13:05]
+T3 é uma fase de aprendizagem
+
+Nini, [2026.12.27 13:05]
+para saber como funciona a empresa
+
+Geny, [2026.12.27 13:05]
+ok
+
+Erica e Ralf, [2026.12.27 13:05]
+nem todos tem o valor de uma t4
+
+Felipe TIMI 🇧🇷, [2026.12.27 13:05]
+Não pode perder a oportunidade
+
+ANELIZA RODRIGUES, [2026.12.27 13:05]
+Comecei com o que eu podia
+
+Di@n@ Ferreir@💖, [2026.12.27 13:05]
+para começar recomendo a tl3
+
+mariocosta, [2026.12.27 13:05]
+comprar oT4 ou 5
+
+TIMI, [2026.12.27 13:05]
+Todos os que se juntam à TIMI têm como objetivo ganhar rendimentos. Será que quer convidar o seu amigo para se juntar à TIMI apenas por diversão?
+
+TIMI, [2026.12.27 13:06]
+Por isso, todos só precisam de dizer corretamente ao vosso amigo quanto dinheiro podem levantar por mês quando têm um dispositivo T4 ou T5.
+
+TIMI, [2026.12.27 13:06]
+E, através da ação, também pode ganhar recompensas adicionais.
+
+TIMI, [2026.12.27 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:07]
+Tal como este parceiro, que se juntou à TIMI e em apenas um dia se ajudou a promover a agente de nível 1, acumulou 2175 USDT em recompensas, e tem um dispositivo T6. A partir de agora, o seu rendimento mensal será: 150 x 22 = 3300 USDT + 120 USDT de salário = 3420 USDT.
+
+TIMI, [2026.12.27 13:07]
+3420-25%=855USDT。
+3420-855=2565USDT
+
+TIMI, [2026.12.27 13:07]
+[ Foto ]
+
+TIMI, [2026.12.27 13:07]
+2565USDT=2393EUR
+
+TIMI, [2026.12.27 13:08]
+Que tipo de trabalho em Portugal permite ganhar 2393 euros por mês?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/812ea73ff0138673a367ff22b1b0a955ce829a286405f3b52ff2001eb8f11a58.png)
+[Contexto 2](../../assets/originals/6c4761c1f351eb9f9d67d860fbe610c6d72c84df2e2165200670446e4f924857.png)
+[Contexto 3](../../assets/originals/de7445603ee475930bd6b7e3792287845ef1affa03e8821982f00a1729b8fb80.png)
+[Contexto 4](../../assets/originals/172765cb64e1a21d2908a928b4832af191113f4821f12a55fb861b5c52533016.png)
+[Contexto 5](../../assets/originals/4ec7ba818cd24bd7d40a41b3aa052deb7dc150e948a64330cbf955ef25dffde1.png)
+[Contexto 6](../../assets/originals/9ccaa70f48e25f67e2a1013989cf4708785c11c9d3f0150a4d4cece2194d0b12.png)
+[Contexto 7](../../assets/originals/4222adf9ad6ceb6d9bf5f7ac24232ef50b77cbbef0bf5b4850b50e002e35754f.png)
+[Contexto 8](../../assets/originals/573e18652a3663a8c9c338cd61963af2e72e918f500a0a460e218b225f481726.png)
+
