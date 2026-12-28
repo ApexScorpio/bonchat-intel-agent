@@ -25005,3 +25005,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3646b62aa009fd59c3f27b13f7263a5916e56edc5ae4cc248a3bc21390b622b5.png)
 [Contexto 8](../../assets/originals/db23824faa95a3815a4a20d398be672efc1adbb011c8bcc3021900719cd5e377.png)
 
+## Bloco 497
+
+[Imagem de contexto](../../assets/originals/0f3134fbda8d084a8c394e8b07c6503f2fe5bf2be13719155a0e654a022680c2.png)
+
+```text
+pnoqq, [2026.12.27 10:33]
+[ Foto ]
+
+Graciano, [2026.12.27 10:36]
+Ótimo domingo a todos
+
+pnoqq, [2026.12.27 10:38]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:39]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d97830f6bf1cebcec89f6d2356ae5e39ae3897e185eec6ae222bedb8a00fd06.png)
+[Contexto 2](../../assets/originals/5bcb46771458c1c600d2b77f8fcf0001958d13791de2271d0abcf7134ec3e474.png)
+[Contexto 3](../../assets/originals/ad3e5718a7c72c5d061566629362f95410ecbcc89c73fbc8e6f48b0b6d463ccb.png)
+[Contexto 4](../../assets/originals/31489e6ab754d61c629e29c345a8182264a9fb4a8780de008de8807dca7ab0b4.png)
+[Contexto 5](../../assets/originals/4c3fb327d56b443b1270acf139282311cbe206d8d15aa2bd80170d6837220d41.png)
+[Contexto 6](../../assets/originals/e189930c03e8922de8b4fcda0288bcd91acd67bb2269ad3dadd918a5efa5e25c.png)
+[Contexto 7](../../assets/originals/de5b9f4b3b3122f3976a9d91d5de42b196e3943e74222f2f2a5faca8a37b4a22.png)
+[Contexto 8](../../assets/originals/0f3134fbda8d084a8c394e8b07c6503f2fe5bf2be13719155a0e654a022680c2.png)
+
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/373b6a36a5ef93810f6e11c62988fed1a1a667c51407a63a86abce530048c475.png)
+
+```text
+mariocosta, [2026.12.27 10:27]
+Os códigos para acesso à dinâmica de colocar as bicicletas em funcionamento só vão voltar no próximo dia 29 de Dezembro, 11:00 às 13:00 e 19:00 às 22:00.
+
+Diana Cunha, [2026.12.27 10:27]
+[ Foto ]
+
+Diana Cunha, [2026.12.27 10:30]
+Sou Diana Cunha e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T3)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 50 USDT 200 USDT 5% cupão de redução de levantamento
+
+Recompensa acumulada de hoje 445 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Neydynha, [2026.12.27 10:31]
+oiii, Presente
+
+pnoqq, [2026.12.27 10:33]
+[ Foto ]
+
+Graciano, [2026.12.27 10:36]
+Ótimo domingo a todos
+
+pnoqq, [2026.12.27 10:38]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f638eb1393f372ef0125d9c240f45e0c0c4e1d7ca3b8bf4b5ddbdb1688e838d.png)
+[Contexto 2](../../assets/originals/e8c594d830b8ae846191a9a120220bf204d37ae8d6ebbb53a82e10d3371af922.png)
+[Contexto 3](../../assets/originals/ddb66ecb953cc03e42e9356cc0dfcfba33f9d7abb5b05b04873f67200f43283f.png)
+[Contexto 4](../../assets/originals/36d1534d8ccc927ca005e8acac519d3b6f8bd08caf6789a4177a22b5a03bd88d.png)
+[Contexto 5](../../assets/originals/3d63e9f885771dc6a770e1ab28b2f87d5ed25c53773c5ea1b76571f2ace628d1.png)
+[Contexto 6](../../assets/originals/4f572cd3f2d9674e190ea9103d8ac06e0676b2e6aa939362869c1cffd34ac677.png)
+[Contexto 7](../../assets/originals/f8614b5f0403955428a2a9beb61c2f7388ce5d3f034ef9e4201561966e7e6a0e.png)
+[Contexto 8](../../assets/originals/373b6a36a5ef93810f6e11c62988fed1a1a667c51407a63a86abce530048c475.png)
+
