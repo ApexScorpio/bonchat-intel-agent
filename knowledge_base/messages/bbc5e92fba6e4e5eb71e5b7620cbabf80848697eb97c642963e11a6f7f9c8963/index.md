@@ -293,3 +293,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/be3c3ca0e020e525d62108f54257f10a496ee41151e3ab233fc80ce341e6704f.png)
 [Contexto 8](../../assets/originals/89d7f7fdf4f06592a9e03c3db94f7c5020c5a7a54c16636a64dae9b18bcc30bb.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7f2b21dcd853f8ae5c9d6ae42a64243e3bba94927f416652bf89013d3d162c27.png)
+
+```text
+Sílvia Diogo, [2026.12.27 21:58]
+É incrível como uma coisa tão simples vocês conseguem complicar e arranjar sempre confusão 🫣🫣🫣
+Por mais que nós expliquemos 🫣🫣🫣
+
+Alexandra, [2026.12.27 21:59]
+👍
+
+Andreia Lima, [2026.12.27 22:01]
+Boa noite a todos e bom descanso
+
+Gênero da Cruz, [2026.12.27 22:03]
+boa noite
+
+Armando, [2026.12.27 22:07]
+Bom descanso
+
+Nataliya Voroshylova, [2026.12.27 22:13]
+Bom descanso
+
+Tomás Riscado, [2026.12.27 22:14]
+boa noite dfamilia tumi
+
+carina, [2026.12.27 22:26]
+[ Foto ]
+
+Andrea Bispo, [2026.12.27 22:26]
+[ Foto ]
+
+carina, [2026.12.27 22:26]
+Pessoal subi para a t3
+
+Denis Cabral, [2026.12.27 22:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89d7f7fdf4f06592a9e03c3db94f7c5020c5a7a54c16636a64dae9b18bcc30bb.png)
+[Contexto 2](../../assets/originals/e045ad17b8f9161096c75664283956eacc0f2c3841aed55354a660d4f2981524.png)
+[Contexto 3](../../assets/originals/97b9f6d96374009ec2869c858d068e042538e6d8075b8b2c8816fe878173ec93.png)
+[Contexto 4](../../assets/originals/2a7985c6965c53a41f1e5236ea0446b36fce95f1f2f560dcdcb6d9d10836a820.png)
+[Contexto 5](../../assets/originals/8c431f8e898ad493994500215864c4187fbeb010ccc4a4e0c17e432de0bfa819.png)
+[Contexto 6](../../assets/originals/5efcbf815dc6f503ebcbe1bbd961fce5d34f4cdaadfbab0224690c405302bfef.png)
+[Contexto 7](../../assets/originals/b1735f42d0341d0186c7a6aabc8d0e17fac5d3db6f7e09544efcb51b73160abb.png)
+[Contexto 8](../../assets/originals/7f2b21dcd853f8ae5c9d6ae42a64243e3bba94927f416652bf89013d3d162c27.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ccbf14d49ca2ede4a77b5e36a9ffc659f7b45f779e5824587eeacb355e19bd65.png)
+
+```text
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:58]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Sílvia Diogo, [2026.12.27 21:58]
+É incrível como uma coisa tão simples vocês conseguem complicar e arranjar sempre confusão 🫣🫣🫣
+Por mais que nós expliquemos 🫣🫣🫣
+
+Alexandra, [2026.12.27 21:59]
+👍
+
+Andreia Lima, [2026.12.27 22:01]
+Boa noite a todos e bom descanso
+
+Gênero da Cruz, [2026.12.27 22:03]
+boa noite
+
+Armando, [2026.12.27 22:07]
+Bom descanso
+
+Nataliya Voroshylova, [2026.12.27 22:13]
+Bom descanso
+
+Tomás Riscado, [2026.12.27 22:14]
+boa noite dfamilia tumi
+
+carina, [2026.12.27 22:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f2b21dcd853f8ae5c9d6ae42a64243e3bba94927f416652bf89013d3d162c27.png)
+[Contexto 2](../../assets/originals/bc8a7d8e17218119adcf361f9277bd8c5d07b01eca6b3ead0b560bde78732b1c.png)
+[Contexto 3](../../assets/originals/01862d15cdc7669c0567e516d89ddabff9a3d7d8344cb9940684004a587691bf.png)
+[Contexto 4](../../assets/originals/6e5a0766236a76d9cf9960f1bde4c06a02950fc435ab6e7cd19860b53797c9d7.png)
+[Contexto 5](../../assets/originals/48f0925f6bdc32bc84320bc76198b16a3d73b826384badbe89e9988ae89002ea.png)
+[Contexto 6](../../assets/originals/d0737ab05fc9e0afbf51916ddd8fbf5d1cabf13a485553c8d7b34142e22630db.png)
+[Contexto 7](../../assets/originals/bf7691111b2c32ef635362622496799d8b07ffb37a61d9de8c1863506fb4250e.png)
+[Contexto 8](../../assets/originals/ccbf14d49ca2ede4a77b5e36a9ffc659f7b45f779e5824587eeacb355e19bd65.png)
+
