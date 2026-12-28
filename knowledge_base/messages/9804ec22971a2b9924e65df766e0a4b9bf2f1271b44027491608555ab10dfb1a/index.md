@@ -24346,3 +24346,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/36917c08466a81abcda6754d649515974b74058e542248b65a7caf9b8c8ac86c.png)
 [Contexto 8](../../assets/originals/3d8be7f1d17f74ae21feb5838f3b21dd05f567e89c28c657349db145510b9ee5.png)
 
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/da0e8d6d9c32ba34c6ff7f068d937dbc9b7736f7c069bfd6e93dd9290448671d.png)
+
+```text
+edmar, [2026.12.27 11:15]
+OBRIGADO A TIMI
+OBRIGADO TEODORO
+OBRIGADO Felipe
+obrigado meu agente MARQUINHO PELOS SUPORTES Q TENS ME DADO.
+BORA RECRUTAR.
+
+Afelhado, [2026.12.27 11:17]
+😉
+
+TIMI, [2026.12.27 11:19]
+[ Foto ]
+
+TIMI, [2026.12.27 11:19]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Marta, [2026.12.27 11:19]
+Bom dia 🌞 
+Bom domingo ☀️
+
+Sol, [2026.12.27 11:21]
+[ Arquivo : PHOTO-2026-12-26-22-13-06-1.jpg ]
+
+Gabriel, [2026.12.27 11:24]
+[ Foto ]
+
+Andrade, [2026.12.27 11:24]
+Bom dia equipa TIMI!
+
+Gabriel, [2026.12.27 11:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d8be7f1d17f74ae21feb5838f3b21dd05f567e89c28c657349db145510b9ee5.png)
+[Contexto 2](../../assets/originals/f83525e1540d518156299f82f5f7c43163b9e1ccd03e56f9a6ef9a6677a900fc.png)
+[Contexto 3](../../assets/originals/7a097c4bae5076de109ffefca312a3a68425f54fe2fa25312b37c5c38d4617eb.png)
+[Contexto 4](../../assets/originals/5a2c46b47d2f37ba09e797a5cc75a757fdb52f666106d04a1b7141df5297eafe.png)
+[Contexto 5](../../assets/originals/bd2625ce0fc7125fadb6302672129bbdf83802a56fd58dd2cbc26dedab91ff2c.png)
+[Contexto 6](../../assets/originals/332f1d64ac8e433b3a27ac3979158343cd7b8b7457852eb058e2daa77e7ae7dd.png)
+[Contexto 7](../../assets/originals/c84f1bacdab387349dfaf8a1bf3ab38d7f2c2b8e1b2c8ba583702d7c88e98589.png)
+[Contexto 8](../../assets/originals/da0e8d6d9c32ba34c6ff7f068d937dbc9b7736f7c069bfd6e93dd9290448671d.png)
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/b5ce75b6a903f4c259034a5f8d9766f2cec9f68e71d6491c85a416fe9edba60e.png)
+
+```text
+Afelhado, [2026.12.27 11:14]
+[ Foto ]
+
+Afelhado, [2026.12.27 11:14]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 11:15]
+Excelente parabéns é realmente uma escolha muito boa 👏🏻👏🏻
+
+edmar, [2026.12.27 11:15]
+OBRIGADO A TIMI
+OBRIGADO TEODORO
+OBRIGADO Felipe
+obrigado meu agente MARQUINHO PELOS SUPORTES Q TENS ME DADO.
+BORA RECRUTAR.
+
+Afelhado, [2026.12.27 11:17]
+😉
+
+TIMI, [2026.12.27 11:19]
+[ Foto ]
+
+TIMI, [2026.12.27 11:19]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da0e8d6d9c32ba34c6ff7f068d937dbc9b7736f7c069bfd6e93dd9290448671d.png)
+[Contexto 2](../../assets/originals/2b679df3f408ddd7466d9e1c8af1cce55b3c942018a562bf63f565fbb4037ea7.png)
+[Contexto 3](../../assets/originals/98a038ea558127cfbc0da9ee47df62e39dc4d351e947733445d161ca28f0b6c4.png)
+[Contexto 4](../../assets/originals/a43c03d03bbd2ed86515b2dfceec0bb83c838105d6bc737995b0e83c5244f764.png)
+[Contexto 5](../../assets/originals/c9f6cb8e3bae9996c055a18c3302048f47aac3f2c003ec47fa6553c704ed1c3b.png)
+[Contexto 6](../../assets/originals/6945bf44bcc25cd1f54c3d1024fc41e2b06aa1dfc9efa8123c04578deee52f16.png)
+[Contexto 7](../../assets/originals/be1576d0b6395c6c4ef4617d958a8300abcf7d537537f7729aa166b8f5f4e5b7.png)
+[Contexto 8](../../assets/originals/b5ce75b6a903f4c259034a5f8d9766f2cec9f68e71d6491c85a416fe9edba60e.png)
+
