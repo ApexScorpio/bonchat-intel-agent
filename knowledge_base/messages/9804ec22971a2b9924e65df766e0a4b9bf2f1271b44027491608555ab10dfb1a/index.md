@@ -23321,3 +23321,89 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/493ee214de0bebb501197a67e379d59b1233fec796c7f19ee12807a6bba25123.png)
 [Contexto 10](../../assets/originals/e1b71ec82c527800f984e218b9a5e2dcab6ef6b30459aa62b37637055b76ca37.png)
 
+## Bloco 459
+
+[Imagem de contexto](../../assets/originals/f01d424f1ef6aabe439c5aa6ec1b9653fe47c7a1e257f26f99ca5b7ecdc8b35e.png)
+
+```text
+figueira, [2026.12.27 12:29]
+[ Foto ]
+
+TIMI, [2026.12.27 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:31]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Ana Rodrigues, [2026.12.27 12:31]
+Obrigada
+
+Silva, [2026.12.27 12:32]
+Obrigada
+
+Silva, [2026.12.27 12:36]
+bom dia maltinha
+
+João silva, [2026.12.27 12:38]
+bom dia
+
+Marcelo Santos, [2026.12.27 12:38]
+bom dia
+
+Alzira, [2026.12.27 12:38]
+[ Foto ]
+
+Alzira, [2026.12.27 12:39]
+[ Foto ]
+
+MORETTO, [2026.12.27 12:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1b71ec82c527800f984e218b9a5e2dcab6ef6b30459aa62b37637055b76ca37.png)
+[Contexto 2](../../assets/originals/a17ee8d01e383e01e630a5f7c38e1979744f7c91609a4abc88e718c118f8a810.png)
+[Contexto 3](../../assets/originals/243cea615974cd135cf03b6a0231aaf9c1ca5fd17aab088b50b6f0349afcc781.png)
+[Contexto 4](../../assets/originals/913a4e0e792bee811a732f57f8f77d63f49518bb8b11d06b4021039426c407a8.png)
+[Contexto 5](../../assets/originals/a91de61f05947bd36ce565ee0ad3e7cef09c91746d5b75cfe10b115f5ef99c3c.png)
+[Contexto 6](../../assets/originals/1c4e5099dd04039062d43e3523976f0fb402a4eb425dffd61e41483c3c0d4924.png)
+[Contexto 7](../../assets/originals/210976559e3dff399f2fd020895461606cf7ac616fc8e35e57359af90e8ef2bd.png)
+[Contexto 8](../../assets/originals/f01d424f1ef6aabe439c5aa6ec1b9653fe47c7a1e257f26f99ca5b7ecdc8b35e.png)
+
+## Bloco 460
+
+[Imagem de contexto](../../assets/originals/6b74a25886e730c4869b4785170113ef509df7b522be2768ebe94ab6d5b10606.png)
+
+```text
+carlos, [2026.12.27 12:28]
+[ Foto ]
+
+carlos, [2026.12.27 12:28]
+[ Foto ]
+
+figueira, [2026.12.27 12:29]
+[ Foto ]
+
+TIMI, [2026.12.27 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:31]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Ana Rodrigues, [2026.12.27 12:31]
+Obrigada
+
+Silva, [2026.12.27 12:32]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a17e3ea39d4648ae1794bc46ea2a42d1cd23e1262428a811d4d9be2d0a74536d.png)
+[Contexto 2](../../assets/originals/5f54cc72a86e6309b2c6f73371246fe43718d3768ddf516757bbeafab9f3b6c3.png)
+[Contexto 3](../../assets/originals/660c4cdf59104b9f7b016d6abd670508f16b54b971efcf3cc9d02f8ad9f1ace0.png)
+[Contexto 4](../../assets/originals/399a1b40e0f8f0f297a32b42e95e7ee47ef524dee308f71e76ba77b0dff64977.png)
+[Contexto 5](../../assets/originals/f0ecfbc06b966b68d910308fb5bee489a3249c7ca62d4897bbe679ffce811689.png)
+[Contexto 6](../../assets/originals/640013fbccd62fd22cb0030668625418f1fa112091806d145e350aec6065a8ba.png)
+[Contexto 7](../../assets/originals/9b0763abf3479c6f2866256924cd0ab20fda9f667db89b77250d3d3db2ff5147.png)
+[Contexto 8](../../assets/originals/6b74a25886e730c4869b4785170113ef509df7b522be2768ebe94ab6d5b10606.png)
+
