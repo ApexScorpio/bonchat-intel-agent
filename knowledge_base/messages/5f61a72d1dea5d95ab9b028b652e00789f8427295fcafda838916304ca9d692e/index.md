@@ -15677,3 +15677,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2515e705ba0cd28f719fc6f7312d8b5c6ce6d3a059ae5ec2d89fb98d07f8e651.png)
 [Contexto 8](../../assets/originals/7e3af43f7331491baa6af724cc0ecdd8f761fd27f7d1577343a07b8aaf59cebd.png)
 
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/4acd1549c28aef4bc7a5c8650a119b8cb85d743fa44b72ee11c04502966de611.png)
+
+```text
+marcia almeida, [2026.12.27 16:07]
+C
+
+Eliana, [2026.12.27 16:07]
+c
+
+Patricia A, [2026.12.27 16:07]
+C
+
+ira, [2026.12.27 16:07]
+b
+
+Neca, [2026.12.27 16:07]
+c
+
+Elaine, [2026.12.27 16:07]
+c
+
+Mary B., [2026.12.27 16:07]
+c
+
+Daisy, [2026.12.27 16:07]
+C
+
+Carlos Brandão, [2026.12.27 16:07]
+c
+
+ANELIZA RODRIGUES, [2026.12.27 16:07]
+C
+
+monteiro dos reis, [2026.12.27 16:07]
+C
+
+castanheira, [2026.12.27 16:07]
+c
+
+Neia, [2026.12.27 16:07]
+C
+
+marinho, [2026.12.27 16:07]
+c
+
+Ferr.:, [2026.12.27 16:07]
+C
+
+Karyn, [2026.12.27 16:07]
+c
+
+Raphael Finotti, [2026.12.27 16:07]
+c
+
+mariocosta, [2026.12.27 16:07]
+C
+
+figueira, [2026.12.27 16:07]
+c
+
+Ana Clara, [2026.12.27 16:07]
+b
+
+YuliaChu, [2026.12.27 16:07]
+C
+
+Di@n@ Ferreir@💖, [2026.12.27 16:07]
+c
+
+Iwurgue, [2026.12.27 16:07]
+c
+
+Joana Figueira, [2026.12.27 16:07]
+c
+
+Elisabete Fernanda, [2026.12.27 16:07]
+c
+
+Daniela, [2026.12.27 16:07]
+c
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e3af43f7331491baa6af724cc0ecdd8f761fd27f7d1577343a07b8aaf59cebd.png)
+[Contexto 2](../../assets/originals/bb2983726b4225e366a0d12c8ef4b0ae8fd4931ac05dd03c19da0391ad8938c2.png)
+[Contexto 3](../../assets/originals/ad40c7bb03de9241dc789c4b2db30e0ed2f753a13524399ba4c5d48fa802e32e.png)
+[Contexto 4](../../assets/originals/bc0f090ef4e0ce86e10c576c876a0574172cf11e3461ce01c308ecc7475d258d.png)
+[Contexto 5](../../assets/originals/2513340346832a45fe3ad4e9efb3043525447e82a1382ea1d72defcdda4b2a77.png)
+[Contexto 6](../../assets/originals/69d2cfb8711696a68f085174aba74ba52f2d71575d0a464ed964347412db63fd.png)
+[Contexto 7](../../assets/originals/c04dabb0963f9370cd62486a4393cffbc6dcaf9dcad07fc347156e66c59eb787.png)
+[Contexto 8](../../assets/originals/4acd1549c28aef4bc7a5c8650a119b8cb85d743fa44b72ee11c04502966de611.png)
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/7d7788a35e7149a4a63c6f41a1a5507117a2f6d08c2b32188096fb6d1502886b.png)
+
+```text
+Anabela Pires, [2026.12.27 16:05]
+Não
+
+TIMI, [2026.12.27 16:05]
+O objetivo final do nosso trabalho árduo é ter uma vida melhor, mais tempo livre e confiança para enfrentar o futuro.
+
+TIMI, [2026.12.27 16:06]
+Se hoje tivesse 100 dólares na mão, o que escolheria fazer?
+
+TIMI, [2026.12.27 16:06]
+A. Desfrutar de um jantar farto com a família.
+B. Guardar como fundo de emergência para o futuro.
+C. Aprender uma nova competência que possa aumentar o rendimento.
+
+Pires, [2026.12.27 16:07]
+C
+
+Ferr.:, [2026.12.27 16:07]
+Ok
+
+Ilto, [2026.12.27 16:07]
+c
+
+Alicia, [2026.12.27 16:07]
+C
+
+Jacyra Sebastião, [2026.12.27 16:07]
+C
+
+Ricardo Fernandes, [2026.12.27 16:07]
+c
+
+Juliana, [2026.12.27 16:07]
+c
+
+Karollayne, [2026.12.27 16:07]
+c
+
+marcia almeida, [2026.12.27 16:07]
+C
+
+Eliana, [2026.12.27 16:07]
+c
+
+Patricia A, [2026.12.27 16:07]
+C
+
+ira, [2026.12.27 16:07]
+b
+
+Neca, [2026.12.27 16:07]
+c
+
+Elaine, [2026.12.27 16:07]
+c
+
+Mary B., [2026.12.27 16:07]
+c
+
+Daisy, [2026.12.27 16:07]
+C
+
+Carlos Brandão, [2026.12.27 16:07]
+c
+
+ANELIZA RODRIGUES, [2026.12.27 16:07]
+C
+
+monteiro dos reis, [2026.12.27 16:07]
+C
+
+castanheira, [2026.12.27 16:07]
+c
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4acd1549c28aef4bc7a5c8650a119b8cb85d743fa44b72ee11c04502966de611.png)
+[Contexto 2](../../assets/originals/b55bb1d7011c86c31bfc593171541e0281bc612c67bff7eacc001c0bf97e583e.png)
+[Contexto 3](../../assets/originals/caa54fda162367096ebab50d68a642b4f41a22027e105ea5fe49ce348197ae45.png)
+[Contexto 4](../../assets/originals/dea7f9e5bdbfcfcac0cab76ad38983c469260d7edb8c7235efe448d64fbafacb.png)
+[Contexto 5](../../assets/originals/e42721b90c4f618c0d17e30fdbed1bfc8ab9a6b585c5f691ba85afca6119436d.png)
+[Contexto 6](../../assets/originals/1d6459bddb4866bf9ba8be81a0ea892587fd56e5bcdac4ef4d516e4066a044fd.png)
+[Contexto 7](../../assets/originals/1417ae7de4a0a123786cb255e51b924215afc08ccefce7ade4edf0e2d227cbf9.png)
+[Contexto 8](../../assets/originals/7d7788a35e7149a4a63c6f41a1a5507117a2f6d08c2b32188096fb6d1502886b.png)
+
