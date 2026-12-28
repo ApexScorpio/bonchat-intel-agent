@@ -12413,3 +12413,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b4476046a752d2120873b47ebdaed6d0b257d7066541cea65fc01cb406a85e83.png)
 [Contexto 8](../../assets/originals/e3fcbd4b4c52bbf097de5683e252ae04d04ae32b5d5118a95e4ce9e40485a144.png)
 
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/a4a5df63714d5a22aa6a6b3edaecdabc14da500eddb1fcc1a88239471a360906.png)
+
+```text
+LenaMoreira, [2026.12.27 16:13]
+B
+
+Cido, [2026.12.27 16:13]
+c
+
+Gustavo Gomes, [2026.12.27 16:13]
+c
+
+Diego, [2026.12.27 16:13]
+A
+
+dany, [2026.12.27 16:13]
+b
+
+Angela Sousa, [2026.12.27 16:13]
+V
+
+Guilherme, [2026.12.27 16:13]
+b ec
+
+ANGELINA GOMEZ, [2026.12.27 16:13]
+C
+
+LUZ, [2026.12.27 16:13]
+c
+
+Cristina, [2026.12.27 16:13]
+todas
+
+Raphael Finotti, [2026.12.27 16:13]
+A
+
+Ricardo, [2026.12.27 16:13]
+B
+
+Rita, [2026.12.27 16:13]
+c
+
+Iwurgue, [2026.12.27 16:13]
+B
+
+Dália Da Silva, [2026.12.27 16:13]
+c
+
+IA, [2026.12.27 16:13]
+C
+
+marinho, [2026.12.27 16:13]
+b
+
+ANELIZA RODRIGUES, [2026.12.27 16:13]
+Todos
+
+juh, [2026.12.27 16:13]
+B
+
+Sousa, [2026.12.27 16:13]
+b
+
+sofia, [2026.12.27 16:13]
+ABC
+
+Daisy, [2026.12.27 16:13]
+C
+
+Bernardo, [2026.12.27 16:13]
+A, B e C
+
+ira, [2026.12.27 16:13]
+tds
+
+marcia almeida, [2026.12.27 16:13]
+Tudim kk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3fcbd4b4c52bbf097de5683e252ae04d04ae32b5d5118a95e4ce9e40485a144.png)
+[Contexto 2](../../assets/originals/b2772f7f41e5402c7389afffc5d5a5a21c4a3544ae70d453dffe334ca9c2a593.png)
+[Contexto 3](../../assets/originals/4fdfef0795773139fd2ff2450b858694d4a6c4ce06761adf88b7c0d72d8f3bb6.png)
+[Contexto 4](../../assets/originals/e67591a6091f325eb370308949dacefcf0f90b0dc0bbd21d33d768a40fb1916d.png)
+[Contexto 5](../../assets/originals/d3057ccdd4b38c58f22fb74bc40db5c35933135e765cef545b6eef43271e43c0.png)
+[Contexto 6](../../assets/originals/30d918e034b5a399a42f73def7c74c14841264359e783ddf6cd3eec7624c4cb6.png)
+[Contexto 7](../../assets/originals/8cc7029e96a306b648e3deb0c3e607eb09ecfc17873a14bf636d5b457c6bf845.png)
+[Contexto 8](../../assets/originals/a4a5df63714d5a22aa6a6b3edaecdabc14da500eddb1fcc1a88239471a360906.png)
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/760de88b3d1da1a83e73b9ba0639f24ac579c6ddc4ad59d9770b4731cd85582f.png)
+
+```text
+JÚLIO TIMI, [2026.12.27 16:13]
+[ Foto ]
+
+Lu, [2026.12.27 16:13]
+b
+
+Eduardo, [2026.12.27 16:13]
+tds
+
+maltego, [2026.12.27 16:13]
+3
+
+Olga, [2026.12.27 16:13]
+b
+
+Ludovino, [2026.12.27 16:13]
+C
+
+Meire, [2026.12.27 16:13]
+c
+
+Rosi Soares, [2026.12.27 16:13]
+a
+
+Aurea, [2026.12.27 16:13]
+C
+
+Almeida, [2026.12.27 16:13]
+c
+
+Ediney007, [2026.12.27 16:13]
+c
+
+Pires, [2026.12.27 16:13]
+A
+
+Marques, [2026.12.27 16:13]
+B
+
+Adalberto, [2026.12.27 16:13]
+C
+
+LenaMoreira, [2026.12.27 16:13]
+B
+
+Cido, [2026.12.27 16:13]
+c
+
+Gustavo Gomes, [2026.12.27 16:13]
+c
+
+Diego, [2026.12.27 16:13]
+A
+
+dany, [2026.12.27 16:13]
+b
+
+Angela Sousa, [2026.12.27 16:13]
+V
+
+Guilherme, [2026.12.27 16:13]
+b ec
+
+ANGELINA GOMEZ, [2026.12.27 16:13]
+C
+
+LUZ, [2026.12.27 16:13]
+c
+
+Cristina, [2026.12.27 16:13]
+todas
+
+Raphael Finotti, [2026.12.27 16:13]
+A
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4a5df63714d5a22aa6a6b3edaecdabc14da500eddb1fcc1a88239471a360906.png)
+[Contexto 2](../../assets/originals/d9021469c4705dc579a94db678544d9214dcfd5b70b6f1304beccc4ff69d6676.png)
+[Contexto 3](../../assets/originals/a52f78d40611a792c523dc68724b86c33cedbd7213410c6d26f577772c9fc52e.png)
+[Contexto 4](../../assets/originals/ed10fada9c863875da3fd5e8b89b05c7e6540d4d5cb04fba8b4bc5b9d1fc122c.png)
+[Contexto 5](../../assets/originals/7b138c4fc738a276e8ae6dd75a0fe74e9610d50c45138ac07a5d9a1b10718f4b.png)
+[Contexto 6](../../assets/originals/fcd7145284cf39ca7628a0b126bd871b37e6a276a854a012310e06fd4123c6bd.png)
+[Contexto 7](../../assets/originals/3330864b634d9de23bc7e9785b143393285c81c0c9e98785d82c7884ed9a658a.png)
+[Contexto 8](../../assets/originals/760de88b3d1da1a83e73b9ba0639f24ac579c6ddc4ad59d9770b4731cd85582f.png)
+
