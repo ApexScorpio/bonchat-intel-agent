@@ -4115,3 +4115,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2404ed6c819800219b8e7b4efa29e94b0cdf1593ba1401c50fe7cf12e7c5bd0b.png)
 [Contexto 8](../../assets/originals/94ec4bc176c4532319b8d0780aeafc9b8f2c35555138fdf8ede82e7cf32bab9a.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/aef6c8900f1f8ad35321f8c6c6d75f867a2c9004bbc94014fcf178aa86904f4b.png)
+
+```text
+Rui, [2026.12.27 21:01]
+[ Foto ]
+
+catia, [2026.12.27 21:01]
+presente
+
+Miguel, [2026.12.27 21:01]
+boa noite, presente
+
+Rui, [2026.12.27 21:01]
+[ Foto ]
+
+Sónia Santos, [2026.12.27 21:01]
+presente
+
+Edgar Granado, [2026.12.27 21:01]
+boa noite
+
+manoel, [2026.12.27 21:01]
+Presente
+
+Gloria, [2026.12.27 21:01]
+boa tarde
+
+Sofia, [2026.12.27 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94ec4bc176c4532319b8d0780aeafc9b8f2c35555138fdf8ede82e7cf32bab9a.png)
+[Contexto 2](../../assets/originals/0d15bb1c9909ae6c608e1be4cfc4ef91099c3e15c02b5d49f75b837d33222dd3.png)
+[Contexto 3](../../assets/originals/a279b7cbcac98526a355e1ddea119d4f17042c3f0a047a04f2c15bca421f5115.png)
+[Contexto 4](../../assets/originals/8f6e20976955943f1a9832e4cd6776da4e5f2ec80fae72a46d6a14d73d95c08b.png)
+[Contexto 5](../../assets/originals/77d2892b11c3a5d92e3fadfabbf43a6c83cb4bac85f2c99152c8db854e5a5fd7.png)
+[Contexto 6](../../assets/originals/12f54bef6219801253e803974d8ab119b924a9158a9ea41d6bcfd5d2f98f2548.png)
+[Contexto 7](../../assets/originals/47c0729652572da8e7166c015cf50aeb7256382c1eaf5414daa4a871701c6615.png)
+[Contexto 8](../../assets/originals/33be265732b90f115c8a650e317d78bc420dd5687d4f4040d12a8fca8d3d5767.png)
+[Contexto 9](../../assets/originals/aef6c8900f1f8ad35321f8c6c6d75f867a2c9004bbc94014fcf178aa86904f4b.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ed234cfc98e5e385bc7a4ea4a1308edc86b3601c39f6ea73ea50506298e3a785.png)
+
+```text
+Luciana Monteiro, [2026.12.27 20:58]
+boa noite
+
+costa, [2026.12.27 20:59]
+Boa noite
+
+Teresa, [2026.12.27 20:59]
+[ Vídeo ]
+
+Marie, [2026.12.27 20:59]
+Olá boa noite a todos
+
+leandro, [2026.12.27 20:59]
+presente
+
+Faber, [2026.12.27 21:00]
+Boa noite
+
+Gabriel Freitas, [2026.12.27 21:00]
+🫡
+
+Teresa, [2026.12.27 21:00]
+Sou a Teresa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Rui, [2026.12.27 21:01]
+[ Foto ]
+
+catia, [2026.12.27 21:01]
+presente
+
+Miguel, [2026.12.27 21:01]
+boa noite, presente
+
+Rui, [2026.12.27 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aef6c8900f1f8ad35321f8c6c6d75f867a2c9004bbc94014fcf178aa86904f4b.png)
+[Contexto 2](../../assets/originals/d1c060ab10f7764c6361f24efc621af193b51bb0e9725c93815341a7482f0e0e.png)
+[Contexto 3](../../assets/originals/3e825bc55bb2ea89e04a5d7eef651b0ecbcf451fb69a318b3677e9068ed819e1.png)
+[Contexto 4](../../assets/originals/4042a9373c076fc9be09f5eb1d3f588ec54886615196d766accb514e9f1935f0.png)
+[Contexto 5](../../assets/originals/d5791b6716902b289de41d1c544f256a01ec3acbd888c3be43f908180b4998a5.png)
+[Contexto 6](../../assets/originals/991eb57e738408af8763d150bf7c4399046d36d91eb300d814feaab3f8219007.png)
+[Contexto 7](../../assets/originals/68a47c18d16d6670c488c839b2004b474aa43114b5eeab94f184f30cd2d49d85.png)
+[Contexto 8](../../assets/originals/ed234cfc98e5e385bc7a4ea4a1308edc86b3601c39f6ea73ea50506298e3a785.png)
+
