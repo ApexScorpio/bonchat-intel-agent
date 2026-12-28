@@ -22668,3 +22668,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb980afb421c63313cace4bf373c07f8585651688f8329b8c8cdb4cfec61d628.png)
 [Contexto 8](../../assets/originals/f51680c5f77bf587c3584e450bba38435c7bfef1377edbe74d218300dec75c75.png)
 
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/393830e34c17dccfed3e05b9414960bdc6d28f760466269e68aa11c62106d516.png)
+
+```text
+miss, [2026.12.27 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.27 12:59]
+Booom dia a todos!!!!
+
+maria neves, [2026.12.27 13:00]
+😊
+
+Meire, [2026.12.27 13:00]
+[ Foto ]
+
+TIMI, [2026.12.27 13:00]
+Parabéns, recebeu uma recompensa de 500 USDT.❤️❤️❤️❤️❤️
+
+miss, [2026.12.27 13:00]
+Sou a miss e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 50 USDT 200 USDT 500 USDT
+
+Recompensa acumulada de hoje 945 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f51680c5f77bf587c3584e450bba38435c7bfef1377edbe74d218300dec75c75.png)
+[Contexto 2](../../assets/originals/fb10d771254841aec0af9fdd3213d469e2b36a09f01b9f86016ac962a793bd9b.png)
+[Contexto 3](../../assets/originals/a7cddf41e4b728b87de5d9fcc060782bfaa380a245b8a9a2091f7f3bd9a8a3bc.png)
+[Contexto 4](../../assets/originals/de4d55d5cce8f832cbda44defe30cea40655f51aefa10251d349c317bbebc9c9.png)
+[Contexto 5](../../assets/originals/433052b25982c7ec12e6fc33113f1ca7cd857770b9624f87bd4265450b3d8447.png)
+[Contexto 6](../../assets/originals/df506efc6b697d3ba539f7e48db547e3077acf5e14ea4ef78c78a8a01f4fbfde.png)
+[Contexto 7](../../assets/originals/2c179fff7cf5c648134a572c8df50534e2495eca4748b6bf9320b3b0a344083e.png)
+[Contexto 8](../../assets/originals/393830e34c17dccfed3e05b9414960bdc6d28f760466269e68aa11c62106d516.png)
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/cd597b654e85522bebb175caf80e95b0f7289c4928b79371e92a401950497ff8.png)
+
+```text
+David, [2026.12.27 12:59]
+bom dia
+
+miss, [2026.12.27 12:59]
+[ Foto ]
+
+miss, [2026.12.27 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.27 12:59]
+Booom dia a todos!!!!
+
+maria neves, [2026.12.27 13:00]
+😊
+
+Meire, [2026.12.27 13:00]
+[ Foto ]
+
+TIMI, [2026.12.27 13:00]
+Parabéns, recebeu uma recompensa de 500 USDT.❤️❤️❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/393830e34c17dccfed3e05b9414960bdc6d28f760466269e68aa11c62106d516.png)
+[Contexto 2](../../assets/originals/163b88b49cdbc15808be379d5f6a2d1e166f6bd919f82c846b19ecc9058e4295.png)
+[Contexto 3](../../assets/originals/2db79caa5e6adc3c57391bb74d2cec01579b98703bb40702f15b34e829e9a428.png)
+[Contexto 4](../../assets/originals/10d2092ded4fe90a65f68f41dab8248162da5135708e75d53aed706ddbb65e2a.png)
+[Contexto 5](../../assets/originals/7c9f04e75651dada7ff7a1ae57e0d225ac2b668e7b141bffc2d68ef69e4de78a.png)
+[Contexto 6](../../assets/originals/5a9fbdb6cb1bee6567cc207eb86c2048fdd237b218e895125cbdd9f3fea904f0.png)
+[Contexto 7](../../assets/originals/04788a722602ffe273f3e887228847afe4dfefcf9e0c55781fae0cb3d9d2551a.png)
+[Contexto 8](../../assets/originals/cd597b654e85522bebb175caf80e95b0f7289c4928b79371e92a401950497ff8.png)
+
