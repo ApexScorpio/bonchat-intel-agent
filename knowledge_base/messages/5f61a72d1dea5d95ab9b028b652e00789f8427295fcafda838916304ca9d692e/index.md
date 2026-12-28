@@ -12058,3 +12058,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92b75881d6517fd8f3c2f5375b99cc707735a617a05c1f8a556693d48c16e000.png)
 [Contexto 8](../../assets/originals/695a363984e029c3a65224cb209853cda45ff956a2bd11e65a60540a0ca66f97.png)
 
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/38e2e70298a1ba0dc1a332180a604b633a5ea8eb04ed59aa8914d6d254c0f728.png)
+
+```text
+Jadhy, [2026.12.27 16:13]
+todas
+
+edmundosacuienga, [2026.12.27 16:13]
+B
+
+eddycosta, [2026.12.27 16:13]
+C
+
+mariocosta, [2026.12.27 16:13]
+A; B; C
+
+Fénix Infinity, [2026.12.27 16:13]
+as 3
+
+Jessé, [2026.12.27 16:13]
+c
+
+Heverton, [2026.12.27 16:13]
+A,B,C
+
+Costa, [2026.12.27 16:13]
+B
+
+figueira, [2026.12.27 16:13]
+mas em geral todas
+
+juliana, [2026.12.27 16:13]
+todas
+
+Cristina, [2026.12.27 16:13]
+B
+
+silva, [2026.12.27 16:13]
+ABC
+
+Victor Bruno, [2026.12.27 16:13]
+B
+
+Kaue, [2026.12.27 16:13]
+c
+
+PADRINHO, [2026.12.27 16:13]
+B
+
+Tononi, [2026.12.27 16:13]
+b
+
+Marcia Prietsch, [2026.12.27 16:13]
+c
+
+Mariovic, [2026.12.27 16:13]
+b
+
+camelia, [2026.12.27 16:13]
+c
+
+Omar, [2026.12.27 16:13]
+[ Foto ]
+
+Omar, [2026.12.27 16:13]
+[ Foto ]
+
+marcela, [2026.12.27 16:13]
+todas
+
+Cristian, [2026.12.27 16:13]
+todas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b42120026a9f328e4a3162b4d8939c9add17412cfca94349699d5a0204ec466.png)
+[Contexto 2](../../assets/originals/fd34dc6cef5a0c178c53bae670caa57f014f24bb96067cb935f456eaa5480060.png)
+[Contexto 3](../../assets/originals/ce44dcce7a2bd74458f4471166d90efea06b376381bbb939195804ea593fcede.png)
+[Contexto 4](../../assets/originals/6231fdf7a2ff12e232ef193cab4191353df0063ff6d445cca9810d4a542637c6.png)
+[Contexto 5](../../assets/originals/16e9859d8617e5c31802e24a546f62e1ba4a0ff31611ea3c00fa6a3895872a4d.png)
+[Contexto 6](../../assets/originals/4002e04012f3d7b2bb8c8657b048d37deb21dadef60520f1a1d9ae2a42e014b2.png)
+[Contexto 7](../../assets/originals/0691eff7246f1616f2f030f78ca71f8776cbb975ae460f7b8102a3fe5005e169.png)
+[Contexto 8](../../assets/originals/38e2e70298a1ba0dc1a332180a604b633a5ea8eb04ed59aa8914d6d254c0f728.png)
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/e0887af36e9921dbdebcbb5af0fde9485a6ce85ffb0a0eaa11c18cbbe2b723aa.png)
+
+```text
+Richar, [2026.12.27 16:13]
+a, b e c
+
+António Gomes, [2026.12.27 16:13]
+A, B, C
+
+Miguel, [2026.12.27 16:13]
+abc
+
+Semedo, [2026.12.27 16:13]
+c
+
+Mariana, [2026.12.27 16:13]
+C
+
+Priscila, [2026.12.27 16:13]
+b
+
+Ludovina Sassa, [2026.12.27 16:13]
+b
+
+Madalena Jaime, [2026.12.27 16:13]
+SB
+
+simone, [2026.12.27 16:13]
+C
+
+ARL &ALA&JP, [2026.12.27 16:13]
+a
+
+Ana Silva, [2026.12.27 16:13]
+c
+
+Snejana, [2026.12.27 16:13]
+B
+
+Sirius, [2026.12.27 16:13]
+b
+
+Marcelino, [2026.12.27 16:13]
+c
+
+Jadhy, [2026.12.27 16:13]
+todas
+
+edmundosacuienga, [2026.12.27 16:13]
+B
+
+eddycosta, [2026.12.27 16:13]
+C
+
+mariocosta, [2026.12.27 16:13]
+A; B; C
+
+Fénix Infinity, [2026.12.27 16:13]
+as 3
+
+Jessé, [2026.12.27 16:13]
+c
+
+Heverton, [2026.12.27 16:13]
+A,B,C
+
+Costa, [2026.12.27 16:13]
+B
+
+figueira, [2026.12.27 16:13]
+mas em geral todas
+
+juliana, [2026.12.27 16:13]
+todas
+
+Cristina, [2026.12.27 16:13]
+B
+
+silva, [2026.12.27 16:13]
+ABC
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38e2e70298a1ba0dc1a332180a604b633a5ea8eb04ed59aa8914d6d254c0f728.png)
+[Contexto 2](../../assets/originals/3c0c20b391b5eae36a0684554194f5cea1f1cbe90b501cb97dfeb96098691da9.png)
+[Contexto 3](../../assets/originals/718e603ca29c9f5a1402597ae4f5cbd95e0e78f1ed9d4ffa8eb0360e2697a06f.png)
+[Contexto 4](../../assets/originals/aafcdf01c1531263bd5802b33bc38161eb51daddd921fd6f0c0ca2704fe762ee.png)
+[Contexto 5](../../assets/originals/8349b98c28a118f2b226e874c3c86edb601dff2e7a5e36ee9c543bbf02d8f50c.png)
+[Contexto 6](../../assets/originals/992b8a879006638555a140101674f8e19280398de23a568557a3147638ef448f.png)
+[Contexto 7](../../assets/originals/49f2fe51595a798e4ebd78238d6a9ab0f2044570fd6cdcb0f64c91456a6bc98c.png)
+[Contexto 8](../../assets/originals/e0887af36e9921dbdebcbb5af0fde9485a6ce85ffb0a0eaa11c18cbbe2b723aa.png)
+
