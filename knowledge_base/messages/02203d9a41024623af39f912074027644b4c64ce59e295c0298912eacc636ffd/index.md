@@ -6642,3 +6642,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92bcf065e16e6d7c7a6daad1a54826f56b37ddf1bf938c36e65d15caef587919.png)
 [Contexto 8](../../assets/originals/6f4d567f48bce22b9821af646043cb05416b297385e25d80d1369ad0fb5a6baf.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/851ab2fecf7dddcb0455548dea87ec8b325555b3af88ec6744cf0a15cf6ab176.png)
+
+```text
+Avelina Cobn8, [2026.12.27 19:16]
+bem bom
+
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 19:19]
+.
+
+Elina, [2026.12.27 19:22]
+[ Foto ]
+
+Silvio, [2026.12.27 19:23]
+[ Foto ]
+
+Lilia, [2026.12.27 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f4d567f48bce22b9821af646043cb05416b297385e25d80d1369ad0fb5a6baf.png)
+[Contexto 2](../../assets/originals/6ef00f2a55e2401e6f02f42d8b344215e5d2725b4c8b885eaa9c0eff2117ea7f.png)
+[Contexto 3](../../assets/originals/47896ad30b63ff7c02fdfd2e9562eda15063e03146099048d4caffab8f918e15.png)
+[Contexto 4](../../assets/originals/70a1eb8e398f2d4ecbae3cf151b93925702ef89fa2211613e55e5909e6c97cf0.png)
+[Contexto 5](../../assets/originals/9777cade107d5d9e8c12d29733816bff8c3220a94cb18b64ed34bb0ab80ab6d1.png)
+[Contexto 6](../../assets/originals/5b11e3f85182a954c50ee60171ec281945fdd287eb636c8e564cdef3ec1e807b.png)
+[Contexto 7](../../assets/originals/8e937cc2da3c7655eb9e7cecde5218fed8ab3d8b1f6262c73809fd57e93edf16.png)
+[Contexto 8](../../assets/originals/851ab2fecf7dddcb0455548dea87ec8b325555b3af88ec6744cf0a15cf6ab176.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/92f7c2d39e14e7cc89d3b5a5a72970a765526c493f94cc50fea410e68b00864d.png)
+
+```text
+TIMI, [2026.12.27 18:55]
+[ Foto ]
+
+TIMI, [2026.12.27 18:55]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+
+bruno silva, [2026.12.27 19:00]
+Boa noite
+
+Pardal, [2026.12.27 19:12]
+[ Arquivo : IMG_20261227_190825.jpg ]
+
+Pardal, [2026.12.27 19:12]
+Reembolso de 150$ feito  pelo Theodore referente ao sorteio do número da sorte 44.
+OBRIGADA THEODORE, OBRIGADA TIMI
+
+Avelina Cobn8, [2026.12.27 19:16]
+bem bom
+
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 19:19]
+.
+
+Elina, [2026.12.27 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/851ab2fecf7dddcb0455548dea87ec8b325555b3af88ec6744cf0a15cf6ab176.png)
+[Contexto 2](../../assets/originals/dff40b45b20e4f4b636b3efc70b7510ff0ca254ff8a15972eaecdace3686c284.png)
+[Contexto 3](../../assets/originals/ee5d2f380d6cbaab3963db122f1561d381fb62ba0f07e5f7b07f89f84b3736ab.png)
+[Contexto 4](../../assets/originals/8d88ad77f40912576d36209a1108e724546da42b4f554523401ce8c77d135520.png)
+[Contexto 5](../../assets/originals/2e568cb22a092776dada4f353deab4c6beb3c615c6058995af24d0b442281252.png)
+[Contexto 6](../../assets/originals/9b7be7d70ada08be92081844a7c38445401cb79db4c81bdd1c21d0d500a1fa3f.png)
+[Contexto 7](../../assets/originals/6a18abe043aaa2e2355bfb310831fea37a9cf48b7f493e6391fa320f5278e057.png)
+[Contexto 8](../../assets/originals/92f7c2d39e14e7cc89d3b5a5a72970a765526c493f94cc50fea410e68b00864d.png)
+
