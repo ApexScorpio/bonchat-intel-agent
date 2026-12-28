@@ -4013,3 +4013,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/51ff7c55609faabac538a37ff7e600ec3004f8bc160bdb5cf899c09f1c0dedd8.png)
 [Contexto 8](../../assets/originals/38535520ee4494dc67746d3ee625108249fe850d91d798921160ff2950aee934.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/866ff12d072d8685a5a5e9da63d4751825da8a7a2709268d92855fe8db3cd5b2.png)
+
+```text
+Aynara, [2026.12.27 21:01]
+presente ❤️
+
+Rui, [2026.12.27 21:01]
+[ Foto ]
+
+Yolanda, [2026.12.27 21:01]
+[ Foto ]
+
+Tyele, [2026.12.27 21:02]
+Presente
+
+Albino, [2026.12.27 21:02]
+Presente
+
+Yolanda, [2026.12.27 21:02]
+400.000.000
+Theodore
+
+Sofia, [2026.12.27 21:02]
+Já preparei os 100 USDT para o meu amigo e também lhe expliquei o processo de experiência do equipamento T4. Espero que tudo corra bem e que, no final, ele se junte à TIMI como parceiro.
+
+Rui, [2026.12.27 21:02]
+presente
+
+Pedro Tomas, [2026.12.27 21:02]
+Theodore melhor para sempre
+
+Rui, [2026.12.27 21:02]
+A minha equipa recebeu novamente um novo membro 😜
+
+Luids, [2026.12.27 21:03]
+presente
+
+Yolanda, [2026.12.27 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38535520ee4494dc67746d3ee625108249fe850d91d798921160ff2950aee934.png)
+[Contexto 2](../../assets/originals/fdde333e9866d3b1f9f687cf649240a197c3fa980d5e15bde66ec5eec14c4a0f.png)
+[Contexto 3](../../assets/originals/53504dc38ea31cf5fde2af54a8cfec77db6760e25d0ea7ee34c86a08f8f07730.png)
+[Contexto 4](../../assets/originals/05b741bdf6f39bd12f479a1f35284dbb89f0ee527896d3b9801c1fe3d5faf2f6.png)
+[Contexto 5](../../assets/originals/dc864419c7df9041fa6bcfbf03334509dbb4426055ed7e1d2fa6c3a0b2b1bbce.png)
+[Contexto 6](../../assets/originals/877afbcccd32312f55141d39f3eaf30b2218edbd704396c9b7feb9705ee66b79.png)
+[Contexto 7](../../assets/originals/f4f399cec1c1ed80e708dc53ef5502d147cca2fa081d7f8ada7975f91c9b9660.png)
+[Contexto 8](../../assets/originals/866ff12d072d8685a5a5e9da63d4751825da8a7a2709268d92855fe8db3cd5b2.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/94ec4bc176c4532319b8d0780aeafc9b8f2c35555138fdf8ede82e7cf32bab9a.png)
+
+```text
+Sónia Santos, [2026.12.27 21:01]
+presente
+
+Edgar Granado, [2026.12.27 21:01]
+boa noite
+
+manoel, [2026.12.27 21:01]
+Presente
+
+Gloria, [2026.12.27 21:01]
+boa tarde
+
+Sofia, [2026.12.27 21:01]
+[ Foto ]
+
+Isis Sobral, [2026.12.27 21:01]
+Boa noite
+
+Eduardo, [2026.12.27 21:01]
+presente
+
+Ana Rita, [2026.12.27 21:01]
+Boa noite
+
+Aynara, [2026.12.27 21:01]
+presente ❤️
+
+Rui, [2026.12.27 21:01]
+[ Foto ]
+
+Yolanda, [2026.12.27 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/866ff12d072d8685a5a5e9da63d4751825da8a7a2709268d92855fe8db3cd5b2.png)
+[Contexto 2](../../assets/originals/77928b39adff8d18f479b15653b5faaac268014f11a3715860ca0b91f0126990.png)
+[Contexto 3](../../assets/originals/eeaef36e68f0dceb3f9c1df77416f9c17252217de17bcf05f4260a36774c69f9.png)
+[Contexto 4](../../assets/originals/65dea67f0e69045b74e7cac0535a5c254414f8ee48867b4ef4a862004232747f.png)
+[Contexto 5](../../assets/originals/edc1b4d11a97ce514207d6afcdaefc7c294cedd3a012d27a2e1db2f5f307f725.png)
+[Contexto 6](../../assets/originals/764eba51abb3e1cbc23c4b6ead84e554c2eb8928ad71c122ceaf5aeb5d32f3f1.png)
+[Contexto 7](../../assets/originals/2404ed6c819800219b8e7b4efa29e94b0cdf1593ba1401c50fe7cf12e7c5bd0b.png)
+[Contexto 8](../../assets/originals/94ec4bc176c4532319b8d0780aeafc9b8f2c35555138fdf8ede82e7cf32bab9a.png)
+
