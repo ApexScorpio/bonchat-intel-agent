@@ -692,3 +692,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ffc0913fb385a38bd907bc5c6cbf0e8c53764dc9b48aa7563a09d75f4595d9c.png)
 [Contexto 8](../../assets/originals/6f7ede6ca53f7f6bafd7068aab6c3a77ada99cf6f87df4d10e5174dd88063a73.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0117345b11d8164a6bd2cd60b13871874712834d433c4b3aff55c2b0c290a17f.png)
+
+```text
+Aires, [2026.12.27 20:01]
+[ Foto ]
+
+Rita, [2026.12.27 20:02]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.27 20:02]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.27 20:02]
+Já não há?
+
+Aires, [2026.12.27 20:03]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.27 20:03]
+Pacote bem vindas?
+
+Aires, [2026.12.27 20:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:04]
+Cada pessoa só pode comprar o pacote de boas-vindas para novos membros uma vez. Como já comprou uma vez, não pode continuar a comprar.
+
+Rosana Sousa, [2026.12.27 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f7ede6ca53f7f6bafd7068aab6c3a77ada99cf6f87df4d10e5174dd88063a73.png)
+[Contexto 2](../../assets/originals/41ad3271906ea7e17d343b93b960d4fb20a013fee90dd451ee1f0083ec0e03e6.png)
+[Contexto 3](../../assets/originals/7e19708ecf29bfaae66c3f95af5214fbfe0ce46083bde864914f8abbc9e97796.png)
+[Contexto 4](../../assets/originals/d99baf21d1925f9f8d64e38dbc84d282bce9a217a9a5945490eb37e6ddbc529d.png)
+[Contexto 5](../../assets/originals/881e37bf1ef28df4036d9746fbc5bd9594c812c317774f3f5e59cddc5a6eb6ce.png)
+[Contexto 6](../../assets/originals/2e9db5720a82b08524a521b7c9149aa8f93d7fd69c5bb570b2a12477bc6db2e2.png)
+[Contexto 7](../../assets/originals/7bcbd13b6c28b06739b106bd69881c4fd054386e0f65378faf1486c2543456d1.png)
+[Contexto 8](../../assets/originals/0117345b11d8164a6bd2cd60b13871874712834d433c4b3aff55c2b0c290a17f.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3ebed536930f1a30d72ae0e9c9d257cec6ffcd7c96ee4458d2e8f370287efe5f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 19:59]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Guilherme, [2026.12.27 19:59]
+[ Foto ]
+
+Guilherme, [2026.12.27 20:00]
+[ Foto ]
+
+Guilherme, [2026.12.27 20:01]
+ajudei um colega a fazer o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.27 20:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:01]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  20 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Aires, [2026.12.27 20:01]
+[ Foto ]
+
+Rita, [2026.12.27 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0117345b11d8164a6bd2cd60b13871874712834d433c4b3aff55c2b0c290a17f.png)
+[Contexto 2](../../assets/originals/f5e46da9103961fdd22c76c88283e4c10be7b53724f981e96f2b445375ac2cbd.png)
+[Contexto 3](../../assets/originals/1402ed33e130daf662b363f4513b560f5bd3929f02f32727d6a343c80ff5a483.png)
+[Contexto 4](../../assets/originals/b0e52afb2914a0a0045f279953e00aa48743a7afbfd871dcc0667d6b0abde707.png)
+[Contexto 5](../../assets/originals/497a8deac0353e847488301b0889919e8079db7ee4e2f426bd618856434059a0.png)
+[Contexto 6](../../assets/originals/c7897a373623cb7bfcfce6d8622dc58f9209db8c1fc002409d3ee0260a276e7c.png)
+[Contexto 7](../../assets/originals/e0264504366c79aedd508b44e8756561d811d9d8de1823437deb5627c95957ee.png)
+[Contexto 8](../../assets/originals/3ebed536930f1a30d72ae0e9c9d257cec6ffcd7c96ee4458d2e8f370287efe5f.png)
+
