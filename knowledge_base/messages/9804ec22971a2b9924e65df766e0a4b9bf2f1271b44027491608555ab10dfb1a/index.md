@@ -22449,3 +22449,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d8e29b9ecea75204f3eef3aee5e44e5bd77955681515b654478ca229f73bc5ec.png)
 [Contexto 8](../../assets/originals/e684ccab4f266947f95f4582e275146a5b4b83124bbbac358d9c6255cc51241f.png)
 
+## Bloco 439
+
+[Imagem de contexto](../../assets/originals/1134f499db5304a937133b354b353c5049d97a6c3f2668d8f4d9abd9972b8bb0.png)
+
+```text
+TIMI, [2026.12.27 13:01]
+Antigamente, muitos parceiros juntaram-se à TIMI talvez a ganhar 1,8 USDT por dia com o dispositivo T1, ou 5 USDT por dia com o dispositivo T2, ou 13 USDT por dia com o dispositivo T3. Lembram-se de quanto tempo demoraram a subir para o dispositivo T4? Ou para o dispositivo T5?
+
+iris, [2026.12.27 13:02]
+6 meses
+
+liz, [2026.12.27 13:02]
+bom dia
+
+cDuarte, [2026.12.27 13:02]
+Muito
+
+Meire, [2026.12.27 13:02]
+lembro bem
+
+marinho, [2026.12.27 13:02]
+muito tempo
+
+Tortosa, [2026.12.27 13:02]
+muito
+
+Francisco, [2026.12.27 13:02]
+bom dia a todos
+
+Paulo Vitor, [2026.12.27 13:02]
+2 meses da t3 pra t4
+
+Laura, [2026.12.27 13:02]
+boa tarde
+
+Cristian, [2026.12.27 13:02]
+devia ser muito tempo
+
+kawã, [2026.12.27 13:02]
+1 mes
+
+Vitorino, [2026.12.27 13:02]
+eu muito tempo
+
+Erica e Ralf, [2026.12.27 13:02]
+1 mes t4 agora
+
+maria neves, [2026.12.27 13:02]
+6 meses
+
+TIMI, [2026.12.27 13:02]
+❤️❤️❤️❤️❤️
+
+ANELIZA RODRIGUES, [2026.12.27 13:02]
+Imagino
+
+Meire, [2026.12.27 13:02]
+eu comecei com 5 hoje ganho 30
+
+beto, [2026.12.27 13:02]
+Bom dia
+
+Simoes1974, [2026.12.27 13:02]
+sou recente aqui... cálculo que muito tempo
+
+OLIM, [2026.12.27 13:02]
+eu 1.8 por dia
+
+Amadeu, [2026.12.27 13:02]
+5 meses ou mais
+
+Jessica, [2026.12.27 13:02]
+6 messes
+
+Marilia, [2026.12.27 13:02]
+Bom dia
+
+TIMI, [2026.12.27 13:02]
+Acredito que, se começou com o dispositivo T1 ou T2, deve ter levado 4 a 5 meses a subir para o dispositivo T4 ou T5, não é verdade?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e684ccab4f266947f95f4582e275146a5b4b83124bbbac358d9c6255cc51241f.png)
+[Contexto 2](../../assets/originals/3e3bfddbd0d6237563f6f082b03cfe4455908409e50f4c5def3ab0087da5f397.png)
+[Contexto 3](../../assets/originals/260cc9850eb5641a2485431a07879e0f208260739315301bdcb165617cc62dc5.png)
+[Contexto 4](../../assets/originals/1f58f15594503da643715188215f4516c9f0574216e1ba20c9b66c5a805826d5.png)
+[Contexto 5](../../assets/originals/c42f0ea36632e520152dbbbc23f232c769919fbb40d4a33876302e0a02f278e2.png)
+[Contexto 6](../../assets/originals/0680e2a967bcab06bca909d317c312f2aea66799da59fd092f487b05d511e72e.png)
+[Contexto 7](../../assets/originals/6552124c8089c588bbf6b61b99b288719bd25c5625a6f73b8de5c0b43c59f9a7.png)
+[Contexto 8](../../assets/originals/1134f499db5304a937133b354b353c5049d97a6c3f2668d8f4d9abd9972b8bb0.png)
+
+## Bloco 440
+
+[Imagem de contexto](../../assets/originals/ff65fa7f0b6a9c4c1fd8e717fa90378a51da0e2df363fe37d2c6808e5a72e60d.png)
+
+```text
+Sónia Leal assistente, [2026.12.27 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:01]
+[ Foto ]
+
+TIMI, [2026.12.27 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.27 13:01]
+Antigamente, muitos parceiros juntaram-se à TIMI talvez a ganhar 1,8 USDT por dia com o dispositivo T1, ou 5 USDT por dia com o dispositivo T2, ou 13 USDT por dia com o dispositivo T3. Lembram-se de quanto tempo demoraram a subir para o dispositivo T4? Ou para o dispositivo T5?
+
+iris, [2026.12.27 13:02]
+6 meses
+
+liz, [2026.12.27 13:02]
+bom dia
+
+cDuarte, [2026.12.27 13:02]
+Muito
+
+Meire, [2026.12.27 13:02]
+lembro bem
+
+marinho, [2026.12.27 13:02]
+muito tempo
+
+Tortosa, [2026.12.27 13:02]
+muito
+
+Francisco, [2026.12.27 13:02]
+bom dia a todos
+
+Paulo Vitor, [2026.12.27 13:02]
+2 meses da t3 pra t4
+
+Laura, [2026.12.27 13:02]
+boa tarde
+
+Cristian, [2026.12.27 13:02]
+devia ser muito tempo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1134f499db5304a937133b354b353c5049d97a6c3f2668d8f4d9abd9972b8bb0.png)
+[Contexto 2](../../assets/originals/8ab6ff02cee40874d892f80b7b486522b5ed1910a984223a458f1ebd5f25dfe6.png)
+[Contexto 3](../../assets/originals/b27469319c7293f60e6c1b6cb803feee42c665d88a53c443b3d068cdbbac19c2.png)
+[Contexto 4](../../assets/originals/87b0aa3aa915b62dbc09e323a444dfc249a3a9570e2e1ed0712b33c3d4679a43.png)
+[Contexto 5](../../assets/originals/9e72bf3cd0f7de38aca64f39eb993028594ab47daa2f02a933ea302fd63feaf5.png)
+[Contexto 6](../../assets/originals/fa11448d50778a47b5b6520f900c785b6edee55f9c8d53047554340fc924d1ca.png)
+[Contexto 7](../../assets/originals/a6e124597b2f89b87377db5882bbc6b8d8398dc35f14a9f224e40baa815cf991.png)
+[Contexto 8](../../assets/originals/ff65fa7f0b6a9c4c1fd8e717fa90378a51da0e2df363fe37d2c6808e5a72e60d.png)
+
