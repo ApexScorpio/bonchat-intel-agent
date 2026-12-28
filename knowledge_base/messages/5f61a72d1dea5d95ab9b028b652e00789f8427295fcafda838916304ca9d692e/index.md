@@ -407,3 +407,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/665a97cbcc1ed9dbf04a11de55ad564e143db2cb83af67cb929a160c2c43e4b0.png)
 [Contexto 8](../../assets/originals/6d1bc497e9a6ab23a474a69c7fcb5bc30c09858f4dbad8bc2abe916d40c250b0.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1a67b3a8609de0cca001ab91a1db5ab7eb8a9329f557cd6a83199e59800d73f1.png)
+
+```text
+Cida, [2026.12.27 22:26]
+[ Foto ]
+
+Thainá, [2026.12.27 22:26]
+vc coloca o vídeo nos status e na descrição vc coloca oque e para ser postado
+
+Cristiane, [2026.12.27 22:26]
+[ Foto ]
+
+Larissa da Silva, [2026.12.27 22:27]
+[ Vídeo ]
+
+Larissa da Silva, [2026.12.27 22:27]
+postei o vídeo
+
+Paula Nunes, [2026.12.27 22:27]
+Não há link para a live da inauguração?
+
+Denis Cabral, [2026.12.27 22:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d1bc497e9a6ab23a474a69c7fcb5bc30c09858f4dbad8bc2abe916d40c250b0.png)
+[Contexto 2](../../assets/originals/059ff3c2e5b4332ccfae74163eba32d15bf0668aa639f88b555d2b22b2696d25.png)
+[Contexto 3](../../assets/originals/29fef4210cfb89f716414560a9adaa003a0f3001af51ed15c60dd9496cbcb0ef.png)
+[Contexto 4](../../assets/originals/b80d2036add6918d5aa21914023939af57af27ba69eb0c7f9cfb518d17fe6f5d.png)
+[Contexto 5](../../assets/originals/5676b01078ed8028e98445c6ea28ed1fe4d71d9d62f71580d0fd5f8c89958ce6.png)
+[Contexto 6](../../assets/originals/cc02569efcf804d865bd6db0cb7877d83d91545bfd23234f54605898b0d9b33c.png)
+[Contexto 7](../../assets/originals/29a082bec8e898f0a523d5445997cc36b4bf6cc3ad3f1ad982d051e685f5df06.png)
+[Contexto 8](../../assets/originals/1a67b3a8609de0cca001ab91a1db5ab7eb8a9329f557cd6a83199e59800d73f1.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/3d315e404e8605de1c701310fef21ecac6b614d131fb484cf5908f429742cbd0.png)
+
+```text
+lucas, [2026.12.27 22:24]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:24]
+há ta
+
+lucas, [2026.12.27 22:25]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:25]
+Maia eu sou James Vick
+
+Íris Fernandes, [2026.12.27 22:25]
+Podes facultar-me por favor para dar aos meus membros do Brasil?
+
+Cida, [2026.12.27 22:26]
+[ Foto ]
+
+Thainá, [2026.12.27 22:26]
+vc coloca o vídeo nos status e na descrição vc coloca oque e para ser postado
+
+Cristiane, [2026.12.27 22:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b752bec9781313e2fbc597b2cabc03d95a0259538fb7d7874c919b8922d213e.png)
+[Contexto 2](../../assets/originals/b6fd3391fe3c080bd281111e1a66404dd9b61abb305843fa77b4d990a684e4c8.png)
+[Contexto 3](../../assets/originals/a5324cdbff3d535e80d2dde74532cf141e1879fe2d253e70bbc007c01d9a848e.png)
+[Contexto 4](../../assets/originals/20c1539ae54fd8ddd7c52097f4d307e8841d73c1cd0f03b4d0364c31d7f673ef.png)
+[Contexto 5](../../assets/originals/f34355fa70c335d65c0bbabf2629e8f4d07225a588b9edac14e3051ec7576c40.png)
+[Contexto 6](../../assets/originals/cb8b96e1796e30ab435d0cd5e9d50c69ac220aad804d6f05dec85cab75544cb3.png)
+[Contexto 7](../../assets/originals/82eabbbdbf0534da649b0ebb845d02e5bd6a409ded1e9523b5ffa6f07a61abc3.png)
+[Contexto 8](../../assets/originals/3d315e404e8605de1c701310fef21ecac6b614d131fb484cf5908f429742cbd0.png)
+
