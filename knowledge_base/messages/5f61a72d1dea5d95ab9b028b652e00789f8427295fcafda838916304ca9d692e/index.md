@@ -3865,3 +3865,73 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/9ef45dad5c033d844fe0ca37ca66c41503c76a37c1dedec4d5d86b7de338e6ab.png)
 [Contexto 9](../../assets/originals/9536688cbbc3bd80ba345db2393b36d243853fd34d29b1274d1da8b65c31233d.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/52a60fe688b7ba096c2d9561663d602a11f1851869ce97f36cb84cfa4f20a5cc.png)
+
+```text
+Fénix Infinity, [2026.12.27 21:03]
+[ Foto ]
+
+sobral, [2026.12.27 21:03]
+[ Foto ]
+
+Gustavo, [2026.12.27 21:04]
+[ Foto ]
+
+Gustavo, [2026.12.27 21:04]
+[ Foto ]
+
+Gustavo, [2026.12.27 21:04]
+Concluí a etapa de formação e recebi do meu gestor 3 pontos e 9 USDT como recompensa.
+
+Agradeço ao Theodore pelo apoio, pela orientação e pelo reconhecimento durante essa etapa de aprendizado e desenvolvimento.
+
+Eloisa, [2026.12.27 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9536688cbbc3bd80ba345db2393b36d243853fd34d29b1274d1da8b65c31233d.png)
+[Contexto 2](../../assets/originals/436c8f7667f9da5bf3a2fea2cd2eaed67c933d7109f98c5fdce0fc7ed123f43b.png)
+[Contexto 3](../../assets/originals/d8262cf2cc81d77145081a602504b86e150dd4dac93f1e5d102545a724881c16.png)
+[Contexto 4](../../assets/originals/bbd73a79e326ba519caf583125294dcb1bb29862b54fb83a0e93c015ef61506e.png)
+[Contexto 5](../../assets/originals/47980c14a4378145c93fc16b8ad91c4f29d9178398c0770b81338e79d9d82041.png)
+[Contexto 6](../../assets/originals/2b6da5cef1aaaef1f5321ef12987b85930b84ba8f0515a095f067f7a5e002a8e.png)
+[Contexto 7](../../assets/originals/e24f2df77c5e1e981ea94490cda29597c89c8c2d8ab2bd6e10ba29632b5d4833.png)
+[Contexto 8](../../assets/originals/52a60fe688b7ba096c2d9561663d602a11f1851869ce97f36cb84cfa4f20a5cc.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/b2906ea85480dfbb0be3cb7913340de722509298ed693005c6f19af626e8386e.png)
+
+```text
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Ineida, [2026.12.27 21:03]
+Presente
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 21:03]
+[ Foto ]
+
+sobral, [2026.12.27 21:03]
+[ Foto ]
+
+Gustavo, [2026.12.27 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52a60fe688b7ba096c2d9561663d602a11f1851869ce97f36cb84cfa4f20a5cc.png)
+[Contexto 2](../../assets/originals/7ee8582196cd7b24f550b212a9a32b273e0a5ea16d18be29d5d1eff73b98b351.png)
+[Contexto 3](../../assets/originals/5ecb4a95bd2f546bd7db292f91033ed7d3727099b28e072a8a67334c4f0ba045.png)
+[Contexto 4](../../assets/originals/fd33b8086c273f241b473f0a47effff6931c53e0f010847aa78966e4ef8891ab.png)
+[Contexto 5](../../assets/originals/e8b6d62ec6b8b34bc9fa297da9a43c8958535720066db3bae3223fae4fc4c9e7.png)
+[Contexto 6](../../assets/originals/1c79709d134824c3ea0b5b88ce782e67a72994a940662f44b12d12056cad6f1c.png)
+[Contexto 7](../../assets/originals/66f4e71bf2f4c30ea89efc2147b18823227d26c4770dd4badd13000b682a843f.png)
+[Contexto 8](../../assets/originals/b2906ea85480dfbb0be3cb7913340de722509298ed693005c6f19af626e8386e.png)
+
