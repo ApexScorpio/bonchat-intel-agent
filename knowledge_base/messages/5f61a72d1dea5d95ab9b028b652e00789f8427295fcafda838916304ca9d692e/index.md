@@ -3511,3 +3511,93 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/aabe2c73c2075050abd6257900c20ccc5431820da0f2ea6020a8f4c8312b57ed.png)
 [Contexto 10](../../assets/originals/2837a75d8ca4450751fe05d45c29fb8d2ae8c58e85c924da587613c431b1075e.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/237fc53ceab56f11656b540daf520f05c0916fd1c75e70fe973b8ff308391f20.png)
+
+```text
+TIMI, [2026.12.27 21:22]
+[ Vídeo ]
+
+Catarina, [2026.12.27 21:22]
+[ Foto ]
+
+costa, [2026.12.27 21:23]
+Olá boa noite
+
+Catarina, [2026.12.27 21:23]
+[ Foto ]
+
+maltego, [2026.12.27 21:23]
+🎉 Hoje alcancei uma grande conquista: consegui o meu primeiro membro da equipa!
+
+💰 Recebi uma comissão de **56 USDT** e ganhei **20 USDT na Roleta da Sorte**.
+
+🙏 Muito obrigado à Carla Loth pelo convite e ao meu gestor Alexey pelo apoio e acompanhamento.
+
+Vamos continuar a crescer juntos! 🚀
+
+maltego, [2026.12.27 21:23]
+[ Foto ]
+
+maltego, [2026.12.27 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2837a75d8ca4450751fe05d45c29fb8d2ae8c58e85c924da587613c431b1075e.png)
+[Contexto 2](../../assets/originals/36f0d35640395afef1680725a830de6ea8c188e7281586956c01a46a653da1b8.png)
+[Contexto 3](../../assets/originals/da72280e27880656d137409e8617379ae720f2cdb310430cfd3b4c8dfc5a9f13.png)
+[Contexto 4](../../assets/originals/2029102137d681ac3c1f35dcb8f915aae79c5e17b98cf66f3e9616879b576434.png)
+[Contexto 5](../../assets/originals/77e5ab6e764fe3804ca91304954a2691b9d311511fd6cd029acdf29a6fef9f27.png)
+[Contexto 6](../../assets/originals/1d83aaa173a62bbc84924cd1d6c9a5f68b2d7e4d15fec7f084d0f1c81d67d695.png)
+[Contexto 7](../../assets/originals/ff42718bf3accc4205a49fbf54cd815efc73ec72eb138c57b9cfce106a975bde.png)
+[Contexto 8](../../assets/originals/6a7737bfad084f51e5612722a9e29f73b37797177cf6c06713ed3a1ea52b6fa5.png)
+[Contexto 9](../../assets/originals/237fc53ceab56f11656b540daf520f05c0916fd1c75e70fe973b8ff308391f20.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/9e62a9b51e7689eb021be62d651387d5629cac429ce76da0206dd87e4f87be50.png)
+
+```text
+Rui, [2026.12.27 21:19]
+Excelente parabéns pela abertura da primeira loja de experiência 4S da TIMI no Brasil 👏🏻👏🏻
+
+priscila, [2026.12.27 21:20]
+Boa noite
+
+TIMI, [2026.12.27 21:21]
+[ Foto ]
+
+TIMI, [2026.12.27 21:21]
+[ Foto ]
+
+TIMI, [2026.12.27 21:22]
+[ Vídeo ]
+
+TIMI, [2026.12.27 21:22]
+[ Vídeo ]
+
+Catarina, [2026.12.27 21:22]
+[ Foto ]
+
+costa, [2026.12.27 21:23]
+Olá boa noite
+
+Catarina, [2026.12.27 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/237fc53ceab56f11656b540daf520f05c0916fd1c75e70fe973b8ff308391f20.png)
+[Contexto 2](../../assets/originals/3a2ca290b5fdf353ad7186e28d8b143e9a73ebeb02748672d0ed99f8905be0d6.png)
+[Contexto 3](../../assets/originals/38448cc9c1352e05879f5bda584f011733c7602b20d03500afc3f35d23a082f0.png)
+[Contexto 4](../../assets/originals/6f6a03da2fcb0401df2c36ac91e3473684a875feed2cf1a4c5026364b3ebdefe.png)
+[Contexto 5](../../assets/originals/2d38a067e651150c55c0e2ea0b0b29874896e2b8ab1d7ee4b59d4e9e4ef423ca.png)
+[Contexto 6](../../assets/originals/8ae62759218ff6424c072cf0e65c4de17d7e64e4b4401d975e1958fdc3a2b45f.png)
+[Contexto 7](../../assets/originals/4a5e964224150d4009b2fc276de06e851693ca13e5abc4f4388b27fe1f8a891a.png)
+[Contexto 8](../../assets/originals/fbfca7dbf7c988a9a3dac184cd9151e010acdb0a98a742b13698db2691fed2b6.png)
+[Contexto 9](../../assets/originals/9d1ab257a7082837a4920926b94ce9df7f769145910df168c9744b46e205dfab.png)
+[Contexto 10](../../assets/originals/c91d7d51596fb2b7b673ac032640d604ae931f34c78263319923dce685333299.png)
+[Contexto 11](../../assets/originals/9e62a9b51e7689eb021be62d651387d5629cac429ce76da0206dd87e4f87be50.png)
+
