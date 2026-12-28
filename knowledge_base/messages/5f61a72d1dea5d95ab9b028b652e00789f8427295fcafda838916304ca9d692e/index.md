@@ -6420,3 +6420,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/00122a75860401b9368735cb2d50e72439378a6beea0b29b6e14b5c4b1070ce9.png)
 [Contexto 8](../../assets/originals/15c6d26a446d9bb5ff772d2897cc4133b0c05ca590a29536e751f5cdf83f4cdb.png)
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/55e9e1a41d74cf9289505d72b56b930da6e8d306ae612e88ddf8acbcd399e861.png)
+
+```text
+Eduardo, [2026.12.27 19:38]
+[ Foto ]
+
+Sofia, [2026.12.27 19:38]
+[ Foto ]
+
+Sofia, [2026.12.27 19:38]
+Hoje ajudei o meu amigo a preparar 100 USDT para primeiro experimentar o equipamento T4 durante 3 dias e perceber bem as regras e os rendimentos reais. Depois de terminar a experiência, ele completa diretamente a diferença e compra o equipamento para se tornar parceiro. 👍
+
+Gidaca, [2026.12.27 19:41]
+Olá a todos! Sou o Gidalti.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi o bónus de 300 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Este bónus inclui a minha comissão de recrutamento, o prémio de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total do bónus: 615 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Fénix Infinity, [2026.12.27 19:44]
+Lucas boa tarde
+Relativamente ás Saudações existe um grande equívoco.
+É preciso ter calma, existe muitas pessoas novas que estão todos os dias a entrar e não sabem da dinâmica.
+Portanto vamos lá ter paciência e explicar como deve ser.
+1° É determinantemente proibido dar saudações no Grupo da,TIMI Mall.
+2° É Proibido dar saudações no meio das reunião e interacções.
+3° NÃO É PROIBIDO Saudar no início da reunião e nomeadamente despedir-se no final, contudo basta dizer 1 vez, se colocar uma imagem de apoio ao vosso Gestor melhor.
+4° Evitar o mais possível no meio da reunião não responder ao gestor e principalmente, perguntar se já saiu o código de resgate para além de mostrar que não está desde o início da reunião ou que está desatento, também mostra desrespeito por quem está e principalmente pelo Gestor, essa atitude é feia e a evitar a todo o custo.
+Bem haja a todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15c6d26a446d9bb5ff772d2897cc4133b0c05ca590a29536e751f5cdf83f4cdb.png)
+[Contexto 2](../../assets/originals/ea18dd7dea8d3019afa477459a2ea7e988f3b9e981328bcb779ed46b9f266c52.png)
+[Contexto 3](../../assets/originals/af72450d61771db50866ccca1c71f87d7f175e155fec5716f44dd419652a8ac2.png)
+[Contexto 4](../../assets/originals/c07702b50b920ca1ed4da0a46958a8e68bbfca97f804641f8bce3c2201d7e463.png)
+[Contexto 5](../../assets/originals/969f7dbcdd48d002b5909358ab39d3cd3def2c50623aa0b12006e4528f8cd6f5.png)
+[Contexto 6](../../assets/originals/c0b74368666d2af7eedd75d6e0e07d9109ac836280d50490ec7f19bb5966b7c2.png)
+[Contexto 7](../../assets/originals/41c676c9475abb5911ec970c180289becd263560cfbdb6653dee53ce1eae1ede.png)
+[Contexto 8](../../assets/originals/55e9e1a41d74cf9289505d72b56b930da6e8d306ae612e88ddf8acbcd399e861.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/56c75d005d2b52f5e10cb0dcc1f5a80ed5ae064ccc0a47154b374149cb504eff.png)
+
+```text
+Lucas Passos, [2026.12.27 19:31]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.27 19:33]
+olá
+
+Kevin, [2026.12.27 19:34]
+olá
+
+Francisco, [2026.12.27 19:35]
+boa noite
+
+TIMI, [2026.12.27 19:38]
+[ Foto ]
+
+TIMI, [2026.12.27 19:38]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🔥Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+
+Eduardo, [2026.12.27 19:38]
+[ Foto ]
+
+Sofia, [2026.12.27 19:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcfca4d667bb202cc42bb15b1e50568bf0a91c08371cd4937fb2f4ae2ee69dd6.png)
+[Contexto 2](../../assets/originals/e0e60dd8708f1c244bba618c441da520521ea330c445c3705ec783d6effe0b3d.png)
+[Contexto 3](../../assets/originals/467c441a42bc1162336ba939d73a0d76ce3deb074befd710be2ac1c1ead5b2d4.png)
+[Contexto 4](../../assets/originals/5aba6b84cac41a594cf1a2f207d6860c3ebb20a4acc22d3f5ad191ab10c0b3d9.png)
+[Contexto 5](../../assets/originals/2ba6ebb0394c8060e323ff81ff5fda0adaf9ad3c98c9cfe2463d97e2711c316a.png)
+[Contexto 6](../../assets/originals/52a8df2c3f8547cda62f31d28e1f78a43c76cb69450994db79d3c1de088fc7f1.png)
+[Contexto 7](../../assets/originals/77a5c09177d2a7d484c2e74e07e226330c1130fe9f0d2474602e446eeb15954c.png)
+[Contexto 8](../../assets/originals/56c75d005d2b52f5e10cb0dcc1f5a80ed5ae064ccc0a47154b374149cb504eff.png)
+
