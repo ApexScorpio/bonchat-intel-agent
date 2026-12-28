@@ -21248,3 +21248,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bb2bfc61323a5a33aa943a29b5f63edd318239959195d4df0fb6661fb127fcac.png)
 [Contexto 8](../../assets/originals/b62a0147037169a6b1d73eba9c918a9e6eec9ee83878316051542a7dd598d577.png)
 
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/ba22a4a70555bd48ab6d4259013025f7a7f3970e4e7b487f7c6f7e855980d111.png)
+
+```text
+Mary B., [2026.12.27 13:08]
+ninhum
+
+Agnalda, [2026.12.27 13:08]
+Trabalhar com tráfego pago
+
+Bertha Perez Machiz, [2026.12.27 13:08]
+timi
+
+Silva, [2026.12.27 13:08]
+quase nenhum
+
+Balde, [2026.12.27 13:08]
+Acho q não tem
+
+edmar, [2026.12.27 13:08]
+nao tem
+
+Denis Cabral, [2026.12.27 13:08]
+não conheço
+
+nuñez, [2026.12.27 13:08]
+nenhum
+
+Edu, [2026.12.27 13:08]
+poucos
+
+Flora, [2026.12.27 13:08]
+poucos
+
+YARA VARELA, [2026.12.27 13:08]
+nenhum
+
+Di@n@ Ferreir@💖, [2026.12.27 13:08]
+Na timi pode obter esse rendimento
+
+Iza, [2026.12.27 13:08]
+Só vir na TIMI
+
+Afelhado, [2026.12.27 13:08]
+Trader 😉
+
+Duda, [2026.12.27 13:08]
+timi
+
+Tiago, [2026.12.27 13:08]
+não conheço
+
+figueira, [2026.12.27 13:08]
+Quer dizer que a mas nao sao oara todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.27 13:08]
+em obra , restauração,  escritório,  depende
+
+António Gomes, [2026.12.27 13:08]
+T5 + Agente Nivel 1 = 1650 - 25% = 1237,50 USDT
+
+Jesselainy Quaresma, [2026.12.27 13:08]
+Timi
+
+Wilson, [2026.12.27 13:08]
+Poucos
+
+Alis, [2026.12.27 13:08]
+acho que nenhum
+
+Ncono, [2026.12.27 13:08]
+nenhum
+
+Kado, [2026.12.27 13:08]
+poucos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b62a0147037169a6b1d73eba9c918a9e6eec9ee83878316051542a7dd598d577.png)
+[Contexto 2](../../assets/originals/14a7df6a69e23181b8656321a3557f900c297465c386c08c5c6586954cc44d57.png)
+[Contexto 3](../../assets/originals/56c85aa9da58adf3665a51e976ef9b3d40ecbbcfac57ba1451e471ce0454cb6f.png)
+[Contexto 4](../../assets/originals/44014b53e22e428f4271afe25f1bc2a19ab0795af7bf9133bc9450aeb5e1f8f2.png)
+[Contexto 5](../../assets/originals/89088eac7cd558e9cbddc3ec1aa96a1bf4be10d34e8018a6e4e640ed03404759.png)
+[Contexto 6](../../assets/originals/9e72e38589869c2394bb16820e835b6c5c82469a66c9e1ddf7072145fc0b031a.png)
+[Contexto 7](../../assets/originals/c91d9cd95c6d8fcff467aad252fd43d4e161ec6d316cab1d60111e3c418e3abb.png)
+[Contexto 8](../../assets/originals/ba22a4a70555bd48ab6d4259013025f7a7f3970e4e7b487f7c6f7e855980d111.png)
+
+## Bloco 426
+
+[Imagem de contexto](../../assets/originals/4b637e2d5ae4e831df56f28a637b119a43ed79e38e8d95dd66414c0ba1977489.png)
+
+```text
+Ilto, [2026.12.27 13:08]
+nenhum
+
+Geny, [2026.12.27 13:08]
+não tem
+
+ANELIZA RODRIGUES, [2026.12.27 13:08]
+TIMI
+
+marylene, [2026.12.27 13:08]
+sim
+
+Wlad Pires, [2026.12.27 13:08]
+não tem
+
+Fénix Infinity, [2026.12.27 13:08]
+Alguns trabalhos permitem, mas já tens que estar num estatuto diferente. da maioria
+
+Arliany, [2026.12.27 13:08]
+nenhum
+
+Andreia B., [2026.12.27 13:08]
+TIMI
+
+Karyn, [2026.12.27 13:08]
+TIMI
+
+beto, [2026.12.27 13:08]
+Tem não
+
+Iolanda Gomes, [2026.12.27 13:08]
+Não
+
+Paula Marques, [2026.12.27 13:08]
+não há
+
+Jesus, [2026.12.27 13:08]
+E MESMO SÓ NA TIMI
+
+Lucília, [2026.12.27 13:08]
+não existe
+
+Mary B., [2026.12.27 13:08]
+ninhum
+
+Agnalda, [2026.12.27 13:08]
+Trabalhar com tráfego pago
+
+Bertha Perez Machiz, [2026.12.27 13:08]
+timi
+
+Silva, [2026.12.27 13:08]
+quase nenhum
+
+Balde, [2026.12.27 13:08]
+Acho q não tem
+
+edmar, [2026.12.27 13:08]
+nao tem
+
+Denis Cabral, [2026.12.27 13:08]
+não conheço
+
+nuñez, [2026.12.27 13:08]
+nenhum
+
+Edu, [2026.12.27 13:08]
+poucos
+
+Flora, [2026.12.27 13:08]
+poucos
+
+YARA VARELA, [2026.12.27 13:08]
+nenhum
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba22a4a70555bd48ab6d4259013025f7a7f3970e4e7b487f7c6f7e855980d111.png)
+[Contexto 2](../../assets/originals/e94c48e894a909f07de41971762584a7c86ea1706f8cbc1373228e8d40119abb.png)
+[Contexto 3](../../assets/originals/7e1f07d5c3c30f23ed187ab39a9e5b75c3f4875f973ee298ac2a135861a7c254.png)
+[Contexto 4](../../assets/originals/27ae4edea363f9201b4244af3bc24c39463097caab138468d79ac913f3d84a9e.png)
+[Contexto 5](../../assets/originals/2726e689f0306b4a3988ede6b6abbd0f2e14a06df0f03273b2552aca434d40ab.png)
+[Contexto 6](../../assets/originals/dd97519641916080013afbf744910b0e46c2087a6bedb69bda8d7e15f796db2e.png)
+[Contexto 7](../../assets/originals/555b1c974f9291c963579aada7fd13f43642c824396e76813c7767f1158bcada.png)
+[Contexto 8](../../assets/originals/4b637e2d5ae4e831df56f28a637b119a43ed79e38e8d95dd66414c0ba1977489.png)
+
