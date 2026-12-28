@@ -19202,3 +19202,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dba32f0cdaf78185d74e090e49311adac600411cadf658c644a54f2422a18459.png)
 [Contexto 8](../../assets/originals/75f6a3acd14621a5b38c456c0e09a305c5fb7064a2c5fcb7de3d3eaf5ad79c5f.png)
 
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/412da6a75b6f9c684a2688605ffb1de776fed84b3cd389e01cbbf6214b382370.png)
+
+```text
+Regina, [2026.12.27 13:25]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 13:26]
+Como assim?
+O código foi lançado, e todos viram.
+Está entre as mensagens de resposta das pessoas.
+
+Miguel Silva, [2026.12.27 13:26]
+[ Foto ]
+
+Daniel, [2026.12.27 13:26]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+RICKI PIRI, [2026.12.27 13:27]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.27 13:27]
+1.05.
+obrigado timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75f6a3acd14621a5b38c456c0e09a305c5fb7064a2c5fcb7de3d3eaf5ad79c5f.png)
+[Contexto 2](../../assets/originals/7485dd437d97701e36382f16c1fbcd92a23385aeba6c81536a6f4fdb6f2dc3ba.png)
+[Contexto 3](../../assets/originals/a5c4952f3edd82c5c2bde14eb7c5f1661273898880f557141036c318bded8599.png)
+[Contexto 4](../../assets/originals/8ab110b8294e4c738f14b8e3d8642aee1c43cbea2a21d67f4f122c05091929b5.png)
+[Contexto 5](../../assets/originals/53b4e3cddc102c99f5d0c5ee01ac4a1086a7a02baec5390251607e9594d9611b.png)
+[Contexto 6](../../assets/originals/648056a09075076698cf2fe0dd90f7f8b938752cb4e735c9d919d448ae0ac774.png)
+[Contexto 7](../../assets/originals/9a6ca1ceea9b4ec22053dd027166b90ab25f7ba8f8ae456c85cfcd760c117061.png)
+[Contexto 8](../../assets/originals/412da6a75b6f9c684a2688605ffb1de776fed84b3cd389e01cbbf6214b382370.png)
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/27e1ac1be13c82fccfd3b6a9a5e3247940e1408e0406212a83a7ac0892cca133.png)
+
+```text
+Daniel, [2026.12.27 13:24]
+[ Foto ]
+
+Cristina, [2026.12.27 13:25]
+👍🏻
+
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+vania, [2026.12.27 13:25]
+[ Foto ]
+
+Regina, [2026.12.27 13:25]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 13:26]
+Como assim?
+O código foi lançado, e todos viram.
+Está entre as mensagens de resposta das pessoas.
+
+Miguel Silva, [2026.12.27 13:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8885288f6f4ef69d3c9532c9139198a453d25ed0ba25a6e6fb4afde2364f9bba.png)
+[Contexto 2](../../assets/originals/c1fa188392695fc1088fce9be3179bda5885a3686e9a94f1dee963dcb0979080.png)
+[Contexto 3](../../assets/originals/c917a1ea6838a172bfccc516e399c91e18af695894e1f9e673c35533080b32d3.png)
+[Contexto 4](../../assets/originals/f8d0506bb1d8eac4c3aab213ea0fd8f32c3aa84dd286ae74a7d864c21083b4fa.png)
+[Contexto 5](../../assets/originals/3809777c68cd617dca8bf8c095f737b0ec9e1077a7fae1efe399f6739b0f320f.png)
+[Contexto 6](../../assets/originals/dc976dfc15e6370d0d19dbed19ca8720ab595edfbb18c8248825ca96759aa608.png)
+[Contexto 7](../../assets/originals/e49f2d9d863489054b7e898aafd8b970654ff085b0fadd636ca651e4dad5c13d.png)
+[Contexto 8](../../assets/originals/27e1ac1be13c82fccfd3b6a9a5e3247940e1408e0406212a83a7ac0892cca133.png)
+
