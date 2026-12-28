@@ -25351,3 +25351,91 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/bce590a564634e4290f88c992f80a1d518a8542c952cf45a6dfc4cff68381927.png)
 [Contexto 9](../../assets/originals/6ed8144a4ccf1049cb6b415bb0ce8c74bd71158e9200d747324181bf41be979a.png)
 
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/7ce3fa798ca94e5382c53809088b6830698acaeee9d60af347c481f4fd7da69f.png)
+
+```text
+Lucas Passos, [2026.12.27 10:09]
+[ Foto ]
+
+Amadeu, [2026.12.27 10:10]
+bom dia
+
+Licínio Carvalho, [2026.12.27 10:10]
+bom dia
+
+Rosana Sousa, [2026.12.27 10:10]
+[ Vídeo ]
+
+Botelho, [2026.12.27 10:10]
+Bom dia
+
+Amaral Fontes, [2026.12.27 10:10]
+bom dia
+
+Rosana Sousa, [2026.12.27 10:10]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:10]
+[ Foto ]
+
+TIMI, [2026.12.27 10:11]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ed8144a4ccf1049cb6b415bb0ce8c74bd71158e9200d747324181bf41be979a.png)
+[Contexto 2](../../assets/originals/c41f18d58388f383ab71ed4823f7ea47ecc0508116cd8ef7d43e461153e5a224.png)
+[Contexto 3](../../assets/originals/5d2f9f6deabe96aeae3009d1cea25f18365d7d2a74619ffa327562d6d8346f1c.png)
+[Contexto 4](../../assets/originals/cd5e396dc8d5cba1a6def3caebc5ee6f6e3901dd4235f6d446578d30b3bd13bb.png)
+[Contexto 5](../../assets/originals/d97e8dc3e59ce68eee0e4581c28e1bd39a3af56ce1be81ddc1602a08178b766f.png)
+[Contexto 6](../../assets/originals/f8b037105f6bfb31a119053a0d38a7fd0fa5f3ba7c0a26a0b182bfc50133aeba.png)
+[Contexto 7](../../assets/originals/31cd031cd7e7cece6be400e54f3e6d5e5aacbd93cbc9954cef98013f225b91e2.png)
+[Contexto 8](../../assets/originals/71d8fbc972ec66bd374a6d0d1b3f03e708adb6f5b9267c30fe8d5ace99790047.png)
+[Contexto 9](../../assets/originals/7ce3fa798ca94e5382c53809088b6830698acaeee9d60af347c481f4fd7da69f.png)
+
+## Bloco 506
+
+[Imagem de contexto](../../assets/originals/8bf40354346c1a7d8c9d2bab0763ea15e0595acaa7a3ed20d80a6bde8bd66f4b.png)
+
+```text
+Diego, [2026.12.26 22:35]
+[ Foto ]
+
+Cátia, [2026.12.26 22:35]
+[ Vídeo ]
+
+Epinto, [2026.12.26 22:35]
+[ Foto ]
+
+Cátia, [2026.12.26 22:35]
+Fantástico além dos 150 USDT também recebi a experiência T7
+
+Lucas Passos, [2026.12.27 10:09]
+[ Foto ]
+
+Amadeu, [2026.12.27 10:10]
+bom dia
+
+Licínio Carvalho, [2026.12.27 10:10]
+bom dia
+
+Rosana Sousa, [2026.12.27 10:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ce3fa798ca94e5382c53809088b6830698acaeee9d60af347c481f4fd7da69f.png)
+[Contexto 2](../../assets/originals/bea2eb9ab583f0b4b92a6bb754314ca23d99a765d5fadcaaa76a6277c0495081.png)
+[Contexto 3](../../assets/originals/d5b98c26b8d449a9c9b4acbade3c5df00e366a660f1fd8fbbd249da526c5b399.png)
+[Contexto 4](../../assets/originals/c4e1eb7cf6e6fb1917d56bd3de3810c8550f506736bd216d607281b9d63783db.png)
+[Contexto 5](../../assets/originals/df72debd31ab6cba16a77158a29e660477186ddd59588ab60c351fd5da1619bb.png)
+[Contexto 6](../../assets/originals/719c72a57302fc7fef845431c8ba429b01db177f9770bb8daa710c9b3746491f.png)
+[Contexto 7](../../assets/originals/a127197b2e445def8590308accec39c0d73385420565426366240ccc040599f4.png)
+[Contexto 8](../../assets/originals/8bf40354346c1a7d8c9d2bab0763ea15e0595acaa7a3ed20d80a6bde8bd66f4b.png)
+
