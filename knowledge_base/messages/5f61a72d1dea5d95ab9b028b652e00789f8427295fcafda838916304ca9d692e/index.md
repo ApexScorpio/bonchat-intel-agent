@@ -7623,3 +7623,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3677f5de362cfa2b69c1f19bdefde4aa6015d4aa6064965e5bfaeb3caf757f67.png)
 [Contexto 8](../../assets/originals/6489b3e3fa1248cb5212f0d48392039fd6bc2aac4684e0f4bf8236cbe22692bd.png)
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/be873865bead3461d2d1ca7d6f6090d3e39f42f399ced508ee3618da0d73bb70.png)
+
+```text
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🔥Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+
+Macedo, [2026.12.27 18:10]
+Olá a todos! Sou a Valtemir.
+
+Hoje, consegui ajudar o meu colega de equipa Susana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Aan, [2026.12.27 18:10]
+Sou a Aan e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de redução de 5% de taxa de levantamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Sol, [2026.12.27 18:11]
+Parabéns Aan sucesso sempre 👏👏
+
+Filipa, [2026.12.27 18:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6489b3e3fa1248cb5212f0d48392039fd6bc2aac4684e0f4bf8236cbe22692bd.png)
+[Contexto 2](../../assets/originals/fa95557d0f2686fb4082cdd48c2258d7a92cd653b2ee4a7c44d78c32848d706b.png)
+[Contexto 3](../../assets/originals/ae350987e6f748efdcf9272970939430fca6c98d9b634db422a54649bb95850c.png)
+[Contexto 4](../../assets/originals/58bc7fb3430eca0927e1df7ce19a4ecd037604c19aef52443f2ae90fec1cdcc7.png)
+[Contexto 5](../../assets/originals/f6e2b348eec6402db5440300d988163ade9115ce46d0a2c3d51ecea963ec0936.png)
+[Contexto 6](../../assets/originals/88567f3a55d0eda4463cdd44ab12433d2f226f719a19926eb84fca6e4460dc0c.png)
+[Contexto 7](../../assets/originals/cbea2ac6ea66b5aaf16b75d5aec3a49180a9c3b7480dafa92ffbe10e149f9f66.png)
+[Contexto 8](../../assets/originals/be873865bead3461d2d1ca7d6f6090d3e39f42f399ced508ee3618da0d73bb70.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/c08788d4c4fe428474f7d352a5c9110f7fa259fe35cd89060fdd27f7354d8655.png)
+
+```text
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+Aan, [2026.12.27 18:08]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+[ Foto ]
+
+TIMI, [2026.12.27 18:09]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🔥Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be873865bead3461d2d1ca7d6f6090d3e39f42f399ced508ee3618da0d73bb70.png)
+[Contexto 2](../../assets/originals/7bca7f467bd704b81bede47aa2af001d085d81b321c8b2a1f23f97f49d422bba.png)
+[Contexto 3](../../assets/originals/eee6571d18b417eb901cc801327809991a36de3e4c69a5c941e0264031380897.png)
+[Contexto 4](../../assets/originals/cd8a8b6074eeb7a8ffc76e1aa7a33af2d1b59d4f46b64a0dc43c2a870d426277.png)
+[Contexto 5](../../assets/originals/567eadda539618999616f9b6c0989b4c96d29791205cd3c110da0808a011c499.png)
+[Contexto 6](../../assets/originals/fbf3d8fe39ae094ae27a66b1dd4afa53746cc3558c1c0e6a73e7604d4845775c.png)
+[Contexto 7](../../assets/originals/8d88a64c7bd479b4eed3241276ac1004514d1c66b4625f6f9f0138493d5fa702.png)
+[Contexto 8](../../assets/originals/c08788d4c4fe428474f7d352a5c9110f7fa259fe35cd89060fdd27f7354d8655.png)
+
