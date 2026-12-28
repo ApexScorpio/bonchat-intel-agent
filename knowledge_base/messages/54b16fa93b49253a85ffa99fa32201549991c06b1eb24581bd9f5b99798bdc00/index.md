@@ -219,3 +219,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/307c4c6f58251a6bd978323ce84aca5670a895cbb0febf0aff253cda9286425f.png)
 [Contexto 8](../../assets/originals/5406317fb6ea3697aac0582b10cf222e1ed7b4e281ad84cf41774d44c5ee223b.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/17b612edf5b25e1038dd9a0721198c544678359a4db1c15d3506596b8cf574cd.png)
+
+```text
+Theodore, [2026.12.26 23:07]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Theodore, [2026.12.27 10:14]
+Bom dia a todos.
+
+Ferr.:, [2026.12.27 10:25]
+Bom-dia a todos e bom domingo 
+
+E dia de ativação de novos parceiros …🌿
+
+Nuno Ferreira TIMI, [2026.12.27 10:27]
+Bom dia
+
+Aline, [2026.12.27 10:35]
+Bom dia 🍀
+
+maria quintinhas, [2026.12.27 10:36]
+bom dia
+
+Rodrigo Carvalho, [2026.12.27 10:36]
+Bom dia a todos 🙏🏻
+
+Patricia, [2026.12.27 10:37]
+bom dia
+
+Paulo, [2026.12.27 10:40]
+Bom dia, Agentes
+
+Luisa, [2026.12.27 10:46]
+Bom Dia
+
+maria quintinhas, [2026.12.27 11:02]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 11:03]
+e não  faltar  assistir  as reuniões  e aprender e crescer
+
+Ferr.:, [2026.12.27 11:12]
+👍👍👍👍👍
+
+Carlos Brandão, [2026.12.27 11:12]
+Bom diaa
+
+Victor, [2026.12.27 11:14]
+👍
+
+Ilto, [2026.12.27 11:17]
+bom dia agentes
+
+Aliona, [2026.12.27 11:22]
+Bom dia Theodore Bom dia agentes
+
+Ferr.:, [2026.12.27 11:50]
+[ Foto ]
+
+Marco, [2026.12.27 12:06]
+bom dia
+
+Frederica, [2026.12.27 12:22]
+bom dia
+
+Fatima Carvalho, [2026.12.27 16:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.27 19:05]
+Muito bom 👏👏
+
+Paula Ferreira, [2026.12.27 19:06]
+Apoiamos 100%
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5406317fb6ea3697aac0582b10cf222e1ed7b4e281ad84cf41774d44c5ee223b.png)
+[Contexto 2](../../assets/originals/a4bf3484146fac0eef9452b2e56d6a8c8d23b0173418efa6b3c0d3b46e04f469.png)
+[Contexto 3](../../assets/originals/7c17736fbf8520190b22e610197cd39c883f9c6f860788fe43f547589a242657.png)
+[Contexto 4](../../assets/originals/4c852a314c77875bef5b3578df7dfd70461b05ded713ed7a6f29ffa6edc08740.png)
+[Contexto 5](../../assets/originals/b10c32e7ee6c2b1ceb5acaf3c2d5292f13b257e035c5d4d2254601a879e4fa4a.png)
+[Contexto 6](../../assets/originals/639042693111df35a66cf43b3bfc1010d6da2d2a14b7ce118c29c9dc30496e62.png)
+[Contexto 7](../../assets/originals/af7230434a62e6f0456706bebb98549b4710d53edc2786ea929605f1b55d4c6e.png)
+[Contexto 8](../../assets/originals/17b612edf5b25e1038dd9a0721198c544678359a4db1c15d3506596b8cf574cd.png)
+
