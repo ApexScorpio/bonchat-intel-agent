@@ -8709,3 +8709,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9b128b0069e97616ba59a59562d981510639eafe3c519b80814f035938daac8c.png)
 [Contexto 8](../../assets/originals/fcccd9643864c4c930f53ae9cdbef74a6e7564a2a3e3ad6a5f057c20cf8890fb.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/afb531221787a1b855ea2c61993e9a782a480659dadfba83987b2692f4dfd837.png)
+
+```text
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+
+ana martins, [2026.12.27 11:35]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+
+ana martins, [2026.12.27 11:35]
+Mercearia NO.1198
+
+Nome: Timi-no 1198 material de construção
+
+Endereço Google: https://maps.app.goo.gl/UKkUk3JzpGF5qUWQA?g_st=iw
+
+Região: Brasil
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+
+ana martins, [2026.12.27 11:35]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fcccd9643864c4c930f53ae9cdbef74a6e7564a2a3e3ad6a5f057c20cf8890fb.png)
+[Contexto 2](../../assets/originals/6962961bc15439665199eec570c7500c2d741b4d9abc0aca48c3a36140a0a4d8.png)
+[Contexto 3](../../assets/originals/551cb4d53e7844ab76a42a92604571a8a7117665fed6d4c5ea99f57be4f513e5.png)
+[Contexto 4](../../assets/originals/4928694bbda06d63fbc9bc8ca969d20e89d82dae77607927a679f6db6dadc0d6.png)
+[Contexto 5](../../assets/originals/fa5710508b415ef979acff9c0b586f96232c4b7ed368b7519fb319a86fda84b9.png)
+[Contexto 6](../../assets/originals/0a76ea13aca2a2cbc37de113d437132b9522899737349a6cc7591eba79dbaa0c.png)
+[Contexto 7](../../assets/originals/cf2a8e9b04fa4344bf2a33503891db8cd1c93472039567848e5680237da5f7d4.png)
+[Contexto 8](../../assets/originals/afb531221787a1b855ea2c61993e9a782a480659dadfba83987b2692f4dfd837.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/66d220333ce90cf3406d21ad635c3e353a9be33b268c22c6d9a874d4f51db93b.png)
+
+```text
+Sílvia Diogo, [2026.12.27 11:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎉 Boa notícia! A 15.ª loja de experiência da TIMI está em preparação!
+
+Esta será também a quarta loja de experiência da TIMI em Portimão, lançada em conjunto por duas excelentes agentes de nível 4 da equipa, Tanya e Liliana. Neste momento, as obras da loja e os trabalhos de preparação estão a avançar de forma estável, as duas partes estão a tratar da assinatura do contrato e a nova loja vai abrir em breve!
+
+Isto marca mais um passo importante da TIMI no mercado local e mostra o bom ritmo de desenvolvimento contínuo da equipa. Assim que houver novidades, partilharemos com todos, fiquem atentos! 🎉
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+
+ana martins, [2026.12.27 11:35]
+🎄 Neste Natal, que cada amigo receba uma surpresa!
+
+🎉 Transmitamos bons votos com prendas e expressemos carinho com ações!
+
+❤️ Que a TIMI acompanhe todos num Natal caloroso e feliz!
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6e675ae9d122af947c599e3757f14ee2ea29065c39a8bc006737f0f2d946a22.png)
+[Contexto 2](../../assets/originals/dbc99686bb58e9f5a8754025740a4921b3e6ece7f006d5e8622f45c4a5187c47.png)
+[Contexto 3](../../assets/originals/cccc0c7fb2ee81d7a1349c1f96ff0c27e54df7dff5572ef846c91371def0f317.png)
+[Contexto 4](../../assets/originals/fe3e987171c242c1b04c13975d2923286d1b4ce1413039fb6e1bcd5b2be434eb.png)
+[Contexto 5](../../assets/originals/48ad25532aabfee1bebd6bfa106ba28b272a8f09371a08bab9ba498bd9b2405f.png)
+[Contexto 6](../../assets/originals/2cf478195e6ae8f35465244e44126e05bdc9fc5b72f95113c0149c957432f47d.png)
+[Contexto 7](../../assets/originals/6976944c42186624899f19fe317ea679b6c4ec90225bba45c697a4a9abb4f2c9.png)
+[Contexto 8](../../assets/originals/66d220333ce90cf3406d21ad635c3e353a9be33b268c22c6d9a874d4f51db93b.png)
+
