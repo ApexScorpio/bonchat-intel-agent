@@ -18281,3 +18281,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6aedb22721377347aa01148ca72164bb0e00fc68c5977c0722075f91a94a49dd.png)
 [Contexto 8](../../assets/originals/5bb723aae4708b7f0c67998859dc72287cb5690393e946cf86fbaad560bc67e8.png)
 
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/9449c4efa91e8006eb2284a0391441c288f38cf9b01c05e38a61dc78929bfa54.png)
+
+```text
+Ana Carolina, [2026.12.27 14:20]
+[ Foto ]
+
+Ana Carolina, [2026.12.27 14:20]
+é hoje a inauguração 🥳🥳🎉
+
+Fénix Infinity, [2026.12.27 14:20]
+Felicidades 👍🏻😉😘
+
+Soares, [2026.12.27 14:22]
+eu sou novata na timi entrei com t4 fico feliz
+
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+
+TIMI, [2026.12.27 14:22]
+🎄 Uma prenda pode aproximar as pessoas, e um gesto de carinho pode aquecer o coração!
+
+🌟 Vamos partilhar ativamente as prendas de Natal e levar a alegria aos amigos!
+
+❤️ Que o calor da TIMI chegue a cada recanto que merece ser valorizado!
+
+carla, [2026.12.27 14:22]
+Muito grata ao Sr. Theodore por proporcionar momentos incríveis e maravilhosos na companhia dos que amamos! É um grande senhor, com um coração enorme e excelente profissional, não poderia de agradecer ao meu agente Nuno e Paula Ferreira pela oportunidade que me deram para poder pertencer a TIMI, juntos somos mais fortes 💪🫶🌺
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5bb723aae4708b7f0c67998859dc72287cb5690393e946cf86fbaad560bc67e8.png)
+[Contexto 2](../../assets/originals/4adc1992fb12b70f81a284b378333cf5ef1bc52eeddcf69aabf0424cc8977615.png)
+[Contexto 3](../../assets/originals/bdc616c57c676cb4f09b7538054a7cddef7cfc931ffd58ad6e575a2414a9c37a.png)
+[Contexto 4](../../assets/originals/03ef3ae2503b5e472bada8f84e37f70cadf4868ba6eb9b38ad72290fa49cb554.png)
+[Contexto 5](../../assets/originals/6b167f14192fb71ea8422dcd612eefff92feb75f3bfb5a1686bcf14a5449315b.png)
+[Contexto 6](../../assets/originals/eea839272f217c4128e68336c10a9b7815ec17eee8d90187b5013c728fcbd1a3.png)
+[Contexto 7](../../assets/originals/7d56f739f5979bb0042ad37f6b719235b0af0940fcf4b4be54fb5a8f73d799a4.png)
+[Contexto 8](../../assets/originals/9449c4efa91e8006eb2284a0391441c288f38cf9b01c05e38a61dc78929bfa54.png)
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/e7109dfccec49d0573eb13db402981d59ca0cabddea4787fd5cd827d4bd6bd38.png)
+
+```text
+Maria, [2026.12.27 14:18]
+Muito grata ao Sr.  James por contribuir com os presentes para um casal amigo assim como o nosso jantar mais intimista. É uma honra fazer parte desta empresa que nos mima e contribui para partilharmos bons momentos. Mais uma vez muito obrigada à Timi e ao meu gestor. Bem haja.
+
+Kamila, [2026.12.27 14:18]
+Bom dia
+
+Fénix Infinity, [2026.12.27 14:19]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:19]
+Para convidar um novo amigo, basta depositar 100 USDT e ele pode usufruir de 3 dias de rendimento do dispositivo de bicicletas partilhadas T4, no valor de 90 USDT. No final do período de experiência, pode levantar os fundos livremente.
+
+Ana Carolina, [2026.12.27 14:20]
+[ Foto ]
+
+Ana Carolina, [2026.12.27 14:20]
+é hoje a inauguração 🥳🥳🎉
+
+Fénix Infinity, [2026.12.27 14:20]
+Felicidades 👍🏻😉😘
+
+Soares, [2026.12.27 14:22]
+eu sou novata na timi entrei com t4 fico feliz
+
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12ac01f5a5bfe976b6dfee7dc6f8363f4cb580703b85e87eb28106c01e9f8723.png)
+[Contexto 2](../../assets/originals/bb762281f1c98c2d66dc63465b7843959246d221108796e84c4150f7bd00f1f3.png)
+[Contexto 3](../../assets/originals/2d502c1ad18b101347debbe1fa414b29ea55574f80e17f692098ef00e342cdb3.png)
+[Contexto 4](../../assets/originals/44ff1f99bff474636bc86de3f5c0081e5fb9fa8feb0d09c9a2797a879bb950cd.png)
+[Contexto 5](../../assets/originals/e4077eae361cb643efe7cfc5e6cbf7a9782eb3eb063251855f8f8691143dbfdc.png)
+[Contexto 6](../../assets/originals/998631410f3f19216988d7055f03bce6da6b38d29a1dd5b90ff1df078c116ac9.png)
+[Contexto 7](../../assets/originals/22d5d5b9f443c32e475ba396e9578c87cad7b6935400634cfb414fb7e54b6710.png)
+[Contexto 8](../../assets/originals/e7109dfccec49d0573eb13db402981d59ca0cabddea4787fd5cd827d4bd6bd38.png)
+
