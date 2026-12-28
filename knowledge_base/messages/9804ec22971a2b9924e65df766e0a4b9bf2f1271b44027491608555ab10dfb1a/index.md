@@ -19018,3 +19018,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e1c0c12316bf70f77d01ac9d425e0108e1456412db70c3d2676353dce53e1d7.png)
 [Contexto 8](../../assets/originals/e0f8eeab8fb2697cedc8e8f7e09503cdacb13ac4efd9b53e7ffd8bfdab3a3f21.png)
 
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/7e223e95f1f931baca2e4e57895bb23620b93b12de23c2cdbbe426e5a0997ba0.png)
+
+```text
+Daniel, [2026.12.27 13:28]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 13:28]
+Este código sempre pego no WhatsApp Timi.
+
+Fénix Infinity, [2026.12.27 13:28]
+👍🏻😉
+
+Fénix Infinity, [2026.12.27 13:28]
+top 👍🏻😉
+
+MiGo, [2026.12.27 13:29]
+[ Vídeo ]
+
+henrique, [2026.12.27 13:29]
+Obrigado meu Gestor James, você é o melhor !
+Reembolso para refeição de grupo
+
+Miguel Silva, [2026.12.27 13:29]
+Mas está errado, pessoas que partilham o código para outras pessoas que não assistem a reuniões, é tirar hipóteses a pessoas que assistem.
+
+É apenas uma opinião.
+
+henrique, [2026.12.27 13:29]
+[ Arquivo : Captura de Tela 2026-12-27 à(s) 10.26.53.png ]
+
+Daniel, [2026.12.27 13:30]
+Sou o Daniel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1055 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+EDILSON AMORIM, [2026.12.27 13:30]
+Uma pergunta. Já edtamos em reunião?
+
+EDILSON AMORIM, [2026.12.27 13:31]
+estamos
+
+MiGo, [2026.12.27 13:32]
+Sou o MiGo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0f8eeab8fb2697cedc8e8f7e09503cdacb13ac4efd9b53e7ffd8bfdab3a3f21.png)
+[Contexto 2](../../assets/originals/bb14e188ddc8a0aff25b2c2a8342da37cd79651b7d1f0e36da8c938d27fcbf4f.png)
+[Contexto 3](../../assets/originals/3d59c063d9d198ba47580502a2678582ec05d1ca41da15b4b2a9be55a70646bd.png)
+[Contexto 4](../../assets/originals/be8c3f235d3389e1cbd4904834a3f73810bf2edeca170401bcb2bf8fe4b6b5dc.png)
+[Contexto 5](../../assets/originals/3549c1f396e4da6e73a95ddeba37a378869dba5146b2785f1570dfb848752fef.png)
+[Contexto 6](../../assets/originals/00bcc15d7503e4039740f078eab31e6c2c5959f484470462944ca68b005c66e5.png)
+[Contexto 7](../../assets/originals/b7f6f6895ecba69a72dc1a738d0bc5a955988c898d92875c71b04f0a965e0123.png)
+[Contexto 8](../../assets/originals/7e223e95f1f931baca2e4e57895bb23620b93b12de23c2cdbbe426e5a0997ba0.png)
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/19cde2361a1ca5d4075b5f8b9309fdbd67e97cd6fcc38514bf2e8fbfc7d95250.png)
+
+```text
+maria neves, [2026.12.27 13:27]
+[ Arquivo : IMG_3754.PNG ]
+
+Fénix Infinity, [2026.12.27 13:27]
+Boa Sorte Daniel
+
+Daniel, [2026.12.27 13:27]
+[ Foto ]
+
+Daniel, [2026.12.27 13:28]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 13:28]
+Este código sempre pego no WhatsApp Timi.
+
+Fénix Infinity, [2026.12.27 13:28]
+👍🏻😉
+
+Fénix Infinity, [2026.12.27 13:28]
+top 👍🏻😉
+
+MiGo, [2026.12.27 13:29]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c58a3e62e27fa7bcc4c28112541d6e4fe7994cd22726b5d533a7588473848929.png)
+[Contexto 2](../../assets/originals/f424180e4c018b20a1cf3280ee264592252b23727050c7008fcdf3b42e28b959.png)
+[Contexto 3](../../assets/originals/81c494b5308fb5942f28c1c8fdcf74d8e669e9eeadfbac79abfd1491806631a7.png)
+[Contexto 4](../../assets/originals/9ca98520414f926e5e1464169b8bdb8e3e67242ac1aaefa859d7b0e8705354c8.png)
+[Contexto 5](../../assets/originals/cf0ee6031501c8da0efcdc31ba76f02b0653080d75c619dbe27f165c9d53a9ac.png)
+[Contexto 6](../../assets/originals/8dcadc9cfa65a18ffef8e6b589dfa237f6b28af980f6bddf32c50cd1e333b8bb.png)
+[Contexto 7](../../assets/originals/c7f111ec58ba1a8a4b6a281d85a431835493dedc297115f249fb4cd8fb478c48.png)
+[Contexto 8](../../assets/originals/19cde2361a1ca5d4075b5f8b9309fdbd67e97cd6fcc38514bf2e8fbfc7d95250.png)
+
