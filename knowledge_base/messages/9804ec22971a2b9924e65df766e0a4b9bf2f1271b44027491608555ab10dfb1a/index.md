@@ -25160,3 +25160,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/62d120aef7ac348d778624517d0197fd4f51a3166f1af49d86980782b634f9fb.png)
 [Contexto 8](../../assets/originals/57444a0f3d19a6faa55731b41369618545680266ca71b3ff5493b653b55b4400.png)
 
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/8e03aa0d9a9168cb47b8db2a2de3acb9b48aae56d11c086bc590dd84dda13aa2.png)
+
+```text
+isabelle, [2026.12.27 10:20]
+bonjour
+
+Pailam Kakdn, [2026.12.27 10:21]
+[ Vídeo ]
+
+l, [2026.12.27 10:21]
+Quando estarem dia os códigos
+
+l, [2026.12.27 10:21]
+Quando estarão disponíveis os códigos
+
+Rosana Sousa, [2026.12.27 10:22]
+Feriados sem código
+
+Carol, [2026.12.27 10:22]
+Para pôr a bicicleta a andar apenas dia 29, terça.
+
+Rosana Sousa, [2026.12.27 10:22]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 10:24]
+[ Foto ]
+
+Jalo, [2026.12.27 10:24]
+Obgd pelo informação
+
+Suzana Alcantara, [2026.12.27 10:24]
+Bemvindos novos membros à experiência TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57444a0f3d19a6faa55731b41369618545680266ca71b3ff5493b653b55b4400.png)
+[Contexto 2](../../assets/originals/820c2b48a398b81bcbea30f673ae4ca5e599d16f6e25cd7aa23999d3cdef31ad.png)
+[Contexto 3](../../assets/originals/83b0a4941e41a87b022b7e3f5db28421013fd812363306e61b6208599d318c84.png)
+[Contexto 4](../../assets/originals/0ce04abefde86b9a13eda949e1cff0ae452879687aacaa83657cda1cb34e5af8.png)
+[Contexto 5](../../assets/originals/7a1be7d9135972ed010704ef6c0d628e2ed56fae0159fb6f715ee0ea77631de6.png)
+[Contexto 6](../../assets/originals/f8e1c0e6f230360bbd8286abe16e8ea601fd5f4ad124cdb4ac5b30fef8b90370.png)
+[Contexto 7](../../assets/originals/95da3e9688cee0c34b9572764a5fa949b9f897b662dbec1bdb5bcd73768189f7.png)
+[Contexto 8](../../assets/originals/8e03aa0d9a9168cb47b8db2a2de3acb9b48aae56d11c086bc590dd84dda13aa2.png)
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/f2f1d42711953f0d5262f2f86d1fa18af0a3559bafac0bd36e2a5bd4397f34e6.png)
+
+```text
+Jalo, [2026.12.27 10:19]
+Bom dia a todos já mandaram código ?
+
+Diana Cunha, [2026.12.27 10:19]
+[ Foto ]
+
+val, [2026.12.27 10:20]
+bom dia
+
+Diana Cunha, [2026.12.27 10:20]
+Bemvindos novos membros à compra de um dispositivo T4
+
+Diana Cunha, [2026.12.27 10:20]
+[ Foto ]
+
+isabelle, [2026.12.27 10:20]
+bonjour
+
+Pailam Kakdn, [2026.12.27 10:21]
+[ Vídeo ]
+
+l, [2026.12.27 10:21]
+Quando estarem dia os códigos
+
+l, [2026.12.27 10:21]
+Quando estarão disponíveis os códigos
+
+Rosana Sousa, [2026.12.27 10:22]
+Feriados sem código
+
+Carol, [2026.12.27 10:22]
+Para pôr a bicicleta a andar apenas dia 29, terça.
+
+Rosana Sousa, [2026.12.27 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e03aa0d9a9168cb47b8db2a2de3acb9b48aae56d11c086bc590dd84dda13aa2.png)
+[Contexto 2](../../assets/originals/0577ee0c0c53ce65fdae5309e62dca7114a39018aa47ac6e15e14c5a2757214c.png)
+[Contexto 3](../../assets/originals/3ac4b57ae403d803910f1be6317f262d4cc5bd88a8b452ea08fd5e19ed04ae09.png)
+[Contexto 4](../../assets/originals/3c22c568648a05bb4ca4443fff0f1a5740521b092ffb2aa062c4f4b02da26581.png)
+[Contexto 5](../../assets/originals/944e1b3334e4dabadd6777c0375254b5fc2b4282a260d53dc55eee1658082f63.png)
+[Contexto 6](../../assets/originals/3fcbf4f56875f8af7f8bf9728bac80fcb5ab9d668cfbf80697d9d46f5eaf9e3b.png)
+[Contexto 7](../../assets/originals/297883a71a839183fe76e4ade11f3a7f90f8fdd189c30a49a3cf5532deff5373.png)
+[Contexto 8](../../assets/originals/f2f1d42711953f0d5262f2f86d1fa18af0a3559bafac0bd36e2a5bd4397f34e6.png)
+
