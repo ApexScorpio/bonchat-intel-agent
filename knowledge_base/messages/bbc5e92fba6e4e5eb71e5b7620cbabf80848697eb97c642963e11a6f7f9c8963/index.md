@@ -1738,3 +1738,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a4bf7599d646fc1d54dfdbb3ed5728c27a2405438021ec296981b139cf7abea9.png)
 [Contexto 8](../../assets/originals/21d58bf99371c6b9c6127166be3898c5ac98d310693b6a58c206b08e0b62eaab.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/94f76a6a2895afc09ea6bedc5f2becde057cc74a44e15a14478e46e9d8be242d.png)
+
+```text
+Márcia Pereira, [2026.12.27 21:19]
+[ Foto ]
+
+maria, [2026.12.27 21:19]
+TIMI001
+
+Carlos, [2026.12.27 21:19]
+PARABÉNS
+
+Nillander, [2026.12.27 21:19]
+Parabéns
+
+Carlos Brandão, [2026.12.27 21:19]
+👏👏
+
+Aline, [2026.12.27 21:19]
+Parabéns Marciq
+
+Sílvia Diogo, [2026.12.27 21:19]
+parabéns 🎆
+
+Ligia, [2026.12.27 21:19]
+boa noite pessoal
+
+Andreia, [2026.12.27 21:19]
+mas timi pequeno não conta
+
+Daisy, [2026.12.27 21:19]
+Parabéns
+
+ISAArtes, [2026.12.27 21:19]
+Timi933
+
+Lucas, [2026.12.27 21:19]
+🥳🥳
+
+Ligia, [2026.12.27 21:19]
+Parabéns
+
+roxana montes, [2026.12.27 21:19]
+Pão
+
+miguel melgao, [2026.12.27 21:19]
+Eu escolhi o 100
+
+Igor, [2026.12.27 21:19]
+Eu também são 100
+
+maria quintinhas, [2026.12.27 21:19]
+Parabéns
+
+Paula Morais, [2026.12.27 21:19]
+parabéns
+
+Rodrigues, [2026.12.27 21:19]
+parabéns
+
+Ferr.:, [2026.12.27 21:19]
+Parabéns
+
+Agnalda, [2026.12.27 21:19]
+Parabéns
+
+Luciana Monteiro, [2026.12.27 21:19]
+TIMI-100
+
+Nuno Soares, [2026.12.27 21:19]
+parabéns
+
+carina, [2026.12.27 21:19]
+TIMI001
+
+roxana montes, [2026.12.27 21:19]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21d58bf99371c6b9c6127166be3898c5ac98d310693b6a58c206b08e0b62eaab.png)
+[Contexto 2](../../assets/originals/cb519ecac44e988d1dde6362d3cfd9cc574c534504bf93e7254bc9cf250e7124.png)
+[Contexto 3](../../assets/originals/8556aa9b9b5561d01e9d44f6899a56392459afbb1c956e89bafae2297861d464.png)
+[Contexto 4](../../assets/originals/c8edcd8eed16c70c18087a62e9f6d0d6a7f26bfe19f066d4685aea689d3f5ecc.png)
+[Contexto 5](../../assets/originals/28173f820143bcbffa9aecc4ff440bfad293c6e5087a0355a0bc105528bd4d27.png)
+[Contexto 6](../../assets/originals/1401a862ea38cc3363cc20c5d00dd66eb2da4911aca0aa4113201502bd51b38f.png)
+[Contexto 7](../../assets/originals/8781e1c425dc9bf2dcca29bb1cf0290be74b3f16626ed3667309b32979be1562.png)
+[Contexto 8](../../assets/originals/94f76a6a2895afc09ea6bedc5f2becde057cc74a44e15a14478e46e9d8be242d.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f5131c5216a399a785db446d08b35280e57e036c4c542db8955a0b29bcc9f4bc.png)
+
+```text
+Márcia Pereira, [2026.12.27 21:16]
+[ Vídeo ]
+
+Vale, [2026.12.27 21:16]
+só uma ideia, abrir grupo durante 1/2 min para colocarem os números do sorteio e depois fecha-lo até o sorteio terminar
+
+Áriana Stratan, [2026.12.27 21:16]
+TIMI 0083
+
+Márcia Pereira, [2026.12.27 21:16]
+Timi100 de quem é???
+
+bruno silva, [2026.12.27 21:16]
+Boa noite
+
+Márcia Pereira, [2026.12.27 21:19]
+Parabéns Márcia ganhas te o segundo prémio de 60 usdt.
+
+Márcia Pereira, [2026.12.27 21:19]
+[ Foto ]
+
+maria, [2026.12.27 21:19]
+TIMI001
+
+Carlos, [2026.12.27 21:19]
+PARABÉNS
+
+Nillander, [2026.12.27 21:19]
+Parabéns
+
+Carlos Brandão, [2026.12.27 21:19]
+👏👏
+
+Aline, [2026.12.27 21:19]
+Parabéns Marciq
+
+Sílvia Diogo, [2026.12.27 21:19]
+parabéns 🎆
+
+Ligia, [2026.12.27 21:19]
+boa noite pessoal
+
+Andreia, [2026.12.27 21:19]
+mas timi pequeno não conta
+
+Daisy, [2026.12.27 21:19]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd5a38c6a192f4ef5b595dbe4a7972b1eda88aca667762edd7a6e1db5d557f51.png)
+[Contexto 2](../../assets/originals/fedcd425d225e755b4c6c67933fbaac94bfe4258402e49b858d839346f9f530e.png)
+[Contexto 3](../../assets/originals/55ecef9b60bc85c79026c3cf0ab56474b2de03b16d1251e259ff29305d4a6589.png)
+[Contexto 4](../../assets/originals/ed8549370539bf4d271151cd0fb4c885e160a55173ce45c4f97b4d0e696aaafb.png)
+[Contexto 5](../../assets/originals/093e524b28e021a1b2e5f766e72be0cb097c6bcc0e82c139c750c0b95008b8d3.png)
+[Contexto 6](../../assets/originals/9ac02aa12c72e8dec446ee22ab1792dcb0cd25ff3171b4291555b00395609ecb.png)
+[Contexto 7](../../assets/originals/51423023cdd650e748cab68cecc496e75b4440c9f7e3a3ac484a1617c6a7175d.png)
+[Contexto 8](../../assets/originals/f5131c5216a399a785db446d08b35280e57e036c4c542db8955a0b29bcc9f4bc.png)
+
