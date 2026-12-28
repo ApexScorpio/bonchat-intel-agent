@@ -17276,3 +17276,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0fba692e1530182563b914ad7013ed26c8844659c52b0077f288e27d5d55eef0.png)
 [Contexto 8](../../assets/originals/74b78d729f4726a253ce457559aef3ad358cb054488b2e24350f5c3ec01c17cd.png)
 
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/c46fb91d1c1b87e5d7d3c632e88093d7137f13f133ece4e0953ad90b9875a5d2.png)
+
+```text
+valerio Rosario Vaz, [2026.12.27 15:48]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+mariocosta, [2026.12.27 15:49]
+[ Foto ]
+
+So, [2026.12.27 15:51]
+[ Foto ]
+
+So, [2026.12.27 15:53]
+Ajudei o meu amigo a preparar-se para comprar na TIMI MALL às 20h desta noite. 😊
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🎉 Parabéns à Rozelia pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74b78d729f4726a253ce457559aef3ad358cb054488b2e24350f5c3ec01c17cd.png)
+[Contexto 2](../../assets/originals/b1d1922bed046d3da2e1877bc348246006182138587659d4550666c4122e763a.png)
+[Contexto 3](../../assets/originals/b987f6cb80c734f9dc59127ee2211c0861669cbe35d0567f2c85c4152fbfddb6.png)
+[Contexto 4](../../assets/originals/e5b876921a57c7935530788a51a8ae38626180cd32c6226b48fdc29f6dc37241.png)
+[Contexto 5](../../assets/originals/6fcd30471edfb74961d01bb90ffd16f5384716dc90d8fcc18085d156b2b33402.png)
+[Contexto 6](../../assets/originals/ff304b2989845958058b49bc43e875bf6ee72ec11f14aaa76ba24ba70402ab7e.png)
+[Contexto 7](../../assets/originals/e6aef612b27b80692c7119b2cb5b69c40a0aa1b5fa32d1ec93b64f081f4eeaf0.png)
+[Contexto 8](../../assets/originals/c46fb91d1c1b87e5d7d3c632e88093d7137f13f133ece4e0953ad90b9875a5d2.png)
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/131b3bfac077346de7a6c8ce23f5744936e402d01465d9abe62065cdeb3d0852.png)
+
+```text
+Moji, [2026.12.27 15:46]
+[ Foto ]
+
+Moji, [2026.12.27 15:47]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias. Os 100 USDT já foram carregados na conta TIMI.
+
+valerio Rosario Vaz, [2026.12.27 15:48]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.27 15:48]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+mariocosta, [2026.12.27 15:49]
+[ Foto ]
+
+So, [2026.12.27 15:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c46fb91d1c1b87e5d7d3c632e88093d7137f13f133ece4e0953ad90b9875a5d2.png)
+[Contexto 2](../../assets/originals/e5a124fc474c4f635b2e9589f6c7ab9fc41fe30dfc90293d99375fec33223fd6.png)
+[Contexto 3](../../assets/originals/ea7e43efd8b1bac491a2c0ae50be0839cda02f9a2ea389e42797ea925b2ca657.png)
+[Contexto 4](../../assets/originals/c31290bf9ac4248f99f14225902265f249a1acf7229a21d66949ef3b24b7b558.png)
+[Contexto 5](../../assets/originals/b1f6e2cb6391b6cd33cf8884dff2f12cd318eb3fd258e1d102cdc3d43ad96311.png)
+[Contexto 6](../../assets/originals/97e54fdbdf85a39f53c72d622e5728eefecfc0653486506d6aa9af7720db52c6.png)
+[Contexto 7](../../assets/originals/bf89da844ae0abceca9e5b6ac0d05196c61dfb366b904e2a44c0b458ff40d8ba.png)
+[Contexto 8](../../assets/originals/131b3bfac077346de7a6c8ce23f5744936e402d01465d9abe62065cdeb3d0852.png)
+
