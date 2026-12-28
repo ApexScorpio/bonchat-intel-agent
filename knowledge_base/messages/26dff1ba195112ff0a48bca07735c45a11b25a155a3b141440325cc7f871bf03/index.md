@@ -1353,3 +1353,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/571ac934fd1b4d584dab6addf7d8a32ee84d3eecf4c96ef1f1f6bd30302385bf.png)
 [Contexto 8](../../assets/originals/60a6c55dbc967f2e9a366458da2115ae0e8598c4e069b907a09188f8e95aae93.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/586882577f9f9adb8004944f136f3ee743c45b526b93e354ee9eb2458b4c6c5e.png)
+
+```text
+Inês, [2026.12.27 13:35]
+[ Foto ]
+
+Inês, [2026.12.27 13:35]
+Agradeço ao Alexey pela ajuda que me deu, que me permitiu comprar ténis 3 vezes e, com isso, ganhei 624 USDT.
+
+Raul Carvalho, [2026.12.27 13:44]
+[ Foto ]
+
+Mary, [2026.12.27 14:02]
+[ Foto ]
+
+10494, [2026.12.27 14:04]
+Olá
+
+PROSPERA, [2026.12.27 14:06]
+Ok , obrigado.
+Aqui no Brasil 16:00?
+
+MartinhoVicente, [2026.12.27 14:08]
+[ Foto ]
+
+Daniel, [2026.12.27 14:29]
+[ Foto ]
+
+Matilde, [2026.12.27 14:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73abf4c52d52f26d8b1fc383a6ebf4e32e7200d1ab285c2088edaccb284ff75d.png)
+[Contexto 2](../../assets/originals/b1c3714d4d4d07d5354096f411a6662d8b3dcc9f3a70f9986bf573d07a9e28ba.png)
+[Contexto 3](../../assets/originals/47bf61b56958f0fce13eceb993f5ae9b1ab09112cefe4f633dd6320ce83f6381.png)
+[Contexto 4](../../assets/originals/f96fe3208f6e43b7414ec53509aae32cbf74aaaf14677d9dc459a7c7eae0e13a.png)
+[Contexto 5](../../assets/originals/f1d894014277816a9dbaff7ec33574583e4b73275a35213cf0c66bcafeb27982.png)
+[Contexto 6](../../assets/originals/b35496da674c10280bbbf9e96bc503d01c921f552dc3422148548483629ce243.png)
+[Contexto 7](../../assets/originals/8fdce1d44fc378d6bf4e0540d30885b9b6bf48af1a05c6d2dd39aa303ef28bf6.png)
+[Contexto 8](../../assets/originals/586882577f9f9adb8004944f136f3ee743c45b526b93e354ee9eb2458b4c6c5e.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3717af0aa514fefdf61d7280306beb3463240553cdf64136f9f37536b8b74ed8.png)
+
+```text
+Juliana, [2026.12.27 12:43]
+Este horário é fixo tenho tempo apenas às 19 horas não consigo comprar às 19 horas
+
+PROSPERA, [2026.12.27 12:45]
+Olá aqui diz que não dá mais para investir
+
+PROSPERA, [2026.12.27 12:45]
+Que ouve?
+
+mariocosta, [2026.12.27 12:51]
+As 100 vagas de hoje já estão todas esgotadas. Aguarde pelas 20:00 de hoje para voltar a participar na compra.
+
+PROSPERA, [2026.12.27 12:59]
+Ok
+
+Campos, [2026.12.27 13:07]
+[ Foto ]
+
+Campos, [2026.12.27 13:07]
+Top
+
+Gabriel, [2026.12.27 13:26]
+[ Foto ]
+
+vania, [2026.12.27 13:27]
+[ Foto ]
+
+vania, [2026.12.27 13:27]
+mais um equipamento comprado.
+obrigado TIMI
+
+Inês, [2026.12.27 13:35]
+[ Foto ]
+
+Inês, [2026.12.27 13:35]
+Agradeço ao Alexey pela ajuda que me deu, que me permitiu comprar ténis 3 vezes e, com isso, ganhei 624 USDT.
+
+Raul Carvalho, [2026.12.27 13:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfd986fd3062f92453a03aa2764e759ec2f7be228ae1a4aaba13b69434139351.png)
+[Contexto 2](../../assets/originals/51d2f5b14410af51c4c0e1400c9c4c5c5b5e19332e463ee42cf9f9d30989bb12.png)
+[Contexto 3](../../assets/originals/1ef90046fa64d6e551b05553141417ec34468d443d2332627c45cf56c9532df2.png)
+[Contexto 4](../../assets/originals/12a2fb3623476a3fe724a609bd8f065de161fcd1f05de231482b04909c2f7c1a.png)
+[Contexto 5](../../assets/originals/517fc2eb30e282e0308b02a4caa3f4c39965460604cc186747a122cdb3194b3c.png)
+[Contexto 6](../../assets/originals/2f10ba74ea6c9fac49aeff630e3a386e5a683884c49d23590cfca7d007cc26ea.png)
+[Contexto 7](../../assets/originals/b17ba1f0290a724e123792fd6732321888ec8bd7be699fdeb7de986537792db7.png)
+[Contexto 8](../../assets/originals/3717af0aa514fefdf61d7280306beb3463240553cdf64136f9f37536b8b74ed8.png)
+
