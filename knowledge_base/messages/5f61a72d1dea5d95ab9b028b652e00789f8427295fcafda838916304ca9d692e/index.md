@@ -9549,3 +9549,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0225e553196f30d8f5fe89590a6afc0a6db13a50fa29105781debf4633011786.png)
 [Contexto 8](../../assets/originals/7933624462ed1304e3c2bc723039642394a776208fb9753220bff3899df92425.png)
 
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/4ad28b758213168d46005756d09f492e4c2d19348a3e8154f0429c3995c18bde.png)
+
+```text
+Simoes1974, [2026.12.27 16:20]
+[ Foto ]
+
+mariocosta, [2026.12.27 16:20]
+Quando vai estar disponível a compra dos caramelos?
+
+Simoes1974, [2026.12.27 16:20]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Fénix Infinity, [2026.12.27 16:20]
+[ Foto ]
+
+Yolanda, [2026.12.27 16:20]
+os códigos não podem ser colocados em grupos eles esgotam rápido e quem estar nas reuniões não pegam os códigos
+
+ira, [2026.12.27 16:20]
+[ Foto ]
+
+Elaine, [2026.12.27 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bd3c8d7be90fd512795dba9895a988cad9c8344cc8f73b3235f16c43650d2bd.png)
+[Contexto 2](../../assets/originals/a1a057fe68caaf73559a8b266833d9a8c3522a072d9e9d8affb3c8bc07b286b4.png)
+[Contexto 3](../../assets/originals/4fe4b895424a666576b775e23a1ebac687f617120a83968c06b92cf476d80365.png)
+[Contexto 4](../../assets/originals/2d4afac9ee013b51332d8e05d99f17d88daf2f067e75e7d86f63c80af9938e31.png)
+[Contexto 5](../../assets/originals/6ea357fabb83efc08e87e991e271766707f7b6531656f1ee91452eab8ed91464.png)
+[Contexto 6](../../assets/originals/fc1d8fc15030758b43dd2553be7d7d0882f99d50d2a51a9c472c3480447d2fb1.png)
+[Contexto 7](../../assets/originals/df0e69443e517c42a06c539398dfcc96844fb80e7dc58924739dcddf7dec6076.png)
+[Contexto 8](../../assets/originals/4ad28b758213168d46005756d09f492e4c2d19348a3e8154f0429c3995c18bde.png)
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/aec46ac93405b00dfb16c709636ebf43f7ec722bb941ee8984423853ddf66c43.png)
+
+```text
+Eduardo, [2026.12.27 16:20]
+[ Foto ]
+
+Marie, [2026.12.27 16:20]
+[ Arquivo : PHOTO-2026-12-27-16-18-05.jpg ]
+
+Simoes1974, [2026.12.27 16:20]
+[ Foto ]
+
+mariocosta, [2026.12.27 16:20]
+Quando vai estar disponível a compra dos caramelos?
+
+Simoes1974, [2026.12.27 16:20]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Fénix Infinity, [2026.12.27 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ad28b758213168d46005756d09f492e4c2d19348a3e8154f0429c3995c18bde.png)
+[Contexto 2](../../assets/originals/950f6839ff8ce0eee435faf3b481984c2e9c2e1c64d3d0841cc31cc91107d878.png)
+[Contexto 3](../../assets/originals/8226fcf9fc1e76186dcdd6b5f7661d58c7a143d8adff652d78430d6f5b362035.png)
+[Contexto 4](../../assets/originals/3c2243963ea8d4fcb6f05c2a0f3eb94588714cc2102013acc53df6b58dc15348.png)
+[Contexto 5](../../assets/originals/3d1fea9774e5df7ea436f8b1ed5486328ed8cc2090abe770923d00fa6c2d6930.png)
+[Contexto 6](../../assets/originals/604fbbaf46978769095350c944ae0c5693b9ef746b95a5fde304636f8e435095.png)
+[Contexto 7](../../assets/originals/52a14d52d0bf8c7f3bd35b0a374ea0e76f2d82ef852842f4c3fd472c9b6bac5f.png)
+[Contexto 8](../../assets/originals/aec46ac93405b00dfb16c709636ebf43f7ec722bb941ee8984423853ddf66c43.png)
+
