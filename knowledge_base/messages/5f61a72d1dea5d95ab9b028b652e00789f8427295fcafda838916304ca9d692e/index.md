@@ -10553,3 +10553,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/38edd66a8efd44621dd02c212b5cd03945d1996c68cc3ba118ff011f2428f4c1.png)
 [Contexto 8](../../assets/originals/ae99cb4a84ccd9b22afd72944d5c1aabe628bf9b48913d8779313de51296e30a.png)
 
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/633350d3bee81ca03972e97df2d3ecbbd3fe04c446b2acfae5008bb1ac9840c1.png)
+
+```text
+Daniela, [2026.12.27 16:16]
+[ Foto ]
+
+Mary B., [2026.12.27 16:16]
+0.95
+
+Jesselainy Quaresma, [2026.12.27 16:16]
+82
+
+Marcelino, [2026.12.27 16:16]
+0.87 obrigado
+
+PADRINHO, [2026.12.27 16:16]
+1.03
+
+Ana Mafalda, [2026.12.27 16:16]
+esgotou
+
+Ricardo92, [2026.12.27 16:16]
+esgotado
+
+Lucas Passos, [2026.12.27 16:16]
+[ Foto ]
+
+Ticiane, [2026.12.27 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae99cb4a84ccd9b22afd72944d5c1aabe628bf9b48913d8779313de51296e30a.png)
+[Contexto 2](../../assets/originals/65c0acba25491a9a91aaaf738c5c3c9e60a3ba132f84eb4995899e9f9d518646.png)
+[Contexto 3](../../assets/originals/917d5017cdc8032d7d134d80b14969d3be7663a2c303fb08ec1764a2e06704a0.png)
+[Contexto 4](../../assets/originals/897e5f5fc0a1571d351d5ebd0f1e29966d0e0cf80f3cd5b364108550b1fef9ab.png)
+[Contexto 5](../../assets/originals/29ec5fa00a2654b7c048aaa0a931182d5db512661e1a0b7b436667bf978fce87.png)
+[Contexto 6](../../assets/originals/4eb35d86153dc14e45f06639b3843b2b2b30de2a9936ac45ddf96468e2d71897.png)
+[Contexto 7](../../assets/originals/755817ba18dc3c368a910850be31e72d17243ea47a20896baa02b3a0325f7708.png)
+[Contexto 8](../../assets/originals/633350d3bee81ca03972e97df2d3ecbbd3fe04c446b2acfae5008bb1ac9840c1.png)
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/1d9ee720a3ddb277f79121bc42eb697113aa1c96dc2c0e29c9e753903894cce7.png)
+
+```text
+Cardoso, [2026.12.27 16:16]
+Obrigado
+
+Teixeira, [2026.12.27 16:16]
+1.22 obrigada 🙏
+
+LUZ, [2026.12.27 16:16]
+0.46
+
+nuñez, [2026.12.27 16:16]
+[ Foto ]
+
+Angela Sousa, [2026.12.27 16:16]
+0.55
+
+Willian, [2026.12.27 16:16]
+ok
+
+edmar, [2026.12.27 16:16]
+0,07😎
+
+Daniela, [2026.12.27 16:16]
+[ Foto ]
+
+Mary B., [2026.12.27 16:16]
+0.95
+
+Jesselainy Quaresma, [2026.12.27 16:16]
+82
+
+Marcelino, [2026.12.27 16:16]
+0.87 obrigado
+
+PADRINHO, [2026.12.27 16:16]
+1.03
+
+Ana Mafalda, [2026.12.27 16:16]
+esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93916bed67213126b781739e564b4a0a274a10caefe3a4312ea27f13d6b2cb1d.png)
+[Contexto 2](../../assets/originals/cc55a53c58a27914e14a0e80d3cce4a2ef0df63650b1ec6e65a7fcd3cbbf6ab9.png)
+[Contexto 3](../../assets/originals/1ca12880a410d696089b494f06fc24bcdfdc2faaab0a967fd787a1a09c9df9af.png)
+[Contexto 4](../../assets/originals/8fab91432b1d0e700238299bd64c1c68aa2e694f42c42a91014209625ec3ef28.png)
+[Contexto 5](../../assets/originals/155cf5ec3bfe85d0521d74d11e22eee683f6da1dac6e52446c97d5df6a83e9b0.png)
+[Contexto 6](../../assets/originals/f6e82e6d9a9f2d8de3727f4e32a3ff9bf9737a5886f119ed49832a20a171748e.png)
+[Contexto 7](../../assets/originals/bfe98267b48ce3d39d733edb21053261961eb6d7c80918fc67ef8e1f40a198b8.png)
+[Contexto 8](../../assets/originals/1d9ee720a3ddb277f79121bc42eb697113aa1c96dc2c0e29c9e753903894cce7.png)
+
