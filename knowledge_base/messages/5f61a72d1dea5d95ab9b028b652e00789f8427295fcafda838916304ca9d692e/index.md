@@ -7986,3 +7986,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/55656acac9b73adb79805e207064fbf938a4493e135c0435cebb7d037447b939.png)
 [Contexto 8](../../assets/originals/9a2c85c957abb6a83c2e0ffe740aec932b86207388b48ff6f199512f76757b4d.png)
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/a497c406ed13abc4f09ab23e7e7662045fe4451adbc233ea4468dbc12648fe41.png)
+
+```text
+CelinaG, [2026.12.27 17:48]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:49]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:49]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:50]
+Agradeço a ajuda do meu convidante a minha equipa recebeu o segundo membro
+
+Gabriela, [2026.12.27 17:50]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 17:51]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 17:51]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Gabriela, [2026.12.27 17:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a2c85c957abb6a83c2e0ffe740aec932b86207388b48ff6f199512f76757b4d.png)
+[Contexto 2](../../assets/originals/fa5845b8179efb48250db128c21f996071ee53447b9c9b818e3236ef94ae401c.png)
+[Contexto 3](../../assets/originals/63a1d363c0255240457dca8e374df27579865d2f9bd8685d5b38711b6a2a9dd9.png)
+[Contexto 4](../../assets/originals/e1d6c03782b0e01e890778953020df5d45beba45ab42fa1bee9e5bf9765750b7.png)
+[Contexto 5](../../assets/originals/da088364159a2d0085d45f18c36743a74f51afdd39b95bb0d0ccbe2c4a1eee06.png)
+[Contexto 6](../../assets/originals/a2c0290bb3d7f0b8c0f12a2cf2771422a2eb6407b2cc9202a6e7add6c9812693.png)
+[Contexto 7](../../assets/originals/677bbee276aaea8e5616eedf776ddfbdb6bd5d37e68094a5051b777e4d821860.png)
+[Contexto 8](../../assets/originals/c6195aac103fc445e8225a0c86bd95b8994069b580c0ee3c74784e1805f0d419.png)
+[Contexto 9](../../assets/originals/920afc7127c2a078ccadbde4d524a84ef9558e6cd1b81b90b7d5b82894d1162b.png)
+[Contexto 10](../../assets/originals/6a66f47e41b4169df516e20b8ba3ad1aba60b63d9746d61d8c357346e48c0614.png)
+[Contexto 11](../../assets/originals/a497c406ed13abc4f09ab23e7e7662045fe4451adbc233ea4468dbc12648fe41.png)
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/cb543434b025cd3cbf0bb7a1d0ae9bffe1aadb744530b4ae20351c67536e5525.png)
+
+```text
+Suzana Alcantara, [2026.12.27 17:43]
+O horário da transmissão é às 17h30 no horário do Brasil
+
+Paula Nunes, [2026.12.27 17:47]
+ok. Obrigada
+
+CelinaG, [2026.12.27 17:48]
+Olá a todos! Sou o Celina.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas:815 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+CelinaG, [2026.12.27 17:48]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:49]
+[ Foto ]
+
+Gabriela, [2026.12.27 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a497c406ed13abc4f09ab23e7e7662045fe4451adbc233ea4468dbc12648fe41.png)
+[Contexto 2](../../assets/originals/52c896f7559fdb47e20287c2bd0ca0f11272990b900d3d134c713c48ec38df11.png)
+[Contexto 3](../../assets/originals/84e58ef05f234f76efbcba6847e2b461eb2af3023c43588e86698c9dd9b25d43.png)
+[Contexto 4](../../assets/originals/d030f8e4dedc030bc18ce00f2583b112881cd4b88afc5b6d5e620b44156d6355.png)
+[Contexto 5](../../assets/originals/34f409bf31acd2fb23f59c22055bbec55821170e45e2a9e28a7b8d14db9cee1d.png)
+[Contexto 6](../../assets/originals/7e77001e6b1def8cea2fee7e371cc9e3198ecaaa0f03c5ae956f043af713048d.png)
+[Contexto 7](../../assets/originals/b706b1bd92b77f9efd23102c680c57e569b63808c05be25e9e9256b529ad04cc.png)
+[Contexto 8](../../assets/originals/cb543434b025cd3cbf0bb7a1d0ae9bffe1aadb744530b4ae20351c67536e5525.png)
+
