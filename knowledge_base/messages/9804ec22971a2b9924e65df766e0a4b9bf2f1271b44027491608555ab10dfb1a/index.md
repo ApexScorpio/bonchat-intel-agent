@@ -17963,3 +17963,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b62879740ee8a13576e70798c9af52f346d6785e9126803ff098523201ace0f8.png)
 [Contexto 8](../../assets/originals/98a59a210b8c0d7ce03cff79f039d366b791ccbd0b1789998933966d4c65f646.png)
 
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/a168ebe190094a3262aed11efe5defc1a202d43882afb2d1eab32d1e1143bc0a.png)
+
+```text
+Alice, [2026.12.27 14:44]
+[ Foto ]
+
+Alice, [2026.12.27 14:44]
+[ Foto ]
+
+Alice, [2026.12.27 14:45]
+[ Foto ]
+
+Alice, [2026.12.27 14:47]
+Obrigado TIMI ganhei 800 USDT neste sorteio
+
+Diego, [2026.12.27 14:47]
+olá
+
+Fénix Infinity, [2026.12.27 14:47]
+Que bom Alice.
+Parabéns 👍🏻😉😘
+
+Alice, [2026.12.27 14:47]
+@Fénix Infinity Obrigado querida ❤️
+
+Fénix Infinity, [2026.12.27 14:49]
+😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37e50669692f7fd1ae6faaa1da9c0298791c3b57f82404f3939f7b9215f609f7.png)
+[Contexto 2](../../assets/originals/8a0adb025656d961b15d7d1e825e4d312242dd5ff840e325af40405c53e3a4ad.png)
+[Contexto 3](../../assets/originals/ee6bdcfc26520cc049b09c55d18502f61309830e2e333dd171532fbf5c6ea13a.png)
+[Contexto 4](../../assets/originals/60f806ddd4b0a2bc259afd1c2183a83bf4818ac76aff9a73ae98e4be54bf08ef.png)
+[Contexto 5](../../assets/originals/2c94e27732ddcbff9832476511be68855a5eef47e0216cdb54766599a9588dfa.png)
+[Contexto 6](../../assets/originals/62fff00807ac505878e3b8ba9925a38a8a1a89b1b3edab2b7d007d50c83d5308.png)
+[Contexto 7](../../assets/originals/e3e5c06e832d2a64c5ea82ae57530ebc48bb5369643d7c17a62a13915a04562b.png)
+[Contexto 8](../../assets/originals/a168ebe190094a3262aed11efe5defc1a202d43882afb2d1eab32d1e1143bc0a.png)
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/56347f680d895ea2f48e5da48b527e298a572a9565d0e19a34c9aeff1ae77c31.png)
+
+```text
+Alice, [2026.12.27 14:39]
+[ Foto ]
+
+Alice, [2026.12.27 14:40]
+Ajudei novamente um membro que terminou o período de experiência a comprar um dispositivo
+
+Alice, [2026.12.27 14:40]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 14:41]
+Parabéns 👏🏻👏🏻
+
+Alice, [2026.12.27 14:44]
+[ Foto ]
+
+Alice, [2026.12.27 14:44]
+[ Foto ]
+
+Alice, [2026.12.27 14:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c0fdfa36065ecd9d111fa75480a812cc0fb831bcdabe9b0969770594eaed0c6.png)
+[Contexto 2](../../assets/originals/776cd07f4af3452c472af6d202eb38a2db729dd4e46e63585f063ca1e52336b1.png)
+[Contexto 3](../../assets/originals/fe21e7704de7ff0fbb36e407cef054b887f7c2c6c5abdba20ca68773fef9b5e5.png)
+[Contexto 4](../../assets/originals/a141b1cc2cbedaa161f5d6f07386135bcff0a4ea872333e4660ca40619433c12.png)
+[Contexto 5](../../assets/originals/997c3f7864fcab8743b762f561b45a4c465991b2f557f0fee58bc8f4bcf3c5ae.png)
+[Contexto 6](../../assets/originals/acfa7af462c8265febe4fd685c3db85e05f17f7e1f93f38a7f7e63f0a1c86ab4.png)
+[Contexto 7](../../assets/originals/d048cc698bff84fa1ff590a821e33b3784781c24fe8279037153d69fcce59470.png)
+[Contexto 8](../../assets/originals/e4a258f3fcb323d198a4c60389405d924d92433d41799f0f6d6851440ab8f71a.png)
+[Contexto 9](../../assets/originals/56347f680d895ea2f48e5da48b527e298a572a9565d0e19a34c9aeff1ae77c31.png)
+
