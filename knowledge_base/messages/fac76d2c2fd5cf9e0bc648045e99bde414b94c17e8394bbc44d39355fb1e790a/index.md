@@ -1100,3 +1100,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9e0f566e9cfda99770ded0f6f53e16e6e09d2e4bca2877d2b68647521afcf97f.png)
 [Contexto 8](../../assets/originals/ea9ea883ae34ef2fe2582daafe17ba102f1fd0ca5add005e7a773bc566d29b5d.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/a24f37a717e02d3a089b77b8dd38ef31f99daa600914342241fcb8333db3edec.png)
+
+```text
+TIMI, [2026.12.27 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:35]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+TIMI, [2026.12.27 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:40]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🎉 Parabéns à Rozelia pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+TIMI, [2026.12.27 16:24]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:24]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Paula, [2026.12.27 16:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.27 16:24]
+[ Foto ]
+
+Yolanda, [2026.12.27 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea9ea883ae34ef2fe2582daafe17ba102f1fd0ca5add005e7a773bc566d29b5d.png)
+[Contexto 2](../../assets/originals/3bf2ab4dc0e481f0e0e6cfff590e906d1d595840935bde7409d5436e27a3baea.png)
+[Contexto 3](../../assets/originals/714196753016d1534984b54399276a5eea8ee43892180e6ff8718bc1b5708405.png)
+[Contexto 4](../../assets/originals/6c475f800797ef7325ac43667b76ce62e10f46845db064149e01aead8dc898ed.png)
+[Contexto 5](../../assets/originals/dce801455214d944e03d425ed2825f628e30d100caab3c6b01ddd09808e46283.png)
+[Contexto 6](../../assets/originals/a554108973d1ef695c9abbcfb3905f212d9d8700d6543151b3a3abb3054a7d99.png)
+[Contexto 7](../../assets/originals/dfd45425d5449436027f5aa57cb8c4710a510f49e4a5f288b191647f625bb6a0.png)
+[Contexto 8](../../assets/originals/a24f37a717e02d3a089b77b8dd38ef31f99daa600914342241fcb8333db3edec.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/c08885096941748dbfbb550f19aa2f419c7cd7f68675441d2402bdaee2eb9fd5.png)
+
+```text
+TIMI, [2026.12.27 13:17]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+Regina, [2026.12.27 13:26]
+[ Foto ]
+
+JCalor, [2026.12.27 14:11]
+Como podemos avisar com antecedência? nao tenho seu contacto
+
+Ana Carolina, [2026.12.27 14:20]
+[ Foto ]
+
+Ana Carolina, [2026.12.27 14:20]
+é hoje a inauguração 🥳🥳🎉
+
+Elaine, [2026.12.27 14:37]
+Raquel, pessoas especiais fazem um mundo mais especial. Parabéns!
+
+Marcia, [2026.12.27 15:00]
+parabéns
+
+TIMI, [2026.12.27 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:03]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+maria quintinhas, [2026.12.27 15:15]
+[ Foto ]
+
+TIMI, [2026.12.27 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:35]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+TIMI, [2026.12.27 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:40]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a24f37a717e02d3a089b77b8dd38ef31f99daa600914342241fcb8333db3edec.png)
+[Contexto 2](../../assets/originals/10cf72aee11860f9b63e19f43dc3372fa865fad97ada22df4839ec2383a26383.png)
+[Contexto 3](../../assets/originals/0b8aeb938f6a02a5cc3bd0d4c544d2cf675a50a150025e87e2c2eab088f9ea48.png)
+[Contexto 4](../../assets/originals/49c6fcb1cbe1cfd00bd0485ce5fe34829154df4b0e9f6cd7443a738ea9a349fd.png)
+[Contexto 5](../../assets/originals/f4f056a078b107f9b4a51fc30b6edf51b4ad05223bb0a745f0a639530c3f98f1.png)
+[Contexto 6](../../assets/originals/f9775697e179178a3aa8b2ea54ad0d85a2eb0f7579b6b0f9301b6d420bc51e27.png)
+[Contexto 7](../../assets/originals/feaae6247461de5de1fc98ead5f33f4779e5db9d39b77d4865a5c7fc4775c98f.png)
+[Contexto 8](../../assets/originals/c08885096941748dbfbb550f19aa2f419c7cd7f68675441d2402bdaee2eb9fd5.png)
+
