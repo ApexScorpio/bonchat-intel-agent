@@ -19400,3 +19400,143 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/140a4ef0e640b0f77a430731f4aa47f2ec5c7a8bb030368880bcce7e1c7f38d8.png)
 [Contexto 11](../../assets/originals/de9f8a3561ba9ade941a69df4aa30a3bb612f06d99696333ea3c8c94a7776979.png)
 
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/aa87fd8127e19d676f0ea93ad137826ef85756107445dc52b74394e611f9085b.png)
+
+```text
+Pandora, [2026.12.27 13:20]
+[ Foto ]
+
+Andreia B., [2026.12.27 13:20]
+0.12☺️
+
+Gilberto, [2026.12.27 13:20]
+01
+
+Neydynha, [2026.12.27 13:20]
+presente
+
+Sónia Leal assistente, [2026.12.27 13:21]
+0.08 obrigado
+
+Dalva stehlgens, [2026.12.27 13:21]
+0,40
+
+ss, [2026.12.27 13:21]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias e ajudei-o a carregar 100 USDT.
+
+Manuel 👑, [2026.12.27 13:21]
+1.24 obrigado
+
+tinoco, [2026.12.27 13:21]
+Obrigada tIMI
+
+Sacramento Afonso, [2026.12.27 13:22]
+cadê código
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+MiGo, [2026.12.27 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.27 13:22]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 1,2 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de9f8a3561ba9ade941a69df4aa30a3bb612f06d99696333ea3c8c94a7776979.png)
+[Contexto 2](../../assets/originals/caa9b4698432e645db9f20446be087680467e730a11211d46a8eaf20a28b63b1.png)
+[Contexto 3](../../assets/originals/8be7885002d8b8c313968ab7e19640f9233a7d252202e4bc4797c65f02cdb83e.png)
+[Contexto 4](../../assets/originals/22e97c7fdc79a63ae64cb65e70df852b16f1032b9aa5298ce2bdbb5640e216c5.png)
+[Contexto 5](../../assets/originals/e4b4f256e32372e46d0bd42fdbf261c1b17588b80a39702a82464e0081bc1113.png)
+[Contexto 6](../../assets/originals/25fa4c11bf7e9aa6e50be17ec4bec51b10d870cb3bacb9625157f488ecef0ce6.png)
+[Contexto 7](../../assets/originals/23f0ad414d472b5c40f6edeeb570e1f72f2e3676ab1b738f983274f3c78aa247.png)
+[Contexto 8](../../assets/originals/aa87fd8127e19d676f0ea93ad137826ef85756107445dc52b74394e611f9085b.png)
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/8382887a2fe1f35c717ff69c06ae92fbb2c759f4f279020a44ca4578a4a4f814.png)
+
+```text
+Fénix Infinity, [2026.12.27 13:20]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 0,14$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+iris, [2026.12.27 13:20]
+Parabéns...tira captura e envie para teu gestor
+
+Karollayne, [2026.12.27 13:20]
+manda msg ao seu gestor
+
+Simoes1974, [2026.12.27 13:20]
+e continuam a fazer capturas de ecrã!!!!
+
+Junior, [2026.12.27 13:20]
+peguei 0.22 obrigado
+
+Cristian, [2026.12.27 13:20]
+somos vencedores
+
+Pandora, [2026.12.27 13:20]
+[ Foto ]
+
+Andreia B., [2026.12.27 13:20]
+0.12☺️
+
+Gilberto, [2026.12.27 13:20]
+01
+
+Neydynha, [2026.12.27 13:20]
+presente
+
+Sónia Leal assistente, [2026.12.27 13:21]
+0.08 obrigado
+
+Dalva stehlgens, [2026.12.27 13:21]
+0,40
+
+ss, [2026.12.27 13:21]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias e ajudei-o a carregar 100 USDT.
+
+Manuel 👑, [2026.12.27 13:21]
+1.24 obrigado
+
+tinoco, [2026.12.27 13:21]
+Obrigada tIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf85980ceacb3e553e45cc5bc041f09a7abc843c5772813b2326dc2d9e9a1f86.png)
+[Contexto 2](../../assets/originals/a28ad1d86b167e1eee1766133671ae8efd31ce6d58bf765f0255fe936635155a.png)
+[Contexto 3](../../assets/originals/5d7f6679c8f9885c319e7f6025153f287ec19f6fe141e4e302a831089a8c92d1.png)
+[Contexto 4](../../assets/originals/0e33510d1e033ffa1deb94a10e651c8998782a9fb4c596261f76e4301b652940.png)
+[Contexto 5](../../assets/originals/b7266d63b86432673a58b2f5c9c59aa672843ca31c4f65781ee1f24389492396.png)
+[Contexto 6](../../assets/originals/485dceccc8c52a74b80fc388c77d4bcbeb07c74ce85e9f393ee4d720a5a29ac2.png)
+[Contexto 7](../../assets/originals/b52fa0330b73d9ab817b92229ed9f21658bd2748586ac59f634f0ff97ccb686f.png)
+[Contexto 8](../../assets/originals/8382887a2fe1f35c717ff69c06ae92fbb2c759f4f279020a44ca4578a4a4f814.png)
+
