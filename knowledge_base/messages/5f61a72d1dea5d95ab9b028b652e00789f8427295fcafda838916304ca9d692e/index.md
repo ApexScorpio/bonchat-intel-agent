@@ -1771,3 +1771,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/834c55f7c02833a06366d4cb806db58f83936badf24730ab174898a3eca570c3.png)
 [Contexto 8](../../assets/originals/976021f915fa634d07d4851fa31a01b5afe479509e0804b9570a3d9b3d2bdce3.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/7f96749a709c0090be86d65a1a2156a354ad068d54d74a2ce2f87a7914ea3420.png)
+
+```text
+Helena, [2026.12.27 22:05]
+📢📢📢✅✅✅
+Publiquem o vídeo e o texto acima no estado do WhatsApp. Depois de concluírem, façam uma captura de ecrã e partilhem-na no.  -------------} GRUPO 13 {-----------   e enviem-na também por mensagem privada para mim, para receberem uma recompensa de 3 pontos.
+
+📌
+
+Gênero da Cruz, [2026.12.27 22:05]
+boa noite
+
+Joyce, [2026.12.27 22:05]
+[ Foto ]
+
+Carlos, [2026.12.27 22:06]
+[ Foto ]
+
+Jose Antonio, [2026.12.27 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7592aceafa4bec6f921e680f6c23dbd3ea47fe789d52bd997ac37e51f30ecf9.png)
+[Contexto 2](../../assets/originals/0dac64fcb7ff532603c06e0d639344c6870f6b3928c310ddbcce24d3482f4a57.png)
+[Contexto 3](../../assets/originals/6363b85bf1750091af2c9c6a30452eec007bedd65dcec7078b2c9a639e9f7f35.png)
+[Contexto 4](../../assets/originals/5018ad8260a772fcf667b1d1e6c7d8725a90c96e6cd6f24a076ecf305064f300.png)
+[Contexto 5](../../assets/originals/85fe91d76cd8e62f7ef4da70e305bd8000930d384d67364e695c3bfb4925a24c.png)
+[Contexto 6](../../assets/originals/a0cec1775f0b156246c2493d222fe0d2a1e30c7b1801ffd57978e9c01ad9d4f4.png)
+[Contexto 7](../../assets/originals/8bdf6bc88ff09e3b6f5bc270e97ea3bd2bda20a10065d54ffa17be7c7e596847.png)
+[Contexto 8](../../assets/originals/7f96749a709c0090be86d65a1a2156a354ad068d54d74a2ce2f87a7914ea3420.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/e3d5da77a47be2ddd0728670467a4af07b52a56be0cd940e246730df6c8f605a.png)
+
+```text
+Ricardo, [2026.12.27 22:04]
+[ Foto ]
+
+Graziele, [2026.12.27 22:04]
+[ Foto ]
+
+Gomes Sanca, [2026.12.27 22:05]
+C
+
+Helena, [2026.12.27 22:05]
+📢📢📢✅✅✅
+Publiquem o vídeo e o texto acima no estado do WhatsApp. Depois de concluírem, façam uma captura de ecrã e partilhem-na no.  -------------} GRUPO 13 {-----------   e enviem-na também por mensagem privada para mim, para receberem uma recompensa de 3 pontos.
+
+📌
+
+Gênero da Cruz, [2026.12.27 22:05]
+boa noite
+
+Joyce, [2026.12.27 22:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f96749a709c0090be86d65a1a2156a354ad068d54d74a2ce2f87a7914ea3420.png)
+[Contexto 2](../../assets/originals/62cd8a0d36b99d922ffce5bbf3539085d25a875bf80a7fd1aa21f2d33ae19aeb.png)
+[Contexto 3](../../assets/originals/f589bdeefebecc962350e771828fcc07aa735566af1b91a589fe99a8e8592924.png)
+[Contexto 4](../../assets/originals/a22feb7eb8730d9f606db8ef0c4f5b36497fa4631c93642987a2b12814c1517d.png)
+[Contexto 5](../../assets/originals/0f55962b40543670a702d7e6962d9edc0f539df42fbc69314733482d7e7810dd.png)
+[Contexto 6](../../assets/originals/670eba258151503d5a15795c368b94516b572878aed4410883bb75523ada500f.png)
+[Contexto 7](../../assets/originals/12e274bd3373513cdd9b94fde1fe5d53b3a6c01ca5398adacc680f5a7db1aea2.png)
+[Contexto 8](../../assets/originals/e3d5da77a47be2ddd0728670467a4af07b52a56be0cd940e246730df6c8f605a.png)
+
