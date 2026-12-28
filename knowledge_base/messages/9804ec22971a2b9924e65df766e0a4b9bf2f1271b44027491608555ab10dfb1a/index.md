@@ -18595,3 +18595,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5d2584a33581b40b7b27bc4b5de1de3b9429aa7a9c5a2fed43fd9b0c04ea1bd5.png)
 [Contexto 8](../../assets/originals/c859b1b45dedcb4fa5c9364726fad1c70f69f12beef6b0e1c09703c234a45154.png)
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/5a0ceb8916c776b94941f7424a95510ec59b407f9aaff714381ab4133c58cdb4.png)
+
+```text
+Gabriel, [2026.12.27 13:52]
+[ Foto ]
+
+Gabriel, [2026.12.27 13:52]
+[ Foto ]
+
+Gabriel, [2026.12.27 13:53]
+Ajudei novamente um novo membro a comprar um dispositivo T4
+
+Gabriel, [2026.12.27 13:54]
+[ Foto ]
+
+Paula, [2026.12.27 13:55]
+[ Foto ]
+
+juliocastro, [2026.12.27 13:58]
+Boa tarde a todos
+
+Gabriel, [2026.12.27 14:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c859b1b45dedcb4fa5c9364726fad1c70f69f12beef6b0e1c09703c234a45154.png)
+[Contexto 2](../../assets/originals/9473aa94c9d75e124b619f724931d7302290a12ad473df13c7b990e2d2c1bae1.png)
+[Contexto 3](../../assets/originals/febf0c8cee5c7982bcce1a6086937c506fb331f9bc677c0931db30a674e443bf.png)
+[Contexto 4](../../assets/originals/ec6341e07f248d766c7f30d38ad6b9c6fd5bce065d8448059aed818e205a46bb.png)
+[Contexto 5](../../assets/originals/51030c1e967da3e1e5c054c21e09798f76843912a71ece154d4e60216fa819aa.png)
+[Contexto 6](../../assets/originals/0f04ac283503aab0856ac0107ad84fa4321c5dbff1e34167167d359be0bb02ed.png)
+[Contexto 7](../../assets/originals/a35e351f0d4933fe274b938ef4b3cf98ffdaa8d5cdc22a758de16ee273c5990d.png)
+[Contexto 8](../../assets/originals/5a0ceb8916c776b94941f7424a95510ec59b407f9aaff714381ab4133c58cdb4.png)
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/f5b2c980c7cc453ff1b7e7d9e5648dc2fb832544d210f8bdb8d65b68fbfd8881.png)
+
+```text
+alexandre, [2026.12.27 13:41]
+[ Foto ]
+
+Jesus, [2026.12.27 13:41]
+0,52
+
+Lainam, [2026.12.27 13:42]
+Consegui ajudar o meu colega a carregar 100 USDT para ele experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois de terminar a experiência, o meu amigo completa a diferença e já pode ter o equipamento T4, tornando-se parceiro TIMI.
+
+Lilly, [2026.12.27 13:42]
+Ok
+
+Daya, [2026.12.27 13:43]
+0.91
+
+Davi_MK, [2026.12.27 13:44]
+0.99
+
+Fénix Infinity, [2026.12.27 13:52]
+verdade, temos que estar atentos.
+😉👍🏻
+
+Gabriel, [2026.12.27 13:52]
+[ Foto ]
+
+Gabriel, [2026.12.27 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72adca68777b3373a799b56a1f355dd21c16640c9e8dc21b16e1890cd6a9e698.png)
+[Contexto 2](../../assets/originals/1ac3441c7bcab99d5b072625203d23eaa29774b74af559a836ccda53d309f5cc.png)
+[Contexto 3](../../assets/originals/9ab930a80902d0a6d5505e35b897229aeb63dc5762e3c1f0094e43c18e69d2d0.png)
+[Contexto 4](../../assets/originals/a1920527c1d8c1ceb3e18aef200ef5fa8e3f93b58b0447eb9bae17b91502eb0b.png)
+[Contexto 5](../../assets/originals/7666782070b520afd23906dc3d81ade17aa75b5d94aa01aa6f3ad618bd018b86.png)
+[Contexto 6](../../assets/originals/0e91b810702535b8d33d13570442d2283bec0dd6ae7978476053de3ce1b65ee8.png)
+[Contexto 7](../../assets/originals/f5b2c980c7cc453ff1b7e7d9e5648dc2fb832544d210f8bdb8d65b68fbfd8881.png)
+
