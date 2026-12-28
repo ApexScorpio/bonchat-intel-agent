@@ -5131,3 +5131,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1ace11da515de687570b5fd868a66b7f068e357fb433c4d5aa3fd4ce4ee6af1.png)
 [Contexto 8](../../assets/originals/25ed6175452ab0988fad9b650be6ec0130b7a8ae2e1ece2442012e1d210f2b0d.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/aeadb1e3ebf50be6b9b2cd612150feabe63496a6786491a355387e16218ccdff.png)
+
+```text
+Laura, [2026.12.27 20:32]
+[ Foto ]
+
+Laura, [2026.12.27 20:34]
+Ajudei o meu amigo a comprar o equipamento T5, tornando-se parceiro TIMI e ganhando rendimentos na TIMI.
+
+kelsonn, [2026.12.27 20:34]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:35]
+[ Foto ]
+
+iris, [2026.12.27 20:35]
+rede record de portugal .,passou as 20:14 hoje
+
+Eliana, [2026.12.27 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07112628a7d58fe76738d6953390185b1c486c76688a85ed613d2bbcabb9f6d1.png)
+[Contexto 2](../../assets/originals/a818e7b47e0994224e23231701dc3c42442fa4edacb5895ee0b784e5a4676a30.png)
+[Contexto 3](../../assets/originals/b19affea1a0c30f208b4430475df14b7aa2658303b1c45a4f4908c41053aa6ed.png)
+[Contexto 4](../../assets/originals/87aa25d5b81080698d57a5f01f24b505349c1ba61a7510011d0aab5a9710155d.png)
+[Contexto 5](../../assets/originals/5f2a22a06e14fcaea3b40e8db7fcefca0ef08f1d1ce961167b7f6c2e71e33fe4.png)
+[Contexto 6](../../assets/originals/58916c66e7ec389f640c62e4e2db945444e7a8b2fc2665cb0c1d0d69daa92ad7.png)
+[Contexto 7](../../assets/originals/5f42273d59fc35a094fb3a24d50fdc808343213cb789cb79c07d8c4cde8d0e51.png)
+[Contexto 8](../../assets/originals/aeadb1e3ebf50be6b9b2cd612150feabe63496a6786491a355387e16218ccdff.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/e344f2fb7debe2a4e2849805c53ce0a9597bd49cb309e04d59a52e2efa8c1a8f.png)
+
+```text
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+[ Foto ]
+
+ramonsampaio, [2026.12.27 20:31]
+O Natal acende a paz no peito, aproxima quem a vida espalhou, e renova a esperança para o novo ano. E com isso segue algumas fotos sobre nossa ceia de Natal. obrigado TIMI e obrigado meu gestor Alexey 
+vamos pra cima timi 🚀💚
+
+Marisa Sousa, [2026.12.27 20:31]
+onde viu este anúncio da Timi, parceira?
+
+Laura, [2026.12.27 20:32]
+[ Foto ]
+
+Laura, [2026.12.27 20:34]
+Ajudei o meu amigo a comprar o equipamento T5, tornando-se parceiro TIMI e ganhando rendimentos na TIMI.
+
+kelsonn, [2026.12.27 20:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29202bf0d294c7615f7cebbdf4a1d981f16b227ae599d50d7811dac2c09a8871.png)
+[Contexto 2](../../assets/originals/c49992535137f50cf80c99dd17b12142a17a1b7976f8bcb5e592dda47b41c998.png)
+[Contexto 3](../../assets/originals/4e98bc163a812087ac26a07b35c2adb1445cba553e960dafb6e5dc24e41b980b.png)
+[Contexto 4](../../assets/originals/ee2729c44d9ee54824f0d2952333eecd516db7d798f16f33e21287abb71e355b.png)
+[Contexto 5](../../assets/originals/8da348742c5f5193a57977c90b6e127887f749ef57775ca0d384723cddd4056e.png)
+[Contexto 6](../../assets/originals/49b794829a07a2541636223cffa22feb033315269e2ab4910c40afaed4d9ba82.png)
+[Contexto 7](../../assets/originals/166e078ee3b8f4354cf6015f84b328eb91b1f62452b5ac826e197db75d013f99.png)
+[Contexto 8](../../assets/originals/e344f2fb7debe2a4e2849805c53ce0a9597bd49cb309e04d59a52e2efa8c1a8f.png)
+
