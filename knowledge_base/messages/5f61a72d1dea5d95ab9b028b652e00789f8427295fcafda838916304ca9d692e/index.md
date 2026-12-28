@@ -14940,3 +14940,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/65a59856fe43bbf0cf825205bd817719dc954cb77db93c63b542627f18b1b90c.png)
 [Contexto 8](../../assets/originals/54ea1c9d861014b152f33c748acff5a19a493072eb22df52140dab17482f3250.png)
 
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/872787214636ed7bf25e45cfb7147b161a7707dec24253bc71933ea6432dd661.png)
+
+```text
+Tamang, [2026.12.27 16:07]
+C
+
+Greice, [2026.12.27 16:07]
+c
+
+Aurea, [2026.12.27 16:07]
+C
+
+susana, [2026.12.27 16:07]
+C
+
+Anabela Domingos, [2026.12.27 16:07]
+c
+
+Ana Silva, [2026.12.27 16:07]
+c
+
+Fénix Infinity, [2026.12.27 16:07]
+c
+
+Fevia, [2026.12.27 16:07]
+C
+
+Rafaela, [2026.12.27 16:07]
+C
+
+Paula Marques, [2026.12.27 16:07]
+c
+
+Carlos Sampaio, [2026.12.27 16:07]
+C
+
+Dino Silva, [2026.12.27 16:07]
+c
+
+Gui, [2026.12.27 16:07]
+C
+
+LuizJunior, [2026.12.27 16:07]
+c
+
+Dias, [2026.12.27 16:07]
+c
+
+Lopes, [2026.12.27 16:07]
+c
+
+Gouveia, [2026.12.27 16:07]
+c
+
+E Neto, [2026.12.27 16:07]
+c
+
+Mónica, [2026.12.27 16:07]
+C
+
+Tamang, [2026.12.27 16:07]
+C
+
+lauri, [2026.12.27 16:07]
+C
+
+Amandinha, [2026.12.27 16:07]
+c
+
+Bruna de Lima, [2026.12.27 16:07]
+C
+
+PADRINHO, [2026.12.27 16:07]
+Eu apostaria na C mas estao sempre a repetir a mesma coisa
+
+thiagopetrucci, [2026.12.27 16:07]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2870e4cb3733f690791e9845d398c947f510dca7185d7ec4f17190a097a6258d.png)
+[Contexto 2](../../assets/originals/1e30b5ac3dc49f58588824a6bba6084bbf317f2a97083e9345e74fc00a2212c6.png)
+[Contexto 3](../../assets/originals/706a3ad67628aee9420befc2048f0adcf7e98aa18049e62d6ab399f2053431b3.png)
+[Contexto 4](../../assets/originals/45d372a4b0f38cb80226866128bf281c088a4ab632e0f4e8984e7d57e230fb85.png)
+[Contexto 5](../../assets/originals/a0e6c431bb0d4cfcb4af8ea92a343dfc1d3a5ba67416eea7e836ad51ea15eef4.png)
+[Contexto 6](../../assets/originals/073bfd427dc7ed66116a1232ec00ad5576609dc5ce7065f705332ee8e16286b9.png)
+[Contexto 7](../../assets/originals/4b750a272b52764c0f9f60126d0da343353d9cefefd3c5255965a779b2e18f90.png)
+[Contexto 8](../../assets/originals/872787214636ed7bf25e45cfb7147b161a7707dec24253bc71933ea6432dd661.png)
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/2f58ebc0459ef25bd1a3060b57e49d464b0ef720c68b878a5a0093f623916d09.png)
+
+```text
+Semedo, [2026.12.27 16:07]
+c
+
+Rita, [2026.12.27 16:07]
+b
+
+Reji🇧🇷🌹, [2026.12.27 16:07]
+c
+
+hebert, [2026.12.27 16:07]
+C
+
+Cristina, [2026.12.27 16:07]
+B, pois a c já tenhotern
+
+pedrini, [2026.12.27 16:07]
+c
+
+Luiza, [2026.12.27 16:07]
+c
+
+Naomy, [2026.12.27 16:07]
+C
+
+Mariana, [2026.12.27 16:07]
+B
+
+Vady, [2026.12.27 16:07]
+C
+
+Fernanda, [2026.12.27 16:07]
+c d
+
+Joao Ursu, [2026.12.27 16:07]
+c
+
+juh, [2026.12.27 16:07]
+c
+
+Santos, [2026.12.27 16:07]
+c
+
+Tamang, [2026.12.27 16:07]
+C
+
+Greice, [2026.12.27 16:07]
+c
+
+Aurea, [2026.12.27 16:07]
+C
+
+susana, [2026.12.27 16:07]
+C
+
+Anabela Domingos, [2026.12.27 16:07]
+c
+
+Ana Silva, [2026.12.27 16:07]
+c
+
+Fénix Infinity, [2026.12.27 16:07]
+c
+
+Fevia, [2026.12.27 16:07]
+C
+
+Rafaela, [2026.12.27 16:07]
+C
+
+Paula Marques, [2026.12.27 16:07]
+c
+
+Carlos Sampaio, [2026.12.27 16:07]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9928bd5b402e07765683f5257625b9eae9c0676c8829fc5dd754be1d242a1f4a.png)
+[Contexto 2](../../assets/originals/642249f844cb51941170a23b5f17f35b68bcce7feb9ed20dff95486debbaf46d.png)
+[Contexto 3](../../assets/originals/ea576c2544be88bcbf064d5167f588eceff471831d2976a0dc897607232a3355.png)
+[Contexto 4](../../assets/originals/6944a6f3491748044b58273a995790c4031e1c675bd0ae8084a2908a77c4e1f8.png)
+[Contexto 5](../../assets/originals/7f0e591a5249dfb43c8b490b2d41f0d8b0eb3a551a3d4650604124a4504a2ba9.png)
+[Contexto 6](../../assets/originals/103da081ad7aa6eb3268a1d0b552cfb1df59c8d619ffb66d22f5b43544de16f6.png)
+[Contexto 7](../../assets/originals/4e94e4e6d5a51d5b7eb761f222fe097ceb2da8c8095d08627701281f3b97971a.png)
+[Contexto 8](../../assets/originals/2f58ebc0459ef25bd1a3060b57e49d464b0ef720c68b878a5a0093f623916d09.png)
+
