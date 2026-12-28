@@ -9704,3 +9704,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/381af0e10878fc5fb020ce0b2f8cc0869911eb858599c1b90d3d6a954bba4adf.png)
 [Contexto 8](../../assets/originals/cc3cebbc1efec0a74818d04b2edd36173b56469340d63beee5b028588d0fb597.png)
 
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/9733fc0a8c684be788a2ca35b3ac511a10df0dfa765b7a0746fefd8ac862edbc.png)
+
+```text
+Mariovic, [2026.12.27 16:18]
+[ Foto ]
+
+Susana, [2026.12.27 16:18]
+obrigado
+
+Genuino, [2026.12.27 16:18]
+Obrigado Timi
+
+silva, [2026.12.27 16:18]
+muito rápido
+
+Gustavo Gomes, [2026.12.27 16:18]
+20 segundos
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Francisco Costa, [2026.12.27 16:19]
+Esgotado
+
+Tortosa, [2026.12.27 16:19]
+gracias Timi💚💚🇪🇸
+
+lucas henrique, [2026.12.27 16:19]
+O meu esgotou rápido
+
+Luciane, [2026.12.27 16:19]
+Esgotado
+
+Mayeuris, [2026.12.27 16:19]
+0,2
+
+Rodrigues, [2026.12.27 16:19]
+Olá.muito.obrigado.timi.124.mais.118
+
+Quintino, [2026.12.27 16:19]
+Somos agora muito mais e por isso o codigo de resgate esgota logo em segundos
+
+ARL &ALA&JP, [2026.12.27 16:19]
+esse código de agora esgotou muito rápido
+
+Cardoso, [2026.12.27 16:19]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Cardoso, [2026.12.27 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc3cebbc1efec0a74818d04b2edd36173b56469340d63beee5b028588d0fb597.png)
+[Contexto 2](../../assets/originals/90d9f842dbfd31a4cd11585f1e704427fc974149608dbf321f778337fa6f0246.png)
+[Contexto 3](../../assets/originals/d0ba629db5049ef1f14ea4e988ce264a66fc3655af668570ebfccbfc0f463040.png)
+[Contexto 4](../../assets/originals/4ff5963f0f254c3556c2647022d69e16e795450d1eeda9396b2be912073958bd.png)
+[Contexto 5](../../assets/originals/31ee40a1342be433e921c072adb8c939cf73b93d157d76c50d30634bba247ae7.png)
+[Contexto 6](../../assets/originals/4d9c3438211231e1be2326d1eda5b22f8e8528c05cec7027999b0b8eee243031.png)
+[Contexto 7](../../assets/originals/07b494c23e45effc4b9265dd4f8cf948a46e27034fe819d4ad8bebff3890c017.png)
+[Contexto 8](../../assets/originals/9733fc0a8c684be788a2ca35b3ac511a10df0dfa765b7a0746fefd8ac862edbc.png)
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/85e294efa22ff83ad22794f80d7f237dd1472335ab6cc48537faa1559852490b.png)
+
+```text
+Cardoso, [2026.12.27 16:18]
+agora não a código vem mais gente aproveitar o código da sorte da manhã e da tarde expira mais rápido 🥲
+
+Gui, [2026.12.27 16:18]
+[ Foto ]
+
+Mariovic, [2026.12.27 16:18]
+Mal vi aqui o código, deu logo esgotado...
+
+Jessica, [2026.12.27 16:18]
+Obrigado TImi 
+0.23
+
+Yolanda, [2026.12.27 16:18]
+obrigado
+
+Mariovic, [2026.12.27 16:18]
+[ Foto ]
+
+Susana, [2026.12.27 16:18]
+obrigado
+
+Genuino, [2026.12.27 16:18]
+Obrigado Timi
+
+silva, [2026.12.27 16:18]
+muito rápido
+
+Gustavo Gomes, [2026.12.27 16:18]
+20 segundos
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Francisco Costa, [2026.12.27 16:19]
+Esgotado
+
+Tortosa, [2026.12.27 16:19]
+gracias Timi💚💚🇪🇸
+
+lucas henrique, [2026.12.27 16:19]
+O meu esgotou rápido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9733fc0a8c684be788a2ca35b3ac511a10df0dfa765b7a0746fefd8ac862edbc.png)
+[Contexto 2](../../assets/originals/b967234af88146eb8d8fad23e516c2312bea8f3dab11f37327c2494de45c1f1a.png)
+[Contexto 3](../../assets/originals/ab00e4c29049e6428a4aa4b48dd953dc0d611b5277f45781f80ab65c78b3cbef.png)
+[Contexto 4](../../assets/originals/22794a83f04a36cbfbe2e1f2dde4d97ee474b23cb4c3f2acbcfd1f1d3d07dcfb.png)
+[Contexto 5](../../assets/originals/920f24e3a48fae714d7b6db7957f81dc99c1db50fe541844dae5afe1c1306d93.png)
+[Contexto 6](../../assets/originals/283197c4091bf393a13f595e047d8f173cd10a6fac5caa61fe924b7038ddaa8f.png)
+[Contexto 7](../../assets/originals/368f942b9b7de2c6ae3e6d37eed8c64e987c4c24d7be32c69dee57be09d161a2.png)
+[Contexto 8](../../assets/originals/85e294efa22ff83ad22794f80d7f237dd1472335ab6cc48537faa1559852490b.png)
+
