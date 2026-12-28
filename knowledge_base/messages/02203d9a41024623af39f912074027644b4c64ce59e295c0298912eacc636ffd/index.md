@@ -4489,3 +4489,263 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a06bc35b8a5836de51107016cf24cc006276b25ed8e13f2580c13fc651ff7752.png)
 [Contexto 8](../../assets/originals/ae6c5ce3eb1b094cd9208174854b225ecb7129ef8f21e4a5afdc44b6aae75d87.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/a7e3db03ffe4eded9162b4a7a973e2bea1e9bc1994537fa1fa096c8a73c7279a.png)
+
+```text
+kaue, [2026.12.27 21:03]
+Boa noite
+
+Luís, [2026.12.27 21:03]
+estou aqui presente
+
+Sandy, [2026.12.27 21:03]
+ok. Obrigada
+
+Junior Almeida, [2026.12.27 21:03]
+Bora Márcia, boa noite
+
+Sara Santos, [2026.12.27 21:03]
+ok
+
+maria, [2026.12.27 21:03]
+boa noite
+
+Xiomara, [2026.12.27 21:03]
+boa noite
+
+Teixeira, [2026.12.27 21:03]
+💪💪
+
+Elena, [2026.12.27 21:03]
+presente
+
+Cláudia, [2026.12.27 21:03]
+Boa Noite!
+
+Frank, [2026.12.27 21:03]
+ola boa noite
+
+Ana Romão, [2026.12.27 21:03]
+boa noite presente
+
+monteiro dos reis, [2026.12.27 21:03]
+oi
+
+Hugo, [2026.12.27 21:03]
+presente
+
+Gisela Soares, [2026.12.27 21:03]
+boa noite
+
+Aline, [2026.12.27 21:03]
+Boa Marcia e Sílvia 🙌
+
+Nuno Alexandre, [2026.12.27 21:03]
+Boa noite
+
+Márcia Pereira, [2026.12.27 21:04]
+antes de mais vou relembrar de novo como tem que escrever como sempre, para não dizerem que ninguem avisou
+
+Márcia Pereira, [2026.12.27 21:04]
+TIMI001
+TIMI002
+TIMI003
+TIMI004
+TIMI005
+TIMI006
+TIMI007
+TIMI008
+TIMI009
+TIMI010
+TIMI011
+TIMI012
+TIMI013
+TIMI014
+TIMI015
+TIMI016
+TIMI017
+TIMI018
+TIMI019
+TIMI020
+TIMI021
+TIMI022
+TIMI023
+TIMI024
+TIMI025
+TIMI026
+TIMI027
+TIMI028
+TIMI029
+TIMI030
+TIMI031
+TIMI032
+TIMI033
+TIMI034
+TIMI035
+TIMI036
+TIMI037
+TIMI038
+TIMI039
+TIMI040
+TIMI041
+TIMI042
+TIMI043
+TIMI044
+TIMI045
+TIMI047
+TIMI048
+TIMI049
+TIMI050
+TIMI051
+TIMI052
+TIMI053
+TIMI054
+TIMI055
+TIMI056
+TIMI057
+TIMI058
+TIMI059
+TIMI060
+TIMI061
+TIMI062
+TIMI063
+TIMI064
+TIMI065
+TIMI066
+TIMI067
+TIMI068
+TIMI069
+TIMI070
+TIMI071
+TIMI072
+TIMI073
+TIMI074
+TIMI075
+TIMI076
+TIMI077
+TIMI078
+TIMI079
+TIMI080
+TIMI081
+TIMI082
+TIMI083
+TIMI083
+TIMI084
+TIMI085
+TIMI086
+TIMI087
+TIMI088
+TIMI089
+TIMI090
+TIMI091
+TIMI092
+TIMI093
+TIMI094
+TIMI095
+TIMI096
+TIMI097
+TIMI098
+TIMI099
+TIMI100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae6c5ce3eb1b094cd9208174854b225ecb7129ef8f21e4a5afdc44b6aae75d87.png)
+[Contexto 2](../../assets/originals/82142a16c3a1c0bb4ac922ec3559e85dcb952b541a161e6bd1a27854445ecd4a.png)
+[Contexto 3](../../assets/originals/e753d6128c7f3f8dd2b8b20a3a8c42ae517d08e50cad3b35f312a87500699031.png)
+[Contexto 4](../../assets/originals/e594d106365ab7c8a02be683d34a14e32927542c1cac52cdd4137f60da82f3c0.png)
+[Contexto 5](../../assets/originals/2ca2d1993d2787802a0600f62caed8d7b4abd2ac46445d6009e29e8ebc506b32.png)
+[Contexto 6](../../assets/originals/838cb65a0b477a19d9c25fd2f64d54fa32138cad97a502f6b66e2583568f7485.png)
+[Contexto 7](../../assets/originals/7f3629b65e8af349a1dd7b3494af41fb24a150db8e93c7171c5ce11c7e891fcd.png)
+[Contexto 8](../../assets/originals/a7e3db03ffe4eded9162b4a7a973e2bea1e9bc1994537fa1fa096c8a73c7279a.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/2362180cb49c2253ed8cb7f0927b029470300e7ef9b299ab4ae5bc275b66dcab.png)
+
+```text
+Polonio, [2026.12.27 21:02]
+boa  noite
+
+Santos, [2026.12.27 21:02]
+Boa noite
+
+Zuleica, [2026.12.27 21:02]
+presente
+
+Aguiar, [2026.12.27 21:02]
+Boa noite
+
+Igor, [2026.12.27 21:02]
+presente
+
+Dionicio, [2026.12.27 21:02]
+boa noite
+
+Williams, [2026.12.27 21:02]
+boa noite
+
+Márcia Pereira, [2026.12.27 21:02]
+hoje não ha codigo de resgate, há não ser que o theodore meta no final da roda esta bem
+
+Lucília, [2026.12.27 21:02]
+Presente
+
+Laura Melo, [2026.12.27 21:02]
+Presente
+
+Miranda, [2026.12.27 21:03]
+presente
+
+Junior Almeida, [2026.12.27 21:03]
+Bora pra cima!!! 🔥🔥🔥🔥
+
+Sara Santos, [2026.12.27 21:03]
+boa noite
+
+Junior Almeida, [2026.12.27 21:03]
+Hoje é meu dia, eu vou ganhar
+
+kaue, [2026.12.27 21:03]
+Boa noite
+
+Luís, [2026.12.27 21:03]
+estou aqui presente
+
+Sandy, [2026.12.27 21:03]
+ok. Obrigada
+
+Junior Almeida, [2026.12.27 21:03]
+Bora Márcia, boa noite
+
+Sara Santos, [2026.12.27 21:03]
+ok
+
+maria, [2026.12.27 21:03]
+boa noite
+
+Xiomara, [2026.12.27 21:03]
+boa noite
+
+Teixeira, [2026.12.27 21:03]
+💪💪
+
+Elena, [2026.12.27 21:03]
+presente
+
+Cláudia, [2026.12.27 21:03]
+Boa Noite!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7e3db03ffe4eded9162b4a7a973e2bea1e9bc1994537fa1fa096c8a73c7279a.png)
+[Contexto 2](../../assets/originals/40ae324e64a4c9ebe9ca4c931e4a948bd3a52277ebd6d89906c811fbbb2648b3.png)
+[Contexto 3](../../assets/originals/590d4b95c901e19341792abde1e98ac9640fdd8201a240e69954cf64b7836840.png)
+[Contexto 4](../../assets/originals/338abc0672fe81561ac9e0d9dd86661e533c8e4232fac54a121676c23898c68b.png)
+[Contexto 5](../../assets/originals/11cdf0f6763e5a01f022ba52c8c57a29cdca6a1927bcd34d414100b017fa5345.png)
+[Contexto 6](../../assets/originals/a475f984c15233d2c39d8bacb162edf894a4afd7ff45a4c3d8df166b408ccafb.png)
+[Contexto 7](../../assets/originals/3b359d41c05d3824939ea1836daff30f275e8153325d2e5250142729ec6b2f0a.png)
+[Contexto 8](../../assets/originals/2362180cb49c2253ed8cb7f0927b029470300e7ef9b299ab4ae5bc275b66dcab.png)
+
