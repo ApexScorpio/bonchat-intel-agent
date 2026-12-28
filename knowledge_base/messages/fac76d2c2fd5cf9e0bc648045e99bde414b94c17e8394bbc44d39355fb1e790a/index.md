@@ -273,3 +273,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/89b3b8a541c754d642c0d93c95283657b2c9f8644ef6aef3b8e75d00c9ae1fa2.png)
 [Contexto 8](../../assets/originals/83c0e5cc9d84629d95c90c197a8f9da2abdb596fe884a055fcbbafa20cec1dd6.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/741edbd336500f00192b9d4842f38cfc7c58c21e5a4852bef3ffcfb4b81449c1.png)
+
+```text
+Silva, [2026.12.27 22:27]
+[ Foto ]
+
+Elaine, [2026.12.27 22:30]
+Sanley, VC é um guerreiro! Parabéns amigo!
+
+Dezirre, [2026.12.27 22:30]
+[ Foto ]
+
+Costinha, [2026.12.27 22:34]
+[ Foto ]
+
+Edilson, [2026.12.27 22:36]
+[ Foto ]
+
+MayaCesar, [2026.12.27 22:37]
+[ Foto ]
+
+Mateus, [2026.12.27 22:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83c0e5cc9d84629d95c90c197a8f9da2abdb596fe884a055fcbbafa20cec1dd6.png)
+[Contexto 2](../../assets/originals/6a6715482cd1630b535bf876dad4b96f991b0dc067936bb0814569f5cee4784c.png)
+[Contexto 3](../../assets/originals/d15e2dcb867ff8b196e7799733178a9441d7363db2cd0eb1000d99fa841d4cc0.png)
+[Contexto 4](../../assets/originals/128c4459d09313675103b90fba2645b29729e43ae7e43b315f90f4284c941315.png)
+[Contexto 5](../../assets/originals/7c1133d271c8354db7911430c481d58cda0d2a0d4bde43cf2a5fc65a57d91745.png)
+[Contexto 6](../../assets/originals/218cc8db2da02c589bd5187a18b0a2e72edca77a37dd3d32070247e76d1ea366.png)
+[Contexto 7](../../assets/originals/9b3de5e966ac4b4a14247ad6d0be5f661213e7db97471f370e37fe146d1b0e7b.png)
+[Contexto 8](../../assets/originals/741edbd336500f00192b9d4842f38cfc7c58c21e5a4852bef3ffcfb4b81449c1.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/ce2a4c9bc20d8b770167a46ceb5555a14d9426c9aef99e82eacbdc47b98ec164.png)
+
+```text
+João Dias, [2026.12.27 21:40]
+[ Foto ]
+
+Emanoelle, [2026.12.27 21:53]
+🎉🎉
+
+Fernando, [2026.12.27 21:59]
+👏👏👏👏👏🙏🙏🙏🙏
+
+Mateus, [2026.12.27 22:15]
+[ Foto ]
+
+Epinto, [2026.12.27 22:17]
+[ Vídeo ]
+
+Sharon, [2026.12.27 22:23]
+[ Foto ]
+
+Silva, [2026.12.27 22:27]
+[ Foto ]
+
+Elaine, [2026.12.27 22:30]
+Sanley, VC é um guerreiro! Parabéns amigo!
+
+Dezirre, [2026.12.27 22:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/741edbd336500f00192b9d4842f38cfc7c58c21e5a4852bef3ffcfb4b81449c1.png)
+[Contexto 2](../../assets/originals/b23107a20cabc5db736154d60293ffdc412ee8178c500798b26f8a5883bfa477.png)
+[Contexto 3](../../assets/originals/a37db587d79cb4605a0189b7975a7d7167444e48cdfbfcf7b84a0c7b2c495624.png)
+[Contexto 4](../../assets/originals/e9385a766eeed2b5342327686c9665ad4d707d73e151f1e99c1bd1a9330591f0.png)
+[Contexto 5](../../assets/originals/8b8774bf6689ca5bb0658278e7cabe2a47961ad95aa633bf0b10216042fa02c6.png)
+[Contexto 6](../../assets/originals/39a1d5c14af61eb2a4686d8be502941a166cc6776d2cbb44aee339dd9caa6797.png)
+[Contexto 7](../../assets/originals/b563b4e7961e1d9807b850ad7f1a15cafb7bb072311d429f1a4f3238fd07fae2.png)
+[Contexto 8](../../assets/originals/ce2a4c9bc20d8b770167a46ceb5555a14d9426c9aef99e82eacbdc47b98ec164.png)
+
