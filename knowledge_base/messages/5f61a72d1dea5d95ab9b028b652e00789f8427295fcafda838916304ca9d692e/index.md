@@ -6290,3 +6290,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94fc1721902d3f9cc510c24752058df352ade0478594b047fa785f977bb3179f.png)
 [Contexto 8](../../assets/originals/33d5ed49f2984401d0e9764314afb2c3a87a7a5c8690eb8013509407429f3c4a.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/b467a49be0ad0d19f192729265174d4cdb8b64c2e3488e7b8e28d7663fbb6b3b.png)
+
+```text
+Fénix Infinity, [2026.12.27 19:44]
+Lucas boa tarde
+Relativamente ás Saudações existe um grande equívoco.
+É preciso ter calma, existe muitas pessoas novas que estão todos os dias a entrar e não sabem da dinâmica.
+Portanto vamos lá ter paciência e explicar como deve ser.
+1° É determinantemente proibido dar saudações no Grupo da,TIMI Mall.
+2° É Proibido dar saudações no meio das reunião e interacções.
+3° NÃO É PROIBIDO Saudar no início da reunião e nomeadamente despedir-se no final, contudo basta dizer 1 vez, se colocar uma imagem de apoio ao vosso Gestor melhor.
+4° Evitar o mais possível no meio da reunião não responder ao gestor e principalmente, perguntar se já saiu o código de resgate para além de mostrar que não está desde o início da reunião ou que está desatento, também mostra desrespeito por quem está e principalmente pelo Gestor, essa atitude é feia e a evitar a todo o custo.
+Bem haja a todos.
+
+Cristina Leituga, [2026.12.27 19:44]
+Sou a Cristina e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 + 100 USDT
+Obteve 3 sorteios 20 USDT 50 USDT 100 USDT
+
+Recompensa acumulada de hoje 675 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Suzana Alcantara, [2026.12.27 19:45]
+@Fénix Infinity É inútil todos os dias se avisa mas mesmo assim há pessoas que publicam
+
+barata, [2026.12.27 19:45]
+Concordo plenamente
+
+Silva, [2026.12.27 19:45]
+Passei aqui só para agradecer gestor @james Vick por todo o apoio que nos dás a todos os níveis  🙏👍. És incansável em tudo ! Não podiamos ter mais sorte no gestor que nos calhou . Muito obrigado por seres um gestor responsável atento eficaz preocupado e que dá um bom ambiente  🙏👍👍. És o maior e o melhor 🙏👍👍👏👏👏👏
+
+Fénix Infinity, [2026.12.27 19:46]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 19:46]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d537663d19ae4cf552b877d85ff108a3e4c12edc0a2034f7a309194e47424308.png)
+[Contexto 2](../../assets/originals/64455d813a3c13f96abc622e5ec891d4f6b8c0974cdb994ea18bbe8e984035e4.png)
+[Contexto 3](../../assets/originals/78b99ec497b9924268a48be919d99c1ec23b0543d11f6fb2d16ea85e914e3d55.png)
+[Contexto 4](../../assets/originals/71549f436c49e5c7de2d2e915552db28078bb6d6853fc3bd21b575af6b95e5c2.png)
+[Contexto 5](../../assets/originals/b0a017a1af5134e8b1515cde828f65f35ffcb9759aa676115ae99398041cbfff.png)
+[Contexto 6](../../assets/originals/c3114a7e9fbed85c326ffaa4e8a45e0cc8bfc26a13cffa8c0d6ad93c9675fd2a.png)
+[Contexto 7](../../assets/originals/c9481d1e8196303933874a873310e83c8bf668e09b01f1541f48564ee69d6f69.png)
+[Contexto 8](../../assets/originals/b467a49be0ad0d19f192729265174d4cdb8b64c2e3488e7b8e28d7663fbb6b3b.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/15c6d26a446d9bb5ff772d2897cc4133b0c05ca590a29536e751f5cdf83f4cdb.png)
+
+```text
+Sofia, [2026.12.27 19:38]
+[ Foto ]
+
+Sofia, [2026.12.27 19:38]
+Hoje ajudei o meu amigo a preparar 100 USDT para primeiro experimentar o equipamento T4 durante 3 dias e perceber bem as regras e os rendimentos reais. Depois de terminar a experiência, ele completa diretamente a diferença e compra o equipamento para se tornar parceiro. 👍
+
+Gidaca, [2026.12.27 19:41]
+Olá a todos! Sou o Gidalti.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi o bónus de 300 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Este bónus inclui a minha comissão de recrutamento, o prémio de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total do bónus: 615 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Fénix Infinity, [2026.12.27 19:44]
+Lucas boa tarde
+Relativamente ás Saudações existe um grande equívoco.
+É preciso ter calma, existe muitas pessoas novas que estão todos os dias a entrar e não sabem da dinâmica.
+Portanto vamos lá ter paciência e explicar como deve ser.
+1° É determinantemente proibido dar saudações no Grupo da,TIMI Mall.
+2° É Proibido dar saudações no meio das reunião e interacções.
+3° NÃO É PROIBIDO Saudar no início da reunião e nomeadamente despedir-se no final, contudo basta dizer 1 vez, se colocar uma imagem de apoio ao vosso Gestor melhor.
+4° Evitar o mais possível no meio da reunião não responder ao gestor e principalmente, perguntar se já saiu o código de resgate para além de mostrar que não está desde o início da reunião ou que está desatento, também mostra desrespeito por quem está e principalmente pelo Gestor, essa atitude é feia e a evitar a todo o custo.
+Bem haja a todos.
+
+Cristina Leituga, [2026.12.27 19:44]
+Sou a Cristina e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 + 100 USDT
+Obteve 3 sorteios 20 USDT 50 USDT 100 USDT
+
+Recompensa acumulada de hoje 675 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Suzana Alcantara, [2026.12.27 19:45]
+@Fénix Infinity É inútil todos os dias se avisa mas mesmo assim há pessoas que publicam
+
+barata, [2026.12.27 19:45]
+Concordo plenamente
+
+Silva, [2026.12.27 19:45]
+Passei aqui só para agradecer gestor @james Vick por todo o apoio que nos dás a todos os níveis  🙏👍. És incansável em tudo ! Não podiamos ter mais sorte no gestor que nos calhou . Muito obrigado por seres um gestor responsável atento eficaz preocupado e que dá um bom ambiente  🙏👍👍. És o maior e o melhor 🙏👍👍👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b467a49be0ad0d19f192729265174d4cdb8b64c2e3488e7b8e28d7663fbb6b3b.png)
+[Contexto 2](../../assets/originals/cbede031457908af5d3dd412f36704bed39dbc6bd98a09aa4a3203aa64ee3926.png)
+[Contexto 3](../../assets/originals/cb1e51311c294b699324e56735e1b145ebbc7e40801321fc81ff718850003dca.png)
+[Contexto 4](../../assets/originals/6e953e2d86f119b31de274cb61033df7b10bc3c88304593d9b71a323e9e2187e.png)
+[Contexto 5](../../assets/originals/09ff9f0ec1e4752275e40d656a4fcb85c50b2b909450e72ae84245d3d81d8192.png)
+[Contexto 6](../../assets/originals/2193191230d44b856ee11b1afa8fb99a223ff7d6a2e4501c55454065347463d8.png)
+[Contexto 7](../../assets/originals/00122a75860401b9368735cb2d50e72439378a6beea0b29b6e14b5c4b1070ce9.png)
+[Contexto 8](../../assets/originals/15c6d26a446d9bb5ff772d2897cc4133b0c05ca590a29536e751f5cdf83f4cdb.png)
+
