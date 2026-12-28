@@ -608,3 +608,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/13216a0e5744e63227282e32152e90b41b7dc6e6891aeb38202c0da5257c8c11.png)
 [Contexto 8](../../assets/originals/a57c4d36352a789fc60a6a17a8c88b546a740d71a4a77650537c5243c38d1a70.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/3d97c9361e7f872b0b15ec8dd1d52febb88d711e48676cbc9ae5e8ddc4fa7514.png)
+
+```text
+Lucas Passos, [2026.12.27 20:07]
+[ Foto ]
+
+Sara, [2026.12.27 20:07]
+[ Foto ]
+
+Sara, [2026.12.27 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:09]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  38 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Suzana Alcantara, [2026.12.27 20:09]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 20:09]
+[ Foto ]
+
+Helena, [2026.12.27 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a57c4d36352a789fc60a6a17a8c88b546a740d71a4a77650537c5243c38d1a70.png)
+[Contexto 2](../../assets/originals/d2fe20663f7474859bcb2f8f056557549ba8dc03611d77be43495b783b982f01.png)
+[Contexto 3](../../assets/originals/a0a96a82446171ed80c40092b81baa22a564db6d76ffe1cd5363e335fd5eb3fe.png)
+[Contexto 4](../../assets/originals/d6d4fff51da544a6e7e4df8451e43b1127c8919a986f31cd8a2cfe9cb8d7b608.png)
+[Contexto 5](../../assets/originals/6b88cb0c8d93a2db2f7bc519a3a53fefcc3a551d6be048ef17fce8554b19138d.png)
+[Contexto 6](../../assets/originals/deb756ade0f0d45c2b847821da416878a54bf263716d18d8b15d7ca6308eff1c.png)
+[Contexto 7](../../assets/originals/04e4d3f2e69e28323f6064ab1dea29f20ba8eda24398d5d4bd39c15c812d6d5a.png)
+[Contexto 8](../../assets/originals/3d97c9361e7f872b0b15ec8dd1d52febb88d711e48676cbc9ae5e8ddc4fa7514.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6f7ede6ca53f7f6bafd7068aab6c3a77ada99cf6f87df4d10e5174dd88063a73.png)
+
+```text
+Aires, [2026.12.27 20:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:04]
+Cada pessoa só pode comprar o pacote de boas-vindas para novos membros uma vez. Como já comprou uma vez, não pode continuar a comprar.
+
+Rosana Sousa, [2026.12.27 20:04]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 20:06]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 20:07]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 20:07]
+[ Foto ]
+
+Sara, [2026.12.27 20:07]
+[ Foto ]
+
+Sara, [2026.12.27 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d97c9361e7f872b0b15ec8dd1d52febb88d711e48676cbc9ae5e8ddc4fa7514.png)
+[Contexto 2](../../assets/originals/f63f0f0908850f7d6716f22e1a5ae402f45725c16cee256ca7a6bae8e1b89317.png)
+[Contexto 3](../../assets/originals/132da3c6652a234d7d7202536f42aa5935a646f615fb52aa689483048638a560.png)
+[Contexto 4](../../assets/originals/9fa3e1403888c5ff8b5f25c0d73b4836dc251a53d437ea81d62c649d6ce99dee.png)
+[Contexto 5](../../assets/originals/0b24cf6de9c4ca6341046c50e462d18e5c71f81aa22e7930222fd3d1671b335d.png)
+[Contexto 6](../../assets/originals/6e87ac245bf40427b80f52652d078553172a045c7e663ac8a958ac13adc1190d.png)
+[Contexto 7](../../assets/originals/9ffc0913fb385a38bd907bc5c6cbf0e8c53764dc9b48aa7563a09d75f4595d9c.png)
+[Contexto 8](../../assets/originals/6f7ede6ca53f7f6bafd7068aab6c3a77ada99cf6f87df4d10e5174dd88063a73.png)
+
