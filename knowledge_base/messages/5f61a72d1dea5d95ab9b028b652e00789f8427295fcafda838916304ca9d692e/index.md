@@ -6513,3 +6513,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77a5c09177d2a7d484c2e74e07e226330c1130fe9f0d2474602e446eeb15954c.png)
 [Contexto 8](../../assets/originals/56c75d005d2b52f5e10cb0dcc1f5a80ed5ae064ccc0a47154b374149cb504eff.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/8f2f670be6c69515786156564d0ae7255a2809c51930847ad075a57e28fba200.png)
+
+```text
+TIMI, [2026.12.27 19:27]
+[ Foto ]
+
+TIMI, [2026.12.27 19:27]
+🎄 Jantar de Natal TIMI | Partilhar alegria, transmitir oportunidades!
+
+Aproveitando o ambiente acolhedor do jantar de Natal, convidem os amigos à volta a reunirem-se, a conversarem cara a cara e a partilharem as suas experiências reais na TIMI, para que mais amigos conheçam a filosofia de mobilidade partilhada da TIMI.
+
+Nini, [2026.12.27 19:28]
+ola
+
+GarciaManuel, [2026.12.27 19:28]
+Ola
+
+Soares, [2026.12.27 19:31]
+ola
+
+Helder, [2026.12.27 19:31]
+boa noite
+
+Lucas Passos, [2026.12.27 19:31]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.27 19:33]
+olá
+
+Kevin, [2026.12.27 19:34]
+olá
+
+Francisco, [2026.12.27 19:35]
+boa noite
+
+TIMI, [2026.12.27 19:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56c75d005d2b52f5e10cb0dcc1f5a80ed5ae064ccc0a47154b374149cb504eff.png)
+[Contexto 2](../../assets/originals/0c8bcfe34058f3c5b155cc4c3ab2d5b2b870b006017d664a54461199fb3e4b94.png)
+[Contexto 3](../../assets/originals/77f3bd9e6f0eedf6f6d6d1fc3ee9297c195d871e872a34319e920d352ffc8b05.png)
+[Contexto 4](../../assets/originals/ce3405db426d56f415f95ca78b838bdbecb6e50f7e54649a29acb54d238ec68e.png)
+[Contexto 5](../../assets/originals/cb0411b309c4fc6d4fee5476a4633034b1ccc996f576507c47c70227a5c9386e.png)
+[Contexto 6](../../assets/originals/9a9bb961823520cf90901ca3a7a3b8ddbead799903cbe5cf2c49d50734c6d01a.png)
+[Contexto 7](../../assets/originals/867eb0ee58fba28ca27678080559c52f8e8c33789461be38e2754064bbf111a3.png)
+[Contexto 8](../../assets/originals/8f2f670be6c69515786156564d0ae7255a2809c51930847ad075a57e28fba200.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/a4067032e3712870b3e0c17ac6211e3af6b70443d72664895c1e40e60b8a58b8.png)
+
+```text
+Elina, [2026.12.27 19:24]
+[ Foto ]
+
+Elina, [2026.12.27 19:24]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar a experiência, basta completar a diferença para se juntar à TIMI como parceiro.
+
+TIMI, [2026.12.27 19:27]
+[ Foto ]
+
+TIMI, [2026.12.27 19:27]
+🎄 Jantar de Natal TIMI | Partilhar alegria, transmitir oportunidades!
+
+Aproveitando o ambiente acolhedor do jantar de Natal, convidem os amigos à volta a reunirem-se, a conversarem cara a cara e a partilharem as suas experiências reais na TIMI, para que mais amigos conheçam a filosofia de mobilidade partilhada da TIMI.
+
+Nini, [2026.12.27 19:28]
+ola
+
+GarciaManuel, [2026.12.27 19:28]
+Ola
+
+Soares, [2026.12.27 19:31]
+ola
+
+Helder, [2026.12.27 19:31]
+boa noite
+
+Lucas Passos, [2026.12.27 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f2f670be6c69515786156564d0ae7255a2809c51930847ad075a57e28fba200.png)
+[Contexto 2](../../assets/originals/d6335c96a152fce63bb04704b37631eaab1d3e22aa02f0fdebc7c51f609b9236.png)
+[Contexto 3](../../assets/originals/a0306c173a9a5364f763207552e9d8d8b2b83f5d4a29159fb1fa3fb7c3afb40c.png)
+[Contexto 4](../../assets/originals/51121798ccab268a4f54ad651ef33f327bcd5bca8c1b85e6e6017e80cb338661.png)
+[Contexto 5](../../assets/originals/f678cc6b5c7cc0e637f018683785d20fa9db9c057c6cd6b2cb18f8254473292b.png)
+[Contexto 6](../../assets/originals/8a09bed13e801985ca6390657fad776df037d3c98d2f0db8e8dea2001515a4f0.png)
+[Contexto 7](../../assets/originals/5c0ce8d01d7d6ae0a1e45daae347a2829b7cf692644d87ea254883e185d5fbb5.png)
+[Contexto 8](../../assets/originals/a4067032e3712870b3e0c17ac6211e3af6b70443d72664895c1e40e60b8a58b8.png)
+
