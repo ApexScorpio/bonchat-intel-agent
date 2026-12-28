@@ -24533,3 +24533,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1fef7bf776c166100a87cf25053344c252f1e74d5dcfae1c52a983aed8a65139.png)
 [Contexto 8](../../assets/originals/856ea72ce2b89dafdef3c16b1e1ddbd901676ecede7e4465cb616a77e7c4f769.png)
 
+## Bloco 487
+
+[Imagem de contexto](../../assets/originals/45a2efc6d0cd18af8156e8e5dc5dceaf49efa2ca5d52b2770e93c54f2ed2038c.png)
+
+```text
+José, [2026.12.27 11:02]
+[ Foto ]
+
+José, [2026.12.27 11:02]
+[ Foto ]
+
+José, [2026.12.27 11:03]
+[ Foto ]
+
+José, [2026.12.27 11:05]
+Neste sorteio ganhei 80 USDT 🥳🥳
+
+Yolanda, [2026.12.27 11:07]
+[ Foto ]
+
+marques, [2026.12.27 11:08]
+Bom dia
+
+alves, [2026.12.27 11:08]
+Muitos parabéns 👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d80f61c3de24d77200e4f8fafa7826865a492422cae60a93fc44c70889b80132.png)
+[Contexto 2](../../assets/originals/621eec4826dd253279820389690a58444f284e184bb8a879b682f4c4c368d21c.png)
+[Contexto 3](../../assets/originals/542dd3834d22513cdfae74c447a444eebffa9c5970341e8f7d3b0aafb7740123.png)
+[Contexto 4](../../assets/originals/e447a15ef016fddb802f0bd8ddbac3a9115c7f20b13224d14cede5de209b77e8.png)
+[Contexto 5](../../assets/originals/94fef48ff08d6d66e15f73aebbaa8dd2828779bd6e8b9e390f9f8ccf1a161bcc.png)
+[Contexto 6](../../assets/originals/e1cad9014fbabcc055a45af765d009196cfc4177a8dbc2f2f8fe2a1c3010f5b6.png)
+[Contexto 7](../../assets/originals/313aa6d48bdaaafda0419480fae181a6ede14d47efbd35359fbb247f9c164655.png)
+[Contexto 8](../../assets/originals/45a2efc6d0cd18af8156e8e5dc5dceaf49efa2ca5d52b2770e93c54f2ed2038c.png)
+
+## Bloco 488
+
+[Imagem de contexto](../../assets/originals/e71bdfedd3ae068b40bcdfd0d2bdc7d33ec3b9448e3ecbf57b9124f38f0276bf.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 11:00]
+🚀🚀🚀Caros parceiros, atenção por favor: falta 1 hora para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+phemersonsilva, [2026.12.27 11:00]
+🫶🏻cada dia vamos aprendendo mais a se posicionar de maneira correta e crescendo juntos
+
+José, [2026.12.27 11:02]
+[ Foto ]
+
+José, [2026.12.27 11:02]
+[ Foto ]
+
+José, [2026.12.27 11:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45a2efc6d0cd18af8156e8e5dc5dceaf49efa2ca5d52b2770e93c54f2ed2038c.png)
+[Contexto 2](../../assets/originals/5ce3600853a328d2f296355b993e0b2c7475a88108d3fd3c56fc45d093107ab3.png)
+[Contexto 3](../../assets/originals/f57f674ea0a845096038b20b55f0bc058bf420599b552bd237e2733e4aca10ec.png)
+[Contexto 4](../../assets/originals/87212beb2655ed1077099203bcea5a7b50b69c59edb8dbfd240f828287b577f0.png)
+[Contexto 5](../../assets/originals/9b888a8f1f89c84f5d9d011d289ccdc4f9e2e9817a421e1f32196a286b1d2797.png)
+[Contexto 6](../../assets/originals/37d421255b34c84f5896598095f72c84996354361574b96141d540f9538087c9.png)
+[Contexto 7](../../assets/originals/e9d85f61469cc33cb0f8dc57b72977ea97b6ee642cadbfe825a0277c6f1d612e.png)
+[Contexto 8](../../assets/originals/e71bdfedd3ae068b40bcdfd0d2bdc7d33ec3b9448e3ecbf57b9124f38f0276bf.png)
+
