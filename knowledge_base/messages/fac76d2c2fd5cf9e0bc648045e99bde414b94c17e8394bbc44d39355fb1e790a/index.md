@@ -909,3 +909,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5f3c454aa187d482d184245bdfc2f69c31059bf7589340b1bd844fe375ce27d.png)
 [Contexto 8](../../assets/originals/c1319b87f9c46b70ec38487e4e20416b4cc564660915f4bb8b0f7586d5c7a751.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/2332a5812baac5a54cce825ae3735933ecd37823ee6ae4d9036b907ee05d3675.png)
+
+```text
+Aline, [2026.12.27 17:41]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.27 17:41]
+Em alinhamento 🤝
+
+Raquel Raimundo, [2026.12.27 17:41]
+[ Foto ]
+
+Fernando, [2026.12.27 17:41]
+[ Foto ]
+
+carlos bastos, [2026.12.27 17:42]
+[ Foto ]
+
+Elaine, [2026.12.27 17:45]
+Essa malta é a excelência da TIMI! Que venha 2027 com essa galera campeã!! 🌹
+
+CelinaG, [2026.12.27 17:47]
+Olá a todos! Sou o Celina.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas:815 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+CelinaG, [2026.12.27 17:47]
+[ Foto ]
+
+Fortunato, [2026.12.27 17:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1319b87f9c46b70ec38487e4e20416b4cc564660915f4bb8b0f7586d5c7a751.png)
+[Contexto 2](../../assets/originals/7ee3d7212839e0468d36afe9dbe160ac125858fe52c7fb36c041a214922a43a9.png)
+[Contexto 3](../../assets/originals/515e4c2a135cc58cf3197385cd695ed85954d722ca133367c456e88a19c4fd6a.png)
+[Contexto 4](../../assets/originals/01416cc087c892a538ef4f3afe9fc03d5558c1c1fbd6f6577dd1683761255051.png)
+[Contexto 5](../../assets/originals/6218acbc95c97e9334dc7b055e5a1390554a0e3f21e93082acca7c2fb35f2926.png)
+[Contexto 6](../../assets/originals/84e1e7c24bec8ed02af0325930ba49e60e6e4c59596af74e00bb932b497d0d1d.png)
+[Contexto 7](../../assets/originals/1e2a56d254a753f48ac9a96d8fb5bf3d360a78eef25381b8eb3b9735d7c02a47.png)
+[Contexto 8](../../assets/originals/2332a5812baac5a54cce825ae3735933ecd37823ee6ae4d9036b907ee05d3675.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ce0cb898eef70f344b5250c536a7d982c096e335498438c9fb6800adf97031b3.png)
+
+```text
+marcia almeida, [2026.12.27 17:09]
+Gratidão a Timi e ao meu gestor Alexey 🚀💚🌲🫶
+
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.27 17:13]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Emanoelle, [2026.12.27 17:41]
+[ Foto ]
+
+Aline, [2026.12.27 17:41]
+[ Foto ]
+
+Aline, [2026.12.27 17:41]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.27 17:41]
+Em alinhamento 🤝
+
+Raquel Raimundo, [2026.12.27 17:41]
+[ Foto ]
+
+Fernando, [2026.12.27 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2332a5812baac5a54cce825ae3735933ecd37823ee6ae4d9036b907ee05d3675.png)
+[Contexto 2](../../assets/originals/9a48b03bd630fee93b8d376075726395fa47bdaa143eff9996285f08150ff8c7.png)
+[Contexto 3](../../assets/originals/8c0e1e37cc12738a2795d038d03f5f3395292d260c572c821b19c483081c26d6.png)
+[Contexto 4](../../assets/originals/be37aaf2de3effbd95a74b21ba50098c3e69fb2e1684dc973069b7f01963361e.png)
+[Contexto 5](../../assets/originals/ca5d97b901c106daa8639c67c0b49e95ef0d68baf4f4b75ba7fe739a78cf22ed.png)
+[Contexto 6](../../assets/originals/fe1ee284dbb20daf4b39f6255d59dc1f459198ae93f8e1cc0df35c66edc54df3.png)
+[Contexto 7](../../assets/originals/a894c78c03080e4dce7fe4a51bcfc23a4299f179223bd1ccbd9ee6877fa450b4.png)
+[Contexto 8](../../assets/originals/ce0cb898eef70f344b5250c536a7d982c096e335498438c9fb6800adf97031b3.png)
+
