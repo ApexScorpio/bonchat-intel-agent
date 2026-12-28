@@ -7026,3 +7026,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f35ec6190bf8995eb049dfdcaa80de51045e746a1af7e403d15208d6173ad042.png)
 [Contexto 8](../../assets/originals/73f185999b7dbfa7aa94454094b7667ede753331c315f18bd82ea5a30102d280.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/4dac4fbb54bb5380c577158417f9aeb7a397f24b5a479a3dee072b34b521bca6.png)
+
+```text
+Aline, [2026.12.27 17:42]
+[ Foto ]
+
+Aline, [2026.12.27 17:42]
+[ Foto ]
+
+Aline, [2026.12.27 17:43]
+A trabalhar e a relaxar 🙋🏼‍♀️🙌
+
+Margarida, [2026.12.27 17:53]
+[ Foto ]
+
+Margarida, [2026.12.27 17:54]
+Mais uma vez ajudei o meu amigo a experimentar o equipamento T4 durante 3 dias. Os 100 USDT já estão na conta TIMI do meu amigo.
+
+Aan, [2026.12.27 18:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/942205e200128c569ac0449466a63a101008eb061ffeda3e73957667d30deaba.png)
+[Contexto 2](../../assets/originals/73414c845563388e43cd4c52a4201141ffa4e56279974fdfe6e09ff4933a65e5.png)
+[Contexto 3](../../assets/originals/e23a4257fe4da941a015a3f6588e24d4ddf8ad2e20826d5e317213b793fb6f2a.png)
+[Contexto 4](../../assets/originals/bd9d0e8985b7084873c90e735d2c994de84b0fce6cd99a42951de4e96ad1c757.png)
+[Contexto 5](../../assets/originals/fd6a8ea72c6b2764d8d5647b7c376c6e4e86d6f93fb74b205347928adde09c04.png)
+[Contexto 6](../../assets/originals/3e4227ed55957faed4383b9ae168ba07ed19f3bf84be35b9976f28636f876d07.png)
+[Contexto 7](../../assets/originals/bed7bbbefd5e2d35ab5fd761f3debb62eb0672133bb414ac353ea4f3870f76b4.png)
+[Contexto 8](../../assets/originals/4dac4fbb54bb5380c577158417f9aeb7a397f24b5a479a3dee072b34b521bca6.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/6b321caa01840e3787b216319dfdb63db21457449d06705267d8cfaaea0b1fc2.png)
+
+```text
+TIMI, [2026.12.27 17:36]
+[ Foto ]
+
+TIMI, [2026.12.27 17:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Aline, [2026.12.27 17:42]
+[ Foto ]
+
+Aline, [2026.12.27 17:42]
+[ Foto ]
+
+Aline, [2026.12.27 17:43]
+A trabalhar e a relaxar 🙋🏼‍♀️🙌
+
+Margarida, [2026.12.27 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4dac4fbb54bb5380c577158417f9aeb7a397f24b5a479a3dee072b34b521bca6.png)
+[Contexto 2](../../assets/originals/466d9e031f51f49f644745ba23c6862f2fb71c5d654319819f12cdd88889e612.png)
+[Contexto 3](../../assets/originals/21a7150cc448bea205b78c0c6db476b8f409c7c256dad7b9009d916f4dfed473.png)
+[Contexto 4](../../assets/originals/c7699eff37fffcedc252b6434161f5930d3eee9e0f5049b17fca8058e47e07f7.png)
+[Contexto 5](../../assets/originals/d66123e3d2d0d180c2060ce83eec886f590918051f61619f1451f775080f717d.png)
+[Contexto 6](../../assets/originals/080ce208fcc5d7e1d45949d359bbac041b91c872b3391e184d0dc94d46c4653c.png)
+[Contexto 7](../../assets/originals/331ee9aa0615fe4ae83ac2f11217fa08cdee37420a244a08deadd91d53873c13.png)
+[Contexto 8](../../assets/originals/6b321caa01840e3787b216319dfdb63db21457449d06705267d8cfaaea0b1fc2.png)
+
