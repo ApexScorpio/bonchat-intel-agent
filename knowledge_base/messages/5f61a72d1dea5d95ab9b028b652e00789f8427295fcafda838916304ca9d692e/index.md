@@ -3690,3 +3690,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/58762aefa56c2288a6cc7df11183273ad26f9d87565bb256b824039002a96f10.png)
 [Contexto 8](../../assets/originals/8d3ab8a5afcf5b30bb9d72fc02de33263f8f80b2ad975f2d7fefe359a74e7943.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/ca63dbb64ee5b4b5464e735f8913474377efe6ae5442040696dc937141d5bc58.png)
+
+```text
+spagolla, [2026.12.27 21:08]
+[ Foto ]
+
+Helena, [2026.12.27 21:10]
+boa noite família timi,  vamos a reunião
+
+Ketiene, [2026.12.27 21:12]
+Boa noite
+
+Ketiene, [2026.12.27 21:12]
+Alguém tem o número da bicicleta??
+
+Cunha, [2026.12.27 21:12]
+Olá,sou a Milú, acabei a formação e 9 usd e os três pontos. Muito mais esclarecida e interessada. Gratidão 🙏🥰
+
+Sandra Soares / LavyBela, [2026.12.27 21:13]
+Boa noite, presente na reunião no grupo 13
+
+Jhenifer, [2026.12.27 21:13]
+[ Arquivo : VID_20261227_180457.mp4 ]
+
+matheus, [2026.12.27 21:13]
+Boa tarde
+
+Jhenifer, [2026.12.27 21:13]
+[ Foto ]
+
+spagolla, [2026.12.27 21:14]
+[ Vídeo ]
+
+spagolla, [2026.12.27 21:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d3ab8a5afcf5b30bb9d72fc02de33263f8f80b2ad975f2d7fefe359a74e7943.png)
+[Contexto 2](../../assets/originals/aa2b032d49434c3d25a1cf11fb83ca8d4e6a8ca338c087a6a3b90d76936d0cef.png)
+[Contexto 3](../../assets/originals/fde87e6e27c2847f1e3e8589ff3bdd258812921a9a512cfcccde60a07c29b48c.png)
+[Contexto 4](../../assets/originals/176267f362640b5611cffff3fce37ef5254db382f54d9ece2659b7f37585c14d.png)
+[Contexto 5](../../assets/originals/b535d88af694d10715e5dafd387660787de63383ca3bab1840937621227f911e.png)
+[Contexto 6](../../assets/originals/a46181897c9dce6c7d3d9d0dda782724f6f5559509bbb46c1cd46ec3d81be630.png)
+[Contexto 7](../../assets/originals/e8af14ce4b0fecd69f2e30b631ced629762ef3f58f461aea176551626e4df0e1.png)
+[Contexto 8](../../assets/originals/ca63dbb64ee5b4b5464e735f8913474377efe6ae5442040696dc937141d5bc58.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/0bfafe04018afe5ff99c77cb71b79860f0046d0dfef804b2d5fcbb06e7ff0cbe.png)
+
+```text
+Georgina, [2026.12.27 21:08]
+Parabéns muito sucesso
+
+Nivaldo, [2026.12.27 21:08]
+[ Foto ]
+
+spagolla, [2026.12.27 21:08]
+[ Foto ]
+
+Helena, [2026.12.27 21:10]
+boa noite família timi,  vamos a reunião
+
+Ketiene, [2026.12.27 21:12]
+Boa noite
+
+Ketiene, [2026.12.27 21:12]
+Alguém tem o número da bicicleta??
+
+Cunha, [2026.12.27 21:12]
+Olá,sou a Milú, acabei a formação e 9 usd e os três pontos. Muito mais esclarecida e interessada. Gratidão 🙏🥰
+
+Sandra Soares / LavyBela, [2026.12.27 21:13]
+Boa noite, presente na reunião no grupo 13
+
+Jhenifer, [2026.12.27 21:13]
+[ Arquivo : VID_20261227_180457.mp4 ]
+
+matheus, [2026.12.27 21:13]
+Boa tarde
+
+Jhenifer, [2026.12.27 21:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca63dbb64ee5b4b5464e735f8913474377efe6ae5442040696dc937141d5bc58.png)
+[Contexto 2](../../assets/originals/e381f9291d3ece199cdb297611366641fa469887081e91f33c8916778c78a2dd.png)
+[Contexto 3](../../assets/originals/240bec8a5001b8726da0bfd5d1a49bd72c75765b397d6d8e43a921b0259381d2.png)
+[Contexto 4](../../assets/originals/529bfd907cfd718b5659a806251f25e1189ad22cb5370bc68148f9b057ab97a8.png)
+[Contexto 5](../../assets/originals/e35fba6a475ab48b40445b1754976fbc5ea56da31c7e1f46fb4c4a5c62debcd8.png)
+[Contexto 6](../../assets/originals/fb1b89becda5bb647790d8b976aece2e7901d505ed260d88bce62c27db57905b.png)
+[Contexto 7](../../assets/originals/3439e048fe2ef23c8775cb19ce18516799b56b7951b0caabdd1e31bebdf2c3f6.png)
+[Contexto 8](../../assets/originals/0bfafe04018afe5ff99c77cb71b79860f0046d0dfef804b2d5fcbb06e7ff0cbe.png)
+
