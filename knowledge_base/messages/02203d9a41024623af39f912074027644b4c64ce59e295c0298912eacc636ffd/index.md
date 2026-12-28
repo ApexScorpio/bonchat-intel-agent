@@ -9298,3 +9298,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5f880600331d401da6a0a9b76ddd02971f8b20e66bda5ca7f9cf3996f955b6b.png)
 [Contexto 8](../../assets/originals/70dfb4bc745871759fbe5a6359b2d1b8709dc3772381b78e702661458ddf9946.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/3b31950445b0b93838aa477640dc0ad9ba58664613d96fdd8dc3cb88e96a7116.png)
+
+```text
+TIMI, [2026.12.27 10:40]
+🎄 Neste jantar de Natal, não nos esqueçamos dos amigos ao nosso lado que merecem a nossa atenção!
+
+💐 Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte que transmite amor e calor!
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+mary, [2026.12.27 10:41]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/556116b4cab6bb2272b4a0f24fd386c18569a2b91284eef572bca4b7e67406f7.png)
+[Contexto 2](../../assets/originals/97a2e21bd68514eb04ccef25d627262bc2b0adee6230b8319e506592b733037c.png)
+[Contexto 3](../../assets/originals/6c68f858076e79560c126d5f9c81afb996b1d17dd0e37bd0a4887091b17ae4fb.png)
+[Contexto 4](../../assets/originals/2db30da45171776bceec578521f15a101410e5a128fb682fef34bdd7b87b7912.png)
+[Contexto 5](../../assets/originals/578ad67e406aa3c7a0eb08a40268e6ad73524acd74effba2118f5b43edc9935a.png)
+[Contexto 6](../../assets/originals/5d541edf01c53238b5592ed9d8d68a0605fe4e3642f96f1b0f4f487182b865cf.png)
+[Contexto 7](../../assets/originals/3531e63c34fc3a4b2099a796ad6e38ebaffc685d793a7582f64522e574c04614.png)
+[Contexto 8](../../assets/originals/3b31950445b0b93838aa477640dc0ad9ba58664613d96fdd8dc3cb88e96a7116.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/002c809535daad7cefc8c07ddb7e07a6769cdad97af8b67a0b335af93b304352.png)
+
+```text
+pnoqq, [2026.12.27 10:32]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:33]
+[ Foto ]
+
+TIMI, [2026.12.27 10:39]
+[ Foto ]
+
+TIMI, [2026.12.27 10:40]
+🎄 Neste jantar de Natal, não nos esqueçamos dos amigos ao nosso lado que merecem a nossa atenção!
+
+💐 Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte que transmite amor e calor!
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b31950445b0b93838aa477640dc0ad9ba58664613d96fdd8dc3cb88e96a7116.png)
+[Contexto 2](../../assets/originals/6e76d08b3a65c2a127157eeebadb8f3f4b3bacae55f84a45d9d975455b4bd0f7.png)
+[Contexto 3](../../assets/originals/109de696bf6fc26ee7cdab4b0afdfafa07fa75a83b1597f2f85c69985768312e.png)
+[Contexto 4](../../assets/originals/6cd64e1413c7c830bbfdabac1636afa69e62a504f86e1323d4832a4e8faf80f7.png)
+[Contexto 5](../../assets/originals/888ab97e91f137fb04585a06278d2acf4d936ea81f674b4a8e9c8ac127302a61.png)
+[Contexto 6](../../assets/originals/926b98f26d09ca50ce26b1600369b99ed261d8568051dbe04cbecf27691ee83d.png)
+[Contexto 7](../../assets/originals/60bb132a2a8d078ba7fe39f1db46a6db2a80f433f71152966656b2da72ab3212.png)
+[Contexto 8](../../assets/originals/002c809535daad7cefc8c07ddb7e07a6769cdad97af8b67a0b335af93b304352.png)
+
