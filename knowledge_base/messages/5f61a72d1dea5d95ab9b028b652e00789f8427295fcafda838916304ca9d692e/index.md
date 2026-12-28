@@ -13562,3 +13562,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5ff7af5be128633b1655b334a7960f4e759967a63d76d7ae9ff538b7f8d352c.png)
 [Contexto 8](../../assets/originals/19b5ff40b97e8851d68233e78fb58ea6754bd9378789b99f243e1bff8c0afae1.png)
 
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/f4cf4ced429a2866638158c786b63356028bcde6d33299b157892e5699a1630a.png)
+
+```text
+Anabela Domingos, [2026.12.27 16:12]
+Theodore
+
+Di@n@ Ferreir@💖, [2026.12.27 16:12]
+meu gestor theothore
+
+Juliana, [2026.12.27 16:12]
+timi e Theodore
+
+Mily, [2026.12.27 16:12]
+Theodore
+
+Denis Cabral, [2026.12.27 16:12]
+meu gestor. Perda 0
+
+Simoes1974, [2026.12.27 16:12]
+Alexey e Lucena
+
+Tiago Vila Nova, [2026.12.27 16:12]
+os dois
+
+OtaciliaSilva, [2026.12.27 16:12]
+Alexey
+
+marcela, [2026.12.27 16:12]
+James
+
+Gilberto, [2026.12.27 16:12]
+Theodore
+
+figueira, [2026.12.27 16:12]
+gestor
+
+Max, [2026.12.27 16:12]
+gestor, nenhuma perda
+
+Jacyra Sebastião, [2026.12.27 16:12]
+Theodore
+
+Jorginho, [2026.12.27 16:12]
+James
+
+Josi, [2026.12.27 16:12]
+alexey
+
+ANGELINA GOMEZ, [2026.12.27 16:12]
+Theodore
+
+ANELIZA RODRIGUES, [2026.12.27 16:12]
+Convidante e gestor
+
+Rafaela Gonçalves, [2026.12.27 16:12]
+gestor james
+
+Reji🇧🇷🌹, [2026.12.27 16:12]
+Alexey
+
+Marie, [2026.12.27 16:12]
+James
+
+Rozelia, [2026.12.27 16:12]
+Alexey
+
+maltego, [2026.12.27 16:12]
+alexey
+
+João Batista, [2026.12.27 16:12]
+Theodore
+
+Kelly, [2026.12.27 16:12]
+James 🫶🏻
+
+Cla, [2026.12.27 16:12]
+Alex
+
+Hermes, [2026.12.27 16:12]
+Alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19b5ff40b97e8851d68233e78fb58ea6754bd9378789b99f243e1bff8c0afae1.png)
+[Contexto 2](../../assets/originals/20b087431dd97a0a5d0ff9fa86bbbe7876c9ab9e19b4537b1bb944268127318b.png)
+[Contexto 3](../../assets/originals/b6762186688a85cc22394d842615d7b72b9ddde8b996bfcb43be982db92a9257.png)
+[Contexto 4](../../assets/originals/adead3f64b1638225db464762794707726f1ab6f26dc2f6e8cd9202bb9753a69.png)
+[Contexto 5](../../assets/originals/88a419030a93cbaf3dd970b6d379fcb7d4febd32b85fa40868db08d5846151cf.png)
+[Contexto 6](../../assets/originals/4ebcc8422f0ee8818476bff7963ad863e8ba22256f4ab8d8cfd1eeda7fabd9dd.png)
+[Contexto 7](../../assets/originals/8c55fc62da144406e13e84c7679f7c6ab1d5293f04b8eedee2a757ae7fe83b17.png)
+[Contexto 8](../../assets/originals/f4cf4ced429a2866638158c786b63356028bcde6d33299b157892e5699a1630a.png)
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/643c82eb0ea7a10bcb3f1718e1b0e9b1ad337fb21ad5fefc4daf91882815936b.png)
+
+```text
+ismael, [2026.12.27 16:12]
+gestor Alexey
+
+Richar, [2026.12.27 16:12]
+Theodore
+
+Thais, [2026.12.27 16:12]
+gestor
+
+kelsonn, [2026.12.27 16:12]
+Alexey
+
+Neves, [2026.12.27 16:12]
+alexey
+
+Elaine, [2026.12.27 16:12]
+Alexey
+
+Bernardo, [2026.12.27 16:12]
+TIMI meu GESTOR James  e meu upline
+
+Jesus, [2026.12.27 16:12]
+gestor
+
+António Gomes, [2026.12.27 16:12]
+James Vick
+
+NadiyaR, [2026.12.27 16:12]
+gestor Theodore
+
+Mariana, [2026.12.27 16:12]
+James Vick
+
+Jean Camilo, [2026.12.27 16:12]
+James
+
+Ilto, [2026.12.27 16:12]
+Theodore
+
+Ana Cunha, [2026.12.27 16:12]
+ao meu gestor
+
+Anabela Domingos, [2026.12.27 16:12]
+Theodore
+
+Di@n@ Ferreir@💖, [2026.12.27 16:12]
+meu gestor theothore
+
+Juliana, [2026.12.27 16:12]
+timi e Theodore
+
+Mily, [2026.12.27 16:12]
+Theodore
+
+Denis Cabral, [2026.12.27 16:12]
+meu gestor. Perda 0
+
+Simoes1974, [2026.12.27 16:12]
+Alexey e Lucena
+
+Tiago Vila Nova, [2026.12.27 16:12]
+os dois
+
+OtaciliaSilva, [2026.12.27 16:12]
+Alexey
+
+marcela, [2026.12.27 16:12]
+James
+
+Gilberto, [2026.12.27 16:12]
+Theodore
+
+figueira, [2026.12.27 16:12]
+gestor
+
+Max, [2026.12.27 16:12]
+gestor, nenhuma perda
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4cf4ced429a2866638158c786b63356028bcde6d33299b157892e5699a1630a.png)
+[Contexto 2](../../assets/originals/561e743b24c646608162b69505b3016de0cb4c4028bec12619a4a58e5869c9ff.png)
+[Contexto 3](../../assets/originals/12d26982af5ec68b859254a4c0d4608ca8cb9e6308140d1633b217e65a195943.png)
+[Contexto 4](../../assets/originals/b432529f2d9c30f1318488e330006cc9ec969581632f8c5c1b5c15d93dc7e609.png)
+[Contexto 5](../../assets/originals/ac39415bc233db9eddd914c65e12ccc2cc5bf393c1b32f0e3ed414e589981903.png)
+[Contexto 6](../../assets/originals/9d0a946f680cd66632c0842527250edfc0d42b02a3064792508d01ec6df1a6e9.png)
+[Contexto 7](../../assets/originals/a3fff500a65d24425e663976102e382f0bccea461a9931c14300e080af72d308.png)
+[Contexto 8](../../assets/originals/643c82eb0ea7a10bcb3f1718e1b0e9b1ad337fb21ad5fefc4daf91882815936b.png)
+
