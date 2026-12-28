@@ -1229,3 +1229,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/feaae6247461de5de1fc98ead5f33f4779e5db9d39b77d4865a5c7fc4775c98f.png)
 [Contexto 8](../../assets/originals/c08885096941748dbfbb550f19aa2f419c7cd7f68675441d2402bdaee2eb9fd5.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/d054efbb6f1e12bb9690d10ca37d8bc7f674216047c5cee50f910ee1cf2310e8.png)
+
+```text
+Geny, [2026.12.27 12:19]
+[ Foto ]
+
+sirlene, [2026.12.27 12:20]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.27 12:20]
+[ Foto ]
+
+OLIM, [2026.12.27 13:01]
+[ Foto ]
+
+TIMI, [2026.12.27 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:10]
+❤️❤️❤️Há um ano e dois meses que se juntou à TIMI, já fez 50 levantamentos e partilha uma experiência de rendimentos de quase 21 000 euros!
+
+Das dúvidas e hesitações iniciais até se tornar agente, que crescimento viveu a Branca?
+
+TIMI, [2026.12.27 13:17]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:17]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+Regina, [2026.12.27 13:26]
+[ Foto ]
+
+JCalor, [2026.12.27 14:11]
+Como podemos avisar com antecedência? nao tenho seu contacto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c08885096941748dbfbb550f19aa2f419c7cd7f68675441d2402bdaee2eb9fd5.png)
+[Contexto 2](../../assets/originals/b4c3635bd900a4fd1cdc1c3ceef6885968e26bd8bfe66c9d66042e1c05f4818d.png)
+[Contexto 3](../../assets/originals/2e1df9b146cec07dab0b7ff14a7a73becb3ce047e5b076b3cdd73a0779879a73.png)
+[Contexto 4](../../assets/originals/533bdd9c8cacce78a0ec5cc1738036b664c025e4fabceaf1f1f2f99b57468142.png)
+[Contexto 5](../../assets/originals/47798666aa43366ed161a9c2fcb18fef54bf514bf3f0c6611bcb078498216afd.png)
+[Contexto 6](../../assets/originals/50ef56cfe60f5ffecd517946de69cbe0779dfd906a357055cab3abf93b1c5210.png)
+[Contexto 7](../../assets/originals/10ece38c77197092052caf3d8cf7c24e92357f360241a2f75be8ffd2b9d985f0.png)
+[Contexto 8](../../assets/originals/d054efbb6f1e12bb9690d10ca37d8bc7f674216047c5cee50f910ee1cf2310e8.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/10c545052c4c53fb08afdf055a3c39a3076aab4b4692ade8614fda596871ec11.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.27 10:27]
+[ Foto ]
+
+Luisa, [2026.12.27 10:46]
+bom dia
+
+Carlos, [2026.12.27 11:17]
+eu fico muito feliz em saber que a TIMI não fica isolada do mundo afora e sim coloca o mundo dentro da TIMI 
+está empresa ajuda a ter um Natal diferente pra muitas famílias 
+Deus continue Abençoando está empresa poderosamente
+
+Aliona, [2026.12.27 11:23]
+Bom dia
+
+Marcio Souza, [2026.12.27 11:28]
+bom dia
+
+sid, [2026.12.27 11:38]
+Bom dia
+
+Ferr.:, [2026.12.27 11:51]
+[ Foto ]
+
+matpuodzius, [2026.12.27 12:02]
+[ Foto ]
+
+Geny, [2026.12.27 12:19]
+[ Foto ]
+
+sirlene, [2026.12.27 12:20]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.27 12:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d054efbb6f1e12bb9690d10ca37d8bc7f674216047c5cee50f910ee1cf2310e8.png)
+[Contexto 2](../../assets/originals/e4538f957fd53bf8a89da4a8dd68f49142c4f40208c6d16fa733ce52786e9c31.png)
+[Contexto 3](../../assets/originals/99e08c0a00608c21ced1242690d62b22c7de5a1548c773f00cfa753580282b87.png)
+[Contexto 4](../../assets/originals/ee5f46ac26bb0682adf8e462d4db7dd369286f5ee060746da206de2e991ab20d.png)
+[Contexto 5](../../assets/originals/16461774b07abe63495e65d482bdfb8ac7dc17d739a9582d2e9e29444ce8c9d6.png)
+[Contexto 6](../../assets/originals/4ac0fb296534af4dafc58b769ee5d2c954a021dddfc02ba675ac457e51d26ce7.png)
+[Contexto 7](../../assets/originals/577d320370fe9c4bd91feb5d93817e1994297cd81854369feb60f6c919021c1d.png)
+[Contexto 8](../../assets/originals/10c545052c4c53fb08afdf055a3c39a3076aab4b4692ade8614fda596871ec11.png)
+
