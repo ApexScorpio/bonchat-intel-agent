@@ -6609,3 +6609,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c0ce8d01d7d6ae0a1e45daae347a2829b7cf692644d87ea254883e185d5fbb5.png)
 [Contexto 8](../../assets/originals/a4067032e3712870b3e0c17ac6211e3af6b70443d72664895c1e40e60b8a58b8.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/c94c6a9abcd86195186c5fecb297bd668652762bd288a85f3a409b2875d430d4.png)
+
+```text
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+Lilia, [2026.12.27 19:23]
+[ Foto ]
+
+Elina, [2026.12.27 19:23]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar a experiência, basta completar a diferença para se juntar à TIMI como parceiro.
+
+paka, [2026.12.27 19:23]
+Boa noite parceiros consegue fazer a distribuição dos presentes ao familiares, amigos, vizinhos e colegas estou muito feliz por partilhar com éles está alegria proporciona pela nossa empresa obrigado TIMI e ao nosso grande líder e bom gestor Alexey.
+
+Elina, [2026.12.27 19:24]
+[ Foto ]
+
+Elina, [2026.12.27 19:24]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar a experiência, basta completar a diferença para se juntar à TIMI como parceiro.
+
+TIMI, [2026.12.27 19:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab29cd295c3f6668c79a6b920087f5b174ae7d4ad257c556f80b2437d8b58a38.png)
+[Contexto 2](../../assets/originals/ce362fb47d203717b32d316bf3a347dd32a572996f63d6a2b2f1129f6590cdba.png)
+[Contexto 3](../../assets/originals/a812e7a98c912eda3c99a0acbeb7b4326be8f7b1ce23d57f851de21903945236.png)
+[Contexto 4](../../assets/originals/7ee68737a876aa2a2ab40991d3e9bf5738ed9569b502819de293206030516c19.png)
+[Contexto 5](../../assets/originals/d162d4923764d2892d39db39f54efc5ffba3d4f41bb45242046fabbd131d5048.png)
+[Contexto 6](../../assets/originals/61f2ad7ab8394595e0e014b34ac1d94d8b5891dea9185e68d813540ccf24d4ff.png)
+[Contexto 7](../../assets/originals/fb2359babf3b9d16946aa25553711db8da766515024e67aa529bcdc512ef14a7.png)
+[Contexto 8](../../assets/originals/c94c6a9abcd86195186c5fecb297bd668652762bd288a85f3a409b2875d430d4.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/fb2605a683485988d071cc018699bda3edb16927ce154b39f14a252648fbf69c.png)
+
+```text
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+paka, [2026.12.27 19:23]
+[ Foto ]
+
+Lilia, [2026.12.27 19:23]
+[ Foto ]
+
+Elina, [2026.12.27 19:23]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar a experiência, basta completar a diferença para se juntar à TIMI como parceiro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c94c6a9abcd86195186c5fecb297bd668652762bd288a85f3a409b2875d430d4.png)
+[Contexto 2](../../assets/originals/64c37b539baaed318f3448dd8811cc8cde0581ffe671ec271347d81a68a3e2f4.png)
+[Contexto 3](../../assets/originals/7c7b85449f7e6946b93561ee404543d65ebdd0688385d98e73c2ed4f2923119e.png)
+[Contexto 4](../../assets/originals/b3b732967d1e05f23dd02fd467ec3e36768b3309b4a2af0b4571d4f5fb47d404.png)
+[Contexto 5](../../assets/originals/31f4d1464713b36277d81aa8724eea62b543b06e84433d4828b4f4ac450c7979.png)
+[Contexto 6](../../assets/originals/61a04b5b72452afed7d8d0a9836e7b80190db42ed02f4f7d51067e3b16c0978a.png)
+[Contexto 7](../../assets/originals/cbca013291d62b13eb145791e1c90af126d108b928d2c7b6105909516768ef58.png)
+[Contexto 8](../../assets/originals/fb2605a683485988d071cc018699bda3edb16927ce154b39f14a252648fbf69c.png)
+
