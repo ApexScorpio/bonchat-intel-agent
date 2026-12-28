@@ -4749,3 +4749,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3b359d41c05d3824939ea1836daff30f275e8153325d2e5250142729ec6b2f0a.png)
 [Contexto 8](../../assets/originals/2362180cb49c2253ed8cb7f0927b029470300e7ef9b299ab4ae5bc275b66dcab.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/2b34e982b308f31ddb6dd64823179e355d432ed15aa290a19a59bf8a3176b091.png)
+
+```text
+cruz, [2026.12.27 21:02]
+presente
+
+Márcia Pereira, [2026.12.27 21:02]
+duvida de alguns
+
+simone, [2026.12.27 21:02]
+presente
+
+lorena, [2026.12.27 21:02]
+presente
+
+Bica, [2026.12.27 21:02]
+Presente.
+
+Ana María, [2026.12.27 21:02]
+boa noite
+
+Carlos, [2026.12.27 21:02]
+[ Foto ]
+
+heliodoro, [2026.12.27 21:02]
+presente
+
+Albertino Costa, [2026.12.27 21:02]
+boa noite
+
+Santos, [2026.12.27 21:02]
+Presente
+
+Diogo Salvado, [2026.12.27 21:02]
+Boa noite
+
+lauri, [2026.12.27 21:02]
+presente
+
+Max, [2026.12.27 21:02]
+presente
+
+Polonio, [2026.12.27 21:02]
+boa  noite
+
+Santos, [2026.12.27 21:02]
+Boa noite
+
+Zuleica, [2026.12.27 21:02]
+presente
+
+Aguiar, [2026.12.27 21:02]
+Boa noite
+
+Igor, [2026.12.27 21:02]
+presente
+
+Dionicio, [2026.12.27 21:02]
+boa noite
+
+Williams, [2026.12.27 21:02]
+boa noite
+
+Márcia Pereira, [2026.12.27 21:02]
+hoje não ha codigo de resgate, há não ser que o theodore meta no final da roda esta bem
+
+Lucília, [2026.12.27 21:02]
+Presente
+
+Laura Melo, [2026.12.27 21:02]
+Presente
+
+Miranda, [2026.12.27 21:03]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2362180cb49c2253ed8cb7f0927b029470300e7ef9b299ab4ae5bc275b66dcab.png)
+[Contexto 2](../../assets/originals/bb8d5c4c5784d6e807cbacf026231a80d9199a1e1494efa898795c463cdd769e.png)
+[Contexto 3](../../assets/originals/d72dcb61b523e06ae7ef30580d72377fffaf2ce96e70abc6ccefbe04b6e829cf.png)
+[Contexto 4](../../assets/originals/a4615d347ca21d657e6489e773109794795f5bce9ddca93bc4fc43d109d48911.png)
+[Contexto 5](../../assets/originals/3c778af40acb35acefc110cb0b451155418473a33ff4140c5ada58115a226bbc.png)
+[Contexto 6](../../assets/originals/c974ccd5acf8e45217d1d4f1add98b693cf7d34d2a815de17a6f4803e6e12611.png)
+[Contexto 7](../../assets/originals/cb58a1d0df727b4e36f3f6cf66b5987c627f4a532861f7c369be62224ed746d6.png)
+[Contexto 8](../../assets/originals/2b34e982b308f31ddb6dd64823179e355d432ed15aa290a19a59bf8a3176b091.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/a55023d759ef9ec5b5117b797539afb56adb942ba93a9626157bdd7d2df82023.png)
+
+```text
+Naldo Souza, [2026.12.27 21:01]
+boa noite
+
+Kees, [2026.12.27 21:01]
+Presente.
+
+Aliona, [2026.12.27 21:01]
+Eu também estão
+
+Zuleica, [2026.12.27 21:01]
+Boa noite
+
+Adaisa, [2026.12.27 21:02]
+boa noite
+
+fernanda, [2026.12.27 21:02]
+Boa noite
+
+catia, [2026.12.27 21:02]
+boa noite
+
+Andreia Lima, [2026.12.27 21:02]
+boa noite
+
+Max, [2026.12.27 21:02]
+presente
+
+Irailde, [2026.12.27 21:02]
+boa noite
+
+santos, [2026.12.27 21:02]
+boa noite
+
+Márcia Pereira, [2026.12.27 21:02]
+está pouca gente bora chamar mais pessoal
+
+Lina, [2026.12.27 21:02]
+Boa noite
+
+cruz, [2026.12.27 21:02]
+presente
+
+Márcia Pereira, [2026.12.27 21:02]
+duvida de alguns
+
+simone, [2026.12.27 21:02]
+presente
+
+lorena, [2026.12.27 21:02]
+presente
+
+Bica, [2026.12.27 21:02]
+Presente.
+
+Ana María, [2026.12.27 21:02]
+boa noite
+
+Carlos, [2026.12.27 21:02]
+[ Foto ]
+
+heliodoro, [2026.12.27 21:02]
+presente
+
+Albertino Costa, [2026.12.27 21:02]
+boa noite
+
+Santos, [2026.12.27 21:02]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/694a8db8dd3aaa29e3d689ded30c2189da33e5836ec8f8c5a515d9d3e84f2645.png)
+[Contexto 2](../../assets/originals/67ea89418c8594510a4096cdb60d886c6cd09aa07a3b3cf6cd5ea415f6597c80.png)
+[Contexto 3](../../assets/originals/a195a4cf0990f0a3396380f20b9450637dda21d8253cc5c82ef65419ee56a861.png)
+[Contexto 4](../../assets/originals/bf9fa39824076756c46d1d0b24c60e0f078a5633f354ee84bbdcf294f9c643fb.png)
+[Contexto 5](../../assets/originals/de31f22b202aaee4b6dc9ae9a2455a26720849c38cf51a90f5d09a90ad32e384.png)
+[Contexto 6](../../assets/originals/055134ccd801217994667a54afa03f7905fd4ecf82cabc507009303de23dff56.png)
+[Contexto 7](../../assets/originals/dc2fd8dd6f3a347fd3e8a958349d827e077841887f8286c1ef59b93f08ac30a7.png)
+[Contexto 8](../../assets/originals/a55023d759ef9ec5b5117b797539afb56adb942ba93a9626157bdd7d2df82023.png)
+
