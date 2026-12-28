@@ -8047,3 +8047,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f89ca4ebd4ef3a2e393964230a59c692baccacd917764e37002852ad19f722f1.png)
 [Contexto 8](../../assets/originals/f78798de956958df8c15ba8d51440181a52132115a350721c32ec9c923fb0124.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/b605bea2ba286bc9187496d7de02e24b46c09ee7912a8681b8211cf7a4bc333e.png)
+
+```text
+Daniel, [2026.12.27 13:30]
+[ Foto ]
+
+Daniel, [2026.12.27 13:30]
+[ Foto ]
+
+Daniel, [2026.12.27 13:31]
+[ Foto ]
+
+TIMI, [2026.12.27 13:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bea96c2945a34633666deb927b826bc2dccc5ad35ba9289290816480d8947a19.png)
+[Contexto 2](../../assets/originals/adc7311850f861cd7fe2ea12af4c486609fa1af4a8859d976bda55aee9097570.png)
+[Contexto 3](../../assets/originals/8041b03d0cea13f4b4c34d9082bda0193b46121b1799019ff5430c1e23fecbb5.png)
+[Contexto 4](../../assets/originals/00440146381f2af267624809b6de8cc0dc653676a74858206a8a15b884e83ff6.png)
+[Contexto 5](../../assets/originals/4960a6e8ae5b7b90616ee92a0d040be525d43216ae31dd25e0b5904617183f0a.png)
+[Contexto 6](../../assets/originals/6e293dd4137bdf702a2a5a496084c15b2e11e3b8976f0debfdbd7acafc0d509b.png)
+[Contexto 7](../../assets/originals/fa5b1365145bf41f756e194c9d15cff1bdf929aca001e69083d9798ec9cfed32.png)
+[Contexto 8](../../assets/originals/b605bea2ba286bc9187496d7de02e24b46c09ee7912a8681b8211cf7a4bc333e.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/206cc62e2a9eb9c6ce2ca42929e132fa943682fdcb5db08c79c5650bb4fbb74a.png)
+
+```text
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+Daniel, [2026.12.27 13:26]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+Daniel, [2026.12.27 13:30]
+Sou o Daniel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1055 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Daniel, [2026.12.27 13:30]
+[ Foto ]
+
+Daniel, [2026.12.27 13:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b372cd3b2aef1122045ef8c05b666c42ed58ca4824df99f5971d5bcd71cdd762.png)
+[Contexto 2](../../assets/originals/53ef80e63f8062a8f3d1597d63d0dfe8d1af829f745795d591986321bf0671fb.png)
+[Contexto 3](../../assets/originals/9fd0ec2642e648ff3fb4aac0724a2fefe3c5d7e50144dbba595fa460af1991ff.png)
+[Contexto 4](../../assets/originals/d4cd7da81ec128e436b3090b5b0081fd54dce5bcfdd0a84cb7312bf1f4c4f18d.png)
+[Contexto 5](../../assets/originals/808caf6fdf571c49474b3f3ec2de751b99abe2cd35a4ea08684ab1951a3b4c78.png)
+[Contexto 6](../../assets/originals/89f7007eb6766ae22f4246d9abddf4b9daf8dc7fe0a8f8ada7e6ed191bad8bff.png)
+[Contexto 7](../../assets/originals/d12a591fc86ee0a83221dba8f5b6be5e4cb492e21fef344ddc2f065aa09d1aeb.png)
+[Contexto 8](../../assets/originals/69a32146578e7856e5768daf497e8b8f250fc806ab51fdc6681fd24101e98de6.png)
+[Contexto 9](../../assets/originals/0a18a35c5a58e5a5046bed8a64ac75e8e9b430aa04ad643691ee6f7f742cb621.png)
+[Contexto 10](../../assets/originals/206cc62e2a9eb9c6ce2ca42929e132fa943682fdcb5db08c79c5650bb4fbb74a.png)
+
