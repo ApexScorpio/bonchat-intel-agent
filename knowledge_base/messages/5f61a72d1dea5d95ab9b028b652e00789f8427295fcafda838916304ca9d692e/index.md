@@ -16233,3 +16233,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ade51e172074ec0a220886207dca79ca83196f89406b1ebca6214d8c245853b5.png)
 [Contexto 8](../../assets/originals/5fd6bd6c44dd54d826dd991fb5fad007908cfa3ce55dac854667490bbcb32717.png)
 
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/fc9f1729bd854e15751025c63d3131acf900bd161a350426ce2bd39db6337f8e.png)
+
+```text
+Mily, [2026.12.27 16:03]
+[ Foto ]
+
+Simoes1974, [2026.12.27 16:03]
+pouco
+
+Barros, [2026.12.27 16:03]
+00
+
+Bertha Perez Machiz, [2026.12.27 16:03]
+pouco
+
+Fénix Infinity, [2026.12.27 16:03]
+Pouquinho
+
+Lisa, [2026.12.27 16:03]
+Boa tarde
+
+edmar, [2026.12.27 16:03]
+pouco
+
+TIMI, [2026.12.27 16:04]
+Acredito que muitos parceiros sentem o mesmo: trabalham arduamente todos os dias, mas no final do mês o saldo da conta bancária continua a ser muito pouco.
+
+TIMI, [2026.12.27 16:04]
+É também por isso que cada vez mais pessoas procuram um rendimento extra, para aliviar a pressão da vida e proporcionar à família melhores condições de vida.
+
+TIMI, [2026.12.27 16:04]
+Gostaria de fazer mais uma pergunta a todos.
+Se agora tivesse 35 anos e, para melhorar a sua vida, fizesse dois trabalhos por dia, sacrificando o seu tempo de descanso e o tempo que passa com a família.
+
+TIMI, [2026.12.27 16:04]
+Então, 10 anos mais tarde, quando tiver 45 anos, ainda estaria disposto a continuar a viver assim?
+
+Angela Sousa, [2026.12.27 16:05]
+Não
+
+Paula Ferreira, [2026.12.27 16:05]
+Não
+
+ANELIZA RODRIGUES, [2026.12.27 16:05]
+Não aguentaria
+
+Jesus, [2026.12.27 16:05]
+não
+
+castanheira, [2026.12.27 16:05]
+não
+
+Gilberto, [2026.12.27 16:05]
+Não
+
+Karollayne, [2026.12.27 16:05]
+não
+
+Nobre, [2026.12.27 16:05]
+Nem por isso
+
+Jessica, [2026.12.27 16:05]
+Não
+
+Dália Da Silva, [2026.12.27 16:05]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64af419c456fafab44452dab62ba8504595e4a0d4b007c11694ce3bff3d98e6d.png)
+[Contexto 2](../../assets/originals/003c37d7cf49aa3f9c3db70ef9624b1fcdf17f129c6c5710f80c1e53561af5c5.png)
+[Contexto 3](../../assets/originals/f8ea883790ddd00b1955f113d368e4160eb59958a89da4d70be7f770e99ca594.png)
+[Contexto 4](../../assets/originals/073f53f66d8204a3acafe6fb01d98fb9c2a5a91f09139d9b1fc0ec99cbf74137.png)
+[Contexto 5](../../assets/originals/d5d902ad71480f9e20591c9fbd704dc09372d882a6633f514b14605dd3e1692b.png)
+[Contexto 6](../../assets/originals/8b5fed6664aeb478a45c15e228b9c465d97f838c3e201ad631762f5c60cb69ee.png)
+[Contexto 7](../../assets/originals/50356214a182e2b2601b3cac6a85a0a7cd3a5aa3ead7d07f660b254d403a9b12.png)
+[Contexto 8](../../assets/originals/fc9f1729bd854e15751025c63d3131acf900bd161a350426ce2bd39db6337f8e.png)
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/7111c6fcc1aa361993475cf96f06b35e0f87719a37de28c302b04db08c5e847b.png)
+
+```text
+Fénix Infinity, [2026.12.27 16:03]
+[ Foto ]
+
+Wilson, [2026.12.27 16:03]
+Pouco
+
+marcia almeida, [2026.12.27 16:03]
+Pouco ou quase nada!
+
+Flora, [2026.12.27 16:03]
+pouco
+
+Madalena Jaime, [2026.12.27 16:03]
+00
+
+Rozelia, [2026.12.27 16:03]
+pouco
+
+Lavres, [2026.12.27 16:03]
+pouco
+
+Balde, [2026.12.27 16:03]
+Olá boa tarde
+
+Alessandra, [2026.12.27 16:03]
+Nada
+
+Elaine, [2026.12.27 16:03]
+nada
+
+Ramos, [2026.12.27 16:03]
+00
+
+Fevia, [2026.12.27 16:03]
+Pouco
+
+Mily, [2026.12.27 16:03]
+[ Foto ]
+
+Simoes1974, [2026.12.27 16:03]
+pouco
+
+Barros, [2026.12.27 16:03]
+00
+
+Bertha Perez Machiz, [2026.12.27 16:03]
+pouco
+
+Fénix Infinity, [2026.12.27 16:03]
+Pouquinho
+
+Lisa, [2026.12.27 16:03]
+Boa tarde
+
+edmar, [2026.12.27 16:03]
+pouco
+
+TIMI, [2026.12.27 16:04]
+Acredito que muitos parceiros sentem o mesmo: trabalham arduamente todos os dias, mas no final do mês o saldo da conta bancária continua a ser muito pouco.
+
+TIMI, [2026.12.27 16:04]
+É também por isso que cada vez mais pessoas procuram um rendimento extra, para aliviar a pressão da vida e proporcionar à família melhores condições de vida.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b0d31ba9e69112b8fafa70c8cfa7fd29f87cbb1bf178b032a1358d5a4209cb8.png)
+[Contexto 2](../../assets/originals/31ccd0c7f62d8f35cb323f1bfa7eaaca8d32fde65c7931efbafac2de4514889e.png)
+[Contexto 3](../../assets/originals/2a4c8898cb8cb1f3bb1918d30128046a51b11b59b9fe85a47d93dbd128cb8b46.png)
+[Contexto 4](../../assets/originals/b1c5cb44413b2b7df2afdd1ade190609c924538a3a951081c5d94a7d699c3d4a.png)
+[Contexto 5](../../assets/originals/3865611506cfcc7636ac9fd5240856a39590ac88fe5b955d21c24f27e8a43789.png)
+[Contexto 6](../../assets/originals/2e49e5ad287b9bd5da90a620d26676f205c88f015ed20885b6767930bea0e141.png)
+[Contexto 7](../../assets/originals/22ff89f77b91deecc17b0a275a577d18bbd9519178a5aa58d433e5e2ffaa2e4d.png)
+[Contexto 8](../../assets/originals/7111c6fcc1aa361993475cf96f06b35e0f87719a37de28c302b04db08c5e847b.png)
+
