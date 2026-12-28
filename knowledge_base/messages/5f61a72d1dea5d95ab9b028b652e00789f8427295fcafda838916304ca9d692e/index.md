@@ -2764,3 +2764,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99a810f851fc2f43a5cae9905da63f149ab5c8b6ee8effcf1ccdbc2b2d5f9183.png)
 [Contexto 8](../../assets/originals/783dce8d913e0c3c81a532b962f581617e87b4a54c2122f9595a5a0f2650565b.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/9da0c20b8944b9c1680ff31d94f11f548e4e84ad9f1ad94f7fccbf2c01d74392.png)
+
+```text
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+TIMI, [2026.12.27 21:42]
+[ Foto ]
+
+Guilherme, [2026.12.27 21:43]
+Muitos parabéns 🍾
+
+Vitor, [2026.12.27 21:43]
+Muitos parabéns
+
+Helena, [2026.12.27 21:43]
+boa noite Alexey,  reunião muito interessante.
+
+Inês, [2026.12.27 21:43]
+[ Vídeo ]
+
+Celsa Aragão, [2026.12.27 21:44]
+parabéns
+
+Inês, [2026.12.27 21:45]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3c85b4818cb64dda91c2de34e6f8c31c271df63abd34d43179f2519c302d6a0.png)
+[Contexto 2](../../assets/originals/9d68805607951f31c895cf049b41ea2fefe5944a0876ff25138d118665abffea.png)
+[Contexto 3](../../assets/originals/885820f3486c63e174a2a82981b30491dc4e0acfe3fcd25869fee937b43eb065.png)
+[Contexto 4](../../assets/originals/42ddc47a9980ccd04b5df2f599a78d09f6406dad3fccbbb4b2182b638920123c.png)
+[Contexto 5](../../assets/originals/f7dbe38ac3e2ced7ce4178fc7c299dc3bb317f77d0784b986e450bb3ac6abf65.png)
+[Contexto 6](../../assets/originals/86df2d0aaf4f7a3a248190ff0e079962e06294b9168898ed026ede76b1b704f2.png)
+[Contexto 7](../../assets/originals/2e784f23feeab8a4f9830c1767d1c35e481dba21ada26f6734fa5aa4e4ba18c4.png)
+[Contexto 8](../../assets/originals/9da0c20b8944b9c1680ff31d94f11f548e4e84ad9f1ad94f7fccbf2c01d74392.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/ea866d677af9f3a8b9904144f10c761c286294ec432cef1841e6e38939e34b66.png)
+
+```text
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+TIMI, [2026.12.27 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a04b0c6d35438a7009dd024cbde5f9afc529296f5c79e88ab792a6e6267b48f7.png)
+[Contexto 2](../../assets/originals/a3c05f4c6c2e080e7b5368525c4c6e6aeec503cca7076297ae08c182f062dc64.png)
+[Contexto 3](../../assets/originals/ec6ccb6b4d4deea013181b4a3ea4c4f4f63bac857d7005b5a2ba2c9f9fe97a44.png)
+[Contexto 4](../../assets/originals/aeaecdf2fc4f800ef862c2edf4f0afc1da8752c4293494aaf6bbae4e11c1b3fa.png)
+[Contexto 5](../../assets/originals/371ee1b19c039e1f2b78f79cc5a6e6b8d571df6c47a2a929d08d39119af335c7.png)
+[Contexto 6](../../assets/originals/a21301fdcc6c087b5709d4f42f33d736d5a19b58af33d54cb1bd437e7635459f.png)
+[Contexto 7](../../assets/originals/9485e8d7debb03dfea762204203bf92ff2ace32ffddc0c269f37768b34dd72ff.png)
+[Contexto 8](../../assets/originals/ea866d677af9f3a8b9904144f10c761c286294ec432cef1841e6e38939e34b66.png)
+
