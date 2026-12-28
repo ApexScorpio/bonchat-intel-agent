@@ -1559,3 +1559,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07b2ffd0dfe6a15bd69696e3a148f4a9fb54d3f9c49b091f8d96f594de23ab20.png)
 [Contexto 8](../../assets/originals/87fa03b20eaaee4d77d499da1c276cfd1113e45a6e5a8ac09ade053f92d95b78.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/a1f0df52c9c2517fdfdc229103c400710e057b86e26263bf61f1c08d799b712a.png)
+
+```text
+bueno, [2026.12.27 22:08]
+[ Foto ]
+
+Samuel, [2026.12.27 22:09]
+[ Foto ]
+
+Hele, [2026.12.27 22:09]
+[ Foto ]
+
+Joyce, [2026.12.27 22:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89d8a92a1d1b0ecd30a38ca8a42a2441e4bba3998227efbaa85ef7e241b89627.png)
+[Contexto 2](../../assets/originals/54c7e391925733c88fa734d6db05517d2844256d0b5ed791bea985c1e4fb3449.png)
+[Contexto 3](../../assets/originals/f48fd3bd4a9613b30548e19b5472a10b137d5112c1ce29e33364e6c79d41d15d.png)
+[Contexto 4](../../assets/originals/03abf50005f70e2b26605dbef01482cba9a2965b84fcb91bd6d9eefd926ab8f8.png)
+[Contexto 5](../../assets/originals/38d5907f7bd18ef0e2c675abeb62af17254b7d807fa9e9a5a187df406f9b066f.png)
+[Contexto 6](../../assets/originals/91658b8866a62715af6f286bb88cc9b4229eadf8982f72087bc286b2bade30fb.png)
+[Contexto 7](../../assets/originals/34e8e0bb697a371c39c8600d6568b3ddef89626dd5ad1f01f5fcb0948f45b8ed.png)
+[Contexto 8](../../assets/originals/a1f0df52c9c2517fdfdc229103c400710e057b86e26263bf61f1c08d799b712a.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/9328f3ecc3c9b1f7b3faa2347a0fb6928a4e7b013f9d9e748908b03d3cc0aa64.png)
+
+```text
+ramonsampaio, [2026.12.27 22:08]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.27 22:08]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.27 22:08]
+Este já é o segundo centro de experiência no Brasil. Aos poucos vão aparecer o terceiro, o quarto, e vocês só vão poder ver o mercado a ser tomado pelos outros.
+
+Samuel, [2026.12.27 22:08]
+inauguração loja Timi londrina
+
+Victória Alves ✨, [2026.12.27 22:08]
+[ Foto ]
+
+bueno, [2026.12.27 22:08]
+[ Foto ]
+
+Samuel, [2026.12.27 22:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba69585fb7413136661405829abda99cc85a50df6eee15b86611d979b8463bd8.png)
+[Contexto 2](../../assets/originals/7e72f5fe6eb710ec1d3d0682b3d7d7f7556ef53002928648aa1cd1474fada54d.png)
+[Contexto 3](../../assets/originals/94ba3e80ce45d35aab3a0c8c36c07c462c8fec1491d05d9b53e278f64d09817e.png)
+[Contexto 4](../../assets/originals/964850853e9d250f1a47cb2279c50e5dc5d72fee3067a4917296dc245ce25b7a.png)
+[Contexto 5](../../assets/originals/78cdf216de79d11deeed8b8e20d0b70a1d1e7e7fc82d3a741db3fe7ee86542f4.png)
+[Contexto 6](../../assets/originals/d2e84ce6c4adcdd8c8e1b6b4d6933b905c66fc1ac087c012ee10ab2fc8948188.png)
+[Contexto 7](../../assets/originals/72a12c582eeff0d0e0e4d5d940a16e38bf9823152e53cc09c29e5fb2a6ed3727.png)
+[Contexto 8](../../assets/originals/9328f3ecc3c9b1f7b3faa2347a0fb6928a4e7b013f9d9e748908b03d3cc0aa64.png)
+
