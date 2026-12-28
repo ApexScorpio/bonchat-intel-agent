@@ -4456,3 +4456,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4936704d37e7c722c23b4fd994fd2a4f1e4ca6f759d3e8d09ca8071a8e23b318.png)
 [Contexto 8](../../assets/originals/1e098db5f1eade728d1f4255402ff8fdda03e8aa7d1937296bea8a27f810fa85.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/854e44e6636ea4ffb161f4dd6aa21c94a21415a428990ab93505126bcbc83cee.png)
+
+```text
+Elena, [2026.12.27 20:53]
+Boa noite
+
+Sandra sousa, [2026.12.27 20:53]
+Olá
+
+carlos, [2026.12.27 20:53]
+[ Foto ]
+
+carlos, [2026.12.27 20:54]
+[ Foto ]
+
+Miguel Dias, [2026.12.27 20:54]
+boa noite
+
+carlos, [2026.12.27 20:54]
+[ Foto ]
+
+carlos, [2026.12.27 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e098db5f1eade728d1f4255402ff8fdda03e8aa7d1937296bea8a27f810fa85.png)
+[Contexto 2](../../assets/originals/dad4a646381965663bf0cfa5776e975d405092aea62d0a5022b03ea054851e5d.png)
+[Contexto 3](../../assets/originals/3fae1a7c8779dec3cbb9ac47a6506c0929ea1791f3fb7d7d7ebdb66f9ac57d6d.png)
+[Contexto 4](../../assets/originals/33b06ea096d33a751466db770db5576b7b2b5602977ff3e0c21584ec3231324b.png)
+[Contexto 5](../../assets/originals/8ccd59fcfbd83f8302c039bc2f06b89782d47e0bc8c46b722f4a6df6baed12d1.png)
+[Contexto 6](../../assets/originals/a747f6398bd51801889e8229d59ff6f60337ff450b6c5124adaedbd896d2c292.png)
+[Contexto 7](../../assets/originals/46e216df04442e1d30d5d8cdfc1f50cf450226663c8efbda71f684756cbf4a5a.png)
+[Contexto 8](../../assets/originals/854e44e6636ea4ffb161f4dd6aa21c94a21415a428990ab93505126bcbc83cee.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/b251a87e47abc27f00a3e2e72e264d756099989febee2e8b83ebac618d47aae2.png)
+
+```text
+TIMI, [2026.12.27 20:52]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+Carla R., [2026.12.27 20:52]
+não precisa
+
+Hugo, [2026.12.27 20:52]
+Boa noite
+
+Mariana, [2026.12.27 20:52]
+Porquê?
+
+susana, [2026.12.27 20:53]
+[ Foto ]
+
+Elena, [2026.12.27 20:53]
+Boa noite
+
+Sandra sousa, [2026.12.27 20:53]
+Olá
+
+carlos, [2026.12.27 20:53]
+[ Foto ]
+
+carlos, [2026.12.27 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/854e44e6636ea4ffb161f4dd6aa21c94a21415a428990ab93505126bcbc83cee.png)
+[Contexto 2](../../assets/originals/0ddf65b079d77f452a3649645b839c31e66983820ba8de8d3662fe3cf205bb48.png)
+[Contexto 3](../../assets/originals/932931b5e398bd4bddabc20eccaa60225963363677867581e26802d3cde2fb67.png)
+[Contexto 4](../../assets/originals/06c481d5ee6d3a8565ace1bf92e03aeb7b6f1d27f70c5b4f7c851dcff97053ff.png)
+[Contexto 5](../../assets/originals/234284e3b224dcd69be2e31602285a6942afeda0c345d4d610899f747b379205.png)
+[Contexto 6](../../assets/originals/0f4ee53814512643d74e5a4b467ac2ccc8ff653d0febfb2ed96a7811ea249170.png)
+[Contexto 7](../../assets/originals/db061da0c18c566cabebcf840c354c99a3e32a8596ae506f29a3b0e8277cc7e7.png)
+[Contexto 8](../../assets/originals/b251a87e47abc27f00a3e2e72e264d756099989febee2e8b83ebac618d47aae2.png)
+
