@@ -1453,3 +1453,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b17ba1f0290a724e123792fd6732321888ec8bd7be699fdeb7de986537792db7.png)
 [Contexto 8](../../assets/originals/3717af0aa514fefdf61d7280306beb3463240553cdf64136f9f37536b8b74ed8.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/7063b3caf5c08237aa29d6cc94b27c0a435949646bfb996f0052c7e6e34be0d9.png)
+
+```text
+Carla, [2026.12.27 12:33]
+[ Foto ]
+
+Carla, [2026.12.27 12:33]
+[ Foto ]
+
+Carla, [2026.12.27 12:33]
+Os rendimentos dos ténis já chegaram três vezes, gosto muito, obrigado ao meu gestor.
+
+Juliana, [2026.12.27 12:33]
+[ Foto ]
+
+Juliana, [2026.12.27 12:34]
+Concluí o carregamento mas não consigo comprar alguém sabe qual é a situação
+
+TIMI Mall — Administrador, [2026.12.27 12:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:35]
+🔥Atenção, parceiros: as 100 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar as 20:00 de hoje para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+TIMI Mall — Administrador, [2026.12.27 12:35]
+As 100 vagas de hoje já estão todas esgotadas. Aguarde pelas 20:00 de hoje para voltar a participar na compra.
+
+Juliana, [2026.12.27 12:43]
+Este horário é fixo tenho tempo apenas às 19 horas não consigo comprar às 19 horas
+
+PROSPERA, [2026.12.27 12:45]
+Olá aqui diz que não dá mais para investir
+
+PROSPERA, [2026.12.27 12:45]
+Que ouve?
+
+mariocosta, [2026.12.27 12:51]
+As 100 vagas de hoje já estão todas esgotadas. Aguarde pelas 20:00 de hoje para voltar a participar na compra.
+
+PROSPERA, [2026.12.27 12:59]
+Ok
+
+Campos, [2026.12.27 13:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3717af0aa514fefdf61d7280306beb3463240553cdf64136f9f37536b8b74ed8.png)
+[Contexto 2](../../assets/originals/1746138cd6becbc78416a6ddb8bc58dd923514ed3f229090ce2a1f9dcd4641a8.png)
+[Contexto 3](../../assets/originals/1ece4d87265eacf36e02c41a677c826c39e0e89dc8327b2f135a638bdb0af4d0.png)
+[Contexto 4](../../assets/originals/97a4fba585105709ea6cb9abc7a42e82dc3ecc2f5121ee1b6bd2d65cf6c18d00.png)
+[Contexto 5](../../assets/originals/e9b45fa0e52e5544a4923701310f53aca8ae7a47246f8d672dbf86ce2f7a5c7a.png)
+[Contexto 6](../../assets/originals/1de51cb3e104c7a70173a37be010d8d56175668bc6c76e6587fb65c8a532b337.png)
+[Contexto 7](../../assets/originals/6ae9be50147cdcc4798e932ea51a6cf778caa0f350fe4138c2c9e04485461846.png)
+[Contexto 8](../../assets/originals/7063b3caf5c08237aa29d6cc94b27c0a435949646bfb996f0052c7e6e34be0d9.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/5efa3e042962cb6ff459dadaeed1f6136ced47269e670996c98069d7d2807f96.png)
+
+```text
+Andriy Atamanyuk, [2026.12.27 12:29]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.27 12:30]
+Acabou-se vagas
+
+Rosana Sousa, [2026.12.27 12:30]
+[ Foto ]
+
+Edu, [2026.12.27 12:30]
+O Primeiro dos meus 3 investimentos já está disponível... Obrigado Orion, James  e a toda a Timi💚💪🙏
+
+Carla, [2026.12.27 12:32]
+[ Foto ]
+
+Carla, [2026.12.27 12:32]
+[ Foto ]
+
+Carla, [2026.12.27 12:33]
+[ Foto ]
+
+Carla, [2026.12.27 12:33]
+[ Foto ]
+
+Carla, [2026.12.27 12:33]
+Os rendimentos dos ténis já chegaram três vezes, gosto muito, obrigado ao meu gestor.
+
+Juliana, [2026.12.27 12:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7063b3caf5c08237aa29d6cc94b27c0a435949646bfb996f0052c7e6e34be0d9.png)
+[Contexto 2](../../assets/originals/34a8556755def993dcdba87bd512f2d2a7c12722888ce8707c15cae9ab920b48.png)
+[Contexto 3](../../assets/originals/090ceb9ae4dae1d2839161e5f5c85d9bcae28794abf27b4169b3ef0d989f9185.png)
+[Contexto 4](../../assets/originals/0ef09d1707777117db232cfb32cbf01907b551242a72c49833ba9741951c2895.png)
+[Contexto 5](../../assets/originals/4058ba157546e5f42f01bb2172efb7775e67d8af8e8c047e5ea7562d56715b72.png)
+[Contexto 6](../../assets/originals/d77260fac47beea61d216c224013700c5f53b547de59cfc9af565047f1f9050f.png)
+[Contexto 7](../../assets/originals/5b122156a10aaf1ad248e8f1a319096133500057c43cd39edde76d16b3ce6cf5.png)
+[Contexto 8](../../assets/originals/5efa3e042962cb6ff459dadaeed1f6136ced47269e670996c98069d7d2807f96.png)
+
