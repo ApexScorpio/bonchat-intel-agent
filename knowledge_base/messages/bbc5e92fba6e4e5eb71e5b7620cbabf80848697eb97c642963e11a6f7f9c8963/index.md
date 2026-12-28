@@ -486,3 +486,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f18301ecdee14b5df947ce091c4c38dc23718e9743f60d3080c58f521ccb1a14.png)
 [Contexto 8](../../assets/originals/f087db60bc373aaf8e7ace8886e04517a26ef26e3ae761f5742701d85c3f1874.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/29ae3b0518afa6319f4a34d9ec1b95f11c9be1f4e493b18386d5aa4a37f3ac5d.png)
+
+```text
+Denis Cabral, [2026.12.27 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.27 21:41]
+Boa noite
+
+Silvia Marjineanu, [2026.12.27 21:42]
+[ Foto ]
+
+Andreia Lima, [2026.12.27 21:42]
+👍👌
+
+Richar, [2026.12.27 21:42]
+amigo Adelino, e uma sorte só tem que por o número é que ninguém tenha esse mesmo número antes que você, hoje saiu o TIMI015 e ninguém tinha esse número
+
+Adelino Sousa, [2026.12.27 21:43]
+Boa. no próximo domingo tentarei ser mais rápido. Obrigado pelos esclarecimento.
+Boa noite
+
+Inês, [2026.12.27 21:44]
+[ Vídeo ]
+
+Adelino Sousa, [2026.12.27 21:44]
+Eu vi, e é por isso que os números deveriam sair do visor à medida que são escolhidos.
+
+Inês, [2026.12.27 21:45]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f087db60bc373aaf8e7ace8886e04517a26ef26e3ae761f5742701d85c3f1874.png)
+[Contexto 2](../../assets/originals/7f731b6130e5ae75103544ba24c23297aad70df6811b78c63fe51c521d0c60d4.png)
+[Contexto 3](../../assets/originals/df0ff5af6e369c840cea79a83090af52f535103915d9a95399033e11a19717fa.png)
+[Contexto 4](../../assets/originals/3c2b31738d6491fc71ce9772220789b88e1ab08ac405151e5041e123f5552e94.png)
+[Contexto 5](../../assets/originals/d8bd74721e9b5cd6f02d50e3dcf5573e922e954799db9fab7a77b26b9e376acc.png)
+[Contexto 6](../../assets/originals/088df4360d1e7f20cf96bb9d35d0050ccae10e6d9a93a33488014af8f9680816.png)
+[Contexto 7](../../assets/originals/ff8644722214331a52f6ed86d6c8f96e0c69ac1643cf75aad685a2ac29ce20cd.png)
+[Contexto 8](../../assets/originals/29ae3b0518afa6319f4a34d9ec1b95f11c9be1f4e493b18386d5aa4a37f3ac5d.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/89b5c41f6e33abbcbc5156ec84671ff97a774f341181fbc636348b2f11d84edc.png)
+
+```text
+Adelino Sousa, [2026.12.27 21:39]
+Pois, mas os números só vão até 100 e nós somos certamente muitos mais
+
+Fernanda, [2026.12.27 21:39]
+tem  uma santa noite
+
+Inês, [2026.12.27 21:39]
+[ Foto ]
+
+Ediney007, [2026.12.27 21:39]
+boa noite
+
+Inês, [2026.12.27 21:40]
+Consegui convidar a minha família para se tornar parceira TIMI e ter o equipamento T4. Também recebi a recompensa da comissão de convite.
+
+Márcia Pereira, [2026.12.27 21:40]
+em relação a isso no proximo domingo os numeros vão ser ate 300 não se preocupem, eu e o theodore ja falamos sobre isso.
+
+Denis Cabral, [2026.12.27 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.27 21:41]
+Boa noite
+
+Silvia Marjineanu, [2026.12.27 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de451bd0a3e9746be36d86eba3e273bb4cdc073614e47b6abd2593c9e4cf5b96.png)
+[Contexto 2](../../assets/originals/919866402d7d3d5c3c012bf5239ae2a295f1985633c6ad63fad5b5add9240dc4.png)
+[Contexto 3](../../assets/originals/7ab2cc4a82f6f166d0bbccaad164083f9ffd9ffb613e9c751d403b451995c0d3.png)
+[Contexto 4](../../assets/originals/1b84d4092ee0614adacc1a6f4cb8cf6cf3bfd6f3165a7dbe8a7a13de09313078.png)
+[Contexto 5](../../assets/originals/12baf3767578bd489b882eb81c855f8e52ec20816af8c6cc0a6c5a58b63c02c1.png)
+[Contexto 6](../../assets/originals/fbfae43014e39b559c4cc65eea450521d99b26f73b28c26ee5bd5a0c8151bb4e.png)
+[Contexto 7](../../assets/originals/6fa18cd0e4c323f6699a25338dd4b1dd1b98bf1ecbdf56cecad4badb2a8962ab.png)
+[Contexto 8](../../assets/originals/89b5c41f6e33abbcbc5156ec84671ff97a774f341181fbc636348b2f11d84edc.png)
+
