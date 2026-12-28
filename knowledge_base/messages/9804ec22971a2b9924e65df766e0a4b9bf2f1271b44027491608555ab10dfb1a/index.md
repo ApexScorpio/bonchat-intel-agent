@@ -24704,3 +24704,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1948f00b9c36cea7dbd0626fd176955406f070fa7c6e794bfbb91eb659ed3ad.png)
 [Contexto 8](../../assets/originals/b9604d8e4d04d22dc309ce9e69f64f6211249bd6149c221a788ba595fd605f08.png)
 
+## Bloco 491
+
+[Imagem de contexto](../../assets/originals/3c13e599db51023c4837668624fe33df900c15a467b94b68e76efcbf2b2f05ce.png)
+
+```text
+Suzana Alcantara, [2026.12.27 10:54]
+👏🏻👏🏻
+
+José, [2026.12.27 10:54]
+[ Foto ]
+
+José, [2026.12.27 10:55]
+[ Foto ]
+
+Olivia, [2026.12.27 10:55]
+Sou a Alice e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1155 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Agri, [2026.12.27 10:55]
+certo
+
+José, [2026.12.27 10:56]
+Agradeço a ajuda do Alexey à minha equipa adicionou novamente um novo membro
+
+José, [2026.12.27 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74c46e96ba8eb6c04b811ecc1500c4069a2b60984400b607723e52cbbf28cfb3.png)
+[Contexto 2](../../assets/originals/7eaa5353134876b962db1a11430e0859d848d63802250765b2721b82df5b9247.png)
+[Contexto 3](../../assets/originals/2a424c1196967656bc3115e6e9df20efcf96909b2549af2e37a02097eeb3412f.png)
+[Contexto 4](../../assets/originals/17af3a0336c03e29c44c3e8021e41fb74a39f3dc1248afc09363833b7a324ce0.png)
+[Contexto 5](../../assets/originals/c853220b12bc8e17a17e64d3887cfd2d1cf38ac8a46be05e44e7027e6c815f9b.png)
+[Contexto 6](../../assets/originals/c393deec71148896c8bf93d665bccdf4573f3171fcba7be8d908f7fd61edc79f.png)
+[Contexto 7](../../assets/originals/5d3fecb5b0c1de5df26fae49cc66e99112bd143a2397da8a41243542209eecfe.png)
+[Contexto 8](../../assets/originals/3c13e599db51023c4837668624fe33df900c15a467b94b68e76efcbf2b2f05ce.png)
+
+## Bloco 492
+
+[Imagem de contexto](../../assets/originals/a56d95e4d70f627352562adec1b4e6f613fe31e45739c4757948e27457d98f4d.png)
+
+```text
+Cardoso, [2026.12.27 10:49]
+Bom dia,
+
+Pensei que não ia haver nada até dia 28
+
+Olivia, [2026.12.27 10:50]
+[ Foto ]
+
+Olivia, [2026.12.27 10:50]
+Convidei o meu colega a juntar-se à TIMI como parceiro TIMI e ele comprou o equipamento T4 para ganhar rendimentos na TIMI.
+
+Gênero da Cruz, [2026.12.27 10:51]
+bom dia pessoal Timi
+
+Silvio Contreiras, [2026.12.27 10:52]
+[ Foto ]
+
+Olivia, [2026.12.27 10:53]
+[ Vídeo ]
+
+Suzana Alcantara, [2026.12.27 10:54]
+👏🏻👏🏻
+
+José, [2026.12.27 10:54]
+[ Foto ]
+
+José, [2026.12.27 10:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c13e599db51023c4837668624fe33df900c15a467b94b68e76efcbf2b2f05ce.png)
+[Contexto 2](../../assets/originals/18344ea9016a7d19bb1732ee9e563b6b14f4deca728026c71c2e37f287d19b44.png)
+[Contexto 3](../../assets/originals/d6475796fc478e5c7df9e704279a885b0dca2f60741a22ca55a5e23617b57726.png)
+[Contexto 4](../../assets/originals/5a27ce51cbbd026b6a447919f72c40f403cc3375ebf03faeab6934a29ff550a3.png)
+[Contexto 5](../../assets/originals/d278b53fac84b6efa876f88670ad03144a088b1f9b13af2e47055455f3a28bfc.png)
+[Contexto 6](../../assets/originals/70b635705d3b298e5b43bd6e178c3954e37e54380a905e43c80fd85f52cb088d.png)
+[Contexto 7](../../assets/originals/42c6f3ee1ba670e7470a5cdd9da374360d830889f483af292163a4d0b252931e.png)
+[Contexto 8](../../assets/originals/a56d95e4d70f627352562adec1b4e6f613fe31e45739c4757948e27457d98f4d.png)
+
