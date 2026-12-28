@@ -7726,3 +7726,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/680d407b77645b2ba2885deb1188232765427dce80ae923710b97535bff5cf14.png)
 [Contexto 8](../../assets/originals/98eac46d7c63ac26093f05b8cc4f123a126b388834a26402c85adea94c6302be.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/fa4e0c194624d961867d22fae9987e5b38b9da36bb4d3f9349a794190b804078.png)
+
+```text
+Rosa, [2026.12.27 14:59]
+[ Foto ]
+
+Rosa, [2026.12.27 15:00]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+Já preparei 100 USDT para o parceiro da equipa.
+
+TIMI, [2026.12.27 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:03]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+maria quintinhas, [2026.12.27 15:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d779471714fda7de4a925125bd87ac653d5477b5db8cea88cf3e030d64f36da.png)
+[Contexto 2](../../assets/originals/394027ee48cf8b7d060c2f6ae091e702e766964a1f4f20d837cc204e03d154d7.png)
+[Contexto 3](../../assets/originals/4201de1df7c76cd1f5a9f4e6bef661c59200de3b6cf923e14907299e6c8a1108.png)
+[Contexto 4](../../assets/originals/485012a36f80fc5cba38393d572a70efae9057d001a30f38f158f2661d93f591.png)
+[Contexto 5](../../assets/originals/85bb65d06857ecd3f33db1def665b80df005b9b4da5f621dbb98bdbc956d14db.png)
+[Contexto 6](../../assets/originals/9416a408520c851af58eb731ea9b4adf7c17520ad82b56b7f6cbfe57cfcf0e5a.png)
+[Contexto 7](../../assets/originals/8c73ef27ce618700dfbc858eb41f4c858db325b1b6bea5c0c07d97579222f097.png)
+[Contexto 8](../../assets/originals/fa4e0c194624d961867d22fae9987e5b38b9da36bb4d3f9349a794190b804078.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/90f4e7f18c60822a12c54677bd7e140789fd79ff3996fd602b5d27a55db351b2.png)
+
+```text
+Rosa, [2026.12.27 14:58]
+Sou a Rosa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de redução de 5% de taxa
+📈 Recompensas acumuladas de hoje:  445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Rosa, [2026.12.27 14:59]
+[ Foto ]
+
+Rosa, [2026.12.27 14:59]
+[ Foto ]
+
+Rosa, [2026.12.27 15:00]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc68528ed048da8322ce48ba1ee6dcd8dced7ef211d98b19059a20222de993b2.png)
+[Contexto 2](../../assets/originals/b572af2f7cde494e62b15260f2d0c89d6964b16c9ac9271b6ff21dc1f8954543.png)
+[Contexto 3](../../assets/originals/af6cc0e682526e478262373aae49c2212c3fea7a988c404c8266ca874272e777.png)
+[Contexto 4](../../assets/originals/dba6d5247c8ce6c560a85316b1cb7859e44fb4d5589697b9f7ba57b19a459945.png)
+[Contexto 5](../../assets/originals/94bf84bcb45dafabf4fed57bf4f26d041ea73ecf922337e00b8addac27ad2702.png)
+[Contexto 6](../../assets/originals/72117fa178448a5ad2c8add82a402fe45df2c27057edd4db4b775e5a16bf7900.png)
+[Contexto 7](../../assets/originals/8eb24c841e6ab66f9eafbba89c178380b8c919facada1f2742f62bfa015cc203.png)
+[Contexto 8](../../assets/originals/90f4e7f18c60822a12c54677bd7e140789fd79ff3996fd602b5d27a55db351b2.png)
+
