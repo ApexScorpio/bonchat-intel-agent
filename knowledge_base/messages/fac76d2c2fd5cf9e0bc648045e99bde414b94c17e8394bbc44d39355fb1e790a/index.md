@@ -793,3 +793,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67ce7ae627b6e5d01c2f0b1a0997c2c9e26f2fb7fe323c3ff3dea2753eec1ed9.png)
 [Contexto 8](../../assets/originals/32796a563fdbad4d15a3d0a93f8e7a43aa694c4df52d42947a856cd4e1e65ebf.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/cad5b808f248d6102bd69dcf5498bdf39350f8fdae55e98cfc739979508e2086.png)
+
+```text
+Junior Almeida, [2026.12.27 18:35]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI é meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Pedro Tiago, [2026.12.27 19:09]
+[ Foto ]
+
+Ricardo, [2026.12.27 19:14]
+[ Foto ]
+
+Yolanda, [2026.12.27 19:14]
+alguém sabe se vai ter a live do Davidson
+
+keliane, [2026.12.27 19:17]
+[ Foto ]
+
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 19:19]
+.
+
+Ricardo, [2026.12.27 19:20]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+Lilia, [2026.12.27 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32796a563fdbad4d15a3d0a93f8e7a43aa694c4df52d42947a856cd4e1e65ebf.png)
+[Contexto 2](../../assets/originals/862bdbdc379833cf34945d6360780e43e3eb94559d75709f9ab87fed9dc6de01.png)
+[Contexto 3](../../assets/originals/e48c0a4370cbf23316dc4da9ccdd42f304487877d7d0e41f4af534d5573241f0.png)
+[Contexto 4](../../assets/originals/47a34207403bb7d622c63b35f05b8f60398dd08a3b3fde0d9d929f423b01a51f.png)
+[Contexto 5](../../assets/originals/221f1380ecd249fffeca44564f097421cb37b201be01e3ceebdc4cb5e3d6548a.png)
+[Contexto 6](../../assets/originals/baacdfc374cd8cee1d281da572e5e5140f9b5fdc0757c482078d26701d8f5c00.png)
+[Contexto 7](../../assets/originals/7f5df7ce8344aac2784512db3638fef864541b80f688748933d616cca54b5dfa.png)
+[Contexto 8](../../assets/originals/cad5b808f248d6102bd69dcf5498bdf39350f8fdae55e98cfc739979508e2086.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/c1319b87f9c46b70ec38487e4e20416b4cc564660915f4bb8b0f7586d5c7a751.png)
+
+```text
+CelinaG, [2026.12.27 17:47]
+Olá a todos! Sou o Celina.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas:815 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+CelinaG, [2026.12.27 17:47]
+[ Foto ]
+
+Fortunato, [2026.12.27 17:56]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.27 18:02]
+🌺
+
+Macedo, [2026.12.27 18:10]
+Olá a todos! Sou a Valtemir.
+
+Hoje, consegui ajudar o meu colega de equipa Susana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+sirlene, [2026.12.27 18:16]
+[ Foto ]
+
+Junior Almeida, [2026.12.27 18:35]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI é meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cad5b808f248d6102bd69dcf5498bdf39350f8fdae55e98cfc739979508e2086.png)
+[Contexto 2](../../assets/originals/0e19ab0f679dffa99acf193ac8d03eda230a760e0799982f10ea954f604b87cd.png)
+[Contexto 3](../../assets/originals/992fb093e75949a0cbb42fdd566a1943bbbb3d18449f7cb99bcb649967fa029c.png)
+[Contexto 4](../../assets/originals/da2a0970c56bc08d99f52a29cbf7245d93f62e5a5295b577faa521a0587755fe.png)
+[Contexto 5](../../assets/originals/49d846f00b8e1f83208c627b828df4fbb9b852093d3637cf8835dfa12fdeba02.png)
+[Contexto 6](../../assets/originals/ffcbefd5510c1b38918878e7ef3c351d016781b155e66fdec6c768eef5b85d05.png)
+[Contexto 7](../../assets/originals/b5f3c454aa187d482d184245bdfc2f69c31059bf7589340b1bd844fe375ce27d.png)
+[Contexto 8](../../assets/originals/c1319b87f9c46b70ec38487e4e20416b4cc564660915f4bb8b0f7586d5c7a751.png)
+
