@@ -22844,3 +22844,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b447244799d7ea8fbe82189659927c8e82ecd7619ecf30ad745f4b86a3e66784.png)
 [Contexto 8](../../assets/originals/027a09b1109d758db38587c363af754c50f4d2d6a3454614ae5cd612d19093aa.png)
 
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/a9a40c6550b7742b3e00e8c75d6d7eca0c84225db31e37134fa88f181b9a1574.png)
+
+```text
+miss, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:54]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:54]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+miss, [2026.12.27 12:54]
+Bom dia a todos a minha equipa recebeu o segundo membro
+
+vanessa, [2026.12.27 12:54]
+🤝🤝🤝
+
+miss, [2026.12.27 12:54]
+[ Foto ]
+
+Jessica, [2026.12.27 12:55]
+[ Foto ]
+
+MBarber, [2026.12.27 12:57]
+Presente
+
+Felipe TIMI 🇧🇷, [2026.12.27 12:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4e96b17ee181db58f2cfc4b90fa0a7727e7ed2953c65d492b121f149b9f74f1.png)
+[Contexto 2](../../assets/originals/4f523ff56e18e7961bd7e9def79cbe935ec6e1f4f2b82a1de9dff076e09d71f7.png)
+[Contexto 3](../../assets/originals/13a912dc8183f3e7b492f49fded1417794f6d956ca88b6784b3fa99d7055cbe4.png)
+[Contexto 4](../../assets/originals/c8c3df399169ca7d8fc32fbda64c8e09bcd4f3957e490cf2e3d71d5794004050.png)
+[Contexto 5](../../assets/originals/1fa5ee615f497b4e5ed1ae6774636560dc4f7b70e238922ade62f31cc6d96aef.png)
+[Contexto 6](../../assets/originals/8f1c7833a596f28a1460237686a76363044460c2dfa85ff92da61510ced204eb.png)
+[Contexto 7](../../assets/originals/ae7c10de740dc8032bb7e2420b57bf117d2f62db717f356d42cca7fe28fe9db4.png)
+[Contexto 8](../../assets/originals/a9a40c6550b7742b3e00e8c75d6d7eca0c84225db31e37134fa88f181b9a1574.png)
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/929005b744aabdd765ca0c5182b5ed94e54d2888a67a11419785890a86fdbc14.png)
+
+```text
+mariocosta, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:53]
+🎉🎉Parabéns à Teresa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+miss, [2026.12.27 12:53]
+[ Foto ]
+
+miss, [2026.12.27 12:53]
+[ Foto ]
+
+TIMI, [2026.12.27 12:54]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:54]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+miss, [2026.12.27 12:54]
+Bom dia a todos a minha equipa recebeu o segundo membro
+
+vanessa, [2026.12.27 12:54]
+🤝🤝🤝
+
+miss, [2026.12.27 12:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4661e4c7019eec7b257bba10867d7637f85710a52bbbffbd4a288891b6e53556.png)
+[Contexto 2](../../assets/originals/6ad4172f5b60e8a445e5aa114a04e71d89ac9e08fd55b89c4d6984175c7c7ba8.png)
+[Contexto 3](../../assets/originals/926e96997386a3e0a7e8337f6894da13bafb6d766428ee01d5c0e9a23016f967.png)
+[Contexto 4](../../assets/originals/e7e96439c2c68415ae8ff4a81a33e541e1264155f1bb02fa71e6003049369bed.png)
+[Contexto 5](../../assets/originals/c180be32741dad9ec83fe459a1ec10c250c8f90423387760c15a89025698768c.png)
+[Contexto 6](../../assets/originals/3f7cb5fdc816c3a21729f58f10fd6342aa87ca901c8b2b9995e7dc441e2fb9e4.png)
+[Contexto 7](../../assets/originals/0498588bccdabd78ba43ee88ba4ac8c822539a7e4cefd91cc3b25a666ccd4de7.png)
+[Contexto 8](../../assets/originals/929005b744aabdd765ca0c5182b5ed94e54d2888a67a11419785890a86fdbc14.png)
+
