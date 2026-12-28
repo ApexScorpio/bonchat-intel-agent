@@ -7801,3 +7801,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8eb24c841e6ab66f9eafbba89c178380b8c919facada1f2742f62bfa015cc203.png)
 [Contexto 8](../../assets/originals/90f4e7f18c60822a12c54677bd7e140789fd79ff3996fd602b5d27a55db351b2.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/67b5d866347ab3507c48bbc5aa2f99e4d34f7e5e8b15646113641b06e5da1ce8.png)
+
+```text
+Diego, [2026.12.27 14:47]
+olá
+
+Rosa, [2026.12.27 14:49]
+[ Foto ]
+
+Rosa, [2026.12.27 14:52]
+Convidei um amigo a comprar o equipamento T4 e tornar-se parceiro TIMI, e assim também recebo a recompensa da comissão de convite.
+
+Rosa, [2026.12.27 14:52]
+[ Foto ]
+
+Rosa, [2026.12.27 14:58]
+Sou a Rosa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de redução de 5% de taxa
+📈 Recompensas acumuladas de hoje:  445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Rosa, [2026.12.27 14:59]
+[ Foto ]
+
+Rosa, [2026.12.27 14:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90f4e7f18c60822a12c54677bd7e140789fd79ff3996fd602b5d27a55db351b2.png)
+[Contexto 2](../../assets/originals/d3add10b3abc8426e4982de2aaf30d1f2f88751820d7c58cc48b528fde4699bf.png)
+[Contexto 3](../../assets/originals/6cb3a9811198b42185fdf9a45320a73d31ddcb97a56cfdb4ae2b38ac22798e6b.png)
+[Contexto 4](../../assets/originals/c95f875e2381bcc7953329e0fa682fd9eb436c142571eceaa119cc7aa59ac132.png)
+[Contexto 5](../../assets/originals/e5fcb2a7e179032d330593c02bc275920893c920594e6413c6c68d0e4588efbd.png)
+[Contexto 6](../../assets/originals/c639fc3c53be285121c5d93ab3f114fd1a6fe7e2319db832ec143e1b6469c0e6.png)
+[Contexto 7](../../assets/originals/d4012cd14431077349d5bb1aa66a3cfab326e1e63032ef905dbe90e95a10393a.png)
+[Contexto 8](../../assets/originals/67b5d866347ab3507c48bbc5aa2f99e4d34f7e5e8b15646113641b06e5da1ce8.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/662c2e8e12fad82d8048373b29321bfe8932a0850c671da487075d9622ba5776.png)
+
+```text
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+
+TIMI, [2026.12.27 14:22]
+🎄 Uma prenda pode aproximar as pessoas, e um gesto de carinho pode aquecer o coração!
+
+🌟 Vamos partilhar ativamente as prendas de Natal e levar a alegria aos amigos!
+
+❤️ Que o calor da TIMI chegue a cada recanto que merece ser valorizado!
+
+TIMI, [2026.12.27 14:29]
+[ Foto ]
+
+TIMI, [2026.12.27 14:29]
+🎄 O sentido do Natal não está apenas nas prendas, mas sim no amor e na companhia!
+
+🎉 Expressemos aos amigos um voto sincero com uma prenda!
+
+❤️ Que todos possam sentir o calor e a amizade da TIMI!
+
+Diego, [2026.12.27 14:47]
+olá
+
+Rosa, [2026.12.27 14:49]
+[ Foto ]
+
+Rosa, [2026.12.27 14:52]
+Convidei um amigo a comprar o equipamento T4 e tornar-se parceiro TIMI, e assim também recebo a recompensa da comissão de convite.
+
+Rosa, [2026.12.27 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67b5d866347ab3507c48bbc5aa2f99e4d34f7e5e8b15646113641b06e5da1ce8.png)
+[Contexto 2](../../assets/originals/1e29a467e53e34da6954859324c5e6ed28d2f78d2fe6ead29c09e37eeb572cdd.png)
+[Contexto 3](../../assets/originals/51d82c91ff22ad1a01e50ce79ce5cd5a1c0c84e1c7d9cb617277d5e94bfcff4f.png)
+[Contexto 4](../../assets/originals/c0ac5c389b9065ba04ebaa41211c5773ff785bfd65f2f213c0299bdccc9dd2b0.png)
+[Contexto 5](../../assets/originals/ce04db2066cde4e0ce678cd77d71fabb55889e848d4e6fbb0760a7d0e55d8d9e.png)
+[Contexto 6](../../assets/originals/01be0b1b81886a3afae0fd729530500827c13597d6cf479fcb43c45d307cc3b0.png)
+[Contexto 7](../../assets/originals/2bb8b3ad09814b15ad4f020341c5092b003da4631cef085d1b8f63fa1910df1f.png)
+[Contexto 8](../../assets/originals/662c2e8e12fad82d8048373b29321bfe8932a0850c671da487075d9622ba5776.png)
+
