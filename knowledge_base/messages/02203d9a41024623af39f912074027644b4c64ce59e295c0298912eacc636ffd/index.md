@@ -8919,3 +8919,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01ebbe655f9364bc34449a90666e550d761dc9e2bb079872fe5b6f6e8d9c9d1d.png)
 [Contexto 8](../../assets/originals/f8363a919413d46e1420ef9c18a17c19f40a814bec26270ed6133063b64d1016.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/d795be98fc414364d1f4db42e08eebe14166f58a9e3d04264fe54f5f2a43e171.png)
+
+```text
+TIMI, [2026.12.27 11:29]
+[ Foto ]
+
+TIMI, [2026.12.27 11:29]
+🎁 Que este Natal seja cheio de mais surpresas e sorrisos!
+
+💐 Preparemos uma prenda de Natal especial para os amigos ao nosso lado!
+
+❤️ Que o cuidado da TIMI se torne a felicidade festiva partilhada por todos!
+
+Sílvia Diogo, [2026.12.27 11:33]
+João
+Maria
+Pedro
+Ana
+Miguel
+Beatriz
+Tiago
+Inês
+Rui
+Catarina
+Nuno
+Mariana
+André
+Sofia
+Bruno
+Rita
+Ricardo
+Joana
+Filipe
+Teresa
+Gonçalo
+Carolina
+Diogo
+Margarida
+Luís
+Filipa
+Paulo
+Marta
+Fernando
+Isabel
+Duarte
+Mafalda
+Hugo
+Leonor
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8363a919413d46e1420ef9c18a17c19f40a814bec26270ed6133063b64d1016.png)
+[Contexto 2](../../assets/originals/ec83700acefd6c142e0be3872f9e4ad314c2796e2096a46ffef01d4a4b3c9fc1.png)
+[Contexto 3](../../assets/originals/2e49f9c85ab66ad7384ee1052f748edab794c6584ae5fefc6a30babf641a1580.png)
+[Contexto 4](../../assets/originals/f6514c03db07a3580bda2d449b19d3e943c7f1e209f375b7c7e04121cc2ea38e.png)
+[Contexto 5](../../assets/originals/f085d70b569ca750e4482191fc75cb072ab9ac6fcc88b834ad7463ba581c5a2d.png)
+[Contexto 6](../../assets/originals/725df36d900239c52e7a71e682df6eb0ae32eebdb6a9e441147add42f0142cc0.png)
+[Contexto 7](../../assets/originals/75832f56e79382751fca34a85e9a8aa1b17eeda38f7ddd913b1dc0d737dd7e79.png)
+[Contexto 8](../../assets/originals/64301df60a4ee35542f7cd75f916593c5615b775f989f315ba6092d42b04347f.png)
+[Contexto 9](../../assets/originals/d795be98fc414364d1f4db42e08eebe14166f58a9e3d04264fe54f5f2a43e171.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/dcc23e3bef3b50ecdb05f7b50bc6a4a9461d3b15c9c0a113853802927790a464.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 11:00]
+🚀🚀🚀Caros parceiros, atenção por favor: falta 1 hora para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI, [2026.12.27 11:15]
+[ Foto ]
+
+TIMI, [2026.12.27 11:15]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+TIMI, [2026.12.27 11:29]
+[ Foto ]
+
+TIMI, [2026.12.27 11:29]
+🎁 Que este Natal seja cheio de mais surpresas e sorrisos!
+
+💐 Preparemos uma prenda de Natal especial para os amigos ao nosso lado!
+
+❤️ Que o cuidado da TIMI se torne a felicidade festiva partilhada por todos!
+
+Sílvia Diogo, [2026.12.27 11:33]
+João
+Maria
+Pedro
+Ana
+Miguel
+Beatriz
+Tiago
+Inês
+Rui
+Catarina
+Nuno
+Mariana
+André
+Sofia
+Bruno
+Rita
+Ricardo
+Joana
+Filipe
+Teresa
+Gonçalo
+Carolina
+Diogo
+Margarida
+Luís
+Filipa
+Paulo
+Marta
+Fernando
+Isabel
+Duarte
+Mafalda
+Hugo
+Leonor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d795be98fc414364d1f4db42e08eebe14166f58a9e3d04264fe54f5f2a43e171.png)
+[Contexto 2](../../assets/originals/8d1190ddf85d0122e8cef3d9b92fd47a66b1a7e1d7e0c2e952e4c1dddf693415.png)
+[Contexto 3](../../assets/originals/2be3df186ca5e4441749db9edf59eb8d3422642fcec73b0c7ffaf569817fc7a3.png)
+[Contexto 4](../../assets/originals/89a5d24c4da50c74c72f4ac31a794d05e47fbce04e3bc9f3fae049a94b5249e1.png)
+[Contexto 5](../../assets/originals/14e6ad084c11ce46944772b59716050d7a79527b678e553e803244ebc25043f2.png)
+[Contexto 6](../../assets/originals/a1457c6bc443bb435752edb984538c0f11de33964fe3f239b06098454e7ff3f1.png)
+[Contexto 7](../../assets/originals/3457c7400458aa77dcb109d092246b2d23b31fd78b99c7de1a699448d02f62d3.png)
+[Contexto 8](../../assets/originals/dcc23e3bef3b50ecdb05f7b50bc6a4a9461d3b15c9c0a113853802927790a464.png)
+
