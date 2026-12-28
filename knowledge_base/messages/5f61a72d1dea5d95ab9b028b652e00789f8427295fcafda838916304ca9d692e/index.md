@@ -4218,3 +4218,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/68a47c18d16d6670c488c839b2004b474aa43114b5eeab94f184f30cd2d49d85.png)
 [Contexto 8](../../assets/originals/ed234cfc98e5e385bc7a4ea4a1308edc86b3601c39f6ea73ea50506298e3a785.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/9984e9b9919316393584c1d1516c47e15eaab3fb2f5657625bbd54aef355f543.png)
+
+```text
+Raquel Ribeiro, [2026.12.27 20:57]
+Boa noite
+
+Teresa, [2026.12.27 20:57]
+[ Foto ]
+
+Quaresma, [2026.12.27 20:57]
+boa noite
+
+Arsénia Brandão, [2026.12.27 20:57]
+🖐🖐
+
+Teresa, [2026.12.27 20:58]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI e ganhar rendimentos na TIMI.
+
+Gustavo, [2026.12.27 20:58]
+Boa noite
+
+Yu, [2026.12.27 20:58]
+Olá a todos! Sou o Edmilton.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Esta recompensa inclui o meu bónus de comissão de recrutamento, o bónus de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total da recompensa: 326 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ciso, [2026.12.27 20:58]
+Boa noite
+
+Luciana Monteiro, [2026.12.27 20:58]
+boa noite
+
+costa, [2026.12.27 20:59]
+Boa noite
+
+Teresa, [2026.12.27 20:59]
+[ Vídeo ]
+
+Marie, [2026.12.27 20:59]
+Olá boa noite a todos
+
+leandro, [2026.12.27 20:59]
+presente
+
+Faber, [2026.12.27 21:00]
+Boa noite
+
+Gabriel Freitas, [2026.12.27 21:00]
+🫡
+
+Teresa, [2026.12.27 21:00]
+Sou a Teresa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed234cfc98e5e385bc7a4ea4a1308edc86b3601c39f6ea73ea50506298e3a785.png)
+[Contexto 2](../../assets/originals/6428075c02c0887be31d2704e47c00a9caf4810956316cdc020c17bba3876ef6.png)
+[Contexto 3](../../assets/originals/fdd9a42b9cc9a7de8dad9e18b811937d424f3d16baaf774fb1f06e8347289373.png)
+[Contexto 4](../../assets/originals/2bceeafafbd6b5079898e8551160fc0a5671bb47fd3b53707f4b9b421a896efa.png)
+[Contexto 5](../../assets/originals/e8bcced7ef67bec96150c68c9a1aa8c2975766396cc0ca4e3ec01c6b25bda209.png)
+[Contexto 6](../../assets/originals/89108359a060ca62ac0724498879b2413a7b1548afdc892b52c4863c4fe00aaa.png)
+[Contexto 7](../../assets/originals/4139545b0f1472285b0ba887b193acae630bc3bb858dfbea26acb30ec8b88d55.png)
+[Contexto 8](../../assets/originals/9984e9b9919316393584c1d1516c47e15eaab3fb2f5657625bbd54aef355f543.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/5b22e27c302d0d1f66866238ed7e76a72546efbde6900ff6655edcb7e31891df.png)
+
+```text
+Pedro Tomas, [2026.12.27 20:56]
+[ Foto ]
+
+RPM, [2026.12.27 20:56]
+Presente
+
+Sandra, [2026.12.27 20:56]
+Boa noite a todos
+
+maria, [2026.12.27 20:56]
+boa noite
+
+Bruno Ribeiro, [2026.12.27 20:57]
+presente
+
+YARA VARELA, [2026.12.27 20:57]
+Boa noite
+
+Joao Ferreira, [2026.12.27 20:57]
+Boa noite
+
+Iwurgue, [2026.12.27 20:57]
+boa noite
+
+Raquel Ribeiro, [2026.12.27 20:57]
+Boa noite
+
+Teresa, [2026.12.27 20:57]
+[ Foto ]
+
+Quaresma, [2026.12.27 20:57]
+boa noite
+
+Arsénia Brandão, [2026.12.27 20:57]
+🖐🖐
+
+Teresa, [2026.12.27 20:58]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI e ganhar rendimentos na TIMI.
+
+Gustavo, [2026.12.27 20:58]
+Boa noite
+
+Yu, [2026.12.27 20:58]
+Olá a todos! Sou o Edmilton.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Esta recompensa inclui o meu bónus de comissão de recrutamento, o bónus de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total da recompensa: 326 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9984e9b9919316393584c1d1516c47e15eaab3fb2f5657625bbd54aef355f543.png)
+[Contexto 2](../../assets/originals/1ad029ecc799e1533f7e79a105e1ef5dab0072744c60685f896ff84402b4486a.png)
+[Contexto 3](../../assets/originals/1751f6f0febda233b370051064c56eba1a9298c0d1789f592ecbaf9d92000221.png)
+[Contexto 4](../../assets/originals/85061b36608e89efb50fd595886aa6a509967cc09479b986941f5914cb6ed94b.png)
+[Contexto 5](../../assets/originals/d86cd5b1af9381ab9c4f694ca246456db952d44e6f3a5d42b9a26c8b8ef92bfe.png)
+[Contexto 6](../../assets/originals/4dca21ab99046ac4e4ba4023b50ac062e56cd92ccab457ade4ea09d65a078e34.png)
+[Contexto 7](../../assets/originals/b13fd18138753c223225eee1c097f826cc372b4cf26aff23068e3b2c1b775c3e.png)
+[Contexto 8](../../assets/originals/5b22e27c302d0d1f66866238ed7e76a72546efbde6900ff6655edcb7e31891df.png)
+
