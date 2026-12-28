@@ -16687,3 +16687,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e395c7c6124aa908ba97d4750c8bd745c6ed42afdd869c98add9744ce2de7dd.png)
 [Contexto 8](../../assets/originals/a4ed4a86709152f8c08b9c27424bedb0b7af741f03470a8d2069c060d86546da.png)
 
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/7b0b85c06ba3cb42950c77636c0e5200ade43d9037178e71fbb0e1eda2a0859b.png)
+
+```text
+juh, [2026.12.27 16:02]
+[ Foto ]
+
+TIMI, [2026.12.27 16:02]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Paula Ferreira, [2026.12.27 16:02]
+[ Foto ]
+
+Meire, [2026.12.27 16:02]
+[ Foto ]
+
+iris, [2026.12.27 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4ed4a86709152f8c08b9c27424bedb0b7af741f03470a8d2069c060d86546da.png)
+[Contexto 2](../../assets/originals/150877d19c375053c3013a5263f6d74d5afcad376358bbd55b48810e8ba5047c.png)
+[Contexto 3](../../assets/originals/4063bb9617934eccdbd4f279123dba58eb7cd893d7efd03c1f1c553a59cf2a06.png)
+[Contexto 4](../../assets/originals/718e4f2f0c9598920e2bcd13cc6c0015075f76890ed51be9f2c327ff19fe37d6.png)
+[Contexto 5](../../assets/originals/ebe45b926ccfee4353f3cf956683d4df0b22869805e3471c886b64f30ef6f418.png)
+[Contexto 6](../../assets/originals/72e8966072f760b3f2e0d14b0cbdc6e1887918d96b70376d75f6965fe92f4594.png)
+[Contexto 7](../../assets/originals/95bb2d8cfa43374dd37960d2ba5717526f61a0bd203f16fd3022c35cee461aae.png)
+[Contexto 8](../../assets/originals/7b0b85c06ba3cb42950c77636c0e5200ade43d9037178e71fbb0e1eda2a0859b.png)
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/0d1201dc57bd180fffa4cf7191c8808711db71def5a773073dc88fa14b86df76.png)
+
+```text
+Nata, [2026.12.27 16:01]
+[ Foto ]
+
+juh, [2026.12.27 16:01]
+[ Foto ]
+
+juh, [2026.12.27 16:02]
+[ Foto ]
+
+TIMI, [2026.12.27 16:02]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Paula Ferreira, [2026.12.27 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a56d7a37a31c1648d0052372a6d73e47fccc2b48580ba110cb7e57ff3323b96.png)
+[Contexto 2](../../assets/originals/c5b9e52d9d7f9eaaec433927823af6808ff2e8bb3764fde4a63b5c2856f0e576.png)
+[Contexto 3](../../assets/originals/b76b2303cab3469a6002fa5af6da57e6ec334a596871c45da087facafe279aaa.png)
+[Contexto 4](../../assets/originals/72bde7d07913bfaf321a56e87740787d805176c5fe2ed825d8c9162f7ab56432.png)
+[Contexto 5](../../assets/originals/1bf9e34030df50d41022137ec70263baf02a8f7b1b1915b44bd6b5767fe0985e.png)
+[Contexto 6](../../assets/originals/5af359c6b0c1abc260fa41076d016110dd03f14b1f4d766963e053d073ce52d6.png)
+[Contexto 7](../../assets/originals/25fd2b9de4a6cbc46de88f4de058157196f188212dbcfd616b93de11291247dc.png)
+[Contexto 8](../../assets/originals/0d1201dc57bd180fffa4cf7191c8808711db71def5a773073dc88fa14b86df76.png)
+
