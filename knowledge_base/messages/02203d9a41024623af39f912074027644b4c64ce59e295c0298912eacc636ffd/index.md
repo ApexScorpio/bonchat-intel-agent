@@ -5205,3 +5205,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2124560ef5a0c210a6be01bf7a31a43ed5631e68c523aa9fb03c51752a03c09f.png)
 [Contexto 8](../../assets/originals/3a4a33ec9a4ca715cd8dee79c6a6bc7602eb3e3c9f3fdfb0b45279f956b81c10.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/62ab6a5652dbef57b02eaa519eda16ba28c38f24cfe38f13d8d8d4199c7da703.png)
+
+```text
+Jessica, [2026.12.27 20:59]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 20:59]
+Atenção 
+Vamos a mais uma roda da sorte?
+Não se esqueçam a ver como é para escrever corretamente o número para ser válido.
+Tenham atenção ao que a Márcia escreve 
+Boa sorte a todos 🍀
+
+Sandy, [2026.12.27 20:59]
+Presente
+
+Lana, [2026.12.27 21:00]
+Obrigado Theodore
+
+Vicente, [2026.12.27 21:00]
+Boa noite
+
+Teresa, [2026.12.27 21:00]
+Sou a Teresa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Rodrigues, [2026.12.27 21:00]
+aqui.estou
+
+Pedro Tomas, [2026.12.27 21:00]
+presente
+
+Josiana, [2026.12.27 21:00]
+presente
+
+Dangelo, [2026.12.27 21:00]
+Boa Noite
+
+Agnalda, [2026.12.27 21:00]
+presente
+
+Dario vicente, [2026.12.27 21:00]
+A roda da sorte é códigos de resgate Tabem ou é diferente?
+
+Marco, [2026.12.27 21:00]
+Boa noite
+
+Telma Queiroz, [2026.12.27 21:00]
+Boa noite!
+
+Márcia Pereira, [2026.12.27 21:00]
+boa noite equipa
+
+Sílvia Diogo, [2026.12.27 21:00]
+Atenção 
+Vamos a mais uma roda da sorte?
+Não se esqueçam a ver como é para escrever corretamente o número para ser válido.
+Tenham atenção ao que a Márcia escreve 
+Boa sorte a todos 🍀
+
+MORETTO, [2026.12.27 21:00]
+Presente 🖖🖖🖖
+
+Denis Cabral, [2026.12.27 21:00]
+Oi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a4a33ec9a4ca715cd8dee79c6a6bc7602eb3e3c9f3fdfb0b45279f956b81c10.png)
+[Contexto 2](../../assets/originals/ac5ca2c40ff240171ca9c241dac3e2f9b74ee1a7fe9e60b2f8e56353e96292e9.png)
+[Contexto 3](../../assets/originals/cbc6db7742ca96ed105da6a6a5e7bd78c6069d4a37c15af3c1ef432ab42f95ed.png)
+[Contexto 4](../../assets/originals/28691b39eed45dd4db4bdfc05ef4903f5479dc59e987fd6924774cc72fe405d8.png)
+[Contexto 5](../../assets/originals/f9a64191805a32849d625c36f33539e2ddf5747b6d7730b888ddcb54efad0e67.png)
+[Contexto 6](../../assets/originals/56c974367452546b120340892e447c4ba2de39a8b696fb8f4a4a01cfd903c11b.png)
+[Contexto 7](../../assets/originals/6c863ee04ad5644bea6949ca0d4ccb41dc37e59951e6852b7d4351281ee83794.png)
+[Contexto 8](../../assets/originals/62ab6a5652dbef57b02eaa519eda16ba28c38f24cfe38f13d8d8d4199c7da703.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/5a54a5a3419e56eecd600893502fafc14e3ac7871c27e703b3e1a08e4033bcba.png)
+
+```text
+Lana, [2026.12.27 20:59]
+[ Foto ]
+
+Teresa, [2026.12.27 20:59]
+[ Vídeo ]
+
+Diana, [2026.12.27 20:59]
+presente
+
+kawã, [2026.12.27 20:59]
+OPA
+
+Jessica, [2026.12.27 20:59]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 20:59]
+Atenção 
+Vamos a mais uma roda da sorte?
+Não se esqueçam a ver como é para escrever corretamente o número para ser válido.
+Tenham atenção ao que a Márcia escreve 
+Boa sorte a todos 🍀
+
+Sandy, [2026.12.27 20:59]
+Presente
+
+Lana, [2026.12.27 21:00]
+Obrigado Theodore
+
+Vicente, [2026.12.27 21:00]
+Boa noite
+
+Teresa, [2026.12.27 21:00]
+Sou a Teresa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/62ab6a5652dbef57b02eaa519eda16ba28c38f24cfe38f13d8d8d4199c7da703.png)
+[Contexto 2](../../assets/originals/eb5e980d399ec20658223d296753b69dff40ae913e7150efaed790f5bf5a8243.png)
+[Contexto 3](../../assets/originals/30ad6b69c38071426efa73d8e6574e014579b664888b94376f99996042d96972.png)
+[Contexto 4](../../assets/originals/7d075122f3049f577dfa65a520884186b63eb821590571f41742d003178f0e7d.png)
+[Contexto 5](../../assets/originals/e4403cbc94107e390dae8ed32fae8ecfd7980cda053075a04d87d634ea9339ee.png)
+[Contexto 6](../../assets/originals/4a64105e700ffef6030fee748ef7f6e77ef2b3298df4afd7ed8bf027a79ecf04.png)
+[Contexto 7](../../assets/originals/6f8795e895d62ef1c7f0e99c2b642d5434cdd922b46853595a547d266af3a388.png)
+[Contexto 8](../../assets/originals/fafd240cee9eb03ac9409e8fd6ab11682e1e479cfe50966a12add324924a7a6a.png)
+[Contexto 9](../../assets/originals/5a54a5a3419e56eecd600893502fafc14e3ac7871c27e703b3e1a08e4033bcba.png)
+
