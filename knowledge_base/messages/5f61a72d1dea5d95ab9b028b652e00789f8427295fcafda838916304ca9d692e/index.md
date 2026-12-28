@@ -7180,3 +7180,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/495fcdb7a3e40eea20a7a0849b007ccc31841953b892706ca0c241e8e3f07a8f.png)
 [Contexto 8](../../assets/originals/2ea52b6c4b9d9e5c2535cb4d3d01d75734bed2091147184a197394f0cc61bbec.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/e403ec1fbfaf089475f93aa8ddb806bdff8aa9ea13565f936398d96c7538a9be.png)
+
+```text
+Lucas Passos, [2026.12.27 18:54]
+[ Foto ]
+
+Lilly, [2026.12.27 18:54]
+Intendi obrigado 🙏
+
+TIMI, [2026.12.27 18:55]
+[ Foto ]
+
+TIMI, [2026.12.27 18:55]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+
+EDILSON AMORIM, [2026.12.27 18:55]
+boa tarde
+
+Lucas Passos, [2026.12.27 18:57]
+De nada ficamos muito contentes por te poder ajudar
+
+Rodrigo, [2026.12.27 18:57]
+Boa
+
+marcus, [2026.12.27 19:02]
+Boa tarde 
+ A todos
+
+Rosana Sousa, [2026.12.27 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ea52b6c4b9d9e5c2535cb4d3d01d75734bed2091147184a197394f0cc61bbec.png)
+[Contexto 2](../../assets/originals/65391284c9c415192bdaca02dbd1f099aa9b03f65ba7faeca993b2363f4b8f35.png)
+[Contexto 3](../../assets/originals/3cbb4e5591dd77cd6202f7f778240e3cd85b51d3aa84efe93518056a56ff24d7.png)
+[Contexto 4](../../assets/originals/2d415342092eca0c3c821b60e7d0d327342b4c48c221e9914e90822474bd9928.png)
+[Contexto 5](../../assets/originals/7f51035e21532b0d8c81b6225f3a5e68b321e5b5714c10e31f9f103e9a1e0b16.png)
+[Contexto 6](../../assets/originals/d1cd51d94ac402d4cae16440bd9da8d349b6bdfa3a3fa0ee6d7f531d120b9383.png)
+[Contexto 7](../../assets/originals/78c68b8e2a8b4b5ef418add97f34e3134415e312079e6832c31c959b22303d8f.png)
+[Contexto 8](../../assets/originals/e403ec1fbfaf089475f93aa8ddb806bdff8aa9ea13565f936398d96c7538a9be.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/3a504026990bb831f1ca84435d13aa6b7b3ced2ea4f4113c100acd291f55eec8.png)
+
+```text
+Leo Olive, [2026.12.27 18:53]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 18:53]
+Precisas de ajudar o teu amigo a comprar um dispositivo para obter oportunidades de sorteio
+
+Lucas Passos, [2026.12.27 18:54]
+[ Foto ]
+
+Lilly, [2026.12.27 18:54]
+Intendi obrigado 🙏
+
+TIMI, [2026.12.27 18:55]
+[ Foto ]
+
+TIMI, [2026.12.27 18:55]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c0c4298f4f92e45a0d5aac823cfe8052b3ce2a31de7291215eb00e595377f0e.png)
+[Contexto 2](../../assets/originals/8059eb4f371ad7826face8f6e3b6e0702af14da679262135a059577474e7ac91.png)
+[Contexto 3](../../assets/originals/f33e3719e69da985be31ef69cfd33d8eec0972a65f8dd689da9b9b1541c212aa.png)
+[Contexto 4](../../assets/originals/2335a862d6ad3585890b63a5e63012a9fab10286e9bf5948db71fc099e0c708e.png)
+[Contexto 5](../../assets/originals/0affc4b0a361440b38e0d271404961531b5c25c0cdec2fda8fce97f162cf3981.png)
+[Contexto 6](../../assets/originals/70956613af4573c7077e4b0d590e0f41dfa691871be9e33f6191e11951c139bc.png)
+[Contexto 7](../../assets/originals/50e0ea118d97d08458b23be75d91b10ea9ca86839d346c593946118f05b075c1.png)
+[Contexto 8](../../assets/originals/3a504026990bb831f1ca84435d13aa6b7b3ced2ea4f4113c100acd291f55eec8.png)
+
