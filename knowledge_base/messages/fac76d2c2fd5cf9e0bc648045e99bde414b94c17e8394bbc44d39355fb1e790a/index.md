@@ -569,3 +569,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a872e433cc584add185a647c4dd8f7a9a85ebd7e02d845650b2351b976f4e794.png)
 [Contexto 8](../../assets/originals/f74504da126273e2fef7987ff460702a5f0c42fc366d2a7aafe2a65d852ce385.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/8c6a349f25b66cbb22d61cf269735996bbfd19df198f1efc6f688854a7b91e54.png)
+
+```text
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f74504da126273e2fef7987ff460702a5f0c42fc366d2a7aafe2a65d852ce385.png)
+[Contexto 2](../../assets/originals/aa341ffd193d1cb7b5311980b63a2e7366c682f24f483ccb3b387d30762e0a53.png)
+[Contexto 3](../../assets/originals/317ca2ef24323a6a9ab2db3c8a46ec05ee9891eb411b19609a7e916adda882c4.png)
+[Contexto 4](../../assets/originals/4703c0145243cc59c9c43098d2af177f1151af4443eebc9a1e111e511775ab58.png)
+[Contexto 5](../../assets/originals/efbbb3e32a9c3b3b8825b78b5f4e77041616eb605076d891f95de729562c1fcb.png)
+[Contexto 6](../../assets/originals/9db2606935d0f56b45be52655ff582497f3c555db8b38cc06e3ced5d914397bd.png)
+[Contexto 7](../../assets/originals/1bd854d0cd389a2fd919511007807aee2f75bb190364812baa4a1f10f76aeab5.png)
+[Contexto 8](../../assets/originals/5d1a105095b68910cf05c175a7c8d033996948675ef6f63cff6b4461065d2ba9.png)
+[Contexto 9](../../assets/originals/8c6a349f25b66cbb22d61cf269735996bbfd19df198f1efc6f688854a7b91e54.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/0c5b679dea219b091108abdb85a3899e5538fa36e74ab45169c1308ec7594504.png)
+
+```text
+Nataliya Voroshylova, [2026.12.27 20:08]
+[ Foto ]
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Pedro Tiago, [2026.12.27 20:23]
+[ Foto ]
+
+Íris Fernandes, [2026.12.27 20:30]
+Esta imagem é linda
+
+Cristina, [2026.12.27 20:30]
+presente
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+
+Costalonga, [2026.12.27 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c6a349f25b66cbb22d61cf269735996bbfd19df198f1efc6f688854a7b91e54.png)
+[Contexto 2](../../assets/originals/24557e70eeef604b083acdf6f63fa16247250119125bd9216e71408319637a60.png)
+[Contexto 3](../../assets/originals/71c0f9e8bd55aca26e2577ef0b9fd06ad925ab245f3d3b431a1115b57da29980.png)
+[Contexto 4](../../assets/originals/67f1a7e2064846aeacc4574bcc043b30f5320654aa865dbaefb967e636a3b700.png)
+[Contexto 5](../../assets/originals/846a126ffb6210d1ba7a6c6f6763490ce88eaa66767565a7f07c836effcef5f1.png)
+[Contexto 6](../../assets/originals/3f05904997bce1e63ae564c966d729106568e2742f003b71a5813767924254e7.png)
+[Contexto 7](../../assets/originals/99125fc54a00e3a8ff9943ed66f706a17a480228eb3404836d481919118cfa7b.png)
+[Contexto 8](../../assets/originals/0c5b679dea219b091108abdb85a3899e5538fa36e74ab45169c1308ec7594504.png)
+
