@@ -8759,3 +8759,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/834313c1a99b4fff3296c8ebd2363b691f09fa9748bca43e3037def95df0869b.png)
 [Contexto 8](../../assets/originals/28d63dd703d45be6d443a417e311dc33c18944a3bbdea3526f5d81f8340f758b.png)
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/4630e4abdc4f402aa07761d6c8b5c0390e35e0e4522051caf4a86981c7d8717e.png)
+
+```text
+Luids, [2026.12.27 16:47]
+Boa  tarde ! 
+Finalizei o treinamento e acabei de receber o bónus de 9 USDT + 3 pontos. Obrigado Theodoro.
+
+TIMI, [2026.12.27 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:49]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+arycm, [2026.12.27 16:49]
+🥳🥳🥳🥳
+
+Teresa, [2026.12.27 16:53]
+[ Foto ]
+
+Teresa, [2026.12.27 16:53]
+Consegui ajudar o meu amigo a carregar o valor e ele já começou a experiência de 3 dias do equipamento T4.
+
+IA, [2026.12.27 16:54]
+[ Foto ]
+
+Carvalho, [2026.12.27 16:54]
+boa tarde galera...tudo beleza
+
+RICKI PIRI, [2026.12.27 16:56]
+Olá a todos, aqui fala o Ricardo.
+
+Hoje, ajudei a minha colega de equipa Celina a alcançar o nível SS Elite!
+
+💰 Acumulei com sucesso 500 USDT em recompensas de formação de equipas Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28d63dd703d45be6d443a417e311dc33c18944a3bbdea3526f5d81f8340f758b.png)
+[Contexto 2](../../assets/originals/5b3464c3ec5c2e501de04daee4616a131c1e3d842b58c4ac70866ea3bf885e5d.png)
+[Contexto 3](../../assets/originals/2e6eb65f5b90919b64d858e3f71ff495559e0319f710335a0320d54643fb35fb.png)
+[Contexto 4](../../assets/originals/74d25bcd4713779eab96217ceb9b0e1320745691bb62a097553d1dd380c4a2df.png)
+[Contexto 5](../../assets/originals/395f3b4c698bb408e1488a53313e8bb5696e426fbcd6945310acfd5abdc0c841.png)
+[Contexto 6](../../assets/originals/92b03c9bf371a2dc6e2fba2db274cc9bbf76ae892509f1cd9b36ec4edde53101.png)
+[Contexto 7](../../assets/originals/8be62397a54efacba5c4ba6c15a88f911f1f1505cdf823f2c7f7770f3469406c.png)
+[Contexto 8](../../assets/originals/4630e4abdc4f402aa07761d6c8b5c0390e35e0e4522051caf4a86981c7d8717e.png)
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/dce8e85f43ada9a961350692c2d97006d30ce1c1579d3712bf564fffc39f5a1d.png)
+
+```text
+Ferr.:, [2026.12.27 16:44]
+[ Foto ]
+
+Lisa, [2026.12.27 16:45]
+Acho justo não partilhar
+
+Lisa, [2026.12.27 16:45]
+Quem quer venha até aq
+
+gelcripto, [2026.12.27 16:45]
+[ Foto ]
+
+Luids, [2026.12.27 16:47]
+Boa  tarde ! 
+Finalizei o treinamento e acabei de receber o bónus de 9 USDT + 3 pontos. Obrigado Theodoro.
+
+TIMI, [2026.12.27 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:49]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+arycm, [2026.12.27 16:49]
+🥳🥳🥳🥳
+
+Teresa, [2026.12.27 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4630e4abdc4f402aa07761d6c8b5c0390e35e0e4522051caf4a86981c7d8717e.png)
+[Contexto 2](../../assets/originals/90e20c203a5c3c2a3e48fdcd3650003c6b37d47ceb1b11b112e6790f0033fbea.png)
+[Contexto 3](../../assets/originals/54d47b255a980c81c7c4771d84ed88b55476a9aa5448dfa2cfbd9d030115b2ef.png)
+[Contexto 4](../../assets/originals/e3d0d72dd2eaaaab8c0f1bd9086c6ef01b6fe8eba37e3f4de3b1b303e87feea8.png)
+[Contexto 5](../../assets/originals/e663152ab83919fb0c37a48d0932a531ffbd48c9d14c8ab707794def51c1a346.png)
+[Contexto 6](../../assets/originals/e53923330f782670a950fb28f78f87b773aef4aa4f37a97f661141749dbf752a.png)
+[Contexto 7](../../assets/originals/e2ee79b157e7e0cc5a180bac8bf2b8ca6bee888937d2dd6238a562122288ed0c.png)
+[Contexto 8](../../assets/originals/dce8e85f43ada9a961350692c2d97006d30ce1c1579d3712bf564fffc39f5a1d.png)
+
