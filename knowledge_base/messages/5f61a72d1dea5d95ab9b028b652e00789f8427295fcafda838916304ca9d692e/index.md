@@ -3788,3 +3788,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3439e048fe2ef23c8775cb19ce18516799b56b7951b0caabdd1e31bebdf2c3f6.png)
 [Contexto 8](../../assets/originals/0bfafe04018afe5ff99c77cb71b79860f0046d0dfef804b2d5fcbb06e7ff0cbe.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/742fb5914c37998547d72cd86b177a0adc0c5ff3bf14c9d71de69bb3827b2cad.png)
+
+```text
+Eloisa, [2026.12.27 21:04]
+[ Foto ]
+
+Dani, [2026.12.27 21:05]
+boa noite
+
+Eloisa, [2026.12.27 21:06]
+[ Foto ]
+
+spagolla, [2026.12.27 21:06]
+[ Vídeo ]
+
+spagolla, [2026.12.27 21:06]
+Inauguração da primeira loja em Londrina! 💚
+
+Georgina, [2026.12.27 21:08]
+Parabéns muito sucesso
+
+Nivaldo, [2026.12.27 21:08]
+[ Foto ]
+
+spagolla, [2026.12.27 21:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bfafe04018afe5ff99c77cb71b79860f0046d0dfef804b2d5fcbb06e7ff0cbe.png)
+[Contexto 2](../../assets/originals/81cf559acbfbe955b933f7319bc5917fe14b5fcdf2837f4dc644553efda8c790.png)
+[Contexto 3](../../assets/originals/f43aee4e3779d3ebf3b15060b5f2759d9669a94459c6e684f3eb23bd08b3e901.png)
+[Contexto 4](../../assets/originals/7490a768fc1bf7ac575b4c313fe7dea2468a0dc1350b63751af11ea03b217f84.png)
+[Contexto 5](../../assets/originals/2aab11c23ba80d126f72dd5ee7c9203cc7e6341b306858500c13af5f4b91b478.png)
+[Contexto 6](../../assets/originals/a7e6db1e6d3ad10992066e7cd54c70eca92c1694c0755cbb50bbef14e8ba65c0.png)
+[Contexto 7](../../assets/originals/326a61f8148757aec3735ca4cd8c740e962e62914af0950c945a6a6ffe6cfd2c.png)
+[Contexto 8](../../assets/originals/742fb5914c37998547d72cd86b177a0adc0c5ff3bf14c9d71de69bb3827b2cad.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/9536688cbbc3bd80ba345db2393b36d243853fd34d29b1274d1da8b65c31233d.png)
+
+```text
+Gustavo, [2026.12.27 21:04]
+[ Foto ]
+
+Gustavo, [2026.12.27 21:04]
+Concluí a etapa de formação e recebi do meu gestor 3 pontos e 9 USDT como recompensa.
+
+Agradeço ao Theodore pelo apoio, pela orientação e pelo reconhecimento durante essa etapa de aprendizado e desenvolvimento.
+
+Eloisa, [2026.12.27 21:04]
+[ Foto ]
+
+Dani, [2026.12.27 21:05]
+boa noite
+
+Eloisa, [2026.12.27 21:06]
+[ Foto ]
+
+spagolla, [2026.12.27 21:06]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/742fb5914c37998547d72cd86b177a0adc0c5ff3bf14c9d71de69bb3827b2cad.png)
+[Contexto 2](../../assets/originals/57bf3a062a65c60800ef2bd5e81baea9700941127e35e17c4934f83882374710.png)
+[Contexto 3](../../assets/originals/b83ed2c3f53c6f25b2f789e5fc15926d59049b8f98f4b7cee9cded7956604c23.png)
+[Contexto 4](../../assets/originals/97555747f8fba1f60c69e3dfff6020c6a95b6cdf00631a8a47119b3e138628b6.png)
+[Contexto 5](../../assets/originals/8b2179c6604684ef466ba6fea5c34132c1a1899e3e5d0ef980246959120e62c9.png)
+[Contexto 6](../../assets/originals/f3dc79bc43a3fa416c122a459a86cf0b143e0d59d6be7be1b3f10068cc94931a.png)
+[Contexto 7](../../assets/originals/99554321f927cba5c7c57733dd42c0b9d07ca13b42df3d9dcbb4254c1288f827.png)
+[Contexto 8](../../assets/originals/9ef45dad5c033d844fe0ca37ca66c41503c76a37c1dedec4d5d86b7de338e6ab.png)
+[Contexto 9](../../assets/originals/9536688cbbc3bd80ba345db2393b36d243853fd34d29b1274d1da8b65c31233d.png)
+
