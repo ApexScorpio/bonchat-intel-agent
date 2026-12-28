@@ -5337,3 +5337,73 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e83ac715d8a7a40dda09f75eac264d79899419a9beee110efa74af932073c3fc.png)
 [Contexto 9](../../assets/originals/71defed79bbbecc156949c3730f893149dfeadaf5fec5b038ffee961b5d1793b.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/77ecd0156a73ae1ada9674fbec8fa8995a6a1891cf94fe9c03ab3e6994dc653b.png)
+
+```text
+Beckham Das Neves, [2026.12.27 20:23]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.27 20:25]
+[ Foto ]
+
+iris, [2026.12.27 20:26]
+[ Foto ]
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:26]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71defed79bbbecc156949c3730f893149dfeadaf5fec5b038ffee961b5d1793b.png)
+[Contexto 2](../../assets/originals/038b7f81adac8e37a535d01f1e0d147f3b91db7460a2ad873764b1825c4a4527.png)
+[Contexto 3](../../assets/originals/a355441046ea8c698b66acd1b0fcf5c8ecc34b7dc42b73de2bb13f4833af6ef2.png)
+[Contexto 4](../../assets/originals/bc899105887934b44f40a807e933fea5e2cbea4998ffd22c3321de0d0ee73f9d.png)
+[Contexto 5](../../assets/originals/4edc0b5d9694dd61e89bd4a9ec1620fef57ee867a9e342f809efbbfef8428b59.png)
+[Contexto 6](../../assets/originals/daffb1917346a73d38b2ecde491a3e230520336a3fb2981cfbfa98ac0261c164.png)
+[Contexto 7](../../assets/originals/2c5d1a857653c7a8f355d6be418dfc6b4b39809717534f298d9ccea9f567536d.png)
+[Contexto 8](../../assets/originals/77ecd0156a73ae1ada9674fbec8fa8995a6a1891cf94fe9c03ab3e6994dc653b.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/f68d9bc7969a1430d2a82a87ea94c658c0f7c4607580253d021a60d4e94c8e36.png)
+
+```text
+Ramos, [2026.12.27 20:22]
+Boa noite
+
+manoel, [2026.12.27 20:22]
+Ok
+
+Solange, [2026.12.27 20:22]
+[ Foto ]
+
+MLAurich, [2026.12.27 20:22]
+[ Foto ]
+
+Beckham Das Neves, [2026.12.27 20:23]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.27 20:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2fc397d000e0831679279edac0280cbe99e68f8bfb6633ad9b395fd7e88e0f42.png)
+[Contexto 2](../../assets/originals/ac4cd7ee5d3df2897c259fe1d2a6dd474dd2f91d6890519092ea04c3be57cf61.png)
+[Contexto 3](../../assets/originals/15ebe16d1216ff1b10fdb5dc4f80c36905143433744affe4fa6e143f587fca8f.png)
+[Contexto 4](../../assets/originals/4468a83e063444ca5539d90d36fa48f6bd68b64a52cb571236f80269290b5f6f.png)
+[Contexto 5](../../assets/originals/680c67b7e142f942d719ae7f4511c77a3221a4efcf7a6ad27fd078eeaf200d1a.png)
+[Contexto 6](../../assets/originals/efb73dbea013cf982be6fc2b80d3115de0003e2d2912854ae69a5b4a7da8991e.png)
+[Contexto 7](../../assets/originals/07409cea544f1e91e913a08f6e84ddc790137a938a2d08d9bfe922636e2d5e9d.png)
+[Contexto 8](../../assets/originals/f68d9bc7969a1430d2a82a87ea94c658c0f7c4607580253d021a60d4e94c8e36.png)
+
