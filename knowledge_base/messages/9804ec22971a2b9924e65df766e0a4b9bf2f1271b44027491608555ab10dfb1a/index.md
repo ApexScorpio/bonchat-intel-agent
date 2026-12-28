@@ -18368,3 +18368,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/22d5d5b9f443c32e475ba396e9578c87cad7b6935400634cfb414fb7e54b6710.png)
 [Contexto 8](../../assets/originals/e7109dfccec49d0573eb13db402981d59ca0cabddea4787fd5cd827d4bd6bd38.png)
 
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/9e0bbcb5bc3c4b202d6cc8275c89e65f7114e24e4b7c89cdd8504e3171bc661d.png)
+
+```text
+Maria, [2026.12.27 14:18]
+[ Foto ]
+
+Maria, [2026.12.27 14:18]
+[ Foto ]
+
+Maria, [2026.12.27 14:18]
+Muito grata ao Sr.  James por contribuir com os presentes para um casal amigo assim como o nosso jantar mais intimista. É uma honra fazer parte desta empresa que nos mima e contribui para partilharmos bons momentos. Mais uma vez muito obrigada à Timi e ao meu gestor. Bem haja.
+
+Kamila, [2026.12.27 14:18]
+Bom dia
+
+Fénix Infinity, [2026.12.27 14:19]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 14:19]
+Para convidar um novo amigo, basta depositar 100 USDT e ele pode usufruir de 3 dias de rendimento do dispositivo de bicicletas partilhadas T4, no valor de 90 USDT. No final do período de experiência, pode levantar os fundos livremente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7109dfccec49d0573eb13db402981d59ca0cabddea4787fd5cd827d4bd6bd38.png)
+[Contexto 2](../../assets/originals/b1e1a140eecc92240dd268e0134cd9fbbbcbee44ac4666db0c606f634d225493.png)
+[Contexto 3](../../assets/originals/356bb1391b261be35b59c9817649fd57dd7adc5af971b6922c5aa3df8ee9e4c5.png)
+[Contexto 4](../../assets/originals/29b8cdc6bf4b8d69ae929a5d012bf663436540a2c930463e2bf7319538114fa2.png)
+[Contexto 5](../../assets/originals/a795fedd472f9eecd7a3563f13160da07bc92659d99cc05701ba2bafe5a1ce14.png)
+[Contexto 6](../../assets/originals/7c6804ba36f86a1a5dbc019c310e81e58233fa8883d49dd9769a9acd5e2834a1.png)
+[Contexto 7](../../assets/originals/61f5184e310155aef94251f6987aa562097124bb7cf5b5ccdfa69eb9ebfc592c.png)
+[Contexto 8](../../assets/originals/9e0bbcb5bc3c4b202d6cc8275c89e65f7114e24e4b7c89cdd8504e3171bc661d.png)
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/24e232d6b97b8dea0b8d766b24571f23d9f77c9b73f7dde9007bb93b0eccaa76.png)
+
+```text
+TIMI, [2026.12.27 14:06]
+[ Foto ]
+
+TIMI, [2026.12.27 14:06]
+🎄 Neste Natal, que cada amigo possa receber surpresas!
+
+👏 Vamos transmitir bênçãos com presentes e expressar carinho com ações!
+
+❤️ Que a TIMI acompanhe todos vocês num feriado caloroso e feliz!
+
+Ivoneide, [2026.12.27 14:09]
+🙏
+
+goyo, [2026.12.27 14:11]
+[ Foto ]
+
+Belmiro, [2026.12.27 14:13]
+boa tarde
+
+Maria, [2026.12.27 14:18]
+[ Foto ]
+
+Maria, [2026.12.27 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65678336128507c39bf20ee24035c4549b2781afce8c277ac47dc71735cba9fc.png)
+[Contexto 2](../../assets/originals/b55bac644ee7e95e3dcdeaa6a42f909d4cb0de50e69ef98f0de42ec389a236fe.png)
+[Contexto 3](../../assets/originals/bbf15cfa40e44a56650d50fb95bc5a5b2865abe0e300ae854834df113083fd9e.png)
+[Contexto 4](../../assets/originals/864d52cdca6ed283a79168d35a1319a5d6c7f12ef1bc91200ec96531d8c72a14.png)
+[Contexto 5](../../assets/originals/39372a3d691878ebc97ad8ee502b9186938c29f491d8de6232dfab095d29c4c7.png)
+[Contexto 6](../../assets/originals/4db021ee9d47982b8f427249cd4ea527c53272a749ac11873b4cd513f8ceaa2a.png)
+[Contexto 7](../../assets/originals/fae9a512efd580918c545d55a26002a214b13eefb410deb403e8120108f6120e.png)
+[Contexto 8](../../assets/originals/24e232d6b97b8dea0b8d766b24571f23d9f77c9b73f7dde9007bb93b0eccaa76.png)
+
