@@ -19672,3 +19672,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4542bd8975e1dd8d3a169513019c346f922c51310d2a6d712843a7c3b6a2c03.png)
 [Contexto 8](../../assets/originals/4339caafc155ea3aa89be5ab254dbeacede39ec0743b449fee3c97a9f76b804c.png)
 
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/ecc2c116b84e8dc45001509f1344cb7615e294947e4d3024e416eaabceceacd1.png)
+
+```text
+Dario vicente, [2026.12.27 13:18]
+[ Foto ]
+
+marylene, [2026.12.27 13:18]
+[ Foto ]
+
+YARA VARELA, [2026.12.27 13:18]
+esgotado
+
+Kado, [2026.12.27 13:18]
+esgotado
+
+Denis Cabral, [2026.12.27 13:18]
+🤑🥳 0,44 Tks! 🥳🤑
+
+Geny, [2026.12.27 13:18]
+1,19
+
+Joana, [2026.12.27 13:18]
+Obrigada
+
+Dario vicente, [2026.12.27 13:18]
+Obrigado ao gestor theodore pelo reembolso das prendas de Natal 🙏
+
+Elena, [2026.12.27 13:19]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.27 13:19]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4339caafc155ea3aa89be5ab254dbeacede39ec0743b449fee3c97a9f76b804c.png)
+[Contexto 2](../../assets/originals/2cf8466aaaf44c648cf1aa07b24030e8d462af5a198624a7855742c63e02aea8.png)
+[Contexto 3](../../assets/originals/1192a0d39c398ff1aecbb8d9373c4c6b6768fc5dec16b30ddea8b8e6e3fa0549.png)
+[Contexto 4](../../assets/originals/bfad1afe2e2152d1f062a3887c7f7994f0cbaf3cabc1ea304b3303ff4bdf76f4.png)
+[Contexto 5](../../assets/originals/f3ae24eee48906ad492a7b9d68020acf397dc4bf33b7bd9e3aacf106cd162d48.png)
+[Contexto 6](../../assets/originals/b11d374dba14ba24cc7186564fc4831dad1dee4b4da645d15f611433eb100ca9.png)
+[Contexto 7](../../assets/originals/b7f7edb38d233089218e2f9da6c274db6cf3ea561c5c1591c3ccaf647f117063.png)
+[Contexto 8](../../assets/originals/ecc2c116b84e8dc45001509f1344cb7615e294947e4d3024e416eaabceceacd1.png)
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/75036fab905b29dffc7e4c5871a710effd3d2cdac1f0a48456ea404adbdfb164.png)
+
+```text
+RRego, [2026.12.27 13:18]
+[ Foto ]
+
+maria neves, [2026.12.27 13:18]
+1.08 obrigada
+
+Cido, [2026.12.27 13:18]
+1.06
+
+Vieira, [2026.12.27 13:18]
+0.66
+
+LUZ, [2026.12.27 13:18]
+1.08
+
+Joyce, [2026.12.27 13:18]
+0.85 Obrigado!!
+
+jana, [2026.12.27 13:18]
+0.75
+
+Rosélia, [2026.12.27 13:18]
+0.68 obrigada
+
+beto, [2026.12.27 13:18]
+0.52
+
+Dario vicente, [2026.12.27 13:18]
+[ Foto ]
+
+marylene, [2026.12.27 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4b0b68b9c6b64812d41dda13b8fb2fe773209460c01b7a08d358fa69f528b9a.png)
+[Contexto 2](../../assets/originals/2801664f75940275b4a6f870d9a9930e9d38059996a5ff392f158d1eae46411b.png)
+[Contexto 3](../../assets/originals/e4139f999a853b3aadf1719b042fb157d49e8b9f1b27b950db070617e7b5a4e7.png)
+[Contexto 4](../../assets/originals/00e198cdb7e74fc74f4c09d8a39dc24afec2cea8c22efdaa2d908a6b50aece2b.png)
+[Contexto 5](../../assets/originals/2874041c96287e182eb53b304aea658ac9673f8e61c9e62553bef5f160e52f32.png)
+[Contexto 6](../../assets/originals/5f8efb01073f02675254cc6a5ebba8852f0902798892c6d7b69c69a7df88d9c8.png)
+[Contexto 7](../../assets/originals/01a993369062d09a76d6289e15d0ffc8dfd8e554b5ee88c434f5158e0e086284.png)
+[Contexto 8](../../assets/originals/75036fab905b29dffc7e4c5871a710effd3d2cdac1f0a48456ea404adbdfb164.png)
+
