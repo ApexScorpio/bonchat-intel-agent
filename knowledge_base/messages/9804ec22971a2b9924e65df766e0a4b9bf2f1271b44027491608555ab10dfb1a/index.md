@@ -17866,3 +17866,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a10df1208541fc48bed9170b3fb7600284ca120c7b3d2a08f4c50ff43deaac28.png)
 [Contexto 8](../../assets/originals/b92a92e11d6a59702025eae203bcdbff7ac82073369c98c09f42d58185ae1ae2.png)
 
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/083c5d37af3a096485cb686f558f90f2533205394294f0ee126b4666de5adcdd.png)
+
+```text
+Rosa, [2026.12.27 14:49]
+[ Foto ]
+
+Alice, [2026.12.27 14:49]
+Sou a Alice e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 100 USDT 200 USDT 500 USDT
+
+Recompensa acumulada de hoje 995 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Rosa, [2026.12.27 14:50]
+[ Foto ]
+
+Rosa, [2026.12.27 14:51]
+Convidei um amigo a comprar o equipamento T4 e tornar-se parceiro TIMI, e assim também recebo a recompensa da comissão de convite.
+
+Eduardo Rodrigues, [2026.12.27 14:52]
+Boa tarde
+
+Rosa, [2026.12.27 14:55]
+[ Foto ]
+
+Rosa, [2026.12.27 14:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a14a149367b90649317d8f77575646326818f123bf4291cd8a3ff2530e8f25c2.png)
+[Contexto 2](../../assets/originals/dbb9c3a8c189ac46d2b598aa62cf3833063093ed3d2dbf0c8dd2b80fd8671434.png)
+[Contexto 3](../../assets/originals/3536b69b8cd54f61d5b34c33bfce9f4c142c7481e41a03d28ce104c9bd0cc3a4.png)
+[Contexto 4](../../assets/originals/c201ebd60335ef8a79502f602c1c842effdc426a7388e934c217fe3612aba6f3.png)
+[Contexto 5](../../assets/originals/5309ac2629e0350879a2811b6c5cfc1bee4cf8ae9fd24f0b9d166dd4da1f8491.png)
+[Contexto 6](../../assets/originals/58d7308f707dcb888c7ef38b18185f297a0f69153465ceebf1a4769d15b0f092.png)
+[Contexto 7](../../assets/originals/72d16d5e0aba4152d747169a12ea638104cd9888a204650af09089059d1675da.png)
+[Contexto 8](../../assets/originals/083c5d37af3a096485cb686f558f90f2533205394294f0ee126b4666de5adcdd.png)
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/98a59a210b8c0d7ce03cff79f039d366b791ccbd0b1789998933966d4c65f646.png)
+
+```text
+Alice, [2026.12.27 14:45]
+[ Foto ]
+
+Alice, [2026.12.27 14:47]
+Obrigado TIMI ganhei 800 USDT neste sorteio
+
+Diego, [2026.12.27 14:47]
+olá
+
+Fénix Infinity, [2026.12.27 14:47]
+Que bom Alice.
+Parabéns 👍🏻😉😘
+
+Alice, [2026.12.27 14:47]
+@Fénix Infinity Obrigado querida ❤️
+
+Fénix Infinity, [2026.12.27 14:49]
+😘
+
+Rosa, [2026.12.27 14:49]
+[ Foto ]
+
+Alice, [2026.12.27 14:49]
+Sou a Alice e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez 195 USDT
+Obteve 3 sorteios 100 USDT 200 USDT 500 USDT
+
+Recompensa acumulada de hoje 995 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Rosa, [2026.12.27 14:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2afbcaf5c1fd1436d300c8bb26c534cb99787b26470adc6798448214cc1fd405.png)
+[Contexto 2](../../assets/originals/bda6b9eb29f9ae5169053f5a1d8bedde5b2b04057c67f9f05f714cc6eb366d8d.png)
+[Contexto 3](../../assets/originals/50d7e7f34cfdea04e256cd709c869cb3475c141330754dfc6153b7bbdfa2d141.png)
+[Contexto 4](../../assets/originals/cd5454f1e608dc4821220016dae81ceb4792e6d1e46f0019594993df468744ca.png)
+[Contexto 5](../../assets/originals/08a7ec8fa4cec0def0fe44ae44e2cb3bef711e682815634d5f757f67697609ba.png)
+[Contexto 6](../../assets/originals/4feac2d2a0c9c0e41bbc8adfc10512b75b4c93baa9643648d985916f7d001fd3.png)
+[Contexto 7](../../assets/originals/b62879740ee8a13576e70798c9af52f346d6785e9126803ff098523201ace0f8.png)
+[Contexto 8](../../assets/originals/98a59a210b8c0d7ce03cff79f039d366b791ccbd0b1789998933966d4c65f646.png)
+
