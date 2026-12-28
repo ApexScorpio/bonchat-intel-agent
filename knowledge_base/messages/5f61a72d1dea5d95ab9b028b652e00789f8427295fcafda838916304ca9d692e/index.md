@@ -14242,3 +14242,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db4c5dd2225993ee11f774fdd63520d3149325c93d54172b9d980282a26b3db0.png)
 [Contexto 8](../../assets/originals/52c022819267cbacb36f005f4f7c7ff106a842d2d99b71e75823eab1ec2e6cc6.png)
 
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/411b7235390569fd937b9a850123d792bf30a1791634d62a56c0bbc107554135.png)
+
+```text
+Jorginho, [2026.12.27 16:10]
+418
+
+buba, [2026.12.27 16:10]
+sim
+
+Bernardo, [2026.12.27 16:10]
+sim  mas ainda não recebi
+
+Scila, [2026.12.27 16:10]
+Sim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.27 16:10]
+sim
+
+LuizJunior, [2026.12.27 16:10]
+sim
+
+Daisy, [2026.12.27 16:10]
+Recebo amanhã
+
+Agnalda, [2026.12.27 16:10]
+certo
+
+Hermes, [2026.12.27 16:10]
+Sim
+
+Vide, [2026.12.27 16:10]
+sim
+
+Angelita, [2026.12.27 16:10]
+sim
+
+Josi, [2026.12.27 16:10]
+sim
+
+Jéssica Ramos, [2026.12.27 16:10]
+sim
+
+Iwurgue, [2026.12.27 16:10]
+sim
+
+Manoel, [2026.12.27 16:10]
+ok
+
+Marcelino, [2026.12.27 16:10]
+sim
+
+Guilherme, [2026.12.27 16:10]
+o horário de compra da time mall é o horário do brasil ou Portugal?
+
+OLIM, [2026.12.27 16:10]
+sim
+
+MORETTO, [2026.12.27 16:10]
+Assim....o tênis não consegui ainda, mas o pacote de Boas vindas e o investimento das Luvas eu fiz sim
+
+MGouveia, [2026.12.27 16:10]
+Sim
+
+Mily, [2026.12.27 16:10]
+Eu não consegui comprar 😢
+
+Azorianguy, [2026.12.27 16:10]
+comrei otros
+
+Antonio Jimenez, [2026.12.27 16:10]
+ok
+
+Bernardo, [2026.12.27 16:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52c022819267cbacb36f005f4f7c7ff106a842d2d99b71e75823eab1ec2e6cc6.png)
+[Contexto 2](../../assets/originals/47668ec2828eb2e16061fff10c696ef486e1b6dcde1ad57fcf45138b1780f8c0.png)
+[Contexto 3](../../assets/originals/f5d2f46298a4ddd60a07ca26908223b148cedea33e2e45dff1f285f1e7a77191.png)
+[Contexto 4](../../assets/originals/e93c7fa452ab21072a8020bd07a02087b843a818623350dd8db603d12c850857.png)
+[Contexto 5](../../assets/originals/f1c5122816a3e80cbaf0947ef1e8b971673f5ef75ecbcc7d319f01331b1a23a0.png)
+[Contexto 6](../../assets/originals/f918212fa4405af60278e3b00715014784fae80bad12c211b8f872c54a907fa8.png)
+[Contexto 7](../../assets/originals/68920d07539152614ffe650f04eab833e1fd9d261f5ddcdd6691eb5553bc48e2.png)
+[Contexto 8](../../assets/originals/411b7235390569fd937b9a850123d792bf30a1791634d62a56c0bbc107554135.png)
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/b2e3257d1765a179a8d3aeaa7b83c16de955fb729efdda263c927f1cf73478b3.png)
+
+```text
+pedrini, [2026.12.27 16:10]
+9k
+
+Angela Sousa, [2026.12.27 16:10]
+Sim
+
+Diane, [2026.12.27 16:10]
+Sim
+
+Max, [2026.12.27 16:10]
+sim
+
+Filipa Costa, [2026.12.27 16:10]
+Eu já recebi o meu
+
+Tiago, [2026.12.27 16:10]
+ok
+
+Ticiane, [2026.12.27 16:10]
+sim
+
+Hernani, [2026.12.27 16:10]
+sim
+
+Vjevo, [2026.12.27 16:10]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.27 16:10]
+Não consegui comprar
+
+Silva, [2026.12.27 16:10]
+sim
+
+Cido, [2026.12.27 16:10]
+sim
+
+Paula Marques, [2026.12.27 16:10]
+chega amanhã
+
+Hernâni, [2026.12.27 16:10]
+Sim
+
+Jorginho, [2026.12.27 16:10]
+418
+
+buba, [2026.12.27 16:10]
+sim
+
+Bernardo, [2026.12.27 16:10]
+sim  mas ainda não recebi
+
+Scila, [2026.12.27 16:10]
+Sim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.27 16:10]
+sim
+
+LuizJunior, [2026.12.27 16:10]
+sim
+
+Daisy, [2026.12.27 16:10]
+Recebo amanhã
+
+Agnalda, [2026.12.27 16:10]
+certo
+
+Hermes, [2026.12.27 16:10]
+Sim
+
+Vide, [2026.12.27 16:10]
+sim
+
+Angelita, [2026.12.27 16:10]
+sim
+
+Josi, [2026.12.27 16:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/411b7235390569fd937b9a850123d792bf30a1791634d62a56c0bbc107554135.png)
+[Contexto 2](../../assets/originals/e8c8ccda97cb7d5b7c0e1393f70719c8095d52d39ebee33975cebd28c1ff467f.png)
+[Contexto 3](../../assets/originals/c678e562f94cb604f0b983444892eaea039f7a87d737563954661a5d3cff9c2d.png)
+[Contexto 4](../../assets/originals/0395acfe2f19fa4c3db0fafd02f1eec7c1687380b66d7e29793a63122d9d7076.png)
+[Contexto 5](../../assets/originals/bfa27f8d406f530953d103612a61fb306c09e3aadb6122e6b3595c55276334ae.png)
+[Contexto 6](../../assets/originals/81e3c27a95477645d85b6759d21de677dee5c8b3383d8044db291175f1cbe839.png)
+[Contexto 7](../../assets/originals/a901f46d9d5c58f2c1b38f9339e270c278111b3a571da6916166d464cbc343d0.png)
+[Contexto 8](../../assets/originals/b2e3257d1765a179a8d3aeaa7b83c16de955fb729efdda263c927f1cf73478b3.png)
+
