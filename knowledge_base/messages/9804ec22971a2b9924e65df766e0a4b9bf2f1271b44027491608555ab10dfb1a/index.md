@@ -20179,3 +20179,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a209c4dac02ccc5878606543e5b55d7e98ab3d8932052da81f91a7b83b2802ca.png)
 [Contexto 8](../../assets/originals/4d8694ee34f7793b78c26d86e3a9255a002f970e875b1b19f131f9293a0423e1.png)
 
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/7bcb6d3b367b84267710eb40c67477351e25708bebd807506b2a0977f14ff816.png)
+
+```text
+João Batista, [2026.12.27 13:17]
+0.97
+
+Ilto, [2026.12.27 13:17]
+0,45 obrigado
+
+Silvia, [2026.12.27 13:17]
+1,21 obrigada
+
+Matilde, [2026.12.27 13:17]
+obrigada ☺️
+
+Duda, [2026.12.27 13:17]
+0.75 obrigada
+
+Wlad Pires, [2026.12.27 13:17]
+obrigado
+
+Marcinha, [2026.12.27 13:17]
+0.51
+
+Paulo, [2026.12.27 13:17]
+[ Foto ]
+
+Karollayne, [2026.12.27 13:17]
+tirei 0.02 o último número ganho algo ?
+
+OtaciliaSilva, [2026.12.27 13:17]
+0,39 obg
+
+jucilene, [2026.12.27 13:17]
+obrigada !
+
+Ana, [2026.12.27 13:17]
+1.19 obrigado 🙏
+
+Lucas, [2026.12.27 13:17]
+1.04 🙌🏾
+
+Mar, [2026.12.27 13:17]
+0.84
+
+Tiago, [2026.12.27 13:17]
+1.24
+
+Alisson Medeiros, [2026.12.27 13:17]
+0.15
+
+Laura.timi, [2026.12.27 13:17]
+0,01... nem sabia q isso era possível kkk
+
+Mayeuris, [2026.12.27 13:17]
+0,45
+
+Iolanda Gomes, [2026.12.27 13:17]
+0.64
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d8694ee34f7793b78c26d86e3a9255a002f970e875b1b19f131f9293a0423e1.png)
+[Contexto 2](../../assets/originals/f0bc77ef4ee14c21823f5a8536de24e98543d6cf3bb5cfa336aea8531eedc76a.png)
+[Contexto 3](../../assets/originals/003bb1b33568256f8ea35c2cc2245c4b9f5484bec7c112e05fef05e8be497e34.png)
+[Contexto 4](../../assets/originals/4540d210494cf5c1d8a82160e605ef8dab32e36340b42760cc4010dc51ae7855.png)
+[Contexto 5](../../assets/originals/f5afc583a2c5948333356975533cac2f77bc54886cd5e42a3f274101becd4247.png)
+[Contexto 6](../../assets/originals/cc4a8bf3d0c873aaecff608cf10a55ab93a3523ae855c1bcb83da775b172bc09.png)
+[Contexto 7](../../assets/originals/49abf8c2926f57ee3513e8a843cd48aed319b91e0142191f008c31485a876a8b.png)
+[Contexto 8](../../assets/originals/7bcb6d3b367b84267710eb40c67477351e25708bebd807506b2a0977f14ff816.png)
+
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/60ed4bf01258fdbb61891883e8581697153b4b3f725d3ec4987793dda26d5ff1.png)
+
+```text
+marinho, [2026.12.27 13:17]
+[ Foto ]
+
+Aline Brandão, [2026.12.27 13:17]
+Ok
+
+lorena, [2026.12.27 13:17]
+0.55
+
+eduardo, [2026.12.27 13:17]
+.22
+
+Daisy, [2026.12.27 13:17]
+Obrigada
+
+Miranda, [2026.12.27 13:17]
+0.95
+
+Agnalda, [2026.12.27 13:17]
+0,57 obrigada
+
+Wlad Pires, [2026.12.27 13:17]
+0.17
+
+João Batista, [2026.12.27 13:17]
+0.97
+
+Ilto, [2026.12.27 13:17]
+0,45 obrigado
+
+Silvia, [2026.12.27 13:17]
+1,21 obrigada
+
+Matilde, [2026.12.27 13:17]
+obrigada ☺️
+
+Duda, [2026.12.27 13:17]
+0.75 obrigada
+
+Wlad Pires, [2026.12.27 13:17]
+obrigado
+
+Marcinha, [2026.12.27 13:17]
+0.51
+
+Paulo, [2026.12.27 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bcb6d3b367b84267710eb40c67477351e25708bebd807506b2a0977f14ff816.png)
+[Contexto 2](../../assets/originals/83789b57094a949a5b4e3007d06dac6bf695070818bc0fceb5d965be1f780dfc.png)
+[Contexto 3](../../assets/originals/ba513eb7d3b33bd80dd26af83ddd7e41d6df07a47562b36d6acf16731737026a.png)
+[Contexto 4](../../assets/originals/930091a83fc1f672a0240bc97321bc3d893ad18837ea63d346fad292815f4da7.png)
+[Contexto 5](../../assets/originals/c9f33d026aa4d94f650ecfa2a86d3800f8941178aad68354b7f092137e7119a6.png)
+[Contexto 6](../../assets/originals/1897c6a3408a2793f5cd20c1bc8afbb311a9fae0705e98ea07fd9fbb693391dc.png)
+[Contexto 7](../../assets/originals/d3e72b5a99eef5cfae949ccfe5f4a0f174435011c567fed6af03c30364cf302b.png)
+[Contexto 8](../../assets/originals/60ed4bf01258fdbb61891883e8581697153b4b3f725d3ec4987793dda26d5ff1.png)
+
