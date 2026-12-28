@@ -15307,3 +15307,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07b8e05dc2f20afecf28d3310fb12a0550a074db0850fa342c479343e1633350.png)
 [Contexto 8](../../assets/originals/48ae6cd5ff5a0024fcfb4d943908af860b503e8587665a2e9852cc0de04579b0.png)
 
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/e641ca3054274efe1835ddb709afbd38aa716bd2d18a07d248d879a6a4e53037.png)
+
+```text
+dany, [2026.12.27 16:07]
+c
+
+Jessica, [2026.12.27 16:07]
+c
+
+Elisabete Teixeira, [2026.12.27 16:07]
+C
+
+Genuino, [2026.12.27 16:07]
+B
+
+Filipa Costa, [2026.12.27 16:07]
+C
+
+Bernardo, [2026.12.27 16:07]
+B ou C
+
+Ferr.:, [2026.12.27 16:07]
+C
+
+Olinda, [2026.12.27 16:07]
+c
+
+val, [2026.12.27 16:07]
+b
+
+Simoes1974, [2026.12.27 16:07]
+C. Aprender uma nova competência que possa aumentar o rendimento.
+
+Snejana, [2026.12.27 16:07]
+C
+
+Scila, [2026.12.27 16:07]
+C
+
+Hermes, [2026.12.27 16:07]
+C
+
+Omar, [2026.12.27 16:07]
+C
+
+Cla, [2026.12.27 16:07]
+c
+
+Robenilza, [2026.12.27 16:07]
+C
+
+ANGELINA GOMEZ, [2026.12.27 16:07]
+C
+
+Diane, [2026.12.27 16:07]
+C
+
+Laura, [2026.12.27 16:07]
+c
+
+Davi_MK, [2026.12.27 16:07]
+C
+
+Cido, [2026.12.27 16:07]
+c
+
+Rafaela Gonçalves, [2026.12.27 16:07]
+c
+
+edmar, [2026.12.27 16:07]
+c
+
+Lucas, [2026.12.27 16:07]
+c sem dúvida
+
+Antonio Jimenez, [2026.12.27 16:07]
+c
+
+Barros, [2026.12.27 16:07]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48ae6cd5ff5a0024fcfb4d943908af860b503e8587665a2e9852cc0de04579b0.png)
+[Contexto 2](../../assets/originals/f2bda5382942b4100fd141e82c60a07248b8411a5f3d27faa2c2abc023854a02.png)
+[Contexto 3](../../assets/originals/355f31eb43a0c894414c789fe5647de15ab3086d613a440b36577501a3c47689.png)
+[Contexto 4](../../assets/originals/26d8ca16b0d8c21eda5c84c196495b8661e83acd228c0eb4a1b389330c50567f.png)
+[Contexto 5](../../assets/originals/e1030dfb27e93d0f1278e9fbbb9e9d5d03769da4c1e19b165e928f402256ab52.png)
+[Contexto 6](../../assets/originals/a13fc7852228dfbbc3f5901f1afa33a03ea8c690f6dfe04d18f603b732f810f4.png)
+[Contexto 7](../../assets/originals/3ab12aeb415304ca0d45c02b09cd7e48fe4a6313bfd073198e3577b0d4666e94.png)
+[Contexto 8](../../assets/originals/e641ca3054274efe1835ddb709afbd38aa716bd2d18a07d248d879a6a4e53037.png)
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/2313b64b065dc85b4b6753a09aaad7ac9080da5cf4e511f0fe7b6c87b772c4ea.png)
+
+```text
+Flora, [2026.12.27 16:07]
+c
+
+Lana, [2026.12.27 16:07]
+C
+
+Lu, [2026.12.27 16:07]
+c
+
+Marques, [2026.12.27 16:07]
+B ou C
+
+Flávio Oliveira, [2026.12.27 16:07]
+C
+
+Juvenil, [2026.12.27 16:07]
+c
+
+Ly Viegas, [2026.12.27 16:07]
+c
+
+Angela Sousa, [2026.12.27 16:07]
+C
+
+Ediney007, [2026.12.27 16:07]
+c
+
+Mily, [2026.12.27 16:07]
+C
+
+kelsonn, [2026.12.27 16:07]
+c
+
+Dália Da Silva, [2026.12.27 16:07]
+para mim C
+
+costa, [2026.12.27 16:07]
+C
+
+beto, [2026.12.27 16:07]
+C
+
+dany, [2026.12.27 16:07]
+c
+
+Jessica, [2026.12.27 16:07]
+c
+
+Elisabete Teixeira, [2026.12.27 16:07]
+C
+
+Genuino, [2026.12.27 16:07]
+B
+
+Filipa Costa, [2026.12.27 16:07]
+C
+
+Bernardo, [2026.12.27 16:07]
+B ou C
+
+Ferr.:, [2026.12.27 16:07]
+C
+
+Olinda, [2026.12.27 16:07]
+c
+
+val, [2026.12.27 16:07]
+b
+
+Simoes1974, [2026.12.27 16:07]
+C. Aprender uma nova competência que possa aumentar o rendimento.
+
+Snejana, [2026.12.27 16:07]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b35e8e8843cc45e300676c4afbec9d3d5a0fec41e6730947e46b983d61984bc.png)
+[Contexto 2](../../assets/originals/3107693fa8c410909ac6594170f057a82d86358d6701c6929b4155a955280938.png)
+[Contexto 3](../../assets/originals/226d81d756d0b433143dc173264aca23700bfb9358eed6b90287fae9778d7785.png)
+[Contexto 4](../../assets/originals/4162c480eb0aab6400ac03f89ab7af728ef0ce4039e5e3ef2826dc07dbb0b606.png)
+[Contexto 5](../../assets/originals/8da832a4f87c376fa13a38c5faf33f8bd154fff070967735d8596d654a3068a6.png)
+[Contexto 6](../../assets/originals/2b532c8ca9c12283ff24c5974eaf2cf14dc58072c188592e7797dd73a318be19.png)
+[Contexto 7](../../assets/originals/1fd386ed36a36ed4d8fbfecdc32f4b490ff5a1e70e4772a20f5e5490d7d63494.png)
+[Contexto 8](../../assets/originals/2313b64b065dc85b4b6753a09aaad7ac9080da5cf4e511f0fe7b6c87b772c4ea.png)
+
