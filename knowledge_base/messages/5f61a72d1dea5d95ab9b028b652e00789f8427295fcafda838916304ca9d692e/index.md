@@ -16559,3 +16559,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f8f35247c24c1c85904801fdf0975708ded74d321aa55ecfe95bcc717ba86fee.png)
 [Contexto 8](../../assets/originals/3db4ea79ec7980f5766d3dbdef5cbfded64e11e371260c2237ade62025b95a00.png)
 
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/52a0f5543662f9d9b2a39aa5d18ad8151575873b2ca75b5fa7ec9e57d6fbd367.png)
+
+```text
+iris, [2026.12.27 16:02]
+[ Foto ]
+
+Daisy, [2026.12.27 16:02]
+[ Foto ]
+
+TIMI, [2026.12.27 16:02]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.27 16:02]
+Hoje, gostaria de falar com todos sobre um tema que diz respeito a cada um de nós — quão importante é, afinal, o rendimento extra para nós?
+
+TIMI, [2026.12.27 16:03]
+Suponhamos que em Portugal o seu salário mensal seja de 1000 euros. Depois de descontar a renda, as despesas de água e eletricidade, os transportes, a alimentação e as despesas diárias da família, quanto dinheiro lhe sobra?
+
+Nobre, [2026.12.27 16:03]
+Pouco
+
+castanheira, [2026.12.27 16:03]
+nada
+
+Cido, [2026.12.27 16:03]
+louco
+
+Joana Figueira, [2026.12.27 16:03]
+pouco
+
+Paula Marques, [2026.12.27 16:03]
+nada
+
+Anabela Pires, [2026.12.27 16:03]
+Pouco
+
+susana, [2026.12.27 16:03]
+pouco
+
+Daisy, [2026.12.27 16:03]
+Muito pouco
+
+barata, [2026.12.27 16:03]
+Importantíssimo
+
+Patricia A, [2026.12.27 16:03]
+nada
+
+Rafaela, [2026.12.27 16:03]
+Nada
+
+Juliana, [2026.12.27 16:03]
+mt pouco
+
+ANELIZA RODRIGUES, [2026.12.27 16:03]
+Pouco ou nada
+
+Angela Sousa, [2026.12.27 16:03]
+Pouco
+
+Paula Ferreira, [2026.12.27 16:03]
+Quase nada
+
+Marcia, [2026.12.27 16:03]
+pouco
+
+ANGELINA GOMEZ, [2026.12.27 16:03]
+Falta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c22869b3e0b208415630d09a4905e9ecdc8b3ceb5e3224662ad16abd0a90ffda.png)
+[Contexto 2](../../assets/originals/c24934426103cc572a737c592c1c31ab32aea5f000ce4e877e59fc7f74c0dd93.png)
+[Contexto 3](../../assets/originals/31d9e0f8bcc083545366a112b68666889b0c73490ce89bc86170cfbc1c9f1cc9.png)
+[Contexto 4](../../assets/originals/7725e9b405dc8131a29705650e9f57b799bd855688d4f6ee69c427968009c524.png)
+[Contexto 5](../../assets/originals/5d3a4f90652e2bfcfb4a9f3b1eb5cb14d4d5b1521e6d0650064d26a8a06a032a.png)
+[Contexto 6](../../assets/originals/61feb210b2141b9bfed9989fbc145fb275f58dab252e2427126075147489517b.png)
+[Contexto 7](../../assets/originals/a2cf1eddccbd3956dd9174ea73573160bbede05e4bd38eb067c1577042ee5e59.png)
+[Contexto 8](../../assets/originals/52a0f5543662f9d9b2a39aa5d18ad8151575873b2ca75b5fa7ec9e57d6fbd367.png)
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/a4ed4a86709152f8c08b9c27424bedb0b7af741f03470a8d2069c060d86546da.png)
+
+```text
+Paula Ferreira, [2026.12.27 16:02]
+[ Foto ]
+
+Meire, [2026.12.27 16:02]
+[ Foto ]
+
+iris, [2026.12.27 16:02]
+[ Foto ]
+
+Daisy, [2026.12.27 16:02]
+[ Foto ]
+
+TIMI, [2026.12.27 16:02]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.27 16:02]
+Hoje, gostaria de falar com todos sobre um tema que diz respeito a cada um de nós — quão importante é, afinal, o rendimento extra para nós?
+
+TIMI, [2026.12.27 16:03]
+Suponhamos que em Portugal o seu salário mensal seja de 1000 euros. Depois de descontar a renda, as despesas de água e eletricidade, os transportes, a alimentação e as despesas diárias da família, quanto dinheiro lhe sobra?
+
+Nobre, [2026.12.27 16:03]
+Pouco
+
+castanheira, [2026.12.27 16:03]
+nada
+
+Cido, [2026.12.27 16:03]
+louco
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96c3d261150ca0490da3a610ff1a5d99227f26b808db3b91f80a5a84344e3eaa.png)
+[Contexto 2](../../assets/originals/5a908b850d0d6d857d1cb255990609851607b09f7e0343ad804d50af8a945936.png)
+[Contexto 3](../../assets/originals/c1ef13e40c1cbc1e8c8253edf316793ace1fb7ec10ef093b39c3998309f4459c.png)
+[Contexto 4](../../assets/originals/f8b16bdd30544dd5714ad60b85f43e4962fb18f7bb486d42844e72725b5c2e24.png)
+[Contexto 5](../../assets/originals/254a39c2f0806646891ae0d28cfa1406206fb8c6cadd98c9ae8a9beeec465f17.png)
+[Contexto 6](../../assets/originals/f8d5a9fa5ad31e473b8226b87df92278f53565bd96c50ab9aadf185088ae23a2.png)
+[Contexto 7](../../assets/originals/0e395c7c6124aa908ba97d4750c8bd745c6ed42afdd869c98add9744ce2de7dd.png)
+[Contexto 8](../../assets/originals/a4ed4a86709152f8c08b9c27424bedb0b7af741f03470a8d2069c060d86546da.png)
+
