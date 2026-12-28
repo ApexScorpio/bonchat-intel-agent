@@ -5552,3 +5552,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f33335a2e21abace510bc560eede4945a6d91bd42a66ccef0da5ae47e1da056.png)
 [Contexto 8](../../assets/originals/9141fe641a72e9e097ff491fa8a35cd60858cd25ecb3cfed76175ea585a50c42.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/23e6d597c01721ca991c35a67c6f2a40d594a5142731107c5821ff007af479f6.png)
+
+```text
+Reji🇧🇷🌹, [2026.12.27 20:16]
+[ Foto ]
+
+Patrícia, [2026.12.27 20:16]
+boa noite
+
+Júlio, [2026.12.27 20:16]
+como que se faz a votação
+
+Jorge, [2026.12.27 20:17]
+[ Foto ]
+
+nunes, [2026.12.27 20:18]
+[ Foto ]
+
+Celsa Aragão, [2026.12.27 20:18]
+presente
+
+Eduardo, [2026.12.27 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65757711461c42da8d21debd0e68313a8d34a4bd211c00329dbd82f54ed81907.png)
+[Contexto 2](../../assets/originals/b5d3815a227d9c1b196b3f95d39188750bc19d814c2153a11a6b79f7277ff6ce.png)
+[Contexto 3](../../assets/originals/91ce44c67312acb5467f188d160e3a7c3bffe62b4d0e1be22a0019493d2075d9.png)
+[Contexto 4](../../assets/originals/f80597f07424b7e10b03d62661480c9abfa871b2b7df3a4abd023f23df13f73f.png)
+[Contexto 5](../../assets/originals/01314e7338a62348f386a323ff93328d4b77f1b4716d6b5536bc0e6f2b1a99ea.png)
+[Contexto 6](../../assets/originals/fe666a223346e5c18b6ffc507fa21de821eef387876879162ae17a86c25b031e.png)
+[Contexto 7](../../assets/originals/e4d6023d5950872f20c5ac3d15378dde6b8667f9e1cef38211a71fefa84d6105.png)
+[Contexto 8](../../assets/originals/23e6d597c01721ca991c35a67c6f2a40d594a5142731107c5821ff007af479f6.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/1ef6a6ffc529f9ab4ea5a6da81e5d8d9d5bf0448ca6ba79a313fdd0e97d2bf63.png)
+
+```text
+Camila, [2026.12.27 20:14]
+[ Foto ]
+
+Daniel Azevedo, [2026.12.27 20:14]
+boa noite
+
+Cristina, [2026.12.27 20:15]
+presente
+
+Le, [2026.12.27 20:15]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.27 20:16]
+[ Foto ]
+
+Patrícia, [2026.12.27 20:16]
+boa noite
+
+Júlio, [2026.12.27 20:16]
+como que se faz a votação
+
+Jorge, [2026.12.27 20:17]
+[ Foto ]
+
+nunes, [2026.12.27 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7d565a7e7ab78f286562806a8fe178e685e6226c38f6dc70683efce912dc2bb.png)
+[Contexto 2](../../assets/originals/ed604f27a881cdad85afa5fbb89faec7aa435da08543759aae5a934e7d8d89ad.png)
+[Contexto 3](../../assets/originals/ff8367d10ffbde3f11f2628a6ea067392ea19523a56edb9ee974c6931c813e35.png)
+[Contexto 4](../../assets/originals/3b2b63e041e5a7832e11a01c643f69c015321cd691f32f55f2e773683bfb81c4.png)
+[Contexto 5](../../assets/originals/db66bcb440d5adafa9a1edbf48fe1a3a68c5e1d58755d684c43ce0f308775149.png)
+[Contexto 6](../../assets/originals/af4199e53987146e51ba75401446327f39e8679834a80a200a13d56eb72a0fd7.png)
+[Contexto 7](../../assets/originals/b6620935119853fe39643908215b1ce73c396b754088f9306702b04127d2d6bf.png)
+[Contexto 8](../../assets/originals/1ef6a6ffc529f9ab4ea5a6da81e5d8d9d5bf0448ca6ba79a313fdd0e97d2bf63.png)
+
