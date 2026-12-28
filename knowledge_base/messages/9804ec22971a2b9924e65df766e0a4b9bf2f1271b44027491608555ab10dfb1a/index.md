@@ -18212,3 +18212,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5923fc1f91864462af96a4e62de15be7e7b69ef63f243060eb7793ac26b70bf.png)
 [Contexto 8](../../assets/originals/956e090780a915c266b20b168fe908bf9017ec28b031b5fab5f00e8782c8ca34.png)
 
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/184eb13921517478fe00c67af3540e8e19b96649c9cdc6a440548cbb5330097c.png)
+
+```text
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/956e090780a915c266b20b168fe908bf9017ec28b031b5fab5f00e8782c8ca34.png)
+[Contexto 2](../../assets/originals/d1f45221ff80a77ee13ed735942795d3f975b4ab9ba8ded9d14548cbf8188e84.png)
+[Contexto 3](../../assets/originals/baa70bb9985f9358a11cd955c15013ff2c34e81f245a98a24c9c60f0814533d8.png)
+[Contexto 4](../../assets/originals/5d1f2c97f745b50d1ac26be4ef2479393fdfcbf4b60c122ad88c22c153e78364.png)
+[Contexto 5](../../assets/originals/47ba188b70df6873b46de747a2e1d0607f23e7e880fd38fe5f264e793d7b76ba.png)
+[Contexto 6](../../assets/originals/62fe615cc212e8bdbf2feeef930f6acc674733a2eeca10549f5c201305ffd738.png)
+[Contexto 7](../../assets/originals/abaf7019ad646b414478613025bc7fa64b760d99f95031d7f8ca874bdf9da046.png)
+[Contexto 8](../../assets/originals/184eb13921517478fe00c67af3540e8e19b96649c9cdc6a440548cbb5330097c.png)
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/5bb723aae4708b7f0c67998859dc72287cb5690393e946cf86fbaad560bc67e8.png)
+
+```text
+TIMI, [2026.12.27 14:22]
+[ Foto ]
+
+TIMI, [2026.12.27 14:22]
+🎄 Uma prenda pode aproximar as pessoas, e um gesto de carinho pode aquecer o coração!
+
+🌟 Vamos partilhar ativamente as prendas de Natal e levar a alegria aos amigos!
+
+❤️ Que o calor da TIMI chegue a cada recanto que merece ser valorizado!
+
+carla, [2026.12.27 14:22]
+Muito grata ao Sr. Theodore por proporcionar momentos incríveis e maravilhosos na companhia dos que amamos! É um grande senhor, com um coração enorme e excelente profissional, não poderia de agradecer ao meu agente Nuno e Paula Ferreira pela oportunidade que me deram para poder pertencer a TIMI, juntos somos mais fortes 💪🫶🌺
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+
+carla, [2026.12.27 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/184eb13921517478fe00c67af3540e8e19b96649c9cdc6a440548cbb5330097c.png)
+[Contexto 2](../../assets/originals/aa143ab44c9588c2f3c771a5da0cd82ccab7a42ce30a52014b130a3592a9bad0.png)
+[Contexto 3](../../assets/originals/638eb40d7806b4cc50941696b1b938a1fc4ddaf3e1391720cfdf7c414b4dce5a.png)
+[Contexto 4](../../assets/originals/99fd3ae3ea8d8000f69336d594366f4bd79015b0383a321196f5b597ce25458f.png)
+[Contexto 5](../../assets/originals/01bdf643689cb94b5a7f506f89c15a4be180203bf7f02493b5c3b313afea6e39.png)
+[Contexto 6](../../assets/originals/20a3acb43694cf72668805c1f3481df66224a9575ea0f86a410a629ea374f700.png)
+[Contexto 7](../../assets/originals/6aedb22721377347aa01148ca72164bb0e00fc68c5977c0722075f91a94a49dd.png)
+[Contexto 8](../../assets/originals/5bb723aae4708b7f0c67998859dc72287cb5690393e946cf86fbaad560bc67e8.png)
+
