@@ -6142,3 +6142,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4a273b83e9c3cc892a7df06dfc392ce0c05fd5cdab3295846de4486dae9b114a.png)
 [Contexto 8](../../assets/originals/9d122ce8be2b83b1e048ce3d944a433d3db324199ebe9b6b745350da313fbd72.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/0f8a676d5957ffeb81f48c442091ba853bee60a2e91a5889ed6e60cd70c635ec.png)
+
+```text
+TIMI, [2026.12.27 20:26]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Roger, [2026.12.27 20:35]
+Boa noite
+
+Aguiar, [2026.12.27 20:36]
+Boa noite TIMI
+
+Diego, [2026.12.27 20:37]
+[ Foto ]
+
+Gilberto, [2026.12.27 20:37]
+Presente
+
+cabeça, [2026.12.27 20:39]
+boa noite
+
+Paulo Ramalho, [2026.12.27 20:40]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.27 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70f432e04575d53bff9573ea26e2d885e8a3f891817b538e038b090e6100076b.png)
+[Contexto 2](../../assets/originals/ec2dddd7e6a2ccd75eff2ba24e2934dac9b2ef9bb08021db83da369e03c829c0.png)
+[Contexto 3](../../assets/originals/5ba6c47ee3dc8e49a518132a5ae67d59ea6b7d76d5bf801200b8aa398a589dc8.png)
+[Contexto 4](../../assets/originals/58f583f52ad27a11dd49fd070a10fc87c9af318f6e7cb675fd0c207bdd0e0c00.png)
+[Contexto 5](../../assets/originals/b6928dcc231402d7640abd21023c551fc88980dcdd26a6002fb7c91cd1eb1865.png)
+[Contexto 6](../../assets/originals/96eb40d71f104c8487850fb2e858590ee707c477409d3a454efb489f983682e7.png)
+[Contexto 7](../../assets/originals/1bfb6ce7964c83161ab85709dfaa69b91211de34c89af59ee5c5e82e6ec9a487.png)
+[Contexto 8](../../assets/originals/0f8a676d5957ffeb81f48c442091ba853bee60a2e91a5889ed6e60cd70c635ec.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/b2bab3740fc7417f84001c43b392ae1d9c6a443c324d24c0506a73ade870c064.png)
+
+```text
+MLAurich, [2026.12.27 20:23]
+[ Foto ]
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:26]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.27 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:26]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Roger, [2026.12.27 20:35]
+Boa noite
+
+Aguiar, [2026.12.27 20:36]
+Boa noite TIMI
+
+Diego, [2026.12.27 20:37]
+[ Foto ]
+
+Gilberto, [2026.12.27 20:37]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f8a676d5957ffeb81f48c442091ba853bee60a2e91a5889ed6e60cd70c635ec.png)
+[Contexto 2](../../assets/originals/47e500cc61058869fa386622c19efbe73a2fe7420703381d559a6536e51a488b.png)
+[Contexto 3](../../assets/originals/064b43a66f94eb3109d2520fb115036cb71b7b40e3b811c52549e62d6199d714.png)
+[Contexto 4](../../assets/originals/000a0785961caf8d70811a0a27ccac65047b15f5b971fc6c014f428387190b2d.png)
+[Contexto 5](../../assets/originals/88be6b9d13cc2328c8a3803db4c77c6dc7e703dfb82582c86b436ca494caa339.png)
+[Contexto 6](../../assets/originals/e535be10c72ebb891e2db21dbe36ceecb18f129fa64e2f9e32821b12550b240a.png)
+[Contexto 7](../../assets/originals/fa69945a5470293d1c70c566912d46984baebc5bb7d4d702766d3912584c215c.png)
+[Contexto 8](../../assets/originals/b2bab3740fc7417f84001c43b392ae1d9c6a443c324d24c0506a73ade870c064.png)
+
