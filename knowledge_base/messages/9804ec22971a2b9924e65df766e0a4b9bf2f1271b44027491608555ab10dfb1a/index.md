@@ -19127,3 +19127,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7f111ec58ba1a8a4b6a281d85a431835493dedc297115f249fb4cd8fb478c48.png)
 [Contexto 8](../../assets/originals/19cde2361a1ca5d4075b5f8b9309fdbd67e97cd6fcc38514bf2e8fbfc7d95250.png)
 
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/d87e28219910207aa16783864e90b3af669840e591a566f56a6cea1d21a2ed0d.png)
+
+```text
+Daniel, [2026.12.27 13:27]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 13:27]
+👍🏻😉
+
+santos, [2026.12.27 13:27]
+[ Foto ]
+
+RICKI PIRI, [2026.12.27 13:27]
+😎😅😅😓😎
+
+maria neves, [2026.12.27 13:27]
+[ Arquivo : IMG_3754.PNG ]
+
+Fénix Infinity, [2026.12.27 13:27]
+Boa Sorte Daniel
+
+Daniel, [2026.12.27 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19cde2361a1ca5d4075b5f8b9309fdbd67e97cd6fcc38514bf2e8fbfc7d95250.png)
+[Contexto 2](../../assets/originals/6b4532429660bb93ed04eee3d2df54bc6c102706051476400ae3d380e8e44a34.png)
+[Contexto 3](../../assets/originals/7701369f4c1da74d3292fc1ee538055e63a29e1a23bc77716cea6a42b4a13e55.png)
+[Contexto 4](../../assets/originals/63ad9a3d34114d05dae8e9ef0391482b460084781aa11b3e4a39fce28d5f31c1.png)
+[Contexto 5](../../assets/originals/f852110b2049ad7c1529466c82ef0565db3941079c6539f0292852c584a17daa.png)
+[Contexto 6](../../assets/originals/9895c2e687230a8328529371b4f974125002be6cae708783759bdbe9fec846b3.png)
+[Contexto 7](../../assets/originals/1892662a57e7b17170f73811f471e40116a70d9420f827ec1219fdfd52d70f65.png)
+[Contexto 8](../../assets/originals/d87e28219910207aa16783864e90b3af669840e591a566f56a6cea1d21a2ed0d.png)
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/75f6a3acd14621a5b38c456c0e09a305c5fb7064a2c5fcb7de3d3eaf5ad79c5f.png)
+
+```text
+Miguel Silva, [2026.12.27 13:26]
+[ Foto ]
+
+Daniel, [2026.12.27 13:26]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+RICKI PIRI, [2026.12.27 13:27]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.27 13:27]
+1.05.
+obrigado timi
+
+Daniel, [2026.12.27 13:27]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 13:27]
+👍🏻😉
+
+santos, [2026.12.27 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94af15c6d52f1d420a36978be8da57a1b0a50ef7329735cba698a0a767830c9d.png)
+[Contexto 2](../../assets/originals/b254fd0b3dd691fb14bd7fd3252e3495670b32de4614bcba5c5e044f7c51445b.png)
+[Contexto 3](../../assets/originals/1783c7eba02e7656089001dd4d72fce4b645b72c12c4ace2e9132843158dbcfa.png)
+[Contexto 4](../../assets/originals/bc92e9c3140afbc7aa438363a781ed011cf02e62cc0a812d3dcaa32e24d696fd.png)
+[Contexto 5](../../assets/originals/7758af2a23f62444259e885826121503183b8f963bd9d133e108db4773c063ff.png)
+[Contexto 6](../../assets/originals/ab575bccf8cc38982e64de21baec1624ce71fffaacf2a499c070c4fed1898d2c.png)
+[Contexto 7](../../assets/originals/dba32f0cdaf78185d74e090e49311adac600411cadf658c644a54f2422a18459.png)
+[Contexto 8](../../assets/originals/75f6a3acd14621a5b38c456c0e09a305c5fb7064a2c5fcb7de3d3eaf5ad79c5f.png)
+
