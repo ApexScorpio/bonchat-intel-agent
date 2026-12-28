@@ -1294,3 +1294,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a5913e56a324b26a80acfb1652b20dc80a7e06a3299bd11db07af9027e60e86.png)
 [Contexto 8](../../assets/originals/c54be9245ab9df61eb02b21cbf34a7207ccb0f726ab1ab49df16f6b589e01987.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/52f152179f0ffbd4acd6c3c4e3bd2e2e0cd9d459af2ffbd470ddd1bbb3d52933.png)
+
+```text
+Márcia Pereira, [2026.12.27 21:26]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:26]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+
+nuñez, [2026.12.27 21:27]
+ok
+
+Tiago, [2026.12.27 21:27]
+ok
+
+Faria, [2026.12.27 21:27]
+ok
+
+Célia, [2026.12.27 21:27]
+ok
+
+Afonso, [2026.12.27 21:27]
+está bem
+
+Márcia Pereira, [2026.12.27 21:27]
+Obrigada pela a vossa disponibilidade e pelo o vosso tempo.
+
+Teixeira, [2026.12.27 21:27]
+Ok, obrigada!
+
+Nuno Ferreira TIMI, [2026.12.27 21:27]
+Obrigado
+
+Luciana Monteiro, [2026.12.27 21:27]
+está bem
+
+miguel silva, [2026.12.27 21:27]
+ok
+
+Nelson Ramos, [2026.12.27 21:27]
+ok
+
+Andreia, [2026.12.27 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c54be9245ab9df61eb02b21cbf34a7207ccb0f726ab1ab49df16f6b589e01987.png)
+[Contexto 2](../../assets/originals/d10ccc042d4f96f712c7b9fb5ef6b1d33fa7722eeca64cb86c29b8e478cf16df.png)
+[Contexto 3](../../assets/originals/b7d59c510b98ffe771d8f5ba9d70310395c937d1ec91b3682a9c293db9366e66.png)
+[Contexto 4](../../assets/originals/335d9db88e301ffa61975c6a9ab22999e095c2cfa51297b12714a5ca7b4a138d.png)
+[Contexto 5](../../assets/originals/54bc04dcf574a63fe9543ec7ab6331fdd62ca22cb8cee39b57a5dc62b803fa48.png)
+[Contexto 6](../../assets/originals/7ad6d48f3039a8853d395ae61d12b6e432e6e453828c50536e1c811b584fefe7.png)
+[Contexto 7](../../assets/originals/b11a99f1441156f28c546eba528ccda81a7fb249521c272cffcdede4c31ac3d2.png)
+[Contexto 8](../../assets/originals/52f152179f0ffbd4acd6c3c4e3bd2e2e0cd9d459af2ffbd470ddd1bbb3d52933.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/915e55b4431f08f83248e2b9099e751e43ffc881a084c9f49d97c00ea593c005.png)
+
+```text
+Márcia Pereira, [2026.12.27 21:22]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:22]
+A roda da sorte terminou
+
+Márcia Pereira, [2026.12.27 21:22]
+Antes de irem embora quero dizer uma coisa
+
+Márcia Pereira, [2026.12.27 21:24]
+Ultimamente a timi tem sofrido muito constrangimentos em relação a muitas burlas, tenham muito cuidado. Cada vez mais andam pessoas a fazer se passar por membros oficiais da timi. 
+Tenham muita atenção.
+
+Márcia Pereira, [2026.12.27 21:26]
+Quem receber uma mensagems de pessoas a fazer se passar por parceiros oficiais da timi que vejam que é burla, pfv tiram fotos mostrem ao nosso gestor que ele irá dar uma recompensa.
+
+Márcia Pereira, [2026.12.27 21:26]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:26]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+
+nuñez, [2026.12.27 21:27]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ccd6810b1f7385b7af4495c1da97976a5bbd1a6d7b9ac7c106652119b4d4cc5.png)
+[Contexto 2](../../assets/originals/62dced8bf14669836334d97406ed6dfa293f586bb02740576aea75d0039ef7d5.png)
+[Contexto 3](../../assets/originals/50c9b26a09a77de01e9c4feb4188d23604b90aa8d71fceb5db952ec4881fe1e1.png)
+[Contexto 4](../../assets/originals/9097f202cc7e166db8bcd0de6bab10c065ca122dd8e73da41168a79df3a63f2f.png)
+[Contexto 5](../../assets/originals/a6aba1c8d3236a50dbc1f0df1bebc39d5ceecac4e6afc65974ed043f97467532.png)
+[Contexto 6](../../assets/originals/6e2a1466bcdd509ccec91ebb701c7924fde904f0e672a327a97316a8baa1a887.png)
+[Contexto 7](../../assets/originals/949fa6aa46f1744b19111665714eaa2acae6ebc4808e7f11a7d3e3e0cd3aeb6a.png)
+[Contexto 8](../../assets/originals/915e55b4431f08f83248e2b9099e751e43ffc881a084c9f49d97c00ea593c005.png)
+
