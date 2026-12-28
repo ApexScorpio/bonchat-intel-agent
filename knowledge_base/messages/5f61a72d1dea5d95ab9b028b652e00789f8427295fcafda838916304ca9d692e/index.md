@@ -11038,3 +11038,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6222a3986085fbf4baae885e2e374d70d310c508c37a8e4b101e707d9e682f14.png)
 [Contexto 8](../../assets/originals/673eb2d9bbb84acf5345a4ea2ed90a2e816a03ea364b41847b193e69134ec9d4.png)
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/cb3b6373f580bb0ce2be7f79941b5f203954012f04f6eecc3a6582538e97a03f.png)
+
+```text
+Diego, [2026.12.27 16:15]
+ok
+
+Vjevo, [2026.12.27 16:15]
+Nice
+
+Eduardo, [2026.12.27 16:15]
+ok
+
+Carmen, [2026.12.27 16:15]
+Ok
+
+castanheira, [2026.12.27 16:15]
+correto
+
+Hermes, [2026.12.27 16:15]
+Ok
+
+Tortosa, [2026.12.27 16:15]
+cierto 🇪🇸💚
+
+RRego, [2026.12.27 16:15]
+ok
+
+Negrao, [2026.12.27 16:15]
+ok
+
+Kaue, [2026.12.27 16:15]
+ok
+
+Yolanda, [2026.12.27 16:15]
+certo
+
+João Batista, [2026.12.27 16:15]
+ok
+
+João Carlos, [2026.12.27 16:15]
+Ok
+
+Paulo, [2026.12.27 16:15]
+ok
+
+Iwurgue, [2026.12.27 16:15]
+ok
+
+Ana Cunha, [2026.12.27 16:15]
+certo
+
+Afonso Freitas, [2026.12.27 16:15]
+ok
+
+MBarber, [2026.12.27 16:15]
+Pk
+
+Dias, [2026.12.27 16:15]
+ok
+
+TIMI, [2026.12.27 16:15]
+Número da sorte de hoje:  698369 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Lucas Santos, [2026.12.27 16:15]
+Obrigado 🙏🏾
+
+Macedo, [2026.12.27 16:15]
+Ok
+
+Edu, [2026.12.27 16:15]
+ik
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/673eb2d9bbb84acf5345a4ea2ed90a2e816a03ea364b41847b193e69134ec9d4.png)
+[Contexto 2](../../assets/originals/7cbc11cab3510d797bf3dbe55aa4e3a3e047687e72488d20c7b38a5575ba5154.png)
+[Contexto 3](../../assets/originals/db7e41b7a68c6cb2925e001514242cc10fd84c71b6003c204c6840e77ac40358.png)
+[Contexto 4](../../assets/originals/9a65426b056d577ef2fcd192de9a8c3935d3eed3d10cc6e529a8c2975f668dff.png)
+[Contexto 5](../../assets/originals/a0ec02d37361cf2b0e603f6ec0134858fc608ff2c42e4d24176e5e52d380cc9e.png)
+[Contexto 6](../../assets/originals/1a1b97af006c3cb14406959011501f6950a2fe62a9eff80cfd463866fe3975a6.png)
+[Contexto 7](../../assets/originals/c703043f9e1cae97ef0f3e2bed3c30bd839517a2c9ab1e2083303145ddcab040.png)
+[Contexto 8](../../assets/originals/cb3b6373f580bb0ce2be7f79941b5f203954012f04f6eecc3a6582538e97a03f.png)
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/b4bcbfaea8048b2042a87ea1ac7443de94d07382dec1db4eb8f3de0bfa4178ce.png)
+
+```text
+Márcia Sacuienga, [2026.12.27 16:15]
+ok
+
+Fernanda, [2026.12.27 16:15]
+ok
+
+Laura, [2026.12.27 16:15]
+OK
+
+jeferson nascimento, [2026.12.27 16:15]
+Ok
+
+marylene, [2026.12.27 16:15]
+ok
+
+Teixeira, [2026.12.27 16:15]
+Ok
+
+Di@n@ Ferreir@💖, [2026.12.27 16:15]
+ok
+
+Mar, [2026.12.27 16:15]
+ok
+
+Joaquim, [2026.12.27 16:15]
+ok
+
+Telma, [2026.12.27 16:15]
+👏
+
+ANGELINA GOMEZ, [2026.12.27 16:15]
+😎
+
+joão miguel, [2026.12.27 16:15]
+ok
+
+Flora, [2026.12.27 16:15]
+ok
+
+Scila, [2026.12.27 16:15]
+Ok
+
+camelia, [2026.12.27 16:15]
+ok
+
+Diego, [2026.12.27 16:15]
+ok
+
+Vjevo, [2026.12.27 16:15]
+Nice
+
+Eduardo, [2026.12.27 16:15]
+ok
+
+Carmen, [2026.12.27 16:15]
+Ok
+
+castanheira, [2026.12.27 16:15]
+correto
+
+Hermes, [2026.12.27 16:15]
+Ok
+
+Tortosa, [2026.12.27 16:15]
+cierto 🇪🇸💚
+
+RRego, [2026.12.27 16:15]
+ok
+
+Negrao, [2026.12.27 16:15]
+ok
+
+Kaue, [2026.12.27 16:15]
+ok
+
+Yolanda, [2026.12.27 16:15]
+certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb3b6373f580bb0ce2be7f79941b5f203954012f04f6eecc3a6582538e97a03f.png)
+[Contexto 2](../../assets/originals/bc319a5123fc4b2e61e449975c5091f65e6098c6e0756eea3268db398f197bd0.png)
+[Contexto 3](../../assets/originals/8d0698796a94a983f26263a7da759ce65f02621bebdb8a0809a7ede7649af7c1.png)
+[Contexto 4](../../assets/originals/697fee785418ba9d4d83f9d82e7f25daf56365ee3969ee414e073be6b0c61a7c.png)
+[Contexto 5](../../assets/originals/43ecb62caf4410b68d65a9fa56fce6f90d785c75c7e714f881e34747e2a379a0.png)
+[Contexto 6](../../assets/originals/d8f445ec19a72e09897ca17f0fa2779ccb3903c4a7c012afb2ed1384ff42d140.png)
+[Contexto 7](../../assets/originals/e7ebab57742e40ff9256530dfddc11ce7b9415b5f5554b122be6e75bc7babf37.png)
+[Contexto 8](../../assets/originals/b4bcbfaea8048b2042a87ea1ac7443de94d07382dec1db4eb8f3de0bfa4178ce.png)
+
