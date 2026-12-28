@@ -20466,3 +20466,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e70f81a51ba5916b332f9938adbcd4c6522c9f354bf230d54045d1a18abdb5a8.png)
 [Contexto 8](../../assets/originals/6cc4c39a431e85c103c8d402fb465c6aba00b409757eb8fcc524e6f20fdd1589.png)
 
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/f5c7246116e47f8f995a8c20958f1e2cfa9e32430d73b16763028b47daaf4c13.png)
+
+```text
+TIMI, [2026.12.27 13:16]
+Número da sorte de hoje:  456192 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Joelma, [2026.12.27 13:16]
+ok
+
+Mary B., [2026.12.27 13:16]
+sim
+
+ANELIZA RODRIGUES, [2026.12.27 13:16]
+Ok
+
+Omar, [2026.12.27 13:16]
+Ok
+
+Nuno Afilhado, [2026.12.27 13:16]
+certo
+
+Alis, [2026.12.27 13:16]
+ok
+
+Hernani, [2026.12.27 13:16]
+ok
+
+Natalya 🌺, [2026.12.27 13:16]
+ok
+
+Iolanda Gomes, [2026.12.27 13:16]
+ok
+
+Wilson, [2026.12.27 13:16]
+Ok
+
+Drica, [2026.12.27 13:16]
+Ok
+
+Lisa, [2026.12.27 13:16]
+Ok
+
+Afelhado, [2026.12.27 13:16]
+OK
+
+TIMI, [2026.12.27 13:16]
+Número da sorte de hoje:  456192 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+ricardo, [2026.12.27 13:16]
+Ok
+
+Leituga, [2026.12.27 13:16]
+certo
+
+Matilde, [2026.12.27 13:16]
+ok
+
+nuñez, [2026.12.27 13:16]
+ok
+
+Daniel Moura, [2026.12.27 13:16]
+Ok
+
+PADRINHO, [2026.12.27 13:16]
+Pois sim sim
+
+Luciane, [2026.12.27 13:16]
+Ok
+
+carina almada, [2026.12.27 13:16]
+obrigada
+
+Marcelino, [2026.12.27 13:16]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6cc4c39a431e85c103c8d402fb465c6aba00b409757eb8fcc524e6f20fdd1589.png)
+[Contexto 2](../../assets/originals/34d8555ae662d5d3aafcf3de2bb0c22492948cfc2bc01602f98e488921d448f7.png)
+[Contexto 3](../../assets/originals/eec28d62842f8f0626877d15f1a8c4a24161fb3118d0cb6cb03e95b2a78af356.png)
+[Contexto 4](../../assets/originals/8991ccb42d60d66f7eead5bca07c9a986756b32a6bcbcccc3b8dbd944162a1a4.png)
+[Contexto 5](../../assets/originals/d67f9cf552b4c96eaddd81d940b309350a3f78a22d0df2e2e5b4081c450c8341.png)
+[Contexto 6](../../assets/originals/41e97e68097ff6b236884016ddda3a048adf93dc966c67f688addbc8dadacbcd.png)
+[Contexto 7](../../assets/originals/adc89d668db0f226962a5075c1835c1e5adc708f493154f84fa9508c11aa66bf.png)
+[Contexto 8](../../assets/originals/f5c7246116e47f8f995a8c20958f1e2cfa9e32430d73b16763028b47daaf4c13.png)
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/d189b6a9ad527ffd634020c40ba02ffeaef3ced888fcd48b4d899f3cb0fb182d.png)
+
+```text
+Wlad Pires, [2026.12.27 13:16]
+ok
+
+Paulo, [2026.12.27 13:16]
+ok
+
+Pedro Bureman, [2026.12.27 13:16]
+Ok
+
+Ilto, [2026.12.27 13:16]
+ok
+
+Anna, [2026.12.27 13:16]
+ok
+
+jucilene, [2026.12.27 13:16]
+ok
+
+Mónica, [2026.12.27 13:16]
+Ok
+
+Ana Cunha, [2026.12.27 13:16]
+ok
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.27 13:16]
+excelente oportunidade
+
+joao, [2026.12.27 13:16]
+Está bem boss
+
+Rogerio, [2026.12.27 13:16]
+ok
+
+Miguel Silva, [2026.12.27 13:16]
+Ok
+
+Sergio Santos, [2026.12.27 13:16]
+ok
+
+João silva, [2026.12.27 13:16]
+ok
+
+TIMI, [2026.12.27 13:16]
+Número da sorte de hoje:  456192 
+
+Número da sorte especial de hoje: xx.92=10 USDT
+
+Joelma, [2026.12.27 13:16]
+ok
+
+Mary B., [2026.12.27 13:16]
+sim
+
+ANELIZA RODRIGUES, [2026.12.27 13:16]
+Ok
+
+Omar, [2026.12.27 13:16]
+Ok
+
+Nuno Afilhado, [2026.12.27 13:16]
+certo
+
+Alis, [2026.12.27 13:16]
+ok
+
+Hernani, [2026.12.27 13:16]
+ok
+
+Natalya 🌺, [2026.12.27 13:16]
+ok
+
+Iolanda Gomes, [2026.12.27 13:16]
+ok
+
+Wilson, [2026.12.27 13:16]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3db7924944b3d27066fcff6e9a12b10f235893c8b2c43369aac19b34130558be.png)
+[Contexto 2](../../assets/originals/547d27dfebb9727a2c792149ae76c52071c1ce7f97dafc7e6a8fc22d0cc63192.png)
+[Contexto 3](../../assets/originals/d414493ae80dc3211b74369d0c81deff7ec68e9d6e4322416cf653118b540b7f.png)
+[Contexto 4](../../assets/originals/8c81443015cb5ee6157763eee17e1492bb42bac2f535cef0f949a9b9a7878aff.png)
+[Contexto 5](../../assets/originals/2b16b7a99a812be91aa4da32b0090fffeeb6fbb71fb660ea84e9eb253b52d227.png)
+[Contexto 6](../../assets/originals/414a57e610bb1ceb56a326e82e1caa9ac01ce6dfec24f218d8daa9a75f3c3d54.png)
+[Contexto 7](../../assets/originals/9371b7f8a2cdf7ae4cf74a758b2dcaf90f4c2eb0ad066bd446977cffd606e011.png)
+[Contexto 8](../../assets/originals/d189b6a9ad527ffd634020c40ba02ffeaef3ced888fcd48b4d899f3cb0fb182d.png)
+
