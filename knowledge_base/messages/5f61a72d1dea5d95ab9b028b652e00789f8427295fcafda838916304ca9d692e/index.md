@@ -8320,3 +8320,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/313ed4ee40cecad96e627b6d52dc2d45aa1d43a2a33c204cec2390c892ada5a9.png)
 [Contexto 8](../../assets/originals/e45fad28bfcce87b6894c7b5040ad6b5f067ac4173cec5d132e7a06c583ff928.png)
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/aee85057b47b31480ff0cedb3114e15ac0a9e4113aa13059d91750a9d5f39906.png)
+
+```text
+Catarina, [2026.12.27 17:23]
+[ Foto ]
+
+Catarina, [2026.12.27 17:25]
+Já carreguei 100 USDT na conta TIMI do meu familiar. Dentro de momentos já pode experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois, ao completar a diferença e comprar o equipamento T4 para se juntar à TIMI, fica muito vantajoso. 😜
+
+Fénix Infinity, [2026.12.27 17:26]
+Fantástico Ricki.
+Parabéns.
+Continuação de muito sucesso.
+👍🏻😉😘
+
+Fénix Infinity, [2026.12.27 17:27]
+Isso foi excelente Gabriel
+Parabéns 
+👍🏻😉😘
+
+Fénix Infinity, [2026.12.27 17:28]
+Top Bia.
+Isso é muito bom.
+Parabéns.
+👍🏻😉😘
+
+Justina, [2026.12.27 17:30]
+boa tarde 😘
+
+Aires, [2026.12.27 17:30]
+[ Foto ]
+
+Aires, [2026.12.27 17:31]
+Um novo membro acabou de aderir aos três dias da TIMI
+
+Carla, [2026.12.27 17:32]
+Ajudei o meu amigo a comprar o equipamento T5. Ele ficou muito contente por finalmente se ter juntado à TIMI como parceiro TIMI, e eu também ganhei oportunidades de sorteio.
+
+Carla, [2026.12.27 17:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58f8375c6b478f43aa8ce96c2c7d87e00c7afa3ebcd574b5eb9f4c40639607be.png)
+[Contexto 2](../../assets/originals/00b2a2e8b25a7826ccdc508bb5e942ecba7e0cb888b7d6b15262dcd3f6156801.png)
+[Contexto 3](../../assets/originals/50f34cd2cf95e867f3a0227d8c3cf4381fbf73a88f12e6b1519c9c3efd5468a9.png)
+[Contexto 4](../../assets/originals/a3ae00100c904440ca7b60615d7b9a2811d96d6a299439a7f2886d61f1cb1c2d.png)
+[Contexto 5](../../assets/originals/e7e9691da881327b9cdf21c7967e8292ac339c9e53fcffc0dcb18f0c8f3912f9.png)
+[Contexto 6](../../assets/originals/c5ee885d1690005eafb80459b11ffe1fcfe56b210e5f040e7187b9473372680a.png)
+[Contexto 7](../../assets/originals/1b9120a2ca9917917a026b0c1ff225f2d151652e74bc7b93cc27c5a7e01a32bd.png)
+[Contexto 8](../../assets/originals/9e0cdda192aed6d0ecb329dffc77c579eb5c94d5c20ac78ee5df602fb2822327.png)
+[Contexto 9](../../assets/originals/e777f596964a2e47429023f41cbc1d913d5f30432730f3e2d61ee983c0456b0d.png)
+[Contexto 10](../../assets/originals/f964e83febac0c71087c83b8aff3d3534a129e4536ae89d5761ef950daecabd8.png)
+[Contexto 11](../../assets/originals/aee85057b47b31480ff0cedb3114e15ac0a9e4113aa13059d91750a9d5f39906.png)
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/8e941d4c8f0c27e26acc62f64f14eb875d0aa94162fd91edb642c31a24508913.png)
+
+```text
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:20]
+[ Foto ]
+
+Gabriel, [2026.12.27 17:21]
+Obrigado TIMI ganhei 350 USDT neste sorteio
+
+Catarina, [2026.12.27 17:23]
+[ Foto ]
+
+Catarina, [2026.12.27 17:25]
+Já carreguei 100 USDT na conta TIMI do meu familiar. Dentro de momentos já pode experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT. Depois, ao completar a diferença e comprar o equipamento T4 para se juntar à TIMI, fica muito vantajoso. 😜
+
+Fénix Infinity, [2026.12.27 17:26]
+Fantástico Ricki.
+Parabéns.
+Continuação de muito sucesso.
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aee85057b47b31480ff0cedb3114e15ac0a9e4113aa13059d91750a9d5f39906.png)
+[Contexto 2](../../assets/originals/f55940b7d83ebc9d0aa4e2b6a2710f893aacedb553ae8a0b576397a8589656c1.png)
+[Contexto 3](../../assets/originals/057b18785d6746f2e8a53a86245b14bfbd50bbcd0694cbd868cb2687bb22ed09.png)
+[Contexto 4](../../assets/originals/8fe0c974b533016a17a81a93e44698f0874a585cde5494c92282c591fa7cb74c.png)
+[Contexto 5](../../assets/originals/cd01865ed78a15083c914d4851e5ca2a0b1a8f22fdec1c23eef4ab6a49732b06.png)
+[Contexto 6](../../assets/originals/68b6f0c112f54beff5a9bae10d855c38d9614b704e34ff12541cd205bb3f4357.png)
+[Contexto 7](../../assets/originals/fd4637fba48076e1ddc90c81051a9c557ef466ad12e56e4e40e859ca38646350.png)
+[Contexto 8](../../assets/originals/8e941d4c8f0c27e26acc62f64f14eb875d0aa94162fd91edb642c31a24508913.png)
+
