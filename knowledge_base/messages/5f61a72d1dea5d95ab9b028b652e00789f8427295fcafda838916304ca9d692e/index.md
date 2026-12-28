@@ -12944,3 +12944,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a619eb0b0874c88e676babec270ad0128d2511ffd5c1cc7f932fc4cb1a264b86.png)
 [Contexto 8](../../assets/originals/2bff143d9237fe83b4c72a6729ad8823ef5b1d94edc6e83bb96b5244a71d0cbb.png)
 
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/e1a73a116bc2882af04cd1e778b63e244b6b0ba41480991d79fd05364d2a5b48.png)
+
+```text
+Tania Sanches, [2026.12.27 16:13]
+c
+
+Flávio Oliveira, [2026.12.27 16:13]
+todas
+
+Nathy40, [2026.12.27 16:13]
+b
+
+Lucas, [2026.12.27 16:13]
+B
+
+rosi, [2026.12.27 16:13]
+b
+
+Claudia Carvalho, [2026.12.27 16:13]
+Todos
+
+castanheira, [2026.12.27 16:13]
+b
+
+Afonso Freitas, [2026.12.27 16:13]
+b
+
+Denis Cabral, [2026.12.27 16:13]
+B
+
+Pedro, [2026.12.27 16:13]
+c
+
+OC, [2026.12.27 16:13]
+Todas elas
+
+Guilherme, [2026.12.27 16:13]
+b
+
+Carlos Brandão, [2026.12.27 16:13]
+b
+
+Yolanda, [2026.12.27 16:13]
+B
+
+figueira, [2026.12.27 16:13]
+b
+
+MJ Pires, [2026.12.27 16:13]
+B
+
+Mily, [2026.12.27 16:13]
+C
+
+Anabela Pires, [2026.12.27 16:13]
+C
+
+Sergio Santos, [2026.12.27 16:13]
+B
+
+Tiago Vila Nova, [2026.12.27 16:13]
+B
+
+monteiro dos reis, [2026.12.27 16:13]
+c
+
+costa, [2026.12.27 16:13]
+A
+
+Alicia, [2026.12.27 16:13]
+C
+
+Jesus, [2026.12.27 16:13]
+A
+
+ira, [2026.12.27 16:13]
+c
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bff143d9237fe83b4c72a6729ad8823ef5b1d94edc6e83bb96b5244a71d0cbb.png)
+[Contexto 2](../../assets/originals/391784547a62294a02443bbd45bc5d1da492e2e77874d05e9ccb66950ff84ecb.png)
+[Contexto 3](../../assets/originals/68b8921a05ee2e6a0a3877d302480ba99f2313600c87f407eaa525384209bbac.png)
+[Contexto 4](../../assets/originals/85294da03350ce9ae545a618e694d7eda3f8ef8c9e00baa5585ad83d6d7f9015.png)
+[Contexto 5](../../assets/originals/1c37f333c95cd7a2ff9b75fad79f08fb1d16c5e4800ec9832809ccddb615a3c9.png)
+[Contexto 6](../../assets/originals/ba2e2beb662017b5ac5968d3b27efa70ec12c42efd16a656929bcda6ca6696e2.png)
+[Contexto 7](../../assets/originals/0c7bd3d016634305b12880b52da3a2404081f11a53c6f4973f8b88121d2bb7b8.png)
+[Contexto 8](../../assets/originals/e1a73a116bc2882af04cd1e778b63e244b6b0ba41480991d79fd05364d2a5b48.png)
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/e7c1316fd1dcfcebcefadcb783bf5feb678e5c50ac6ff5225cea05a467cbe99f.png)
+
+```text
+Bruno Ribeiro, [2026.12.27 16:13]
+b
+
+Neto, [2026.12.27 16:13]
+a
+
+iris, [2026.12.27 16:13]
+a
+
+Oliveira, [2026.12.27 16:13]
+Todas
+
+Patricia A, [2026.12.27 16:13]
+A
+
+Carmen, [2026.12.27 16:13]
+Todas
+
+Max, [2026.12.27 16:13]
+c
+
+Dinis, [2026.12.27 16:13]
+c
+
+sousa, [2026.12.27 16:13]
+A e C
+
+Agnalda, [2026.12.27 16:13]
+B
+
+Cla, [2026.12.27 16:13]
+c
+
+MBarber, [2026.12.27 16:13]
+C
+
+thays, [2026.12.27 16:13]
+C
+
+Felipe TIMI 🇧🇷, [2026.12.27 16:13]
+todas as respostas
+
+Josi, [2026.12.27 16:13]
+a
+
+Tania Sanches, [2026.12.27 16:13]
+c
+
+Flávio Oliveira, [2026.12.27 16:13]
+todas
+
+Nathy40, [2026.12.27 16:13]
+b
+
+Lucas, [2026.12.27 16:13]
+B
+
+rosi, [2026.12.27 16:13]
+b
+
+Claudia Carvalho, [2026.12.27 16:13]
+Todos
+
+castanheira, [2026.12.27 16:13]
+b
+
+Afonso Freitas, [2026.12.27 16:13]
+b
+
+Denis Cabral, [2026.12.27 16:13]
+B
+
+Pedro, [2026.12.27 16:13]
+c
+
+OC, [2026.12.27 16:13]
+Todas elas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1a73a116bc2882af04cd1e778b63e244b6b0ba41480991d79fd05364d2a5b48.png)
+[Contexto 2](../../assets/originals/dc7d625d1cba889189ea072f68b1d269efbf3b8c2a89b1db95aabcf15f16fe57.png)
+[Contexto 3](../../assets/originals/58bac103f1461b6dc1afe3d86116e59fc0cc5541fecc4806ec6008257c566278.png)
+[Contexto 4](../../assets/originals/e95034200ea0b7bf5d6deaf5913cbc96b05dafa29d54c7eba110d490edb40ba5.png)
+[Contexto 5](../../assets/originals/a40485a2999338b18f4e2f53679fc79d9b29fbf8ec26beba17921ceeef056153.png)
+[Contexto 6](../../assets/originals/5d08c6487dc8d83625da723a2d10a87c5ca4dbc2e74663e75bbd45bccd084383.png)
+[Contexto 7](../../assets/originals/ae9aaa75aa9ec8b2378c4b02bbf8b710a27197cf047fe2d1c1d43e2f49ecebe4.png)
+[Contexto 8](../../assets/originals/e7c1316fd1dcfcebcefadcb783bf5feb678e5c50ac6ff5225cea05a467cbe99f.png)
+
