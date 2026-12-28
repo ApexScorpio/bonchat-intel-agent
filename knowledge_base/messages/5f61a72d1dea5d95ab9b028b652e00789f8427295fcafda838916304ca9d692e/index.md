@@ -13129,3 +13129,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae9aaa75aa9ec8b2378c4b02bbf8b710a27197cf047fe2d1c1d43e2f49ecebe4.png)
 [Contexto 8](../../assets/originals/e7c1316fd1dcfcebcefadcb783bf5feb678e5c50ac6ff5225cea05a467cbe99f.png)
 
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/cf6d30783e698cb92e1108f0b1da5cd990f90515811f55c7751dcc00e6e05185.png)
+
+```text
+Yolanda, [2026.12.27 16:12]
+[ Foto ]
+
+Lorenzo, [2026.12.27 16:12]
+teo
+
+TIMI, [2026.12.27 16:12]
+Acredito que muitos parceiros que se juntam à TIMI esperam obter um rendimento extra através do seu próprio esforço e melhorar as condições de vida da família.
+
+TIMI, [2026.12.27 16:12]
+Se no futuro puder obter todos os meses este rendimento estável da TIMI, o que gostaria mais de fazer?
+
+TIMI, [2026.12.27 16:13]
+A. Melhorar as condições de vida dos seus pais?
+B. Aliviar a pressão da renda e das contas da família?
+C. Ter mais tempo para estar com a família?
+
+Ferr.:, [2026.12.27 16:13]
+C
+
+Bruna de Lima, [2026.12.27 16:13]
+B
+
+melo, [2026.12.27 16:13]
+c
+
+Paula Ferreira, [2026.12.27 16:13]
+B
+
+Bruno Ribeiro, [2026.12.27 16:13]
+b
+
+Neto, [2026.12.27 16:13]
+a
+
+iris, [2026.12.27 16:13]
+a
+
+Oliveira, [2026.12.27 16:13]
+Todas
+
+Patricia A, [2026.12.27 16:13]
+A
+
+Carmen, [2026.12.27 16:13]
+Todas
+
+Max, [2026.12.27 16:13]
+c
+
+Dinis, [2026.12.27 16:13]
+c
+
+sousa, [2026.12.27 16:13]
+A e C
+
+Agnalda, [2026.12.27 16:13]
+B
+
+Cla, [2026.12.27 16:13]
+c
+
+MBarber, [2026.12.27 16:13]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7c1316fd1dcfcebcefadcb783bf5feb678e5c50ac6ff5225cea05a467cbe99f.png)
+[Contexto 2](../../assets/originals/ef1acba5f5e1dd50ec222efe596f03fdaf877d4caff2120fc82dc1b979820e4b.png)
+[Contexto 3](../../assets/originals/43d7cf3c606ff55c0339affff86e1281290875ec40e57bfb2a42c4e113ac5d11.png)
+[Contexto 4](../../assets/originals/52d7568efa850600fbd8a32d2bb1de3ea4a96a0edc7bd139c06c867a4114c469.png)
+[Contexto 5](../../assets/originals/0f8a90f8542384d3e4886d0e027eedf6ef082f6d10c9cd6a3b1acede1196a347.png)
+[Contexto 6](../../assets/originals/b35edb42242d4c55c0c3b329a0f264bdb69e0da8f4955ef830901327e5b15b79.png)
+[Contexto 7](../../assets/originals/2815834f5b290c292e583df88bf0e91a0195c746faa56bc71c881de80512d062.png)
+[Contexto 8](../../assets/originals/cf6d30783e698cb92e1108f0b1da5cd990f90515811f55c7751dcc00e6e05185.png)
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/d0b89110fe828eef776c69bf9e9abcf47ef41fb96be284d21da513c5c5e188b2.png)
+
+```text
+Ferr.:, [2026.12.27 16:12]
+[ Foto ]
+
+vania, [2026.12.27 16:12]
+James Vick
+
+Miranda, [2026.12.27 16:12]
+Alexei.
+
+RICKI PIRI, [2026.12.27 16:12]
+[ Foto ]
+
+Yolanda, [2026.12.27 16:12]
+[ Foto ]
+
+Lorenzo, [2026.12.27 16:12]
+teo
+
+TIMI, [2026.12.27 16:12]
+Acredito que muitos parceiros que se juntam à TIMI esperam obter um rendimento extra através do seu próprio esforço e melhorar as condições de vida da família.
+
+TIMI, [2026.12.27 16:12]
+Se no futuro puder obter todos os meses este rendimento estável da TIMI, o que gostaria mais de fazer?
+
+TIMI, [2026.12.27 16:13]
+A. Melhorar as condições de vida dos seus pais?
+B. Aliviar a pressão da renda e das contas da família?
+C. Ter mais tempo para estar com a família?
+
+Ferr.:, [2026.12.27 16:13]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6592171df549b348e54b2660195605a68fc7a0f9e4ecc0f707ffee1c38c94fd.png)
+[Contexto 2](../../assets/originals/d6dd368352edb0a8244d22a517e33d22142b7b77366e2a4cbc7d5780d806eac3.png)
+[Contexto 3](../../assets/originals/b858c217122ea88bd8ac8816a685f4be1599f66747a172157b7dc2d60a184054.png)
+[Contexto 4](../../assets/originals/f8d2d69ed453cfa13dfef87f1cc771aa579093e402e92ca859b9bf5ef6429977.png)
+[Contexto 5](../../assets/originals/95efddc8c19ce3bbcff56fc46e92915c902257de669f9ff832303d4acc6c1849.png)
+[Contexto 6](../../assets/originals/27d92b3d70130716f2a46f20bdd1f23e8210fd208fb1b67d0fbbc413e48d2b6f.png)
+[Contexto 7](../../assets/originals/50f07360c12bd3272872ba28ae57a89289012c6e25ac1da002d74262498992d5.png)
+[Contexto 8](../../assets/originals/d0b89110fe828eef776c69bf9e9abcf47ef41fb96be284d21da513c5c5e188b2.png)
+
