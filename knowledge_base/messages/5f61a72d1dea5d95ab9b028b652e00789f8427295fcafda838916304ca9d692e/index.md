@@ -7266,3 +7266,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50e0ea118d97d08458b23be75d91b10ea9ca86839d346c593946118f05b075c1.png)
 [Contexto 8](../../assets/originals/3a504026990bb831f1ca84435d13aa6b7b3ced2ea4f4113c100acd291f55eec8.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/0b5009859f415503ae5c4e35d698eff310575df9f401b83df0996b7124f5c96c.png)
+
+```text
+Soares, [2026.12.27 18:45]
+pouco
+
+Madalena, [2026.12.27 18:47]
+[ Vídeo ]
+
+Miguel, [2026.12.27 18:47]
+Hoje também vou ajudar membros da equipa a comprar produtos do centro comercial
+
+Madalena, [2026.12.27 18:48]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Fernandes, [2026.12.27 18:50]
+James eu te mandei mensagem no privado.
+
+Lilly, [2026.12.27 18:51]
+Olá como é que funciona isso?
+
+Leo Olive, [2026.12.27 18:53]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 18:53]
+Precisas de ajudar o teu amigo a comprar um dispositivo para obter oportunidades de sorteio
+
+Lucas Passos, [2026.12.27 18:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a845d4a5f6eb78cf9a28e8e8b3c04c0ea06b001720f5d2556189c8c076d2f2e7.png)
+[Contexto 2](../../assets/originals/5dbf9a0a3388d39e190daf6221daca0aeb36a0e78dc821cfb871776165d4caaa.png)
+[Contexto 3](../../assets/originals/9af8f174f0de2b22304012cbe9d033cf1033e5ca96a3dd20edff206a4a727e09.png)
+[Contexto 4](../../assets/originals/fd77d3e13e160e7f02e3d66d187a189f3143c7abbe6eecc9ef4cc0747d69ce8b.png)
+[Contexto 5](../../assets/originals/aec8f2a7c34cc768241b8d3fce6e4f45cda569d035f6f1d8f76a1965c1a95b90.png)
+[Contexto 6](../../assets/originals/5c24f2b071fefd6a74d26f1e489bca7da61b73f729efb1f9b70dc041a56c3c8d.png)
+[Contexto 7](../../assets/originals/fd1dc7e26c241689c01fb41cd3ef81fd110901c38f47385d9eae7b84c6fdaf25.png)
+[Contexto 8](../../assets/originals/0b5009859f415503ae5c4e35d698eff310575df9f401b83df0996b7124f5c96c.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/96d8d4b631eb2ea0c2f1a07e20e9821388204768d8058046d9632867eb2f4df3.png)
+
+```text
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Sol, [2026.12.27 18:39]
+Parabéns 👏👏
+
+Madalena, [2026.12.27 18:39]
+[ Foto ]
+
+Nadisonc7, [2026.12.27 18:42]
+boa tarde
+
+Aires, [2026.12.27 18:42]
+[ Foto ]
+
+Aires, [2026.12.27 18:42]
+Ajudei um membro da equipa a carregar para comprar no MALL
+
+Soares, [2026.12.27 18:45]
+pouco
+
+Madalena, [2026.12.27 18:47]
+[ Vídeo ]
+
+Miguel, [2026.12.27 18:47]
+Hoje também vou ajudar membros da equipa a comprar produtos do centro comercial
+
+Madalena, [2026.12.27 18:48]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Fernandes, [2026.12.27 18:50]
+James eu te mandei mensagem no privado.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65673b39e1f9c3c7caf9d7c749e08693c587bf75c827b35d65a5863c90140ba7.png)
+[Contexto 2](../../assets/originals/2a436f97dda226d6109cbf861ec8da28770bb200faf483e9dff5d19c0b8a11cb.png)
+[Contexto 3](../../assets/originals/d1df7ef4ba02bb3afd32a07bf2c94acdde364fbfab36d8a2ef748e9cc1ac815a.png)
+[Contexto 4](../../assets/originals/4648d2a255968043bbad2dfa6d6fdcca8f925b12936e536933d9ff88603844c9.png)
+[Contexto 5](../../assets/originals/343b6d0acede60ee46032cb7e78d74c31668b73051ae2b3214927b55805c1920.png)
+[Contexto 6](../../assets/originals/23ba1e106d9af408dc7afa6cd5d1753f62dbfb7c28fd7f99289a445b95a407e0.png)
+[Contexto 7](../../assets/originals/971f02de2557f85535461d4b611cc4d0d044e924502790ae790ebd9a1b685595.png)
+[Contexto 8](../../assets/originals/96d8d4b631eb2ea0c2f1a07e20e9821388204768d8058046d9632867eb2f4df3.png)
+
