@@ -580,3 +580,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fa18cd0e4c323f6699a25338dd4b1dd1b98bf1ecbdf56cecad4badb2a8962ab.png)
 [Contexto 8](../../assets/originals/89b5c41f6e33abbcbc5156ec84671ff97a774f341181fbc636348b2f11d84edc.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/875fb3bbf653ce3343d33fbdfc3b7c41df87e93322506f0da4a024899c2eddfc.png)
+
+```text
+Nelson Ramos, [2026.12.27 21:37]
+boa noite a todos vou descansar amanhã e dia de trabalho
+
+Márcia Pereira, [2026.12.27 21:37]
+Exemplo : 
+
+se a matilde, a joaquina e o Leandro metem timi006 
+mas meteram os tres a mesma hora eu vou validar quem caiu o primeiro comentario.
+
+ se a matilde mete timioo6 as 21h20
+se a joaquina mete timi006 as 21h20 
+se o leandro mete timi006 as 21h20 
+
+
+ eu não tenho culpa, eu vou e as meninas vamos contabilizar o primeiro comentario que será da Matilde...
+
+
+
+conseguem perceber ??
+
+Avelina Cobn8, [2026.12.27 21:37]
+Bom descanso a todos
+
+Márcia Pereira, [2026.12.27 21:38]
+mas são os participantes que escolhem o numero meu senhor
+
+Adelino Sousa, [2026.12.27 21:38]
+Desculpem a minha honestidade, mas este tipo de sorteio assim, não faz sentido.
+
+carla, [2026.12.27 21:39]
+São regras
+
+Adelino Sousa, [2026.12.27 21:39]
+Pois, mas os números só vão até 100 e nós somos certamente muitos mais
+
+Fernanda, [2026.12.27 21:39]
+tem  uma santa noite
+
+Inês, [2026.12.27 21:39]
+[ Foto ]
+
+Ediney007, [2026.12.27 21:39]
+boa noite
+
+Inês, [2026.12.27 21:40]
+Consegui convidar a minha família para se tornar parceira TIMI e ter o equipamento T4. Também recebi a recompensa da comissão de convite.
+
+Márcia Pereira, [2026.12.27 21:40]
+em relação a isso no proximo domingo os numeros vão ser ate 300 não se preocupem, eu e o theodore ja falamos sobre isso.
+
+Denis Cabral, [2026.12.27 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89b5c41f6e33abbcbc5156ec84671ff97a774f341181fbc636348b2f11d84edc.png)
+[Contexto 2](../../assets/originals/f067237b894660697a148345ee238a0fde3f4b16826dfeb9a4005244ebee13ae.png)
+[Contexto 3](../../assets/originals/ca259ce4f9cd259e43c5ba234f5e7802b42fc206b2e181c08b846c263db13efa.png)
+[Contexto 4](../../assets/originals/1f7bb2174ac4c5ee91743a4c15fd2d2d2915256bba7a4dbe1b8ce8eab9037029.png)
+[Contexto 5](../../assets/originals/53d2b5f409f41b603a0d3b2c9afa1ba7db305be3854c9570099a56820abcaf92.png)
+[Contexto 6](../../assets/originals/3e494392e86e434d5f805f59124db84067d990af6798830108854bce871c5f48.png)
+[Contexto 7](../../assets/originals/9ceb45f3e6c80fed3ffe812a2c75ee4770425c324b6569b7d8ed3d7b616aa9f9.png)
+[Contexto 8](../../assets/originals/875fb3bbf653ce3343d33fbdfc3b7c41df87e93322506f0da4a024899c2eddfc.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/595d721b8ce626d1091bac7ac3db09e903f1a89295a7df0a1f9e613d096028af.png)
+
+```text
+Alexandra, [2026.12.27 21:35]
+ok 
+obrigada Richar
+
+Igor, [2026.12.27 21:35]
+Pois é sim ganha quem pode
+
+Aliona, [2026.12.27 21:36]
+Boa noite pessoal
+
+Martim, [2026.12.27 21:36]
+Se houver algum problema, dá feedback a tempo, assim o Theodore consegue resolver melhor.
+
+Sandra sousa, [2026.12.27 21:36]
+boa noite
+
+Richar, [2026.12.27 21:36]
+de nada 🤗
+
+Clara, [2026.12.27 21:36]
+boa noite a todas
+
+Aline, [2026.12.27 21:36]
+Para a Marcia não faz diferença quem ganha ou perde. O dinheiro não vai pra ela, nem para nós. Fique descansado.
+
+Faria, [2026.12.27 21:36]
+boa noite 💤💤
+
+joao pedro, [2026.12.27 21:37]
+Boa noite a todos
+
+Adelino Sousa, [2026.12.27 21:37]
+Todos os participante deveriam ter direito a escolher um número que sai da lista à medida que o número é escolhido e depois seria feito o sorteio... Assim seria mais justo. Eu escolhi o TIMI100 e não ganhei nada!...
+
+Nelson Ramos, [2026.12.27 21:37]
+boa noite a todos vou descansar amanhã e dia de trabalho
+
+Márcia Pereira, [2026.12.27 21:37]
+Exemplo : 
+
+se a matilde, a joaquina e o Leandro metem timi006 
+mas meteram os tres a mesma hora eu vou validar quem caiu o primeiro comentario.
+
+ se a matilde mete timioo6 as 21h20
+se a joaquina mete timi006 as 21h20 
+se o leandro mete timi006 as 21h20 
+
+
+ eu não tenho culpa, eu vou e as meninas vamos contabilizar o primeiro comentario que será da Matilde...
+
+
+
+conseguem perceber ??
+
+Avelina Cobn8, [2026.12.27 21:37]
+Bom descanso a todos
+
+Márcia Pereira, [2026.12.27 21:38]
+mas são os participantes que escolhem o numero meu senhor
+
+Adelino Sousa, [2026.12.27 21:38]
+Desculpem a minha honestidade, mas este tipo de sorteio assim, não faz sentido.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/875fb3bbf653ce3343d33fbdfc3b7c41df87e93322506f0da4a024899c2eddfc.png)
+[Contexto 2](../../assets/originals/9b69e2214071e229f501afe267e13f4fde3662e9e988d772021d8e97e6e8446f.png)
+[Contexto 3](../../assets/originals/e95bb9491556bb36b691fd7ec4851a4c9c4abeab4fda71a86054060a674c64f2.png)
+[Contexto 4](../../assets/originals/b70b2fedff61821e7c431b8154b2d8f03206e0bb50803fc41ecf911b6ee17317.png)
+[Contexto 5](../../assets/originals/54e33fa79b958203a2575174d6edf955c9172d25042058d87010790058f03a71.png)
+[Contexto 6](../../assets/originals/21a5f9d003386b38f6d7ec02e571bc2b7218a0f71d66c258e8c8ac8affbb2b8e.png)
+[Contexto 7](../../assets/originals/3e4a93e4003176db3327678d9a4d134bb52908bc7881f60ba0613a960810902f.png)
+[Contexto 8](../../assets/originals/595d721b8ce626d1091bac7ac3db09e903f1a89295a7df0a1f9e613d096028af.png)
+
