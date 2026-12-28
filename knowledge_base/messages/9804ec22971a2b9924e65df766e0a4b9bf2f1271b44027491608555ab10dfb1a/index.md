@@ -18900,3 +18900,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7ee8b964eb18c812b04fd37ed3d1e7d68566337ab575572e66d4acbdd8180ba.png)
 [Contexto 8](../../assets/originals/1f307d72f4fd1f2a67026339b6d3000df51e7bf2cf9f3c5930743b2f05814c8a.png)
 
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/2d23957cc421c97161e46686977c37bcf8143ddf0b1deb9e9e840bd7c0884c3f.png)
+
+```text
+Lucas Passos, [2026.12.27 13:32]
+Pergunta ao teu gestor no grupo estão colegas de gestores diferentes
+
+EDILSON AMORIM, [2026.12.27 13:32]
+Bom fiz alguns
+
+EDILSON AMORIM, [2026.12.27 13:32]
+obrigado
+
+marquinho, [2026.12.27 13:33]
+bom dia
+
+TIMI, [2026.12.27 13:33]
+[ Foto ]
+
+TIMI, [2026.12.27 13:33]
+🎁 As boas festas precisam da participação e partilha de todos!
+
+🌟 Vamos enviar presentes de Natal aos amigos e partilhar momentos de alegria!
+
+❤️ Que a TIMI seja uma bela plataforma que une amizades e transmite carinho!
+
+EDILSON AMORIM, [2026.12.27 13:33]
+Nesta segunda creio q terei exito em colocar um amigo.
+
+marquinho, [2026.12.27 13:33]
+bom dia
+
+janete, [2026.12.27 13:33]
+bom dia
+
+Olivia, [2026.12.27 13:33]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 13:34]
+❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f307d72f4fd1f2a67026339b6d3000df51e7bf2cf9f3c5930743b2f05814c8a.png)
+[Contexto 2](../../assets/originals/f558fae5cd324923e0a9184ad943695d713951e237ed854b20dfd7f9bec61af3.png)
+[Contexto 3](../../assets/originals/4351195b96ef1450ee1498be887a2c733b38fb704bdaecfdd50a18f5544c833e.png)
+[Contexto 4](../../assets/originals/a0b9f462eb7c89a72c373f778addae02d204bce7bf5dbd9c5b1e6817f7d52055.png)
+[Contexto 5](../../assets/originals/3dbf68600f174642525a6fece17611c08a161d2e64681e4ee6e54c69f857240c.png)
+[Contexto 6](../../assets/originals/bd5626579b393f23231d5256be0cbb0f9947941ecbff7c2b892a9d5ad67f8d86.png)
+[Contexto 7](../../assets/originals/0f769f22778adc59bd0309a4af60370242986d15348ae54d87c23a76e6cba2cd.png)
+[Contexto 8](../../assets/originals/2d23957cc421c97161e46686977c37bcf8143ddf0b1deb9e9e840bd7c0884c3f.png)
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/e0f8eeab8fb2697cedc8e8f7e09503cdacb13ac4efd9b53e7ffd8bfdab3a3f21.png)
+
+```text
+Miguel Silva, [2026.12.27 13:29]
+Mas está errado, pessoas que partilham o código para outras pessoas que não assistem a reuniões, é tirar hipóteses a pessoas que assistem.
+
+É apenas uma opinião.
+
+henrique, [2026.12.27 13:29]
+[ Arquivo : Captura de Tela 2026-12-27 à(s) 10.26.53.png ]
+
+Daniel, [2026.12.27 13:30]
+Sou o Daniel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1055 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+EDILSON AMORIM, [2026.12.27 13:30]
+Uma pergunta. Já edtamos em reunião?
+
+EDILSON AMORIM, [2026.12.27 13:31]
+estamos
+
+MiGo, [2026.12.27 13:32]
+Sou o MiGo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Lucas Passos, [2026.12.27 13:32]
+Pergunta ao teu gestor no grupo estão colegas de gestores diferentes
+
+EDILSON AMORIM, [2026.12.27 13:32]
+Bom fiz alguns
+
+EDILSON AMORIM, [2026.12.27 13:32]
+obrigado
+
+marquinho, [2026.12.27 13:33]
+bom dia
+
+TIMI, [2026.12.27 13:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d23957cc421c97161e46686977c37bcf8143ddf0b1deb9e9e840bd7c0884c3f.png)
+[Contexto 2](../../assets/originals/f1913fb8c9bf6c8bf2ac273725666e6d975337c78552ef4b36ba19020a28b47d.png)
+[Contexto 3](../../assets/originals/5ba189119033033ab59258d532d1abfd09a08c694422e13d50c3e1d6f5f4b2bd.png)
+[Contexto 4](../../assets/originals/05e374cd8716ae1ac64135eeb2ec5265e177c6b236043a8d3eb6f3cef3930729.png)
+[Contexto 5](../../assets/originals/e62d65c6f58fcdbe756178e87d3542921d4ff9862d483f88b415e7b8e6a02ca9.png)
+[Contexto 6](../../assets/originals/5d02faa642f6288b9d435bde6c69e961efeaead1ecc897c6b8a3eb3f434d0f55.png)
+[Contexto 7](../../assets/originals/2e1c0c12316bf70f77d01ac9d425e0108e1456412db70c3d2676353dce53e1d7.png)
+[Contexto 8](../../assets/originals/e0f8eeab8fb2697cedc8e8f7e09503cdacb13ac4efd9b53e7ffd8bfdab3a3f21.png)
+
