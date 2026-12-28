@@ -13383,3 +13383,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/860911a4e63b4b69df365a785a3ab432f5e6d26f19998b8b5017bb6561ce7b59.png)
 [Contexto 8](../../assets/originals/d5cead18467167abd0d3148b8470853bc3ed96146e05ba75368896916226b2e6.png)
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/941f56f143e8c2edfe15c00e2ba6b22c5bc9c0b82a78005c664e0f30b5b4c493.png)
+
+```text
+laura, [2026.12.27 16:12]
+Alexey
+
+Vjevo, [2026.12.27 16:12]
+Não há percas
+
+Omar, [2026.12.27 16:12]
+Their
+
+Camila, [2026.12.27 16:12]
+Alexey
+
+Psilva, [2026.12.27 16:12]
+os dois
+
+Dione, [2026.12.27 16:12]
+james
+
+Natalya 🌺, [2026.12.27 16:12]
+Theodore
+
+Mayeuris, [2026.12.27 16:12]
+Theodore
+
+Nascimento, [2026.12.27 16:12]
+Alexey e Gidalt
+
+ira, [2026.12.27 16:12]
+James
+
+Gustavo Gomes, [2026.12.27 16:12]
+theodore
+
+Bruna de Lima, [2026.12.27 16:12]
+Sr Theodore
+
+barata, [2026.12.27 16:12]
+Theodore
+
+Rosi Soares, [2026.12.27 16:12]
+James Vick
+
+TIMI, [2026.12.27 16:12]
+❤️❤️❤️❤️❤️
+
+Marcelino, [2026.12.27 16:12]
+primeiro a mim, depois ao Tiago😆, por James
+
+FSousa, [2026.12.27 16:12]
+Alexey
+
+Cla, [2026.12.27 16:12]
+Alexey
+
+Joyce, [2026.12.27 16:12]
+Gestor
+
+Scila, [2026.12.27 16:12]
+Os dois
+
+Omar, [2026.12.27 16:12]
+Theodore
+
+Diego, [2026.12.27 16:12]
+Theodore
+
+Fénix Infinity, [2026.12.27 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5cead18467167abd0d3148b8470853bc3ed96146e05ba75368896916226b2e6.png)
+[Contexto 2](../../assets/originals/5ba0ffd476fb8e57f813dcd19c6717f6b6f375d9d8d3950fcb0ed5a487b93fa1.png)
+[Contexto 3](../../assets/originals/138debd33528c17dc82265c7cb0e9a2c9643d56d83fcc82cd0267ff86fda396f.png)
+[Contexto 4](../../assets/originals/80215018837a160af27d9332245e4511dfa957e5b2eaa11734424f70f8d32598.png)
+[Contexto 5](../../assets/originals/ee77a65023d33c7d10308d7a98571f5c590b2cc387778b247dfa044657e2bed0.png)
+[Contexto 6](../../assets/originals/ce9deb4367b00a401bb2301ed1a2c6392bbbf3076d07e0a1e9d3b25cab5c9632.png)
+[Contexto 7](../../assets/originals/e4f2652440693d59189d9ef0a62820b3df09ce9b49a6fc1cd2dd129cf5402255.png)
+[Contexto 8](../../assets/originals/941f56f143e8c2edfe15c00e2ba6b22c5bc9c0b82a78005c664e0f30b5b4c493.png)
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/19b5ff40b97e8851d68233e78fb58ea6754bd9378789b99f243e1bff8c0afae1.png)
+
+```text
+Josi, [2026.12.27 16:12]
+alexey
+
+ANGELINA GOMEZ, [2026.12.27 16:12]
+Theodore
+
+ANELIZA RODRIGUES, [2026.12.27 16:12]
+Convidante e gestor
+
+Rafaela Gonçalves, [2026.12.27 16:12]
+gestor james
+
+Reji🇧🇷🌹, [2026.12.27 16:12]
+Alexey
+
+Marie, [2026.12.27 16:12]
+James
+
+Rozelia, [2026.12.27 16:12]
+Alexey
+
+maltego, [2026.12.27 16:12]
+alexey
+
+João Batista, [2026.12.27 16:12]
+Theodore
+
+Kelly, [2026.12.27 16:12]
+James 🫶🏻
+
+Cla, [2026.12.27 16:12]
+Alex
+
+Hermes, [2026.12.27 16:12]
+Alexey
+
+Azorianguy, [2026.12.27 16:12]
+comprar e simple
+
+Aurea, [2026.12.27 16:12]
+Alexey
+
+costa, [2026.12.27 16:12]
+Theodore
+
+laura, [2026.12.27 16:12]
+Alexey
+
+Vjevo, [2026.12.27 16:12]
+Não há percas
+
+Omar, [2026.12.27 16:12]
+Their
+
+Camila, [2026.12.27 16:12]
+Alexey
+
+Psilva, [2026.12.27 16:12]
+os dois
+
+Dione, [2026.12.27 16:12]
+james
+
+Natalya 🌺, [2026.12.27 16:12]
+Theodore
+
+Mayeuris, [2026.12.27 16:12]
+Theodore
+
+Nascimento, [2026.12.27 16:12]
+Alexey e Gidalt
+
+ira, [2026.12.27 16:12]
+James
+
+Gustavo Gomes, [2026.12.27 16:12]
+theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/941f56f143e8c2edfe15c00e2ba6b22c5bc9c0b82a78005c664e0f30b5b4c493.png)
+[Contexto 2](../../assets/originals/e2e68337b83bd5b4c5f8311a5d09b72676b46d71d7d8ecb81612122ec0626af7.png)
+[Contexto 3](../../assets/originals/cbd0bad409787e7ec91438d70a31506d0eda8dab95c65cde5c68b2e0adaff802.png)
+[Contexto 4](../../assets/originals/d161a4a1adc7b91f0132a9a10804d51c7f6b87622591fea7a182fa253dcecb57.png)
+[Contexto 5](../../assets/originals/cd5491fdea70821dc3f885b9f6ede39f32619a939f06fdca799e01aa3c15246a.png)
+[Contexto 6](../../assets/originals/9cacacfca1f6b6958511dc41d7927cafadc30ff3bbd2e14d34755b25ecd25775.png)
+[Contexto 7](../../assets/originals/b5ff7af5be128633b1655b334a7960f4e759967a63d76d7ae9ff538b7f8d352c.png)
+[Contexto 8](../../assets/originals/19b5ff40b97e8851d68233e78fb58ea6754bd9378789b99f243e1bff8c0afae1.png)
+
