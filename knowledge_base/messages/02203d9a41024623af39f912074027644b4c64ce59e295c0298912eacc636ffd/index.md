@@ -7535,3 +7535,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db665e3b1424c79a4b55018257a5383fedd86f400559b1a53a6466b1fc8401b0.png)
 [Contexto 8](../../assets/originals/a3209c95ff97cf583a1b51f23d7dfe9b6efa3dbe0b380847d7780981ff0e82da.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/a1c0a56f9c0da9f4741b34cae36959f683a7fc6bff1af2523867bae407a91092.png)
+
+```text
+TIMI, [2026.12.27 15:40]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🎉 Parabéns à Rozelia pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Rosa, [2026.12.27 16:06]
+[ Foto ]
+
+Rosa, [2026.12.27 16:06]
+Também já tratei do meu bom amigo os 100 USDT estão na conta TIMI dele para começar a experiência de 3 dias do equipamento T4 😊
+
+Joana, [2026.12.27 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d03544d6a2e0039f1744eb8b964edeeee6bcdb56733f1b4f08ed645d5707a8cf.png)
+[Contexto 2](../../assets/originals/91f1ffd06ce2a0a5a893e9ca5f42b973ceb6ae465738cd2425601b430d94db4f.png)
+[Contexto 3](../../assets/originals/63e93a64cf01d3406812def7462f02d5529daa3db42e555955f8e722c3933e93.png)
+[Contexto 4](../../assets/originals/73f4bfdcc56505bb7d686dde02b476777a89c228ef1b8faa645b88abb0773bfe.png)
+[Contexto 5](../../assets/originals/affc99423e50c0f18ed5e1874ed93039a853f937f45440f88973b683d9b112a4.png)
+[Contexto 6](../../assets/originals/772baa55247859dadaefc64459707b37c609b23f44ac20d8d1ae95061113044d.png)
+[Contexto 7](../../assets/originals/5cd3811ea43e2b2c5b5fed8a1edbefa67634acc4af88b7b0e31ce338feb5b173.png)
+[Contexto 8](../../assets/originals/a1c0a56f9c0da9f4741b34cae36959f683a7fc6bff1af2523867bae407a91092.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/08370670a44ee008d4806360c12751065adbc77719d1f9151d6fa9db72156463.png)
+
+```text
+Aam, [2026.12.27 15:29]
+[ Vídeo ]
+
+Aam, [2026.12.27 15:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 805 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:35]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+TIMI, [2026.12.27 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:40]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🎉 Parabéns à Rozelia pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.27 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:55]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1c0a56f9c0da9f4741b34cae36959f683a7fc6bff1af2523867bae407a91092.png)
+[Contexto 2](../../assets/originals/9137d9cb30b49507e62dd9e5b1bfd2c8c6873cd642f4622bb1e314a98bbf9f60.png)
+[Contexto 3](../../assets/originals/b32891507758a2069a60ded301197ad51ef5b93ef05142f8a1e034e6d1b5b2f1.png)
+[Contexto 4](../../assets/originals/b818570ab3b9784d85632e0428790a461b558a527ff30d59cc3c87f1f152119e.png)
+[Contexto 5](../../assets/originals/8a503c559dfd8bc8ccda287160d503d8a190396c4a564fc412dae35ff3dc5f46.png)
+[Contexto 6](../../assets/originals/a6f2831d6da5992ba8483fd535758d3abdbf8ebc910a77fe35c65395411990c4.png)
+[Contexto 7](../../assets/originals/ca4ce61b32756c0c685dd2972d5ec20d0ad7d7734770c6acf6855066d9e60c0b.png)
+[Contexto 8](../../assets/originals/08370670a44ee008d4806360c12751065adbc77719d1f9151d6fa9db72156463.png)
+
