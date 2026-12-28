@@ -5903,3 +5903,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08b0a796910220404e4dec06702db72e26c2154d2a3d3aa3c242f80946b33cb8.png)
 [Contexto 8](../../assets/originals/30267812dc7494bfa8a7724e00741ec8651e618c984204614c623d1b3112ea2b.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/f021c1d62591446d1211b968731a96d0068a5a6433707dbe5ccb0d241ad1d5bf.png)
+
+```text
+Rosana Sousa, [2026.12.27 20:06]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 20:06]
+[ Foto ]
+
+nunes, [2026.12.27 20:07]
+presente
+
+Maria Eduarda, [2026.12.27 20:07]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:07]
+presente
+
+Eduardo, [2026.12.27 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68b5cd3f84a5fcba1ea8bf0c439fb6b92bbe9ac946df6e55311e7980c8059a84.png)
+[Contexto 2](../../assets/originals/3f307ed209f1a01d4db159cc21b6d770e52da49a761ad9a4453d8cd13bf71d4c.png)
+[Contexto 3](../../assets/originals/a858c4e19c2299669f623093ef24b155ee67ef4faf3a9f58bff5112901c1c345.png)
+[Contexto 4](../../assets/originals/5374a1d8f3686c7a800992ef3bff541d623d7dd320a19d4694a8d9b3e666d702.png)
+[Contexto 5](../../assets/originals/0b84e5411470c13060aa276e5af1764869f15a01695f446a199dace33d1901e8.png)
+[Contexto 6](../../assets/originals/4861766e4fedc90b2ac49fb9028a31b1328c2fe7c97d9dfd378ae1e9d1b4bdd1.png)
+[Contexto 7](../../assets/originals/d92e6d47bb2113481717e57f648034472734ff6d3b3e6f78320126c876f6c583.png)
+[Contexto 8](../../assets/originals/f021c1d62591446d1211b968731a96d0068a5a6433707dbe5ccb0d241ad1d5bf.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/121d8cbc10cc8fe7825ba7fcd1202acb03fdfff1e092b996321f4a55032f1f90.png)
+
+```text
+Aires, [2026.12.27 20:03]
+[ Foto ]
+
+Pedro Esteves, [2026.12.27 20:03]
+boa noite
+
+Soares, [2026.12.27 20:03]
+boa noite
+
+Malik, [2026.12.27 20:04]
+Boa noite
+
+juliette, [2026.12.27 20:04]
+bonsoir
+
+maria, [2026.12.27 20:06]
+boa noite
+
+diogo.31, [2026.12.27 20:06]
+Boa noite
+
+Luhelen, [2026.12.27 20:06]
+boa noite
+
+Eduardo, [2026.12.27 20:06]
+boa
+
+Josi, [2026.12.27 20:06]
+bn
+
+Rosana Sousa, [2026.12.27 20:06]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 20:06]
+[ Foto ]
+
+nunes, [2026.12.27 20:07]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3057074fbc98773a9c0a8427304570663540ac6c5e252afd101ec726f1f9495.png)
+[Contexto 2](../../assets/originals/9ea60e63bfca616efb4240f7b3d33418255fadc2d03fbdabeb45a00df0bee67d.png)
+[Contexto 3](../../assets/originals/70e777e92f8a5eae8f6f9a057e5528bd30dccab2b9054125bd75345d9789ed5e.png)
+[Contexto 4](../../assets/originals/cc1c8229e6b4f203e302c5f1076098dda63663a3e0e20d95b282982f381d3830.png)
+[Contexto 5](../../assets/originals/63e42b2070bf9b49046dd2a73ead2f10981b30eb7acce6fb017670c2fa57c37b.png)
+[Contexto 6](../../assets/originals/b10bc14f238f65d22afc002ab53fb8dd66ad2eb636833a74824ece290aaa955d.png)
+[Contexto 7](../../assets/originals/f5f625da91ff7478ec9e0aa3a483960dacf6c11c01d548f9f361083135d77ac7.png)
+[Contexto 8](../../assets/originals/121d8cbc10cc8fe7825ba7fcd1202acb03fdfff1e092b996321f4a55032f1f90.png)
+
