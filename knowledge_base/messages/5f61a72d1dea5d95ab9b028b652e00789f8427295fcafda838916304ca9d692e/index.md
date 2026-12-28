@@ -2918,3 +2918,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0381d2895b218b64082a269c3b1c252ddda70bab0f3031cf9c0267c55b6a66da.png)
 [Contexto 8](../../assets/originals/fa55611857c61174bc674d542fd925b63f1cc60c88e46117e573ba9e96c516aa.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/9b84a79e3fd8d9e0f94d9f3514c5fea5b4bf30eaa15153a6eca2e82886bdeb16.png)
+
+```text
+Inês, [2026.12.27 21:40]
+[ Foto ]
+
+Inês, [2026.12.27 21:40]
+Consegui convidar a minha família para se tornar parceira TIMI e ter o equipamento T4. Também recebi a recompensa da comissão de convite.
+
+João Dias, [2026.12.27 21:40]
+[ Foto ]
+
+TIMI, [2026.12.27 21:40]
+[ Foto ]
+
+PROSPERA, [2026.12.27 21:41]
+Quero compartilhar algo com vcs.
+
+Gente entrei dia 13 de dezembro e sou agente Junior.
+Fiquei muito feliz hoje pois ajudei com louvor meus 3 diretos comprar o pacote de boas vindas o que me resultou em 30 dólares de bonificação.
+
+Obrigado a toda equipe e ao nosso gestor James vikc pelo incentivo.
+
+PROSPERA, [2026.12.27 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b920001fcacef0ed092b0cc8418369328e618383b2784a24f60029b7da497cdb.png)
+[Contexto 2](../../assets/originals/499b5623fb5c83aacca19e2a0f0ab407d1bd9598896c8938c929c8a8c29b9b0b.png)
+[Contexto 3](../../assets/originals/c41c8b26893eebf3cb8ff071b31e97ef6514b73a11823b81625ca11c48081a83.png)
+[Contexto 4](../../assets/originals/09b9af354d81358fd9cd0be8973e316027b22d7580983ad7346a2f461dd9161d.png)
+[Contexto 5](../../assets/originals/804c84bd8dcbb1394dae39bbff23166f0030a2078923d04b115802844ca62c80.png)
+[Contexto 6](../../assets/originals/a5e05848a0daeffbba4c8d3cac7b51f8c251456c396241166a7ec3ec8bbd417d.png)
+[Contexto 7](../../assets/originals/fd32fb563da1aea3e9b4e90122b44465f5ba36e8c9b3ecc196cabfcc2a227a46.png)
+[Contexto 8](../../assets/originals/31b5d50f2a3ac9f8fdbfbb87330bc238125123a31d0d677a004f596631055733.png)
+[Contexto 9](../../assets/originals/9b84a79e3fd8d9e0f94d9f3514c5fea5b4bf30eaa15153a6eca2e82886bdeb16.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/e76aeb9f12c456f4c42092ecab921db6a57ecfb74578fbc7e380fb45f843f021.png)
+
+```text
+TIMI, [2026.12.27 21:38]
+[ Foto ]
+
+MLAurich, [2026.12.27 21:38]
+[ Arquivo : VID-20261227-WA0014(1).mp4 ]
+
+Emanuela Castilho, [2026.12.27 21:39]
+[ Foto ]
+
+Luciene, [2026.12.27 21:39]
+logo logo vou falar com nosso gestor Alexeey 😃
+
+Inês, [2026.12.27 21:40]
+[ Foto ]
+
+Inês, [2026.12.27 21:40]
+Consegui convidar a minha família para se tornar parceira TIMI e ter o equipamento T4. Também recebi a recompensa da comissão de convite.
+
+João Dias, [2026.12.27 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b84a79e3fd8d9e0f94d9f3514c5fea5b4bf30eaa15153a6eca2e82886bdeb16.png)
+[Contexto 2](../../assets/originals/4805205e4c97e56aa77b0bd29a08235678959d13571d235c26177fd38071a834.png)
+[Contexto 3](../../assets/originals/eb2b2357bed86daada49592efbce36650a71a4854df8e74015e2b130015ffc43.png)
+[Contexto 4](../../assets/originals/e4962a9b23c53c75769d4a57bf74b3413299899ce4e69f7eddb683286d03f9d5.png)
+[Contexto 5](../../assets/originals/08a13dfad3abc4adf8c0a706980d1779dc7c802f4944955ccbbd3c44f7d13ea1.png)
+[Contexto 6](../../assets/originals/662f95616760ca7e7e928b82a9e2373e3a695e7566b2a09b1a457f72f6e27334.png)
+[Contexto 7](../../assets/originals/3194f4493cde85e562bcaf326d2f612e4e93a88807599bde12b43449f1699584.png)
+[Contexto 8](../../assets/originals/e76aeb9f12c456f4c42092ecab921db6a57ecfb74578fbc7e380fb45f843f021.png)
+
