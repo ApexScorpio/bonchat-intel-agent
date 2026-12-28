@@ -2407,3 +2407,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7b2fba356f4f41d506576955de8366c6657283736b64177b17175a619dd17ac8.png)
 [Contexto 8](../../assets/originals/f5a326bd61c03721dd86836403989f9503dcc69bb1fa1f57419d0536379fc4a5.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/686c2a5955ccc3dcfd779b0319635f5794e0f7373b438e141d860fa41517c42a.png)
+
+```text
+MGouveia, [2026.12.27 21:09]
+Timi022
+
+Ana Costa, [2026.12.27 21:09]
+TIMI013
+
+Diogo Salvado, [2026.12.27 21:09]
+TIMI069
+
+Márcia Pereira, [2026.12.27 21:09]
+TIMI015 DE QUEM É *??
+
+nuñez, [2026.12.27 21:09]
+TIMI058
+
+Denis Cabral, [2026.12.27 21:09]
+TIMI070
+
+luiza, [2026.12.27 21:09]
+TIMI061
+
+filipe, [2026.12.27 21:09]
+TIMI016
+
+Márcia Pereira, [2026.12.27 21:11]
+NÃO FOI ENCONTRADO NINGUEM COM ESSE NUMERO POR ISSO VOU SORTEAR DE NOVO.
+
+Márcia Pereira, [2026.12.27 21:12]
+NÃO VOU ABRIR O CHAT POIS JA SEI QUE VAO COMECAR A MANDAR NUMEROS DE NOVO. E RECORDO QUE O NUMERO É SEMPRE O MESMO DESDE DO INICIO QUE METERAM.
+
+Márcia Pereira, [2026.12.27 21:12]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.27 21:12]
+TIMI007
+
+Aline, [2026.12.27 21:14]
+Sara Castanheira
+
+Fernanda, [2026.12.27 21:14]
+58
+
+João Olívio, [2026.12.27 21:15]
+boa noite
+
+Lorenzo, [2026.12.27 21:15]
+Timi010
+
+Márcia Pereira, [2026.12.27 21:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5a326bd61c03721dd86836403989f9503dcc69bb1fa1f57419d0536379fc4a5.png)
+[Contexto 2](../../assets/originals/8a1a7fde0d40bb3e3dc398950905a8676fd7c18b2533650b0f541ee284751904.png)
+[Contexto 3](../../assets/originals/614a0846cb006830ac04d8308b9cf7db1fc51a23e68fb7075c0f97c1320bd6e1.png)
+[Contexto 4](../../assets/originals/8c1d8e7110926daacd6005b8f4074ab8d0872e7007524aceaa6745dbcb9304e8.png)
+[Contexto 5](../../assets/originals/a7b91d4bcfc9cef551abb54f489038a3aba19f125d9daa88a0aabffd985b8895.png)
+[Contexto 6](../../assets/originals/e258db919d6625c30cfe6015dbcc731f995385b07dc2d56d34ae9af5c3a09fa6.png)
+[Contexto 7](../../assets/originals/10b12db940d35535d96e3341f09c62b069862bd1cb7063547244b514bb9289e9.png)
+[Contexto 8](../../assets/originals/686c2a5955ccc3dcfd779b0319635f5794e0f7373b438e141d860fa41517c42a.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/7201575155d51d75ce753c6247ec223eadaf7013c6e93606a9df4ae1eb7fbb60.png)
+
+```text
+Denny, [2026.12.27 21:08]
+12
+
+LenaMoreira, [2026.12.27 21:09]
+TIMI001
+
+Igor, [2026.12.27 21:09]
+Timi100
+
+Frank, [2026.12.27 21:09]
+TIMI 018
+
+luiza, [2026.12.27 21:09]
+TIMI062
+
+Márcia Pereira, [2026.12.27 21:09]
+[ Vídeo ]
+
+Sandra Silva, [2026.12.27 21:09]
+TIMI25
+
+Pedro, [2026.12.27 21:09]
+TIME069
+
+Sónia Santos, [2026.12.27 21:09]
+TIMI077
+
+Célia, [2026.12.27 21:09]
+TIMI 001
+
+Issac Velozo, [2026.12.27 21:09]
+TIMI001 JA É MEUUUU
+
+MGouveia, [2026.12.27 21:09]
+Timi022
+
+Ana Costa, [2026.12.27 21:09]
+TIMI013
+
+Diogo Salvado, [2026.12.27 21:09]
+TIMI069
+
+Márcia Pereira, [2026.12.27 21:09]
+TIMI015 DE QUEM É *??
+
+nuñez, [2026.12.27 21:09]
+TIMI058
+
+Denis Cabral, [2026.12.27 21:09]
+TIMI070
+
+luiza, [2026.12.27 21:09]
+TIMI061
+
+filipe, [2026.12.27 21:09]
+TIMI016
+
+Márcia Pereira, [2026.12.27 21:11]
+NÃO FOI ENCONTRADO NINGUEM COM ESSE NUMERO POR ISSO VOU SORTEAR DE NOVO.
+
+Márcia Pereira, [2026.12.27 21:12]
+NÃO VOU ABRIR O CHAT POIS JA SEI QUE VAO COMECAR A MANDAR NUMEROS DE NOVO. E RECORDO QUE O NUMERO É SEMPRE O MESMO DESDE DO INICIO QUE METERAM.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/686c2a5955ccc3dcfd779b0319635f5794e0f7373b438e141d860fa41517c42a.png)
+[Contexto 2](../../assets/originals/de3dd0188c4540180a6c0540370c582740d35f42817fba75bdae490d6e3b4046.png)
+[Contexto 3](../../assets/originals/e74e250b69a2fb77b5d1c68ec55cee09a8679785e3ddcfced44f163eb49fce81.png)
+[Contexto 4](../../assets/originals/be65465be6a073938427b27d38a9140debb63bdba0ab4b910f13751d82d8e476.png)
+[Contexto 5](../../assets/originals/c108088f4de100eb5bbb045d387246c87612e3b754ea6a14fff9a372ccad7354.png)
+[Contexto 6](../../assets/originals/067464678c96a7f7296ed95e11d2545f1d4e18e9734a8fda6a103d74b2ea17ae.png)
+[Contexto 7](../../assets/originals/d462bfca2a44feaad1d1368b5242d6f6b9aea8a6583c28fa62467393971cefc7.png)
+[Contexto 8](../../assets/originals/7201575155d51d75ce753c6247ec223eadaf7013c6e93606a9df4ae1eb7fbb60.png)
+
