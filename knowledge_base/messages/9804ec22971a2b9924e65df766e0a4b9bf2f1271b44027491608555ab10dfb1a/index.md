@@ -23732,3 +23732,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/566220a2217f8d71f56719581f5933303a880493e00bef906ee96b15f2f00b83.png)
 [Contexto 8](../../assets/originals/835e7a99ec3b62af59534524ab214cf984363f83682c5e0c400e92af077408f4.png)
 
+## Bloco 471
+
+[Imagem de contexto](../../assets/originals/5247c8f491e58cfbd6c27c44fba811fc2c60ca53fe6b6cbfb0f19920e8d2ceb4.png)
+
+```text
+Daya, [2026.12.27 11:56]
+[ Foto ]
+
+marcia, [2026.12.27 11:57]
+Quero agradecer ao meu gestor Theodore pelo reembolso de materiais impressos e por todo apoio tanto dele quanto ao Felipe e ao alisson pela força em estarem sempre me dando suporte
+
+Mary, [2026.12.27 11:59]
+[ Foto ]
+
+Conceição, [2026.12.27 11:59]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🙏🙏❤️
+
+Francisca, [2026.12.27 12:00]
+presente
+
+Mary, [2026.12.27 12:00]
+Carreguei 100 USDT para o meu colega experimentar o equipamento T4 durante 3 dias. O meu colega disse que, depois de terminar a experiência do equipamento, vai juntar-se à TIMI como parceiro. 😊
+
+Lfranca, [2026.12.27 12:01]
+parabéns 😄
+
+Costa, [2026.12.27 12:02]
+Parabéns
+
+Alzira, [2026.12.27 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/835e7a99ec3b62af59534524ab214cf984363f83682c5e0c400e92af077408f4.png)
+[Contexto 2](../../assets/originals/76f3f6f2dd411d66fb1c41c23aef67f38139d6526a5a367999d9b18adebb04a8.png)
+[Contexto 3](../../assets/originals/e92f79c1523fe05adf63dff5f8d0effbfc1db5aef1d94d0d3278af6aaa9c8cbc.png)
+[Contexto 4](../../assets/originals/f582cf0cf686dddf47f3d274d6c8dc215ae18b56e4146833dd6fd8484388e171.png)
+[Contexto 5](../../assets/originals/7964cd297c83b22f65a1c9474cc9df9742d0061702c14f6d421005b58e9382d3.png)
+[Contexto 6](../../assets/originals/e3d0d51234800520a6a422476fbc09a81890b42e5cbeddfcd66c9c6518ccb2d3.png)
+[Contexto 7](../../assets/originals/5a094ea7c3572f00da174ee9de434decd09cbb7bfa3d521e402e4d27926fab3a.png)
+[Contexto 8](../../assets/originals/5247c8f491e58cfbd6c27c44fba811fc2c60ca53fe6b6cbfb0f19920e8d2ceb4.png)
+
+## Bloco 472
+
+[Imagem de contexto](../../assets/originals/97dbc8d703fecb46aea38df4f4b04f5b971555f86c9410aff185f9e360d5ec7f.png)
+
+```text
+ss, [2026.12.27 11:52]
+[ Foto ]
+
+Gabriel, [2026.12.27 11:54]
+[ Vídeo ]
+
+marcia, [2026.12.27 11:54]
+[ Foto ]
+
+Daya, [2026.12.27 11:56]
+[ Foto ]
+
+marcia, [2026.12.27 11:57]
+Quero agradecer ao meu gestor Theodore pelo reembolso de materiais impressos e por todo apoio tanto dele quanto ao Felipe e ao alisson pela força em estarem sempre me dando suporte
+
+Mary, [2026.12.27 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50936ed93d3107af3e587ee3c4d838192991f66e9b0a01046345b8c99dc3731a.png)
+[Contexto 2](../../assets/originals/e00935f935ede74b3cb7d551fb44bc93f49949f5db8a6a575380e5cfb37ff98e.png)
+[Contexto 3](../../assets/originals/f4c4da3bff39967e9a60e93259626562aeb8bc53cd687685e6b7cb57736ca277.png)
+[Contexto 4](../../assets/originals/6e7c39226102b7535ddfd3647ff59e5a4f06f2924488c29c87616ad706ee3753.png)
+[Contexto 5](../../assets/originals/d7d39772021057dac379d588abe7c76b75b5d8a9ae73e1a3361936797da894a2.png)
+[Contexto 6](../../assets/originals/0f759f5b25749aa94a9b4906b1d73b52a59ea81402ebf8ff7bc61c4a1e197ce2.png)
+[Contexto 7](../../assets/originals/317f8acc1b57f262bf04eb5aa7eb68034bc3af877ef12b3f1b1bf433e0799d26.png)
+[Contexto 8](../../assets/originals/97dbc8d703fecb46aea38df4f4b04f5b971555f86c9410aff185f9e360d5ec7f.png)
+
