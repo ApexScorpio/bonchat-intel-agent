@@ -24443,3 +24443,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/be1576d0b6395c6c4ef4617d958a8300abcf7d537537f7729aa166b8f5f4e5b7.png)
 [Contexto 8](../../assets/originals/b5ce75b6a903f4c259034a5f8d9766f2cec9f68e71d6491c85a416fe9edba60e.png)
 
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/a794c791b036d1e6945839c41a29c6c75fe345f75982669418791e846cfd6cb4.png)
+
+```text
+Rosana Sousa, [2026.12.27 11:09]
+[ Foto ]
+
+Neydynha, [2026.12.27 11:13]
+Boaaa
+
+Afelhado, [2026.12.27 11:13]
+Bom dia acabei de comprar o supporte timi ciclismo por uma quantia de 1000$
+
+Neydynha, [2026.12.27 11:14]
+pq é muita conversa para a pessoa acompanhar
+
+Afelhado, [2026.12.27 11:14]
+[ Foto ]
+
+Afelhado, [2026.12.27 11:14]
+[ Foto ]
+
+Lucas Passos, [2026.12.27 11:15]
+Excelente parabéns é realmente uma escolha muito boa 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01b6467ff71714252bcfdf9da8a669630d5e9d2338276bbbee3a4be3f4fc26c2.png)
+[Contexto 2](../../assets/originals/767fcbd2d798e02fd4977547cc24ed6c4b54c1dfcd70639780aaf9a07d9bdd3a.png)
+[Contexto 3](../../assets/originals/1ea272f2e69979e9908055ae640700e1c15ae5e6ad28a02a5ddfc245979446d8.png)
+[Contexto 4](../../assets/originals/d55ae438c11f1bb6b0b4eeb41b69fadf93a77b8fce7d53980a92d45783fb8501.png)
+[Contexto 5](../../assets/originals/19634faa4dabeed4616dc7b393fa76924df01dc198423a9d73155d5d7f3ac6ad.png)
+[Contexto 6](../../assets/originals/12d652f341e5c7534ed6a6f144c7c1df4ceeae6144467de5bdd62d1da2c04400.png)
+[Contexto 7](../../assets/originals/036a6ffa8aa4efca2e1b6a9b1e295ca9bccbfe0a176a6a6bd3fe26c887d05b3d.png)
+[Contexto 8](../../assets/originals/42a665ece7a4955339032b2cb52dd5bea40b155171931fd56b5184b55d6774a9.png)
+[Contexto 9](../../assets/originals/a794c791b036d1e6945839c41a29c6c75fe345f75982669418791e846cfd6cb4.png)
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/856ea72ce2b89dafdef3c16b1e1ddbd901676ecede7e4465cb616a77e7c4f769.png)
+
+```text
+José, [2026.12.27 11:03]
+[ Foto ]
+
+José, [2026.12.27 11:05]
+Neste sorteio ganhei 80 USDT 🥳🥳
+
+Yolanda, [2026.12.27 11:07]
+[ Foto ]
+
+marques, [2026.12.27 11:08]
+Bom dia
+
+alves, [2026.12.27 11:08]
+Muitos parabéns 👍
+
+valeriu, [2026.12.27 11:09]
+bom dia
+
+edmar, [2026.12.27 11:09]
+estou na área 😎
+
+Rosana Sousa, [2026.12.27 11:09]
+[ Foto ]
+
+Neydynha, [2026.12.27 11:13]
+Boaaa
+
+Afelhado, [2026.12.27 11:13]
+Bom dia acabei de comprar o supporte timi ciclismo por uma quantia de 1000$
+
+Neydynha, [2026.12.27 11:14]
+pq é muita conversa para a pessoa acompanhar
+
+Afelhado, [2026.12.27 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a794c791b036d1e6945839c41a29c6c75fe345f75982669418791e846cfd6cb4.png)
+[Contexto 2](../../assets/originals/c3a78f670b5f3f8a3f93a632665e992411cab446f8e43ebcd37a0dff846fc466.png)
+[Contexto 3](../../assets/originals/6b71feb10d08175fec6abde07b73a998819369e078122fdf1eb171240274dd17.png)
+[Contexto 4](../../assets/originals/ec716f36bb3fd07bcddce61ac52bfb011bc4c3b1db87e1992289853938a42078.png)
+[Contexto 5](../../assets/originals/21d738c4ec4622eed66742ad3755be3c6f4f5bcda08c44cb9aa62e4d57128ff4.png)
+[Contexto 6](../../assets/originals/33388706f5fa8b87e71104f18b8598678d446d13a903fb38d69c262465851432.png)
+[Contexto 7](../../assets/originals/1fef7bf776c166100a87cf25053344c252f1e74d5dcfae1c52a983aed8a65139.png)
+[Contexto 8](../../assets/originals/856ea72ce2b89dafdef3c16b1e1ddbd901676ecede7e4465cb616a77e7c4f769.png)
+
