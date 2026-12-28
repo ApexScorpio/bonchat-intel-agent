@@ -4703,3 +4703,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b06e7fce246dfc8686d3637976143816d7ce5737af059a3c691f3f77571d7e16.png)
 [Contexto 8](../../assets/originals/a7c26d7f37b9a8749c1be5c401ed2d3fb13a984a389284cacc97e4ac72260212.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/8f275aae0fdbe4e110513a9b0cbbdaa865696db9c287f18b9837214245c09792.png)
+
+```text
+carla, [2026.12.27 20:50]
+[ Vídeo ]
+
+MLAurich, [2026.12.27 20:50]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:50]
+[ Foto ]
+
+marcus, [2026.12.27 20:50]
+Boa noite
+
+Mariana, [2026.12.27 20:50]
+alguém sabe me informar se é preciso declarar o dinheiro da TIMI para o governo?
+
+pedrini, [2026.12.27 20:50]
+boa noite
+
+Mily, [2026.12.27 20:50]
+[ Foto ]
+
+Santos, [2026.12.27 20:51]
+boa noite
+
+Carol, [2026.12.27 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7c26d7f37b9a8749c1be5c401ed2d3fb13a984a389284cacc97e4ac72260212.png)
+[Contexto 2](../../assets/originals/20fedbef1873a29f0b4ce5a8e5ebcca824537618a053d5e4451204d266f94b74.png)
+[Contexto 3](../../assets/originals/471e1e40b8921e044aebf9baf41850dbbf08f1a4a342edb584584d0be5f1354d.png)
+[Contexto 4](../../assets/originals/016bbc762b5ff81a2703eddc2e16f4ecd345e2c3404c24a054b0af052e3309d1.png)
+[Contexto 5](../../assets/originals/7319a59f51798bf82ea3c814b718599e24bda89b19ccfded55e17bb23d2aa250.png)
+[Contexto 6](../../assets/originals/1e34d56b04697bfb7da1f24fdc0f32b820df658ab0ca56279487e8c321ab4fa9.png)
+[Contexto 7](../../assets/originals/f356c84eeafbdc1dd1f255c4667b0fd8b99247a45070759cf41e2481635ecfd9.png)
+[Contexto 8](../../assets/originals/8f275aae0fdbe4e110513a9b0cbbdaa865696db9c287f18b9837214245c09792.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/d12351e703549daa02820d469a67b252919099d1f94e48d749f1559cc9670437.png)
+
+```text
+TIMI, [2026.12.27 20:49]
+[ Foto ]
+
+Mily, [2026.12.27 20:49]
+Presente
+
+TIMI, [2026.12.27 20:49]
+[ Foto ]
+
+Vitorino, [2026.12.27 20:49]
+presente
+
+João, [2026.12.27 20:49]
+presente
+
+pedrini, [2026.12.27 20:49]
+presente
+
+carla, [2026.12.27 20:50]
+[ Vídeo ]
+
+MLAurich, [2026.12.27 20:50]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f275aae0fdbe4e110513a9b0cbbdaa865696db9c287f18b9837214245c09792.png)
+[Contexto 2](../../assets/originals/ea83917d91570b152087c16c85ed4c0bb578f17fc1b6fffa1599284081eb0b77.png)
+[Contexto 3](../../assets/originals/ff412d932daacff0cf82b050e281decbfdb755b65114945f143703d45fd0bceb.png)
+[Contexto 4](../../assets/originals/2aa050d94141ad4d7e170fb6c872deb609613310a2d751a6659d9c90c4ef26a5.png)
+[Contexto 5](../../assets/originals/a41f1aa7debda0f014811c4d6bd894a51eb3ed3cb527cfabf9aeb58b202bd0c9.png)
+[Contexto 6](../../assets/originals/46b5b6b9b36212fe73bf56b173917a6e90e836969370a55941a5c9f30043f3e3.png)
+[Contexto 7](../../assets/originals/ac1a8168f55156be614e089acf9c27cd7dcb102e3de20121c23df44064832226.png)
+[Contexto 8](../../assets/originals/d12351e703549daa02820d469a67b252919099d1f94e48d749f1559cc9670437.png)
+
