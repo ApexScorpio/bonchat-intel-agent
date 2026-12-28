@@ -1853,3 +1853,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db526afd58ce6de428d1e4f55b0ed86a50849b632fc4fb9e255e436089aa57c1.png)
 [Contexto 8](../../assets/originals/e2d260fa110eb17e6cee64e80fd61a171565a9ffbcdf3387aa2285eb7e0e1518.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/23d30a633aa06efb8516f40be64d0c11fabe4240b085130bc12bff5b0944f5b2.png)
+
+```text
+Jsilva, [2026.12.27 12:11]
+[ Foto ]
+
+Gabriel, [2026.12.27 12:11]
+[ Foto ]
+
+pnoqq, [2026.12.27 12:11]
+[ Foto ]
+
+Jsilva, [2026.12.27 12:11]
+este pacote não aparece p comprar?
+
+Jsilva, [2026.12.27 12:11]
+pq?
+
+maltego, [2026.12.27 12:13]
+quem pode me ajudar com informação,a minha dúvida é seguinte para nós membros de TIMI MALL que não conseguimos oportunidade na primeira promoção para cartão VIP como podemos conseguir este cartão?
+
+Célia, [2026.12.27 12:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:13]
+Pode enviar-me uma captura de ecrã para eu ver.
+
+Jsilva, [2026.12.27 12:14]
+aparece todos os restantes produtos menos os rebuçados
+
+TIMI Mall — Administrador, [2026.12.27 12:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:14]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  60.98 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2d260fa110eb17e6cee64e80fd61a171565a9ffbcdf3387aa2285eb7e0e1518.png)
+[Contexto 2](../../assets/originals/2bc4a0f716f2908877b42d3a4988222c2d065a8d353542a63a1d0f7c4f7b666a.png)
+[Contexto 3](../../assets/originals/9dd07d83dcbc40eaadb1d7d7ee8fb8c3db0e792b581bd5aa5d626543127066ab.png)
+[Contexto 4](../../assets/originals/a96b21a42d7fc9cc05c3ad4f036425592edba71c63822aee2dee4105086bbbd8.png)
+[Contexto 5](../../assets/originals/3cc87cad0b968ee91afbc128f5908ec9ca4be99e135ad542573c0fa5dbaec8a1.png)
+[Contexto 6](../../assets/originals/bf05e2fc876e79826ded23a240e608df1b262848ce62b96374abf10144e329a7.png)
+[Contexto 7](../../assets/originals/8fc98910018dd64bab6863b0bd1bec59e65d8d83ed187fa5e6695cc4dde16f26.png)
+[Contexto 8](../../assets/originals/a84f95b5faa510a7145d434d99bf4e755fe4c5dbeaf6d0468fdcb2e647bdec45.png)
+[Contexto 9](../../assets/originals/23d30a633aa06efb8516f40be64d0c11fabe4240b085130bc12bff5b0944f5b2.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4682e5edda464aaf7eba3ab59e3150acdb20acbe490bdbfa21091ebfc893e4ca.png)
+
+```text
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+PROSPERA, [2026.12.27 12:10]
+[ Foto ]
+
+Leituga, [2026.12.27 12:10]
+Concluído com sucesso
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.27 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:10]
+Precisa de esperar até ao meio-dia de 1 de janeiro para poder ver os fundos na sua conta, 140 USDT.
+
+Jsilva, [2026.12.27 12:11]
+[ Foto ]
+
+Gabriel, [2026.12.27 12:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23d30a633aa06efb8516f40be64d0c11fabe4240b085130bc12bff5b0944f5b2.png)
+[Contexto 2](../../assets/originals/283012dd154044926e7a383783fda58b204d5a5cdafd2fdd6cd4233f965964e6.png)
+[Contexto 3](../../assets/originals/7549aba8fa17d2e44f40d94b88a5c253354d8f35d42be241be6275182c329808.png)
+[Contexto 4](../../assets/originals/910d5650b4d1f3a377b5c86644b6e0f7e9ed28a1ae7577cbdc35cd3a9a5e2889.png)
+[Contexto 5](../../assets/originals/f75d54a2b783f72ff49655eb95d8b5d2a065303c7f21faf094c9083db886e614.png)
+[Contexto 6](../../assets/originals/caab2129648ab126c10321e4ffd631f2ead74783cc578d296ec9edc6a3e1a396.png)
+[Contexto 7](../../assets/originals/4cfd874cb28331a9b9ad0e22c11867b3d07816237b334e9aabf6b8f00dfd8264.png)
+[Contexto 8](../../assets/originals/4682e5edda464aaf7eba3ab59e3150acdb20acbe490bdbfa21091ebfc893e4ca.png)
+
