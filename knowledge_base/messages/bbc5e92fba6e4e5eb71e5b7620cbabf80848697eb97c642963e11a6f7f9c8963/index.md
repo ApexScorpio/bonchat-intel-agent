@@ -1001,3 +1001,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fb1105a430236cfdd919e158eb7366d9b87c89e48731e21e1126536a90f19e5.png)
 [Contexto 8](../../assets/originals/5e6a9cdb407619629cd055fd4c8e6cf4ca422dfb41b6ec62f771d3ee5c1fdc0e.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/657a35c7673609f52e5b437d0b7d48ed867ca2a7296a2a3804cc3ea9d4ce3a67.png)
+
+```text
+isaias, [2026.12.27 21:28]
+boa noite
+
+Suely Domingues, [2026.12.27 21:28]
+ok
+
+Telma Queiroz, [2026.12.27 21:28]
+Obrigado pela informação
+
+Elena Sirbu, [2026.12.27 21:28]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:28]
+Eu acho que não preciso de estar sempre a dizer que pode ser em maiúsculo ou minúsculo certo .. acho que aqui são todos adultos, já eu estar sempre a dizer como se escreve os números.
+
+Junior Almeida, [2026.12.27 21:29]
+Vídeo do que está rolando agora na inauguração da segunda loja TIMI no Brasil - Londrina PR
+
+Suely Domingues, [2026.12.27 21:29]
+Obrigada Márcia pela reunião e as informações.
+
+Igor, [2026.12.27 21:29]
+Márcia desculpa pára que estão na reunião sê á roda saiu prêmio 100 é vose não mé diz nada então outros têm direito é eu não
+
+Jessica, [2026.12.27 21:29]
+Ridículo
+
+susana, [2026.12.27 21:29]
+obrigada
+
+Juvenil, [2026.12.27 21:29]
+reunião acabou não tem codigo
+
+joao pedro, [2026.12.27 21:30]
+Obrigada por todas as informações
+
+Juliana, [2026.12.27 21:30]
+obrigada,  Marcia
+
+Igor, [2026.12.27 21:30]
+Vose pergunta dê quem é número eu tive já escrever nó 08 que é meu, é á suas ajudantes não tiveram á ver
+
+Joao Ursu, [2026.12.27 21:31]
+Ridiculo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e6a9cdb407619629cd055fd4c8e6cf4ca422dfb41b6ec62f771d3ee5c1fdc0e.png)
+[Contexto 2](../../assets/originals/3c90496f6e69832365f71f7e22fe258d58f291d5fc138404cfcb54ef1d82ccc3.png)
+[Contexto 3](../../assets/originals/6f5160b292963e79674702b8549e377d94a7b496ec412febb58877bb1ecbcd92.png)
+[Contexto 4](../../assets/originals/6157c6fab8e17fd4324d7318221c0517e57b27a99f18db999093e794e871281e.png)
+[Contexto 5](../../assets/originals/30a59e630a57837f1c7bf772692fb0bf8aaeca9837c8b483274be6d09a393f7d.png)
+[Contexto 6](../../assets/originals/788579e26fa521927c91fde54033ce73d210643ffe027d7778d9bdda71c01962.png)
+[Contexto 7](../../assets/originals/b6673171f03808a474110a5bd1ccc888ae9e1f27793fdf33db448babf1326086.png)
+[Contexto 8](../../assets/originals/657a35c7673609f52e5b437d0b7d48ed867ca2a7296a2a3804cc3ea9d4ce3a67.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f317844b34ec6d5a64ee50e10449409acf61f873616dc4cf7ab966c7ae25654b.png)
+
+```text
+Luise, [2026.12.27 21:27]
+obrigada
+
+Luciana Monteiro, [2026.12.27 21:27]
+obrigada pelo alerta
+
+Sónia Santos, [2026.12.27 21:27]
+ok. obrigada
+
+maria quintinhas, [2026.12.27 21:27]
+obrigada
+
+Andreia, [2026.12.27 21:27]
+@Marcia Pereira desculpe mas a mensagem está bem clara acima.
+
+Tatss, [2026.12.27 21:27]
+Obrigada
+
+Vitorino, [2026.12.27 21:27]
+ok
+
+lucio, [2026.12.27 21:27]
+Obrigada pela informação
+
+Alexandra, [2026.12.27 21:27]
+obrigada Marcia
+
+Ana Petrucci, [2026.12.27 21:28]
+obrigada
+
+Paula Ferreira, [2026.12.27 21:28]
+Obrigada e boa noite
+
+Aguiar, [2026.12.27 21:28]
+Obrigada 
+noite feliz a todos
+
+carla, [2026.12.27 21:28]
+Obrigada
+
+isaias, [2026.12.27 21:28]
+boa noite
+
+Suely Domingues, [2026.12.27 21:28]
+ok
+
+Telma Queiroz, [2026.12.27 21:28]
+Obrigado pela informação
+
+Elena Sirbu, [2026.12.27 21:28]
+[ Foto ]
+
+Márcia Pereira, [2026.12.27 21:28]
+Eu acho que não preciso de estar sempre a dizer que pode ser em maiúsculo ou minúsculo certo .. acho que aqui são todos adultos, já eu estar sempre a dizer como se escreve os números.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/657a35c7673609f52e5b437d0b7d48ed867ca2a7296a2a3804cc3ea9d4ce3a67.png)
+[Contexto 2](../../assets/originals/cc0b2636fb1a9d50ecb02e7d098b5ce55ba0bdba3493951e924fc430a6d964b3.png)
+[Contexto 3](../../assets/originals/18648bc71d190bc2a867a26072bd4222ab864b7ac38605136d0397a92ae1ed49.png)
+[Contexto 4](../../assets/originals/33ce508d2191edf1304de9075f208444746a8f9c0758aa8e84b0ceb54d692ddc.png)
+[Contexto 5](../../assets/originals/e212360b0cb21e5f6662e5acb0b36e6a07cf9cba96916648261ea344ae6d215e.png)
+[Contexto 6](../../assets/originals/43bd7458f9daccd0d7d35172d54af300bb2b1736c29cc8cb109c9d6c095e9961.png)
+[Contexto 7](../../assets/originals/5e5456d70dee98611b92551c43ecef6f825daa899126ca4e27b517700c0c8ab5.png)
+[Contexto 8](../../assets/originals/f317844b34ec6d5a64ee50e10449409acf61f873616dc4cf7ab966c7ae25654b.png)
+
