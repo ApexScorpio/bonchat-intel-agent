@@ -2060,3 +2060,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d54864d2e18f2652b4c3b2b4582a23ca69411a05bc1942a3ffc541effb8c30d.png)
 [Contexto 8](../../assets/originals/93f31bbbda16db8f22d41c3aa96b81cd9ff8a1313a22cf9d3a6fca6cf8dc651e.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/8c2a2d5d5d3e67eee5d5f488dc59a82d73da216aa8bc65afad61526e947bcf69.png)
+
+```text
+Elizângela 0linda, [2026.12.27 21:15]
+TlMl010
+
+Nuno Soares, [2026.12.27 21:15]
+parabéns
+
+Fernanda, [2026.12.27 21:15]
+time058
+
+Issac Velozo, [2026.12.27 21:15]
+parabéns
+
+Diego, [2026.12.27 21:15]
+parabéns
+
+isaias, [2026.12.27 21:15]
+TIMI038
+
+Aliona, [2026.12.27 21:15]
+parabéns
+
+Pedro Tomas, [2026.12.27 21:15]
+parabéns
+
+Mily, [2026.12.27 21:15]
+Parabéns Sara
+
+Rodrigues, [2026.12.27 21:15]
+parabéns
+
+Sara Santos, [2026.12.27 21:15]
+Parabéns
+
+Márcia Pereira, [2026.12.27 21:15]
+Parabéns Sara ganhas te o terceiro lugar de 30 usdt
+
+joao pedro, [2026.12.27 21:15]
+Timi 21
+
+ligiapaulo, [2026.12.27 21:15]
+boa noite
+
+roxana montes, [2026.12.27 21:15]
+Parabéns
+
+Daisy, [2026.12.27 21:15]
+Parabéns
+
+Ana Romão, [2026.12.27 21:15]
+parabéns
+
+Sílvia Diogo, [2026.12.27 21:15]
+Parabéns Sara 🎉
+
+Vitorino, [2026.12.27 21:15]
+Parabéns
+
+Liliana, [2026.12.27 21:15]
+parabens
+
+Ana Petrucci, [2026.12.27 21:15]
+0051
+
+Carlos, [2026.12.27 21:15]
+POR FAVOR NÃO MANDEN MAIS NUMEROS
+
+Junior Almeida, [2026.12.27 21:15]
+Parabéns! Bora pro Próximo 🔥🔥🔥
+
+Iwurgue, [2026.12.27 21:15]
+parabéns
+
+Carlos Fernandes, [2026.12.27 21:16]
+hooooopss
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f26adffa01c434c81768f2baa181a594854cbf48517229fd833dfb3ee0c2591.png)
+[Contexto 2](../../assets/originals/288861ebbd86673a4cf6f1ed05c1efa3ae3afaa3b9062dd4d8e78b392717cffc.png)
+[Contexto 3](../../assets/originals/76d6a613cc4d0d3e3d373d2f44be11b4e00227c4bab6763db74f6ba5f48762ad.png)
+[Contexto 4](../../assets/originals/0ac14cd2f4196081b79a54bc18c49769594c48fbb992c9064ea42f7455eb3bf5.png)
+[Contexto 5](../../assets/originals/f331298fc755831cd5041aeba9eae95933dcc09904854448f926e2f17303c379.png)
+[Contexto 6](../../assets/originals/503c26e89ed26bc018415d809d446eef0fc0c78659cf232244b1e99afeff8154.png)
+[Contexto 7](../../assets/originals/f313c6c89047c0f7ae409cfe32878717f406e267a547bf9713ee140249879f13.png)
+[Contexto 8](../../assets/originals/8c2a2d5d5d3e67eee5d5f488dc59a82d73da216aa8bc65afad61526e947bcf69.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/fc1fe00f96ef3d3326516d695734dea83b67c25605973aec3b85f9a5dae76fc0.png)
+
+```text
+Suely Domingues, [2026.12.27 21:15]
+TIMI001
+
+MORETTO, [2026.12.27 21:15]
+congratulations
+
+maria quintinhas, [2026.12.27 21:15]
+068
+
+isaias, [2026.12.27 21:15]
+eu não tinha dado o meu mas vou dar agora
+
+Agnalda, [2026.12.27 21:15]
+Parabéns
+
+Clara, [2026.12.27 21:15]
+parabéns
+
+Issac Velozo, [2026.12.27 21:15]
+TIMI014 JA É MEU EM GENTE
+
+Ilto, [2026.12.27 21:15]
+Parabéns  Sara
+
+Diego, [2026.12.27 21:15]
+TIMI030
+
+Andreia Lima, [2026.12.27 21:15]
+parabéns
+
+Afonso, [2026.12.27 21:15]
+parabéns
+
+nuñez, [2026.12.27 21:15]
+Parabéns
+
+Fernando, [2026.12.27 21:15]
+PARABÉNS!
+
+Diego, [2026.12.27 21:15]
+TIMI030
+
+Elizângela 0linda, [2026.12.27 21:15]
+TlMl010
+
+Nuno Soares, [2026.12.27 21:15]
+parabéns
+
+Fernanda, [2026.12.27 21:15]
+time058
+
+Issac Velozo, [2026.12.27 21:15]
+parabéns
+
+Diego, [2026.12.27 21:15]
+parabéns
+
+isaias, [2026.12.27 21:15]
+TIMI038
+
+Aliona, [2026.12.27 21:15]
+parabéns
+
+Pedro Tomas, [2026.12.27 21:15]
+parabéns
+
+Mily, [2026.12.27 21:15]
+Parabéns Sara
+
+Rodrigues, [2026.12.27 21:15]
+parabéns
+
+Sara Santos, [2026.12.27 21:15]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c2a2d5d5d3e67eee5d5f488dc59a82d73da216aa8bc65afad61526e947bcf69.png)
+[Contexto 2](../../assets/originals/27013c3d4f5e0519c8f3005a0b497f1a143ffa0c44d7a0d72aff7dcc87ef1f0a.png)
+[Contexto 3](../../assets/originals/2f2173adc520bf8c9e5fd67b5e4917bd2dbb8b34b7bdf484ded7ded230ff2b73.png)
+[Contexto 4](../../assets/originals/a6d81ab96ac50e215d7f422dce670bd66f2d0c6118855df5f0fed10b14edcd8a.png)
+[Contexto 5](../../assets/originals/9860c1311ccb71cb8892aa5204f80fc094fe48c128bd0c70ce77421f17f524fd.png)
+[Contexto 6](../../assets/originals/0a9efc9b893bfe41ac20f64a36256a231886cc908fb70880e2c2b1cc284cd35f.png)
+[Contexto 7](../../assets/originals/5c15ca989a1b39a20a942e6ab05e64ac6fe65b14b54511dde13c447da2189566.png)
+[Contexto 8](../../assets/originals/fc1fe00f96ef3d3326516d695734dea83b67c25605973aec3b85f9a5dae76fc0.png)
+
