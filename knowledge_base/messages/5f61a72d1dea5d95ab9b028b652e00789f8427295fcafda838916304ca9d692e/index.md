@@ -16045,3 +16045,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a553115258b151a3ba57943efc1225a61327e670368aa34963667d12de71800c.png)
 [Contexto 8](../../assets/originals/a0d0693acc596010bd676162481a536b8daee1ca07956534319b126b344f7b69.png)
 
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/caf09daf9bd69b836fd62ad44e758854ed237c832edff3b95dad917e7da1277f.png)
+
+```text
+Cido, [2026.12.27 16:05]
+nao
+
+Eduardo, [2026.12.27 16:05]
+não
+
+Barros, [2026.12.27 16:05]
+nao
+
+Antonio Jimenez, [2026.12.27 16:05]
+ñao
+
+Elaine, [2026.12.27 16:05]
+não
+
+Psilva, [2026.12.27 16:05]
+não
+
+pedrini, [2026.12.27 16:05]
+não
+
+Wilson, [2026.12.27 16:05]
+Não
+
+Isabel, [2026.12.27 16:05]
+não
+
+Ediney007, [2026.12.27 16:05]
+não
+
+camelia, [2026.12.27 16:05]
+não
+
+nuñez, [2026.12.27 16:05]
+não
+
+mariocosta, [2026.12.27 16:05]
+Não
+
+Fénix Infinity, [2026.12.27 16:05]
+não
+
+Lucas, [2026.12.27 16:05]
+se nao houver outra hipótese
+
+Sol, [2026.12.27 16:05]
+Não
+
+carla, [2026.12.27 16:05]
+Não deveria ter tanta força
+
+Cla, [2026.12.27 16:05]
+não!
+
+Diane, [2026.12.27 16:05]
+Não
+
+Juliana, [2026.12.27 16:05]
+não
+
+Lu, [2026.12.27 16:05]
+não
+
+Hugo C., [2026.12.27 16:05]
+Eu já vivo assim á 35 anos
+
+Vjevo, [2026.12.27 16:05]
+No
+
+Silva, [2026.12.27 16:05]
+nao
+
+Rita, [2026.12.27 16:05]
+não
+
+Rafaela, [2026.12.27 16:05]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0d0693acc596010bd676162481a536b8daee1ca07956534319b126b344f7b69.png)
+[Contexto 2](../../assets/originals/d7db7ea791db65bffcd999e17a9afa743e57e64c5aaf98497894f4ca28324023.png)
+[Contexto 3](../../assets/originals/f5a1bcc1b6e17aa86d8523349fdaab9cac0da2357c68f95c2a0a358b5268bec9.png)
+[Contexto 4](../../assets/originals/1d6ebd27ed9fd145e048ddc55945097849d46577ad6b7591c7e4ab739dff81d9.png)
+[Contexto 5](../../assets/originals/5ac5d980630a7a66ca336aa8b6ad97c50715d46577388173c85d25fb72c20a32.png)
+[Contexto 6](../../assets/originals/f26b43d926baeaf016997e8eb0530cf38e12cbf6eefdf65d52006c7e4e2a00e6.png)
+[Contexto 7](../../assets/originals/55dfb45ac7d1ed3c55429b1b0a830769c6892882141c2ed524d1971beec3c85f.png)
+[Contexto 8](../../assets/originals/caf09daf9bd69b836fd62ad44e758854ed237c832edff3b95dad917e7da1277f.png)
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/5fd6bd6c44dd54d826dd991fb5fad007908cfa3ce55dac854667490bbcb32717.png)
+
+```text
+TIMI, [2026.12.27 16:04]
+Então, 10 anos mais tarde, quando tiver 45 anos, ainda estaria disposto a continuar a viver assim?
+
+Angela Sousa, [2026.12.27 16:05]
+Não
+
+Paula Ferreira, [2026.12.27 16:05]
+Não
+
+ANELIZA RODRIGUES, [2026.12.27 16:05]
+Não aguentaria
+
+Jesus, [2026.12.27 16:05]
+não
+
+castanheira, [2026.12.27 16:05]
+não
+
+Gilberto, [2026.12.27 16:05]
+Não
+
+Karollayne, [2026.12.27 16:05]
+não
+
+Nobre, [2026.12.27 16:05]
+Nem por isso
+
+Jessica, [2026.12.27 16:05]
+Não
+
+Dália Da Silva, [2026.12.27 16:05]
+Não
+
+Ilto, [2026.12.27 16:05]
+não
+
+Joana Figueira, [2026.12.27 16:05]
+não
+
+Patricia A, [2026.12.27 16:05]
+nao
+
+Cido, [2026.12.27 16:05]
+nao
+
+Eduardo, [2026.12.27 16:05]
+não
+
+Barros, [2026.12.27 16:05]
+nao
+
+Antonio Jimenez, [2026.12.27 16:05]
+ñao
+
+Elaine, [2026.12.27 16:05]
+não
+
+Psilva, [2026.12.27 16:05]
+não
+
+pedrini, [2026.12.27 16:05]
+não
+
+Wilson, [2026.12.27 16:05]
+Não
+
+Isabel, [2026.12.27 16:05]
+não
+
+Ediney007, [2026.12.27 16:05]
+não
+
+camelia, [2026.12.27 16:05]
+não
+
+nuñez, [2026.12.27 16:05]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/caf09daf9bd69b836fd62ad44e758854ed237c832edff3b95dad917e7da1277f.png)
+[Contexto 2](../../assets/originals/1b3a7d91df3dacaa0215c6520dcbd11cc0de86668d2ca85bf3e65c986b902977.png)
+[Contexto 3](../../assets/originals/18122b49d5e1f2e097ed67eb48ea25cbd5e38e869763db0b6a6cac1f563fbf1e.png)
+[Contexto 4](../../assets/originals/b01f9149e312baae314d306ac9262d7202efecf107c43087b483f2c05826bad5.png)
+[Contexto 5](../../assets/originals/9b8728e3e60ff3939074b0b33cf726a6ae10deaa8a813ee15fbbdb042daac548.png)
+[Contexto 6](../../assets/originals/2446cc625bf01187ba875f862d9643be29671affd0269f09e66e11fe8c02764d.png)
+[Contexto 7](../../assets/originals/ade51e172074ec0a220886207dca79ca83196f89406b1ebca6214d8c245853b5.png)
+[Contexto 8](../../assets/originals/5fd6bd6c44dd54d826dd991fb5fad007908cfa3ce55dac854667490bbcb32717.png)
+
