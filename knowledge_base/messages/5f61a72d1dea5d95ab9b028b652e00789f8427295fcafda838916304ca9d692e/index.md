@@ -5472,3 +5472,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2528faf1df57c2fa161b2c007b16e0b60bf5c9040cd545aa703db3fbfcacc3a.png)
 [Contexto 8](../../assets/originals/bdd95d6269763ae5272fc2d814501bc8f9e63f5eef61372dc2bf952a184e350e.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/36fedd4f49056337c0b9ad15ebdf950a6dfce5594c13e11b6dfdba0c1f53bb6e.png)
+
+```text
+iris, [2026.12.27 20:19]
+[ Vídeo ]
+
+ingred, [2026.12.27 20:19]
+Presente
+
+iris, [2026.12.27 20:19]
+olha nossa timi na televisão
+
+Elsa, [2026.12.27 20:19]
+[ Foto ]
+
+Arsénia Brandão, [2026.12.27 20:19]
+🤚🤚🖐
+
+Celsa Aragão, [2026.12.27 20:19]
+[ Foto ]
+
+Solange, [2026.12.27 20:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3cd812b54ae0ae1db6925bec34cec3b436137abbea31f7633a2e04d94eef524a.png)
+[Contexto 2](../../assets/originals/a49a4da813d52101c625d698e0e1f11438dee8a83462a58a983f34293340e38f.png)
+[Contexto 3](../../assets/originals/54edf4f1c2cb8a85dd91da497eb45a141059df8cdc47956431c73e8b738183e2.png)
+[Contexto 4](../../assets/originals/b58c7d98603d78d0e9dcabdcb1ad8dac7f729e7067480167a01f36bd28a478bc.png)
+[Contexto 5](../../assets/originals/2730d62928b2e8ad760b9e616d2842c73f0051e3ced709f6b70181537524a6db.png)
+[Contexto 6](../../assets/originals/355cdea4b20159711344a0f2023ebca80b09575aaab1987a53023d6ff3493837.png)
+[Contexto 7](../../assets/originals/459db4ad8e5af6801f3c67f1d5f8b046b2143067f10717523def05f57f7aa22b.png)
+[Contexto 8](../../assets/originals/36fedd4f49056337c0b9ad15ebdf950a6dfce5594c13e11b6dfdba0c1f53bb6e.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/9141fe641a72e9e097ff491fa8a35cd60858cd25ecb3cfed76175ea585a50c42.png)
+
+```text
+nunes, [2026.12.27 20:18]
+[ Foto ]
+
+Celsa Aragão, [2026.12.27 20:18]
+presente
+
+Eduardo, [2026.12.27 20:18]
+[ Foto ]
+
+Eduardo, [2026.12.27 20:18]
+presente
+
+Júlio, [2026.12.27 20:18]
+hoopeee
+
+iris, [2026.12.27 20:19]
+[ Vídeo ]
+
+ingred, [2026.12.27 20:19]
+Presente
+
+iris, [2026.12.27 20:19]
+olha nossa timi na televisão
+
+Elsa, [2026.12.27 20:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36fedd4f49056337c0b9ad15ebdf950a6dfce5594c13e11b6dfdba0c1f53bb6e.png)
+[Contexto 2](../../assets/originals/d0eb81990e6f71c0581aefe8d7c368ac5dddd79907ba0c648d76ab6a7b60e293.png)
+[Contexto 3](../../assets/originals/d1265e31623dabca997c695edae0904f9c833467e127729340b4c1938bdda390.png)
+[Contexto 4](../../assets/originals/eb3c0b6025cd3737a92028ffd36e37f862553d48c0094a30eaf84761975bed6f.png)
+[Contexto 5](../../assets/originals/92b229f43c0dfa6095459048f1583f00ab74145443dbeaa5544141925f5580e4.png)
+[Contexto 6](../../assets/originals/fff89743a43ea5620e833f73e561c986e2ee6625ff624ff3cc952ba392658082.png)
+[Contexto 7](../../assets/originals/3f33335a2e21abace510bc560eede4945a6d91bd42a66ccef0da5ae47e1da056.png)
+[Contexto 8](../../assets/originals/9141fe641a72e9e097ff491fa8a35cd60858cd25ecb3cfed76175ea585a50c42.png)
+
