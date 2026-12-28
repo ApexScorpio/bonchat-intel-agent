@@ -10226,3 +10226,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/54dccc40daf5febb011e68960f572ce089444216567ef21a393961589e8c0168.png)
 [Contexto 8](../../assets/originals/43d076fa5b778834dc96501950b32b12b2b069c7e682f64dc236588054844ab5.png)
 
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/e41e741e4d8be093a78c33ab4a34158840ce0917a18f162c39f4b9033b1f96df.png)
+
+```text
+MatildeM, [2026.12.27 16:17]
+[ Foto ]
+
+Tortosa, [2026.12.27 16:17]
+obrigada 🇪🇸💚
+
+izaquiel Melo, [2026.12.27 16:17]
+esgotado
+
+Agata, [2026.12.27 16:17]
+30 segundos e finish
+
+juh, [2026.12.27 16:17]
+0.98
+
+Azorianguy, [2026.12.27 16:17]
+esgotado again for fuck sakes
+
+Maria Santos, [2026.12.27 16:17]
+Esgotado
+
+Paula Nunes, [2026.12.27 16:17]
+[ Foto ]
+
+Rita, [2026.12.27 16:17]
+[ Foto ]
+
+Ricardo92, [2026.12.27 16:17]
+nem deu tempo 🤭🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43d076fa5b778834dc96501950b32b12b2b069c7e682f64dc236588054844ab5.png)
+[Contexto 2](../../assets/originals/27d2b7850c6b23f389823113debe1aab39e5cd046dc53d1ff735028bea73f434.png)
+[Contexto 3](../../assets/originals/4cfd77d031c4e667f7e36d990e752ce42bef02d3878cc7891e378e1a7c70d35c.png)
+[Contexto 4](../../assets/originals/07d4498a0d7f9fe2e00cc59d333759f27d1d57e748b3a0e8717609600096b4b4.png)
+[Contexto 5](../../assets/originals/b129701646d9aed76194d179110a416b20589cf450e3c938f9511e8437b92552.png)
+[Contexto 6](../../assets/originals/7712aced491a4dc97cb43b06db4a6d4e80da924960d5b6f63550d3eb6f87ee53.png)
+[Contexto 7](../../assets/originals/d7d917192dfec74d7170c87cec7dabf53edf414c0bd5dfd6b3e72547779f93e1.png)
+[Contexto 8](../../assets/originals/e41e741e4d8be093a78c33ab4a34158840ce0917a18f162c39f4b9033b1f96df.png)
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/1fd799c55f1e2fa4b67d24b5533518c6ba6069993ac68340c7f5d32222a4c51b.png)
+
+```text
+Graciano, [2026.12.27 16:17]
+1.15 Obrigado 🙏
+
+ARL &ALA&JP, [2026.12.27 16:17]
+já esgotou
+
+melo, [2026.12.27 16:17]
+0,57
+
+almada, [2026.12.27 16:17]
+obrigado
+
+João Batista, [2026.12.27 16:17]
+[ Foto ]
+
+MatildeM, [2026.12.27 16:17]
+[ Foto ]
+
+Tortosa, [2026.12.27 16:17]
+obrigada 🇪🇸💚
+
+izaquiel Melo, [2026.12.27 16:17]
+esgotado
+
+Agata, [2026.12.27 16:17]
+30 segundos e finish
+
+juh, [2026.12.27 16:17]
+0.98
+
+Azorianguy, [2026.12.27 16:17]
+esgotado again for fuck sakes
+
+Maria Santos, [2026.12.27 16:17]
+Esgotado
+
+Paula Nunes, [2026.12.27 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72e9b2824340ad422f6eac26d774ed77f4e5b39739145a9ace216a02cbdefd31.png)
+[Contexto 2](../../assets/originals/2a9cc3eedf09578f18e2aa3b6347d5058bb9e5be2c89315ba9e89243b797eac7.png)
+[Contexto 3](../../assets/originals/9036c4ad6cfa73d0cc4d181a3d41d4b6c149a7f0ca78398a5cd4ecd04a64a5ec.png)
+[Contexto 4](../../assets/originals/d1196be367701deb561d084be3305f5f1348f3f8557d983d4c8668257f7472a7.png)
+[Contexto 5](../../assets/originals/2e80c1a583ed88097f5a1bff9bc04ef237bf228e472b8c181eaf07f87a75983e.png)
+[Contexto 6](../../assets/originals/333895ac1b2418d8208e6ca1252113e1cc78139fe6ea8d2bc90347199d076674.png)
+[Contexto 7](../../assets/originals/bc442acb83c694bdd49ad5f7b0f4095a9569f0e63a6a001217978d1545c193a4.png)
+[Contexto 8](../../assets/originals/1fd799c55f1e2fa4b67d24b5533518c6ba6069993ac68340c7f5d32222a4c51b.png)
+
