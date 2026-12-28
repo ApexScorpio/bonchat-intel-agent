@@ -2995,3 +2995,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3194f4493cde85e562bcaf326d2f612e4e93a88807599bde12b43449f1699584.png)
 [Contexto 8](../../assets/originals/e76aeb9f12c456f4c42092ecab921db6a57ecfb74578fbc7e380fb45f843f021.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/4ab76f94154f7a12818f61e85b36089fc8a894cb33a231cd10a0c60ef453d011.png)
+
+```text
+Luciene, [2026.12.27 21:37]
+melhor gestor
+
+Hernâni, [2026.12.27 21:38]
+[ Foto ]
+
+TIMI, [2026.12.27 21:38]
+[ Foto ]
+
+MLAurich, [2026.12.27 21:38]
+[ Arquivo : VID-20261227-WA0014(1).mp4 ]
+
+Emanuela Castilho, [2026.12.27 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e76aeb9f12c456f4c42092ecab921db6a57ecfb74578fbc7e380fb45f843f021.png)
+[Contexto 2](../../assets/originals/28f3dd9b1936129f0d77aa51304ff4a744fc049c6abdd987b62ca38a2f9cbeed.png)
+[Contexto 3](../../assets/originals/3156ecb366b9abc99b958c78f8a0d039abc03ef98fdbb10aaf66eb2cfa3a53ab.png)
+[Contexto 4](../../assets/originals/fe989feed99c853353cf2122381dde8a9f53868f82c3fe28ca0c0f45f0f9ec46.png)
+[Contexto 5](../../assets/originals/184c048dd252d4d21c1dcdc7abc4a9a9d86ddf072e4f7fb68eea4cbb6eca4432.png)
+[Contexto 6](../../assets/originals/2c3b9fffbae725a7ea34af28c1eaf1f50ecefe4eb04b8f0b16714c5498137895.png)
+[Contexto 7](../../assets/originals/21ca05df85d8fbb60d81d29c11f4b90c72897b3e30b3c28e58de76ef2b869be8.png)
+[Contexto 8](../../assets/originals/4ab76f94154f7a12818f61e85b36089fc8a894cb33a231cd10a0c60ef453d011.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/c209c6378f7d6ff1502c88e6cd492543dc3799d863a709c88e18dff77c660073.png)
+
+```text
+nunes, [2026.12.27 21:37]
+[ Foto ]
+
+TIMI, [2026.12.27 21:37]
+[ Foto ]
+
+Luciene, [2026.12.27 21:37]
+🥰🥰🥰🥰🥰🥰🚀🇧🇷
+
+TIMI, [2026.12.27 21:37]
+Sim, já é agente agora. Pode definir um plano com o seu gestor; todos têm a oportunidade de obter este tipo de direito de gestão de loja.
+
+Hernâni, [2026.12.27 21:37]
+[ Foto ]
+
+Luciene, [2026.12.27 21:37]
+melhor gestor
+
+Hernâni, [2026.12.27 21:38]
+[ Foto ]
+
+TIMI, [2026.12.27 21:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ab76f94154f7a12818f61e85b36089fc8a894cb33a231cd10a0c60ef453d011.png)
+[Contexto 2](../../assets/originals/613c7ab748b062ce231d402965fc6223653ec7e54679e257d698baee433d836c.png)
+[Contexto 3](../../assets/originals/1e6e847e5dc3d16a1c634a0f1d4f95c0ba830ddc5ece7f82c95fcffbacc97d9b.png)
+[Contexto 4](../../assets/originals/a1ec44b6cf2ba3494b7e7f6005cbf9fea9684edff5f654157466abadd876749f.png)
+[Contexto 5](../../assets/originals/7d04ca9d52d93f6a23ace3d3ac9efb8fa93b810c623c8de1de7d9f94aed78cef.png)
+[Contexto 6](../../assets/originals/4b4dbab56b9194e87f14979a159f4f566a11160f079b4e9caaf2ede8cc25a7ee.png)
+[Contexto 7](../../assets/originals/7e26b612a4b1623b933d433cf652caf6fb9e521cd92423909a1acf8fc9e3b1b0.png)
+[Contexto 8](../../assets/originals/6034f5c79579614b8ce9f5865d40bb124fdc174faefea52cdc7e306d174c8999.png)
+[Contexto 9](../../assets/originals/c209c6378f7d6ff1502c88e6cd492543dc3799d863a709c88e18dff77c660073.png)
+
