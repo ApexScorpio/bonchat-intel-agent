@@ -4540,3 +4540,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db061da0c18c566cabebcf840c354c99a3e32a8596ae506f29a3b0e8277cc7e7.png)
 [Contexto 8](../../assets/originals/b251a87e47abc27f00a3e2e72e264d756099989febee2e8b83ebac618d47aae2.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/cdb74a8f48b3d99ed01e768ca545317bda985a48971a9aa6fa45cf96846ddbca.png)
+
+```text
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+🎉🎉🎉 TIMI — o segundo centro de experiência no Brasil abriu oficialmente!
+
+👏Convidamos todos os parceiros a convidar amigos e novos membros da equipa a visitar o centro de experiência, experimentar pessoalmente as bicicletas partilhadas TIMI e sentir um modo de deslocação ecológico e prático!
+
+🚲 Que mais pessoas conheçam a TIMI, compreendam a TIMI e se apaixonem pela mobilidade ecológica através da experiência pessoal!
+
+Carla R., [2026.12.27 20:52]
+não precisa
+
+Hugo, [2026.12.27 20:52]
+Boa noite
+
+Mariana, [2026.12.27 20:52]
+Porquê?
+
+susana, [2026.12.27 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b251a87e47abc27f00a3e2e72e264d756099989febee2e8b83ebac618d47aae2.png)
+[Contexto 2](../../assets/originals/3b453b1b88ef5b4282de830f94af53c9dec3f0da5b0a8492ab3da4599aa94f26.png)
+[Contexto 3](../../assets/originals/6fc44a59d301346b1e6fd6dd7abbadcd22a215a39b60fc4e252b74cec6c141c4.png)
+[Contexto 4](../../assets/originals/7da3d2c09357455f4b7e66b305485669ed02dbf23742f7cd2fbdf7644c2eb5ca.png)
+[Contexto 5](../../assets/originals/9120dd3bc20bdf7b90aa3c7e285a41d8f7571ae36ef84112b259787767bf138b.png)
+[Contexto 6](../../assets/originals/483d6c47d2ec17a20fd891848be8275db2dcba25afc4fde47661f9ce899b5699.png)
+[Contexto 7](../../assets/originals/d9874b6cdecb4f4723a0b5037f58f48c652ff5f9f3cfa6af125108daf309bf70.png)
+[Contexto 8](../../assets/originals/cdb74a8f48b3d99ed01e768ca545317bda985a48971a9aa6fa45cf96846ddbca.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/4f5cef62e830c98b5098db0581209876fb4b5134a5245a222c95e742f3a7a0d5.png)
+
+```text
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+Nabiça, [2026.12.27 20:52]
+presente
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+
+TIMI, [2026.12.27 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a5d5f9c8c744c0ad5dabce117703c54b6ffe797d27308fbc50006faea9a69b5.png)
+[Contexto 2](../../assets/originals/bc28e7388f38f15b1165fb134e316839e02d350a620c250ff3b2cccd0b9c7e13.png)
+[Contexto 3](../../assets/originals/498822525c1e9f2f8d881c0fe64c3dc1d2dd6cfd30d5d380e99e350100f254ec.png)
+[Contexto 4](../../assets/originals/5488546349fee9b810e72e2023639f0452538d8629ddb13d98de954e8e44bff5.png)
+[Contexto 5](../../assets/originals/4f9434ede50cbc0b896929cdc0ac68009626f2bd4cdabe8b076084560e35bd90.png)
+[Contexto 6](../../assets/originals/15f1745d9eb24e4ab2a9b5a8fb1a0ad4ab2c12f2278c74ec6c4af57a091707df.png)
+[Contexto 7](../../assets/originals/1e4c91f3c50d2ebaccf6fe91363d71f2886f54921ebdad946422913448898216.png)
+[Contexto 8](../../assets/originals/fa27901e6b71d2604f516fa7ae2fb0644fee5f146d37d7133d057ae8452dc072.png)
+[Contexto 9](../../assets/originals/3b08b8529cc1d3000f0ce84e3ab525df6400f8ad1afc411f5d8dc280ac0e5000.png)
+[Contexto 10](../../assets/originals/4f5cef62e830c98b5098db0581209876fb4b5134a5245a222c95e742f3a7a0d5.png)
+
