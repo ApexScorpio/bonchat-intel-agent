@@ -6300,3 +6300,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16ae6ce9c283fdf0db3cfa3521ce1181e5c596ff7c5ed7e4712378bb09024aee.png)
 [Contexto 8](../../assets/originals/6024fde2ffc9a3ecb79568314898703a5a109c5e06687d2eab5932bca08b6e5d.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/cba2832c505feff48617ea44e03ba1480117be405f5cbddb5e8f2df3f599b71c.png)
+
+```text
+Gênero da Cruz, [2026.12.27 20:11]
+[ Foto ]
+
+Solange, [2026.12.27 20:17]
+[ Foto ]
+
+Liliana, [2026.12.27 20:18]
+[ Foto ]
+
+Solange, [2026.12.27 20:18]
+👏🏻👏🏻👏🏻👏🏻
+
+roxana montes, [2026.12.27 20:20]
+Boa noite presente
+
+Catarina, [2026.12.27 20:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/783ee15a712d090e70d925d54fcdf9b6c7ecc381fac741bc6cf5562f406dc8ee.png)
+[Contexto 2](../../assets/originals/c0323c86d716ce7c1566fd1825adb50f49eab0baebe20aaac067db0dd2aa4bba.png)
+[Contexto 3](../../assets/originals/70f2c01d3b688510b315b2065a84bbe5f8fce75f9425b4faa25081562fb7bded.png)
+[Contexto 4](../../assets/originals/5d51bbb1e2b55d7106b50c4c0c9da965e8156ac35bba09c9883ecdda88951c2a.png)
+[Contexto 5](../../assets/originals/bb450d2d76911af3bd683a57cdd3f35c8438abf139cf0d478419c78117de151e.png)
+[Contexto 6](../../assets/originals/cc73264fce7aa1a2830e577e688513268a54115bc5523074a7353cd1b5a66c15.png)
+[Contexto 7](../../assets/originals/84088519f3a2859dd73324d2f2674da29f0bd2d425f8b55ce1474ebfce89d4b0.png)
+[Contexto 8](../../assets/originals/cba2832c505feff48617ea44e03ba1480117be405f5cbddb5e8f2df3f599b71c.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/c3374ad6cd11342d3714389161274ad8af7189bc4ed1829034b2ac87fd8dc247.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 19:59]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Malik, [2026.12.27 20:04]
+Boa noite
+
+dania maia, [2026.12.27 20:06]
+Boa noite
+
+wander paquete, [2026.12.27 20:06]
+Boa noite pessoal.
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+simone, [2026.12.27 20:10]
+Boa noite
+
+Gênero da Cruz, [2026.12.27 20:11]
+[ Foto ]
+
+Solange, [2026.12.27 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20031e9ac40906a388acf00c627665108671e3c6fc4436d8f2f5de6612141dc1.png)
+[Contexto 2](../../assets/originals/5fe29bf32930158636e638ea720f0853598148ddbb17a41ede11142174abd1ec.png)
+[Contexto 3](../../assets/originals/3355a0e0c3699dd8f2b4db934300e6654b97f2dc38a54ac8627ac1b5d700a552.png)
+[Contexto 4](../../assets/originals/3aff1690cd5806fdf3db9014b362d5925d28a545b3e9b8d0a93346562055522d.png)
+[Contexto 5](../../assets/originals/3eab1b981d0e043ef7cd09bcb1be8b749a4ab46fe522acf3dbb1b10910c856c2.png)
+[Contexto 6](../../assets/originals/89905434e7bc419955c92d44b1b609ce98e632aabd33bd3cc3ea9f4238f70864.png)
+[Contexto 7](../../assets/originals/67c1d83df3874eb6ec0647404ae3f28eb8c1623cb7234535246bdf525a0e1617.png)
+[Contexto 8](../../assets/originals/c3374ad6cd11342d3714389161274ad8af7189bc4ed1829034b2ac87fd8dc247.png)
+
