@@ -24105,3 +24105,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2cfc6cec249a82665623b4d2391a9739336cc83e0c9fca3086caf866575cb6b4.png)
 [Contexto 8](../../assets/originals/a2541430dba9426bbeac7e6c744bfbbbd291c07d77749ff0fb5472d0ab38c068.png)
 
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/7a2b1b7f4c60396839e7a32d9e294d6404444b6c23f6269c1604b61fbf8c82ad.png)
+
+```text
+Soares, [2026.12.27 11:30]
+bom dia
+
+Rosana Sousa, [2026.12.27 11:34]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Lainam, [2026.12.27 11:40]
+[ Foto ]
+
+lora, [2026.12.27 11:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2541430dba9426bbeac7e6c744bfbbbd291c07d77749ff0fb5472d0ab38c068.png)
+[Contexto 2](../../assets/originals/4dc8baada66bab69c2912c253e57d3375594eea2005bf9a52c74d991022c256d.png)
+[Contexto 3](../../assets/originals/3a1a19853555d644471562f14acf97315b2c6b034092178eb0a8baf67014024c.png)
+[Contexto 4](../../assets/originals/a24548e6c571efc8a7470eb9b47448bd8ee5e2c398116639f67ba1c14fe11d37.png)
+[Contexto 5](../../assets/originals/66e685b4c37e5176c6edf29774cc1912d0c972d5dc4c70b0ef574af1f4d70a6c.png)
+[Contexto 6](../../assets/originals/3757fe8a4f82b557cedafe2c7ca8d7c666421193dcb2d6fa5932d8364cf76289.png)
+[Contexto 7](../../assets/originals/17f770c3b9ebae0d481e7d95e3e009fdfb03f0a1919c06b197db1bf87d2133cc.png)
+[Contexto 8](../../assets/originals/7a2b1b7f4c60396839e7a32d9e294d6404444b6c23f6269c1604b61fbf8c82ad.png)
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/f7fc980dfcaba481423a8e4a1264d0e28d269d29b103a6892e0ca5071a4d8326.png)
+
+```text
+Andrade, [2026.12.27 11:27]
+[ Foto ]
+
+Andrade, [2026.12.27 11:27]
+Adoro o novo layout de Natal
+
+Soares, [2026.12.27 11:28]
+bm dia
+
+TIMI, [2026.12.27 11:29]
+[ Foto ]
+
+TIMI, [2026.12.27 11:29]
+🎁 Que este Natal seja cheio de mais surpresas e sorrisos!
+
+💐 Preparemos uma prenda de Natal especial para os amigos ao nosso lado!
+
+❤️ Que o cuidado da TIMI se torne a felicidade festiva partilhada por todos!
+
+António, [2026.12.27 11:30]
+bom dia
+
+Soares, [2026.12.27 11:30]
+bom dia
+
+Rosana Sousa, [2026.12.27 11:34]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a2b1b7f4c60396839e7a32d9e294d6404444b6c23f6269c1604b61fbf8c82ad.png)
+[Contexto 2](../../assets/originals/969447ba2c6727b68b15ca2ebf3f27fb5120e238952694b16f6f6fc2ad1bf769.png)
+[Contexto 3](../../assets/originals/f274578eb0aeac62182a5dc9e298dee27488b86672ab418be92d3b0f293099b9.png)
+[Contexto 4](../../assets/originals/65b75f33bfb31983e516c84e2b2d0b1454e8a38923ad69205d2d779ddb63c1de.png)
+[Contexto 5](../../assets/originals/2e5298833bc6ba8fccef12e9bf2903fcd969dd3c10db74942d4b7f07be3d8a09.png)
+[Contexto 6](../../assets/originals/81d11a2a32a386b55f6e3d00fe1341f6cbd6743d23576979859221bcc1fe967e.png)
+[Contexto 7](../../assets/originals/62d9bc383e76b89d058dbca8498eb5dd6c1c1f654ce9be0e3bb83acb2cd4adf6.png)
+[Contexto 8](../../assets/originals/f7fc980dfcaba481423a8e4a1264d0e28d269d29b103a6892e0ca5071a4d8326.png)
+
