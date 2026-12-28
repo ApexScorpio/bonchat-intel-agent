@@ -444,3 +444,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef38c0e30731d694037f6188265554c9694fe7b6d6bb9cb8df7a3e1814bf63d3.png)
 [Contexto 8](../../assets/originals/a41db47b16f3bf4971a779dbc3b25f33aebffed31f03fd13480d68324f690fe5.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/a8a8d5c6be2cfc0bfeee5517c44e4f59a808a46d209c682c140c544781d6f833.png)
+
+```text
+LLkk, [2026.12.27 20:18]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.27 20:19]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.27 20:19]
+[ Foto ]
+
+Le, [2026.12.27 20:20]
+[ Foto ]
+
+Giullia Vida, [2026.12.27 20:20]
+Para mim não aparece a bala
+
+Eunice, [2026.12.27 20:20]
+[ Foto ]
+
+Eunice, [2026.12.27 20:20]
+[ Foto ]
+
+Cátia, [2026.12.27 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a41db47b16f3bf4971a779dbc3b25f33aebffed31f03fd13480d68324f690fe5.png)
+[Contexto 2](../../assets/originals/5f9e4929525b5fa2e4c8f3415ed5d0cf13bd56cb4af328470c022df0841d056e.png)
+[Contexto 3](../../assets/originals/2ca26b6aae04839037a359357513be9e0837d2355f90a80cd05a1e0979c7a9e5.png)
+[Contexto 4](../../assets/originals/27fbb1f4cec9237987d21197a8f03832e4faa506f48dc640871baec15c16c3ce.png)
+[Contexto 5](../../assets/originals/4005bf4cef6502c0bbfd137c2911678765c3873347c07d70199fd8657be48a59.png)
+[Contexto 6](../../assets/originals/f222fb8eaea846dbac83cf6527eb7aa20e0cb33d41812088a1a36a2507bdf8ed.png)
+[Contexto 7](../../assets/originals/2078bc4f8044fb3596e157ec31d374fb58bf73b555da0d4997a4d92a2fe79463.png)
+[Contexto 8](../../assets/originals/a8a8d5c6be2cfc0bfeee5517c44e4f59a808a46d209c682c140c544781d6f833.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d8872e3247ab5376fd56179852f0d65a9f001245722affd8e7b21846f9e844ba.png)
+
+```text
+Galvão, [2026.12.27 20:16]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.27 20:16]
+[ Foto ]
+
+Giullia Vida, [2026.12.27 20:17]
+Não aparece pra mim esse
+
+LLkk, [2026.12.27 20:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 20:18]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  57 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+LLkk, [2026.12.27 20:18]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.27 20:19]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.27 20:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8a8d5c6be2cfc0bfeee5517c44e4f59a808a46d209c682c140c544781d6f833.png)
+[Contexto 2](../../assets/originals/c85c693ec0dc513b2a3a0db1909264d7776815b7981203f042f44917602f73f5.png)
+[Contexto 3](../../assets/originals/35ee35739a5ee12b5324180e89c8d9c63ee27e4aa5decd3c9a4b0578d1a74b79.png)
+[Contexto 4](../../assets/originals/ee7dc7d07690e0629f23304b83b7fe6d58f50260b1a7c23c96d3911d69f33ff9.png)
+[Contexto 5](../../assets/originals/93bd7045115417ecc814a595d5626d8999492a7e137d513144f182b782eb4c2a.png)
+[Contexto 6](../../assets/originals/378b9abd1a36a2c0a7eae0cbb9233e4289d6fbcee12dcce581785ccd3abee949.png)
+[Contexto 7](../../assets/originals/8a42b9af14609e1fae91cc7c48035124fc992be6228f4c5276f73888cf6dcbae.png)
+[Contexto 8](../../assets/originals/d8872e3247ab5376fd56179852f0d65a9f001245722affd8e7b21846f9e844ba.png)
+
