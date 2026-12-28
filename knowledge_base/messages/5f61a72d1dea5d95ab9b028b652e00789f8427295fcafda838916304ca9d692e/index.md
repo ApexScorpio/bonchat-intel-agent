@@ -7092,3 +7092,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20a2e11f10b6fa8bfd7e5edf8ae36978bc5b93544277255c4dea7f52e21cab13.png)
 [Contexto 8](../../assets/originals/4ab128b12e85c1658a1f51b1ee45c848cf5f82b7d6778493f0973112681c2224.png)
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/b1ee365e1ae69d23b1387ec9725e6077f1501985da2f582509351134022a8aa7.png)
+
+```text
+Rosana Sousa, [2026.12.27 19:02]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.27 19:08]
+[ Foto ]
+
+TIMI, [2026.12.27 19:08]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+
+Gênero da Cruz, [2026.12.27 19:09]
+[ Foto ]
+
+keliane, [2026.12.27 19:13]
+[ Vídeo ]
+
+keliane, [2026.12.27 19:13]
+Entrega de algumas prendas de Natal. Obrigada meu gestor alexey.
+
+keliane, [2026.12.27 19:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ee2f01f7bab4db11dac4086445563f398a6c183682eabd34f5e1fe947c7b150.png)
+[Contexto 2](../../assets/originals/f1441da7627b223a090f559d0711fadf5d4ef9735f009fe271722528f9b968ab.png)
+[Contexto 3](../../assets/originals/eebef5ce5741af257e175c623ceba380bb699fb84ef477e52c3badb59569c2ba.png)
+[Contexto 4](../../assets/originals/476b29070fe5899a8a2097924e28f3567b83079fb25de6f9e5aaf3a13be26e76.png)
+[Contexto 5](../../assets/originals/5f222244152074db4c9456cc376d2fc023717accc30b3d945d071b135b3e3b66.png)
+[Contexto 6](../../assets/originals/99ff52752dcf4e4255cd5ca9129bb10abfb04cb66347a1c734247d299cf0a903.png)
+[Contexto 7](../../assets/originals/42b254f66c2c29be68a038812b32fa7b0984b7e81266a24fa8a283d207f23d57.png)
+[Contexto 8](../../assets/originals/b59e3d2328c02d2ed41cda15d65a45f5b461f29a590e01a4881743a10d548b3b.png)
+[Contexto 9](../../assets/originals/b1ee365e1ae69d23b1387ec9725e6077f1501985da2f582509351134022a8aa7.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/2ea52b6c4b9d9e5c2535cb4d3d01d75734bed2091147184a197394f0cc61bbec.png)
+
+```text
+Lucas Passos, [2026.12.27 18:57]
+De nada ficamos muito contentes por te poder ajudar
+
+Rodrigo, [2026.12.27 18:57]
+Boa
+
+marcus, [2026.12.27 19:02]
+Boa tarde 
+ A todos
+
+Rosana Sousa, [2026.12.27 19:02]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 19:02]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.27 19:08]
+[ Foto ]
+
+TIMI, [2026.12.27 19:08]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1ee365e1ae69d23b1387ec9725e6077f1501985da2f582509351134022a8aa7.png)
+[Contexto 2](../../assets/originals/32cbe515b198320b7a41e1a29bfeb253ac25b9dffe4906c1ea2bf8f2f81bbfa9.png)
+[Contexto 3](../../assets/originals/a4eaa4d312e475536385ea24ecf665800ed591f22efcd73847107b8580c57048.png)
+[Contexto 4](../../assets/originals/052eaeda4398c095dbcd1b44594c517611f4f1f3d54a31baca19c37f80976958.png)
+[Contexto 5](../../assets/originals/889eeae39f4a3b4a414665e903ce8a5b324ef1c71801bf098a0d650c257b1f66.png)
+[Contexto 6](../../assets/originals/e3773b088097e0946ae09f197435755793cdf5f74bdf24245a20c7376f68e4ed.png)
+[Contexto 7](../../assets/originals/495fcdb7a3e40eea20a7a0849b007ccc31841953b892706ca0c241e8e3f07a8f.png)
+[Contexto 8](../../assets/originals/2ea52b6c4b9d9e5c2535cb4d3d01d75734bed2091147184a197394f0cc61bbec.png)
+
