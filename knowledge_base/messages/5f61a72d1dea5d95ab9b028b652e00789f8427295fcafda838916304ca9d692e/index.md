@@ -14087,3 +14087,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d2558c75b0f474aaa52fd331a045e92de7cafb58b75b8cfcf8aa201fa85fb33.png)
 [Contexto 8](../../assets/originals/16fd3741e52ecc134ee5364e51aec17d79f888a20d570214b35f78f2af785c60.png)
 
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/f3f2a04241ba49f6e36de57455dbdf98f1ed80ee3ae939ce63430736e74b81f3.png)
+
+```text
+Bernardo, [2026.12.27 16:10]
+[ Foto ]
+
+Psilva, [2026.12.27 16:10]
+c
+
+Vera, [2026.12.27 16:10]
+Sim
+
+iris, [2026.12.27 16:10]
+ja recebi o meu investimento
+
+Beatriz, [2026.12.27 16:10]
+Ta
+
+Ilto, [2026.12.27 16:10]
+eu também não consegui
+
+isac dantas, [2026.12.27 16:11]
+sim
+
+Simoes1974, [2026.12.27 16:11]
+não consegui comprar
+
+rodrigues, [2026.12.27 16:11]
+Eu sou novo não fui abtempo
+
+nunes, [2026.12.27 16:11]
+Não não fiz
+
+PADRINHO, [2026.12.27 16:11]
+Nao tinha inv. no de 500 anterior mente
+
+Diego, [2026.12.27 16:11]
+sim
+
+figueira, [2026.12.27 16:11]
+nao tenho capital que chegue para fazer a compra
+
+Santos, [2026.12.27 16:11]
+c
+
+Omar, [2026.12.27 16:11]
+Não consegui
+
+Marilia, [2026.12.27 16:11]
+Ainda não recebi
+
+Bolama, [2026.12.27 16:11]
+sim
+
+Eduardo, [2026.12.27 16:11]
+não recebi
+
+Yolanda, [2026.12.27 16:11]
+não
+
+FSousa, [2026.12.27 16:11]
+não
+
+Francisco, [2026.12.27 16:11]
+não
+
+Lisley Silva, [2026.12.27 16:11]
+Não consegui
+
+Moji, [2026.12.27 16:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16fd3741e52ecc134ee5364e51aec17d79f888a20d570214b35f78f2af785c60.png)
+[Contexto 2](../../assets/originals/7212a1870c001e666520276059cd43f3c95763815307e82029c72dd0f1e112be.png)
+[Contexto 3](../../assets/originals/d7e3d4f785bb6a8d20ac82267c1df7beb72229c1ea5bfd1589d4cb0fccbfab21.png)
+[Contexto 4](../../assets/originals/c32472822dbf0ceebf25acd8796b8508265f212d861e7e95c0d2c4fd4cd96136.png)
+[Contexto 5](../../assets/originals/376b21bae99ab8a75666f49be0ae7df83b311e200ddd04add3e5d288c5eb98b2.png)
+[Contexto 6](../../assets/originals/0d47522f106d27a24f48c425d9f8051929c2db1887c4181355c4aa39c64c9f0d.png)
+[Contexto 7](../../assets/originals/6a18f7259ce6a37905327dc49225027bf2a550aed8d4c87be96036ac0b1d92ef.png)
+[Contexto 8](../../assets/originals/f3f2a04241ba49f6e36de57455dbdf98f1ed80ee3ae939ce63430736e74b81f3.png)
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/52c022819267cbacb36f005f4f7c7ff106a842d2d99b71e75823eab1ec2e6cc6.png)
+
+```text
+Marcelino, [2026.12.27 16:10]
+sim
+
+Guilherme, [2026.12.27 16:10]
+o horário de compra da time mall é o horário do brasil ou Portugal?
+
+OLIM, [2026.12.27 16:10]
+sim
+
+MORETTO, [2026.12.27 16:10]
+Assim....o tênis não consegui ainda, mas o pacote de Boas vindas e o investimento das Luvas eu fiz sim
+
+MGouveia, [2026.12.27 16:10]
+Sim
+
+Mily, [2026.12.27 16:10]
+Eu não consegui comprar 😢
+
+Azorianguy, [2026.12.27 16:10]
+comrei otros
+
+Antonio Jimenez, [2026.12.27 16:10]
+ok
+
+Bernardo, [2026.12.27 16:10]
+[ Foto ]
+
+Psilva, [2026.12.27 16:10]
+c
+
+Vera, [2026.12.27 16:10]
+Sim
+
+iris, [2026.12.27 16:10]
+ja recebi o meu investimento
+
+Beatriz, [2026.12.27 16:10]
+Ta
+
+Ilto, [2026.12.27 16:10]
+eu também não consegui
+
+isac dantas, [2026.12.27 16:11]
+sim
+
+Simoes1974, [2026.12.27 16:11]
+não consegui comprar
+
+rodrigues, [2026.12.27 16:11]
+Eu sou novo não fui abtempo
+
+nunes, [2026.12.27 16:11]
+Não não fiz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3f2a04241ba49f6e36de57455dbdf98f1ed80ee3ae939ce63430736e74b81f3.png)
+[Contexto 2](../../assets/originals/bb83bb70056343cb10b610fe416fec50367f355b372be1ca41a33439794cf165.png)
+[Contexto 3](../../assets/originals/9ac153ffaefab2bfcee5d948555b5993c7f2378165dd5377930e65635b1b2f73.png)
+[Contexto 4](../../assets/originals/39928ed2cbbbe2182b91d659511e0ac171f9eac0afea6d77c9f979ddb5c7c857.png)
+[Contexto 5](../../assets/originals/063f057cdea9f3d4bcbb6fac3c7995ce876b4a1727275f725ec035aac544f168.png)
+[Contexto 6](../../assets/originals/4aacdbdec0116e800603786ff9abe9e851d41fd0eab8237f1956347f4226500e.png)
+[Contexto 7](../../assets/originals/db4c5dd2225993ee11f774fdd63520d3149325c93d54172b9d980282a26b3db0.png)
+[Contexto 8](../../assets/originals/52c022819267cbacb36f005f4f7c7ff106a842d2d99b71e75823eab1ec2e6cc6.png)
+
