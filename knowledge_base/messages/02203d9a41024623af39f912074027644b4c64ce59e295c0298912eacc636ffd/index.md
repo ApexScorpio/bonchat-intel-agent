@@ -8796,3 +8796,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6976944c42186624899f19fe317ea679b6c4ec90225bba45c697a4a9abb4f2c9.png)
 [Contexto 8](../../assets/originals/66d220333ce90cf3406d21ad635c3e353a9be33b268c22c6d9a874d4f51db93b.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/25b70e843ac205f123a78ed0bfb1deea1297649624429713a977e4de65220164.png)
+
+```text
+Sílvia Diogo, [2026.12.27 11:33]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Sílvia Diogo, [2026.12.27 11:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎉 Boa notícia! A segunda loja de experiência da TIMI no Brasil abre oficialmente amanhã!
+
+Convidamos os parceiros das proximidades a trazerem familiares e amigos para visitar, experimentar pessoalmente os equipamentos de bicicleta partilhada e conhecer os produtos e serviços da TIMI.
+
+Contamos com a participação de todos para juntos testemunharmos este momento importante do crescimento da TIMI no mercado brasileiro e impulsionarmos o desenvolvimento da equipa!
+
+Sílvia Diogo, [2026.12.27 11:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎉 Boa notícia! A 15.ª loja de experiência da TIMI está em preparação!
+
+Esta será também a quarta loja de experiência da TIMI em Portimão, lançada em conjunto por duas excelentes agentes de nível 4 da equipa, Tanya e Liliana. Neste momento, as obras da loja e os trabalhos de preparação estão a avançar de forma estável, as duas partes estão a tratar da assinatura do contrato e a nova loja vai abrir em breve!
+
+Isto marca mais um passo importante da TIMI no mercado local e mostra o bom ritmo de desenvolvimento contínuo da equipa. Assim que houver novidades, partilharemos com todos, fiquem atentos! 🎉
+
+ana martins, [2026.12.27 11:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/114150803d0f90e8f96304012a9c0e0ca5037ed04a2b4da046be79eeb2fdb16d.png)
+[Contexto 2](../../assets/originals/41baee31764a353d3db692af9ca3ee2ecd3e45c5badf87e9602024428cc13496.png)
+[Contexto 3](../../assets/originals/0ba7c258029140d625611198098b7bc4a44bf2813b50f17256a238a2608cdbe9.png)
+[Contexto 4](../../assets/originals/37cd4ca63f8780b8dd61ee899dbad93e6ac97123042b581b2f5758ae1b2041f8.png)
+[Contexto 5](../../assets/originals/3d3d2791f829c807db96971e8b249ad297d462acf684b2b0add3fedd2842faa2.png)
+[Contexto 6](../../assets/originals/9710494b32c2f71da791dcc15c7faed1925eb937bd5d1b66d7f8fc80d162c817.png)
+[Contexto 7](../../assets/originals/02df5c95b24e180626b3a6871650419280075cfbaf0fe80e4c912a11cd0845e5.png)
+[Contexto 8](../../assets/originals/25b70e843ac205f123a78ed0bfb1deea1297649624429713a977e4de65220164.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/f8363a919413d46e1420ef9c18a17c19f40a814bec26270ed6133063b64d1016.png)
+
+```text
+Sílvia Diogo, [2026.12.27 11:33]
+João
+Maria
+Pedro
+Ana
+Miguel
+Beatriz
+Tiago
+Inês
+Rui
+Catarina
+Nuno
+Mariana
+André
+Sofia
+Bruno
+Rita
+Ricardo
+Joana
+Filipe
+Teresa
+Gonçalo
+Carolina
+Diogo
+Margarida
+Luís
+Filipa
+Paulo
+Marta
+Fernando
+Isabel
+Duarte
+Mafalda
+Hugo
+Leonor
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Sílvia Diogo, [2026.12.27 11:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.27 11:33]
+🎉 Boa notícia! A segunda loja de experiência da TIMI no Brasil abre oficialmente amanhã!
+
+Convidamos os parceiros das proximidades a trazerem familiares e amigos para visitar, experimentar pessoalmente os equipamentos de bicicleta partilhada e conhecer os produtos e serviços da TIMI.
+
+Contamos com a participação de todos para juntos testemunharmos este momento importante do crescimento da TIMI no mercado brasileiro e impulsionarmos o desenvolvimento da equipa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25b70e843ac205f123a78ed0bfb1deea1297649624429713a977e4de65220164.png)
+[Contexto 2](../../assets/originals/c9ffe57e71f4def60da2f69dd70d009ea82e5e3bae03af3c4ddea2caff5a5e4f.png)
+[Contexto 3](../../assets/originals/5aadab292e42308c313b49e8a17aa8e1c763b9e60fe5d5eb81b636d271612689.png)
+[Contexto 4](../../assets/originals/a761cff7d2e52b7ba0199d95409e44946a61ae63ce7677429cbdf9ef3660be99.png)
+[Contexto 5](../../assets/originals/39d22b3e31cb0505c8e15a57517fcaa72ef9cbd98280c2d1d815815708b3e783.png)
+[Contexto 6](../../assets/originals/81c5873df8a466ab6356a9922e2ae47e12bc38a3c02ee0afd6a31f3308247962.png)
+[Contexto 7](../../assets/originals/01ebbe655f9364bc34449a90666e550d761dc9e2bb079872fe5b6f6e8d9c9d1d.png)
+[Contexto 8](../../assets/originals/f8363a919413d46e1420ef9c18a17c19f40a814bec26270ed6133063b64d1016.png)
+
