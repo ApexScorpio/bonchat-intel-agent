@@ -3238,3 +3238,185 @@ TIMI001
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/389d046b2e4b8e258694cbcc9ec8557105c31a8aec06510d53747e1ebe89ad4b.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/96b13a5f4b8fd250254797e37368c489c452940efe7a4404a61496becc8e01c5.png)
+
+```text
+MORETTO, [2026.12.27 21:07]
+TIMI040
+
+ricardo silva, [2026.12.27 21:07]
+TIMI091
+
+Denis Cabral, [2026.12.27 21:07]
+TIMI029
+
+Arlinda, [2026.12.27 21:07]
+TIMi089
+
+Lopes, [2026.12.27 21:07]
+TIMI092
+
+Mélanie, [2026.12.27 21:07]
+timi001
+
+nuñez, [2026.12.27 21:07]
+timi058
+
+Naldo Souza, [2026.12.27 21:07]
+TIMI26
+
+Eduardo, [2026.12.27 21:07]
+TIMI099
+
+luiza, [2026.12.27 21:07]
+TIMI090
+
+Diogo Salvado, [2026.12.27 21:07]
+TIMI100
+
+Fredgomes, [2026.12.27 21:07]
+TIMI039
+
+roxana montes, [2026.12.27 21:07]
+TIMI068
+
+Leticia, [2026.12.27 21:07]
+Timi067
+
+silvia marcelino, [2026.12.27 21:07]
+timi075
+
+Mily, [2026.12.27 21:07]
+TIMI099
+
+MORETTO, [2026.12.27 21:07]
+TIMI040
+
+MLAurich, [2026.12.27 21:07]
+TIMI039
+
+fernanda, [2026.12.27 21:07]
+TIMI039
+
+Albertino Costa, [2026.12.27 21:07]
+TIMI 057
+
+Xiomara, [2026.12.27 21:07]
+TIMI016
+
+Guilherme silva, [2026.12.27 21:07]
+TIMI096
+
+Alberto, [2026.12.27 21:07]
+TIMI 090
+
+Muller, [2026.12.27 21:07]
+TIMI081
+
+Diana, [2026.12.27 21:07]
+TIMI001
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/389d046b2e4b8e258694cbcc9ec8557105c31a8aec06510d53747e1ebe89ad4b.png)
+[Contexto 2](../../assets/originals/e24910e586ce3596158da53d98c32a3f1e6c8e07dc8a3542e77cae4a24c1bd6f.png)
+[Contexto 3](../../assets/originals/3c2462123cb0181c2d33f681c23f949d5daa53285e41505874a2ef069abb0140.png)
+[Contexto 4](../../assets/originals/13414da5239f85de3287c0498643dc234074f0a3f1ecb3c1da65e12ad27aab3b.png)
+[Contexto 5](../../assets/originals/7d0699f061059845f6edabacd8fbdcace2546c66a4bacfc857dc8cd1910f3e64.png)
+[Contexto 6](../../assets/originals/3076e6c6c2010d8c743f8e67c23c632905b32591c0e155e89e0daee325f61490.png)
+[Contexto 7](../../assets/originals/3e087b3140080a69e18602e5bd1c03895e943a126222224b15637133cbe26829.png)
+[Contexto 8](../../assets/originals/96b13a5f4b8fd250254797e37368c489c452940efe7a4404a61496becc8e01c5.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/e35b0adb828d1d23148bd32a20457111ba70342fabc932853cf21f1bbdbb06cb.png)
+
+```text
+Boy on Fleek, [2026.12.27 21:07]
+TIMI042
+
+Gilberto, [2026.12.27 21:07]
+TIMI064
+
+Jessica, [2026.12.27 21:07]
+TIMI088
+
+Vady, [2026.12.27 21:07]
+Timi077
+
+Helenice, [2026.12.27 21:07]
+Timi12
+
+Henriques Ferreira, [2026.12.27 21:07]
+TIMI038
+
+Marcia, [2026.12.27 21:07]
+timi100
+
+Zuleica, [2026.12.27 21:07]
+TIMI069
+
+Miguel Libanio, [2026.12.27 21:07]
+TIMI023
+
+diogo.31, [2026.12.27 21:07]
+TIMI001
+
+Preciosa Correia, [2026.12.27 21:07]
+Timi 009
+
+maria quintinhas, [2026.12.27 21:07]
+timi068
+
+Jose Balbino, [2026.12.27 21:07]
+TIMI058
+
+Carlos Brandão, [2026.12.27 21:07]
+timi021
+
+MORETTO, [2026.12.27 21:07]
+TIMI040
+
+ricardo silva, [2026.12.27 21:07]
+TIMI091
+
+Denis Cabral, [2026.12.27 21:07]
+TIMI029
+
+Arlinda, [2026.12.27 21:07]
+TIMi089
+
+Lopes, [2026.12.27 21:07]
+TIMI092
+
+Mélanie, [2026.12.27 21:07]
+timi001
+
+nuñez, [2026.12.27 21:07]
+timi058
+
+Naldo Souza, [2026.12.27 21:07]
+TIMI26
+
+Eduardo, [2026.12.27 21:07]
+TIMI099
+
+luiza, [2026.12.27 21:07]
+TIMI090
+
+Diogo Salvado, [2026.12.27 21:07]
+TIMI100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96b13a5f4b8fd250254797e37368c489c452940efe7a4404a61496becc8e01c5.png)
+[Contexto 2](../../assets/originals/2dc536046a2fb56e9a8f1c213780d4c08b8632e3d89209f3dfc0faa17447ca4e.png)
+[Contexto 3](../../assets/originals/ff5d3862500f30be0b5c40f9e73eccc95365d7dd4d52080ae1ac7ccf4af03db3.png)
+[Contexto 4](../../assets/originals/d7bd23a6ab7df4951f5c0ab4cd2ecb5f81a17ec935d441a20d968ca6200ec3c2.png)
+[Contexto 5](../../assets/originals/8619721b0564736867b2069bea895bc668d1f8ddcd57f426c3a54bedb225f6d9.png)
+[Contexto 6](../../assets/originals/a331b13a03d04947023b493b694d4ecb814adc59da1ef610e6df5770b7e3af15.png)
+[Contexto 7](../../assets/originals/28fe2cb5d5a5c94132bdf934ed5c2b8941c707e671ac10541251e86fca5e677f.png)
+[Contexto 8](../../assets/originals/e35b0adb828d1d23148bd32a20457111ba70342fabc932853cf21f1bbdbb06cb.png)
+
