@@ -14606,3 +14606,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7228d563c0dfcfe4d55f785aa0f2ac83949a86fe420f2d5582265c9e35101c8b.png)
 [Contexto 8](../../assets/originals/e41e534d7cc40edcd1657e2f6380b1862d19f44c02bd065dda51bb07a1152602.png)
 
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/ed379191c03d171ef34fb0ae48fa060166a06bba66a9833e8daaecce22193e71.png)
+
+```text
+figueira, [2026.12.27 16:10]
+sim
+
+vinicius, [2026.12.27 16:10]
+Sim
+
+Ana Silva, [2026.12.27 16:10]
+sim
+
+JosFer, [2026.12.27 16:10]
+sim
+
+Sirius, [2026.12.27 16:10]
+sim
+
+Rosi Soares, [2026.12.27 16:10]
+sim
+
+Fénix Infinity, [2026.12.27 16:10]
+sim
+
+Flávio Oliveira, [2026.12.27 16:10]
+sim
+
+Di@n@ Ferreir@💖, [2026.12.27 16:10]
+Sim
+
+Pedro, [2026.12.27 16:10]
+sim
+
+Dione, [2026.12.27 16:10]
+sim
+
+costa, [2026.12.27 16:10]
+Ok
+
+Loff Barbosa, [2026.12.27 16:10]
+sim
+
+Laura, [2026.12.27 16:10]
+sim
+
+Neia, [2026.12.27 16:10]
+Sim
+
+Juvenil, [2026.12.27 16:10]
+sim
+
+Semedo, [2026.12.27 16:10]
+sim
+
+Fevia, [2026.12.27 16:10]
+Sim
+
+Ediney007, [2026.12.27 16:10]
+sim
+
+Anabela Pires, [2026.12.27 16:10]
+Sim
+
+Tiago Vila Nova, [2026.12.27 16:10]
+sim
+
+Lu, [2026.12.27 16:10]
+sim
+
+Iolanda Gomes, [2026.12.27 16:10]
+sim
+
+Sandra de Sá Pereira, [2026.12.27 16:10]
+Sim
+
+MBarber, [2026.12.27 16:10]
+Não
+
+K Ferreira, [2026.12.27 16:10]
+Não consegui comprar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e41e534d7cc40edcd1657e2f6380b1862d19f44c02bd065dda51bb07a1152602.png)
+[Contexto 2](../../assets/originals/47d1af0a6a4c49710c758a9ae5227f84426ea927c452fa6622386a1ffa6a0b29.png)
+[Contexto 3](../../assets/originals/bcef08b2dd7ead670981c6cf2093dc55b45ec640c5e2187356e940f7ca742995.png)
+[Contexto 4](../../assets/originals/38cbea0d15ef86ecdc5768f56a0aaf92f2cd858c3a2809736f16fabed18dcab5.png)
+[Contexto 5](../../assets/originals/d93972c14723f7700be7de810702f61a1cdb3fd6d2b13d44bfb27a9bf694563c.png)
+[Contexto 6](../../assets/originals/05449f76bf0ac5cd0e77e8ee708d07455e0d6e9e362163c772b5a94ffa8a829e.png)
+[Contexto 7](../../assets/originals/297dc6a5451453b3d3c20c0c3c8b432e828a93e6cc16b90cc221c1aa6435b423.png)
+[Contexto 8](../../assets/originals/ed379191c03d171ef34fb0ae48fa060166a06bba66a9833e8daaecce22193e71.png)
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/fd5d346bdeb1b71b2458159be460694ecbb5088793aa3101b52f53c874a690ba.png)
+
+```text
+TIMI, [2026.12.27 16:09]
+Agora gostaria de perguntar aos parceiros: alguém comprou os ténis de fibra de carbono do centro comercial?
+
+TIMI, [2026.12.27 16:09]
+Comprar 1 vez, capital de 600 USDT, rendimento de 208 USDT,
+Comprar 2 vezes, capital de 1200 USDT, rendimento de 418 USDT,
+Comprar 3 vezes, capital de 1800 USDT, rendimento de 624 USDT,
+
+TIMI, [2026.12.27 16:09]
+Confirma que o capital e o rendimento que recebeu agora são estes?
+
+Ferr.:, [2026.12.27 16:10]
+Sim
+
+Paula Marques, [2026.12.27 16:10]
+sim
+
+Mary B., [2026.12.27 16:10]
+sim
+
+vania, [2026.12.27 16:10]
+sim
+
+iris, [2026.12.27 16:10]
+sim
+
+Filipa Costa, [2026.12.27 16:10]
+Sim
+
+Olinda, [2026.12.27 16:10]
+sim
+
+Issac Velozo, [2026.12.27 16:10]
+sim
+
+ira, [2026.12.27 16:10]
+sim
+
+Aurea, [2026.12.27 16:10]
+Sim
+
+figueira, [2026.12.27 16:10]
+sim
+
+vinicius, [2026.12.27 16:10]
+Sim
+
+Ana Silva, [2026.12.27 16:10]
+sim
+
+JosFer, [2026.12.27 16:10]
+sim
+
+Sirius, [2026.12.27 16:10]
+sim
+
+Rosi Soares, [2026.12.27 16:10]
+sim
+
+Fénix Infinity, [2026.12.27 16:10]
+sim
+
+Flávio Oliveira, [2026.12.27 16:10]
+sim
+
+Di@n@ Ferreir@💖, [2026.12.27 16:10]
+Sim
+
+Pedro, [2026.12.27 16:10]
+sim
+
+Dione, [2026.12.27 16:10]
+sim
+
+costa, [2026.12.27 16:10]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed379191c03d171ef34fb0ae48fa060166a06bba66a9833e8daaecce22193e71.png)
+[Contexto 2](../../assets/originals/551022062c10fa02046b8cca78101ca3c2a4c64cb18f6036388030a55418326b.png)
+[Contexto 3](../../assets/originals/75316585aa4b08be6eebaf0ae37d5b61caa9069543eddf6867190eeac9ca4e68.png)
+[Contexto 4](../../assets/originals/41e062a80b31c366d7a0a8d0021f8a9542f94d6bc46586f856e763c013508b0b.png)
+[Contexto 5](../../assets/originals/8955db29bc20160d6e18da2901453258ee8e4d0b9d340331c1038254132cf7b2.png)
+[Contexto 6](../../assets/originals/ec74fe1844c163ba96304b87d7aec5c9e37cc82990c3c8e20a958e6ab9ad19fa.png)
+[Contexto 7](../../assets/originals/c3e8d90b3a4a3e4682f68a08252bbf763ccc29bbcc3c8022956e7472ae9be8f8.png)
+[Contexto 8](../../assets/originals/fd5d346bdeb1b71b2458159be460694ecbb5088793aa3101b52f53c874a690ba.png)
+
