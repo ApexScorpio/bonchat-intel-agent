@@ -21427,3 +21427,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/555b1c974f9291c963579aada7fd13f43642c824396e76813c7767f1158bcada.png)
 [Contexto 8](../../assets/originals/4b637e2d5ae4e831df56f28a637b119a43ed79e38e8d95dd66414c0ba1977489.png)
 
+## Bloco 427
+
+[Imagem de contexto](../../assets/originals/420a7c76710edd4d0a7fe63ce72d8e50a958671614cfc0afd8dc5af4974abea3.png)
+
+```text
+Daisy, [2026.12.27 13:08]
+Nenhum
+
+Célia, [2026.12.27 13:08]
+TIMI
+
+Diane, [2026.12.27 13:08]
+Não conheço
+
+Alda, [2026.12.27 13:08]
+Nenhum
+
+Guilherme, [2026.12.27 13:08]
+nenhum
+
+Joao Ursu, [2026.12.27 13:08]
+sim
+
+Iza, [2026.12.27 13:08]
+Não tem
+
+Victor Bruno, [2026.12.27 13:08]
+Nenhum
+
+Ediney007, [2026.12.27 13:08]
+a TIMI
+
+Nascimento, [2026.12.27 13:08]
+desconheço
+
+Cido, [2026.12.27 13:08]
+não tem
+
+carina almada, [2026.12.27 13:08]
+nenhum
+
+Pandora, [2026.12.27 13:08]
+timi
+
+Almeida, [2026.12.27 13:08]
+poucos
+
+Cristina, [2026.12.27 13:08]
+poucos
+
+Ilto, [2026.12.27 13:08]
+nenhum
+
+Geny, [2026.12.27 13:08]
+não tem
+
+ANELIZA RODRIGUES, [2026.12.27 13:08]
+TIMI
+
+marylene, [2026.12.27 13:08]
+sim
+
+Wlad Pires, [2026.12.27 13:08]
+não tem
+
+Fénix Infinity, [2026.12.27 13:08]
+Alguns trabalhos permitem, mas já tens que estar num estatuto diferente. da maioria
+
+Arliany, [2026.12.27 13:08]
+nenhum
+
+Andreia B., [2026.12.27 13:08]
+TIMI
+
+Karyn, [2026.12.27 13:08]
+TIMI
+
+beto, [2026.12.27 13:08]
+Tem não
+
+Iolanda Gomes, [2026.12.27 13:08]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b637e2d5ae4e831df56f28a637b119a43ed79e38e8d95dd66414c0ba1977489.png)
+[Contexto 2](../../assets/originals/c40452d2285037f7632aa8ec2c7dcacfc22769bbef3a3854229f046c1a3975a2.png)
+[Contexto 3](../../assets/originals/60903a95691e59de0ee40346d3240984f668dea29fd58eaee37f52d34da059ca.png)
+[Contexto 4](../../assets/originals/95d614df94bd0d5835e79794bcfecf49b400bd0dcfedc3e594722c7948405e22.png)
+[Contexto 5](../../assets/originals/81c41e0e68057289a32fe47d879adecda1a5f061a4accdb43d3192fba17b207d.png)
+[Contexto 6](../../assets/originals/fe042a8c5bc9879fd2e05b56eb6c3408ab7033658c5938206e99d9541c4d8220.png)
+[Contexto 7](../../assets/originals/52f84d47a5dcf3cb887cef34d7dc0afd7a15af9be473d6f49564dc00a5744efd.png)
+[Contexto 8](../../assets/originals/420a7c76710edd4d0a7fe63ce72d8e50a958671614cfc0afd8dc5af4974abea3.png)
+
+## Bloco 428
+
+[Imagem de contexto](../../assets/originals/0b79d10d61ca92399328637709c02544e958f2b0555d1249332fa7b30a005982.png)
+
+```text
+Yolanda, [2026.12.27 13:08]
+desconheço
+
+Victor De Avila, [2026.12.27 13:08]
+Caixa de supermercado
+
+Balde, [2026.12.27 13:08]
+Não tem
+
+figueira, [2026.12.27 13:08]
+nenhun
+
+nuñez, [2026.12.27 13:08]
+boa tarde
+
+quaresma, [2026.12.27 13:08]
+quase nenhum
+
+João Batista, [2026.12.27 13:08]
+timi
+
+Tortosa, [2026.12.27 13:08]
+ni un banco
+
+Gilberto, [2026.12.27 13:08]
+A timi
+
+Nini, [2026.12.27 13:08]
+a timi
+
+Wilson Ribeiro, [2026.12.27 13:08]
+Poucos
+
+Daya, [2026.12.27 13:08]
+Não tem
+
+maria neves, [2026.12.27 13:08]
+Muito poucos
+
+Selma Paz, [2026.12.27 13:08]
+Não tem
+
+Daisy, [2026.12.27 13:08]
+Nenhum
+
+Célia, [2026.12.27 13:08]
+TIMI
+
+Diane, [2026.12.27 13:08]
+Não conheço
+
+Alda, [2026.12.27 13:08]
+Nenhum
+
+Guilherme, [2026.12.27 13:08]
+nenhum
+
+Joao Ursu, [2026.12.27 13:08]
+sim
+
+Iza, [2026.12.27 13:08]
+Não tem
+
+Victor Bruno, [2026.12.27 13:08]
+Nenhum
+
+Ediney007, [2026.12.27 13:08]
+a TIMI
+
+Nascimento, [2026.12.27 13:08]
+desconheço
+
+Cido, [2026.12.27 13:08]
+não tem
+
+carina almada, [2026.12.27 13:08]
+nenhum
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/420a7c76710edd4d0a7fe63ce72d8e50a958671614cfc0afd8dc5af4974abea3.png)
+[Contexto 2](../../assets/originals/2f556af7bc366aa4fd4b6c7f7e4001586146b8f41cb5263a77930c9ecf6fd455.png)
+[Contexto 3](../../assets/originals/cf881c03fcd50893eda5b82e7c8116907c69e6d3129a153b9399e54dbf015ce6.png)
+[Contexto 4](../../assets/originals/4b5d095f7f4538434c734ca2d1732939400f300f2cfa858e4df79663a2df2954.png)
+[Contexto 5](../../assets/originals/54ad6be324696c14c1e2dc9840040ba2ecb8072fe0029355379fe71437d631cc.png)
+[Contexto 6](../../assets/originals/f4c41df06d53b045b3e45b0ce9d73c92f748fb1695e743c235f6cc6bf36a85c1.png)
+[Contexto 7](../../assets/originals/1d2f903d6441fdd3eb2b34ca23703935cb151050f4e4abddfe7d88a49eb6daaa.png)
+[Contexto 8](../../assets/originals/0b79d10d61ca92399328637709c02544e958f2b0555d1249332fa7b30a005982.png)
+
