@@ -8075,3 +8075,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b706b1bd92b77f9efd23102c680c57e569b63808c05be25e9e9256b529ad04cc.png)
 [Contexto 8](../../assets/originals/cb543434b025cd3cbf0bb7a1d0ae9bffe1aadb744530b4ae20351c67536e5525.png)
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/32ddebb20fcb2ebd17cb463d572867aecb384f3a0c01a3bcc635a00ed8dde684.png)
+
+```text
+TIMI, [2026.12.27 17:36]
+[ Foto ]
+
+TIMI, [2026.12.27 17:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Carla, [2026.12.27 17:37]
+Sou a Carla e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Paula Nunes, [2026.12.27 17:42]
+Boa tarde, ainda não tem link para o direto da inauguração
+
+Suzana Alcantara, [2026.12.27 17:43]
+O horário da transmissão é às 17h30 no horário do Brasil
+
+Paula Nunes, [2026.12.27 17:47]
+ok. Obrigada
+
+CelinaG, [2026.12.27 17:48]
+Olá a todos! Sou o Celina.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas:815 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+CelinaG, [2026.12.27 17:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb543434b025cd3cbf0bb7a1d0ae9bffe1aadb744530b4ae20351c67536e5525.png)
+[Contexto 2](../../assets/originals/e467cc6019e7e2ba9ef731039370b043aa66665bf4cd2e89efab6ec4c0ed49fc.png)
+[Contexto 3](../../assets/originals/110029da841cccb659d46e6fe50bb8501acac34fcbbfccc228656344c30ba153.png)
+[Contexto 4](../../assets/originals/f4086c11399ef23de38850d00d2802a973dad884ed68eb029e3badbf12704c6f.png)
+[Contexto 5](../../assets/originals/051649f9c5f0bf37896d96b215ae8a219a1440168dc3f05c7f3dd75aaa13a407.png)
+[Contexto 6](../../assets/originals/9eb63722eea13d69d01978dd2b6f2f6af3e66c27b85da6c9edb48a3bb0e61819.png)
+[Contexto 7](../../assets/originals/42f83c59977ccc831e2c9da69b3e49a4ef4bed20c94610909e41857d65b6cfe5.png)
+[Contexto 8](../../assets/originals/32ddebb20fcb2ebd17cb463d572867aecb384f3a0c01a3bcc635a00ed8dde684.png)
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/405292e05645060dbfc9e4284b55fb2ee8c9dfe6272df8951a33815e10213516.png)
+
+```text
+carlos bastos, [2026.12.27 17:36]
+[ Foto ]
+
+carlos bastos, [2026.12.27 17:36]
+[ Foto ]
+
+TIMI, [2026.12.27 17:36]
+[ Foto ]
+
+TIMI, [2026.12.27 17:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Carla, [2026.12.27 17:37]
+Sou a Carla e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32ddebb20fcb2ebd17cb463d572867aecb384f3a0c01a3bcc635a00ed8dde684.png)
+[Contexto 2](../../assets/originals/820affa7a59bf001f16eb5880c80ff6434555d8c012438dcd853aa1de553ec4a.png)
+[Contexto 3](../../assets/originals/1cb87b89b7169d01dd9eea7b6153922ac02934cb1d0a7e4ed70698fb9f0f8cc3.png)
+[Contexto 4](../../assets/originals/99905ab4bae3ffe16dafc27ba619d60c1acb6793d9dc12d5b6a972ad6ae12d1d.png)
+[Contexto 5](../../assets/originals/a150c84f29253ee5b5241ddcb1522b5b18b2a591342fa360c9dcaa6c4ec7ad74.png)
+[Contexto 6](../../assets/originals/a8cd5dde654bfa05d24809a2c5fc8bde6b6716e3fd3a2149d3500c3f67025e80.png)
+[Contexto 7](../../assets/originals/605f27e36de92a5eb666af09528b5314b9faac50cbc6e741c587b3a88c4611e8.png)
+[Contexto 8](../../assets/originals/405292e05645060dbfc9e4284b55fb2ee8c9dfe6272df8951a33815e10213516.png)
+
