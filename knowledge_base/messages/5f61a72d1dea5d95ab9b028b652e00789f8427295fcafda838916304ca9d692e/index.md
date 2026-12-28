@@ -9837,3 +9837,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/368f942b9b7de2c6ae3e6d37eed8c64e987c4c24d7be32c69dee57be09d161a2.png)
 [Contexto 8](../../assets/originals/85e294efa22ff83ad22794f80d7f237dd1472335ab6cc48537faa1559852490b.png)
 
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/c09369d3fa033ee24642657ac8dacddaf5758ab1344aa73de54a893c8ee78256.png)
+
+```text
+Fénix Infinity, [2026.12.27 16:18]
+[ Foto ]
+
+ekira, [2026.12.27 16:18]
+Agora está a esgotar bue rápido
+
+jana, [2026.12.27 16:18]
+manda outro por favor
+
+Joana, [2026.12.27 16:18]
+[ Foto ]
+
+Kelly, [2026.12.27 16:18]
+🙏🏼 bom domingo
+
+LUZ, [2026.12.27 16:18]
+obrigado TIMI
+
+Cardoso, [2026.12.27 16:18]
+agora não a código vem mais gente aproveitar o código da sorte da manhã e da tarde expira mais rápido 🥲
+
+Gui, [2026.12.27 16:18]
+[ Foto ]
+
+Mariovic, [2026.12.27 16:18]
+Mal vi aqui o código, deu logo esgotado...
+
+Jessica, [2026.12.27 16:18]
+Obrigado TImi 
+0.23
+
+Yolanda, [2026.12.27 16:18]
+obrigado
+
+Mariovic, [2026.12.27 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85e294efa22ff83ad22794f80d7f237dd1472335ab6cc48537faa1559852490b.png)
+[Contexto 2](../../assets/originals/8a2b6c24faa1711bcc41df403a9ebc287f9a2b1f746d8b7553fa7ea6bdf801ca.png)
+[Contexto 3](../../assets/originals/d48be8c46fec56dc8b945153dfc4ac39b25cca650753f936a784fe2fffc02745.png)
+[Contexto 4](../../assets/originals/17ef154ac7feb8c8e46ce15af3f79906ca7581b36d30acd5d409d70166cfe5e5.png)
+[Contexto 5](../../assets/originals/15006dd7c9f510798172e8db793edc615e88bb9d5a815454cadfd55890c447b1.png)
+[Contexto 6](../../assets/originals/bc80ccf9f1b48a14f129aceb3cf9b151048ac36468e9c51b0bd0cf3d5212957d.png)
+[Contexto 7](../../assets/originals/e8291a641c0c092f2e79cacd00fba89ad875565f7f2c3c116eb4b4c65493131e.png)
+[Contexto 8](../../assets/originals/c09369d3fa033ee24642657ac8dacddaf5758ab1344aa73de54a893c8ee78256.png)
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/6adb5b9229939e85f338a441844705599d841ae4e62d90d6780c81820fe1ff8e.png)
+
+```text
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+ekira, [2026.12.27 16:18]
+Obrigada
+
+Simoes1974, [2026.12.27 16:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,27 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘 🫂
+
+mariocosta, [2026.12.27 16:18]
+Obrigado    0.02
+
+Marcella Carvalho, [2026.12.27 16:18]
+Não consegui, app demorou muito pra abrir
+
+Fénix Infinity, [2026.12.27 16:18]
+[ Foto ]
+
+ekira, [2026.12.27 16:18]
+Agora está a esgotar bue rápido
+
+jana, [2026.12.27 16:18]
+manda outro por favor
+
+Joana, [2026.12.27 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30d1fd47f0e2da73621ea4afd1978cff1f50ebd732a625f8e2841e5b23da84a6.png)
+[Contexto 2](../../assets/originals/31e41016159aff29d1c93e3f6243ca407d9e7a4212586a24bb66e6eecb42da8d.png)
+[Contexto 3](../../assets/originals/891bc78de3dc8599e0c88ff60c8e6cba59838eda21f40dd4a06ce25310f3aa92.png)
+[Contexto 4](../../assets/originals/29b6b7a121074e31be677c30f1430a3f4120aa71e0663ab886533cd145de3fe0.png)
+[Contexto 5](../../assets/originals/b2666a1738d37aeb9e31490f79a3807fd0684b708e82edbd1911875e01a7c17b.png)
+[Contexto 6](../../assets/originals/5fd4d98c14070407a9bd1da1c99bb581c5d446b783a531341f66783dcd95f05c.png)
+[Contexto 7](../../assets/originals/2df498e962c6465f24721584cdab859d9d48a4fc09aac81668f8ac0f9e22f977.png)
+[Contexto 8](../../assets/originals/6adb5b9229939e85f338a441844705599d841ae4e62d90d6780c81820fe1ff8e.png)
+
