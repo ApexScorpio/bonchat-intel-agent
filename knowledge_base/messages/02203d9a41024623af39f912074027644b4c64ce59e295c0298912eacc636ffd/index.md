@@ -7459,3 +7459,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d5e730140d3854357ccc7718f331fb717f27fdf1832d9f607431e2bf1c23df05.png)
 [Contexto 8](../../assets/originals/01ada0f552884c841790eb4941550c4fc40f9ace4ba5a0e75e0c568663413ae4.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/93aea59e102481e3daeefc6bca0795969d70b3b6f542482a2f454d838584b54c.png)
+
+```text
+Joana, [2026.12.27 16:20]
+[ Foto ]
+
+Dennis Adones, [2026.12.27 16:21]
+Boa tarde a todos!
+Ontem fiz um jantar para mostrar a família e amigos sobre a TIMI, todos estão bem interessados e logo vão fazer parte da Timi🙌🏾
+
+Dennis Adones, [2026.12.27 16:21]
+[ Foto ]
+
+Dália Da Silva, [2026.12.27 16:22]
+[ Foto ]
+
+Dália Da Silva, [2026.12.27 16:24]
+Recebi 80 usdt dos pontos que obtive na Timi.
+Comprei electrodomésticos.  Obrigada gestor Theodore pelo incentivo a participar nas reuniões.
+
+TIMI, [2026.12.27 16:24]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:24]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01ada0f552884c841790eb4941550c4fc40f9ace4ba5a0e75e0c568663413ae4.png)
+[Contexto 2](../../assets/originals/3e6ee98395c1576e14b391c251b7b311d0f3e6a2d4ae5ff684739408ff0b499b.png)
+[Contexto 3](../../assets/originals/7b2ac68563abfdac070616c05ad81cbfc93f9942ca9fd3fedb2fbcbfc4ccf417.png)
+[Contexto 4](../../assets/originals/4f2b2aff7d0b30560f0466353a8088e898872c11feff33863774f5e8f36ca7df.png)
+[Contexto 5](../../assets/originals/fd80d8d46a3491eb87f90ed2fc29e4bc58118bc3bf006f20a8ebe2f0bdfa4349.png)
+[Contexto 6](../../assets/originals/ed700772d73e842c75dab2cff686ac930645dc6e9bf9e25843ff6f9a4b7a6cb5.png)
+[Contexto 7](../../assets/originals/4103d3353a35bf64b3bd8cb010f0e2bd68191504a4c96d2c54f02830faa2f158.png)
+[Contexto 8](../../assets/originals/93aea59e102481e3daeefc6bca0795969d70b3b6f542482a2f454d838584b54c.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/a3209c95ff97cf583a1b51f23d7dfe9b6efa3dbe0b380847d7780981ff0e82da.png)
+
+```text
+Rosa, [2026.12.27 16:06]
+[ Foto ]
+
+Rosa, [2026.12.27 16:06]
+Também já tratei do meu bom amigo os 100 USDT estão na conta TIMI dele para começar a experiência de 3 dias do equipamento T4 😊
+
+Joana, [2026.12.27 16:18]
+[ Foto ]
+
+Joana, [2026.12.27 16:20]
+[ Foto ]
+
+Dennis Adones, [2026.12.27 16:21]
+Boa tarde a todos!
+Ontem fiz um jantar para mostrar a família e amigos sobre a TIMI, todos estão bem interessados e logo vão fazer parte da Timi🙌🏾
+
+Dennis Adones, [2026.12.27 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93aea59e102481e3daeefc6bca0795969d70b3b6f542482a2f454d838584b54c.png)
+[Contexto 2](../../assets/originals/e507b805cbbd4050f4778f4323418aebe9c2bbfd7eac9b79712a060f4d162279.png)
+[Contexto 3](../../assets/originals/abdeb358a217e672e1a62f62d20feefb1f9706e5b2b416a2cf32ea3e74be7607.png)
+[Contexto 4](../../assets/originals/3ffa83c64d5b0e6081e6b750c1b2adc602e6fd71fda42083dbaf3c3e6c248054.png)
+[Contexto 5](../../assets/originals/64929f19926b6bcb474dd73ecc9dc2f38a24eca40756172a4d643415a8ce13fc.png)
+[Contexto 6](../../assets/originals/67b777530a5cf9f74fcdd8ac987fae9046eb3e0ac5cab87da68e46646ed74399.png)
+[Contexto 7](../../assets/originals/db665e3b1424c79a4b55018257a5383fedd86f400559b1a53a6466b1fc8401b0.png)
+[Contexto 8](../../assets/originals/a3209c95ff97cf583a1b51f23d7dfe9b6efa3dbe0b380847d7780981ff0e82da.png)
+
