@@ -2668,3 +2668,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d06f6071a63cde02964124f8d36d15c4cad7fd3cf5d82cd90c085776ee1592a.png)
 [Contexto 8](../../assets/originals/50caa2db1d6c36d6916563028df358b1ef0e8d8d86904ba13d1c82d9758b2d2c.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/de760aba46ce31e2076e760494043da7370086c74308422edff8bf0a1313b16d.png)
+
+```text
+Iasmin Belchior, [2026.12.27 21:47]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.27 21:47]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.27 21:47]
+obrigada Gestor James o melhor
+
+PROSPERA, [2026.12.27 21:47]
+Obrigado
+
+Luciene, [2026.12.27 21:48]
+parabéns
+
+Paula Nunes, [2026.12.27 21:49]
+https://youtu.be/lkTkD95rIZQ?si=y5lTjk9347lQoNAI
+
+Luciene, [2026.12.27 21:49]
+parabéns, gostei da homenagem
+
+Iris, [2026.12.27 21:50]
+[ Foto ]
+
+Darcylene, [2026.12.27 21:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50caa2db1d6c36d6916563028df358b1ef0e8d8d86904ba13d1c82d9758b2d2c.png)
+[Contexto 2](../../assets/originals/78b7290d435130eae46484bfd321d58dee657739ddb526c6ff01fd92ba3f1795.png)
+[Contexto 3](../../assets/originals/a55cb18bd41e99915559bb3d4374f0795e1c3cfdb9ce778ab39d9f906b884f1d.png)
+[Contexto 4](../../assets/originals/b23e4196ea1f058f5f67f97c9513946cfa4609d29710053507053414a7f5d585.png)
+[Contexto 5](../../assets/originals/eb21176309d8e01248da01b9ba279268348209d652bf5d652028898ea0e43a8d.png)
+[Contexto 6](../../assets/originals/6b5b22e50d7ebda7408b3746988f23324bc8c1c6ece19d6eae712614e7fa9f01.png)
+[Contexto 7](../../assets/originals/4ec886d4eb821959344e7a4b9c1b2f80cf58eb84f7beb3f6f5b978f6b200d775.png)
+[Contexto 8](../../assets/originals/de760aba46ce31e2076e760494043da7370086c74308422edff8bf0a1313b16d.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/783dce8d913e0c3c81a532b962f581617e87b4a54c2122f9595a5a0f2650565b.png)
+
+```text
+Guilherme, [2026.12.27 21:43]
+Muitos parabéns 🍾
+
+Vitor, [2026.12.27 21:43]
+Muitos parabéns
+
+Helena, [2026.12.27 21:43]
+boa noite Alexey,  reunião muito interessante.
+
+Inês, [2026.12.27 21:43]
+[ Vídeo ]
+
+Celsa Aragão, [2026.12.27 21:44]
+parabéns
+
+Inês, [2026.12.27 21:45]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 21:46]
+[ Vídeo ]
+
+Iasmin Belchior, [2026.12.27 21:47]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.27 21:47]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.27 21:47]
+obrigada Gestor James o melhor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de760aba46ce31e2076e760494043da7370086c74308422edff8bf0a1313b16d.png)
+[Contexto 2](../../assets/originals/f269342644b857ac237a692a6debe015cc1d0480536ef70a801522cbf971e3f3.png)
+[Contexto 3](../../assets/originals/f30d08e9c32b7b6d19df253f0b9dfb9d79738cc1d934426b08d07c61412347f5.png)
+[Contexto 4](../../assets/originals/16f2f3fea38aaab9675b7aa7a2899b8d0fa0b34bce2f5c8e764b282367c5fef4.png)
+[Contexto 5](../../assets/originals/b70cb5176d5c40b4b450aa49fdb7ae45bc45f595d57c1bf2b9528072d09cbb3e.png)
+[Contexto 6](../../assets/originals/47ecb73bd985cb96fec04ce9e04a17e4b69e545c29b8e36e46f783b2740cfcbb.png)
+[Contexto 7](../../assets/originals/99a810f851fc2f43a5cae9905da63f149ab5c8b6ee8effcf1ccdbc2b2d5f9183.png)
+[Contexto 8](../../assets/originals/783dce8d913e0c3c81a532b962f581617e87b4a54c2122f9595a5a0f2650565b.png)
+
