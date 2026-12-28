@@ -15861,3 +15861,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1417ae7de4a0a123786cb255e51b924215afc08ccefce7ade4edf0e2d227cbf9.png)
 [Contexto 8](../../assets/originals/7d7788a35e7149a4a63c6f41a1a5507117a2f6d08c2b32188096fb6d1502886b.png)
 
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/c910ec6e67b87dff59bdca7ecc638e4ce62f6aa92efde468a56b8007be53c95a.png)
+
+```text
+Bertha Perez Machiz, [2026.12.27 16:05]
+ñao
+
+susana, [2026.12.27 16:05]
+não
+
+rodrigues, [2026.12.27 16:05]
+Eu tenho 44 e estou assim quero mudar isso
+
+Rozelia, [2026.12.27 16:05]
+não
+
+Fernandes, [2026.12.27 16:05]
+não
+
+Hernâni, [2026.12.27 16:05]
+Não
+
+Hugo C., [2026.12.27 16:05]
+Mas não queria continuar que já me custa
+
+edmar, [2026.12.27 16:05]
+não
+
+Bernardo, [2026.12.27 16:05]
+claro que não
+
+ismael, [2026.12.27 16:05]
+nao
+
+Eliana, [2026.12.27 16:05]
+muitíssimo pouco
+
+ramonsampaio, [2026.12.27 16:05]
+não
+
+Paula Marques, [2026.12.27 16:05]
+é a minha vida
+
+marylene, [2026.12.27 16:05]
+ok
+
+Anabela Pires, [2026.12.27 16:05]
+Não
+
+TIMI, [2026.12.27 16:05]
+O objetivo final do nosso trabalho árduo é ter uma vida melhor, mais tempo livre e confiança para enfrentar o futuro.
+
+TIMI, [2026.12.27 16:06]
+Se hoje tivesse 100 dólares na mão, o que escolheria fazer?
+
+TIMI, [2026.12.27 16:06]
+A. Desfrutar de um jantar farto com a família.
+B. Guardar como fundo de emergência para o futuro.
+C. Aprender uma nova competência que possa aumentar o rendimento.
+
+Pires, [2026.12.27 16:07]
+C
+
+Ferr.:, [2026.12.27 16:07]
+Ok
+
+Ilto, [2026.12.27 16:07]
+c
+
+Alicia, [2026.12.27 16:07]
+C
+
+Jacyra Sebastião, [2026.12.27 16:07]
+C
+
+Ricardo Fernandes, [2026.12.27 16:07]
+c
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d7788a35e7149a4a63c6f41a1a5507117a2f6d08c2b32188096fb6d1502886b.png)
+[Contexto 2](../../assets/originals/c7f05faf547c3a4e598f7f44fad67a826f461024018ea90195c4951367190e9e.png)
+[Contexto 3](../../assets/originals/7a307f536a2534c4f8000b1e338553375fc5391489482dfcb7bcc53c344fc4d8.png)
+[Contexto 4](../../assets/originals/b93032ef2467c99dba414bfe495913d60cea2f64aa16e47ab845aa1c59a008a1.png)
+[Contexto 5](../../assets/originals/d770a9975a9596880bf156ea8e671adcea46ae2ac8637930909a70820d35a7d1.png)
+[Contexto 6](../../assets/originals/6a2e1d67edc9e574714fd886e6fab84bd0703365187c87b9c42d84bcfd412569.png)
+[Contexto 7](../../assets/originals/6f50fb5d91de90bb1d8563bfce016bfa81ce085193c0619124fd24c628e9f752.png)
+[Contexto 8](../../assets/originals/c910ec6e67b87dff59bdca7ecc638e4ce62f6aa92efde468a56b8007be53c95a.png)
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/a0d0693acc596010bd676162481a536b8daee1ca07956534319b126b344f7b69.png)
+
+```text
+Lucas, [2026.12.27 16:05]
+se nao houver outra hipótese
+
+Sol, [2026.12.27 16:05]
+Não
+
+carla, [2026.12.27 16:05]
+Não deveria ter tanta força
+
+Cla, [2026.12.27 16:05]
+não!
+
+Diane, [2026.12.27 16:05]
+Não
+
+Juliana, [2026.12.27 16:05]
+não
+
+Lu, [2026.12.27 16:05]
+não
+
+Hugo C., [2026.12.27 16:05]
+Eu já vivo assim á 35 anos
+
+Vjevo, [2026.12.27 16:05]
+No
+
+Silva, [2026.12.27 16:05]
+nao
+
+Rita, [2026.12.27 16:05]
+não
+
+Rafaela, [2026.12.27 16:05]
+Não
+
+Juvenil, [2026.12.27 16:05]
+nao
+
+Simoes1974, [2026.12.27 16:05]
+não
+
+Daisy, [2026.12.27 16:05]
+Não
+
+Bertha Perez Machiz, [2026.12.27 16:05]
+ñao
+
+susana, [2026.12.27 16:05]
+não
+
+rodrigues, [2026.12.27 16:05]
+Eu tenho 44 e estou assim quero mudar isso
+
+Rozelia, [2026.12.27 16:05]
+não
+
+Fernandes, [2026.12.27 16:05]
+não
+
+Hernâni, [2026.12.27 16:05]
+Não
+
+Hugo C., [2026.12.27 16:05]
+Mas não queria continuar que já me custa
+
+edmar, [2026.12.27 16:05]
+não
+
+Bernardo, [2026.12.27 16:05]
+claro que não
+
+ismael, [2026.12.27 16:05]
+nao
+
+Eliana, [2026.12.27 16:05]
+muitíssimo pouco
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c910ec6e67b87dff59bdca7ecc638e4ce62f6aa92efde468a56b8007be53c95a.png)
+[Contexto 2](../../assets/originals/fb0c9fa7e630b7db4da8198efa4496f0cdfb6ffb8c16493b2bdb8dd3f2984dca.png)
+[Contexto 3](../../assets/originals/2f3314fa935876760020988180f0fe8c9ed10eaaf966c5bd53b73b8af97c27e7.png)
+[Contexto 4](../../assets/originals/b41228fb51d3bcfff0aee937e93c632a5979d322bc5edeca3301ee255c9a5198.png)
+[Contexto 5](../../assets/originals/f43f61bb96244cdeb56a873b310836093520e780417f386264bd6c28cc0f3eb5.png)
+[Contexto 6](../../assets/originals/7297440024366115bb5652a0048ee5a0961c8ac173e6180c7521ec2ae58ee943.png)
+[Contexto 7](../../assets/originals/a553115258b151a3ba57943efc1225a61327e670368aa34963667d12de71800c.png)
+[Contexto 8](../../assets/originals/a0d0693acc596010bd676162481a536b8daee1ca07956534319b126b344f7b69.png)
+
