@@ -9180,3 +9180,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8bd9f361779cd9c13b323295ed450e53e88735f7be8d84c8239dd29c94b83bec.png)
 [Contexto 8](../../assets/originals/df818c3c0577b3bccf7f9ffdbbf2c0f1a98eca9ef420220ad20c101e8738fb7c.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/76f6628fc49d8017c409f328ff666fde33ca8ed16e5898bf787bdb889474d86a.png)
+
+```text
+pnoqq, [2026.12.27 10:42]
+Sou a pnoqq e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT e isenção de 5% de taxa
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 495 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 10:45]
+[ Vídeo ]
+
+Luisa, [2026.12.27 10:45]
+bom dia
+
+TIMI, [2026.12.27 10:45]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:45]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Gênero da Cruz, [2026.12.27 10:50]
+bom dia pessoal Timi
+
+Olivia, [2026.12.27 10:50]
+[ Foto ]
+
+Olivia, [2026.12.27 10:51]
+Convidei o meu colega a juntar-se à TIMI como parceiro TIMI e ele comprou o equipamento T4 para ganhar rendimentos na TIMI.
+
+Olivia, [2026.12.27 10:53]
+[ Vídeo ]
+
+Olivia, [2026.12.27 10:55]
+Sou a Alice e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1155 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+maria quintinhas, [2026.12.27 10:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df818c3c0577b3bccf7f9ffdbbf2c0f1a98eca9ef420220ad20c101e8738fb7c.png)
+[Contexto 2](../../assets/originals/cf37fb33426dbb35c5315b08a3b36a459b411754bb62fec432fe29b489d90679.png)
+[Contexto 3](../../assets/originals/980b8b272260cd6599e1a15735f8054c0976e4fcb8e423fcd956ced75264662d.png)
+[Contexto 4](../../assets/originals/95a8dbc14e05293e26f6a15d9a3cad3a85842eb96352463696a997288d7f4ca7.png)
+[Contexto 5](../../assets/originals/866b01640b6d5e9c5cd0816dc002b480b40e0f4d0d89dc0ae88b8badc382f9fc.png)
+[Contexto 6](../../assets/originals/a9de20324a5758373f0bf660d622863b28403c061ff4647aac2258ea261e28c9.png)
+[Contexto 7](../../assets/originals/07b3dd65ea6005cb4d8ac5d9fe6141d47667d8034a11c3a158c870abff4a0baf.png)
+[Contexto 8](../../assets/originals/76f6628fc49d8017c409f328ff666fde33ca8ed16e5898bf787bdb889474d86a.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/70dfb4bc745871759fbe5a6359b2d1b8709dc3772381b78e702661458ddf9946.png)
+
+```text
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+pnoqq, [2026.12.27 10:40]
+[ Foto ]
+
+mary, [2026.12.27 10:41]
+Bom dia
+
+pnoqq, [2026.12.27 10:42]
+Sou a pnoqq e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT e isenção de 5% de taxa
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 495 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 10:45]
+[ Vídeo ]
+
+Luisa, [2026.12.27 10:45]
+bom dia
+
+TIMI, [2026.12.27 10:45]
+[ Vídeo ]
+
+TIMI, [2026.12.27 10:45]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76f6628fc49d8017c409f328ff666fde33ca8ed16e5898bf787bdb889474d86a.png)
+[Contexto 2](../../assets/originals/6a0a7c7d5d4836962dcbf9dd55a4c77d7ff0cbe4ab814e24004b240405bd977d.png)
+[Contexto 3](../../assets/originals/303d496b68d4e9fc557fba639c6aa22d29abcd43d79186e27b423d6725625e84.png)
+[Contexto 4](../../assets/originals/dbd5be3381a7d976f1dedc9830429c488527b0c30b96ff0b20b312336df69584.png)
+[Contexto 5](../../assets/originals/86737f3c2fdf121c17c3d31a9bd6e910b1805f4fbd3a14144b8cdacbb3e883f2.png)
+[Contexto 6](../../assets/originals/2a63029ef7bcdfc2110abaef5b60f854a6a7aff8fac498c0175fb09c10e645c0.png)
+[Contexto 7](../../assets/originals/a5f880600331d401da6a0a9b76ddd02971f8b20e66bda5ca7f9cf3996f955b6b.png)
+[Contexto 8](../../assets/originals/70dfb4bc745871759fbe5a6359b2d1b8709dc3772381b78e702661458ddf9946.png)
+
