@@ -400,3 +400,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf7691111b2c32ef635362622496799d8b07ffb37a61d9de8c1863506fb4250e.png)
 [Contexto 8](../../assets/originals/ccbf14d49ca2ede4a77b5e36a9ffc659f7b45f779e5824587eeacb355e19bd65.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/26657a5df528f801eb0bd43795b6a1d856d64ac2bf26660a55d2ec7d4f4bf9d1.png)
+
+```text
+Denis Cabral, [2026.12.27 21:54]
+Somente "se houvesse predisposição do grupo todo em aceitar as regras e respeitar o trabalho de 3 colegas envolvidas no processo", seria nais fácil e honesto de todos do grupo entender ou reconhecer que faz sentido, sim. Que elas tem cuidado e usam de bom senso para anunciar os sorteados. Mas a ansiedade de ganhar bloqueia o raciocínio lógico e o bom senso de muitos no grupo. Honestamente acredito que mais nrs. ajudará bastante mas ainda terá quem erre ao digitar.
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:58]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9afc2c787c4a45062a053facdbeeff4bb7aae42302985839d9c44cc90ab4d78.png)
+[Contexto 2](../../assets/originals/76c274c8f905310f6e8ee4324ff15319381014a76f603127c77004cf04f38fd1.png)
+[Contexto 3](../../assets/originals/e2297fd1923bacfb3883d7d3f8d36c9ec501a2c55b9c990e3f357566374e4847.png)
+[Contexto 4](../../assets/originals/0f8e608c5d75d405c6024ee9f1ddf4a3d457e40b30288f8f00ee915180cd9542.png)
+[Contexto 5](../../assets/originals/ac78b63d08dea31e98d53f78eef4a463d1f4f810b3f292235cfd9a9aed81b970.png)
+[Contexto 6](../../assets/originals/42b6f55460b90bf5031c7deef23504107ba8e62a786a90d4c7a45175db5e5baf.png)
+[Contexto 7](../../assets/originals/20db9325899b0f643e73cdfee1565e25b25ba59edc8231783229f56d75d5d564.png)
+[Contexto 8](../../assets/originals/26657a5df528f801eb0bd43795b6a1d856d64ac2bf26660a55d2ec7d4f4bf9d1.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/f087db60bc373aaf8e7ace8886e04517a26ef26e3ae761f5742701d85c3f1874.png)
+
+```text
+Richar, [2026.12.27 21:42]
+amigo Adelino, e uma sorte só tem que por o número é que ninguém tenha esse mesmo número antes que você, hoje saiu o TIMI015 e ninguém tinha esse número
+
+Adelino Sousa, [2026.12.27 21:43]
+Boa. no próximo domingo tentarei ser mais rápido. Obrigado pelos esclarecimento.
+Boa noite
+
+Inês, [2026.12.27 21:44]
+[ Vídeo ]
+
+Adelino Sousa, [2026.12.27 21:44]
+Eu vi, e é por isso que os números deveriam sair do visor à medida que são escolhidos.
+
+Inês, [2026.12.27 21:45]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Denis Cabral, [2026.12.27 21:54]
+Somente "se houvesse predisposição do grupo todo em aceitar as regras e respeitar o trabalho de 3 colegas envolvidas no processo", seria nais fácil e honesto de todos do grupo entender ou reconhecer que faz sentido, sim. Que elas tem cuidado e usam de bom senso para anunciar os sorteados. Mas a ansiedade de ganhar bloqueia o raciocínio lógico e o bom senso de muitos no grupo. Honestamente acredito que mais nrs. ajudará bastante mas ainda terá quem erre ao digitar.
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+
+Anikk, [2026.12.27 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26657a5df528f801eb0bd43795b6a1d856d64ac2bf26660a55d2ec7d4f4bf9d1.png)
+[Contexto 2](../../assets/originals/60378eec90153edf80ef7cc7ba809baf3f228d1ef4668afc85c63cff669c146c.png)
+[Contexto 3](../../assets/originals/5bb62b6fa548572afa5808aa6b757f8ab4d43a5d9872e23814900083c90657ec.png)
+[Contexto 4](../../assets/originals/7026f8fd27c8d3ed9e294fb6bee73b01f4d86454c8e9fc1d0b6920e5b899f176.png)
+[Contexto 5](../../assets/originals/d7de210d49559d4fac01a1d8d5255b23ec4ae461976c69c4c5e2532bc37a776c.png)
+[Contexto 6](../../assets/originals/6a6729136209a6cdf563e568373f3f6d33e439f04fac0c8a9e24dadf766a6c5b.png)
+[Contexto 7](../../assets/originals/f18301ecdee14b5df947ce091c4c38dc23718e9743f60d3080c58f521ccb1a14.png)
+[Contexto 8](../../assets/originals/f087db60bc373aaf8e7ace8886e04517a26ef26e3ae761f5742701d85c3f1874.png)
+
