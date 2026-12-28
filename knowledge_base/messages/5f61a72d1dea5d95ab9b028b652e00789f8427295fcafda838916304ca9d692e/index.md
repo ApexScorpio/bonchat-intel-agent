@@ -7374,3 +7374,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/971f02de2557f85535461d4b611cc4d0d044e924502790ae790ebd9a1b685595.png)
 [Contexto 8](../../assets/originals/96d8d4b631eb2ea0c2f1a07e20e9821388204768d8058046d9632867eb2f4df3.png)
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/b78becde391c145847ce0c3187f3f466da5a6074bc2ff006caf09d9c5720ad42.png)
+
+```text
+Sol, [2026.12.27 18:37]
+fiquemos atentos pessoal!!
+
+Carla Ventura, [2026.12.27 18:37]
+Boa tarde TIMIANOS
+
+Carlos, [2026.12.27 18:38]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Sol, [2026.12.27 18:39]
+Parabéns 👏👏
+
+Madalena, [2026.12.27 18:39]
+[ Foto ]
+
+Nadisonc7, [2026.12.27 18:42]
+boa tarde
+
+Aires, [2026.12.27 18:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96d8d4b631eb2ea0c2f1a07e20e9821388204768d8058046d9632867eb2f4df3.png)
+[Contexto 2](../../assets/originals/31b9125475df3e46b03800a901ba446dfb5c63356e0386d5287af8222ef0dcf6.png)
+[Contexto 3](../../assets/originals/1c857111f446afe017dd874530c5266044ff8e3ff4d335d75d59f3a8d9873d20.png)
+[Contexto 4](../../assets/originals/e6493ef585f6022ca8de3415a889e58fb1c41ed144bd549f08c3de83f32d6d18.png)
+[Contexto 5](../../assets/originals/2be5871598ef08ce3cf026a5fbe9ca968a432ece938f372087c2274d032cc6d5.png)
+[Contexto 6](../../assets/originals/caa27fbb9a3fb76da9ae4d4c03e7d9c837f4017ffcc683ef5ddd869e68820647.png)
+[Contexto 7](../../assets/originals/e8219961353962e13518d2c1dfe16dd10ab14bad8b7dcdca895825e51656a5a9.png)
+[Contexto 8](../../assets/originals/b78becde391c145847ce0c3187f3f466da5a6074bc2ff006caf09d9c5720ad42.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/2d3607b4626aba05255b2d1da56bcc0a1643c1239762566486bf26e059a4cafe.png)
+
+```text
+Eduardo, [2026.12.27 18:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.27 18:35]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI é meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+LOURDINHA, [2026.12.27 18:37]
+[ Foto ]
+
+Sol, [2026.12.27 18:37]
+fiquemos atentos pessoal!!
+
+Carla Ventura, [2026.12.27 18:37]
+Boa tarde TIMIANOS
+
+Carlos, [2026.12.27 18:38]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b78becde391c145847ce0c3187f3f466da5a6074bc2ff006caf09d9c5720ad42.png)
+[Contexto 2](../../assets/originals/abf3a0577d8f0f5f1e95b23b8591041d92c95062145f22911e6806aff8a35164.png)
+[Contexto 3](../../assets/originals/9fbc768073f67c48b024a06a9afcf8336382f6981afb603d4f13772449f51cd0.png)
+[Contexto 4](../../assets/originals/ccd071ae0ff395d30ec9ef1797752f78193484b5b85028bcedb26ed89f035689.png)
+[Contexto 5](../../assets/originals/d3f18ab512e4965079263804457d7e2d309aa3e2b8d43dbd6c043dcfe797c87b.png)
+[Contexto 6](../../assets/originals/328bdaa867f6a57f98b5d1949b01c3ccc531154b21f378928ffcbd20b36b3904.png)
+[Contexto 7](../../assets/originals/f041684592ba7f183f02cdb8e09b18f1247d1f6d655cef7b2264458dd6afab45.png)
+[Contexto 8](../../assets/originals/2d3607b4626aba05255b2d1da56bcc0a1643c1239762566486bf26e059a4cafe.png)
+
