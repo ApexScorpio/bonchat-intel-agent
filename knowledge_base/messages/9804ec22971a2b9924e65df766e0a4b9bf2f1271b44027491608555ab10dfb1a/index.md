@@ -23661,3 +23661,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/396b5872ab0edd6a95ae95b32746c7d4d2dea7e7dbe8b609dcb2d09daac7739c.png)
 [Contexto 8](../../assets/originals/0d24634a9d1b3de84d988fa77afa08d7f4493c7ad5dfd3d17a93bc2ecd51674d.png)
 
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/fd1ae1205840b399c78cca7635db7dbeedd80c72a441bdee8edac80c4a11d72c.png)
+
+```text
+Raul Carvalho, [2026.12.27 12:05]
+[ Foto ]
+
+Raul Carvalho, [2026.12.27 12:05]
+[ Foto ]
+
+Nadisonc7, [2026.12.27 12:05]
+bom dia
+
+Daniel, [2026.12.27 12:05]
+[ Foto ]
+
+Francisco, [2026.12.27 12:06]
+Bom dia a todos
+
+gabi, [2026.12.27 12:06]
+Bom día
+
+Balbina, [2026.12.27 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae0cdc063d9f8ed8634969fb37189847521650a3a152d7de3b4b192d6a16464e.png)
+[Contexto 2](../../assets/originals/227ca700d95d21d18efa47d28b6a4ff7b6b27ebbb8c6e0e1de389abcbe4f8085.png)
+[Contexto 3](../../assets/originals/67cc50bb51d7038eb2c6752388af64afd4802b58b48d7ce1fbc1af25ae23d95b.png)
+[Contexto 4](../../assets/originals/6f4314377cb8a9213a2bb14b31875eb60b9e2fc485f9c68ea089b15736738de4.png)
+[Contexto 5](../../assets/originals/49bd1a61790080cbe6174bd540fdc5f24585f8da1947c3e84eab8a2ba6440a03.png)
+[Contexto 6](../../assets/originals/1cc719087517c0d5cc624ac09b4fe5c580307d449f103e0afd2914e448431a0e.png)
+[Contexto 7](../../assets/originals/46fd225e88d8a93caf4f3c27cd34d180978b3fc7e3ccedee5127116134e3e4f1.png)
+[Contexto 8](../../assets/originals/fd1ae1205840b399c78cca7635db7dbeedd80c72a441bdee8edac80c4a11d72c.png)
+
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/835e7a99ec3b62af59534524ab214cf984363f83682c5e0c400e92af077408f4.png)
+
+```text
+Mary, [2026.12.27 12:00]
+Carreguei 100 USDT para o meu colega experimentar o equipamento T4 durante 3 dias. O meu colega disse que, depois de terminar a experiência do equipamento, vai juntar-se à TIMI como parceiro. 😊
+
+Lfranca, [2026.12.27 12:01]
+parabéns 😄
+
+Costa, [2026.12.27 12:02]
+Parabéns
+
+Alzira, [2026.12.27 12:03]
+[ Foto ]
+
+Raul Carvalho, [2026.12.27 12:05]
+[ Foto ]
+
+Raul Carvalho, [2026.12.27 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f16edbd79e9318bb467043d8c0bbea418aa6b4c304463dcae0535764eb1dc05d.png)
+[Contexto 2](../../assets/originals/84589692855adcc9078ebfdcdb098a215fc48330c6d24932af582c9d3ed018d2.png)
+[Contexto 3](../../assets/originals/6686c34e71d3e28721565d0bae3b306d64d79e893e9eb2dcd1de325121d6b7e5.png)
+[Contexto 4](../../assets/originals/d2ed022b25613155261eeca80c7e0492fc31d69ee0f5d4bc180f3d3598516bd0.png)
+[Contexto 5](../../assets/originals/ec1019f14daa6a886bdecf54c5fa82e9377269fec9889a7a6269b267af15ce85.png)
+[Contexto 6](../../assets/originals/52d6db197308e9131e554cbb0abf6cc1d307644c2007b2e2335a3f6b73fcbf1b.png)
+[Contexto 7](../../assets/originals/566220a2217f8d71f56719581f5933303a880493e00bef906ee96b15f2f00b83.png)
+[Contexto 8](../../assets/originals/835e7a99ec3b62af59534524ab214cf984363f83682c5e0c400e92af077408f4.png)
+
