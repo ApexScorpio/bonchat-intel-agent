@@ -7381,3 +7381,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e846c9169cb9018394e210248d75ad614e2ca8d0f851a7becbfb3f277a23c99c.png)
 [Contexto 8](../../assets/originals/b994a72431c1158677fe9838068920fc391c88d054c2279b689afbc590c0cc40.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/1428b6b7d9451cd9a0e02240a84ee7854276d4d287dfc61d6ee397a16b4128fb.png)
+
+```text
+Joana, [2026.12.27 16:24]
+[ Foto ]
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+
+Joana, [2026.12.27 16:25]
+[ Foto ]
+
+Joana, [2026.12.27 16:26]
+Sou a Joana e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Andrea Bispo, [2026.12.27 16:26]
+Boa tarde TIMI. 🌻 
+Espero que estejam bem?
+Alguém poderá me informar,  como tenho acesso ao número de minha conta timi?
+Esqueci-me. 🫣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fc2fbf72b31a6822677cff8c154431a99e94e096924fa1f140d2ea3d62176cb.png)
+[Contexto 2](../../assets/originals/4ef4b1c10f812004f87be864adb4803215b7b3b45accc7537e3b0cef91859a5f.png)
+[Contexto 3](../../assets/originals/1329b281460ec5d6ece05d92b0686f33985a59a0fc19a9cb5764955c72e30033.png)
+[Contexto 4](../../assets/originals/74482c6eef0669684bd6f0571320fa06c748b8d6bed54bfc3d860db50f77261d.png)
+[Contexto 5](../../assets/originals/35e8992ffd136851e2bd7b855fe5050ccd130bf3e5979e441ec3b5d0130d6a2e.png)
+[Contexto 6](../../assets/originals/9e369477dd6d4942b13e7634378c1de1af29a222d77b572ab9091c8604dd65f9.png)
+[Contexto 7](../../assets/originals/e41aaea8f9927893e059251b591d5ac8f6930a022c25c2f74c89126f98a5046e.png)
+[Contexto 8](../../assets/originals/1428b6b7d9451cd9a0e02240a84ee7854276d4d287dfc61d6ee397a16b4128fb.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/01ada0f552884c841790eb4941550c4fc40f9ace4ba5a0e75e0c568663413ae4.png)
+
+```text
+Dália Da Silva, [2026.12.27 16:22]
+[ Foto ]
+
+Dália Da Silva, [2026.12.27 16:24]
+Recebi 80 usdt dos pontos que obtive na Timi.
+Comprei electrodomésticos.  Obrigada gestor Theodore pelo incentivo a participar nas reuniões.
+
+TIMI, [2026.12.27 16:24]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:24]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d2dc7f574f01383b279517bf33eede3176f6219d1bcf15726145f4e57514165.png)
+[Contexto 2](../../assets/originals/bdbd04a41c1afd6bf7818a99023397cc65b1e24e05d08ea65a6234aab6224897.png)
+[Contexto 3](../../assets/originals/9e26ac5160d47467158385b9d7f4a34f68f157697c7e2b3086623a76d2772bfc.png)
+[Contexto 4](../../assets/originals/53175a2b0fd6dc10fb51a2d2caa2e6648fd1a897dad921651c583b642fcd8694.png)
+[Contexto 5](../../assets/originals/a70e0d559b3075144188b06246f159148318231827c6f95e6333f098aa5b64f2.png)
+[Contexto 6](../../assets/originals/51e3b21d3335c953669b8c28668799f039b99ad3d39a4c636099da42bfe6a832.png)
+[Contexto 7](../../assets/originals/d5e730140d3854357ccc7718f331fb717f27fdf1832d9f607431e2bf1c23df05.png)
+[Contexto 8](../../assets/originals/01ada0f552884c841790eb4941550c4fc40f9ace4ba5a0e75e0c568663413ae4.png)
+
