@@ -1649,3 +1649,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/59d9db6a22a42094bd76e1bbe726eb23b88f6aa9d2e52d4b1914988dc0e82494.png)
 [Contexto 8](../../assets/originals/dc98397e028710a23a786ed28131689d34def7c22bdf127b1fe8c40c579b9954.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/5c21bd0b11aecb4d0dffa430ae4935728c0011fc08cbb6d75adb7d685606cc40.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 12:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:21]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  78.32 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Mauro Silva, [2026.12.27 12:25]
+[ Foto ]
+
+Thiago Madeira, [2026.12.27 12:26]
+Feito
+
+Lucas Passos, [2026.12.27 12:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:27]
+[ Foto ]
+
+Lainam, [2026.12.27 12:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:27]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  85.6 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Lucas Passos, [2026.12.27 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d60db551f60aecf6665c5cb3231d0b24394960e6c3108507cf6084d8d2ae25c5.png)
+[Contexto 2](../../assets/originals/c9194099997bfa1dd512e85bb0e61180893fadbfb8531f83ee0c7833cec10aa8.png)
+[Contexto 3](../../assets/originals/36782d5eca2ab6fea4f21a653fda1446fff5dab2739b8c80ee4c0a2448d7fb47.png)
+[Contexto 4](../../assets/originals/2c7ecf6c1300b7f474e01532d773139ca6ccac7ffe2f8c04030644fecbf5ebfd.png)
+[Contexto 5](../../assets/originals/d454131a067480d26e2c188b80b59e3bd58fb214661319d3b9e6f0fb25831b62.png)
+[Contexto 6](../../assets/originals/25c76c7cb8fc5750284c979a4f2f9b22268f722aaa12b8eedba805a23133f4fa.png)
+[Contexto 7](../../assets/originals/3418c4e8a822bf1b8a2156c1fc22ca66b3db9f2db333c8a0d0c2386f0b4e3184.png)
+[Contexto 8](../../assets/originals/5c21bd0b11aecb4d0dffa430ae4935728c0011fc08cbb6d75adb7d685606cc40.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/54a04898dbe1ecee9d789bb8d32e4bee03f120fa8734c9e34410e2a9bde7c2ab.png)
+
+```text
+MiGo, [2026.12.27 12:18]
+[ Foto ]
+
+maltego, [2026.12.27 12:19]
+quem pode me ajudar com informação,a minha dúvida é seguinte para nós membros de TIMI MALL que não conseguimos oportunidade na primeira promoção para cartão VIP como podemos conseguir este cartão?
+
+Suzana Alcantara, [2026.12.27 12:19]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:19]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 12:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 12:21]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  78.32 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Mauro Silva, [2026.12.27 12:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c21bd0b11aecb4d0dffa430ae4935728c0011fc08cbb6d75adb7d685606cc40.png)
+[Contexto 2](../../assets/originals/7a0db0c2dd8f6f0c95fc31b6827a311d8f60fb47795198011c61fc3cb2b19d99.png)
+[Contexto 3](../../assets/originals/fd81dbcb2b64a53d5fc4f8bd90d3b2550ff831017d92e4b866b43d8494f58da9.png)
+[Contexto 4](../../assets/originals/5e54ad6823b1cd2c1858bf74fb5b1dc4128539f06e2cedacc534ae2f74de25af.png)
+[Contexto 5](../../assets/originals/ec7f455c5668bfa4f8cbc1b7459624925d3458ab019398787619cd29678732cc.png)
+[Contexto 6](../../assets/originals/6fa0d0d40bccf0cff77ec1fe20474b3117ec63c1a4b623be1df7c047afcdd071.png)
+[Contexto 7](../../assets/originals/49a3afd6b3cfb22e0c2c36506ae2f442b3c27f1f0f5ae76015bad319eca41878.png)
+[Contexto 8](../../assets/originals/54a04898dbe1ecee9d789bb8d32e4bee03f120fa8734c9e34410e2a9bde7c2ab.png)
+
