@@ -4857,3 +4857,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41afce0602493b63f9fe8ed4a4654d711754e8a92ac1230bee6cca35e934d983.png)
 [Contexto 8](../../assets/originals/a918999adc8510be3450cd04a9c6a7d5b21fad95ce1af3c0dc7d7cdcf4d21b16.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/cd60a4279b8d82a93d853d4e03d4358ee02d1e9cfdc6c735b5f3f977ea2f950d.png)
+
+```text
+carla, [2026.12.27 20:48]
+[ Foto ]
+
+Fernando, [2026.12.27 20:48]
+presente
+
+MORETTO, [2026.12.27 20:48]
+🖖💪
+
+Samuel, [2026.12.27 20:49]
+presente
+
+Sónia Santos, [2026.12.27 20:49]
+presente
+
+Joao, [2026.12.27 20:49]
+Presente
+
+Eduardo, [2026.12.27 20:49]
+presente
+
+Guilherme silva, [2026.12.27 20:49]
+presente
+
+manoel, [2026.12.27 20:49]
+Presente
+
+TIMI, [2026.12.27 20:49]
+[ Foto ]
+
+MLAurich, [2026.12.27 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c82eeba962c502352f3146193ddd2330da782addacbcee28a228d298e43bec2.png)
+[Contexto 2](../../assets/originals/de978c9cc06ab077d40a9be4c6a9a4940f80b93a526d7a43ca23693fdf639979.png)
+[Contexto 3](../../assets/originals/01c814fc8148c8203f87e7a75750bd0c888e67f7d022ba766d0bf8367834c11c.png)
+[Contexto 4](../../assets/originals/9b634d4f215fb554a37f5f808079dbe3012ef1a8d902faa899fee5c2198f5bb4.png)
+[Contexto 5](../../assets/originals/4133b937c53e1d6aac9aab75923c7f1cd3744973ccc8ce027c73635d78a9a531.png)
+[Contexto 6](../../assets/originals/458b1a9d5aa8cc85de76dc3b5d2baa54918c2e6097f58aee9efa7c9f7a7fc860.png)
+[Contexto 7](../../assets/originals/63a777261627044c28be7cfbc7ef2ca1913248dac5a7732733d6b8c637102bc0.png)
+[Contexto 8](../../assets/originals/cd60a4279b8d82a93d853d4e03d4358ee02d1e9cfdc6c735b5f3f977ea2f950d.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/a4b43846ffe80ee3aafab9d40720a08aedcaaf8eaeb8071e1061d52020f7568d.png)
+
+```text
+Marisa Sousa, [2026.12.27 20:44]
+🙏🙏🙏
+
+rodrigues, [2026.12.27 20:44]
+Pus na minha televisão no tempo que a senhora diz é vi lá o anúncio da timi e por 20:14 na box tv record e vê
+
+Marisa Sousa, [2026.12.27 20:45]
+🙏🙏🙏
+
+Ediney007, [2026.12.27 20:46]
+boa noite
+
+manoel, [2026.12.27 20:47]
+Boa noite
+
+MLAurich, [2026.12.27 20:47]
+boa noite
+
+Armando, [2026.12.27 20:48]
+Boa noite
+
+Debora, [2026.12.27 20:48]
+Boa noite
+
+Kaue, [2026.12.27 20:48]
+boa noite
+
+MORETTO, [2026.12.27 20:48]
+Presente
+
+carla, [2026.12.27 20:48]
+[ Foto ]
+
+Fernando, [2026.12.27 20:48]
+presente
+
+MORETTO, [2026.12.27 20:48]
+🖖💪
+
+Samuel, [2026.12.27 20:49]
+presente
+
+Sónia Santos, [2026.12.27 20:49]
+presente
+
+Joao, [2026.12.27 20:49]
+Presente
+
+Eduardo, [2026.12.27 20:49]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0956cd601d5858e29d4c2998f8cc870b2ab279973345b26b87a18bfffa57885.png)
+[Contexto 2](../../assets/originals/8b1d8381f240ef6c8f5c9d824a467c7ebbb479dacba96020d294eabba59eba2f.png)
+[Contexto 3](../../assets/originals/38e6c39fe37b091cf060711961b4f91f1d513424da966e1269e00d0163d8e0fb.png)
+[Contexto 4](../../assets/originals/7856e9154615b93d3dc059a78463530efda2eaf33ade38c2fa1bd88dc7d7d3d4.png)
+[Contexto 5](../../assets/originals/06997c2fedda19a106e10d4e7708b115905674e2522a12568dc015150bf88c5b.png)
+[Contexto 6](../../assets/originals/91baace4d635c360ec9f288a7698df44f19e0bdc2cb1e38d7b8d6ec9e7c77238.png)
+[Contexto 7](../../assets/originals/bc874aa1f46f56eb5556c8246aad83941740dd6602e060c1b9fec54be606c0a4.png)
+[Contexto 8](../../assets/originals/a4b43846ffe80ee3aafab9d40720a08aedcaaf8eaeb8071e1061d52020f7568d.png)
+
