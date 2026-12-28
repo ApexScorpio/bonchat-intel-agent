@@ -9246,3 +9246,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2aa4b957b4c24630dfee3081e6cca12ea68eb476bc41bebe1006005623fa36d0.png)
 [Contexto 8](../../assets/originals/11dff90b35f5c674ed6d2866b4d481ceb8541d4b31abd1be4315921cb8242d2f.png)
 
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/372f9632b10267716d1cbb43654efc2c49063d85fcf45ff32262968f441c05c4.png)
+
+```text
+TIMI, [2026.12.27 16:24]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Israel, [2026.12.27 16:24]
+Ainda não saiu, estou no aguardo tbm!!!!
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a17da465228606ced0540f66605556ad25182c12f0d99e23beb0a0d1c64f074.png)
+[Contexto 2](../../assets/originals/323d13f8ddc5566bb3a8237d2789633ea91cb07ff5deb9bc19004035520735d3.png)
+[Contexto 3](../../assets/originals/0aa2a42e51149fbce2b0328a61944188c635da0abe31848aa1223279fd8e2a0e.png)
+[Contexto 4](../../assets/originals/17316f6fa38134c0e2c24bed72ee20e8e4a7d8feb4775224eff4921d887684c5.png)
+[Contexto 5](../../assets/originals/293152ccd69899317b8695eec8284222c8f6115115d68240103bb553a1225519.png)
+[Contexto 6](../../assets/originals/5ac64ff6919b9c7e828425b9968858bfa41cb3c5ad9ff9f4a8476b9ab410a7ac.png)
+[Contexto 7](../../assets/originals/27bc57f94951f20e939372a6c94b690f0e2fe2d384424dd831c880c247e27b72.png)
+[Contexto 8](../../assets/originals/372f9632b10267716d1cbb43654efc2c49063d85fcf45ff32262968f441c05c4.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/bc6c50bd82653adae28ef03b3a8c245690ca48a61a721e754cb4e1db565ab244.png)
+
+```text
+Paula, [2026.12.27 16:24]
+[ Foto ]
+
+Yolanda, [2026.12.27 16:24]
+eu não consegui pegar o código
+
+Gama, [2026.12.27 16:24]
+[ Foto ]
+
+TIMI, [2026.12.27 16:24]
+[ Vídeo ]
+
+TIMI, [2026.12.27 16:24]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Israel, [2026.12.27 16:24]
+Ainda não saiu, estou no aguardo tbm!!!!
+
+Joana, [2026.12.27 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/372f9632b10267716d1cbb43654efc2c49063d85fcf45ff32262968f441c05c4.png)
+[Contexto 2](../../assets/originals/93285df5e3b123db28b6887d37ad92e0d86c73bab9f7e87b9d599eec73f4b813.png)
+[Contexto 3](../../assets/originals/72743273f17b0d15ae03123e2070a8b5a8af5737e16b926a4a28a92e8c52d29d.png)
+[Contexto 4](../../assets/originals/c31081e081583da1482d2621fe666e055802b071ceb9360dd7464ab304d209f0.png)
+[Contexto 5](../../assets/originals/0a2518b3ccd41f740742a1542188e48431abea80e6cf2a3c130acf8b0a1455ee.png)
+[Contexto 6](../../assets/originals/c71dae380387dad4064c8abfeb1f7a84e204ef688f5ee467992e33b2e43b893d.png)
+[Contexto 7](../../assets/originals/e930986b42b9fd860e89146db677892b8a6d0a2c58f97b7632e88d4235127746.png)
+[Contexto 8](../../assets/originals/bc6c50bd82653adae28ef03b3a8c245690ca48a61a721e754cb4e1db565ab244.png)
+
