@@ -20996,3 +20996,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8282d1bbd57626326457c8a280269da052406528cad365c03d31026ccc3b5ef6.png)
 [Contexto 8](../../assets/originals/ba0a3f6093eae2ad80fca4f1fa91a3290dc4e5dec655bb13c3e3f0e31d9c37e1.png)
 
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/b2103aced7e7f751d2865b523819cf40e2d1eb6bd6bec9f4cb9be713140d03a8.png)
+
+```text
+TIMI, [2026.12.27 13:11]
+Quando terminam o período de experiência e percebem os benefícios que o dispositivo T4 lhes traz, também podem escolher juntar-se à sua equipa. Muitos parceiros, após concluírem o período de experiência, escolhem o dispositivo T5 — afinal, todos querem obter um rendimento estável.
+
+TIMI, [2026.12.27 13:12]
+Todos podem pensar assim: se hoje convidar um colega para o período de experiência e ele for seu amigo, e você lhe emprestar ativamente 100 USDT, ele não irá confiar mais em você? Ele certamente ficará curioso: já que você consegue emprestar-me ativamente 100 USDT, isso mostra que a empresa TIMI tem garantia.
+
+TIMI, [2026.12.27 13:12]
+Quando o seu amigo concluir o período de experiência e escolher o dispositivo T4, você ainda pode receber uma recompensa de recrutamento de 195 USDT. Além disso, há agora uma atividade de sorteio, pelo que você também pode ter 3 oportunidades de sorteio. Ele também pode ter 1 oportunidade de sorteio.
+
+TIMI, [2026.12.27 13:12]
+Se o seu amigo escolher o dispositivo T5, você pode receber uma recompensa de recrutamento de 405 USDT e ainda 3 oportunidades de sorteio; o novo amigo também pode receber 2 oportunidades de sorteio.
+
+TIMI, [2026.12.27 13:13]
+[ Foto ]
+
+TIMI, [2026.12.27 13:13]
+Esta atividade estabeleceu vários tipos de recompensas, incluindo:
+
+20, 30, 50, 100, 200, 500 USDT
+Cupão de desconto de 10% em dispositivos
+Recompensa de isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência de 3 dias para dispositivos T7 e T8
+iPhone 18
+iPhone Duo
+
+TIMI, [2026.12.27 13:14]
+Ter 3 oportunidades de sorteio significa que pode obter com 100% de certeza quaisquer 3 tipos de recompensas entre estes prémios.
+
+TIMI, [2026.12.27 13:14]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba0a3f6093eae2ad80fca4f1fa91a3290dc4e5dec655bb13c3e3f0e31d9c37e1.png)
+[Contexto 2](../../assets/originals/52038651db454104535fa9ddec4b2cfb068ae4fe0183e1c1058aa2ac78341906.png)
+[Contexto 3](../../assets/originals/8940845c07cb64b471aa19a378eb20f3cfa4751e0c2aa2f267430fb2419d2c67.png)
+[Contexto 4](../../assets/originals/aa1be81bf6f90233a2f4485349dbd69b610f2cc10b0d46f82f589d2063bf033f.png)
+[Contexto 5](../../assets/originals/e6c3ff7615b90e5354b8469316f30cf4ee56537400566cd45723d4b751d942bd.png)
+[Contexto 6](../../assets/originals/c6df3818105b4a22c05264d57c0521a48afaad8703d39d5c1f3a5fe841c9b6a7.png)
+[Contexto 7](../../assets/originals/ef72ea8564371cbd16de71f4201f808c1b80a7fdf41bd936bb2da3cfff4215eb.png)
+[Contexto 8](../../assets/originals/b2103aced7e7f751d2865b523819cf40e2d1eb6bd6bec9f4cb9be713140d03a8.png)
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/ccd77499b7e8e1bd91031cd331c14ad005404cb34ceeeba78551022f74d5eb1b.png)
+
+```text
+TIMI, [2026.12.27 13:09]
+Por isso, só precisamos de dizer corretamente aos amigos à nossa volta quais são as vantagens de se juntarem à TIMI. Alguns amigos podem estar a pensar: o meu amigo não tem dinheiro, não consegue comprar um dispositivo T4, certo? Na verdade, não deve pensar assim; só precisa de lhe dizer a informação correta, e quanto à escolha, ele próprio tem capacidade de julgar.
+
+TIMI, [2026.12.27 13:09]
+Agora há uma excelente oportunidade.
+
+TIMI, [2026.12.27 13:10]
+[ Foto ]
+
+TIMI, [2026.12.27 13:10]
+Para convidar um novo amigo, basta depositar 100 USDT e ele pode usufruir de 3 dias de rendimento do dispositivo de bicicletas partilhadas T4, no valor de 90 USDT. No final do período de experiência, pode levantar os fundos livremente.
+
+TIMI, [2026.12.27 13:10]
+Não sei se todos já repararam numa questão: porque é que muitos parceiros no grupo estão todos os dias a convidar novos amigos para experimentar durante 3 dias o dispositivo T4 de bicicletas partilhadas? Porque muitos parceiros emprestam ativamente 100 USDT aos novos amigos à sua volta, pois no final do período de experiência todos podem levantar livremente esse dinheiro, portanto ninguém tem qualquer perda.
+
+TIMI, [2026.12.27 13:11]
+Quando terminam o período de experiência e percebem os benefícios que o dispositivo T4 lhes traz, também podem escolher juntar-se à sua equipa. Muitos parceiros, após concluírem o período de experiência, escolhem o dispositivo T5 — afinal, todos querem obter um rendimento estável.
+
+TIMI, [2026.12.27 13:12]
+Todos podem pensar assim: se hoje convidar um colega para o período de experiência e ele for seu amigo, e você lhe emprestar ativamente 100 USDT, ele não irá confiar mais em você? Ele certamente ficará curioso: já que você consegue emprestar-me ativamente 100 USDT, isso mostra que a empresa TIMI tem garantia.
+
+TIMI, [2026.12.27 13:12]
+Quando o seu amigo concluir o período de experiência e escolher o dispositivo T4, você ainda pode receber uma recompensa de recrutamento de 195 USDT. Além disso, há agora uma atividade de sorteio, pelo que você também pode ter 3 oportunidades de sorteio. Ele também pode ter 1 oportunidade de sorteio.
+
+TIMI, [2026.12.27 13:12]
+Se o seu amigo escolher o dispositivo T5, você pode receber uma recompensa de recrutamento de 405 USDT e ainda 3 oportunidades de sorteio; o novo amigo também pode receber 2 oportunidades de sorteio.
+
+TIMI, [2026.12.27 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2103aced7e7f751d2865b523819cf40e2d1eb6bd6bec9f4cb9be713140d03a8.png)
+[Contexto 2](../../assets/originals/989dee92f565b736ef1524be9e246f98eb10ebaa5bbc10b3170eb8273d130172.png)
+[Contexto 3](../../assets/originals/ef320bbf25b552cd8cdd5fe16658242373ba4d8c878a94313748bc4158f7bca9.png)
+[Contexto 4](../../assets/originals/568baa2a772b372d86dd17149dd1a854985c70a7ef0e8dc098e77d7fa6177555.png)
+[Contexto 5](../../assets/originals/67a97297a1fa1bc3c0f1fcec9ca91e6fd2f23836e287a3663f4e08d1f98362b7.png)
+[Contexto 6](../../assets/originals/7c687cbfc2cbe8390be50ea3d98bf0aa23653fb0c62e68c7b6766438d914d255.png)
+[Contexto 7](../../assets/originals/73785122af5024e1982b9bb87d55179354c74b69ad027cebd32aa783367fffab.png)
+[Contexto 8](../../assets/originals/ccd77499b7e8e1bd91031cd331c14ad005404cb34ceeeba78551022f74d5eb1b.png)
+
