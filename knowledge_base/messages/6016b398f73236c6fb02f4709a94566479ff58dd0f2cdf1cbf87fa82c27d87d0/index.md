@@ -790,3 +790,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e0264504366c79aedd508b44e8756561d811d9d8de1823437deb5627c95957ee.png)
 [Contexto 8](../../assets/originals/3ebed536930f1a30d72ae0e9c9d257cec6ffcd7c96ee4458d2e8f370287efe5f.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/deb360eca80d17a9ded865e169db1b9ac962629e667ace1a13d7a4573c3044d8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 19:40]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Rodrigo, [2026.12.27 19:41]
+ajudei um membro da equipa recarregar para comprar no mall, eu ganho alguma recompensa?
+
+Margarida, [2026.12.27 19:41]
+[ Foto ]
+
+Margarida, [2026.12.27 19:42]
+Está tudo pronto. Assim que chegar a hora, ajudo os membros da equipa a comprar o pacote de boas-vindas para novos membros.
+
+TIMI Mall — Administrador, [2026.12.27 19:43]
+Se ajudares um amigo a comprar com sucesso, podes receber uma recompensa de 10 USDT. Se ajudares 10 pessoas, podes receber uma recompensa de 100 USDT.
+
+Rosana Sousa, [2026.12.27 19:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 19:59]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall vai começar oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Guilherme, [2026.12.27 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ebed536930f1a30d72ae0e9c9d257cec6ffcd7c96ee4458d2e8f370287efe5f.png)
+[Contexto 2](../../assets/originals/66a980d5a76728cd25927a138d2ded9586535e200c23c2078e150aca06e2f6b0.png)
+[Contexto 3](../../assets/originals/6f650e319ad0914a51814463eac8bb41bad32ed4ff5fc360be2e0e4a692c5f57.png)
+[Contexto 4](../../assets/originals/dee146e0f40c9d67615f04ed6a331a3fa524898e7f813ea7cfbbaaa5601d7fc0.png)
+[Contexto 5](../../assets/originals/7eb4bf4273947e363ee522dff1a6d4805ae6ae44491f26398ab6e78908e2a938.png)
+[Contexto 6](../../assets/originals/313ebcecad8b9d39119bdb4999b703e66afdd53098c4730cdd6e004ae366950c.png)
+[Contexto 7](../../assets/originals/d2bc55c9a173303f301a287e3358a308880cb63002ca448b39e6a23eabbca89a.png)
+[Contexto 8](../../assets/originals/deb360eca80d17a9ded865e169db1b9ac962629e667ace1a13d7a4573c3044d8.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/e9d017e136639490ade6b5c628689dc04653fb1df40839527b1ac2c541651b93.png)
+
+```text
+Diana, [2026.12.27 19:25]
+[ Foto ]
+
+Diana, [2026.12.27 19:26]
+O novo parceiro da equipa já está pronto para comprar o pacote de boas-vindas para novos membros
+
+Helena, [2026.12.27 19:26]
+[ Foto ]
+
+Aires, [2026.12.27 19:27]
+[ Foto ]
+
+Micaiela Calonji, [2026.12.27 19:35]
+Grata pela atenção 🙏
+
+TIMI Mall — Administrador, [2026.12.27 19:40]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 19:40]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Rodrigo, [2026.12.27 19:41]
+ajudei um membro da equipa recarregar para comprar no mall, eu ganho alguma recompensa?
+
+Margarida, [2026.12.27 19:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/deb360eca80d17a9ded865e169db1b9ac962629e667ace1a13d7a4573c3044d8.png)
+[Contexto 2](../../assets/originals/24b7792ee70f19176e78b3329abb90c363e0391eb1b4d3ef5a5467f3a10ca710.png)
+[Contexto 3](../../assets/originals/e02c63799a9def6bfe5f3bb349de0d60f76cabfedd15906ed266e97d32982218.png)
+[Contexto 4](../../assets/originals/1a2a65fb356eec2c5b7eab45cedd99f762c62dd26b6cd0805b6bc3498de50014.png)
+[Contexto 5](../../assets/originals/04dd0574266aa755b8dc4a88d05645ad37e9eff198edf7eecc9a032c70ec1d24.png)
+[Contexto 6](../../assets/originals/0096b2f1487986808398d5aac93ff9cf61ba973e33ca6f77a687dd91c4a8ab2a.png)
+[Contexto 7](../../assets/originals/80f48d5062a1d2a129ae64d8ae3101e8d68680d7754e21e24b51d0768515e4fe.png)
+[Contexto 8](../../assets/originals/e9d017e136639490ade6b5c628689dc04653fb1df40839527b1ac2c541651b93.png)
+
