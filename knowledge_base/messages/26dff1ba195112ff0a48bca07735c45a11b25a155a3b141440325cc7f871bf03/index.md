@@ -2475,3 +2475,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4c680c0434373b156bfa35def5dfea17200f618491661f52a4b17b42325caca.png)
 [Contexto 8](../../assets/originals/96098ae2723c8e3869a2b01c431dbb012259c0c8c43ae53180976a4a2e15a3d8.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/18eed4a22d26deb220baf610d87fe864c62b051dbed9884aaa58b88e002b29df.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.26 23:07]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI Mall — Administrador, [2026.12.26 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.26 23:14]
+👏Boas notícias! 👏Boas notícias! 👏Boas notícias!
+
+Pacote de boas-vindas por tempo limitado da TIMI MALL | Por ordem de chegada, até esgotar!
+
+Este pacote de boas-vindas para novos membros requer um investimento de 100 dólares e permite levantar 140 dólares ao fim de 5 dias. Os parceiros que ainda não receberam o pacote de boas-vindas devem apressar-se!
+
+TIMI Mall — Administrador, [2026.12.26 23:15]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI Mall — Administrador, [2026.12.27 10:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 10:10]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 1 hora e 50 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+ss, [2026.12.27 10:13]
+[ Foto ]
+
+Rosana Sousa, [2026.12.27 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96098ae2723c8e3869a2b01c431dbb012259c0c8c43ae53180976a4a2e15a3d8.png)
+[Contexto 2](../../assets/originals/2d5d1e6ed0946ad678cd6e4e40bdcfd5f78bcc2ae3d272da1da5f5c179f8c56e.png)
+[Contexto 3](../../assets/originals/6c7dbc059812eb4583c2f3176d3a12f003d29e6e68d4cc775cafe24019520a7f.png)
+[Contexto 4](../../assets/originals/1681baad66efdcfa0dc72c2287166358805d9033cd143db82d664a2a621ed14e.png)
+[Contexto 5](../../assets/originals/d47b77db1178f1afecab1c327f567752e6180bc2f727f0106b11658862c87ea6.png)
+[Contexto 6](../../assets/originals/c4cc52c2ec4e6ac43d3df35d4a151c7862ee3bea869e21050402ce9af9c5635f.png)
+[Contexto 7](../../assets/originals/3d9b6e0e7c22232e39d6f8822ceebc419b87c0a8639d1d23f8da9d514f357f65.png)
+[Contexto 8](../../assets/originals/18eed4a22d26deb220baf610d87fe864c62b051dbed9884aaa58b88e002b29df.png)
+
