@@ -231,3 +231,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/23ff72501e887ec79775ba23e1c383040b3b4eefc087a2eca1df035b8d5bcd36.png)
 [Contexto 8](../../assets/originals/98e02a4f33833907f262766952f421742a899c56a027aabaf38ae8de3ea7c87c.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/fad42b3708f6b539f3b06ca222804651529075b198defe9917383a685fae06b5.png)
+
+```text
+TIMI, [2026.12.27 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:46]
+🎉🎉🎉O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.27 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:46]
+🛡Que tipo de garantia a adesão à TIMI pode trazer-lhe?
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98e02a4f33833907f262766952f421742a899c56a027aabaf38ae8de3ea7c87c.png)
+[Contexto 2](../../assets/originals/2bd2fb5e677630f2a3bfaea016ac055ea2c82635ed894c29315687a16e816d77.png)
+[Contexto 3](../../assets/originals/fa94eb66a786ca69dd68ce28c8432ca8c52d8554653033c2ff1d4463be0f28d1.png)
+[Contexto 4](../../assets/originals/ce6fb71aa7f6255638cd52b45e2096ddaca4fde7fb606967ef2660d77eb93a32.png)
+[Contexto 5](../../assets/originals/d46d8f168decbbbc3bedbee7ef84fa2318b2ee1d3d4f170946b3c9ee8434610e.png)
+[Contexto 6](../../assets/originals/d41422aa8441c8f7b9d8453c77df6e1dfacafd69fa5698c787f2e5aa0576889f.png)
+[Contexto 7](../../assets/originals/b64bace38e5b321e980fc226ae39f563247acac4bee3c1da8ef08ec253ad0a2b.png)
+[Contexto 8](../../assets/originals/297391d16203911aeb0e8d437a37d0fe8186a9c4400527ab4596fa14c562ffee.png)
+[Contexto 9](../../assets/originals/fad42b3708f6b539f3b06ca222804651529075b198defe9917383a685fae06b5.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f3635d70e1388885caefe3369e32aa3b784ef029999dafe7441c92febbfdff34.png)
+
+```text
+TIMI, [2026.12.27 22:43]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+
+TIMI, [2026.12.27 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:43]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+TIMI, [2026.12.27 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:45]
+🎉🎉🎉Partilha de crescimento de agente TIMI | Da hesitação inicial à escolha firme, juntou-se há apenas 40 dias e conseguiu promover-se com sucesso a agente! Porque é que o seu maior arrependimento é não ter aderido à TIMI mais cedo?
+
+TIMI, [2026.12.27 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:46]
+🎉🎉🎉O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.27 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.27 22:46]
+🛡Que tipo de garantia a adesão à TIMI pode trazer-lhe?
+
+TIMI, [2026.12.27 22:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fad42b3708f6b539f3b06ca222804651529075b198defe9917383a685fae06b5.png)
+[Contexto 2](../../assets/originals/964af9267777cab14116f51bf0a358019b36b1b25fc8cee3c65a4d9ed6970b0c.png)
+[Contexto 3](../../assets/originals/18436484bef87adedeb4d6b2dd1aa8ef0e2c2f69e5fa820ad67528761077e9e4.png)
+[Contexto 4](../../assets/originals/a44e167015b0b95b4d44014989c4bb154634b53bb419f3531b0e5a2c2503a49e.png)
+[Contexto 5](../../assets/originals/401568e366287e365d0684e5c7152f34bdce1d271843e732f63d342b59669c43.png)
+[Contexto 6](../../assets/originals/9dfed21b4acb6ed82ae30b1bf923f234edc74db82b1a593006455c5e75fd5aca.png)
+[Contexto 7](../../assets/originals/ad8767f6305d713d64432ebcbf961439fce95029b42ba2ec07eda1a9093f1d69.png)
+[Contexto 8](../../assets/originals/f3635d70e1388885caefe3369e32aa3b784ef029999dafe7441c92febbfdff34.png)
+
