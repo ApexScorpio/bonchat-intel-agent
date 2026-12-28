@@ -8118,3 +8118,115 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/0a18a35c5a58e5a5046bed8a64ac75e8e9b430aa04ad643691ee6f7f742cb621.png)
 [Contexto 10](../../assets/originals/206cc62e2a9eb9c6ce2ca42929e132fa943682fdcb5db08c79c5650bb4fbb74a.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/8974c7d3ff6bce26cb687c57782a0119580f6bf3f396ab1a5c5c023d1093eb66.png)
+
+```text
+Sílvia Diogo, [2026.12.27 13:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.27 13:13]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Sílvia Diogo, [2026.12.27 13:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.27 13:13]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+TIMI, [2026.12.27 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:18]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+Daniel, [2026.12.27 13:25]
+[ Foto ]
+
+Daniel, [2026.12.27 13:26]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+Daniel, [2026.12.27 13:30]
+Sou o Daniel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 1055 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/206cc62e2a9eb9c6ce2ca42929e132fa943682fdcb5db08c79c5650bb4fbb74a.png)
+[Contexto 2](../../assets/originals/a67d8cb6a5c9c8f294bde0b301cf3aa2e06e3ecb2407034005498c2bfb55b1ca.png)
+[Contexto 3](../../assets/originals/ad7947fd1756368bf387076aaa43614c6073ecbcafbc93120503a641cd449921.png)
+[Contexto 4](../../assets/originals/947d5d66f18a62ec20b2f3f2be7707e4e708e94a30a9bb9fd32803874a83b366.png)
+[Contexto 5](../../assets/originals/d62a1c8f2383a5fb618ac53888dd6b0bf9434d800645b11f08e91ce10be98dbb.png)
+[Contexto 6](../../assets/originals/b9a69ae2c1792a5d458b947a370312c80d9dd86b1db0cebef9d59b4bd9660eb8.png)
+[Contexto 7](../../assets/originals/ff9a7e2f704fa74a381e3aba642de8dff588bdd614cbac4b37c2b035bdfe3f4a.png)
+[Contexto 8](../../assets/originals/8974c7d3ff6bce26cb687c57782a0119580f6bf3f396ab1a5c5c023d1093eb66.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/43b275c4ec4bc7d673daf38484c480fc9f890e5062356e2b73528b702175add3.png)
+
+```text
+TIMI, [2026.12.27 12:54]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+TIMI, [2026.12.27 12:58]
+[ Vídeo ]
+
+TIMI, [2026.12.27 12:58]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+TIMI, [2026.12.27 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:10]
+❤️❤️❤️Há um ano e dois meses que se juntou à TIMI, já fez 50 levantamentos e partilha uma experiência de rendimentos de quase 21 000 euros!
+
+Das dúvidas e hesitações iniciais até se tornar agente, que crescimento viveu a Branca?
+
+Sílvia Diogo, [2026.12.27 13:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.27 13:13]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Sílvia Diogo, [2026.12.27 13:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.27 13:13]
+❤️❤️❤️A agente de nível 2, Gisele, partilhou que já concluiu com sucesso vários levantamentos através da OKX e que ontem recebeu outro pagamento de 600 USDT, auferindo atualmente um rendimento mensal de cerca de 2200 a 2400 euros.
+
+TIMI, [2026.12.27 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.27 13:18]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8974c7d3ff6bce26cb687c57782a0119580f6bf3f396ab1a5c5c023d1093eb66.png)
+[Contexto 2](../../assets/originals/d6d7ed9127f67ea7f67b422b03cc8d09221305333c1156cfe75e46de8c1870c1.png)
+[Contexto 3](../../assets/originals/bd759d536b3ab5d5e1117e21157843b79920f409d3397f65aefdd8b6dc7adb90.png)
+[Contexto 4](../../assets/originals/c2cf69e79d7710fa987f9186326843375c694debd431763149fe921ce205c6b8.png)
+[Contexto 5](../../assets/originals/bc7c3994a7c021ab13006eb536a2e28f727e53af72648fd8637188580dd04dc0.png)
+[Contexto 6](../../assets/originals/281146bd2121fd9598c5c07f76a27720186d042b8f89f64f3356a20275b2538b.png)
+[Contexto 7](../../assets/originals/a727c8a27bf8351de4b39650995c29b95c8e461a65a6c377822b89b39014e90a.png)
+[Contexto 8](../../assets/originals/43b275c4ec4bc7d673daf38484c480fc9f890e5062356e2b73528b702175add3.png)
+
