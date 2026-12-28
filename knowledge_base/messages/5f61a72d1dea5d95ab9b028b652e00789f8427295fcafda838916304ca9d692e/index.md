@@ -7012,3 +7012,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95d3376504c5d275429359003d277e0c3ecf9fe443324ef1fd8ce79d237c5068.png)
 [Contexto 8](../../assets/originals/8327f35ce53b962ebe0fa1de1a1147676340631e7231d2bd56c39be54d39a91e.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/6c14eba7d38a862a5efd48817dc7123e4dbfcdd66e341348461373dd64d4dd1a.png)
+
+```text
+Yolanda, [2026.12.27 19:14]
+alguém sabe se vai ter a live do Davidson
+
+Suzana Alcantara, [2026.12.27 19:16]
+Se o administrador não avisou é porque não há
+
+Yolanda, [2026.12.27 19:17]
+obrigada
+
+Filipa, [2026.12.27 19:18]
+[ Foto ]
+
+António, [2026.12.27 19:18]
+boa noite
+
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+Filipa, [2026.12.27 19:18]
+Convidei mais um amigo para experimentar o equipamento T4 durante 3 dias. Os 100 USDT já estão na conta TIMI.
+
+Helena, [2026.12.27 19:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64e82d121386c683a8343838d8ddfe3105eec94abc8bde6d92d36a0a958fadd9.png)
+[Contexto 2](../../assets/originals/c2a7d98a95ac8924a36a0f3cf63f8860f4858da20b36df2d95e9c75fd547e827.png)
+[Contexto 3](../../assets/originals/26cf42e8ffac15eab1d4b299febde7b77151cce2795d241c1885a1be94d71692.png)
+[Contexto 4](../../assets/originals/a61cb5bb24a464eb082944c4bab19e55f7acdf97935de14844bfc3ebf7a93275.png)
+[Contexto 5](../../assets/originals/b57e4357c4535cbd1b159a3461e039bd47953e738d18abdee9629c9e49034629.png)
+[Contexto 6](../../assets/originals/cfcd870ffb40b2a338ebd610730874dccac394018e63eceb70c630a87b3c26d5.png)
+[Contexto 7](../../assets/originals/04eecbf0873cd27c766f8782300b8f53faf00aee6b211a896d051380c574b8ad.png)
+[Contexto 8](../../assets/originals/6c14eba7d38a862a5efd48817dc7123e4dbfcdd66e341348461373dd64d4dd1a.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/4ab128b12e85c1658a1f51b1ee45c848cf5f82b7d6778493f0973112681c2224.png)
+
+```text
+Gênero da Cruz, [2026.12.27 19:09]
+[ Foto ]
+
+keliane, [2026.12.27 19:13]
+[ Vídeo ]
+
+keliane, [2026.12.27 19:13]
+Entrega de algumas prendas de Natal. Obrigada meu gestor alexey.
+
+keliane, [2026.12.27 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.27 19:14]
+alguém sabe se vai ter a live do Davidson
+
+Suzana Alcantara, [2026.12.27 19:16]
+Se o administrador não avisou é porque não há
+
+Yolanda, [2026.12.27 19:17]
+obrigada
+
+Filipa, [2026.12.27 19:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c14eba7d38a862a5efd48817dc7123e4dbfcdd66e341348461373dd64d4dd1a.png)
+[Contexto 2](../../assets/originals/9e2f136d82840e56b97be42e5776e7fab7d0eb91f30abc8fd1a191f8f4a1b408.png)
+[Contexto 3](../../assets/originals/186f572b0ea459e8d6a68c6e050ae722c032100ef6f4443265e6805d7c6d1f92.png)
+[Contexto 4](../../assets/originals/f7b3b07b442c64392020c7e3954cf3907ebfc15c6d527b6d1eb6feef0bbef6ca.png)
+[Contexto 5](../../assets/originals/089f74089d4b7e564d405d16a4bb1b04e079c3eba93cc1d0e4d3284428bb4709.png)
+[Contexto 6](../../assets/originals/17e74c6e4b9d4155ffe54dff9a6944e01c968a08d849bead08c1aae47ad47172.png)
+[Contexto 7](../../assets/originals/20a2e11f10b6fa8bfd7e5edf8ae36978bc5b93544277255c4dea7f52e21cab13.png)
+[Contexto 8](../../assets/originals/4ab128b12e85c1658a1f51b1ee45c848cf5f82b7d6778493f0973112681c2224.png)
+
