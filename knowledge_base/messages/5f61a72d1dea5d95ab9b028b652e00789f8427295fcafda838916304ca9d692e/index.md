@@ -3935,3 +3935,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/66f4e71bf2f4c30ea89efc2147b18823227d26c4770dd4badd13000b682a843f.png)
 [Contexto 8](../../assets/originals/b2906ea85480dfbb0be3cb7913340de722509298ed693005c6f19af626e8386e.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/e6b14d66f63cb7063d0a5b69fd806120803dc67da4ffcb5401e576019ec2e962.png)
+
+```text
+Yolanda, [2026.12.27 21:03]
+[ Foto ]
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Ineida, [2026.12.27 21:03]
+Presente
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2906ea85480dfbb0be3cb7913340de722509298ed693005c6f19af626e8386e.png)
+[Contexto 2](../../assets/originals/684e0f3f9cb71ff5ae844ecb6f53b76331dc1cc93f9d49becd9cf12c4c8a3f92.png)
+[Contexto 3](../../assets/originals/6a961e1ab2ab6c17f33eedb6739c26ae1afce5ac2c32a871568f816af232cd80.png)
+[Contexto 4](../../assets/originals/711ae7ba7b9002b6ab6e11dfca1e3f838145e157f31e478deef6c584263e5115.png)
+[Contexto 5](../../assets/originals/8205cc367ec58fa5379300e16e4123f00d86e7d4b3bfa5c4597e1778c4221f3f.png)
+[Contexto 6](../../assets/originals/143efdf58ed3f6992334bfec692774a018ee9e257a5bca592d81cd91ff0c3331.png)
+[Contexto 7](../../assets/originals/1ac024f713e5bcb35f2843d40934757ccd9841a847ede4d4cd22e8b4ddcec358.png)
+[Contexto 8](../../assets/originals/e6b14d66f63cb7063d0a5b69fd806120803dc67da4ffcb5401e576019ec2e962.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/38535520ee4494dc67746d3ee625108249fe850d91d798921160ff2950aee934.png)
+
+```text
+Yolanda, [2026.12.27 21:02]
+400.000.000
+Theodore
+
+Sofia, [2026.12.27 21:02]
+Já preparei os 100 USDT para o meu amigo e também lhe expliquei o processo de experiência do equipamento T4. Espero que tudo corra bem e que, no final, ele se junte à TIMI como parceiro.
+
+Rui, [2026.12.27 21:02]
+presente
+
+Pedro Tomas, [2026.12.27 21:02]
+Theodore melhor para sempre
+
+Rui, [2026.12.27 21:02]
+A minha equipa recebeu novamente um novo membro 😜
+
+Luids, [2026.12.27 21:03]
+presente
+
+Yolanda, [2026.12.27 21:03]
+[ Foto ]
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+
+Rui, [2026.12.27 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6b14d66f63cb7063d0a5b69fd806120803dc67da4ffcb5401e576019ec2e962.png)
+[Contexto 2](../../assets/originals/3d9dd56cd39c2ee15082ed0ff69460ce6ea1f386bfafb2612211049ec1d9d16e.png)
+[Contexto 3](../../assets/originals/6a5bf6189153c5bd97ba8fab1e3be44b621c20756c7b7f8bb89eb8ca4ac3a3f2.png)
+[Contexto 4](../../assets/originals/c2958c8dbe9d26ea58843d281f2d7cdf4aa7f52cfe7e1d85ec53091c154ba725.png)
+[Contexto 5](../../assets/originals/5f65e8f4413ed66a552e6e6b9509dc06fcde1cb10bd95f5a13f5e0b90c4426f2.png)
+[Contexto 6](../../assets/originals/c8006ab2aa70e75584e8ab30fe603a9e8a3bec7a6073396fcfd7ff8916ac786b.png)
+[Contexto 7](../../assets/originals/51ff7c55609faabac538a37ff7e600ec3004f8bc160bdb5cf899c09f1c0dedd8.png)
+[Contexto 8](../../assets/originals/38535520ee4494dc67746d3ee625108249fe850d91d798921160ff2950aee934.png)
+
