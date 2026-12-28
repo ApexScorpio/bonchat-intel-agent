@@ -23899,3 +23899,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5ed9e4c1e2faf490f6061f4066eb164f7fcffbf7c48765baa8c0b71a0dceb01d.png)
 [Contexto 8](../../assets/originals/b30ffc24f22634286c2a67b664aaf35b6224ae973985625984cc8c242491d8b3.png)
 
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/4101afc0f419c8d252e9ad416bc65c193b23bbdc24cbe4b4d5eeb744b8342b72.png)
+
+```text
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+Rodrigo, [2026.12.27 11:42]
+Pra cima
+
+Lainam, [2026.12.27 11:44]
+O meu amigo juntou-se à TIMI com sucesso e a recompensa da comissão de convite já chegou. Vou participar no sorteio.
+
+Lainam, [2026.12.27 11:46]
+[ Vídeo ]
+
+Daya, [2026.12.27 11:46]
+[ Foto ]
+
+Daya, [2026.12.27 11:47]
+chegou o grande dia 🙏🥰
+
+TIMI Mall — Administrador, [2026.12.27 11:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 11:50]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 10 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b30ffc24f22634286c2a67b664aaf35b6224ae973985625984cc8c242491d8b3.png)
+[Contexto 2](../../assets/originals/a24e80b6d69c81914bb36a22aa52564e39dffb5966a4c652bd29a51877046663.png)
+[Contexto 3](../../assets/originals/d64612152543c2ffe57d7d047c632c4f8f44829b3c9495ea03da2c3a779056d5.png)
+[Contexto 4](../../assets/originals/ec9608fc9b7851b339b8f03aebe7c1da913f5dfe870aa5976e1805bdbf25a873.png)
+[Contexto 5](../../assets/originals/3c8061b830c125a175906c38f2f8e04495b5804dac08dc98f651140f3bbb3ffe.png)
+[Contexto 6](../../assets/originals/99b71ec80256b937a6786860ae77ba1124f3158d8c0aef619f7b57793c7440a0.png)
+[Contexto 7](../../assets/originals/d6beb477f5822e2e3aa428115db79ca3233e968509425a589f1eabc6a029b4b5.png)
+[Contexto 8](../../assets/originals/4101afc0f419c8d252e9ad416bc65c193b23bbdc24cbe4b4d5eeb744b8342b72.png)
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/2fb7ec261ed129c20b480c6dbf68ce65349b989b15cad882ea787f9aad363d32.png)
+
+```text
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+lora, [2026.12.27 11:42]
+[ Foto ]
+
+Rodrigo, [2026.12.27 11:42]
+Pra cima
+
+Lainam, [2026.12.27 11:44]
+O meu amigo juntou-se à TIMI com sucesso e a recompensa da comissão de convite já chegou. Vou participar no sorteio.
+
+Lainam, [2026.12.27 11:46]
+[ Vídeo ]
+
+Daya, [2026.12.27 11:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4101afc0f419c8d252e9ad416bc65c193b23bbdc24cbe4b4d5eeb744b8342b72.png)
+[Contexto 2](../../assets/originals/c53c168446a3affe04322fa1683e1ac124fc431213a805b3c99b086c43db66fb.png)
+[Contexto 3](../../assets/originals/ffa1f74571d8c137f4bf8dc4dcf72ad113181956daf20f18362c4d813fad7f43.png)
+[Contexto 4](../../assets/originals/887467bec46766a91b157e65eae88309c7d983fcab33e697489be6174a2a1ef4.png)
+[Contexto 5](../../assets/originals/e862fb0c6765cd7924c69f3702799a115ff9f4b6b79c262b0f23e8088cb510d4.png)
+[Contexto 6](../../assets/originals/7084aece01b8080525ec04e9db3a94577f64a6829e11a5629fd37d58bd6e0dd1.png)
+[Contexto 7](../../assets/originals/4e77042ab4e894e0453081b333369fe5dd3d1d0443a855a9cb1c12ccbb5ed43e.png)
+[Contexto 8](../../assets/originals/2fb7ec261ed129c20b480c6dbf68ce65349b989b15cad882ea787f9aad363d32.png)
+
