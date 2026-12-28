@@ -7641,3 +7641,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca4ce61b32756c0c685dd2972d5ec20d0ad7d7734770c6acf6855066d9e60c0b.png)
 [Contexto 8](../../assets/originals/08370670a44ee008d4806360c12751065adbc77719d1f9151d6fa9db72156463.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/690c82d7373bb9fcf2b9511e0fd4ece023c5d9847711abe11173c1a746c1fcfe.png)
+
+```text
+maria quintinhas, [2026.12.27 15:15]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 15:16]
+[ Foto ]
+
+Aam, [2026.12.27 15:23]
+[ Foto ]
+
+Aam, [2026.12.27 15:29]
+[ Vídeo ]
+
+Aam, [2026.12.27 15:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 805 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.27 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:35]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+TIMI, [2026.12.27 15:40]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08370670a44ee008d4806360c12751065adbc77719d1f9151d6fa9db72156463.png)
+[Contexto 2](../../assets/originals/78d5f3cf7945f81c1f5cf4730cc0b0810672eafc728692982f2387134c4c8fc5.png)
+[Contexto 3](../../assets/originals/977230247c38722e9cf2c505a59442889a0dbd4186364dc6310477ff6ac5f48f.png)
+[Contexto 4](../../assets/originals/38dbf683e3cadb9671dec9855a4ccd049853863cd10c5f8bf2de9f6ee6fa2d8d.png)
+[Contexto 5](../../assets/originals/49547b24d673b62e75655fbec87448b62cde4afa0f93b18aa8be0d2dc6636a60.png)
+[Contexto 6](../../assets/originals/d8ac63b88fd6f42cbafa9bf58d863f641a7cef7a217a43dee8c2ca73bb2845ef.png)
+[Contexto 7](../../assets/originals/5386ca8ad8e16378e765781b8b7223aa564b216f630ac68fbadc599584115dd5.png)
+[Contexto 8](../../assets/originals/690c82d7373bb9fcf2b9511e0fd4ece023c5d9847711abe11173c1a746c1fcfe.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/98eac46d7c63ac26093f05b8cc4f123a126b388834a26402c85adea94c6302be.png)
+
+```text
+Joana, [2026.12.27 15:03]
+[ Foto ]
+
+Joana, [2026.12.27 15:03]
+Já preparei 100 USDT para o parceiro da equipa.
+
+TIMI, [2026.12.27 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.27 15:03]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+maria quintinhas, [2026.12.27 15:15]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 15:16]
+[ Foto ]
+
+Aam, [2026.12.27 15:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/690c82d7373bb9fcf2b9511e0fd4ece023c5d9847711abe11173c1a746c1fcfe.png)
+[Contexto 2](../../assets/originals/f36d61118dd91173f2b5a18642c86b1b8ec6d8f0cfb42c839f473f6ced2bb919.png)
+[Contexto 3](../../assets/originals/6547741c650d2dd2468775bcea04940f9b5aa61e1d6a5929f5939a7d5beafa03.png)
+[Contexto 4](../../assets/originals/4a40d5a60d66281c7ae7c0948735936816029f8be4c37b37d81559d27e398669.png)
+[Contexto 5](../../assets/originals/8ac4847ca68e17f2dba62d7340424a2b8448c82af66413e4221a6095b31cdf91.png)
+[Contexto 6](../../assets/originals/f74dbe572dea7b2ef24b2524755cd1029d8d093e7cf40c8c405b654b0162e6b6.png)
+[Contexto 7](../../assets/originals/680d407b77645b2ba2885deb1188232765427dce80ae923710b97535bff5cf14.png)
+[Contexto 8](../../assets/originals/98eac46d7c63ac26093f05b8cc4f123a126b388834a26402c85adea94c6302be.png)
+
