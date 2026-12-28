@@ -2839,3 +2839,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9485e8d7debb03dfea762204203bf92ff2ace32ffddc0c269f37768b34dd72ff.png)
 [Contexto 8](../../assets/originals/ea866d677af9f3a8b9904144f10c761c286294ec432cef1841e6e38939e34b66.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/8d8b6e676230aa8db58a77fff36990b428f00ff2eff05a12bc6c445de9a4d212.png)
+
+```text
+PROSPERA, [2026.12.27 21:41]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 21:41]
+isto ai
+
+Luciene, [2026.12.27 21:41]
+parabéns
+
+Francisco, [2026.12.27 21:42]
+parabéns
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e571238491fd5c249bc1d7703613767471075df7530e95ab7044043aa6b1114.png)
+[Contexto 2](../../assets/originals/1dc0feecae0762144ed0ae96be86d6c85bc205489b736e08382ee0931e91f50e.png)
+[Contexto 3](../../assets/originals/5e3ecdeffdb4c26bf7d06adb5f9c24436e7cbb516c52c648199c2ffdf66fadb1.png)
+[Contexto 4](../../assets/originals/e0d2ca61a662d9aabe9328c6bac9dbed45eda2b49137de74c2109178d79adb7c.png)
+[Contexto 5](../../assets/originals/e220ffd500e79ab7e29b63550da35f371a1c4d3d74a29a54021fca1bae1b22fb.png)
+[Contexto 6](../../assets/originals/109927341d27e367375eee390cfd702fd0b1d2f372e141b7deebc5483d41bfa0.png)
+[Contexto 7](../../assets/originals/0e185dadb20a72dc554392343379dfe0af51a753558c8133382426a4b424ab67.png)
+[Contexto 8](../../assets/originals/8d8b6e676230aa8db58a77fff36990b428f00ff2eff05a12bc6c445de9a4d212.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/fa55611857c61174bc674d542fd925b63f1cc60c88e46117e573ba9e96c516aa.png)
+
+```text
+TIMI, [2026.12.27 21:40]
+[ Foto ]
+
+PROSPERA, [2026.12.27 21:41]
+Quero compartilhar algo com vcs.
+
+Gente entrei dia 13 de dezembro e sou agente Junior.
+Fiquei muito feliz hoje pois ajudei com louvor meus 3 diretos comprar o pacote de boas vindas o que me resultou em 30 dólares de bonificação.
+
+Obrigado a toda equipe e ao nosso gestor James vikc pelo incentivo.
+
+PROSPERA, [2026.12.27 21:41]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.27 21:41]
+isto ai
+
+Luciene, [2026.12.27 21:41]
+parabéns
+
+Francisco, [2026.12.27 21:42]
+parabéns
+
+Eloisa, [2026.12.27 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d8b6e676230aa8db58a77fff36990b428f00ff2eff05a12bc6c445de9a4d212.png)
+[Contexto 2](../../assets/originals/ad315858c86a282c96283168252910c22a063cab1b780e550c8e302abb7ae6ee.png)
+[Contexto 3](../../assets/originals/8383b7edeb5b682aeb4ee2e7c43fa36426f0d7a7a459f7a21227e626ed023219.png)
+[Contexto 4](../../assets/originals/939b4a27a0b63b5de61847db3bf19a44aff91fd4a80bd2a39f7854f88bd12c4d.png)
+[Contexto 5](../../assets/originals/b4af3675f163233c6561601673377976bcaaca7998ca88f9d3d8c147ae76a07f.png)
+[Contexto 6](../../assets/originals/e2f689b006538cf6605b32391ba943c520067faacf6dd5d53474010fcd992375.png)
+[Contexto 7](../../assets/originals/0381d2895b218b64082a269c3b1c252ddda70bab0f3031cf9c0267c55b6a66da.png)
+[Contexto 8](../../assets/originals/fa55611857c61174bc674d542fd925b63f1cc60c88e46117e573ba9e96c516aa.png)
+
