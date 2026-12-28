@@ -193,3 +193,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/538e446b33123ce83629c0e761c726b9e9a0536a5032aba8b55d1379c9da0dc0.png)
 [Contexto 8](../../assets/originals/f2b05874e4f014b4d5734926fdcbedf5bd7a46336dde93a234f05d88bd41ce5e.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/8c74183e0afbca49e1c5a809e9fcdd2e19520392122ec7d370bfec5fe295070e.png)
+
+```text
+Nayane, [2026.12.27 22:46]
+Gostaria de agradecer o meu gestor Theodore pelo incentivo nos presentes de Natal 
+
+O Theodore é um gestor muito dedicado e atencioso em nos ajudar a crescer dentro da Equipa 
+Obrigada Theodore
+
+Andrea Bispo, [2026.12.27 22:57]
+[ Foto ]
+
+TIMI, [2026.12.27 23:00]
+[ Foto ]
+
+TIMI, [2026.12.27 23:00]
+TIMI — O centro de experiência no Brasil abriu oficialmente.
+
+Clique na ligação para assistir à transmissão em direto.
+
+https://www.instagram.com/leury.lima/live/3120441008331862?evlk=MXFoejdhaWFxNXFkZA==
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.27 23:05]
+[ Arquivo : vft2698301459716823299.jpg ]
+
+Theodore, [2026.12.27 23:05]
+[ Vídeo ]
+
+Theodore, [2026.12.27 23:06]
+🎉 Boa notícia sobre os prémios de elite e os prémios de apoio à equipa da TIMI!
+
+Parabéns calorosos aos parceiros excelentes que hoje conseguiram obter o prémio de elite e o prémio de apoio à equipa! 👏 Com ação positiva e excelentes resultados no desenvolvimento da equipa, vocês alcançaram com sucesso as condições de promoção e conquistaram as vossas próprias honras e prémios!
+
+🏆 Prémio de elite Elite SS
+Hoje, 17 parceiros conseguiram obter o prémio de elite Elite SS, cada um recebeu 1.000 USDT!
+
+🎁 Prémio de apoio Elite SS
+17 parceiros receberam o prémio de apoio à equipa, cada um pode receber 500 USDT, com um máximo acumulado até 2.500 USDT!
+
+🌟 Prémio de elite Elite S
+Hoje, 6 parceiros conseguiram obter o prémio de elite Elite S, cada um recebeu 200 USDT!
+
+🎁 Prémio de apoio à equipa Elite S
+Por cada grupo de equipa L1 direta que ajudares a desenvolver até 5 pessoas, recebes 200 USDT de prémio de apoio, com um máximo acumulado até 1.000 USDT!
+
+👏 Mais uma vez, parabéns a todos os parceiros premiados! Cada prémio é o testemunho do esforço e dos resultados da equipa. Espero que continuem a manter uma ação positiva, a liderar a equipa para crescer em conjunto, a formar mais novos excelentes e a lutar por melhores resultados e mais honras e prémios no próximo desenvolvimento! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b837a1fe9f9bbfac7e9c5afd8850767aaa4ccf69060748ff748f5409034cb423.png)
+[Contexto 2](../../assets/originals/d4f2cc3dcd9080900b0193c908baa8640e08cbfd40426f8efda46e9199d98cb6.png)
+[Contexto 3](../../assets/originals/fda9987bd447c34ed2d80ec27bbba11b397764cfd5ea90de27ca607444eb6641.png)
+[Contexto 4](../../assets/originals/da055376f682063669a31eb5dc274819eff3e0aba5e686276e8d1a764ebced34.png)
+[Contexto 5](../../assets/originals/26574be007c080a35269b4cc9d81ac924871e558126970e4d38c623a901493ab.png)
+[Contexto 6](../../assets/originals/5981f87b273fdfd299e5920a83da01988983a338517724b5dea86ee904d5336d.png)
+[Contexto 7](../../assets/originals/b06366cd0b39c2164c750e103ad68932a40f3e389f85b93d0eca68bafc71119f.png)
+[Contexto 8](../../assets/originals/8c74183e0afbca49e1c5a809e9fcdd2e19520392122ec7d370bfec5fe295070e.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/89d7f7fdf4f06592a9e03c3db94f7c5020c5a7a54c16636a64dae9b18bcc30bb.png)
+
+```text
+carina, [2026.12.27 22:26]
+[ Foto ]
+
+Andrea Bispo, [2026.12.27 22:26]
+[ Foto ]
+
+carina, [2026.12.27 22:26]
+Pessoal subi para a t3
+
+Denis Cabral, [2026.12.27 22:28]
+[ Foto ]
+
+Nayane, [2026.12.27 22:46]
+Gostaria de agradecer o meu gestor Theodore pelo incentivo nos presentes de Natal 
+
+O Theodore é um gestor muito dedicado e atencioso em nos ajudar a crescer dentro da Equipa 
+Obrigada Theodore
+
+Andrea Bispo, [2026.12.27 22:57]
+[ Foto ]
+
+TIMI, [2026.12.27 23:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c74183e0afbca49e1c5a809e9fcdd2e19520392122ec7d370bfec5fe295070e.png)
+[Contexto 2](../../assets/originals/a08f1d392da7dce45939af49ebb8e6bbd306fc821a1566a5d053f5816567ac6c.png)
+[Contexto 3](../../assets/originals/843fedf2956a927e19eeb222a72a1f7a7d1d1df4a44c91fed7c04af566eff220.png)
+[Contexto 4](../../assets/originals/ce1997eefd7c948dbc43fc0ef7c694b8f6ea43bfe4ce71108d4823aa029d45e8.png)
+[Contexto 5](../../assets/originals/1eb46fd8259ac587fee34a32205c6dc30c6260ceb2a74a036253f23b11c3fae7.png)
+[Contexto 6](../../assets/originals/1ef86c9a483381c52385f3e449e9d44f8f81612c36ef110a43a1a7b35a3165ae.png)
+[Contexto 7](../../assets/originals/be3c3ca0e020e525d62108f54257f10a496ee41151e3ab233fc80ce341e6704f.png)
+[Contexto 8](../../assets/originals/89d7f7fdf4f06592a9e03c3db94f7c5020c5a7a54c16636a64dae9b18bcc30bb.png)
+
