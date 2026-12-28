@@ -168,3 +168,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27f0af05da474df3303d90f20a63d70c3f97851ff677aacd3d4a3544e4081346.png)
 [Contexto 8](../../assets/originals/89252fc8290c967f15e6951d916f57018a1124a9fe905826287c9f8b0e90a73a.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/c85bea64b775d670311215bf06e183c68d57dcd06e0c7219c7678a2346bc2f1f.png)
+
+```text
+Filipa, [2026.12.27 21:03]
+Recebi com sucesso o capital de 1200 USDT e ainda o rendimento de 416 USDT. Obrigado ao Theodore pela ajuda que me deu.
+
+M、aA, [2026.12.27 21:23]
+[ Foto ]
+
+PROSPERA, [2026.12.27 21:30]
+Gente entrei dia 13 de dezembro e sou agente Junior.
+Fiquei muito feliz hoje pois ajudei com louvor meus 3 diretos comprar o pacote de boas vindas o que me resultou em 30 dólares de bonificação.
+
+Obrigado a toda equipe e ao nosso gestor James vikc pelo incentivo.
+
+PROSPERA, [2026.12.27 21:31]
+[ Foto ]
+
+Emília, [2026.12.27 21:40]
+[ Foto ]
+
+Celsa Aragão, [2026.12.27 21:42]
+Obrigada pela partilha
+
+José Gonçalves, [2026.12.27 21:48]
+[ Foto ]
+
+José Gonçalves, [2026.12.27 21:49]
+Mais um investimento feito na TIMI Mall
+
+Rodrigo, [2026.12.27 21:56]
+ajudei um amigo
+
+Emília, [2026.12.27 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89252fc8290c967f15e6951d916f57018a1124a9fe905826287c9f8b0e90a73a.png)
+[Contexto 2](../../assets/originals/7a3ab06925f0585e619108758216f87b98a8d79e86f01a16b9934ac951235840.png)
+[Contexto 3](../../assets/originals/12c2e004b170844c4e96eb9953b9d377b3260eed0b6d216f672753d91851c90c.png)
+[Contexto 4](../../assets/originals/1e0be743e101a6789167cabd673d19c9455c9b2a16e66dff00a484ae040d36bf.png)
+[Contexto 5](../../assets/originals/d2de81f52202a933e523a2268e4bb76f5fa19adbb0820f2a35d7eeb65979717d.png)
+[Contexto 6](../../assets/originals/2693854e29cff3c23fa753557252198bd7e084a914a1727397c96cf30e7e6244.png)
+[Contexto 7](../../assets/originals/c6f9503cdefd3ce47b88f089adbe33f183b56c87e609087cb03c6df560735335.png)
+[Contexto 8](../../assets/originals/c85bea64b775d670311215bf06e183c68d57dcd06e0c7219c7678a2346bc2f1f.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/9eae05c40daece4dbb81287adc0ae8e025649db4545c495f26d0c7e09a27662f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 20:43]
+As vagas de hoje já estão todas esgotadas. Podem aguardar pelo meio-dia de amanhã, às 12:00, para continuar a participar na compra relâmpago.
+
+Diana, [2026.12.27 20:46]
+[ Foto ]
+
+Diana, [2026.12.27 20:47]
+Os meus ténis de desporto  já recebi o capital e o rendimento.
+
+Conceição, [2026.12.27 20:51]
+[ Foto ]
+
+carla, [2026.12.27 20:56]
+[ Foto ]
+
+Filipa, [2026.12.27 21:03]
+[ Foto ]
+
+Filipa, [2026.12.27 21:03]
+Recebi com sucesso o capital de 1200 USDT e ainda o rendimento de 416 USDT. Obrigado ao Theodore pela ajuda que me deu.
+
+M、aA, [2026.12.27 21:23]
+[ Foto ]
+
+PROSPERA, [2026.12.27 21:30]
+Gente entrei dia 13 de dezembro e sou agente Junior.
+Fiquei muito feliz hoje pois ajudei com louvor meus 3 diretos comprar o pacote de boas vindas o que me resultou em 30 dólares de bonificação.
+
+Obrigado a toda equipe e ao nosso gestor James vikc pelo incentivo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98e5a0fc1a4f16dba6ba89f628e7e2769e4903f070f36ae2b4254263f67e7f31.png)
+[Contexto 2](../../assets/originals/1cd029243336f5fdd65207b124a9204c3bfd7cff2ed2c4f878cb2e88f25380bc.png)
+[Contexto 3](../../assets/originals/7224408188b383e1a44eb4eafcea1601f3882b58c4dad36fc8ceae34d0b1292a.png)
+[Contexto 4](../../assets/originals/70d27094c6aea87edbfdded241e907fdf4017e7956a7846e03fb3ba201b3054d.png)
+[Contexto 5](../../assets/originals/84a6bae909beecbfac131ee60690ba4290aaca62a7333aab485fe64711dabd9e.png)
+[Contexto 6](../../assets/originals/a1a3deb1744d21e8bd908993cbcff46d492a323b6fd010d28448a55fb96bddd9.png)
+[Contexto 7](../../assets/originals/6ecdef7738abad453ed46026336bc97ebf2be6e3ffba96cb372ddc20b3e660a8.png)
+[Contexto 8](../../assets/originals/9eae05c40daece4dbb81287adc0ae8e025649db4545c495f26d0c7e09a27662f.png)
+
