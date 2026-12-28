@@ -6724,3 +6724,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a18abe043aaa2e2355bfb310831fea37a9cf48b7f493e6391fa320f5278e057.png)
 [Contexto 8](../../assets/originals/92f7c2d39e14e7cc89d3b5a5a72970a765526c493f94cc50fea410e68b00864d.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/b290251f4851dc4d5d5793ae3050895ca846d03c04c22376bb02ba5c4e2f6c07.png)
+
+```text
+Madalena, [2026.12.27 18:47]
+[ Vídeo ]
+
+Madalena, [2026.12.27 18:48]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Nayane, [2026.12.27 18:49]
+Acabei de entrar na TIMI e estou muito satisfeita com a empresa!
+
+Gostaria de agradecer ao Theodore por todo apoio, incentivo e contribuição para meu desenvolvimento dentro da equipa
+
+Nayane, [2026.12.27 18:49]
+[ Vídeo ]
+
+Nayane, [2026.12.27 18:50]
+Hoje recebi o estorno referente ao jantar de Natal que ele me ajudou a organizar 
+
+Muito obrigada Theodore 
+
+2027 promete muitas realizações
+
+TIMI, [2026.12.27 18:55]
+[ Foto ]
+
+TIMI, [2026.12.27 18:55]
+🎁 A felicidade de uma pessoa é alegria, a felicidade de um grupo é calor!
+
+💐Convidem os amigos à volta a partilhar os presentes de Natal e a alegria!
+
+❤️ Que o carinho da TIMI ilumine esta época festiva tão especial!
+
+bruno silva, [2026.12.27 19:00]
+Boa noite
+
+Pardal, [2026.12.27 19:12]
+[ Arquivo : IMG_20261227_190825.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e418b45501b30c0c1e32c761624832b8b7db3f17d1e68dddb76f1b9a956cc629.png)
+[Contexto 2](../../assets/originals/428dc2a74c7c9ec4400c7e3d6db2a05e797ad9a3ce5f963a8e7916362fec7344.png)
+[Contexto 3](../../assets/originals/b04e7e521d95a0db7a67b858dcd64d3133c3c8799edf10b6d111f431a2e2a359.png)
+[Contexto 4](../../assets/originals/6693f0a686a5937ff89eee729128820a1f52267d934fb221da6b6ebcd62befa7.png)
+[Contexto 5](../../assets/originals/45d05225a4025ad1e6590332e744dc95f17fc1ec4ddb1817dc43510f67fd1dbd.png)
+[Contexto 6](../../assets/originals/22ef997787aa58400267aa323a76e409cd6985a5404189b57e2a610ef6724d72.png)
+[Contexto 7](../../assets/originals/ae6521e29d4d1bb7a64c7fc44a8e3be1616ae7ddbfb03ef423294d260ddcd624.png)
+[Contexto 8](../../assets/originals/b290251f4851dc4d5d5793ae3050895ca846d03c04c22376bb02ba5c4e2f6c07.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/6c9c81973826aad3d022bcddc87d5a27b3355d9e9d95df82e2e57083ac766265.png)
+
+```text
+Aan, [2026.12.27 18:10]
+Sou a Aan e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de redução de 5% de taxa de levantamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Junior Almeida, [2026.12.27 18:36]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI e meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+TIMI, [2026.12.27 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.27 18:38]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Nadisonc7, [2026.12.27 18:42]
+boa tarde
+
+Madalena, [2026.12.27 18:47]
+[ Vídeo ]
+
+Madalena, [2026.12.27 18:48]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Nayane, [2026.12.27 18:49]
+Acabei de entrar na TIMI e estou muito satisfeita com a empresa!
+
+Gostaria de agradecer ao Theodore por todo apoio, incentivo e contribuição para meu desenvolvimento dentro da equipa
+
+Nayane, [2026.12.27 18:49]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b290251f4851dc4d5d5793ae3050895ca846d03c04c22376bb02ba5c4e2f6c07.png)
+[Contexto 2](../../assets/originals/6064a6414e3879184ec3e70b191ca59aa105141786a74550a7fc5b80df51b367.png)
+[Contexto 3](../../assets/originals/1f0256ae1e1b0307a33a270d96108edacdc8c807243b849ffec8fd9ab0b14826.png)
+[Contexto 4](../../assets/originals/b89c0306d12d024947051c74ef37d5849bf2722fc85160d00b1a23dc4896dde5.png)
+[Contexto 5](../../assets/originals/c768d7afa0bd3e26b4a990290397a0eacf620b6743a02ab05f60589e24423551.png)
+[Contexto 6](../../assets/originals/347da834828f17da7a6e32438b81039c0f37fe70bffb57a1612a75d9e22bb1f0.png)
+[Contexto 7](../../assets/originals/271b46fbad4df94786651d598e81d85220f4ae21c8c461830bdd075f5d36e488.png)
+[Contexto 8](../../assets/originals/6c9c81973826aad3d022bcddc87d5a27b3355d9e9d95df82e2e57083ac766265.png)
+
