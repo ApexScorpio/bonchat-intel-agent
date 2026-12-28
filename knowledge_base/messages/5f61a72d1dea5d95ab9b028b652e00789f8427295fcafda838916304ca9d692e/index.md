@@ -8555,3 +8555,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94f3fdc510adac160817f8059d5e8b842eb53c96adc03627bfe92c60d9148fc0.png)
 [Contexto 8](../../assets/originals/0a6840c17fe35e249929069d0b64b215ca6e28b72a4656e43dde1f597fb28f81.png)
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/a946aac2f186b9c6454d21559d60339f52f202d9915b94ee03c5486185f12d9c.png)
+
+```text
+marcia almeida, [2026.12.27 17:10]
+[ Foto ]
+
+marcia almeida, [2026.12.27 17:10]
+Gratidão a Timi e ao meu gestor Alexey 🚀💚🌲🫶
+
+marcia almeida, [2026.12.27 17:10]
+[ Vídeo ]
+
+Cindy, [2026.12.27 17:12]
+[ Foto ]
+
+Cindy, [2026.12.27 17:12]
+Ajudei o novo membro da equipa a carregar os 100 USDT e às 20h ele vai comprar o pacote de boas-vindas para novos membros
+
+TIMI, [2026.12.27 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.27 17:13]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Ferr.:, [2026.12.27 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a6840c17fe35e249929069d0b64b215ca6e28b72a4656e43dde1f597fb28f81.png)
+[Contexto 2](../../assets/originals/0304c347f1a0bd7e36f573c674539a5779a9e032ee25ab70ba38819243614951.png)
+[Contexto 3](../../assets/originals/a0aae0e32aaef61258c941e800ed8e94846d5363aff3df0d48fdc8afe1a90b0e.png)
+[Contexto 4](../../assets/originals/55259942e8d6991d5f30e9bd86cbe1cfa194cdcc7b036f062ce9d7cb4d80adff.png)
+[Contexto 5](../../assets/originals/8aaee3505acd29d0a11d46f44e66c24ae68d7061a47c75db50aa0909c8958493.png)
+[Contexto 6](../../assets/originals/7c5fbc8b0d6f2f548afface50d1f4d30abcfd45bcbfde628c53f51de3364ecdf.png)
+[Contexto 7](../../assets/originals/7fd286d58c4b9970ce2d51d90c3d05a60f6bf84a2a4957ba992787f80844eddc.png)
+[Contexto 8](../../assets/originals/a946aac2f186b9c6454d21559d60339f52f202d9915b94ee03c5486185f12d9c.png)
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/cfd8e63290aee69a32772a60a6edafc230b986b8afbafc991ce57238a133a080.png)
+
+```text
+Susana, [2026.12.27 17:05]
+Olá a todos! Sou a Susana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Flor, [2026.12.27 17:09]
+[ Vídeo ]
+
+Flor, [2026.12.27 17:10]
+Sou a Flor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 20 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 745 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+marcia almeida, [2026.12.27 17:10]
+[ Foto ]
+
+marcia almeida, [2026.12.27 17:10]
+Gratidão a Timi e ao meu gestor Alexey 🚀💚🌲🫶
+
+marcia almeida, [2026.12.27 17:10]
+[ Vídeo ]
+
+Cindy, [2026.12.27 17:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a946aac2f186b9c6454d21559d60339f52f202d9915b94ee03c5486185f12d9c.png)
+[Contexto 2](../../assets/originals/278a34397572817c9d7cca52d9cd8cabf84ad5979edc00eae9b22b334078fa70.png)
+[Contexto 3](../../assets/originals/15a2933bd54b9b2fe67b23ed9d21248f217c33b18f4ae9e3a03dfed4aeaaac53.png)
+[Contexto 4](../../assets/originals/953855f6975d708ad60825728e0a7d2ddc5ce9e472061f022f583ce7497c280d.png)
+[Contexto 5](../../assets/originals/be8ae9a59082b20dbe15d6f2ff8878ced51c741fa321c99f061a50d5d675f5fa.png)
+[Contexto 6](../../assets/originals/b7f849719aba3b1c9cdb33060c10a7645307f3140b2faf51c08bb7598b9cd0da.png)
+[Contexto 7](../../assets/originals/823fe826f52e8b89452f1d5a56c5c6db6b0f5fadab44b71a81cd48d384e0e6c4.png)
+[Contexto 8](../../assets/originals/cfd8e63290aee69a32772a60a6edafc230b986b8afbafc991ce57238a133a080.png)
+
