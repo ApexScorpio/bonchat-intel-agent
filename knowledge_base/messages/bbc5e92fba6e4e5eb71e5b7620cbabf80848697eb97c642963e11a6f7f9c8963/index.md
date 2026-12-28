@@ -1893,3 +1893,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/51423023cdd650e748cab68cecc496e75b4440c9f7e3a3ac484a1617c6a7175d.png)
 [Contexto 8](../../assets/originals/f5131c5216a399a785db446d08b35280e57e036c4c542db8955a0b29bcc9f4bc.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/dbbdb4a41ca5764ab3dd2a80f71232d469d365f96d8e10b80ef6f43946591719.png)
+
+```text
+Ciso, [2026.12.27 21:16]
+parabéns
+
+Ketiene, [2026.12.27 21:16]
+Parabéns
+
+Snejana, [2026.12.27 21:16]
+Sara parabéns 😍
+
+Alexandra, [2026.12.27 21:16]
+TIMIOO7
+
+Sara Castanheira, [2026.12.27 21:16]
+obrigado
+
+joao, [2026.12.27 21:16]
+timioo16
+
+Suely Domingues, [2026.12.27 21:16]
+parabéns Sara
+
+Lucas, [2026.12.27 21:16]
+🥳🥳
+
+Zuleica, [2026.12.27 21:16]
+Parabéns Sara
+
+Lana, [2026.12.27 21:16]
+Sara parabéns 👏
+
+Adelino Sousa, [2026.12.27 21:16]
+TIMI100
+
+Carlos, [2026.12.27 21:16]
+👍
+
+Márcia Pereira, [2026.12.27 21:16]
+[ Vídeo ]
+
+Vale, [2026.12.27 21:16]
+só uma ideia, abrir grupo durante 1/2 min para colocarem os números do sorteio e depois fecha-lo até o sorteio terminar
+
+Áriana Stratan, [2026.12.27 21:16]
+TIMI 0083
+
+Márcia Pereira, [2026.12.27 21:16]
+Timi100 de quem é???
+
+bruno silva, [2026.12.27 21:16]
+Boa noite
+
+Márcia Pereira, [2026.12.27 21:19]
+Parabéns Márcia ganhas te o segundo prémio de 60 usdt.
+
+Márcia Pereira, [2026.12.27 21:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5131c5216a399a785db446d08b35280e57e036c4c542db8955a0b29bcc9f4bc.png)
+[Contexto 2](../../assets/originals/ac3dee80cb4b96afb3c39f5470a195e8125a310656dba2073687f7874ea77870.png)
+[Contexto 3](../../assets/originals/d9f6da7fbbd60bc8ead88328beb2b2bbef4ecdd933361da7442cdc77db79600f.png)
+[Contexto 4](../../assets/originals/d5cc38fda56af60eb15ce0616e3f7f1d4fa76051d93c9764505a8a4485172f2e.png)
+[Contexto 5](../../assets/originals/0be5baf6f049d24e4b010780ff76c8519f50f5c7814a43f6ac89848b6aad1880.png)
+[Contexto 6](../../assets/originals/122057892000011315e17d2d4d5f1e2bac36e93b3f8810bd7554bea920b8ff28.png)
+[Contexto 7](../../assets/originals/c4686cbf67d9796d4bf538a6f15bc39cae0e4882804455ce6043257434d06c8a.png)
+[Contexto 8](../../assets/originals/dbbdb4a41ca5764ab3dd2a80f71232d469d365f96d8e10b80ef6f43946591719.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/93f31bbbda16db8f22d41c3aa96b81cd9ff8a1313a22cf9d3a6fca6cf8dc651e.png)
+
+```text
+roxana montes, [2026.12.27 21:15]
+Parabéns
+
+Daisy, [2026.12.27 21:15]
+Parabéns
+
+Ana Romão, [2026.12.27 21:15]
+parabéns
+
+Sílvia Diogo, [2026.12.27 21:15]
+Parabéns Sara 🎉
+
+Vitorino, [2026.12.27 21:15]
+Parabéns
+
+Liliana, [2026.12.27 21:15]
+parabens
+
+Ana Petrucci, [2026.12.27 21:15]
+0051
+
+Carlos, [2026.12.27 21:15]
+POR FAVOR NÃO MANDEN MAIS NUMEROS
+
+Junior Almeida, [2026.12.27 21:15]
+Parabéns! Bora pro Próximo 🔥🔥🔥
+
+Iwurgue, [2026.12.27 21:15]
+parabéns
+
+Carlos Fernandes, [2026.12.27 21:16]
+hooooopss
+
+Carlos, [2026.12.27 21:16]
+obrigado
+
+Aline, [2026.12.27 21:16]
+Parabéns Sara Castanheira
+
+Luciana Monteiro, [2026.12.27 21:16]
+TIMI-007
+
+Ciso, [2026.12.27 21:16]
+parabéns
+
+Ketiene, [2026.12.27 21:16]
+Parabéns
+
+Snejana, [2026.12.27 21:16]
+Sara parabéns 😍
+
+Alexandra, [2026.12.27 21:16]
+TIMIOO7
+
+Sara Castanheira, [2026.12.27 21:16]
+obrigado
+
+joao, [2026.12.27 21:16]
+timioo16
+
+Suely Domingues, [2026.12.27 21:16]
+parabéns Sara
+
+Lucas, [2026.12.27 21:16]
+🥳🥳
+
+Zuleica, [2026.12.27 21:16]
+Parabéns Sara
+
+Lana, [2026.12.27 21:16]
+Sara parabéns 👏
+
+Adelino Sousa, [2026.12.27 21:16]
+TIMI100
+
+Carlos, [2026.12.27 21:16]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbbdb4a41ca5764ab3dd2a80f71232d469d365f96d8e10b80ef6f43946591719.png)
+[Contexto 2](../../assets/originals/c1ab375da1d9506d5dac070ec6ff6fecbce3f172bfde0a5f6e6c7685559aa57d.png)
+[Contexto 3](../../assets/originals/9f6e5fb2995e616f05d9e02fb8bde9a24e124e2131dd7f2a8c4a69a3739e5fc7.png)
+[Contexto 4](../../assets/originals/0fc332b56b04e534ba15e9cc026cd556a464ed5631994bacdc0d5d7e7f71a235.png)
+[Contexto 5](../../assets/originals/17e48ec3adeb73b342a759dc34fbf15251c73f8d74492a649e1ef2b1e58e4944.png)
+[Contexto 6](../../assets/originals/a74cdceb16addc47bb00ae692620dbfe27994ec922c1323b5e5257655d120e5d.png)
+[Contexto 7](../../assets/originals/0d54864d2e18f2652b4c3b2b4582a23ca69411a05bc1942a3ffc541effb8c30d.png)
+[Contexto 8](../../assets/originals/93f31bbbda16db8f22d41c3aa96b81cd9ff8a1313a22cf9d3a6fca6cf8dc651e.png)
+
