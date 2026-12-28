@@ -2600,3 +2600,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bab4419389c68fbbc00dce8ffa7a25c600ee283d2d96399695bb23b90200c445.png)
 [Contexto 8](../../assets/originals/4fa930b52c1f2adceb3cbf35f00214a7c6f35f8eb98893bc452ac09bd4706dfd.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/0ee9f1e5dcffe1cc65ffcfd06cc2f3b575def758dd4258609e04dfd7c1fff933.png)
+
+```text
+Darcylene, [2026.12.27 21:50]
+[ Foto ]
+
+Emília, [2026.12.27 21:50]
+Até pensei que era o link da transmissão kkkk
+
+TIMI, [2026.12.27 21:51]
+[ Foto ]
+
+Vitorino, [2026.12.27 21:51]
+[ Foto ]
+
+Nicoly Breve, [2026.12.27 21:52]
+[ Vídeo ]
+
+Nuno Afilhado, [2026.12.27 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5be95b4264c17c8d6cdccb6c9c992702fe97864dd97e047e51d5f2686bf7f2c.png)
+[Contexto 2](../../assets/originals/ce130dfc8e2f3a2e656551ed89e17e3e940f2d187dbc43a16ed49bbb76952563.png)
+[Contexto 3](../../assets/originals/0e862769a39f5baa29b61505ffd84178214200a2eabd7cc2b0cefc580e1d9de0.png)
+[Contexto 4](../../assets/originals/1cccbbf30facf532370062301329b587a2588b4d554e01c1ed10abc5878b9e19.png)
+[Contexto 5](../../assets/originals/0a587bf708476765b6c33da7379f0e371bdac544e0d4a4a36acf4ab4f4e6b7c3.png)
+[Contexto 6](../../assets/originals/be2dbf627ee7d7b5a9d57002930f1f557b02088f3cad68fe0bb013f780c19fb2.png)
+[Contexto 7](../../assets/originals/5924d3a0d5a11397fbaad0fd37266f1734c40b711ba5c65c023fc400082d3425.png)
+[Contexto 8](../../assets/originals/0ee9f1e5dcffe1cc65ffcfd06cc2f3b575def758dd4258609e04dfd7c1fff933.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/50caa2db1d6c36d6916563028df358b1ef0e8d8d86904ba13d1c82d9758b2d2c.png)
+
+```text
+Paula Nunes, [2026.12.27 21:49]
+https://youtu.be/lkTkD95rIZQ?si=y5lTjk9347lQoNAI
+
+Luciene, [2026.12.27 21:49]
+parabéns, gostei da homenagem
+
+Iris, [2026.12.27 21:50]
+[ Foto ]
+
+Darcylene, [2026.12.27 21:50]
+[ Foto ]
+
+Emília, [2026.12.27 21:50]
+Até pensei que era o link da transmissão kkkk
+
+TIMI, [2026.12.27 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4908e7b623c3cfeb6a26f4442431887f96f986de96ed053fae530db713b7a960.png)
+[Contexto 2](../../assets/originals/fef7b1db120ed6d3e7791d1b615e1f4ee8dc509a52d5137934f16076a0f5430b.png)
+[Contexto 3](../../assets/originals/650fa28adf367c2194c75e092d567b2f7d76f2432e03c3bd5385bfdd903ec2ea.png)
+[Contexto 4](../../assets/originals/ce9229e63779925bbd656087437f9703c01566279db507b0af163fd41b281564.png)
+[Contexto 5](../../assets/originals/8e0cd50882ba0a84df6e95899c31233fb2f2724c89a4704e4f0078f44de6cd18.png)
+[Contexto 6](../../assets/originals/0b56579e93af547e981abcb7342dfcbe9d186ff97140f2a7ef657a822ed64bd8.png)
+[Contexto 7](../../assets/originals/2d06f6071a63cde02964124f8d36d15c4cad7fd3cf5d82cd90c085776ee1592a.png)
+[Contexto 8](../../assets/originals/50caa2db1d6c36d6916563028df358b1ef0e8d8d86904ba13d1c82d9758b2d2c.png)
+
