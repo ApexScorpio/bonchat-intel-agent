@@ -11742,3 +11742,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6835d05a48dad2c19d575fc2c84bb1bf3103d72c44bab42c8864119e1bb81c7c.png)
 [Contexto 8](../../assets/originals/38e0c519e1b2e5cd69864782496c69129e7e59404948b86205c1c0c3ccee764e.png)
 
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/bae7abb374a204fedf796574cab087959618b3e9af31688c4df65d1d22533113.png)
+
+```text
+Paulo, [2026.12.27 16:13]
+A,B,C
+
+Fénix Infinity, [2026.12.27 16:13]
+tudo
+
+Kelly, [2026.12.27 16:13]
+C
+
+Mary B., [2026.12.27 16:13]
+todas
+
+Marcia Prietsch, [2026.12.27 16:13]
+abc
+
+Lukas, [2026.12.27 16:13]
+B
+
+cardoso, [2026.12.27 16:13]
+C
+
+Bertha Perez Machiz, [2026.12.27 16:13]
+todas
+
+TIMI, [2026.12.27 16:13]
+Caros parceiros, não podemos mudar o passado, mas podemos, a partir de hoje, fazer um planeamento mais inteligente para o nosso futuro.
+
+Aline Brandão, [2026.12.27 16:13]
+A.B.C
+
+Sacramento, [2026.12.27 16:13]
+A
+
+Azorianguy, [2026.12.27 16:13]
+todas
+
+Marcella Carvalho, [2026.12.27 16:13]
+Todas as opções são bem vindas
+
+Mily, [2026.12.27 16:13]
+Todas
+
+dg, [2026.12.27 16:13]
+C
+
+edmar, [2026.12.27 16:13]
+cb
+
+Rafaela Gonçalves, [2026.12.27 16:13]
+todos
+
+laura, [2026.12.27 16:13]
+abc
+
+Marcia, [2026.12.27 16:13]
+c
+
+pedrini, [2026.12.27 16:13]
+todos
+
+Maria Santos, [2026.12.27 16:13]
+B
+
+Juliana, [2026.12.27 16:13]
+b e c
+
+Yolanda, [2026.12.27 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38e0c519e1b2e5cd69864782496c69129e7e59404948b86205c1c0c3ccee764e.png)
+[Contexto 2](../../assets/originals/6ef8a6341f4e4711a4e746ae81df8eddd6152586ab74527ec1970a64f699b60f.png)
+[Contexto 3](../../assets/originals/7433a428be3724db2e16584487486e1edd30cf3fc25301ddc71f191230b4b70e.png)
+[Contexto 4](../../assets/originals/abecab959e63f21cb1f665774be867bdc58df2a3acbb1a66803749957aae16fe.png)
+[Contexto 5](../../assets/originals/8b40a481d675dd6a88cdf6768ad8c5973fc8677cee4741b47bea032bb284ed99.png)
+[Contexto 6](../../assets/originals/e03e9a1aff9e369bf6329b6e4ad5f12391167a631c8b08ae850a7f0d64161b5d.png)
+[Contexto 7](../../assets/originals/b525f71065c85996f9153f7c6b9e8b9a009fa58d50ca2b62df9935162e4bb789.png)
+[Contexto 8](../../assets/originals/bae7abb374a204fedf796574cab087959618b3e9af31688c4df65d1d22533113.png)
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/12e10b71e7b816baba129ce0f45a830ead62081e21df989d1a45bede06089059.png)
+
+```text
+Jessica, [2026.12.27 16:13]
+b
+
+gabriel, [2026.12.27 16:13]
+C
+
+barata, [2026.12.27 16:13]
+B
+
+fonseca, [2026.12.27 16:13]
+B
+
+Rosi Soares, [2026.12.27 16:13]
+c
+
+Sousa, [2026.12.27 16:13]
+[ Foto ]
+
+juh, [2026.12.27 16:13]
+B,C
+
+Enoque Sabino, [2026.12.27 16:13]
+todas
+
+Paulo, [2026.12.27 16:13]
+A,B,C
+
+Fénix Infinity, [2026.12.27 16:13]
+tudo
+
+Kelly, [2026.12.27 16:13]
+C
+
+Mary B., [2026.12.27 16:13]
+todas
+
+Marcia Prietsch, [2026.12.27 16:13]
+abc
+
+Lukas, [2026.12.27 16:13]
+B
+
+cardoso, [2026.12.27 16:13]
+C
+
+Bertha Perez Machiz, [2026.12.27 16:13]
+todas
+
+TIMI, [2026.12.27 16:13]
+Caros parceiros, não podemos mudar o passado, mas podemos, a partir de hoje, fazer um planeamento mais inteligente para o nosso futuro.
+
+Aline Brandão, [2026.12.27 16:13]
+A.B.C
+
+Sacramento, [2026.12.27 16:13]
+A
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bae7abb374a204fedf796574cab087959618b3e9af31688c4df65d1d22533113.png)
+[Contexto 2](../../assets/originals/2d18b5b59e0e50461564e280089cc11674e890c7654e3726848526b874a0f563.png)
+[Contexto 3](../../assets/originals/ac489f10906c16033effd599e79ca02495d125cb53e688817dce2b2b7c40abdf.png)
+[Contexto 4](../../assets/originals/c34beb7bf48d109d79198f9a9965df3abdd1524abc3841acc1fc8ee1cc49207f.png)
+[Contexto 5](../../assets/originals/fa4865317c7619c45ff2a7772064a958c5d85c06c083cf1979278f4d6fa14bda.png)
+[Contexto 6](../../assets/originals/9a4ae29b028385a07b38bab2975d0c8682f49daa31d13e3fe56580bb2f9a7556.png)
+[Contexto 7](../../assets/originals/1ae74bc35f0ea5bbf5599eeef9ff7f7232e60f3095034c0296b075713e98f44a.png)
+[Contexto 8](../../assets/originals/12e10b71e7b816baba129ce0f45a830ead62081e21df989d1a45bede06089059.png)
+
