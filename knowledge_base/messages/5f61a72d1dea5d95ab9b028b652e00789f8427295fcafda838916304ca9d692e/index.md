@@ -695,3 +695,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95051d0457820636ca4c349f9a9da81344e84a07d6a06f69594154464954ea7d.png)
 [Contexto 8](../../assets/originals/93e327b3f8e43c71be5de5e192610f43ac456ec205f95cafcb2b3bf322bac0f8.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/9cfa56eaeb4e06dd978d4cbd53b9f53d36777e9266831a88b7c0bda97a4b1beb.png)
+
+```text
+Julita, [2026.12.27 22:20]
+[ Foto ]
+
+Íris Fernandes, [2026.12.27 22:21]
+Alguém me consegue enviar o original desta foto por favor?
+
+Larissa da Silva, [2026.12.27 22:21]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.27 22:22]
+gente alguém me orienta pra eu fazer tbm
+
+Débora, [2026.12.27 22:22]
+[ Foto ]
+
+Larissa da Silva, [2026.12.27 22:22]
+não é uma foto. é um video
+
+Fénix Infinity, [2026.12.27 22:22]
+Boa noite
+Eu tenho o vídeo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93e327b3f8e43c71be5de5e192610f43ac456ec205f95cafcb2b3bf322bac0f8.png)
+[Contexto 2](../../assets/originals/d25bfa65563b3c9c8d0c0e8653a74129447e2291507e46c9075f8e717e9ecb4d.png)
+[Contexto 3](../../assets/originals/91ed700a9cf04ca00fd5ba34873e2ac25e7a97b9858ed0fcff26e93991364aef.png)
+[Contexto 4](../../assets/originals/62d4644c6f56b2f5fe23e71e0fd7c20540b9fdbd69e118ced6fa664db431bfd7.png)
+[Contexto 5](../../assets/originals/8a07c4e3e4ed661a734180eb54d19f9cd02d623e415f69e63252b695da974629.png)
+[Contexto 6](../../assets/originals/9215d227c6d4cb7f58b8465b302e3ce1baccd5e138bfee88f7cbc184a3106fa3.png)
+[Contexto 7](../../assets/originals/7558395ec8ba43c501fc39958e0e1ce4444ad0e90fd43c73cd97714eab4a1c1c.png)
+[Contexto 8](../../assets/originals/9cfa56eaeb4e06dd978d4cbd53b9f53d36777e9266831a88b7c0bda97a4b1beb.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/4dd8484fe5c08a5777454698fa48941eb65aba61acbd209a1e933ee63df4b65e.png)
+
+```text
+Luma, [2026.12.27 22:19]
+[ Vídeo ]
+
+Barboza, [2026.12.27 22:20]
+[ Vídeo ]
+
+Karyn, [2026.12.27 22:20]
+[ Foto ]
+
+Julita, [2026.12.27 22:20]
+[ Foto ]
+
+Íris Fernandes, [2026.12.27 22:21]
+Alguém me consegue enviar o original desta foto por favor?
+
+Larissa da Silva, [2026.12.27 22:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b07b5ea7656c04d2e34f90e5cdc0b06a247b478c64e10220d729bc8e8d340d31.png)
+[Contexto 2](../../assets/originals/80b6060d8aeeaef70146b3c57e8d4244d8a44e9aad22df182b20b6b4027cae88.png)
+[Contexto 3](../../assets/originals/45feabbe0163b37bd4658f69569671735c8138fa358db70a1e585a820833dc41.png)
+[Contexto 4](../../assets/originals/0fd9dc8440550e299b1cdb94fcac4bb726a76c4941505af27f4b42f614ae6580.png)
+[Contexto 5](../../assets/originals/e0d7b862c0b68b830625f93a905777c9a1dd26c80ed61a2c540bd3ec8f8b902f.png)
+[Contexto 6](../../assets/originals/ab6ab68ec4c973e35627197bfbc52bb87edaa4b0fc9709d559a1ed963be41f1b.png)
+[Contexto 7](../../assets/originals/39b5a76315b471a3d2991070d97de92433ead786a2949143d693e4f0cf40d591.png)
+[Contexto 8](../../assets/originals/4dd8484fe5c08a5777454698fa48941eb65aba61acbd209a1e933ee63df4b65e.png)
+
