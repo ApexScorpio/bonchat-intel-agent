@@ -7459,3 +7459,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f041684592ba7f183f02cdb8e09b18f1247d1f6d655cef7b2264458dd6afab45.png)
 [Contexto 8](../../assets/originals/2d3607b4626aba05255b2d1da56bcc0a1643c1239762566486bf26e059a4cafe.png)
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/30aec1bae02023097065cec14cc4cf3428c967160a662ffe5d6648eb70ed0e48.png)
+
+```text
+Ferr.:, [2026.12.27 18:30]
+[ Foto ]
+
+Eduardo, [2026.12.27 18:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.27 18:35]
+Acabo de receber 100$ USDT por ajudar minha equipe! A TIMI é meu GESTOR THEODORO são INCRÍVEIS!!!!
+
+Junior Almeida, [2026.12.27 18:36]
+[ Foto ]
+
+LOURDINHA, [2026.12.27 18:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d3607b4626aba05255b2d1da56bcc0a1643c1239762566486bf26e059a4cafe.png)
+[Contexto 2](../../assets/originals/31d0f07f7f349bab1c39188f7ab04f489f3b4167da487ea0d028c90b7be44d23.png)
+[Contexto 3](../../assets/originals/6e0391ed7df910758a6c1d692e481c4f9b125fb7d127ecae5b3507071b0c9fae.png)
+[Contexto 4](../../assets/originals/26bb8d22885e4a2d7cdbbb4f69642dd17dd580340a4d8ccfed490848f0f3af36.png)
+[Contexto 5](../../assets/originals/1523801bbc28763840439e3b329a4b29ee89d3841bd4cf80cfff6d654e808bd7.png)
+[Contexto 6](../../assets/originals/a159143aa05c9124f5b386bdfb1ca55a56f4ca30fe884f3b380bac1886813a80.png)
+[Contexto 7](../../assets/originals/886a46f14781a2f85a84567af093987b4d1e4a37586d6f56980c265d2a81afde.png)
+[Contexto 8](../../assets/originals/30aec1bae02023097065cec14cc4cf3428c967160a662ffe5d6648eb70ed0e48.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/8ad688eb9b62e826d8170b785a18099658197434bb03f982a836fc03b36cba8a.png)
+
+```text
+TIMI, [2026.12.27 18:22]
+[ Foto ]
+
+TIMI, [2026.12.27 18:22]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Carlos, [2026.12.27 18:25]
+[ Vídeo ]
+
+Carlos, [2026.12.27 18:26]
+Ajudei um membro da equipa a comprar um dispositivo T3
+
+Ferr.:, [2026.12.27 18:30]
+[ Foto ]
+
+Eduardo, [2026.12.27 18:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e54141d6c88110752d0bdfc7fade294d22f424b811ac338b3a3321348d2410c5.png)
+[Contexto 2](../../assets/originals/a2b3094f9e8e05a8cf1af3bd86590d431d009a5e5b88039c7974bc5a0ffeace2.png)
+[Contexto 3](../../assets/originals/2bcb3ee213c978c19dad16a59bf13d9620fe53cc3a839b3025dd7034e056483c.png)
+[Contexto 4](../../assets/originals/d69670c3f2fbd3c9f47ed7257d4b8227d307436620aeade43c4dec8edb60c340.png)
+[Contexto 5](../../assets/originals/ffc10de2c059fb82ddfac6e01a402147864f8714015e3efd1ca481faf5550b83.png)
+[Contexto 6](../../assets/originals/4c96a83b1b7350254cc9ab56549f93c44a007e4104cd5d68c85b7581a005e8db.png)
+[Contexto 7](../../assets/originals/94f9c1e2029b0aca49b6eb465ff565aef5315a1a8eb967ba7e8b4ef1cc0e6933.png)
+[Contexto 8](../../assets/originals/8ad688eb9b62e826d8170b785a18099658197434bb03f982a836fc03b36cba8a.png)
+
