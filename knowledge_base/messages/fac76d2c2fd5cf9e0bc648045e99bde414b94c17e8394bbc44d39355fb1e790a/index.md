@@ -649,3 +649,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99125fc54a00e3a8ff9943ed66f706a17a480228eb3404836d481919118cfa7b.png)
 [Contexto 8](../../assets/originals/0c5b679dea219b091108abdb85a3899e5538fa36e74ab45169c1308ec7594504.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/db829a7c7f5b3363cd314f3e0bd063a5041e72717cc6ed0ac05c97beb5a18a7f.png)
+
+```text
+TIMI, [2026.12.27 19:44]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Thais Henrique, [2026.12.27 19:51]
+Olá a todos! Sou a Thais.
+
+Hoje convidei um amigo a participar da TIMI.
+Ele carregou 100 USDT, e já está no período experimental de 3 dias do equipamento T4 iniciando iniciando hoje.
+Após o período irá fazer parte também da família TIMI 🥰
+
+Thais Henrique, [2026.12.27 19:51]
+[ Foto ]
+
+sirlene, [2026.12.27 19:56]
+[ Foto ]
+
+sirlene, [2026.12.27 19:56]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.27 20:08]
+[ Foto ]
+
+TIMI, [2026.12.27 20:09]
+[ Vídeo ]
+
+TIMI, [2026.12.27 20:09]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c5b679dea219b091108abdb85a3899e5538fa36e74ab45169c1308ec7594504.png)
+[Contexto 2](../../assets/originals/6d6480aa64bb3f9e7b01ec7fb19110ba43dc1a20682c7e462fa260433f8e0cb2.png)
+[Contexto 3](../../assets/originals/9ea71b021425dcaecece921d8391bb0a8f206a1861f2e3aaab849ef03de9e28c.png)
+[Contexto 4](../../assets/originals/a85a5aeee80f4875153241b605ee6f42f6e7b3a9e11a7e9de02d344d258954b4.png)
+[Contexto 5](../../assets/originals/b264382a4b4f0ae8626516b7790ae1319e94e200883ab13a5dfc36bd62490ec8.png)
+[Contexto 6](../../assets/originals/d806156bccd6846000f0152211df98d122e408ecc3199f7f5e39008ea48f99ab.png)
+[Contexto 7](../../assets/originals/e4eae7123d14f83d11866dc8e0a8a0c86db5b381812c61f4f615f105b18b808c.png)
+[Contexto 8](../../assets/originals/db829a7c7f5b3363cd314f3e0bd063a5041e72717cc6ed0ac05c97beb5a18a7f.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/32796a563fdbad4d15a3d0a93f8e7a43aa694c4df52d42947a856cd4e1e65ebf.png)
+
+```text
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 19:19]
+.
+
+Ricardo, [2026.12.27 19:20]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do ano
+
+Lilia, [2026.12.27 19:23]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.27 19:39]
+[ Foto ]
+
+Gidaca, [2026.12.27 19:40]
+Olá a todos! Sou o Gidalti.
+
+Consegui recrutar o 5.º membro e fui promovido a S Elite de Nível 1!
+
+Já recebi o bónus de 300 USDT do Plano de Crescimento S Elite de Nível 1.
+
+🎁 Este bónus inclui a minha comissão de recrutamento, o prémio de promoção de agente e o bónus de equipa S Elite.
+
+💰 Valor total do bónus: 615 USDT!
+
+Muito obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.27 19:44]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.27 19:44]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Thais Henrique, [2026.12.27 19:51]
+Olá a todos! Sou a Thais.
+
+Hoje convidei um amigo a participar da TIMI.
+Ele carregou 100 USDT, e já está no período experimental de 3 dias do equipamento T4 iniciando iniciando hoje.
+Após o período irá fazer parte também da família TIMI 🥰
+
+Thais Henrique, [2026.12.27 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db829a7c7f5b3363cd314f3e0bd063a5041e72717cc6ed0ac05c97beb5a18a7f.png)
+[Contexto 2](../../assets/originals/b0f545a5088b1a9aee2f1acdcc234522b2175f4babe3e280753f9418951495ff.png)
+[Contexto 3](../../assets/originals/559cc6bda2f0741fa564efa4e9b9c479b54181bd4a1ac2d265edd5051ec67438.png)
+[Contexto 4](../../assets/originals/94f46576526807bed8269a390e728d8ed647178d8edfeb576a3fbc843c361154.png)
+[Contexto 5](../../assets/originals/a7c4e003550f46ca94827159474890c9f684b15a42dfce935ab4738e1be1c914.png)
+[Contexto 6](../../assets/originals/9fce213a9cb6df49bffd4a6dc80e637c6f90995c1bceddb65391166e38ec6ab9.png)
+[Contexto 7](../../assets/originals/67ce7ae627b6e5d01c2f0b1a0997c2c9e26f2fb7fe323c3ff3dea2753eec1ed9.png)
+[Contexto 8](../../assets/originals/32796a563fdbad4d15a3d0a93f8e7a43aa694c4df52d42947a856cd4e1e65ebf.png)
+
