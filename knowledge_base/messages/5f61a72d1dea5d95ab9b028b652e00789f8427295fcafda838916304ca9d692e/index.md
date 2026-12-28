@@ -6204,3 +6204,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c060649208353832c5f1d020e6d1a37ee0ab350d80e77b6b7e17fbee24b2cf4.png)
 [Contexto 8](../../assets/originals/04a9259072d4c380d4e15265a24aeae7ddab9483304e41852cbbde3d23333b8b.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/ca41eeec4404f358366870db859b224508b4537cfdbc60bf17ad91a5b1be3db7.png)
+
+```text
+Thais Henrique, [2026.12.27 19:49]
+[ Foto ]
+
+vidoi, [2026.12.27 19:51]
+Bom dia
+
+djalo1, [2026.12.27 19:53]
+boa tarde a todos
+
+Ferr.:, [2026.12.27 19:54]
+[ Foto ]
+
+sirlene, [2026.12.27 19:55]
+[ Foto ]
+
+sirlene, [2026.12.27 19:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04a9259072d4c380d4e15265a24aeae7ddab9483304e41852cbbde3d23333b8b.png)
+[Contexto 2](../../assets/originals/08ae30d0076ea948be79c263862217f5bfbd8ca46db28855ddb29124d18ce0d4.png)
+[Contexto 3](../../assets/originals/4ffcbd6ad18156ac0dce70f0d7886629cbcd2bf76bfc11fe089393b510eada9f.png)
+[Contexto 4](../../assets/originals/9215a19037a3c78be672f7d9cd3642cf7157ada6d4961347ed5aa20836f6e8e3.png)
+[Contexto 5](../../assets/originals/d5a416abd2345ca78c984263e938905d63183b43c6bcebb0689d1fc6194df56c.png)
+[Contexto 6](../../assets/originals/1f33732e3600b0c49d5cc192f91b0e32d3b4e3f2009804e26ffd558e854931a9.png)
+[Contexto 7](../../assets/originals/c005d1cdee360c74beb0a6c3da6af380e6fccec46ee103b38b9b418d131be87d.png)
+[Contexto 8](../../assets/originals/ca41eeec4404f358366870db859b224508b4537cfdbc60bf17ad91a5b1be3db7.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/33d5ed49f2984401d0e9764314afb2c3a87a7a5c8690eb8013509407429f3c4a.png)
+
+```text
+Fénix Infinity, [2026.12.27 19:46]
+[ Foto ]
+
+Fénix Infinity, [2026.12.27 19:46]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Thais Henrique, [2026.12.27 19:49]
+Olá a todos! Sou a Thais.
+
+Hoje convidei um amigo a participar da TIMI.
+Ele carregou 100 USDT, e já está no período experimental de 3 dias do equipamento T4 iniciando iniciando hoje.
+Após o período irá fazer parte também da família TIMI 🥰
+
+Thais Henrique, [2026.12.27 19:49]
+[ Foto ]
+
+vidoi, [2026.12.27 19:51]
+Bom dia
+
+djalo1, [2026.12.27 19:53]
+boa tarde a todos
+
+Ferr.:, [2026.12.27 19:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a2a437c1b24f13eea13080057a9f6ed5f070f7c77be17fc7bfd9f6b854ad650.png)
+[Contexto 2](../../assets/originals/b364a4701a6f1b466d8e20a3fdbbbf8468a088e640099e91ec13a52ca4bd6be1.png)
+[Contexto 3](../../assets/originals/026af13ce26995d2aeb510c5f36544bbb3d7d84a23e03582e0da4357d23ed987.png)
+[Contexto 4](../../assets/originals/065d2ca3575ada85fae04dbcdd1d01c0338072d2a99756fbc1836c2761e6bbfe.png)
+[Contexto 5](../../assets/originals/2261df3e6b583c6da3e8155fbd4f5b28de8794b2686e9868afbfef7d2322c9f6.png)
+[Contexto 6](../../assets/originals/d73cdd88b409c9ec2b27776fc49a20bec37a80932701038acef23ea51e309efd.png)
+[Contexto 7](../../assets/originals/94fc1721902d3f9cc510c24752058df352ade0478594b047fa785f977bb3179f.png)
+[Contexto 8](../../assets/originals/33d5ed49f2984401d0e9764314afb2c3a87a7a5c8690eb8013509407429f3c4a.png)
+
