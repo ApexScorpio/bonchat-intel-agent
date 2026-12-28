@@ -6938,3 +6938,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d597b5dd9577a3f727f87233f3ca2263c554a22a876152d4fef6b6ffe2a3dc45.png)
 [Contexto 8](../../assets/originals/fd8b8e63557ae19fee0b0f041fd99dd5db90bb311b38773b940a4e2d12fbf1ea.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/25e7aabc62cebe23b8393cd77beaabd677233098f3c0445ced1a03f51bf6afd4.png)
+
+```text
+Helena, [2026.12.27 19:19]
+[ Foto ]
+
+Helena, [2026.12.27 19:19]
+Atualmente a minha equipa já tem dois membros em breve poderei subir a agente júnior
+
+Helena, [2026.12.27 19:19]
+[ Foto ]
+
+Ricardo, [2026.12.27 19:20]
+[ Foto ]
+
+maria quintinhas, [2026.12.27 19:20]
+.
+
+Aires, [2026.12.27 19:21]
+Parabéns desejote uma promoção rápida a agente 👏🏻👏🏻
+
+Helena, [2026.12.27 19:21]
+[ Foto ]
+
+Helena, [2026.12.27 19:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd8b8e63557ae19fee0b0f041fd99dd5db90bb311b38773b940a4e2d12fbf1ea.png)
+[Contexto 2](../../assets/originals/5e9f4d52c699632798cb077c0dd2f64d1a438b171a36966a080e242bcf0b6fe8.png)
+[Contexto 3](../../assets/originals/8f7fe1c64a45b65bdc2f7182dfe3797448b78c991eea04f98771f2fc7bc69980.png)
+[Contexto 4](../../assets/originals/bd0055f7893d15e75037c3aa329c06a1421524e56c5b28c6d94f018ef9b7bf6f.png)
+[Contexto 5](../../assets/originals/224a0c36c0e2ee448794ba1407ced3c87f816fc4075653b49b911163e0b2c11a.png)
+[Contexto 6](../../assets/originals/0602c3a2dee43216dff1f3e865ac5f0859388f58a5196d81b86b516e04926a66.png)
+[Contexto 7](../../assets/originals/68285cbe9ce3907fc5addd924505e012388756f1d4fb52f0303f5905d49d0157.png)
+[Contexto 8](../../assets/originals/25e7aabc62cebe23b8393cd77beaabd677233098f3c0445ced1a03f51bf6afd4.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/8327f35ce53b962ebe0fa1de1a1147676340631e7231d2bd56c39be54d39a91e.png)
+
+```text
+Ferr.:, [2026.12.27 19:18]
+[ Foto ]
+
+Filipa, [2026.12.27 19:18]
+Convidei mais um amigo para experimentar o equipamento T4 durante 3 dias. Os 100 USDT já estão na conta TIMI.
+
+Helena, [2026.12.27 19:18]
+[ Foto ]
+
+Helena, [2026.12.27 19:19]
+[ Foto ]
+
+Helena, [2026.12.27 19:19]
+Atualmente a minha equipa já tem dois membros em breve poderei subir a agente júnior
+
+Helena, [2026.12.27 19:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d64c3402ef8f255e4d7391ffe69b4e85a1a4cd2b5453e24567fd9f4e4af1833b.png)
+[Contexto 2](../../assets/originals/ca323df94351807811caff63d54f39391edf3a14b7432e7facfc0a3434958a39.png)
+[Contexto 3](../../assets/originals/00bd9c8fed267158adf91ae2b9cca8d6025424317a9edc2f72fe747abb4bf1a5.png)
+[Contexto 4](../../assets/originals/97e39c69bf533d39e91bfe81d60a22ec0681c68c151104c04ea95bff3d7f03d5.png)
+[Contexto 5](../../assets/originals/458b7e5ad39b3c186179d29e54992e28b8cdfb809a7212e79f2c93816691dfd7.png)
+[Contexto 6](../../assets/originals/08a9c9e7a260acd6ad4a9918d67b725b6004bcf9446bc69ead70941201dbc18e.png)
+[Contexto 7](../../assets/originals/95d3376504c5d275429359003d277e0c3ecf9fe443324ef1fd8ce79d237c5068.png)
+[Contexto 8](../../assets/originals/8327f35ce53b962ebe0fa1de1a1147676340631e7231d2bd56c39be54d39a91e.png)
+
