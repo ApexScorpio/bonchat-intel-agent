@@ -12809,3 +12809,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/204dce0eb09eb3b1ed80a32ca3b83225c47da6b59b76c171bd7a19f3c41a1af3.png)
 [Contexto 8](../../assets/originals/666c49233c1ecb952619337533c4e12c4638fcbe164eaaade85cf02d56cd282f.png)
 
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/8597ee33821375295b4c543bfb6bd922275dc57ef141e8cf164430439117a9f6.png)
+
+```text
+RRego, [2026.12.28 16:00]
+[ Foto ]
+
+Ivoneide, [2026.12.28 16:00]
+eu por aqui
+
+Braz, [2026.12.28 16:00]
+😃
+
+Mily, [2026.12.28 16:00]
+[ Foto ]
+
+Luisane santos, [2026.12.28 16:00]
+Olá boa tarde
+
+Junior, [2026.12.28 16:00]
+aguardo as informações
+
+edivana, [2026.12.28 16:00]
+[ Foto ]
+
+TIMI, [2026.12.28 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+paka, [2026.12.28 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/666c49233c1ecb952619337533c4e12c4638fcbe164eaaade85cf02d56cd282f.png)
+[Contexto 2](../../assets/originals/5861ae7542423b679e0274de615e26a5b0b61f5b07d631e897f87cf2a0c6e76b.png)
+[Contexto 3](../../assets/originals/6390a4ad63bc9d01a8340f04764a58295e6b200a21e102019078430aeff23069.png)
+[Contexto 4](../../assets/originals/e57fa9cd80946f44934e506a07432d31fc5eb806fdafcdd5a004e74667847750.png)
+[Contexto 5](../../assets/originals/ffa0730245269e9b57efc5170ac9975c968d933b8e3f22b9b368f0f0664ad6c1.png)
+[Contexto 6](../../assets/originals/c89851d5f9401ec34fb013ee825f6c3baf726bc5657157e2546464834c00b7c0.png)
+[Contexto 7](../../assets/originals/fbbd5580dc91c539666b32f96c33fe92279bf7871597f152221bd7a29413094e.png)
+[Contexto 8](../../assets/originals/8597ee33821375295b4c543bfb6bd922275dc57ef141e8cf164430439117a9f6.png)
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/a80ab05c54813f27b38393641e1a49a533ccc859b0623ba0b1a0927ea5042d22.png)
+
+```text
+tom, [2026.12.28 16:00]
+boa tarde
+
+Le, [2026.12.28 16:00]
+[ Foto ]
+
+edivana, [2026.12.28 16:00]
+boa tarde a todos
+
+RRego, [2026.12.28 16:00]
+[ Foto ]
+
+Ivoneide, [2026.12.28 16:00]
+eu por aqui
+
+Braz, [2026.12.28 16:00]
+😃
+
+Mily, [2026.12.28 16:00]
+[ Foto ]
+
+Luisane santos, [2026.12.28 16:00]
+Olá boa tarde
+
+Junior, [2026.12.28 16:00]
+aguardo as informações
+
+edivana, [2026.12.28 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8597ee33821375295b4c543bfb6bd922275dc57ef141e8cf164430439117a9f6.png)
+[Contexto 2](../../assets/originals/13906baa6bdfc9708a0f3f9a4cdb29fec21603811e05d8b2c2f6509dfc624612.png)
+[Contexto 3](../../assets/originals/a79ef297236b6f3144cee3576f6dfc3874ec0bea9ab7af130615e744a6541f81.png)
+[Contexto 4](../../assets/originals/bb09ef753cdcbc53bb26d95d883c7f69d0e46b9652d522a37fe3486237143a04.png)
+[Contexto 5](../../assets/originals/8c27716bda4bab1b5328e066a76a48cf34c9f71322568272e2a8f5c238c4e9b8.png)
+[Contexto 6](../../assets/originals/db1c04149222d7035e76fece8c0fb98a9531cc0776c835e4d5de097dc16b32e6.png)
+[Contexto 7](../../assets/originals/4602f617c4a22fd556a6637515afbab86897baa0c08035109eb605a77181c49e.png)
+[Contexto 8](../../assets/originals/a80ab05c54813f27b38393641e1a49a533ccc859b0623ba0b1a0927ea5042d22.png)
+
