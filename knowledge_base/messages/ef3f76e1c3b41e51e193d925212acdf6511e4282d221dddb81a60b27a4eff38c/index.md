@@ -1986,3 +1986,103 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e5bfa6f8e8d2db08b2b8b786e6feee3c140923df731ac2745afa987c2ff99c46.png)
 [Contexto 9](../../assets/originals/ef677844b5661cc154480bb6dd12f000c8943f869a663f165ce23cf9463c6ba7.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/820233646c36ce1e5fa4b02aa025a6d3077491c79094f4b5b652cf75e135b20c.png)
+
+```text
+Victor De Avila, [2026.12.28 12:02]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:02]
+Ele não está disponível para compra
+
+Marcos, [2026.12.28 12:02]
+[ Foto ]
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:03]
+Qual produto gostaria de comprar?
+
+Victor De Avila, [2026.12.28 12:04]
+Rebuçados de leite
+
+Carolina Costa, [2026.12.28 12:04]
+[ Foto ]
+
+Carolina Costa, [2026.12.28 12:04]
+[ Foto ]
+
+Custódio, [2026.12.28 12:04]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef677844b5661cc154480bb6dd12f000c8943f869a663f165ce23cf9463c6ba7.png)
+[Contexto 2](../../assets/originals/5bffc4a5518b444dd895fd20283fe286f3065575f5032e218514d62b20a84e22.png)
+[Contexto 3](../../assets/originals/83d747dfdc795e84dfedd8928131575cb00d75d4b4a0997ab6c3ac302ecf6160.png)
+[Contexto 4](../../assets/originals/805e60228a185a8c2a16e80935f768a5a32ae7bfe28f371f23d50942e5d099cf.png)
+[Contexto 5](../../assets/originals/ea5be52066344ac65c2dfac6002dc50d58fdff8c40cf424e2ab719dea9f4d9df.png)
+[Contexto 6](../../assets/originals/7d831b2054f8327bc3696ed93974bd92b07d9192508dcd92ad8c9220289ce211.png)
+[Contexto 7](../../assets/originals/d0f7691c845432504881a1133539ef81e70cac7ce626ed71725cf2baab459bce.png)
+[Contexto 8](../../assets/originals/820233646c36ce1e5fa4b02aa025a6d3077491c79094f4b5b652cf75e135b20c.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/c470e0b28c824db809a54c99def0a45ba08fcb0f66ff888f7dabd045b9a45dc7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 12:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa oficialmente!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Victor De Avila, [2026.12.28 12:01]
+Bom dia! Não vejo o pacote de boas vindas na lista de opções
+
+José, [2026.12.28 12:01]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:02]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:02]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:02]
+Ele não está disponível para compra
+
+Marcos, [2026.12.28 12:02]
+[ Foto ]
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/820233646c36ce1e5fa4b02aa025a6d3077491c79094f4b5b652cf75e135b20c.png)
+[Contexto 2](../../assets/originals/b5d6ef576b6e2d8fa6626f21ce75df163765ca9d08ed2373809bddfbcd2cf4ee.png)
+[Contexto 3](../../assets/originals/b90ee1b155eff1637e48ea9c1a71e3fb728f5bdc09125d6d125a4024e2a05106.png)
+[Contexto 4](../../assets/originals/a4a28e9547e37098c160ca377cfcc95b48ec18a0dcb375c271449bad360882ed.png)
+[Contexto 5](../../assets/originals/da56696382ceab5ea5b1a95af9ff033bae04c7ef02f1ec59a1976f099d1588ac.png)
+[Contexto 6](../../assets/originals/08637bc48d2bf6c364ffe7aa43cf78e65f4d269738e722868736b685f6ba4044.png)
+[Contexto 7](../../assets/originals/c8d7ba9ff5cc09f42345bdf83801d652c8b28ed787a4eb1fb41f5141db45e2a6.png)
+[Contexto 8](../../assets/originals/c470e0b28c824db809a54c99def0a45ba08fcb0f66ff888f7dabd045b9a45dc7.png)
+
