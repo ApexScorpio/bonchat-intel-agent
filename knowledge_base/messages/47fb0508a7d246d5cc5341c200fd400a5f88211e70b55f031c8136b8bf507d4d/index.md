@@ -9098,3 +9098,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43aa785b0884f96d391f26156784ad4244cc4c9848f25a70b79b4b22d9049bd6.png)
 [Contexto 8](../../assets/originals/ea10a789f688dbedd68bbff0e6b6a6cd82715c6d841c9a5fae5f49f5d7e12d5b.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/b37302f07c3c380babafb76044f61d17325412ad14250ab72449c10636cafd7f.png)
+
+```text
+Diego, [2026.12.28 12:59]
+[ Foto ]
+
+Inácio, [2026.12.28 13:00]
+[ Foto ]
+
+Inácio, [2026.12.28 13:00]
+[ Foto ]
+
+Inácio, [2026.12.28 13:00]
+Sou o Inácio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Inácio, [2026.12.28 13:01]
+[ Foto ]
+
+Nadisonc7, [2026.12.28 13:01]
+bom dia
+
+bicicleta, [2026.12.28 13:05]
+Bonjour Çava? Gente olha na meus stores, o que tenho feito para nossa TIMI. @leonides_melo, professor Leonidesmelo YouTube. Obrigado 🙏 feliz natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea10a789f688dbedd68bbff0e6b6a6cd82715c6d841c9a5fae5f49f5d7e12d5b.png)
+[Contexto 2](../../assets/originals/14c0a99eb6ea53ab6fbe1910aed2773a48ded11945a06fe21aba90d155e7c705.png)
+[Contexto 3](../../assets/originals/c4b21cc7329de16e305be0477f30ea13851c0372ec31895dbecc5a34fb9a38f1.png)
+[Contexto 4](../../assets/originals/8e2fbc02a3fe7dd89f90a76a0073c21e976685c0004417e441f69b66bdcf1a1b.png)
+[Contexto 5](../../assets/originals/67ee7bc81797bb401ae7e4da559216a93ef4d72ba0fb59fe92c7c0ab54da2060.png)
+[Contexto 6](../../assets/originals/b97e2b2b0b222f3be8bbe9453cbfeaaff76377f3fb4cd7bf9a3bb38f9a842d6e.png)
+[Contexto 7](../../assets/originals/8c49f074dd9be9603eab0dd34603c28a0759dc2d69aa6eb45e276cea8ebc7837.png)
+[Contexto 8](../../assets/originals/4d9b1e08327f27457bbedbdf821a3bbeeec52c5aafdd1c24a4bc2e667df962d3.png)
+[Contexto 9](../../assets/originals/cf4e945b2e0f5b55630f4147e4b26841a7ae8f8782cee21c92585871f9a377f7.png)
+[Contexto 10](../../assets/originals/b37302f07c3c380babafb76044f61d17325412ad14250ab72449c10636cafd7f.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/c8bb9e7737d3c1cb27b4bbb82bb337216e9e78bfe659d034ca9467e2aa9763ff.png)
+
+```text
+TIMI, [2026.12.28 12:55]
+[ Foto ]
+
+TIMI, [2026.12.28 12:55]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Diego, [2026.12.28 12:58]
+olá
+
+Diego, [2026.12.28 12:59]
+[ Foto ]
+
+Inácio, [2026.12.28 13:00]
+[ Foto ]
+
+Inácio, [2026.12.28 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b37302f07c3c380babafb76044f61d17325412ad14250ab72449c10636cafd7f.png)
+[Contexto 2](../../assets/originals/32bfaae927ba8f5f35bcd422b171f5c787f13451a0830defe0109ca150c7f962.png)
+[Contexto 3](../../assets/originals/653fd84165c32473aedd5c7137583b60cdeeebaba68ce97eab523fdbbf8c7712.png)
+[Contexto 4](../../assets/originals/132e6b43a03150d0abdfa80a50607cf395c3af17761b5189b14fa702737b31d8.png)
+[Contexto 5](../../assets/originals/6cbb74ac887b845a7715f4e29b2889612229067ff437937b181cf9f6fde04d4f.png)
+[Contexto 6](../../assets/originals/7f048185efaea84e895ffb2aac42100b6547ed6ea41d70ac4d7f82e731ec3bda.png)
+[Contexto 7](../../assets/originals/81f9282b73c8a8e5597299c91637c1fb320bdfd42108f6561084ccb8edb8ca06.png)
+[Contexto 8](../../assets/originals/c8bb9e7737d3c1cb27b4bbb82bb337216e9e78bfe659d034ca9467e2aa9763ff.png)
+
