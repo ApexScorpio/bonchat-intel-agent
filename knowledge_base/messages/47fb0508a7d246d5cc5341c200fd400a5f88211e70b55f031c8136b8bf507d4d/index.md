@@ -7997,3 +7997,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c8536fb32f32f451c9bfd198ad7e23f3b182cb5723fc6a506fab3379775a47f.png)
 [Contexto 8](../../assets/originals/96705364a6ccb5352dcec34ccf3712245011ff8a27ebac63a718af16745fd104.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/106a5b0215823ce1a5c6df5d0802385ced4ff16fa19a74e208bdedf2d5d634db.png)
+
+```text
+TIMI, [2026.12.28 17:09]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+ana martins, [2026.12.28 17:11]
+[ Vídeo ]
+
+ana martins, [2026.12.28 17:11]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+ana martins, [2026.12.28 17:11]
+[ Vídeo ]
+
+ana martins, [2026.12.28 17:11]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Maurícia, [2026.12.28 17:16]
+[ Foto ]
+
+Maurícia, [2026.12.28 17:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96705364a6ccb5352dcec34ccf3712245011ff8a27ebac63a718af16745fd104.png)
+[Contexto 2](../../assets/originals/3daad03c4a57e0de447a2b4c24a1e290fdb9d1dc665d282aa2628e4a8b09a6d9.png)
+[Contexto 3](../../assets/originals/f0e94388caa2cac7c62042463ed82af8477f2ef4e6eb3166be73187b6e26b342.png)
+[Contexto 4](../../assets/originals/c2febdba206acc85efc3ce3c9665504995e6659775f1dc6208b02c896ac521c5.png)
+[Contexto 5](../../assets/originals/68206781df327a09a4989c1d8815af27a528fc9cddc43be743ca1b625ceb2543.png)
+[Contexto 6](../../assets/originals/9d169655756330f6a710efe5a544b074e879ad5ba88b8d961b0504b99102fc9f.png)
+[Contexto 7](../../assets/originals/1bdaa223bd3dad9d08ff1a8c048a655e0f49cad1c844cea3b07487dc72f6ede0.png)
+[Contexto 8](../../assets/originals/106a5b0215823ce1a5c6df5d0802385ced4ff16fa19a74e208bdedf2d5d634db.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/681007bb2d9658c67f1f679f86e0c382c86c0e76606971dbe8af24d2262b68c0.png)
+
+```text
+ana martins, [2026.12.28 16:52]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+TIMI, [2026.12.28 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:09]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+ana martins, [2026.12.28 17:11]
+[ Vídeo ]
+
+ana martins, [2026.12.28 17:11]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+ana martins, [2026.12.28 17:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/106a5b0215823ce1a5c6df5d0802385ced4ff16fa19a74e208bdedf2d5d634db.png)
+[Contexto 2](../../assets/originals/9527318f0a791dbb6983fa2759915c3b92131a6a8cfca4d2b301b4fc5b2ea6de.png)
+[Contexto 3](../../assets/originals/2bee63108fc8742f50d14e51f5c9f3ddd4f98208177ac1cbb592e8f3f613b9b3.png)
+[Contexto 4](../../assets/originals/7146868310d1be78360276ffaaf10a2527f93bd248f80abf7a9ce40d7f596d2e.png)
+[Contexto 5](../../assets/originals/1b27647e0c8bebb8322ab116717260927d4eacf26fbcc114fc494c2273e66b47.png)
+[Contexto 6](../../assets/originals/d5c28955e176643f29f5e43c0128283563b17477652e8efb7af539b95ab83786.png)
+[Contexto 7](../../assets/originals/6e08d943244479a47ea5dc7489162dd8f5d1597b338c315475100e979b870867.png)
+[Contexto 8](../../assets/originals/681007bb2d9658c67f1f679f86e0c382c86c0e76606971dbe8af24d2262b68c0.png)
+
