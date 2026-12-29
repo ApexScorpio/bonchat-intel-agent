@@ -4994,3 +4994,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ad04ab241ba9a22d0e29a6fd627b22cb075b17507c72b520b0a3841fd5d6cd9.png)
 [Contexto 8](../../assets/originals/3b7ae2909cf57f2033160ec7082444da25258a8ce55ca9129453298c849b083f.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/b7c2936377d1dfcee9c9accadc05b44f1c76f6d3df223be4c84938534d469276.png)
+
+```text
+Helena, [2026.12.28 20:14]
+[ Foto ]
+
+Helena, [2026.12.28 20:14]
+[ Foto ]
+
+Cida, [2026.12.28 20:14]
+É verdade! 👏👏👏👏👏
+
+João Victor, [2026.12.28 20:14]
+boa tarde a todos!!
+
+Vieira, [2026.12.28 20:14]
+boa noite
+
+Francisco, [2026.12.28 20:15]
+Boa noite malta
+
+Luis F., [2026.12.28 20:15]
+Boas
+
+Callifo, [2026.12.28 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b7ae2909cf57f2033160ec7082444da25258a8ce55ca9129453298c849b083f.png)
+[Contexto 2](../../assets/originals/c8f34bcde90a7c99b0aea6197a3b56d42e4a4ebe452050f58b69f10ccaa55ae0.png)
+[Contexto 3](../../assets/originals/60bc737069ef8e850386b9fd0a166ab9d4c9df7c0769cfa6f9a17bfc92e7549f.png)
+[Contexto 4](../../assets/originals/7b61ab8a149ad5ba96a88b7beadf58e3728b463c8fd6bd7a3cc8e007cb032338.png)
+[Contexto 5](../../assets/originals/3a57249ed3736ab38fecf6ae57c667933130cca49f3aa12c76232c1044577322.png)
+[Contexto 6](../../assets/originals/428d27a3ac8b4be776ef11d1d5002b297f59f72d7567b45fa1c11c66225d6759.png)
+[Contexto 7](../../assets/originals/285a88f5f25b5bb952158ecbec57bc1f40c7525be28d70852f16e5a4d2d1e027.png)
+[Contexto 8](../../assets/originals/b7c2936377d1dfcee9c9accadc05b44f1c76f6d3df223be4c84938534d469276.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/14240844da511092c3cbfaf3afce019c98314fa908defa4f155e1272a19ca2ce.png)
+
+```text
+Jamily Nascimento, [2026.12.28 20:11]
+https://www.youtube.com/live/ZN6J6Oi68sE
+
+Naysa, [2026.12.28 20:12]
+Oi a reunião será em qual horário ?
+
+Alexandra, [2026.12.28 20:13]
+21 horas 
+hora de Portugal
+
+VMMW, [2026.12.28 20:13]
+[ Foto ]
+
+Nazária, [2026.12.28 20:13]
+Boa noite hoje não código ?
+
+Yolanda, [2026.12.28 20:14]
+entrem na live do Davidson 
+no you tube está espectacular
+
+Helena, [2026.12.28 20:14]
+[ Foto ]
+
+Helena, [2026.12.28 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba5f13d1c5ee26f202a3b9c42d116f34a644bd813287f46d0d06df8c2125471d.png)
+[Contexto 2](../../assets/originals/46155f199862b061d3480160f007176bc0cbff72356ae659d64b05721f7f7da2.png)
+[Contexto 3](../../assets/originals/208a3a6cd531c3541c811689e67aa928121ea4182b463cd14c8437faac9566ff.png)
+[Contexto 4](../../assets/originals/52ed0143a064f9b2be62dcde4cae403e290adca33f0040f880759407d6960755.png)
+[Contexto 5](../../assets/originals/18dbf786c3be5d668f72754925ace6089f008441605ab7a26e48ebb13a651930.png)
+[Contexto 6](../../assets/originals/4c3af3cf9d4999013b2419f9d844c6e35614f82eccac086e6aee52a4c3b53c2e.png)
+[Contexto 7](../../assets/originals/70db47ce19f74b1df31ed72fe397950bf4f1bce85fa07008d8ed5f9beb8eea1c.png)
+[Contexto 8](../../assets/originals/14240844da511092c3cbfaf3afce019c98314fa908defa4f155e1272a19ca2ce.png)
+
