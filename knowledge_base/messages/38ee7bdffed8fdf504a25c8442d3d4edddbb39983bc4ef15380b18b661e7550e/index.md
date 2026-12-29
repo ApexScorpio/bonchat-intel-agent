@@ -15305,3 +15305,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b13d4d3b231ab3f0af209c4591116539a56efd1fecd1fa4ae39a137502620d48.png)
 [Contexto 8](../../assets/originals/14a8911e06ce3b6e1e53bf9602a8b3275cbf843c87df6645eeb46daf20bc35c3.png)
 
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/757cc15e2e233f0f6c24259a4f82776d7613b6a8a8553af2424c745f4c6e4b94.png)
+
+```text
+Carolina Costa, [2026.12.28 13:32]
+[ Foto ]
+
+Anderson Felipe, [2026.12.28 13:32]
+Tem promoção para novos membros?
+
+Simoes1974, [2026.12.28 13:32]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:32]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+kelsonn, [2026.12.28 13:33]
+[ Foto ]
+
+Thais, [2026.12.28 13:33]
+Não se preocupe, a Timi é muita correta com seus parceiros, as vezes uns demoram um pouco mais que os outros pela alta demanda de pessoas e afazeres, mais pode ter certeza que será reembolsado corretamente, meu gestor James sempre nos passa essa certeza e confiança.
+
+Fénix Infinity, [2026.12.28 13:33]
+Relativamente á sua questão:
+Se falou com o seu gestor antecipadamente e ele aceitou o orçamento.
+Se você depois mostrou a factura recibo.
+Se tirou fotos e fez vídeos das compras e nomeadamente das entregas às pessoas.
+Sim, você tem o direito a receber o combinado com o seu gestor.
+Caso contrário é compreensível que não.
+As regras foram colocadas em todos os grupos enumeras vezes.
+O mesmo se aplica aos Jantares.
+👍🏻😉
+
+Anderson Felipe, [2026.12.28 13:33]
+Teve código da bike?
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c49673e9968db167b90185ce6ed1ca80ef7034980a28b747ab676099b2350f76.png)
+[Contexto 2](../../assets/originals/305958b8177c96556b8fd83caf56bcb828f5a3a3ef047fabe8580b5e2d3f17ae.png)
+[Contexto 3](../../assets/originals/73cdc4e9a4b46988613594bf7aa5888ec9fd829c869815da815def5c4275562c.png)
+[Contexto 4](../../assets/originals/23a461ed05fd052bcf4c419410d821c8f51e081e522924b5d7852185553e4e05.png)
+[Contexto 5](../../assets/originals/37ea914eca374a4eef08b9498761894ee48f024e287052d686637504f0a1dcda.png)
+[Contexto 6](../../assets/originals/415135980629bdf880ae25faa0b55247ce0e25f599f703f04b8a6cbdae0db248.png)
+[Contexto 7](../../assets/originals/ed682cf72569e4f48ecb06d321d3ebb2855983a13327d3018c59dd9c030dd21d.png)
+[Contexto 8](../../assets/originals/757cc15e2e233f0f6c24259a4f82776d7613b6a8a8553af2424c745f4c6e4b94.png)
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/5d40b00b9b2e96fd5e41dde704902408295a0643b93b2509107119195a06c078.png)
+
+```text
+PROSPERA, [2026.12.28 13:28]
+O meu ainda não , o meu gestor James vick me avisou que fará hoje.
+
+PROSPERA, [2026.12.28 13:28]
+Estou em paz
+
+MORETTO, [2026.12.28 13:29]
+Aqui em minha cidade fizemos isso o Juniu; eu e oMarkin....somos da mesma equipe e realizamos essas entregas de presentes
+
+PROSPERA, [2026.12.28 13:29]
+Tivemos a inauguração da loja em Londrina e ele ficou bem ocupado.
+Fará hoje mais conversou e me deu satisfação.
+
+Diane, [2026.12.28 13:31]
+Eu também não estou conseguindo resgatar, esgotou no mesmo instante
+
+Fernando, [2026.12.28 13:31]
+1.02💪😆
+
+Carolina Costa, [2026.12.28 13:32]
+[ Foto ]
+
+Anderson Felipe, [2026.12.28 13:32]
+Tem promoção para novos membros?
+
+Simoes1974, [2026.12.28 13:32]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:32]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+kelsonn, [2026.12.28 13:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/757cc15e2e233f0f6c24259a4f82776d7613b6a8a8553af2424c745f4c6e4b94.png)
+[Contexto 2](../../assets/originals/f463c850af1d8f547aed87380c09eee65fea084fa826eecb7dfca3f446a01de4.png)
+[Contexto 3](../../assets/originals/9d9bfd4fbcd595a1f4776856e4bc4608167dd4ac37d66553c137181b5ccecb29.png)
+[Contexto 4](../../assets/originals/3df078f12d95ddf246b0a76a6acc5321edeae2260e478a0c1422cddeb737d006.png)
+[Contexto 5](../../assets/originals/394015099489b999766a973027ef7a3ffc3d47b41308e8dc68d49366810a6d2e.png)
+[Contexto 6](../../assets/originals/40b7d1d550da94e0eb839aafcf99b97a3fecf3bbd246e489ef4b98472d66d62e.png)
+[Contexto 7](../../assets/originals/105542f25c06df3ff5770b4e1a30fe466f7b1b93a1676ebceaa6baef9e2ff4e9.png)
+[Contexto 8](../../assets/originals/5d40b00b9b2e96fd5e41dde704902408295a0643b93b2509107119195a06c078.png)
+
