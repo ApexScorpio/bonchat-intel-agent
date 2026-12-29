@@ -20541,3 +20541,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc468084e6bf3484f444380669f43ae47908ab5bd9c650bb25d40b3100910860.png)
 [Contexto 8](../../assets/originals/d3bb252cf1d492222361a52c693a6bb934d68e7eb03fe768ecbb082c5211d173.png)
 
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/55939100098fe81c8e4e30fb5b0a714babe7b1d97d48d0eb1c079c5729aaf580.png)
+
+```text
+Simoes1974, [2026.12.28 12:21]
+[ Foto ]
+
+Diana, [2026.12.28 12:23]
+[ Foto ]
+
+MrFrias, [2026.12.28 12:24]
+Bom dia! 
+Estamos em Período de Férias. Encerra hoje. Amanhã os Equipamentos voltam a circular.
+
+MrFrias, [2026.12.28 12:24]
+De nada! igualmente
+
+Fénix Infinity, [2026.12.28 12:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3bb252cf1d492222361a52c693a6bb934d68e7eb03fe768ecbb082c5211d173.png)
+[Contexto 2](../../assets/originals/917de9bd27557eabb60281f356b2146040ca3fbcb8afd41625a6bb5ad9d5c0f4.png)
+[Contexto 3](../../assets/originals/02f974514a7703ba069cf76412982c65faa22a2cc47c9630213e3af4fe7af3f3.png)
+[Contexto 4](../../assets/originals/5f5ae6b23022e06c49abccc91b4f900ba1f9c03bfe2bec8eed2c5e46fccbe111.png)
+[Contexto 5](../../assets/originals/0a5c9aa273cc1cb9f41d2c75c8de7047ae66643228adb22e33be66128a7affbb.png)
+[Contexto 6](../../assets/originals/e7500bf95a3f191bbdee056504b5517668e89ea637ca1ff0999a295630523432.png)
+[Contexto 7](../../assets/originals/0f412ac439313cbbc6d3a6d087d8f59aa56f52e4b23cb560f3c77d1de4206bb9.png)
+[Contexto 8](../../assets/originals/55939100098fe81c8e4e30fb5b0a714babe7b1d97d48d0eb1c079c5729aaf580.png)
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/cee64a8ec3fa2e9cc41855f135e160ee70774104245c466f163410a656025ec2.png)
+
+```text
+Celsa Aragão, [2026.12.28 12:19]
+Sou a Escolástica e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏 sem esquecer da minha orientadora Elsa que se tem desdobrado para me ajudar no assunto em causa.  Obrigada
+
+Natália, [2026.12.28 12:19]
+Bom dia
+
+teixeira, [2026.12.28 12:19]
+ok, muito obrigado pela informação. 
+continuação de boas festas!!!
+
+Marcos, [2026.12.28 12:20]
+[ Foto ]
+
+Simoes1974, [2026.12.28 12:21]
+[ Foto ]
+
+Diana, [2026.12.28 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55939100098fe81c8e4e30fb5b0a714babe7b1d97d48d0eb1c079c5729aaf580.png)
+[Contexto 2](../../assets/originals/1212f03cb1ff4c5623be2c39ea57b43b046ed83083e42ee447137c12baf4dcc7.png)
+[Contexto 3](../../assets/originals/935b909f14bb4816ddf1c919a24aebefd5f621b17361c80833f45479ab67ba3d.png)
+[Contexto 4](../../assets/originals/ec1c544fee686e290c4cf4760d09adf14845c3eb3635702a9936217914dc7ea3.png)
+[Contexto 5](../../assets/originals/ab64d8f11c467e3d694931dd112e297d1972feb35b629f346db91b2dee0afad8.png)
+[Contexto 6](../../assets/originals/07b25aa21bd50178eba9a348b92066e1d22d641af62460cbf273c35261a179e0.png)
+[Contexto 7](../../assets/originals/e4042b13b4bffff16711ed9ead627bef76d097028730c409ca2356bfebc514c3.png)
+[Contexto 8](../../assets/originals/cee64a8ec3fa2e9cc41855f135e160ee70774104245c466f163410a656025ec2.png)
+
