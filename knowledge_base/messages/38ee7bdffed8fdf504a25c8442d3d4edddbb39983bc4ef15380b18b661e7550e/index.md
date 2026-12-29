@@ -15779,3 +15779,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7df8841ec35324778b4a940e6bc9e9f9cd7beeaf9074df6ad0afd6439caf0cf5.png)
 [Contexto 8](../../assets/originals/cc52936e15f70ad7f91e8477a7dbb9a540c3e3fe306f2f72146ba114b590f55a.png)
 
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/2cb6584ebc76b66710d96227309f19b77512d6e53efe13154bb97bd11b177ff0.png)
+
+```text
+Fénix Infinity, [2026.12.28 13:16]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 13:16]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 1,25$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Karollayne, [2026.12.28 13:16]
+não é isso kkkkk, sou nova por aqui ainda não tinha visto alguém ganhar tanto assim com o código
+
+Simoes1974, [2026.12.28 13:17]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:17]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:17]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+MORETTO, [2026.12.28 13:17]
+Ja passei dos 30 USDT só resgatando códigos rssss
+
+kawa, [2026.12.28 13:17]
+[ Arquivo : 1798463812841.jpg ]
+
+kawa, [2026.12.28 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc52936e15f70ad7f91e8477a7dbb9a540c3e3fe306f2f72146ba114b590f55a.png)
+[Contexto 2](../../assets/originals/ac5b0f7d5db8f3935ad990000ee7546627a0a819b0c50cbb247a99037af8183a.png)
+[Contexto 3](../../assets/originals/cc024a81b79d28739fbcaaf43e225d15a065d074b90e986029e114dd927e907d.png)
+[Contexto 4](../../assets/originals/43457f934bf1aa114ddecc032c5504be1fad2a1e9346c8d85786a7e91e54bdfd.png)
+[Contexto 5](../../assets/originals/92d1e7e7a1abe9a5d1eb3cffe5eb2bce95ce536f9f05401e8b47fc57895799c6.png)
+[Contexto 6](../../assets/originals/7773aeb2cc20333861d9b9cd7bc6c2cd449d318f99616a4d4459aaaf14649867.png)
+[Contexto 7](../../assets/originals/d969bed0dab08f0c90843e43f271f1f4dd5b050f3fbd6d47c08372088973a71a.png)
+[Contexto 8](../../assets/originals/2cb6584ebc76b66710d96227309f19b77512d6e53efe13154bb97bd11b177ff0.png)
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/83fffe2de51957b339bd483899c70011f98c40b95922c0d8ec683a9d4b1419af.png)
+
+```text
+Aldegunda, [2026.12.28 13:16]
+[ Foto ]
+
+isabelle, [2026.12.28 13:16]
+bonjour
+
+Yolanda, [2026.12.28 13:16]
+impossível
+
+Galyna, [2026.12.28 13:16]
+parabens!!!voçe ganho 10 usdt.👏👏👏
+
+MORETTO, [2026.12.28 13:16]
+💸💸💸
+
+MORETTO, [2026.12.28 13:16]
+💸💸💸
+
+Aldegunda, [2026.12.28 13:16]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Dalva stehlgens, [2026.12.28 13:16]
+mandou antes do horário e esgotou tão rápido
+
+Fénix Infinity, [2026.12.28 13:16]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 13:16]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar só 1,25$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Karollayne, [2026.12.28 13:16]
+não é isso kkkkk, sou nova por aqui ainda não tinha visto alguém ganhar tanto assim com o código
+
+Simoes1974, [2026.12.28 13:17]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f631efa3fee0f4851c995e645027cdb40d8f1d27d437d38fa55978a6167380c7.png)
+[Contexto 2](../../assets/originals/14914640ecab1289976861297e90b356d7a023cd0ee3418afc250ab6001a4f5e.png)
+[Contexto 3](../../assets/originals/94a70f71396ebd628b48a39b6d79ba31b1b7ab0ed367b9c0c210219477ee3305.png)
+[Contexto 4](../../assets/originals/89206d99be36ed6ab320492f403a9a31efb888840e4c3895718bce2426ed6e21.png)
+[Contexto 5](../../assets/originals/5c2ab6bb632367e294185f4e63e8c68b879f2231b56095fc4b715dc0d15d6a60.png)
+[Contexto 6](../../assets/originals/5e983f0a23ee947044716c86a7d9eba94777c310bc087af919dd67a229456883.png)
+[Contexto 7](../../assets/originals/f863aea1b03f341ef1049469b12f150bf3e9bea9c16eaf30a7f988563c677014.png)
+[Contexto 8](../../assets/originals/83fffe2de51957b339bd483899c70011f98c40b95922c0d8ec683a9d4b1419af.png)
+
