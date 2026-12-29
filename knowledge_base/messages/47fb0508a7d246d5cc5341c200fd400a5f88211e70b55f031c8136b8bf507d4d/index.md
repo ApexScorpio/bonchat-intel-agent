@@ -3093,3 +3093,107 @@ Capturas adicionais deste lote:
 [Contexto 3](../../assets/originals/a209d2895db853c7b7fef317197bc3e90c6f81ad7c0e61aa9a47a674107b1112.png)
 [Contexto 4](../../assets/originals/80a1de65be87f4eb34f9c8a1c85d1e2bc016f3cafc93d6f5cad4f054da17d1a9.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/a97b08a8a5ec3b38ff55cf2263d75b0c65895aa28f13a0229d5cca76f9826782.png)
+
+```text
+Theodore, [2026.12.28 21:36]
+É este o verdadeiro sentido de eu definir este objetivo: não é fazer com que uns poucos responsáveis obtenham mais recompensas, mas sim fazer com que mais membros cresçam e que os frutos do desenvolvimento da equipa beneficiem mais pessoas.
+
+Theodore, [2026.12.28 21:36]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:36]
+Caros parceiros, 2026 está prestes a terminar, mas o desenvolvimento da equipa não vai parar só porque um ano acaba.
+
+Theodore, [2026.12.28 21:37]
+Este ano, ainda temos o tempo final para lutar pelas honras anuais; no próximo ano, precisamos ainda mais de olhar para longe, estabelecer um sistema de formação mais completo, formar mais responsáveis excelentes e dar a cada membro disposto a esforçar-se a oportunidade de melhorar.
+
+Theodore, [2026.12.28 21:37]
+Eu luto pelo prémio de Melhor Gestor do Ano porque espero conquistar uma honra para a equipa; estou disposto a retribuir à equipa porque espero que mais parceiros recebam apoio; e proponho o objetivo de desenvolvimento para 2027 porque também espero ver mais membros crescerem verdadeiramente, em vez de a equipa ficar apenas à superfície do aumento do número de pessoas.
+
+Theodore, [2026.12.28 21:38]
+Claro que estes objetivos precisam todos de participar em conjunto.
+
+Theodore, [2026.12.28 21:38]
+Espero que a futura equipa TIMI não seja uma equipa impulsionada apenas por umas poucas pessoas, mas sim uma equipa em que cada responsável esteja disposto a assumir responsabilidades, cada membro possa receber o apoio que merece e todos possam aprender uns com os outros e progredir em conjunto.
+
+Theodore, [2026.12.28 21:38]
+Por fim, quero deixar-vos uma frase:
+
+Theodore, [2026.12.28 21:38]
+O esforço de uma pessoa pode decidir o seu próprio ponto de partida; a responsabilidade e a colaboração de um grupo é que podem decidir até onde uma equipa consegue ir.
+
+Theodore, [2026.12.28 21:39]
+Em 2026, vamos fazer bem o sprint final e lutar pelas honras que nos pertencem; em 2027, vamos centrar-nos na formação de talentos, na gestão de equipas e no desenvolvimento a longo prazo.
+
+Theodore, [2026.12.28 21:39]
+Espero que todos não só cumpram os objetivos juntos, mas também possam crescer juntos e criar juntos um futuro melhor.
+
+Theodore, [2026.12.28 21:40]
+Obrigado a todos! A reunião de hoje à noite termina aqui. Daqui a cinco minutos vou enviar novamente uma recompensa de sorte. Quem tiver o número terminado em 68, lembre-se de tirar uma captura de ecrã e vir ter comigo para receber um prémio de perfume.
+
+Theodore, [2026.12.28 21:45]
+Código da sorte: 841022
+
+Theodore, [2026.12.28 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22298658e47019a22436854901977267f0b69da61c6cbbf50f01eb72d48258ae.png)
+[Contexto 2](../../assets/originals/019ca6307425683116257b0e903c85c3202c1d16c8643a798e01ba5ba20d5955.png)
+[Contexto 3](../../assets/originals/cb2d80de4d63ce9aec43703b80d1b3ed0e182634872b97ca8ddedefa1668ebe6.png)
+[Contexto 4](../../assets/originals/ece7df9a186291a24cc3dc8283f9944f00f9e5831d82f28be3e9dfdead5ccce4.png)
+[Contexto 5](../../assets/originals/a150bbe9d36b26c636d3ff92755a917bce92d1902e34136bebeccaf68cf2adfe.png)
+[Contexto 6](../../assets/originals/3f6cb07988d06ccd4fb31c1b6ab0cfad05a0997ef53635b5830bb51826edabd5.png)
+[Contexto 7](../../assets/originals/a77ba1b6b0897d742381ce8c351632ed7b71397dfc58b174228f8d5db7cb122c.png)
+[Contexto 8](../../assets/originals/a97b08a8a5ec3b38ff55cf2263d75b0c65895aa28f13a0229d5cca76f9826782.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/5895119b08cf94b1d3bbe990c4c5c46a43d3b3b85416d0b68cc9e369c0ecc0a7.png)
+
+```text
+Theodore, [2026.12.28 21:33]
+Para alcançar este objetivo, não basta prestar atenção ao número de pessoas da equipa; é ainda mais necessário melhorar os mecanismos de formação e formar responsáveis capazes de gerir a equipa de forma independente. Cada responsável deve elaborar um plano de desenvolvimento, acompanhar continuamente a situação real dos membros, ajudá-los a melhorar as suas capacidades e prestar atenção ao rendimento real, aos custos operacionais e à sustentabilidade do desenvolvimento.
+
+Theodore, [2026.12.28 21:34]
+Em 2027, também vamos estabelecer mais centros de formação em lojas de experiência, para que mais parceiros excelentes partilhem experiências, os membros com dificuldades recebam orientação e as pessoas com potencial tenham mais oportunidades de crescimento.
+
+Theodore, [2026.12.28 21:34]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:34]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:35]
+Espero que, até ao final de 2027, não vejamos apenas a expansão da escala da equipa, mas sim cada vez mais parceiros com capacidade de desenvolvimento independente, e que pelo menos mais de metade dos membros da equipa tenha feito progressos substanciais em direção ao objetivo de um rendimento líquido estável superior a 2.500 euros por mês.
+
+Theodore, [2026.12.28 21:36]
+É este o verdadeiro sentido de eu definir este objetivo: não é fazer com que uns poucos responsáveis obtenham mais recompensas, mas sim fazer com que mais membros cresçam e que os frutos do desenvolvimento da equipa beneficiem mais pessoas.
+
+Theodore, [2026.12.28 21:36]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:36]
+Caros parceiros, 2026 está prestes a terminar, mas o desenvolvimento da equipa não vai parar só porque um ano acaba.
+
+Theodore, [2026.12.28 21:37]
+Este ano, ainda temos o tempo final para lutar pelas honras anuais; no próximo ano, precisamos ainda mais de olhar para longe, estabelecer um sistema de formação mais completo, formar mais responsáveis excelentes e dar a cada membro disposto a esforçar-se a oportunidade de melhorar.
+
+Theodore, [2026.12.28 21:37]
+Eu luto pelo prémio de Melhor Gestor do Ano porque espero conquistar uma honra para a equipa; estou disposto a retribuir à equipa porque espero que mais parceiros recebam apoio; e proponho o objetivo de desenvolvimento para 2027 porque também espero ver mais membros crescerem verdadeiramente, em vez de a equipa ficar apenas à superfície do aumento do número de pessoas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a97b08a8a5ec3b38ff55cf2263d75b0c65895aa28f13a0229d5cca76f9826782.png)
+[Contexto 2](../../assets/originals/f805870415ce4f5af65e4b3cecbebda0e474758a96643a843dc1b1860839860f.png)
+[Contexto 3](../../assets/originals/5fdcc0a8526f1bf05f8e5398001c997490fe60e1d5404942ffb22e03efae8964.png)
+[Contexto 4](../../assets/originals/9b659366b56d8a82f0bbaaf391756552f717f48d3fb4d9cc0fcf83c42dc635b3.png)
+[Contexto 5](../../assets/originals/1e24702ba37191ee79718bb07601bbe7c3c05a1ba3cfb5298e18c2ee2e45af4e.png)
+[Contexto 6](../../assets/originals/522987895329811bf819d143dabe66298acf11fe25c8d086b2eb6346418aff06.png)
+[Contexto 7](../../assets/originals/f10a3d4bdbf4428b862458698f1f20ffb06c9cbaa890522b2f71d62511959ca3.png)
+[Contexto 8](../../assets/originals/5895119b08cf94b1d3bbe990c4c5c46a43d3b3b85416d0b68cc9e369c0ecc0a7.png)
+
