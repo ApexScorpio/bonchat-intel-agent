@@ -1853,3 +1853,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f09359413ac0ec8660c8518b3af9a38abbfea8c051b067640835ca21a13b9a4d.png)
 [Contexto 8](../../assets/originals/617a5e5b278809c06d6cc110dba094b657d857a08f082bf5c0d116806ad404ea.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/71c35519a115a5eec46df51821341fbddf5e7336191881e196b113749924b248.png)
+
+```text
+Nando, [2026.12.28 21:29]
+presente
+
+Neves, [2026.12.28 21:30]
+é normal isto acontecer, já aconteceu comigo por não saber e ser nova na TIMI, mas esses códigos só podem ser usados por os membros do gestor que o fornece na reunião
+
+João, [2026.12.28 21:30]
+boa noite
+
+Carlos Leituga, [2026.12.28 21:30]
+Ensinem não julguem nem todos sabem que n se pode partilhar codigos entre equipas.
+
+TIMI, [2026.12.28 21:30]
+[ Foto ]
+
+TIMI, [2026.12.28 21:30]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+Iacuba, [2026.12.28 21:31]
+Obrigado
+
+layse Amanda, [2026.12.28 21:31]
+presente
+
+flavia, [2026.12.28 21:31]
+eu não sabia só queria ajudar vcs
+
+Jordana, [2026.12.28 21:31]
+Boa noite
+
+Neves, [2026.12.28 21:32]
+não coloques aqui os códigos que são fornecidos nas reuniões, qualquer dúvida que tenhas pergunta .
+estamos aqui para ajudar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/617a5e5b278809c06d6cc110dba094b657d857a08f082bf5c0d116806ad404ea.png)
+[Contexto 2](../../assets/originals/8ddc3e49710c34d529524a04e26cc47a48ffae8f2fa455ff9997f03aee7b3c47.png)
+[Contexto 3](../../assets/originals/decf553a233096f36b2dfe2044c3a1d4a415d87ab20c97ecfa0d1c59d42cb4a2.png)
+[Contexto 4](../../assets/originals/ef55974f21ecec001e71a49e570593f09b0ec3db5c492ca79896d7819e26a0cb.png)
+[Contexto 5](../../assets/originals/9ecf48d9a4d5a0e00ad3285f625a6964adb88f6c001acf2b6ed4b08ac73c7295.png)
+[Contexto 6](../../assets/originals/17aa07f9e5bc7cd67c6f5e13d4aa085fbef61cdce1fd5656d17688be08a4a8e5.png)
+[Contexto 7](../../assets/originals/b9c486c57505268eaac55f767253a7dfa4ecadc86c7928b068c3a088c5f58c52.png)
+[Contexto 8](../../assets/originals/71c35519a115a5eec46df51821341fbddf5e7336191881e196b113749924b248.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c0e83fed21a2f910412153130c792d4a5dd9da05dbd587a497d9651f018e0e93.png)
+
+```text
+Amadeu, [2026.12.28 21:27]
+[ Foto ]
+
+iris, [2026.12.28 21:27]
+o código é pra equipa do theodore, somente quem esta ver a reunião, que pode utilizar. e é desnecessário mostrar valor.
+
+Amadeu, [2026.12.28 21:27]
+Obrigado TIMI obrigado ao gestor 😁😁
+
+Yolanda, [2026.12.28 21:28]
+aqueles que partilhar o código da reunião irá ter penalização
+
+Victor De Avila, [2026.12.28 21:28]
+Que exagero
+
+Afonso Manuel, [2026.12.28 21:28]
+Boa noite a todos
+
+Martins, [2026.12.28 21:28]
+Não e exagero. o código era só para o grupo arca de noe n35
+
+Douglas Camilo, [2026.12.28 21:29]
+acredito que ela não sabia, já cometi esse erro antes por não saber que era exclusivo da reunião
+
+Valquria, [2026.12.28 21:29]
+Boa noite
+
+Filipe, [2026.12.28 21:29]
+sao regras!
+
+divina silva, [2026.12.28 21:29]
+Que legal
+
+Nando, [2026.12.28 21:29]
+presente
+
+Neves, [2026.12.28 21:30]
+é normal isto acontecer, já aconteceu comigo por não saber e ser nova na TIMI, mas esses códigos só podem ser usados por os membros do gestor que o fornece na reunião
+
+João, [2026.12.28 21:30]
+boa noite
+
+Carlos Leituga, [2026.12.28 21:30]
+Ensinem não julguem nem todos sabem que n se pode partilhar codigos entre equipas.
+
+TIMI, [2026.12.28 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71c35519a115a5eec46df51821341fbddf5e7336191881e196b113749924b248.png)
+[Contexto 2](../../assets/originals/fc3665ceae32ef77784d83150fee8c450010d737575f00bc57040b9c8ae87f54.png)
+[Contexto 3](../../assets/originals/b8f997cd7874b1dcf4a6e1c374e988e1eb201ab53e804c7b3711cea6ec995c93.png)
+[Contexto 4](../../assets/originals/826f115221394c335ee346ceba34046f2204843720af4da49cfc5b59403e28a8.png)
+[Contexto 5](../../assets/originals/0585171ada5c3ba829786a6ec2ced1dd64995fff14a44364a02e944b8c7def6b.png)
+[Contexto 6](../../assets/originals/186044b2b2c5a53b854260e23a194a8e5eb570e69ee1a40590f7997e13ba1ae8.png)
+[Contexto 7](../../assets/originals/fa3f6003616d14033c09ba8d3e65c3881548474d9a1b4d4c20f5dd25ca9553cf.png)
+[Contexto 8](../../assets/originals/c0e83fed21a2f910412153130c792d4a5dd9da05dbd587a497d9651f018e0e93.png)
+
