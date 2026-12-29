@@ -6272,3 +6272,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8e4268e305080455efc80b45c5d1dae6bf4a9951fdd0f954bc8a28119263ce1b.png)
 [Contexto 8](../../assets/originals/afc01114c3f12f360619d89b7cbd82c505916fc7ff5862cedc6cf50dd6cec7c1.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/70a71c655673f2e693228c09427a834118fe07aa0a98e87658f301729b1b9edc.png)
+
+```text
+TIMI, [2026.12.28 19:04]
+[ Foto ]
+
+TIMI, [2026.12.28 19:04]
+🎄 Vamos receber este maravilhoso Natal com gratidão e amor!
+
+🎉Ofereçam aos amigos à nossa volta um presente natalício cheio de bênçãos!
+
+❤️ Que o calor da TIMI seja a mais bela paisagem nas festas de todos!
+
+Juliana Fernandes, [2026.12.28 19:09]
+Boa noite
+
+Carla, [2026.12.28 19:09]
+😀
+
+Miguel, [2026.12.28 19:10]
+[ Vídeo ]
+
+Daniel Maia, [2026.12.28 19:11]
+boa noite hoje não há código?
+
+Miguel, [2026.12.28 19:11]
+Sou o Miguel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 795 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Leopoldino Matranga, [2026.12.28 19:12]
+[ Foto ]
+
+Deia, [2026.12.28 19:15]
+parabéns!!!
+
+Georgina, [2026.12.28 19:16]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8367696f0197f35af32693f4f683581b4d44aa45fd87560f7e9571703182c525.png)
+[Contexto 2](../../assets/originals/61ea6f144308c25b14cd530b0a561e7706cdda85ee50141ee28169129eefb628.png)
+[Contexto 3](../../assets/originals/ed8dd96b895cf0c636eabc72c49e8c4ef838ca4e9800d4f8663f4a71fcef60b7.png)
+[Contexto 4](../../assets/originals/2bba53820c3737f6079d7d97a2746447252ba4fb043c8fac372a99185d75d40f.png)
+[Contexto 5](../../assets/originals/18d5d9ff58a0ff8abf5e02df189917bbcd3d10258e3187c6c4b495620b29bb44.png)
+[Contexto 6](../../assets/originals/f96941cbf3a4a450bc4930d5ea680df83ac152e84eae6ec6da68d61c3f537ee2.png)
+[Contexto 7](../../assets/originals/9e218cf42afec4bdb4f3d382b915539062fd535f3f451c9e82f31f224c4735c0.png)
+[Contexto 8](../../assets/originals/70a71c655673f2e693228c09427a834118fe07aa0a98e87658f301729b1b9edc.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/42c04f2f8a8224a948801273d53e2f258876117804441a486e549218d52885a4.png)
+
+```text
+Miguel, [2026.12.28 19:01]
+[ Foto ]
+
+Miguel, [2026.12.28 19:01]
+Consegui ajudar o meu amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI.
+
+Yolanda, [2026.12.28 19:02]
+parabéns
+
+Miguel, [2026.12.28 19:02]
+[ Foto ]
+
+TIMI, [2026.12.28 19:04]
+[ Foto ]
+
+TIMI, [2026.12.28 19:04]
+🎄 Vamos receber este maravilhoso Natal com gratidão e amor!
+
+🎉Ofereçam aos amigos à nossa volta um presente natalício cheio de bênçãos!
+
+❤️ Que o calor da TIMI seja a mais bela paisagem nas festas de todos!
+
+Juliana Fernandes, [2026.12.28 19:09]
+Boa noite
+
+Carla, [2026.12.28 19:09]
+😀
+
+Miguel, [2026.12.28 19:10]
+[ Vídeo ]
+
+Daniel Maia, [2026.12.28 19:11]
+boa noite hoje não há código?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30f522d7fa3fe929c62b70ce09c18cffc2d633b482c5e9b6eacdd8e5fbb3d87b.png)
+[Contexto 2](../../assets/originals/4ee9310512ed8d60f4325e0d5fd0566d0d7a6693f54a1afd3967cd2717b7a416.png)
+[Contexto 3](../../assets/originals/316c27d9802d86df25334923de92f017aeeb6e8e8d98e9461ac065e9cb69ed85.png)
+[Contexto 4](../../assets/originals/de6fc3fda6cb19a1c115136bec1e2b09282c77afc4264a8ccf5ab613d2093bf4.png)
+[Contexto 5](../../assets/originals/ff7a7e0dca6df7347d53bf44d6eaf9f512735de81db437931275a7acf3252a15.png)
+[Contexto 6](../../assets/originals/439fa2396675d95551c78c204fc34abeb8f9b2af46d6fafb9ba2b29d8011a9d7.png)
+[Contexto 7](../../assets/originals/a566d692d06e5cf2055d62a6964c16a4c9059c645643846fba37f732c9062d51.png)
+[Contexto 8](../../assets/originals/3ff9976e0b45f0edc6fb029c50fed56c9734ec1c5bb9a63a6f5070022f69391e.png)
+[Contexto 9](../../assets/originals/c771980a57f82953932718022e444e04172bf3d84140c1abbdda6a4a6e18d908.png)
+[Contexto 10](../../assets/originals/f8ca778cf1661dd185a1f9137ffb522927fe3662e13c18a10ab2c00b229ebbd1.png)
+[Contexto 11](../../assets/originals/42c04f2f8a8224a948801273d53e2f258876117804441a486e549218d52885a4.png)
+
