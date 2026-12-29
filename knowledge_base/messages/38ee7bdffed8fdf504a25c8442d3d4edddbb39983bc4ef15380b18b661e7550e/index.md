@@ -13929,3 +13929,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/929b6f08562a76f945f78c4fa40d6b42839b35e3d14f09e18ff04c0675403f84.png)
 [Contexto 8](../../assets/originals/b74eebddb3c07089b25d35b6e40d5b5b3691bc359f814520921b1dcb8bd54579.png)
 
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/e6fb3f71f8848f9143e39766ee54eed28e0b3011094b41eac8018a7dd20cacc3.png)
+
+```text
+Norberto, [2026.12.28 15:00]
+[ Foto ]
+
+Norberto, [2026.12.28 15:01]
+Convidei um amigo para comprar o equipamento T5 e assim recebo 405 USDT de recompensa de convite e ainda posso participar no sorteio
+
+Fatima Vicente, [2026.12.28 15:02]
+[ Foto ]
+
+Norberto, [2026.12.28 15:02]
+[ Foto ]
+
+Lameira, [2026.12.28 15:03]
+[ Foto ]
+
+edivana, [2026.12.28 15:05]
+ok
+
+Norberto, [2026.12.28 15:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6e9bdb95fae76664ca1950f22c61d53828a69ccd67ab0c4b8b186d6f350547a.png)
+[Contexto 2](../../assets/originals/992bc11d8c0ca028431dd2c192f6eebde7a9be7c012f45fc63444cc81af15da7.png)
+[Contexto 3](../../assets/originals/4c7d49c103cfe2ef5796ef85253c186fc924bf1bf35e049ea0beff558cc9faa9.png)
+[Contexto 4](../../assets/originals/be329e5d78371530c6effbc638ca003cad49aad34afb8243fad310a74724c16e.png)
+[Contexto 5](../../assets/originals/765c6bee1b2a9c105640b8001b10d1620cb6a47ec894e022b71c83a8d6c19099.png)
+[Contexto 6](../../assets/originals/9ed5b5e42ba0b94f91b9ad0d9ed443ebfd2a1a1fa9f19b1cbebe03be578a789d.png)
+[Contexto 7](../../assets/originals/130505d94d6e0ab35c64cb0525cda43f9833858be7d1b4bd3d3768d0e3b98a79.png)
+[Contexto 8](../../assets/originals/e6fb3f71f8848f9143e39766ee54eed28e0b3011094b41eac8018a7dd20cacc3.png)
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/6092a1d457fac5ea832cd401016c632a25819651a87c33c2e69c8ad888d86a7c.png)
+
+```text
+TIMI, [2026.12.28 14:55]
+[ Foto ]
+
+TIMI, [2026.12.28 14:55]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Norberto, [2026.12.28 15:00]
+[ Foto ]
+
+Norberto, [2026.12.28 15:01]
+Convidei um amigo para comprar o equipamento T5 e assim recebo 405 USDT de recompensa de convite e ainda posso participar no sorteio
+
+Fatima Vicente, [2026.12.28 15:02]
+[ Foto ]
+
+Norberto, [2026.12.28 15:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6fb3f71f8848f9143e39766ee54eed28e0b3011094b41eac8018a7dd20cacc3.png)
+[Contexto 2](../../assets/originals/f53f56ca18c12700071c452ec1066d8ec042b44d8d3f8f1307df540d1f0fd133.png)
+[Contexto 3](../../assets/originals/2b7cc70884f0470547e378ae9f73361af6af711979e7e0664e111a4f09cf4ffd.png)
+[Contexto 4](../../assets/originals/1b4dc512451651dfce53eb6863355cec65b22be5b024d20691ff0fea73e7b4a5.png)
+[Contexto 5](../../assets/originals/290b1f54f39627296f79fa12f47e0216efdb0cdbe15e2d1cc17e71dbaed9f9ec.png)
+[Contexto 6](../../assets/originals/c41a6034061220e60571a5d032cc8ffcc4bb9e5b76618468227feec66223c3d7.png)
+[Contexto 7](../../assets/originals/dd3f2868ad5dbfae2e802f112811faefc0a68a71da507aee3a940e2a8eb1fb15.png)
+[Contexto 8](../../assets/originals/6092a1d457fac5ea832cd401016c632a25819651a87c33c2e69c8ad888d86a7c.png)
+
