@@ -15426,3 +15426,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/105542f25c06df3ff5770b4e1a30fe466f7b1b93a1676ebceaa6baef9e2ff4e9.png)
 [Contexto 8](../../assets/originals/5d40b00b9b2e96fd5e41dde704902408295a0643b93b2509107119195a06c078.png)
 
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/f4d0309dcf7c44634fdcf3a9dbff6ddab1d8816caf135378c7087a7c3c882f49.png)
+
+```text
+Fátima Pires, [2026.12.28 13:25]
+Parece que estás na TIMI há pouco tempo por isso é que fizeste essa pergunta
+
+Neves, [2026.12.28 13:26]
+eu já
+
+kelsonn, [2026.12.28 13:27]
+[ Foto ]
+
+Murilo Olympio, [2026.12.28 13:27]
+Eu já fui também
+
+Denise, [2026.12.28 13:27]
+bom dia a todos
+
+Neves, [2026.12.28 13:27]
+faz o pedido de reembolso ao teu gestor, ele irá reembolsar
+
+PROSPERA, [2026.12.28 13:28]
+O meu ainda não , o meu gestor James vick me avisou que fará hoje.
+
+PROSPERA, [2026.12.28 13:28]
+Estou em paz
+
+MORETTO, [2026.12.28 13:29]
+Aqui em minha cidade fizemos isso o Juniu; eu e oMarkin....somos da mesma equipe e realizamos essas entregas de presentes
+
+PROSPERA, [2026.12.28 13:29]
+Tivemos a inauguração da loja em Londrina e ele ficou bem ocupado.
+Fará hoje mais conversou e me deu satisfação.
+
+Diane, [2026.12.28 13:31]
+Eu também não estou conseguindo resgatar, esgotou no mesmo instante
+
+Fernando, [2026.12.28 13:31]
+1.02💪😆
+
+Carolina Costa, [2026.12.28 13:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d40b00b9b2e96fd5e41dde704902408295a0643b93b2509107119195a06c078.png)
+[Contexto 2](../../assets/originals/16f0e815e0f37484c17d3e29c4cfb3496626708bda4b1ba1b94555bf9848f1ab.png)
+[Contexto 3](../../assets/originals/76118ccddfdad95a1219732ee61575a1d86372ad475991145b79b38a122006b6.png)
+[Contexto 4](../../assets/originals/6e9900ed0c52951b4c54835d50cf3b94a3fff505e3b228a3681241b11b369e9f.png)
+[Contexto 5](../../assets/originals/f6b2e9208f403d1d14d6d4faa984719f02c9e1353a61afa908175119029dc713.png)
+[Contexto 6](../../assets/originals/0b5ea686fde66e2f3fd2f5485e0067fedb74162a1e76f9bfdf46aa38df885c32.png)
+[Contexto 7](../../assets/originals/0c0cf0796373ca169e71387634d09d7945c665fe95089b2caf38be600c575dc3.png)
+[Contexto 8](../../assets/originals/f4d0309dcf7c44634fdcf3a9dbff6ddab1d8816caf135378c7087a7c3c882f49.png)
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/e3174b53d121ce6166cd88cdccfa1b20f994fe7864c948676a6721b3f449e8e0.png)
+
+```text
+LUZ, [2026.12.28 13:21]
+não foi dessa vez
+
+ARL &ALA&JP, [2026.12.28 13:21]
+creio que até mais rápido que isso
+
+Ricardo, [2026.12.28 13:21]
+[ Foto ]
+
+Galyna, [2026.12.28 13:22]
+Pessoal, quero partilhar o meu resultado convosco! 😊 Este é o meu ganho pessoal através dos códigos Sorte. Partilho este vídeo para que vejam que realmente funciona! ❤️⤵️⤵️
+
+Galyna, [2026.12.28 13:22]
+[ Vídeo ]
+
+Heron Fontes, [2026.12.28 13:23]
+Boa tarde..
+
+Heron Fontes, [2026.12.28 13:24]
+Tenho uma dúvida : Todos que foram orientados a comprar prendas e oferece a familiares e amigos já forma reembolsados ? 🤔
+
+Fátima Pires, [2026.12.28 13:25]
+Parece que estás na TIMI há pouco tempo por isso é que fizeste essa pergunta
+
+Neves, [2026.12.28 13:26]
+eu já
+
+kelsonn, [2026.12.28 13:27]
+[ Foto ]
+
+Murilo Olympio, [2026.12.28 13:27]
+Eu já fui também
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcf1e849833b1c2460b5579ecf0bd4013e4888a48372e6c1ff17e4375ec77c9a.png)
+[Contexto 2](../../assets/originals/00fc2fa66cebe99305869e3ec0eff97a6fd5c7f778ca1f102ff885588ca2936f.png)
+[Contexto 3](../../assets/originals/5abddaacad46c90b46bd3b29f06eca717a4c8415bdd2865dbe66559ebd94c7bb.png)
+[Contexto 4](../../assets/originals/5881147be4da8ed53979e48c3e4e74ec5bd4c77491e9c6044b709a63ef05a28d.png)
+[Contexto 5](../../assets/originals/09984cdc95ee422686bc0f7fcf231f58aff234005cdb5fa171fe0715565d1bcf.png)
+[Contexto 6](../../assets/originals/1890cee4d463997e3365e571eccdcbaeb42a044427d007fd96a684105cc67e34.png)
+[Contexto 7](../../assets/originals/e2114267e697f03d4b0cf6cd52eada8bdae11db0725ba9fc725ca5316d130d09.png)
+[Contexto 8](../../assets/originals/e3174b53d121ce6166cd88cdccfa1b20f994fe7864c948676a6721b3f449e8e0.png)
+
