@@ -20981,3 +20981,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef34e38e43ce45cfde3bc287e9f814048ce1af8b590644cd5a916c1ae5e2df32.png)
 [Contexto 8](../../assets/originals/d83395d09e1ca76b18eca48582c28574b54228490201ee678e0a5cc943698a77.png)
 
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/5a4beec5bbf4fe56fba16b704cf31f8794485d523677a6b059441fc17ca6c974.png)
+
+```text
+Joana Assistente, [2026.12.28 11:58]
+[ Foto ]
+
+FerMatos, [2026.12.28 11:58]
+[ Foto ]
+
+conceição Portugal, [2026.12.28 11:59]
+[ Foto ]
+
+ionica, [2026.12.28 11:59]
+Porque não tem código hoje
+
+Elaine, [2026.12.28 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d83395d09e1ca76b18eca48582c28574b54228490201ee678e0a5cc943698a77.png)
+[Contexto 2](../../assets/originals/94cf9ec66992ca0186ac577e456e8b8a1d9cdaa4d9f4327e3585106517c95985.png)
+[Contexto 3](../../assets/originals/f0bef7a3b42097c0ada842e62ff37957a5db4caa3d97ea4f5a3ea6fbbf4d0361.png)
+[Contexto 4](../../assets/originals/8d51b64157f2ae9e22944c7c4107394a477a9fdab9329d33a996d938e7828e76.png)
+[Contexto 5](../../assets/originals/d2d151cc11d1265273586b59445c4bb7358c6086fd588e8824a42ff7f94afef5.png)
+[Contexto 6](../../assets/originals/872ce0b5d7c9455a2cddcb53791d236e88f3c072999849d1e3814491c46badc5.png)
+[Contexto 7](../../assets/originals/fe39bca5118d578172a6ecacf46c40b9ef203322dadaaeb82f5a6601bb2af0ff.png)
+[Contexto 8](../../assets/originals/5a4beec5bbf4fe56fba16b704cf31f8794485d523677a6b059441fc17ca6c974.png)
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/83ad908d707726d057d767cc5c205c29871289f6ebe58eb33a9dfb0226dcd3a5.png)
+
+```text
+Escolástica, [2026.12.28 11:56]
+Sou a Escolástica e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+jonhyzao, [2026.12.28 11:56]
+alguem sabe do codigo?
+
+Fénix Infinity, [2026.12.28 11:56]
+Bom dia Jonhy
+Não.
+Hoje não tem código.
+
+Joana Assistente, [2026.12.28 11:57]
+[ Foto ]
+
+Joana Assistente, [2026.12.28 11:58]
+[ Foto ]
+
+FerMatos, [2026.12.28 11:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48cb6aa94932ff5face4d33b7740c0b40d21220f53c37af0740c0a892dd85999.png)
+[Contexto 2](../../assets/originals/9435e7efd8cc251409fa67c6b9ec341374b93d8caf6c1c243239131d80ffcdfb.png)
+[Contexto 3](../../assets/originals/a928ab520b62f4f56cbc0ffcb9a530227fdeff00d631d4bf5c5e4c38041f9807.png)
+[Contexto 4](../../assets/originals/e6623121a8c3d7e508bdbaf127b67e0bec3405c8b5d8b235d84e27331c0689bf.png)
+[Contexto 5](../../assets/originals/a7e92ec8ba3ca057ac79edf2bc5c2640039e0fa69ccbbbab486251c478cb7da2.png)
+[Contexto 6](../../assets/originals/713d375f0aa36c118913435b50ba9d8956b8b296b19852ec522f0ac32de52178.png)
+[Contexto 7](../../assets/originals/e77126f3dc112bdcc2de53f27ac0a09fc8d31c65ecf9a22e6f512b649c81745e.png)
+[Contexto 8](../../assets/originals/83ad908d707726d057d767cc5c205c29871289f6ebe58eb33a9dfb0226dcd3a5.png)
+
