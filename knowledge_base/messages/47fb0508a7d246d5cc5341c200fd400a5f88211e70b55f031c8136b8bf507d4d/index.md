@@ -5859,3 +5859,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/066f9e77783f2af80e34fd70b0580925d2534682e1d05fb31dd0d81329d4c6c8.png)
 [Contexto 8](../../assets/originals/7fa500e449537822a9ad71bba0d6b36436dff2973c6e37cebce7a02609969ba4.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/f24331e6538b0c540f03fe6c6f995b57d21aa841b092e9bb4db20bbbafc2f5e7.png)
+
+```text
+carinacortez, [2026.12.28 20:49]
+boa noite
+
+Luisa, [2026.12.28 20:50]
+Boa noite
+
+Nuno Soares, [2026.12.28 20:50]
+presente para a reunião
+
+Iwurgue, [2026.12.28 20:50]
+presente
+
+Regina Marcelo, [2026.12.28 20:50]
+[ Foto ]
+
+FabioPires, [2026.12.28 20:50]
+Boa noite a todos
+
+Diego, [2026.12.28 20:50]
+presente
+
+Rodrigues, [2026.12.28 20:50]
+presente
+
+Maria, [2026.12.28 20:50]
+boa noite
+
+rego, [2026.12.28 20:50]
+Boa noite a todos
+
+carinacortez, [2026.12.28 20:50]
+presente
+
+Maria, [2026.12.28 20:50]
+presente
+
+Micaela.Costa, [2026.12.28 20:50]
+boa noite
+
+Adrielle, [2026.12.28 20:50]
+Boa noite
+
+Cátia, [2026.12.28 20:50]
+boa noite
+
+Arlete, [2026.12.28 20:51]
+Boa noite
+
+iris, [2026.12.28 20:51]
+Boa noite
+
+Arsénia Brandão, [2026.12.28 20:51]
+🖐🖐✋️✋️
+
+simone, [2026.12.28 20:51]
+Boa noite
+
+Miguel, [2026.12.28 20:51]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fa500e449537822a9ad71bba0d6b36436dff2973c6e37cebce7a02609969ba4.png)
+[Contexto 2](../../assets/originals/0406a4df0e654db34a30a5e989d17195586a63fa2a1b8c7963053a805daa6e84.png)
+[Contexto 3](../../assets/originals/375eb1fcadd9c357a0cc2b89dc8c85b9e282d581026292287757cae4ff0e89ce.png)
+[Contexto 4](../../assets/originals/ee2caf270de56e01ab51b848b3c9be224f7b4c4230119a3fdf24ff5c8ec564a3.png)
+[Contexto 5](../../assets/originals/80030d97bd3c3511cf621ec1beca793b1f1e31a2c74c1984c2b173fef04c642e.png)
+[Contexto 6](../../assets/originals/79f4b9fc9ccc0a9f322d982c26f922778c83f503f2908e6f075b792570943e54.png)
+[Contexto 7](../../assets/originals/72b32a1336f4fda7c4d32e92421c36cc5ab189d684591ca9d615f4a5e43ef128.png)
+[Contexto 8](../../assets/originals/f24331e6538b0c540f03fe6c6f995b57d21aa841b092e9bb4db20bbbafc2f5e7.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/7fd125bf885c0e9ab4c6ce509aee2640984c3ef9f6d5efec0165f445d872e2ee.png)
+
+```text
+jorge ssntos, [2026.12.28 20:49]
+[ Foto ]
+
+Rogéria mendes, [2026.12.28 20:49]
+Olá 
+boa noite
+
+João Carvalho, [2026.12.28 20:49]
+Boa noite, presente.
+
+Said Ali, [2026.12.28 20:49]
+Boa noite 🙋😊🚴 Presente
+
+Rutinha, [2026.12.28 20:49]
+Boa noite
+
+SERGIOSILVA, [2026.12.28 20:49]
+[ Foto ]
+
+carinacortez, [2026.12.28 20:49]
+boa noite
+
+Luisa, [2026.12.28 20:50]
+Boa noite
+
+Nuno Soares, [2026.12.28 20:50]
+presente para a reunião
+
+Iwurgue, [2026.12.28 20:50]
+presente
+
+Regina Marcelo, [2026.12.28 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfea6b288e6185363482227d3db99c2a957c3e71434f32c2be320ccf3088cf68.png)
+[Contexto 2](../../assets/originals/eaae8fe117b95244e83f584f4d41bdb0d9ea7a64d6da36b8e1c61901d23be29b.png)
+[Contexto 3](../../assets/originals/523191318280d4a1c68cdb6a76585d527d4aefcbb82552625c203f16ceec1910.png)
+[Contexto 4](../../assets/originals/bdd57c403d1c3c3fc53d3f9fa7b84e5a0e661ebecf966ff7a79be44cdecdcea7.png)
+[Contexto 5](../../assets/originals/067e84a5ef18201cc920e28b28ad85471a835b8beeea1a0973c849c4c6ab3f1a.png)
+[Contexto 6](../../assets/originals/4dbd0c69a48bb39343202a7b9ff615f007f0eaacf915449ae50cf042b5902a35.png)
+[Contexto 7](../../assets/originals/c819cf7eff7109ded94382a5f82965dabfa76046bda7fb40d6f3a0fe8338d659.png)
+[Contexto 8](../../assets/originals/7fd125bf885c0e9ab4c6ce509aee2640984c3ef9f6d5efec0165f445d872e2ee.png)
+
