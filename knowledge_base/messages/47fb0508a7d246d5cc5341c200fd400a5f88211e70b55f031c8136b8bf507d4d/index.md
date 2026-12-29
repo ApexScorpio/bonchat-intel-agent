@@ -6997,3 +6997,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae75e44a40b1d311d05a609215fbb2ff7a80412b121e28527fd754b0d5004ba9.png)
 [Contexto 8](../../assets/originals/74f5873ee91de7a6f70fe12adda6601de87f0b924190f25c3bb65405a948fa83.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/a072cad0bebab4903c21c4f84df4ef0be80fe09e054cdcec9d8ce308f782340b.png)
+
+```text
+Sílvia Diogo, [2026.12.28 19:47]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+TIMI, [2026.12.28 19:54]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:54]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Maria, [2026.12.28 19:55]
+[ Vídeo ]
+
+Maria, [2026.12.28 19:58]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 500 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 935 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI Mall — Administrador, [2026.12.28 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa oficialmente!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74f5873ee91de7a6f70fe12adda6601de87f0b924190f25c3bb65405a948fa83.png)
+[Contexto 2](../../assets/originals/5cb4bc41ca52437f245e4e350f7b087dd4dc43e30a8d461e076cc4b592798193.png)
+[Contexto 3](../../assets/originals/0870e1611e3e1a5c5a94988c90dc3b62001e265ce0cdae20e6bf6540b4d39e72.png)
+[Contexto 4](../../assets/originals/1c0a791abf5aecb9d52e47200e3f8767db23fa5a76b80c78d62a6b98479db504.png)
+[Contexto 5](../../assets/originals/48000900bd9ebf84a0c3dac5b1bde2cc40fb14b9cd8d7d59729a6f938e149c8f.png)
+[Contexto 6](../../assets/originals/95d41f98b8e9093d75f105b196f653188879cccc208921ba2f649c7b700da961.png)
+[Contexto 7](../../assets/originals/70e1d83822d48a0eedb3eb9bf376c552d24efd73f665d76385e764cc3c32e2eb.png)
+[Contexto 8](../../assets/originals/a072cad0bebab4903c21c4f84df4ef0be80fe09e054cdcec9d8ce308f782340b.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/06dfedffc9dadfdc32dd16e6b2f449b067d4a9ed59a0177ac4c9a030f1de0b46.png)
+
+```text
+TIMI, [2026.12.28 19:46]
+🎁 Um presente transmite uma boa ação, uma partilha traz uma alegria!
+
+🎊Vamos participar ativamente na campanha de oferta de presentes de Natal e aquecer os amigos à nossa volta!
+
+❤️ Que a equipa TIMI seja uma grande família cheia de amor e boa vontade!
+
+Sílvia Diogo, [2026.12.28 19:46]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Sílvia Diogo, [2026.12.28 19:46]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Dora, [2026.12.28 19:47]
+ola boa noite
+
+William, [2026.12.28 19:47]
+boa noite
+
+Sílvia Diogo, [2026.12.28 19:47]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+TIMI, [2026.12.28 19:54]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:54]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Maria, [2026.12.28 19:55]
+[ Vídeo ]
+
+Maria, [2026.12.28 19:58]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 500 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 935 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a072cad0bebab4903c21c4f84df4ef0be80fe09e054cdcec9d8ce308f782340b.png)
+[Contexto 2](../../assets/originals/85e5880fbd66c39e54a6cafab912bd7b116af63bc955cfd07f2d7ea21ca89b48.png)
+[Contexto 3](../../assets/originals/f2caa5d9fcf3bd8d1d6f11891eb04951d3835e0e2bdb859140d0f94da545a937.png)
+[Contexto 4](../../assets/originals/8d4b652770912213965fed6d027ecac749df6f33b0b04ee6883bc99274b7796f.png)
+[Contexto 5](../../assets/originals/55300827c2282f2f2df87436e7d3b3dd00b9ce5b38108c02174e17242f264ee5.png)
+[Contexto 6](../../assets/originals/8b2e9b92f3eb9bc642161850099fbe0cdd34631f9c186e375096a0ab3c3ab5a4.png)
+[Contexto 7](../../assets/originals/28e3ae2b260a430f978f803198047ad6d47c9baea058180fcd6d3f5bbf0a5e45.png)
+[Contexto 8](../../assets/originals/06dfedffc9dadfdc32dd16e6b2f449b067d4a9ed59a0177ac4c9a030f1de0b46.png)
+
