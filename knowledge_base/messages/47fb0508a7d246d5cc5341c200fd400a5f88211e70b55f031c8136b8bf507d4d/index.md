@@ -9887,3 +9887,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5bd6708d3ee55bd532442d42a4716e9632c84e92e3cba8523760eed5c18bd32c.png)
 [Contexto 8](../../assets/originals/bf9c64e07b451544bdc18d8049c3b2da47438fa41c50b8a672fbfca7cd52f80a.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/ebeebf28122f1843eb124e130476348d380931a59b1a2f42898423f58e3a7c42.png)
+
+```text
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Fernando Sá, [2026.12.28 11:30]
+bom dia
+
+Helia Correia, [2026.12.28 11:30]
+hoje há bicicleta
+
+Muniz, [2026.12.28 11:32]
+bom dia malta!
+
+wander paquete, [2026.12.28 11:33]
+Muito bom dia pessoal!
+
+bruno silva, [2026.12.28 11:34]
+Bom dia
+
+Cátia, [2026.12.28 11:35]
+bom dia
+
+Lisandrodasilva, [2026.12.28 11:35]
+não ah códico hoje
+
+Luciano, [2026.12.28 11:35]
+Bom dia a todos
+
+joao pedro, [2026.12.28 11:36]
+Bom dia ainda ninguém mandou o código da bicicleta ou não há
+
+Nataliya Voroshylova, [2026.12.28 11:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf9c64e07b451544bdc18d8049c3b2da47438fa41c50b8a672fbfca7cd52f80a.png)
+[Contexto 2](../../assets/originals/47266b3ebac071f2084d0c27b9b6cf0288943d0a642bcbd141982c43c5ad8f83.png)
+[Contexto 3](../../assets/originals/7539b7e7ee61651ce7ac45dab6897a04cbd1368707fe9d8b68b23fd136e255e6.png)
+[Contexto 4](../../assets/originals/577bbe30f925e69eb19262847d8374740595fbfa093ae0c3aaa3e50ea991bbd8.png)
+[Contexto 5](../../assets/originals/931a4274a48d8a5ad673e3e0a3b8fc6900172a8d0e7e5c6bc29792caec1caa01.png)
+[Contexto 6](../../assets/originals/1424684c8803d686940bcd44af88e7bbcd0d9cef111d1664f2b5706ce4e87307.png)
+[Contexto 7](../../assets/originals/8306290adb7a3ce348818c81482d15ad24a76b8f8b8d0dfa17622615605da7e9.png)
+[Contexto 8](../../assets/originals/ebeebf28122f1843eb124e130476348d380931a59b1a2f42898423f58e3a7c42.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/85ed6ce75bb70acb6031d680ebc7913968525dfb88699a27d62ac25efdc9bc10.png)
+
+```text
+Sílvia Diogo, [2026.12.28 11:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 11:17]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Mário Santos, [2026.12.28 11:21]
+Bom dia
+
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4de779e69e1454dfb0f7ec7ea6115e248bc5187d2eebba9fbd80b5a90f06e854.png)
+[Contexto 2](../../assets/originals/737013fd6fb699262f13ad7e421ae555efa32d41301b7f23046ae4e6de19f64b.png)
+[Contexto 3](../../assets/originals/2b60cc35544c593bcc7e363f33f9191106d10cb64ada8aa151db322375387ccf.png)
+[Contexto 4](../../assets/originals/1125c191b1c9b20b7cb6aa33a63c458880c3e042dc8914683f07793a8c0baae6.png)
+[Contexto 5](../../assets/originals/bb3948a80506e352a77e2df3a9076c2eebf1ee37610bd4cbed065eaf51e0f255.png)
+[Contexto 6](../../assets/originals/99736c0a5654ea2e0331d58df3beeda309b880b1f9ea69710204c12d0a32677b.png)
+[Contexto 7](../../assets/originals/eee1ffb85d0048e0ab9cdda1172b5609bdedc286254a5bede558c4abe95d6d3d.png)
+[Contexto 8](../../assets/originals/a187d14480b99192957a93d8ca9eb5bf3c14ed4086b8f4c5aeea322614b032b5.png)
+[Contexto 9](../../assets/originals/85ed6ce75bb70acb6031d680ebc7913968525dfb88699a27d62ac25efdc9bc10.png)
+
