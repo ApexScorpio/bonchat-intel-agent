@@ -748,3 +748,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a199fa6221bdba0d6d7da90805811d5fcf45e867ac3fbc8734e2448c7f35f2b0.png)
 [Contexto 8](../../assets/originals/eaa9222becbd3688e8622af4c8eb7f720b92413151f764f6175e49a3bf48de60.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/1f3fde1e61542a4cdacef5fe0083c4a3c05b6143f90f781bd78ff73f1aaf656a.png)
+
+```text
+MORETTO, [2026.12.28 22:02]
+Quem te cadastrou deveria te explicar esses detalhes
+
+Dricasena, [2026.12.28 22:02]
+mas não deu nem 5 segundos
+
+Carolina, [2026.12.28 22:03]
+eles dizem as horas das reuniões e das lives?
+
+MORETTO, [2026.12.28 22:04]
+Pra mim aqui no Brasil são nos horários de 10:00hs / 13:00 hs / 18:00hs se vc é de Portugal vc adiciona mais 3 hs nesses horários que aí dará o horário de Portugal
+
+Thailla, [2026.12.28 22:04]
+Não pode mandar o código do outro grupo aqui. É só para quem está participando do grupo lá 😉
+
+Margarida, [2026.12.28 22:04]
+Excelente 2027 para todos
+
+MORETTO, [2026.12.28 22:05]
+deixe seu celular ja posicionado no Bon chat e tb na janela do resgate em segundo plano aí vc memoriza o código e corre la pro app da TIMI e fazer o resgate
+
+Carolina, [2026.12.28 22:05]
+essas são só reuniões aqui na app? as horas ou tem alguma que é live?
+
+Carlos Leituga, [2026.12.28 22:05]
+Codigos de equipas ficam nas equipas!!!!
+
+Thailla, [2026.12.28 22:05]
+Exatamente
+
+Carlos Leituga, [2026.12.28 22:05]
+N partilhem codigos das reunioes noutros chat
+
+Carlos Leituga, [2026.12.28 22:05]
+Ou quem pertence na vossa equipa perde a oportunidade de receber tambem
+
+Dricasena, [2026.12.28 22:06]
+😊
+
+Carlos Leituga, [2026.12.28 22:06]
+Um bom 2027 pra todos e muito sucesso pra todas as equipas !
+
+MORETTO, [2026.12.28 22:06]
+As Lives do Davison são normalmente as 16:30 hs daqui do Brasil aí em Portugal ja seria as 19:30hs as do Gustavo são segundas/ quartas e sextas salvo me engano, mas as do Gustavo num lembro os horários
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eaa9222becbd3688e8622af4c8eb7f720b92413151f764f6175e49a3bf48de60.png)
+[Contexto 2](../../assets/originals/16d125a5537cb6f7c55ce662e2a1b9a236981406f0ecbffadd0a1d317785bcdd.png)
+[Contexto 3](../../assets/originals/09c97f7ed9efcfdfa1e564f30c76d02428ada5d1b9c6282830bba91e4c49976f.png)
+[Contexto 4](../../assets/originals/8869c19446f2ceb502d20e7d4e8887df6d69b51d30a204765caca519a0d908ed.png)
+[Contexto 5](../../assets/originals/770b993c3f854e7d7a2ede769514aea2f00f85bdff92ebe0de7479126c4692e2.png)
+[Contexto 6](../../assets/originals/929f0688c663fdc1af088b552398e8cf4440049561302cfacc0f82477267baf1.png)
+[Contexto 7](../../assets/originals/b69c8d54870c9b3f4d2a0d1dd044e69dadb4230f4ec11a0a4d886cfd9c4c12fc.png)
+[Contexto 8](../../assets/originals/1f3fde1e61542a4cdacef5fe0083c4a3c05b6143f90f781bd78ff73f1aaf656a.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/92b1294269e4d88eb2f7918b8c63334c8c75f8d509f2b64729e0573a3bab58f2.png)
+
+```text
+valerio Rosario Vaz, [2026.12.28 22:01]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+Carolina, [2026.12.28 22:01]
+ainda dá para meter esses códigos?
+
+Filipe, [2026.12.28 22:01]
+nao, ja esgotou.
+
+MORETTO, [2026.12.28 22:01]
+hoje ja acabaram
+
+JSFMY2020, [2026.12.28 22:01]
+678618
+assisti, fiz @ esgotado
+
+Carolina, [2026.12.28 22:01]
+okk obrigadaa
+
+Filipe, [2026.12.28 22:02]
+tem que ser rápido, que acaba rapido em 30 segundos.
+
+MORETTO, [2026.12.28 22:02]
+Quando cv visualiza o código vc deve ser bem ráoida pra realizar o resgate pois eles esgotam logo
+
+barata, [2026.12.28 22:02]
+Uma excelente reunião!!!🙏
+
+Carolina, [2026.12.28 22:02]
+não sabia disso
+
+Ana Goreti, [2026.12.28 22:02]
+boas festas e um excelente 2027
+
+MORETTO, [2026.12.28 22:02]
+Quem te cadastrou deveria te explicar esses detalhes
+
+Dricasena, [2026.12.28 22:02]
+mas não deu nem 5 segundos
+
+Carolina, [2026.12.28 22:03]
+eles dizem as horas das reuniões e das lives?
+
+MORETTO, [2026.12.28 22:04]
+Pra mim aqui no Brasil são nos horários de 10:00hs / 13:00 hs / 18:00hs se vc é de Portugal vc adiciona mais 3 hs nesses horários que aí dará o horário de Portugal
+
+Thailla, [2026.12.28 22:04]
+Não pode mandar o código do outro grupo aqui. É só para quem está participando do grupo lá 😉
+
+Margarida, [2026.12.28 22:04]
+Excelente 2027 para todos
+
+MORETTO, [2026.12.28 22:05]
+deixe seu celular ja posicionado no Bon chat e tb na janela do resgate em segundo plano aí vc memoriza o código e corre la pro app da TIMI e fazer o resgate
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f3fde1e61542a4cdacef5fe0083c4a3c05b6143f90f781bd78ff73f1aaf656a.png)
+[Contexto 2](../../assets/originals/c515913cd5ceea2eecaab5e6b3d157197eed32fa4b3242598071e0e05bf31042.png)
+[Contexto 3](../../assets/originals/e509236a68ded3ec5477e4252008d0b0f2e586e37ebfbdcd27cb06b06dab9bdd.png)
+[Contexto 4](../../assets/originals/4ff7f86a8fb0d1bfd5a4bdf4f9db2635e1874cc3395ccc96da230f7fa55d0095.png)
+[Contexto 5](../../assets/originals/541fddc726024f20836defb6d173a101a1439a2e01972ba3eb14d6e6a6858cb7.png)
+[Contexto 6](../../assets/originals/ef6ec350336e80183321a5c91c9a6f42777a00ff98db49e717f059c43a64644d.png)
+[Contexto 7](../../assets/originals/21690c064a3818061b5eeef4b8dbb33e2e1eb04d7b67fb1bc4a2921922d43624.png)
+[Contexto 8](../../assets/originals/92b1294269e4d88eb2f7918b8c63334c8c75f8d509f2b64729e0573a3bab58f2.png)
+
