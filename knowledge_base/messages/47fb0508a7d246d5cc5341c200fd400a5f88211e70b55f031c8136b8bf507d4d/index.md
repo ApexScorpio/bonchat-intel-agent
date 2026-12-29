@@ -5460,3 +5460,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48d5268d841bb334e38a3ff147f56e144eb18f6a04cc2e6844bc728f888c0451.png)
 [Contexto 8](../../assets/originals/014be12d98e5a9406d0321eab540eb2fcdd1f284f58b5ea8dbd0f49111257531.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/5b5bf7ecb41f541a88bf0dd5284310dd32337e216cfa6b8ff43c1ab6e6ce3f15.png)
+
+```text
+sandro, [2026.12.28 20:54]
+a que horas e a reunião
+
+Renata Vasconcellos, [2026.12.28 20:54]
+pronta para a reunião
+
+Paula Morais, [2026.12.28 20:54]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.28 20:54]
+[ Foto ]
+
+santos, [2026.12.28 20:54]
+Olá boa noite
+
+Andriy Atamanyuk, [2026.12.28 20:54]
+Presente
+
+Rita Mendonca, [2026.12.28 20:54]
+boa noite
+
+Rosamila, [2026.12.28 20:54]
+Boa noite
+
+cheila, [2026.12.28 20:54]
+21:00h
+
+nuñez, [2026.12.28 20:54]
+boa noite
+
+BB, [2026.12.28 20:54]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar a experiência, completam a diferença e compram o equipamento T4, tornando-se parceiros TIMI.
+
+Sandra sousa, [2026.12.28 20:54]
+Olá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/014be12d98e5a9406d0321eab540eb2fcdd1f284f58b5ea8dbd0f49111257531.png)
+[Contexto 2](../../assets/originals/648bac46c9235067258e1011561b22dbb61ccc460cbef706d87f28fbb90897be.png)
+[Contexto 3](../../assets/originals/d6a8375ce7416edc33feda94bcd7903a272f9797da881bb22ebe90c140d8bb65.png)
+[Contexto 4](../../assets/originals/e833de0134c42ea60281d02d3168bbd59fb120ae9579cbd9fb9ffa44cbc19bf8.png)
+[Contexto 5](../../assets/originals/c46e86bfc8980e3d31ebde65ad08aafc4076a79fab369c3e1ea4c203013e400d.png)
+[Contexto 6](../../assets/originals/aa8dce62561086f3b3a0a24a4a30c5f701b364742b1b708dd425730977172157.png)
+[Contexto 7](../../assets/originals/a81d971d8e5804674b4d77dda1bbc630b8ca3a1ba7502285ed254a14e084151b.png)
+[Contexto 8](../../assets/originals/5b5bf7ecb41f541a88bf0dd5284310dd32337e216cfa6b8ff43c1ab6e6ce3f15.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/a66e5891432a2cdd8218722b42e656ab92ddaf410018d62d021a2e98e6c1df06.png)
+
+```text
+Sophie, [2026.12.28 20:53]
+boa noite
+
+BB, [2026.12.28 20:54]
+[ Foto ]
+
+Paulo, [2026.12.28 20:54]
+boa noite
+
+carlos bastos, [2026.12.28 20:54]
+boa noite pessoal
+
+Jessica, [2026.12.28 20:54]
+[ Foto ]
+
+Mendes, [2026.12.28 20:54]
+boa noite
+
+sandro, [2026.12.28 20:54]
+a que horas e a reunião
+
+Renata Vasconcellos, [2026.12.28 20:54]
+pronta para a reunião
+
+Paula Morais, [2026.12.28 20:54]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.28 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b5bf7ecb41f541a88bf0dd5284310dd32337e216cfa6b8ff43c1ab6e6ce3f15.png)
+[Contexto 2](../../assets/originals/aee6b0543cc6ab31a4218025c0fd53b69c44d8ae4d67694e2248127b4774460d.png)
+[Contexto 3](../../assets/originals/da467a9a49ac036bf63d3b477b857a4662369f9f30f47b4f82f8f3bf6a1eba37.png)
+[Contexto 4](../../assets/originals/5f56775cb3d4d7a9bfa99fe04363be1ca585ff42f7c4ac18d093adb19d7ed796.png)
+[Contexto 5](../../assets/originals/d84ee04e9f4a0eb52b86f0df2dddcf0b573a7793db4fddd0a5fb6f6a41733342.png)
+[Contexto 6](../../assets/originals/b12107b1d99f0d3af258a6c3675e4731b91069c34acd6d8ee69af266e4a4aa05.png)
+[Contexto 7](../../assets/originals/98ea213fee160c9384ce0020d90e334164309e59a118760db4e5c98fed5d8e57.png)
+[Contexto 8](../../assets/originals/f66299c669d13fe2a21a70e23945401a14654572190596d53e182160c6e13719.png)
+[Contexto 9](../../assets/originals/fae14b3b3078d13013f88466e5ce14007c3dab9659b85fbff4f4a0d6bd057106.png)
+[Contexto 10](../../assets/originals/a66e5891432a2cdd8218722b42e656ab92ddaf410018d62d021a2e98e6c1df06.png)
+
