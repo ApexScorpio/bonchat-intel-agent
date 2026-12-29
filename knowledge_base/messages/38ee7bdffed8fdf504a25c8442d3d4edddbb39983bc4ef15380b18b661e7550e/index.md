@@ -20097,3 +20097,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f8fe9b8716c347b38642e512f4f8fca42585f8f970ca3e68524156c1196a5986.png)
 [Contexto 8](../../assets/originals/d878bb349625ebfb2a3716ea6b0772d964a8e09c27193618415a6f6e5ed67e7c.png)
 
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/8209bf7951e3033b4b78fd302be867e43dcd2028aab5a837d5730e92e4d801a9.png)
+
+```text
+Ferr.:, [2026.12.28 12:52]
+Hola
+
+Inácio, [2026.12.28 12:53]
+[ Foto ]
+
+Luciane, [2026.12.28 12:53]
+Que essa semana seja abençoada…
+
+Aline, [2026.12.28 12:54]
+😄
+
+Inácio, [2026.12.28 12:54]
+Consegui ajudar o meu amigo a comprar o equipamento T4 e a tornar-se parceiro TIMI. Não só recebo a recompensa da comissão de convite, como também ganho 3 sorteios de sorte, e o meu amigo também pode participar no sorteio.
+
+Inácio, [2026.12.28 12:55]
+[ Foto ]
+
+TIMI, [2026.12.28 12:55]
+[ Foto ]
+
+TIMI, [2026.12.28 12:55]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d878bb349625ebfb2a3716ea6b0772d964a8e09c27193618415a6f6e5ed67e7c.png)
+[Contexto 2](../../assets/originals/8d16a0a19813c9b6dc55feebed1976e6c71bd416a0f4d4ddcf2da71a7bab2469.png)
+[Contexto 3](../../assets/originals/4027118f46613f95c9e81dec2faf0d19595c88dd974e0a111d82c89ea3ee5d1f.png)
+[Contexto 4](../../assets/originals/86e9f6bd11afaf6297391ff977136d16feafd89c530d54a9775b6d36562adc11.png)
+[Contexto 5](../../assets/originals/615e6e9268254ca4b737da903aba782bd2b3537953c90825f416d1ec3946cbc7.png)
+[Contexto 6](../../assets/originals/599edcfdc413fc3356d8539273c9c377d78319e4d2fc8d1a7b3aefc4b2a3465a.png)
+[Contexto 7](../../assets/originals/fa794ce718bfa63683089bc6e05b44f96e1a3e740697a376d03c26213bbaee04.png)
+[Contexto 8](../../assets/originals/8209bf7951e3033b4b78fd302be867e43dcd2028aab5a837d5730e92e4d801a9.png)
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/f6a8604ad39ad65af6f830f8615097ba4e92808027b6584ea8feae2656804762.png)
+
+```text
+mariocosta, [2026.12.28 12:51]
+[ Foto ]
+
+Maria, [2026.12.28 12:51]
+[ Foto ]
+
+Maria, [2026.12.28 12:51]
+presente
+
+Ferr.:, [2026.12.28 12:52]
+Hola
+
+Inácio, [2026.12.28 12:53]
+[ Foto ]
+
+Luciane, [2026.12.28 12:53]
+Que essa semana seja abençoada…
+
+Aline, [2026.12.28 12:54]
+😄
+
+Inácio, [2026.12.28 12:54]
+Consegui ajudar o meu amigo a comprar o equipamento T4 e a tornar-se parceiro TIMI. Não só recebo a recompensa da comissão de convite, como também ganho 3 sorteios de sorte, e o meu amigo também pode participar no sorteio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8209bf7951e3033b4b78fd302be867e43dcd2028aab5a837d5730e92e4d801a9.png)
+[Contexto 2](../../assets/originals/ec6e854be4321f183a8d2f67a6a04126d97448042fccd5303ff1c0598057269e.png)
+[Contexto 3](../../assets/originals/ed4c557169607cfdefcf6e0b4dc0a0944ccf3dc4aa68d0beb1ec08f5d3ecf427.png)
+[Contexto 4](../../assets/originals/554ea16c08b184c24ee9cb2c0c6db4424deae53d5c8365d42fffb54715b83915.png)
+[Contexto 5](../../assets/originals/9e9da7e09289c7983f6fa14f8150b448388413abf4190fcf22e408b8239d943f.png)
+[Contexto 6](../../assets/originals/3ee8343838bab39d42c38ac621da43035db73b7661c480625deaabf39de32a6f.png)
+[Contexto 7](../../assets/originals/fcfcaf843b2a5636c6d10df83b1b1e920fd65fa48244c6a41975ed6fe54b761b.png)
+[Contexto 8](../../assets/originals/f6a8604ad39ad65af6f830f8615097ba4e92808027b6584ea8feae2656804762.png)
+
