@@ -4043,3 +4043,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1057d9e4a5b676b3bb2698ec678a5fd29f28c84e0b24ce1658c236e9e98d619e.png)
 [Contexto 8](../../assets/originals/01848f51408760cf631e994797741c0548789ea4fc62a63dcac8995cb19b7ef2.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/ba5bca6333374f8c051b80810352e84bdbcbbce18ce306af734377b85c1e177b.png)
+
+```text
+Lucaspedro, [2026.12.28 20:52]
+Boa noite
+
+Madre deus, [2026.12.28 20:52]
+Boa noite
+
+Regina, [2026.12.28 20:53]
+[ Foto ]
+
+BB, [2026.12.28 20:53]
+[ Foto ]
+
+Leo, [2026.12.28 20:54]
+Boa tarde!
+
+Vítor, [2026.12.28 20:54]
+Boa noite rapaziada
+
+BB, [2026.12.28 20:54]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar a experiência, completam a diferença e compram o equipamento T4, tornando-se parceiros TIMI.
+
+Nini, [2026.12.28 20:54]
+oola
+
+Leandro, [2026.12.28 20:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01848f51408760cf631e994797741c0548789ea4fc62a63dcac8995cb19b7ef2.png)
+[Contexto 2](../../assets/originals/112c25d40a7fc11785c0dcc7e384720006fe4aadac2d455a2dd1ddbb9d068279.png)
+[Contexto 3](../../assets/originals/850e74d8baa585d353d7daf4e44e2942d14d93b8c920bafb684a0025ff03d9a3.png)
+[Contexto 4](../../assets/originals/3c35cd3fc69df8ad4b3cbb1e2af3e39f01d2fc53b88299f2c3c96fc460079e13.png)
+[Contexto 5](../../assets/originals/1be88884b33dea45fe68a448f7bb593bf41860704642488f50e6de63a70973a4.png)
+[Contexto 6](../../assets/originals/59586a93bea6a81da5cbcc061246f7cf3c1d8d7db9544d1cdcbeb885b1b2e982.png)
+[Contexto 7](../../assets/originals/73b9b150dc6ae0830d024a2d650f01d0ffe5e989fa00b5e10cacb0763fb2f398.png)
+[Contexto 8](../../assets/originals/ba5bca6333374f8c051b80810352e84bdbcbbce18ce306af734377b85c1e177b.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/494a9eefcd7ba7a83006b5e6fcce0926bf418d3252404df7c53f2f80cfa5a1b1.png)
+
+```text
+Yolanda, [2026.12.28 20:47]
+[ Foto ]
+
+Joel ferros, [2026.12.28 20:47]
+boa noite
+
+Haroldo, [2026.12.28 20:48]
+Olá a todos! Sou a Haroldo.
+
+Hoje, consegui ajudar o meu colega de equipa Gerson a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Esteves, [2026.12.28 20:49]
+sempre em frente
+
+Maria, [2026.12.28 20:50]
+Não
+
+Adrielle, [2026.12.28 20:51]
+Boa noite
+
+Helenice, [2026.12.28 20:51]
+👏👏👏👏👏
+
+Lucaspedro, [2026.12.28 20:52]
+Boa noite
+
+Madre deus, [2026.12.28 20:52]
+Boa noite
+
+Regina, [2026.12.28 20:53]
+[ Foto ]
+
+BB, [2026.12.28 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba5bca6333374f8c051b80810352e84bdbcbbce18ce306af734377b85c1e177b.png)
+[Contexto 2](../../assets/originals/fd1a19b7cf3c72bcfe9133b2a0d8fa41684520554c74db49aa8922f70f111e58.png)
+[Contexto 3](../../assets/originals/6d2974a2284279fe55bd846fb1948641a79e1ea2753f6f7be12f27f6dcb2068c.png)
+[Contexto 4](../../assets/originals/00bb309ea7510d8c9f454a1b9a4d81f269e88ee3ec69d13e3e8288537783f53a.png)
+[Contexto 5](../../assets/originals/73581ad8c0abb1b33684c197590e510cbfb4c4fb5e42045554c6b728a82a2ad5.png)
+[Contexto 6](../../assets/originals/d07d62e8dab6236293a568c12fa8b573f5d22bfaea8c61ca8e74fe8640b0e818.png)
+[Contexto 7](../../assets/originals/fc9879d556590576fa924553f1c19e4e4f8b23757e280935d3dcdaaa4ad8ba7d.png)
+[Contexto 8](../../assets/originals/494a9eefcd7ba7a83006b5e6fcce0926bf418d3252404df7c53f2f80cfa5a1b1.png)
+
