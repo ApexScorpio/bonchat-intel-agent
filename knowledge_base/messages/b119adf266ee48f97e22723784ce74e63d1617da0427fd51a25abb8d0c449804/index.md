@@ -1234,3 +1234,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/237bc54e166e0b21326d82a2bbc8642ffa3aab69e35a604a1aaaa3b71f5c2fbb.png)
 [Contexto 8](../../assets/originals/2ba4ee38aca9b6c830383457adf73902fcfaabc2cdb39042aa989e95005cdabe.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6254770b4ecc05c607bad3df21f5be31f61856534da709fbfe6e3775c535a32b.png)
+
+```text
+TIMI, [2026.12.28 21:45]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Hugo, [2026.12.28 21:46]
+Boa noite
+
+Jefferson Neto, [2026.12.28 21:47]
+tem alguma live agora...ao vivo
+
+Cristorrone, [2026.12.28 21:47]
+boa noite
+
+Gênero da Cruz, [2026.12.28 21:47]
+[ Vídeo ]
+
+MORETTO, [2026.12.28 21:48]
+Live nesse hrário nãomano...somente reunião aqui no Bon Chat
+
+Jefferson Neto, [2026.12.28 21:48]
+valeu
+
+bruno silva, [2026.12.28 21:48]
+Boa noite
+
+Fraldas, [2026.12.28 21:50]
+boas obrigado
+
+Avelina Cobn8, [2026.12.28 21:51]
+Boa sorte pra quem cn
+
+Elly, [2026.12.28 21:52]
+olá
+
+sirlene, [2026.12.28 21:52]
+[ Foto ]
+
+Rogerio, [2026.12.28 21:52]
+boa noite
+
+Manuel, [2026.12.28 21:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ba4ee38aca9b6c830383457adf73902fcfaabc2cdb39042aa989e95005cdabe.png)
+[Contexto 2](../../assets/originals/be5ffed9ebddbdeccf841cad30517e95fd0868aed006e89587a5e35ddcc456ed.png)
+[Contexto 3](../../assets/originals/b967478049b0e5a06dde3cfa88d7710584d8f3748e1be3b0edffc9522e60806c.png)
+[Contexto 4](../../assets/originals/b7e1f65173fe2db30037f38395f2be6fb61436e9cce92ef48c48bd2e4c506d99.png)
+[Contexto 5](../../assets/originals/de77944d6bbd4414f83c26734228a17f9c0202807c03c5a08c900aa57b4579b6.png)
+[Contexto 6](../../assets/originals/59969cf115a6f5b92f0d68da45574b2106e4e6af82cb24424fb6c63864ce1b20.png)
+[Contexto 7](../../assets/originals/c3f96297f2fabccaa628a02bc77c5442103dd90392288b40f756b24d5e559b0f.png)
+[Contexto 8](../../assets/originals/6254770b4ecc05c607bad3df21f5be31f61856534da709fbfe6e3775c535a32b.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/03fb9a9703e012173e1d846a404b8c4e51b0fa8d63961b99e32e39ead75aace7.png)
+
+```text
+Alex Novais, [2026.12.28 21:44]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:44]
+gestores diferentes
+
+Haroldo, [2026.12.28 21:44]
+Não consegui pegar nenhum código 😢
+
+AzevedoGNV, [2026.12.28 21:44]
+Eu também não...
+
+Mylla, [2026.12.28 21:44]
+🤣
+
+Cristian, [2026.12.28 21:44]
+Gestor James Vick fazendo uma reunião maravilhosa no Arca dos sonhos
+
+TIMI, [2026.12.28 21:45]
+[ Vídeo ]
+
+TIMI, [2026.12.28 21:45]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Hugo, [2026.12.28 21:46]
+Boa noite
+
+Jefferson Neto, [2026.12.28 21:47]
+tem alguma live agora...ao vivo
+
+Cristorrone, [2026.12.28 21:47]
+boa noite
+
+Gênero da Cruz, [2026.12.28 21:47]
+[ Vídeo ]
+
+MORETTO, [2026.12.28 21:48]
+Live nesse hrário nãomano...somente reunião aqui no Bon Chat
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6254770b4ecc05c607bad3df21f5be31f61856534da709fbfe6e3775c535a32b.png)
+[Contexto 2](../../assets/originals/9401c12307a47320fcf4d642884daf36efe5e917173a0d41e247a114eca78577.png)
+[Contexto 3](../../assets/originals/557073cb6cd3d38d9dff7bda078942bd526a1a7a7567f46fb2a2d2b4a9c9cfb2.png)
+[Contexto 4](../../assets/originals/c70cc6e5e7d9431a4ede34056b74bc0b0b58440d9279f95ab9589887affed185.png)
+[Contexto 5](../../assets/originals/36e80e29710f918fa678517200f2eca77457e8d187b70a8bf818b395e8af5dc9.png)
+[Contexto 6](../../assets/originals/0040e6e4f101ab10d527512d94514732fc778e1a8c267ff9d827f91e9715e3bf.png)
+[Contexto 7](../../assets/originals/9be54e279fc21067fec8ce5f80b20678949e33050b63d2f487b633a54d3eb206.png)
+[Contexto 8](../../assets/originals/03fb9a9703e012173e1d846a404b8c4e51b0fa8d63961b99e32e39ead75aace7.png)
+
