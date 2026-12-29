@@ -4265,3 +4265,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/334e5ab6007e2beaeb25e104503647a577bb057ea010912630bc326374801e27.png)
 [Contexto 8](../../assets/originals/531a6261feee988d3aed3d19076c419c4bde2d3d664b82396ed5bdd8c77a8f4a.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/215bb471477866b3bbacb9d578039384360e58122e35cf23330924c82aedf988.png)
+
+```text
+Fati, [2026.12.28 20:42]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+Olá, sou o Dias, e estou aqui para compartilhar com todos, sobre a actividade que realizei no dia 23.
+Convidei 5 amigos para almoçarmos e falarmos da TIMI; correu muito bem, todos foram registrados, 1 aderiu a promoção e os outros estão se preparando para aderir a TIMI.
+Grato pelo apoio do Gestor Theodore e a TIMI pelo apoio.
+Partilho convosco algumas imagens e vídeo da atividade.
+Obrigado. "TIMI, Aqui vamos nós!"
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+[ Vídeo ]
+
+Daya, [2026.12.28 20:45]
+[ Arquivo : VID-20261228-WA0063.mp4 ]
+
+Nataliya Voroshylova, [2026.12.28 20:45]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/531a6261feee988d3aed3d19076c419c4bde2d3d664b82396ed5bdd8c77a8f4a.png)
+[Contexto 2](../../assets/originals/50c581b6f8ad355bd3556fe52299c894d0136dbc74ed4e1de2a887444ad783a6.png)
+[Contexto 3](../../assets/originals/3342a73b66d5879a54a1d8a611040a3d6971a6f050423d746d8644ea9c0ab03c.png)
+[Contexto 4](../../assets/originals/8f596ecb4fdc32c6075fb873c6a656b0a5b40ea7f5ae3af0f3508c255b49c558.png)
+[Contexto 5](../../assets/originals/c2c6e5c9bd3b0da22ddad67094900e0a2024d3c7d16e45c84493d3c2141ca68a.png)
+[Contexto 6](../../assets/originals/bdde213b2caaa947038a1c74773dbee9b0de45f51dd37160c14f26f1863c633b.png)
+[Contexto 7](../../assets/originals/c710d717095d815f2d7dd9d0cec099d249541263b79d4e5f8cc5b8117bc945bd.png)
+[Contexto 8](../../assets/originals/215bb471477866b3bbacb9d578039384360e58122e35cf23330924c82aedf988.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/b5ed8bc531e7a4a67aee54db19103105e54187e89a0f888dc87a8b147e3ad38a.png)
+
+```text
+Rodrigo, [2026.12.28 20:41]
+[ Foto ]
+
+Daya, [2026.12.28 20:42]
+[ Foto ]
+
+Fati, [2026.12.28 20:42]
+Olá a todos, sou a Fulemata.
+
+Hoje consegui ajudar um , membro da equipa, a chegar ao nível “Elite S”!
+
+💰 Por isso, recebi um bónus de 100 USDT de “Construção de Equipa Elite”! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescerem juntos e a progredirem sempre! 👏
+
+Fati, [2026.12.28 20:42]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+Olá, sou o Dias, e estou aqui para compartilhar com todos, sobre a actividade que realizei no dia 23.
+Convidei 5 amigos para almoçarmos e falarmos da TIMI; correu muito bem, todos foram registrados, 1 aderiu a promoção e os outros estão se preparando para aderir a TIMI.
+Grato pelo apoio do Gestor Theodore e a TIMI pelo apoio.
+Partilho convosco algumas imagens e vídeo da atividade.
+Obrigado. "TIMI, Aqui vamos nós!"
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28697bb47f35ad6f66efbb66f8c264dac5038316ce25c3c3e3c3a6ef7ba50fd3.png)
+[Contexto 2](../../assets/originals/5d64148d600422e7d9d914c194007e16c0838601047f3dab32f3f3c8f4170220.png)
+[Contexto 3](../../assets/originals/e41647a70e0bd4e2143732f81ae0dfe77bbf2df24a0f3bbfb792db199d1eab2d.png)
+[Contexto 4](../../assets/originals/e7f7e193c50ecef0c62ab73e02b25714613ee71966f0041965ec04cb2d482be6.png)
+[Contexto 5](../../assets/originals/1d96912b993f82d4542f10258fb911b9eae80cf093eebe97f3303a4e83ea0e19.png)
+[Contexto 6](../../assets/originals/4e50aed943abc47cf61757b558448204cba4a5aa8ac19dec306f86951e7aae0e.png)
+[Contexto 7](../../assets/originals/d0e3135328b72a60795be725403617e75bae0c46a029f72dc6158c40a7317a58.png)
+[Contexto 8](../../assets/originals/b5ed8bc531e7a4a67aee54db19103105e54187e89a0f888dc87a8b147e3ad38a.png)
+
