@@ -936,3 +936,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d9e3dae493c770a56fdf1c9f6188220bded76844b1b1da3140316244e1fe731c.png)
 [Contexto 8](../../assets/originals/18656960b0444af3d14e56da4a31d6d3e3020763c26740057e8141a6f0d5e86f.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/4e7698af5aa9e755e956d306e63e586a39489d3aadf56855ac65232c4c2ceacd.png)
+
+```text
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:52]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:52]
+Obrigado meu gestor Theodore
+
+Elaine, [2026.12.28 11:13]
+Bom dia malta TIMI🌹
+
+Elaine, [2026.12.28 11:14]
+[ Foto ]
+
+Elaine, [2026.12.28 11:28]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Gelloliver, [2026.12.28 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18656960b0444af3d14e56da4a31d6d3e3020763c26740057e8141a6f0d5e86f.png)
+[Contexto 2](../../assets/originals/9fffa76c163bdbbb94569704a25c46139ab4564ce31e50690232bab3a86b497e.png)
+[Contexto 3](../../assets/originals/c4e24f80472ff87572a4385b69c9ca213e8f6aa8d6a45fbe5ddd719aad9f1da5.png)
+[Contexto 4](../../assets/originals/1f86b9d12f306244ab102fd817557abfb63403e8b7130640b2e936f33e551f7c.png)
+[Contexto 5](../../assets/originals/34236a80679fe9eeb4a587ba5ac54e488d89c29e7e49752421bfe82fdd38de8f.png)
+[Contexto 6](../../assets/originals/5d477683b4cc24ad011bab2535393705b022cda3b3f8843cde13c3aa83ebbc15.png)
+[Contexto 7](../../assets/originals/40249b13b5b3429148aef056cfb6823d43308b9afd38a08e445377286b5adf5b.png)
+[Contexto 8](../../assets/originals/4e7698af5aa9e755e956d306e63e586a39489d3aadf56855ac65232c4c2ceacd.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/bc509afc8d8d250fae621bf3b88ee852b64392af7139243f3b329c5083e100bf.png)
+
+```text
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2fd0ad84b1ce73bb9ec87764d80d02fe657b9a168ddc0cfe53fcc03efb20713a.png)
+[Contexto 2](../../assets/originals/6ad5dbec6e33854ecc920ff9c0386adaed82eb49bc62a3ce29f86976968dbaf8.png)
+[Contexto 3](../../assets/originals/13b308e16877b6d080ab8c94ac92f024d6439a2ca7e21a0d71f01f9a31afbf41.png)
+[Contexto 4](../../assets/originals/7a55158bd9f9e4fae2226bb5b77e7eb2ec53fbeedcf5c8ea359d3da59ae2dcea.png)
+[Contexto 5](../../assets/originals/12722ff5e26f861eab84641bb59e0168f35dc99d1f3c503c77542a9ed162eb6d.png)
+[Contexto 6](../../assets/originals/6cd3bfdd10c32519d53e6173aa3173ee00ab853c30f6dfde687e7e56ea8e83d8.png)
+[Contexto 7](../../assets/originals/8c1edb2c0ebc63476c0abbabb381193dde75a1f977bf256906c5d6894de4b404.png)
+[Contexto 8](../../assets/originals/bc509afc8d8d250fae621bf3b88ee852b64392af7139243f3b329c5083e100bf.png)
+
