@@ -12225,3 +12225,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3b12be33312deae3a14ca6d5fdf08899dfb09fe01f6c544ddcb5c8dddcf3a3b.png)
 [Contexto 8](../../assets/originals/27bbaf971f58c84fb95269bcdef6c2bbc329b7189a732e15c9cb5696b4000923.png)
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/f3d2014538722b9589adf10670bcd8114ffcd84059820db71a457ee39823a7ca.png)
+
+```text
+Rick, [2026.12.28 16:04]
+comprar rapidamente
+
+Selma Paz, [2026.12.28 16:04]
+Não estava na empresa ainda portanto não sei
+
+Carlos Sampaio, [2026.12.28 16:04]
+Achei excelente
+
+Scila, [2026.12.28 16:04]
+Grande oportunidade
+
+oliveira, [2026.12.28 16:04]
+Alegria
+
+Neves, [2026.12.28 16:04]
+uma boa campanha
+
+Edgar, [2026.12.28 16:04]
+alegria
+
+Galyna, [2026.12.28 16:04]
+investir e comprei
+
+TIMI, [2026.12.28 16:04]
+❤️❤️❤️❤️❤️❤️
+
+Mayeuris, [2026.12.28 16:04]
+interesse
+
+Wellington, [2026.12.28 16:04]
+excelente
+
+Nicoly, [2026.12.28 16:04]
+mas deve ser uma boa oportunidade
+
+Calebe, [2026.12.28 16:04]
+foi bom
+
+Jéssica Ramos, [2026.12.28 16:05]
+excelente
+
+Le, [2026.12.28 16:05]
+Excelente oportunidade de ganhar dinheiro
+
+Manoel, [2026.12.28 16:05]
+bom investimento
+
+PADRINHO, [2026.12.28 16:05]
+Foi muito boa so que eu oico dizer que nao precisam de investidores
+
+TIMI, [2026.12.28 16:05]
+Muito obrigado pela interação de todos. Sabemos que todos entram na TIMI para ganhar um rendimento extra estável.
+
+TIMI, [2026.12.28 16:05]
+Se o seu salário mensal fosse de 1.000 euros e pudesse obter 624 USDT = 584 euros de rendimento disponível adicional, como iria organizar esse dinheiro?
+
+TIMI, [2026.12.28 16:05]
+A. Pagar as despesas diárias da família?
+B. Preparar um presente para a família?
+C. Organizar uma viagem em família?
+D. Guardar como garantia para o futuro?
+
+Ferr.:, [2026.12.28 16:05]
+D
+
+Neves, [2026.12.28 16:05]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27bbaf971f58c84fb95269bcdef6c2bbc329b7189a732e15c9cb5696b4000923.png)
+[Contexto 2](../../assets/originals/13743932d68cd74050eab04361ab7a7073a4413b751432fcd19f5642527f4873.png)
+[Contexto 3](../../assets/originals/b9c5629a45f9a2112dedbe1c223873aaab71bff1ab859cdcccbd5ac2b81b2244.png)
+[Contexto 4](../../assets/originals/92e6847fefd0ce98dbcc0d278c7da361b6648edd4285538e3cd6e50a89978d87.png)
+[Contexto 5](../../assets/originals/6db42edd8649c5b6644a3f490c36d961759eb2365651426e59cb852b8f6e18b9.png)
+[Contexto 6](../../assets/originals/591a902ba8e6124d9e4383867abe0e4523755cece98c84ff8e8b1394687ae29d.png)
+[Contexto 7](../../assets/originals/1e775bc3831877a0d68ee67ccc189d840346e7bcbf7f8c223cc461a47c3e4e45.png)
+[Contexto 8](../../assets/originals/f3d2014538722b9589adf10670bcd8114ffcd84059820db71a457ee39823a7ca.png)
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/e89aa01e53d2cf8971dfb3ef11cd02eb6962270a80df65fb60938e6a93bc3d86.png)
+
+```text
+Dias, [2026.12.28 16:04]
+alegria
+
+susana, [2026.12.28 16:04]
+que pena não ter dinheiro
+
+Sofia Pinto, [2026.12.28 16:04]
+Alegria
+
+Nicoly, [2026.12.28 16:04]
+tenho pouco tempo de empresa.  nao me lembro
+
+Vanessa Cardoso, [2026.12.28 16:04]
+não ter dinheiro
+
+Manzoni, [2026.12.28 16:04]
+Ancioso
+
+Marcia, [2026.12.28 16:04]
+que o juros era muito bom
+
+Ana Silva, [2026.12.28 16:04]
+admiração surpresa alegria
+
+Edu, [2026.12.28 16:04]
+alegria
+
+Fénix Infinity, [2026.12.28 16:04]
+Achei uma excelente oportunidade para se ganhar um bom dinheiro.
+
+Neves, [2026.12.28 16:04]
+uma boa vamos
+
+Wilson, [2026.12.28 16:04]
+Comprei logo
+
+Bernardo, [2026.12.28 16:04]
+excelente oportunidade
+
+Marilda, [2026.12.28 16:04]
+comprei logo.
+
+Rick, [2026.12.28 16:04]
+comprar rapidamente
+
+Selma Paz, [2026.12.28 16:04]
+Não estava na empresa ainda portanto não sei
+
+Carlos Sampaio, [2026.12.28 16:04]
+Achei excelente
+
+Scila, [2026.12.28 16:04]
+Grande oportunidade
+
+oliveira, [2026.12.28 16:04]
+Alegria
+
+Neves, [2026.12.28 16:04]
+uma boa campanha
+
+Edgar, [2026.12.28 16:04]
+alegria
+
+Galyna, [2026.12.28 16:04]
+investir e comprei
+
+TIMI, [2026.12.28 16:04]
+❤️❤️❤️❤️❤️❤️
+
+Mayeuris, [2026.12.28 16:04]
+interesse
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bc5f3461a18e5f5b738546f42b1eef00372642c6b7d2b8da44ed50d85190c8c.png)
+[Contexto 2](../../assets/originals/39596945bb6f83d60eb29ccda082ce1249481931103eda09430bb74ed4e3f17d.png)
+[Contexto 3](../../assets/originals/66552d4f189a5ccf76e9643642bc6d51dfad3ecbcb58aa7647e879c40b3d59ee.png)
+[Contexto 4](../../assets/originals/76f83401d404952747ea5ed49dcd93c0e6dd835d691b5ce29108dc42d6133a87.png)
+[Contexto 5](../../assets/originals/63f6a386ea58361c77ce14a938766ce38e5db3920bea538a0e4ee7d6e126a54a.png)
+[Contexto 6](../../assets/originals/1b99a9f90ddf20b12067e85a274b5768a7bf013ca517e3eb3706aa69dbf54700.png)
+[Contexto 7](../../assets/originals/cbf841fa5fbd5ad2fe01cbc16d379f73feb1a2c300b1fac715e07557b87682b4.png)
+[Contexto 8](../../assets/originals/e89aa01e53d2cf8971dfb3ef11cd02eb6962270a80df65fb60938e6a93bc3d86.png)
+
