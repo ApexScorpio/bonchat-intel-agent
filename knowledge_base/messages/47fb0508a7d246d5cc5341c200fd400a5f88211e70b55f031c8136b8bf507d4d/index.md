@@ -7234,3 +7234,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fde03761e09bc98c41b3a106b7069168a2d77b79dad63bc9ee8ba52a16c1f70e.png)
 [Contexto 8](../../assets/originals/7f4dc3b17995938e9354b33d4c31c0e95b4567ba865e14fc8e93bc06d28d4fe1.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/088551cafc8ca48c91fe94b70c7d4f22d0924645074f665f3fd5e1e815c0be75.png)
+
+```text
+Denis Cabral, [2026.12.28 19:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 19:39]
+hoje ainda não há pois estão de férias, amanhã já há código 🙂
+
+Andrea Bispo, [2026.12.28 19:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 19:39]
+hoje ainda não há pois estão de férias, amanhã já há código 🙂
+
+Sílvia Diogo, [2026.12.28 19:40]
+o aviso foi feito na reunião do Jonathan.
+
+TIMI, [2026.12.28 19:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:40]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Theodore, [2026.12.28 19:41]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f4dc3b17995938e9354b33d4c31c0e95b4567ba865e14fc8e93bc06d28d4fe1.png)
+[Contexto 2](../../assets/originals/9192030b741b3849b6dce3e563a5828f9604dba9db0bcadbbef96cdcb686ebf5.png)
+[Contexto 3](../../assets/originals/f69a1f142458f239ddedf7a670e796fe625bf6fd61e4f342ccb04424b8802a0e.png)
+[Contexto 4](../../assets/originals/0d1c4be28e0e6b51a76a64d7525e4f184a73b658f2965d5f03ad46590d96604f.png)
+[Contexto 5](../../assets/originals/abe8f670eef4b656d9880274febeb2405bee50279e294a3384c7f7883f4a4a8d.png)
+[Contexto 6](../../assets/originals/e1a36623329abc19eec1f6e61742ca29ecd218e90d7b6fca0cb45f46aaec0427.png)
+[Contexto 7](../../assets/originals/11709f418bab1f61aae9d55ec30f7545281cad6b5f82a6821e7ae724a4a47e2c.png)
+[Contexto 8](../../assets/originals/088551cafc8ca48c91fe94b70c7d4f22d0924645074f665f3fd5e1e815c0be75.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/6fc95137f59f265fa9c59a1433641583d8750809dea857fe1c3bb59a8f1ce3bc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 19:31]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 30 minutos!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Denis Cabral, [2026.12.28 19:33]
+Boa noite família TIMI!
+Isto mesmo, a Empresa, sim.
+Amanhã as nossa bikes voltarão a ser ativadas.
+Mas o Theodore está a todo vapor conosco, firme e forte no que precisarmos.
+Estou no trabalho e há pouco pude ver vi que hoje mesmo ele me reembolsou as despesas com as prendas do Natal! Fica difícil imaginar que ele não ganhe o prêmio de Melhor Gestor da TIMI/2026! 🙏 🥳 🎉 🤑
+
+Denis Cabral, [2026.12.28 19:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 19:39]
+hoje ainda não há pois estão de férias, amanhã já há código 🙂
+
+Andrea Bispo, [2026.12.28 19:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 19:39]
+hoje ainda não há pois estão de férias, amanhã já há código 🙂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/088551cafc8ca48c91fe94b70c7d4f22d0924645074f665f3fd5e1e815c0be75.png)
+[Contexto 2](../../assets/originals/505fc05775eaf8b9be08fdda1a9b55d7d7205fa0713f6414ea2cbf170a22212e.png)
+[Contexto 3](../../assets/originals/4b56f22dc64e8b0475be79361def6197bd156fe8d7b5d15c69645b061fb67a78.png)
+[Contexto 4](../../assets/originals/04349b6ce2ad0708eb1fbb3b76c74da4a24b925da2e7be665e5722079d8a5984.png)
+[Contexto 5](../../assets/originals/ff8fb1ad56eeade41f38f5710de2cc00f46957f47d022bde12bc463da9c1529a.png)
+[Contexto 6](../../assets/originals/3a49930b468eadc51264aba2fdc878d113b32711fabc30ae0c796757547adc02.png)
+[Contexto 7](../../assets/originals/736a0268253fbefb63cbe7a543d38e85c694cfe1891a508d148321e2e5146059.png)
+[Contexto 8](../../assets/originals/6fc95137f59f265fa9c59a1433641583d8750809dea857fe1c3bb59a8f1ce3bc.png)
+
