@@ -3701,3 +3701,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57f14ceeb547b8e8ebdc3be741beccbe7d7c15e840f57f1b2f652b2ab74e8cd1.png)
 [Contexto 8](../../assets/originals/b8a14481e3713bdfb7062a8287e5eb7b8e48940f00c9ec2785b7d172a56e1762.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/494597f33958300c184cea1640a2a7b393ca04f8d0cfa25dd2c68289e6f9a7d9.png)
+
+```text
+manuel, [2026.12.28 21:00]
+presente
+
+Melo, [2026.12.28 21:00]
+presente
+
+Francisco, [2026.12.28 21:00]
+Boa Noite a todos
+
+Angelita, [2026.12.28 21:00]
+presente
+
+Gilberto, [2026.12.28 21:00]
+Presente
+
+Gênero da Cruz, [2026.12.28 21:00]
+boa noite
+
+Graciano, [2026.12.28 21:00]
+presente
+
+S Alves, [2026.12.28 21:00]
+Presente
+
+Francisco, [2026.12.28 21:00]
+presente
+
+bastos, [2026.12.28 21:00]
+Boa noite
+
+bastos, [2026.12.28 21:00]
+Presente
+
+James Carlos, [2026.12.28 21:00]
+presente
+
+Duda, [2026.12.28 21:00]
+boa noite
+
+Batista, [2026.12.28 21:00]
+Presente
+
+Freitas, [2026.12.28 21:00]
+,💪
+
+Douglas Camilo, [2026.12.28 21:00]
+presente
+
+nunes, [2026.12.28 21:00]
+presente
+
+Lurdes, [2026.12.28 21:00]
+boa noite
+
+Feliciano, [2026.12.28 21:00]
+presente
+
+Edy, [2026.12.28 21:00]
+presente
+
+Escolástica, [2026.12.28 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8a14481e3713bdfb7062a8287e5eb7b8e48940f00c9ec2785b7d172a56e1762.png)
+[Contexto 2](../../assets/originals/8801149b00fc5c93ee7010bbfc5f19044cbad59d0f2205994e0268bb69bab230.png)
+[Contexto 3](../../assets/originals/a24aa1ecc3bb4be78b45108e5d2621b183ba132dbd5a2a13cc43389241cd7308.png)
+[Contexto 4](../../assets/originals/ce43339b91032c72870ed32f4274734e77075a73573ae902db88d63fde5ac8cb.png)
+[Contexto 5](../../assets/originals/332232ecf81483cef827f0dd5cccec8cf0072a2c135090376d4c847a19711165.png)
+[Contexto 6](../../assets/originals/43dbd1e5f0f4d691ff6426d8683968dd576b0ea82622c8a27160d0c26b72bd1f.png)
+[Contexto 7](../../assets/originals/367576dfdfef86da6d5c1917d9be12ff1cd2e3250c838718f88cf83ad7541b39.png)
+[Contexto 8](../../assets/originals/494597f33958300c184cea1640a2a7b393ca04f8d0cfa25dd2c68289e6f9a7d9.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/b552b0c132e8337da6885a56d72f880893b0ef993427b710fc5aab280620e81e.png)
+
+```text
+Ly Viegas, [2026.12.28 20:59]
+[ Foto ]
+
+Dennis Adones, [2026.12.28 20:59]
+🙌🏾
+
+Lavres, [2026.12.28 20:59]
+presente
+
+TIMI, [2026.12.28 20:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:59]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Almeida ribeiro, [2026.12.28 20:59]
+presente
+
+Mel07, [2026.12.28 21:00]
+presente
+
+manuel, [2026.12.28 21:00]
+presente
+
+Melo, [2026.12.28 21:00]
+presente
+
+Francisco, [2026.12.28 21:00]
+Boa Noite a todos
+
+Angelita, [2026.12.28 21:00]
+presente
+
+Gilberto, [2026.12.28 21:00]
+Presente
+
+Gênero da Cruz, [2026.12.28 21:00]
+boa noite
+
+Graciano, [2026.12.28 21:00]
+presente
+
+S Alves, [2026.12.28 21:00]
+Presente
+
+Francisco, [2026.12.28 21:00]
+presente
+
+bastos, [2026.12.28 21:00]
+Boa noite
+
+bastos, [2026.12.28 21:00]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6eb424a11fd840bef7465fe9fdcf3b1b67b5b76bca408a296776a9b578b19f3f.png)
+[Contexto 2](../../assets/originals/676eba54a98152e5fd3d9a1a473ec3be557d44a9f7c33f93b10effffb7160085.png)
+[Contexto 3](../../assets/originals/e36569e70d1f5015aac445df589cb4c395180a5b6d7d35e56fa6ce40f444672e.png)
+[Contexto 4](../../assets/originals/5600fee848aed02686bcd1920c704c6bbdbd70bd59d56d05cc320920798068cf.png)
+[Contexto 5](../../assets/originals/80a57524a55ebc7cd8402be05e3bb17ddcbdcddd06aa3ffdadbfd6c7b409ddd4.png)
+[Contexto 6](../../assets/originals/8154c6dcf665ff1792b14534f883e375713f904164f0b183604de8658135ff30.png)
+[Contexto 7](../../assets/originals/757c2a84ab06d3520434a0cc5bd9b4a7c6301ca9def9e80be7de118d70a8e857.png)
+[Contexto 8](../../assets/originals/b552b0c132e8337da6885a56d72f880893b0ef993427b710fc5aab280620e81e.png)
+
