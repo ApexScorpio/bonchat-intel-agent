@@ -7187,3 +7187,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bb321ad1b675a5f5877efe692dfeb876c368013ea94cdc13581315772767cc8f.png)
 [Contexto 8](../../assets/originals/569fc82c1d3967e7c957467360b752a1989a1c822d6b535ec13b9e30db81cdc4.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/9bf2d49b305afd3303ec26724fee9bdf04aa735c4efae7d35ede74c8c451ce0f.png)
+
+```text
+Monteiro, [2026.12.28 17:47]
+[ Foto ]
+
+Helena, [2026.12.28 17:48]
+Com a ajuda do meu convidante a minha equipa adicionou novamente um novo membro
+
+Helena, [2026.12.28 17:48]
+[ Foto ]
+
+Guilherme, [2026.12.28 17:50]
+Parabéns 🎉🍾
+
+Helena, [2026.12.28 17:50]
+Sou a Helena e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+
+Recompensa acumulada de hoje 405 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+Manuel, [2026.12.28 17:51]
+@Helena Parabéns pela adição de um novo membro à tua equipa 👏🏻👏🏻
+
+Helena, [2026.12.28 17:53]
+[ Foto ]
+
+Helena, [2026.12.28 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f4f683387860187a5c6f7917965a3771231041356b3c2dc50335bd3f16d44c2.png)
+[Contexto 2](../../assets/originals/3e11898f60f9cc7ceeaa1fe5dc5c5fb072854c901307a51e33ecc717251d1456.png)
+[Contexto 3](../../assets/originals/9388b1b8c107af67d9abaa6e5fbc318bd6952fc8d44f26066c5948fdb4cd189a.png)
+[Contexto 4](../../assets/originals/96b74fcba8961c65551db01d6aaffe7197d51e1acd082482f7a0e910f16f2a26.png)
+[Contexto 5](../../assets/originals/15fee16040fbd73ba2c0b4f89491d32b35956ede1bf4806e9d3d96c5e8810aab.png)
+[Contexto 6](../../assets/originals/5ebbc3c39f27f153aa17e81e769e605247c3c97fc2fd5689e7bbaac4b438188b.png)
+[Contexto 7](../../assets/originals/bd211c051a5d4d52291bc3984949b280c944e445fceca8533d2679902b3bb23d.png)
+[Contexto 8](../../assets/originals/9bf2d49b305afd3303ec26724fee9bdf04aa735c4efae7d35ede74c8c451ce0f.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/3202742d916670510be89e3fc0b114e116434655cfbb02f31bdb898f27fa656d.png)
+
+```text
+Helena, [2026.12.28 17:47]
+[ Foto ]
+
+Helena, [2026.12.28 17:47]
+[ Foto ]
+
+Monteiro, [2026.12.28 17:47]
+[ Foto ]
+
+Helena, [2026.12.28 17:48]
+Com a ajuda do meu convidante a minha equipa adicionou novamente um novo membro
+
+Helena, [2026.12.28 17:48]
+[ Foto ]
+
+Guilherme, [2026.12.28 17:50]
+Parabéns 🎉🍾
+
+Helena, [2026.12.28 17:50]
+Sou a Helena e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+
+Recompensa acumulada de hoje 405 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/feeedefaa1f49f3844c3253468f55dc1acf9f728aa533f97c63aa9a40c91e04c.png)
+[Contexto 2](../../assets/originals/9d4ca61c2b3f0c5f05c68a37a656ad2fde3db562abd4282ef0d1cd99d2184a59.png)
+[Contexto 3](../../assets/originals/741dc50130a28207487c9c529fdeedd077614a6ed03115c8be5f9d7d62736e57.png)
+[Contexto 4](../../assets/originals/1e96da6a06a2c3319e80b429625becaaf466bf355159caf7d5773f6e368eb415.png)
+[Contexto 5](../../assets/originals/345473c4c54018903cde30c553c3acddd21d9a0428b7f05b33acafe247a34185.png)
+[Contexto 6](../../assets/originals/7990585266c50f6f78ad56a9f1a0cbffd7b5a0a8613b4a4aff7ffd1b1e54f03d.png)
+[Contexto 7](../../assets/originals/c05b51ffdd0114c8a806650a71a22f6712f2af642f9d7b947bb917ee2a119960.png)
+[Contexto 8](../../assets/originals/3202742d916670510be89e3fc0b114e116434655cfbb02f31bdb898f27fa656d.png)
+
