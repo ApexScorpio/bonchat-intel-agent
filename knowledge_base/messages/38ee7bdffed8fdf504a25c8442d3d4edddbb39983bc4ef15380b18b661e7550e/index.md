@@ -18994,3 +18994,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94411eff39fcb94810aeee858a2f5fbe4f93766078fbf59741b31bd5460018eb.png)
 [Contexto 8](../../assets/originals/27e346281e0177e5a181f42c3fa6026199efe94b0693bb0e05b377c8f1636fd8.png)
 
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/9186b545459f0432880130cb3c43f70d88bf9cc848eab97eb5d088b341922830.png)
+
+```text
+Levi, [2026.12.28 13:05]
+sim
+
+ANELIZA RODRIGUES, [2026.12.28 13:05]
+Com certeza
+
+Marcia, [2026.12.28 13:05]
+dinheiro
+
+Lucas, [2026.12.28 13:05]
+siim
+
+Ediney007, [2026.12.28 13:05]
+dinheiro
+
+António Gomes, [2026.12.28 13:05]
+4000.000.00
+
+Tortosa, [2026.12.28 13:05]
+sería increíble 🇪🇸💚
+
+Antonio Goncalves, [2026.12.28 13:05]
+400.000
+
+Ana Petrucci, [2026.12.28 13:05]
+[ Foto ]
+
+juliana, [2026.12.28 13:05]
+sim
+
+Rita, [2026.12.28 13:05]
+sim
+
+Davi, [2026.12.28 13:05]
+um equipamento T6
+
+Gênero da Cruz, [2026.12.28 13:05]
+sim
+
+Leticia, [2026.12.28 13:05]
+Sim
+
+Max, [2026.12.28 13:05]
+400.000
+
+MONICA, [2026.12.28 13:05]
+Sim os 400 mil usdt
+
+Rick, [2026.12.28 13:05]
+sim
+
+MAURICIO PANTOJA, [2026.12.28 13:05]
+10% dos 400mil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4451ab300da48865b8dd2cd9504a94e98779b8f120fb4deb7ab420c22e4ff4c5.png)
+[Contexto 2](../../assets/originals/eae877030746667dfd12afaf4460e0ec9de37e2dd1ac263ada23c9a9b1008256.png)
+[Contexto 3](../../assets/originals/01568eb00ef85025f76a758ae1f0feccb8b3538e6f2406aabe38e355c44ff389.png)
+[Contexto 4](../../assets/originals/bd73161776a8724137e93212e34d2bf314c722e37997ac4f3fa0bb9154ad61a2.png)
+[Contexto 5](../../assets/originals/39f3476d6e0a1a6e4491046603dc95190d2e2b06333bb4703eeb1aabb5bf26da.png)
+[Contexto 6](../../assets/originals/8d0b661e52a47c3cb2e6ea2a46513f60d02d2889edc99d010c86200a2977fb70.png)
+[Contexto 7](../../assets/originals/a5306d6eebbb304e6c93d395f3a68866c4c5909261cb397e8c0a46ac206561ca.png)
+[Contexto 8](../../assets/originals/9186b545459f0432880130cb3c43f70d88bf9cc848eab97eb5d088b341922830.png)
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/a454b92f9eaeae9c25d112559bec5f27a3a91fd5ce40788089b2a1dda81c73db.png)
+
+```text
+Dias, [2026.12.28 13:05]
+400
+
+Agri, [2026.12.28 13:05]
+muito bom
+
+Wellington, [2026.12.28 13:05]
+usdt também
+
+MBarber, [2026.12.28 13:05]
+Sim T6
+
+Jadhy, [2026.12.28 13:05]
+simmm, Alexey
+
+Licínio Carvalho, [2026.12.28 13:05]
+bom dia pessoal
+
+Santos, [2026.12.28 13:05]
+Claro que sim
+
+Meire, [2026.12.28 13:05]
+[ Foto ]
+
+Levi, [2026.12.28 13:05]
+sim
+
+ANELIZA RODRIGUES, [2026.12.28 13:05]
+Com certeza
+
+Marcia, [2026.12.28 13:05]
+dinheiro
+
+Lucas, [2026.12.28 13:05]
+siim
+
+Ediney007, [2026.12.28 13:05]
+dinheiro
+
+António Gomes, [2026.12.28 13:05]
+4000.000.00
+
+Tortosa, [2026.12.28 13:05]
+sería increíble 🇪🇸💚
+
+Antonio Goncalves, [2026.12.28 13:05]
+400.000
+
+Ana Petrucci, [2026.12.28 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9186b545459f0432880130cb3c43f70d88bf9cc848eab97eb5d088b341922830.png)
+[Contexto 2](../../assets/originals/97bcdd4fb51e922170c0b3592d17b449202573e923f1295f79fffdb73995afa2.png)
+[Contexto 3](../../assets/originals/1ef82d44db5f369000a434a5219183e967cd1007808254d1fad58884eab73834.png)
+[Contexto 4](../../assets/originals/495cc6791d0db037b9bbed9ee4c68e7015d08a493a6ced9589db0a612da2750d.png)
+[Contexto 5](../../assets/originals/a9cba383d27472d3332bd71282474abb056f00d818410e228c975161714532ff.png)
+[Contexto 6](../../assets/originals/36d25c8452cae69ae56178928767b9db9d6eb5f85bc82fe88209b6f72f07c4c2.png)
+[Contexto 7](../../assets/originals/e90853564200e798a9a5c9e8bdf95ac5fe9fa0ce4e1cbd6f93e4ecd2c0030512.png)
+[Contexto 8](../../assets/originals/a454b92f9eaeae9c25d112559bec5f27a3a91fd5ce40788089b2a1dda81c73db.png)
+
