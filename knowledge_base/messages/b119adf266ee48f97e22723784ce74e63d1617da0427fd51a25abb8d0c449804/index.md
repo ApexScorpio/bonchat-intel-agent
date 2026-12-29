@@ -1590,3 +1590,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c7d859cc721b1fbcd22167f138bf25d7495dbd6d954df75db375256624d9f44.png)
 [Contexto 8](../../assets/originals/c3dea62fd89816fd9c4b34653b04bb7684fc8de9fd085b976ba734f582e90249.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/da849892977b0c911ee136cec827d069fb306b64385efee3e16c6ade5468fad7.png)
+
+```text
+TIMI, [2026.12.28 21:34]
+🎉🎉🎉Juntou-se à TIMI há apenas 6 meses, desenvolveu a equipa até 300 pessoas, concluiu com sucesso o desafio de equipa e recebeu uma recompensa de 8.000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+bruno silva, [2026.12.28 21:34]
+presente
+
+Amadeu, [2026.12.28 21:34]
+😍😍👏🏻
+
+Oscar, [2026.12.28 21:35]
+presente
+
+Yolanda, [2026.12.28 21:35]
+Depois de abrires o grupo, não precisas de enviar a captura de ecrã do prémio da sorte; podes falar das tuas ideias e opiniões: o que sentes quando vês os outros a receber prémios e tu só podes olhar, porque é que essa pessoa não pode ser tu, e o que pensas fazer a seguir.
+
+Yolanda, [2026.12.28 21:35]
+palavras do gestor Theodore
+
+Odália, [2026.12.28 21:36]
+Olá a todos da família Timi
+
+AzevedoGNV, [2026.12.28 21:37]
+ok
+
+Odália, [2026.12.28 21:37]
+Precente
+
+Anna fly, [2026.12.28 21:37]
+Olá.
+
+Odália, [2026.12.28 21:38]
+Eu to a convidar os meus amigos
+
+kenia semedo, [2026.12.28 21:38]
+olA
+
+Fernandes, [2026.12.28 21:39]
+Olá
+
+Silva, [2026.12.28 21:39]
+Boa noite
+
+rosi, [2026.12.28 21:39]
+reunião ótima e motivadora.
+
+Rosi Bolinos, [2026.12.28 21:39]
+Olá
+
+rosi, [2026.12.28 21:39]
+quero começar 2027 com o pé direito.
+
+Daya, [2026.12.28 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3dea62fd89816fd9c4b34653b04bb7684fc8de9fd085b976ba734f582e90249.png)
+[Contexto 2](../../assets/originals/99cd15693926318bd5f85aefaecf3ecd77c3d8aa2822339d8f8412792f35ad61.png)
+[Contexto 3](../../assets/originals/bf4b10ad62175c40cb0f1566863edea2f20f55ad7030408aa61065e805d567b6.png)
+[Contexto 4](../../assets/originals/a8a3176ccd7728d190192c6c85f80d23b07e29e3d8d840f9deb303b16b9ffca7.png)
+[Contexto 5](../../assets/originals/c2c6129fcab9c952a9d96793d530f94bafb9ab0dac6db798176d73b18c0e92e5.png)
+[Contexto 6](../../assets/originals/41e3f22eb5639d388276499f695ec21ba4d14672f76c3ba316e25b91b8e92a76.png)
+[Contexto 7](../../assets/originals/6b608eea8f7dd29539724f165bdd6c9c452708f27f5196cdb63505f5fec9603d.png)
+[Contexto 8](../../assets/originals/da849892977b0c911ee136cec827d069fb306b64385efee3e16c6ade5468fad7.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/02e36186d11b1c1d86c1aba6361e5c070bb17cd94fb18522095fbc2fc6c09b7e.png)
+
+```text
+Carlos Leituga, [2026.12.28 21:33]
+Sem problema todos aprendemos rumo ao sucesso de todos mesmo n sendo da mesma equipa
+
+Neves, [2026.12.28 21:33]
+não tem problema, não sabias.
+mas é uma regra da TIMI.
+boa sorte 🍀🤞 
+e muito sucesso
+
+Vitalii, [2026.12.28 21:33]
+presente
+
+flavia, [2026.12.28 21:33]
+👍
+
+molina, [2026.12.28 21:33]
+boa noite
+
+Pedro, [2026.12.28 21:34]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias. O meu amigo está muito entusiasmado. 😊👍
+
+gabiakerman, [2026.12.28 21:34]
+Boa noite
+
+TIMI, [2026.12.28 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.28 21:34]
+🎉🎉🎉Juntou-se à TIMI há apenas 6 meses, desenvolveu a equipa até 300 pessoas, concluiu com sucesso o desafio de equipa e recebeu uma recompensa de 8.000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+bruno silva, [2026.12.28 21:34]
+presente
+
+Amadeu, [2026.12.28 21:34]
+😍😍👏🏻
+
+Oscar, [2026.12.28 21:35]
+presente
+
+Yolanda, [2026.12.28 21:35]
+Depois de abrires o grupo, não precisas de enviar a captura de ecrã do prémio da sorte; podes falar das tuas ideias e opiniões: o que sentes quando vês os outros a receber prémios e tu só podes olhar, porque é que essa pessoa não pode ser tu, e o que pensas fazer a seguir.
+
+Yolanda, [2026.12.28 21:35]
+palavras do gestor Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e8c9c77d675fd8bc91cde580a8140e5871b62dd24d4136d99e4ffbaaa48a137.png)
+[Contexto 2](../../assets/originals/d308135fd879959d0bdd5d00ca7261e1c8aa91eb06db0462690282b1c79d311c.png)
+[Contexto 3](../../assets/originals/a9aa61ec0dad5edfe63237d2b86f1ecdef2d179ba0217c823d414a1926c6ee7c.png)
+[Contexto 4](../../assets/originals/c1ff30b7627ebf0fb408dcd7fd47a7c43a451923397e96184848a7d297c33f9a.png)
+[Contexto 5](../../assets/originals/7d247ac540f7af0e98e2db1647c46bd2ea0a56538b4c5dfde6a44b459f03b500.png)
+[Contexto 6](../../assets/originals/f00f3439c26ed77831527e9c372079b3813609cfac89b43976ebd716bdad1ed6.png)
+[Contexto 7](../../assets/originals/0487443d0d8e493ca0ed96aa0e28a4db9c6ecdf617758ec0af4780876c2e52b4.png)
+[Contexto 8](../../assets/originals/02e36186d11b1c1d86c1aba6361e5c070bb17cd94fb18522095fbc2fc6c09b7e.png)
+
