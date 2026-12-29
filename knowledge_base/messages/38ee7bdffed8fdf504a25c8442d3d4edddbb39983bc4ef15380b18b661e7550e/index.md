@@ -19236,3 +19236,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3a39a0c0eb37762375a43df13e4384b2f00f4dc1d2b9cf27d8e19a9b504f5ad2.png)
 [Contexto 8](../../assets/originals/7f9a93b3c36d14a57f4a28c534701b7fde7674a53ee3c1a0bc279119a401d6e0.png)
 
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/1a24baa3ca24a8a8fa263eb340341e233d5d4539a239cce70d7473b0e01213b8.png)
+
+```text
+Rita, [2026.12.28 13:03]
+400,000
+
+Max, [2026.12.28 13:03]
+Feliz
+
+E Neto, [2026.12.28 13:03]
+400mil
+
+Vanessa Cardoso, [2026.12.28 13:03]
+400
+
+Santos, [2026.12.28 13:03]
+40
+
+Dias, [2026.12.28 13:03]
+400000
+
+LL, [2026.12.28 13:03]
+400.000
+
+António Gomes, [2026.12.28 13:03]
+400.000.00
+
+MBarber, [2026.12.28 13:03]
+400 mil
+
+YuliaChu, [2026.12.28 13:03]
+400 000
+
+Yolanda, [2026.12.28 13:03]
+[ Foto ]
+
+Pedro Soares, [2026.12.28 13:03]
+Muito feliz
+
+Omar, [2026.12.28 13:03]
+400000
+
+Fernandes, [2026.12.28 13:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1621e89008344bfd499ca551794f00192d07530a01f26a13f05ae548c6a1667.png)
+[Contexto 2](../../assets/originals/a0c2db418913a31cdeab3be2c82068d36755e2db7c3afe0a6424bf2904b693e8.png)
+[Contexto 3](../../assets/originals/c75591426c0345c684e99b89dbfb6254605acd632e71525a2ceb71ac20a40118.png)
+[Contexto 4](../../assets/originals/2624a0c06c64744a37e46b610ae0c51765222e9ba520695bcc87bf27a78b06c6.png)
+[Contexto 5](../../assets/originals/14cc46955a06a4f81bab1e19e0dcfb2dd68474f1f509f0907c9b3f3199bb388d.png)
+[Contexto 6](../../assets/originals/801cc7e35c075eb55cd7cc70e1bcf91f690755fc8deddd90367210a8390022c1.png)
+[Contexto 7](../../assets/originals/ba61f25c6c6b344ef3133953432ef2ac1c71e87eb03618c26fd90ed5a6cde6e6.png)
+[Contexto 8](../../assets/originals/1a24baa3ca24a8a8fa263eb340341e233d5d4539a239cce70d7473b0e01213b8.png)
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/8ead5ec5d33bb17d6a7c8bad388b2275035726f41684dd76b3eee16cdb210bec.png)
+
+```text
+Juvenil, [2026.12.28 13:03]
+400
+
+Jadhy, [2026.12.28 13:03]
+400 mil
+
+Simone Duarte, [2026.12.28 13:03]
+400
+
+Davi, [2026.12.28 13:03]
+400k usdt
+
+Dalva stehlgens, [2026.12.28 13:03]
+400,000
+
+simone, [2026.12.28 13:03]
+400 mil
+
+Tiago Mariano, [2026.12.28 13:03]
+400
+
+António Gomes, [2026.12.28 13:03]
+[ Foto ]
+
+Rita, [2026.12.28 13:03]
+400,000
+
+Max, [2026.12.28 13:03]
+Feliz
+
+E Neto, [2026.12.28 13:03]
+400mil
+
+Vanessa Cardoso, [2026.12.28 13:03]
+400
+
+Santos, [2026.12.28 13:03]
+40
+
+Dias, [2026.12.28 13:03]
+400000
+
+LL, [2026.12.28 13:03]
+400.000
+
+António Gomes, [2026.12.28 13:03]
+400.000.00
+
+MBarber, [2026.12.28 13:03]
+400 mil
+
+YuliaChu, [2026.12.28 13:03]
+400 000
+
+Yolanda, [2026.12.28 13:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a24baa3ca24a8a8fa263eb340341e233d5d4539a239cce70d7473b0e01213b8.png)
+[Contexto 2](../../assets/originals/3c81fb488bf9727a4ab6302cca3dc81be4b91db5f4ef64fe436cae130f058c94.png)
+[Contexto 3](../../assets/originals/f14efd8a6df8aa9985aaba8a0b066b7e82ba7dffbefb5c00fb6a2d6286430f5c.png)
+[Contexto 4](../../assets/originals/54ad35412a9f715b29f1b92fba67f7113de5f629c2f8b63a2bb7e22b5c53545d.png)
+[Contexto 5](../../assets/originals/b5528d83d6b28cbec568e4fda2fad4c8b0e72e72b4854ac4c6dba09add1afa05.png)
+[Contexto 6](../../assets/originals/648f31a26a2ecb5bc03d63c6607dec3e6d289a16af6d74ddb68b0a43fdabe602.png)
+[Contexto 7](../../assets/originals/6d8b75e6ed3d0febb48e451314f072f60f714fac839e91d8e5552226833dc85a.png)
+[Contexto 8](../../assets/originals/8ead5ec5d33bb17d6a7c8bad388b2275035726f41684dd76b3eee16cdb210bec.png)
+
