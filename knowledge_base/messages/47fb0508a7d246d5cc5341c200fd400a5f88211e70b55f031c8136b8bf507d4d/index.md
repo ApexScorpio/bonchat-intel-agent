@@ -8572,3 +8572,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6f863d7c2bd304414d41521a735de1c68535ba35116b27406ec0f85f3b5b4c97.png)
 [Contexto 8](../../assets/originals/583a600a69599878c992f64e0bb3aee325533b7ea4a65b38fa11d4c63fd2d54c.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/d0454d13095b122bfc6082656558080da1c6c5570d2d1ffde1a3699edebda793.png)
+
+```text
+Norberto, [2026.12.28 15:08]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+Sou o Norberto e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 500 USDT, 30 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 985 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Adrielle, [2026.12.28 15:18]
+Boa tarde
+
+Moon Anika, [2026.12.28 15:19]
+Ajudei o meu amigo a preparar os USDT. Às 20h desta noite preparamo-nos para comprar o pacote de boas-vindas para novos membros.
+
+Moon Anika, [2026.12.28 15:19]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88b25521386ee0b2dee4b9a13fd67093254eecf2c4e57aa7e160c833dc33e2d8.png)
+[Contexto 2](../../assets/originals/bd4a39d9be80cbf8d989a75fad233ef63ea580fcc453564a28530db1810a6780.png)
+[Contexto 3](../../assets/originals/825bc457d50b545ce9db60cf39be90a62507dbeb4d57ac9ab30225c78da5aee8.png)
+[Contexto 4](../../assets/originals/504c2ea93db336beb2dd07c3e62bf990b71bbef316a1936fd12b5dd2e7653ea2.png)
+[Contexto 5](../../assets/originals/641be8d01e5c0755fc31b6e97359e87716b0ed57981251d71907d49a393fe473.png)
+[Contexto 6](../../assets/originals/fb43a3bd9c99a3cfb531d0c24d3271dc327e81876491e1de67504e069abbf077.png)
+[Contexto 7](../../assets/originals/56cce6af996f0d0b7a65f9dd8ab0eff48b35db8fded6ddff941abc7ddc06a30b.png)
+[Contexto 8](../../assets/originals/d0454d13095b122bfc6082656558080da1c6c5570d2d1ffde1a3699edebda793.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/cec64c2e9c40dc38328254899ec799c1777d3d4427189bd7ae8781b2f89d8588.png)
+
+```text
+Norberto, [2026.12.28 15:07]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+Sou o Norberto e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 500 USDT, 30 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 985 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Adrielle, [2026.12.28 15:18]
+Boa tarde
+
+Moon Anika, [2026.12.28 15:19]
+Ajudei o meu amigo a preparar os USDT. Às 20h desta noite preparamo-nos para comprar o pacote de boas-vindas para novos membros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e23c3c5825091d2e0d6e2b683ad26e1d5db6bd15252d96df08a3959daf8da82.png)
+[Contexto 2](../../assets/originals/8cada5fa667fe486857a3f3dd1906e6a6cda5d47eb3a17a877fc520cd72f125e.png)
+[Contexto 3](../../assets/originals/58770053e63df5f2ebbb787fc48e7ecfa5c16538c1239bca7bdbe009cb8c8f60.png)
+[Contexto 4](../../assets/originals/47cd210efe95d1c93bb582b8c7745cc2a3ef2701c53f15e33a9277082644ad0d.png)
+[Contexto 5](../../assets/originals/9bdc23e351f074ec7d324fecd2f45cf40a71284a57a4a058f24545aa3d8c721e.png)
+[Contexto 6](../../assets/originals/59b0dea2efee9ded45002538238e42f934e747062a625bd7f04af830a463352b.png)
+[Contexto 7](../../assets/originals/e663f815a44fbee6f3a2767c750752656dd290f4391b36bbfde1802c3ad1625a.png)
+[Contexto 8](../../assets/originals/cec64c2e9c40dc38328254899ec799c1777d3d4427189bd7ae8781b2f89d8588.png)
+
