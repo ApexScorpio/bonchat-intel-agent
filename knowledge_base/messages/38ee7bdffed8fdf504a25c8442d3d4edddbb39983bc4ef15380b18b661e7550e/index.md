@@ -13486,3 +13486,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dff4c5c41b54a01196aa76797d268350d558e3f37fd349073bf86f4591b2f3ed.png)
 [Contexto 8](../../assets/originals/a2db3f2101ba00e6438b3c297d9fd22a57a678b11102bd88c7b9c7751208dbb7.png)
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/00dd0f2e9ac6e896fc0d1e14396b7b39c228f16233d6713989d059a971442324.png)
+
+```text
+TIMI, [2026.12.28 15:26]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Marcia, [2026.12.28 15:27]
+linda atitude
+
+Eduardo, [2026.12.28 15:27]
+[ Foto ]
+
+Alex Novais, [2026.12.28 15:28]
+[ Foto ]
+
+Amandinha, [2026.12.28 15:30]
+qual endereço?
+
+Alex Novais, [2026.12.28 15:30]
+Irei enviar a morada em breve , porque o espaço está no momento de finalização até dia 20 ❤️
+
+Alex Novais, [2026.12.28 15:31]
+A zona fica em Monte Sinai- Contagem. A Rua eu envio em breve.
+
+Alex Novais, [2026.12.28 15:32]
+Se tiverem pessoas interessadas avisem com antecedência e será um evento de sucesso ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9229ac5c0bcd1726ad51137f313827ba0fe3480fc9014be6197ef64a5fe2e1d6.png)
+[Contexto 2](../../assets/originals/014bea4d0b5bd119d1d9e8b5ad255c5581a7fbd9d2406a5b77cd384fcc97414a.png)
+[Contexto 3](../../assets/originals/e9be071c4237dfd3dda87e4f6fe42833a2716d789dabeee422b004dc3e57aa0c.png)
+[Contexto 4](../../assets/originals/668704376ff7eaeb3e871f1ce8d14fde13f2f3325a9e29a0ea48f271ee8cb980.png)
+[Contexto 5](../../assets/originals/c3ec441aa2ab218c9b99366cfd7bcba9941a63a898e23c0204bc486489412bf4.png)
+[Contexto 6](../../assets/originals/e43f529828eae0a16bd5c71e3f5de6fd84af536d5470899e91903398e8c880dc.png)
+[Contexto 7](../../assets/originals/05ea79160e1b26853421b05c59d7c39daeaf4cbeb00daf780e7d0ebbd84e275e.png)
+[Contexto 8](../../assets/originals/00dd0f2e9ac6e896fc0d1e14396b7b39c228f16233d6713989d059a971442324.png)
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/df345a9f8a52815a4c968db04abf4171e73c025bf010a643f2496c383a393f66.png)
+
+```text
+Djanane, [2026.12.28 15:23]
+[ Foto ]
+
+Djanane, [2026.12.28 15:23]
+Pessoal agora já tenho T4
+
+Thais, [2026.12.28 15:24]
+👏👏👏👏👏
+
+TIMI, [2026.12.28 15:26]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:26]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Marcia, [2026.12.28 15:27]
+linda atitude
+
+Eduardo, [2026.12.28 15:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00dd0f2e9ac6e896fc0d1e14396b7b39c228f16233d6713989d059a971442324.png)
+[Contexto 2](../../assets/originals/01bbc33021904d1a33058fcf6274e3c66ed68b35d1a7712b5605a0823143e92f.png)
+[Contexto 3](../../assets/originals/79c02f19ef965a17adda20f4cd2c53b4adab77118b4d8c667c49f5f26632f118.png)
+[Contexto 4](../../assets/originals/6f9b5d76e183196c1b5386b4fcc69493e09deed1a13324c2f6a914a021d5b742.png)
+[Contexto 5](../../assets/originals/638be6a7207c8879f484646d6ede1cc3f95b8263b15bda496bf1e9ac8ec8b622.png)
+[Contexto 6](../../assets/originals/1366cd790d7f39b0bdc23c344422c5b0d44ee0ff951f20b5aadb49f91713a3e2.png)
+[Contexto 7](../../assets/originals/a5f94ebc2e8ce64f40e15faef2a3c4b17d08f16898ba8b001245f20567b7f664.png)
+[Contexto 8](../../assets/originals/df345a9f8a52815a4c968db04abf4171e73c025bf010a643f2496c383a393f66.png)
+
