@@ -1130,3 +1130,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2f6ecb039c040cb3b1fcaf0ac523b8c2b91939d951e28739a8abe1b26e8fc520.png)
 [Contexto 8](../../assets/originals/0154f7f3f6758c24d5849d136f88b9ffee949bda3c5980119825e99eca48e294.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/0a87f5481bd3ed7efdec7b18fe0fd4283be100d744d51c805aca9a7d557405de.png)
+
+```text
+Manuel, [2026.12.28 21:52]
+[ Foto ]
+
+Manuel, [2026.12.28 21:53]
+Mais um investimento concluído
+
+Anita Lavres, [2026.12.28 21:53]
+boa noite parceiros
+
+Landim, [2026.12.28 21:53]
+Boa noite
+
+Rodrigo, [2026.12.28 21:54]
+[ Foto ]
+
+Soares, [2026.12.28 21:54]
+boa noite tentei entrar mas o bonchat não aceita abrir ate liguei quem me convidou aissato ba
+
+sirlene, [2026.12.28 21:54]
+Alexey que reunião maravilhosa,  salvei algumas falas pra me incentivar no dia a dia
+
+Lopez, [2026.12.28 21:55]
+Presente
+
+costa, [2026.12.28 21:55]
+Quero agradecer ao gestor Theodore e ao agente Ferr.: por ter ajudado a recrutar meu 2 direto.
+
+Carolina, [2026.12.28 21:56]
+hoje houve código?
+
+Carolina, [2026.12.28 21:56]
+se sim conseguem me dizer pff?
+
+Perpétua, [2026.12.28 21:56]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:56]
+houve vários peguei 7 só hoje
+
+MORETTO, [2026.12.28 21:57]
+aqui e nas Lives
+
+Esteves, [2026.12.28 21:57]
+Onde ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0154f7f3f6758c24d5849d136f88b9ffee949bda3c5980119825e99eca48e294.png)
+[Contexto 2](../../assets/originals/385764b1e7eda372ca8c5184247bede1740719a1a2cfad9d40a9f921530088f9.png)
+[Contexto 3](../../assets/originals/49089b1cbd993ef2f5779c67bafe9ef2f939431a6318a1d7b9bfaf84d39cfb14.png)
+[Contexto 4](../../assets/originals/1d0fc0e1ef1ead240c721703d52f25c19999266272b565813eed4c597de66f2f.png)
+[Contexto 5](../../assets/originals/600d78836bcf435d0cae188c919a2d3f35a4d95035d62e9baa54ca7107e858d7.png)
+[Contexto 6](../../assets/originals/b537fa6d82c696300daf8143ccf78e1e0cdc9ee0fcff4879cb84cfbd355da8b1.png)
+[Contexto 7](../../assets/originals/66bea6cb9e9ded59d41efbdf9b9aec862d0a9f88d87754bf38968dd7d077217e.png)
+[Contexto 8](../../assets/originals/0a87f5481bd3ed7efdec7b18fe0fd4283be100d744d51c805aca9a7d557405de.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/2ba4ee38aca9b6c830383457adf73902fcfaabc2cdb39042aa989e95005cdabe.png)
+
+```text
+Avelina Cobn8, [2026.12.28 21:51]
+Boa sorte pra quem cn
+
+Elly, [2026.12.28 21:52]
+olá
+
+sirlene, [2026.12.28 21:52]
+[ Foto ]
+
+Rogerio, [2026.12.28 21:52]
+boa noite
+
+Manuel, [2026.12.28 21:52]
+[ Foto ]
+
+Manuel, [2026.12.28 21:53]
+Mais um investimento concluído
+
+Anita Lavres, [2026.12.28 21:53]
+boa noite parceiros
+
+Landim, [2026.12.28 21:53]
+Boa noite
+
+Rodrigo, [2026.12.28 21:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a87f5481bd3ed7efdec7b18fe0fd4283be100d744d51c805aca9a7d557405de.png)
+[Contexto 2](../../assets/originals/850ddd346c5a32a6954d6d82ea90c26ac00791545aa5f25a1a7ea1423f01727b.png)
+[Contexto 3](../../assets/originals/4bedf366009d65546a43c16b88626cf65f81720e9891d3f1bd39f114cf9887d2.png)
+[Contexto 4](../../assets/originals/0cd569880bbaf39c5c577f71bcd9ce1aa3038113f708d99932f7d8ad2555b5a4.png)
+[Contexto 5](../../assets/originals/b6346ce93801af87ff98b1fde1aaa68744100d5399df34b6b2080128c0122377.png)
+[Contexto 6](../../assets/originals/e895fe52d58136612ff3bb6c4d6038a4c4efacfcafc233347f18783364858186.png)
+[Contexto 7](../../assets/originals/237bc54e166e0b21326d82a2bbc8642ffa3aab69e35a604a1aaaa3b71f5c2fbb.png)
+[Contexto 8](../../assets/originals/2ba4ee38aca9b6c830383457adf73902fcfaabc2cdb39042aa989e95005cdabe.png)
+
