@@ -4735,3 +4735,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/52a1e2bbfb0bf3ef4b84c1423bbb0c2c4e36fa920da22fe6062807736d03d234.png)
 [Contexto 8](../../assets/originals/76642365b604ee33bac8364eb3c35e444a5397527ac454e5ca200c4be94fbcf5.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/07d221d629769431aa02a707132bbb5cb6e918d2e2225c19057e00d01758e9a5.png)
+
+```text
+Neves, [2026.12.28 20:23]
+[ Foto ]
+
+Vitalii, [2026.12.28 20:24]
+Obrigado. 👍
+
+Simoes1974, [2026.12.28 20:24]
+código às 13 e às 16
+
+kabama, [2026.12.28 20:24]
+Ola tudo bem
+
+Pedro Tomas, [2026.12.28 20:25]
+presente para a reunião das 21hrs
+
+elizangela luz, [2026.12.28 20:26]
+Grande Jonathan 👏👏👏
+
+Casto, [2026.12.28 20:27]
+presente
+
+keliane, [2026.12.28 20:27]
+E hoje ?
+
+Solange, [2026.12.28 20:27]
+Olá boa noite
+
+Suzana Dos Anjos Rodrigues, [2026.12.28 20:27]
+[ Foto ]
+
+silva, [2026.12.28 20:27]
+Boa noite e boas festas 🎁🎄
+
+Edgar, [2026.12.28 20:28]
+PF deixem de enviar boa noite,bom dia,boa tarde,estão pessoas a perder oportunidade de terem os códigos e não conseguem por causa disso.
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6c71b6ec4786ab0dad24150682277d5186182b92ca5036991d579d9f2da8c37.png)
+[Contexto 2](../../assets/originals/c2b3ff0d697526a9e70ed7531d1cb3e709f5fb9d67b862c1738eb4d7da3723fa.png)
+[Contexto 3](../../assets/originals/59efb61518dabd277be6cf176faa633ac6045f2c61675939897f15044ac1d043.png)
+[Contexto 4](../../assets/originals/3502076a47541e96046f834f7cd4c7f62d7ae02445bc611532a26d64649570da.png)
+[Contexto 5](../../assets/originals/7adba48d2299e7587764a8eedeafab091f2dfb013e96f2f379ffb1e8c54fe725.png)
+[Contexto 6](../../assets/originals/39af73f6f30433d32c397cc21393e359d319841149288203059fa53224763b49.png)
+[Contexto 7](../../assets/originals/70e1bf234beaf08cdd652842c401094de47d8c23cdf2352227d2fb9ebec2dbb0.png)
+[Contexto 8](../../assets/originals/07d221d629769431aa02a707132bbb5cb6e918d2e2225c19057e00d01758e9a5.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/9942e9aa9299a34f034be967f2ff526114776060e8c230f2e598ccfec267c8ce.png)
+
+```text
+Naysa, [2026.12.28 20:19]
+230 pessoas e ele vai liberar outro código agora
+
+Avelina Cobn8, [2026.12.28 20:19]
+Boa noite família
+
+Sandra, [2026.12.28 20:20]
+Boa noite
+
+Vitalii, [2026.12.28 20:20]
+Boa noite Família
+
+Wlad Pires, [2026.12.28 20:20]
+Boa noite
+
+Jossh', [2026.12.28 20:21]
+épuisé le code en live
+
+Neves, [2026.12.28 20:21]
+opa
+
+Derick Mendes, [2026.12.28 20:22]
+Olá
+
+oliveira, [2026.12.28 20:22]
+Boa noite
+
+Vitalii, [2026.12.28 20:22]
+qual é código hoje?
+
+Pedro Tomas, [2026.12.28 20:23]
+já esgotou
+
+Neves, [2026.12.28 20:23]
+[ Foto ]
+
+Vitalii, [2026.12.28 20:24]
+Obrigado. 👍
+
+Simoes1974, [2026.12.28 20:24]
+código às 13 e às 16
+
+kabama, [2026.12.28 20:24]
+Ola tudo bem
+
+Pedro Tomas, [2026.12.28 20:25]
+presente para a reunião das 21hrs
+
+elizangela luz, [2026.12.28 20:26]
+Grande Jonathan 👏👏👏
+
+Casto, [2026.12.28 20:27]
+presente
+
+keliane, [2026.12.28 20:27]
+E hoje ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e66d289fcc57a82c59acbeb1d096c7b7a124da39bb588f7fb1ddc2b7cf3228c0.png)
+[Contexto 2](../../assets/originals/8dd2de6d651deda0f7c1b8e3c978c287bae884e1099f153dc8b704bba0ee1f4d.png)
+[Contexto 3](../../assets/originals/5d19b6190c4139d48b64f9b51e1a97567cdf21ebb747cea03973900b6423cbff.png)
+[Contexto 4](../../assets/originals/b473a3d2d39743cd3a2f5c316b28d76722043bcae3e5ea9b17106361fa31413f.png)
+[Contexto 5](../../assets/originals/6bb7c3abcf1285770a521ba3174ba6ddfd3b59f77ac3f6704e052b7255073e60.png)
+[Contexto 6](../../assets/originals/4016b1c108841a62d90b59831ae9ffbdd647be52c26b40bb8e0be771a5eb2571.png)
+[Contexto 7](../../assets/originals/33951430d8506bb5a74321faafa19e8d544a322882d85a63a91131f2e59c267f.png)
+[Contexto 8](../../assets/originals/9942e9aa9299a34f034be967f2ff526114776060e8c230f2e598ccfec267c8ce.png)
+
