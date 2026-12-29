@@ -8174,3 +8174,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0848db08cad9e91c2d4a918fb71d64cefbffc4a23ea9cd526d35afa04d587620.png)
 [Contexto 8](../../assets/originals/ffd9a99ecccd6f72ea1b0b16f1c789522fbcd99fbe27743a02036599bba3799b.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/07d8347beb7a412be9fdf6f98dcb5b2a74e9a1126b602c23fff090d3e2dcef6e.png)
+
+```text
+Douglas Camilo, [2026.12.28 16:30]
+[ Foto ]
+
+Neydynha, [2026.12.28 16:30]
+Complicado pq o aplicativo bloqueia rápido.
+
+rodrigues, [2026.12.28 16:30]
+Eu bloqueou com tantos ok
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:31]
+Não vejo necessidade de abrir o chat, somente quando houver alguma pergunta. Porém as pessoas acham que apenas mandar ok, bom dia, boa tarde, já é algum tipo de "marcação de ponto" mostrando que estão aqui. Isso nunca foi necessário.
+
+Neydynha, [2026.12.28 16:31]
+Eu odeio grupo, estou aqui pq é necessário, nas não tenho paciência para tá lendo pessoas dando bom dia... blá, blá!
+
+Ale, [2026.12.28 16:31]
+Isso é óbvio né, mas se o código sai 13:15 aí 13:15:05 já está esgotado não tem como ter atingido o limite de valor
+
+Neydynha, [2026.12.28 16:33]
+Pois é!!
+
+Ale, [2026.12.28 16:33]
+Ainda fica esse bando de gente sem noção dando ok, parece que fazem de propósito
+
+PROSPERA, [2026.12.28 16:33]
+Que lindo em
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:33]
+quantas pessoas achas que tem na TIMI pegando o código? Acho que realmente esse valor poderia ser maior, mas isso é um bônus. Realmente muitos ficarão sem.
+
+Azorianguy, [2026.12.28 16:33]
+EU estou chateado Como administrator do group para esgotado meo profil. 
+Tenho dependents e percizo todas Poco denheiros.
+Voo a proxima convention e achar Este omo par asmeos filhas apresente chapadas de regese.
+
+Eunice, [2026.12.28 16:34]
+Podes explicar com mais detalhe para que todos te possam ajudar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffd9a99ecccd6f72ea1b0b16f1c789522fbcd99fbe27743a02036599bba3799b.png)
+[Contexto 2](../../assets/originals/0b8398487d1a247aab318a9345091172e0fb9c668d3870377ea491e26ff93cd7.png)
+[Contexto 3](../../assets/originals/e8bf3b6b6e9eb6ec6f853988637c0bd462cee018141944cc9a65f0375be9849a.png)
+[Contexto 4](../../assets/originals/20b8be0eb47304fe50e4adad5e7f0dd1b9b5c775a38abe7d9fc453817402c3aa.png)
+[Contexto 5](../../assets/originals/f2061e42b7388d39841624e76c6b17526c9c931bfba025f352679941c2ba544f.png)
+[Contexto 6](../../assets/originals/66133141539d5a1a3123ed6b3cf4f708403be9bb494055f236b238044858774d.png)
+[Contexto 7](../../assets/originals/cba1278c5ade7c8f588ee28418d13583f474861442df2e7766283bbe10ea81c9.png)
+[Contexto 8](../../assets/originals/07d8347beb7a412be9fdf6f98dcb5b2a74e9a1126b602c23fff090d3e2dcef6e.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/a337a7e62ea79dc59d6db6048f13a514640fb4717edf8e30c688a5ae9e6e65ba.png)
+
+```text
+Ivoneide, [2026.12.28 16:29]
+[ Foto ]
+
+CarlosVarela, [2026.12.28 16:29]
+se bloqueiam o chat para as reuniões e o código da sorte e dado nessa reunião só tinham de deixar o chat bloqueado mesmo depois de mandarem o código da sorte. (minha opinião não se ofendam)
+
+Neydynha, [2026.12.28 16:29]
+Eu estou chateada com tantas conversas paralelas desnecessário
+
+Neydynha, [2026.12.28 16:30]
+Boaaaa
+
+edu, [2026.12.28 16:30]
+Agora é tentar pegar o código em 1 segundo ..
+
+rodrigues, [2026.12.28 16:30]
+Quais conversas paralelas também gostas de pôr o ok e mandar bom boa tarde e boa noite e isso?
+
+Marquinhos95, [2026.12.28 16:30]
+Isto aí
+
+Erick Santos, [2026.12.28 16:30]
+Se o telefone travar já não dá mais tempo de pegar o código kkkkkk
+
+Marquinhos95, [2026.12.28 16:30]
+E se demorar 2 segundos está esgotado
+
+Douglas Camilo, [2026.12.28 16:30]
+[ Foto ]
+
+Neydynha, [2026.12.28 16:30]
+Complicado pq o aplicativo bloqueia rápido.
+
+rodrigues, [2026.12.28 16:30]
+Eu bloqueou com tantos ok
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:31]
+Não vejo necessidade de abrir o chat, somente quando houver alguma pergunta. Porém as pessoas acham que apenas mandar ok, bom dia, boa tarde, já é algum tipo de "marcação de ponto" mostrando que estão aqui. Isso nunca foi necessário.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/949f46b7367818bf6f5df4219798fdaacadc4618e0abccbac09d85d7b25c126e.png)
+[Contexto 2](../../assets/originals/2f9da7d4a3ffbfebccc66841bb46dc5b5a09d5ddd3594a3ca7b2e6db881b9bcb.png)
+[Contexto 3](../../assets/originals/a868d846eb0d4f253c562916b88c5e69f18665bd693926c0bff00f2ee2f893da.png)
+[Contexto 4](../../assets/originals/a883cf7b74b3aa70449d2359bc2a17a5108c7dab891871002d0d6e9b5ea4c316.png)
+[Contexto 5](../../assets/originals/3968999b7071f37163f0204a1b5ae24d8eec56edc35c1c11d217507c659f34e8.png)
+[Contexto 6](../../assets/originals/e69350693fd75b0f1209d5f81d4b8ec408f4eada06aae60421ecf88c2536da57.png)
+[Contexto 7](../../assets/originals/70fe8d2066bab3fcc49e97af50fb96b77b6bf40c3dfb3cb156a5f6c01a5f0e98.png)
+[Contexto 8](../../assets/originals/a337a7e62ea79dc59d6db6048f13a514640fb4717edf8e30c688a5ae9e6e65ba.png)
+
