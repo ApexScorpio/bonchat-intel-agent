@@ -7617,3 +7617,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21b5d3385e85e262b7006d9183ecfca312fb2e86099620f37331faf5788d1404.png)
 [Contexto 8](../../assets/originals/38210a19c42ffc959625990bbf85be807bd7968ac97039b15bd4026cc8dcbb73.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/f2b4a212876084bbef99546f9b244d0da0e4953e305b3cf205f158dc8bb70ccd.png)
+
+```text
+Ferr.:, [2026.12.28 17:08]
+[ Foto ]
+
+TIMI, [2026.12.28 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:09]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Maria, [2026.12.28 17:12]
+[ Foto ]
+
+Maria, [2026.12.28 17:12]
+No código de resgate acertei no algarismo das centésimas. 🎉
+Obrigada, Theodore, pela recompensa. 🙏
+
+santos, [2026.12.28 17:12]
+[ Foto ]
+
+Infante, [2026.12.28 17:12]
+correto, até parece que é feito de propósito, boa tarde, boa noite, ok, certo, palavras que não adiantam nada, depois as cenas essenciais passam ao lado.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38210a19c42ffc959625990bbf85be807bd7968ac97039b15bd4026cc8dcbb73.png)
+[Contexto 2](../../assets/originals/7e2935ebd532209b10a3e72fa9c5cb6a134decaedb1e452df053c8d44f2e9bdb.png)
+[Contexto 3](../../assets/originals/8713c7b07aab8c3aaea87c9eaf17f497c63853c8e47fa496a67d58f613bc187c.png)
+[Contexto 4](../../assets/originals/2dd522510f3c8581e455f11f43b22783d0036e39bb1d82216c477f51aeab5f50.png)
+[Contexto 5](../../assets/originals/143c9720b9d68b470abb1326a26e922ead919880b79e442f027f0cdd14357f33.png)
+[Contexto 6](../../assets/originals/d1794f08b11e9e9a95bd87aa9f39fdf7630340ba85f6a8542fcf78e22a4ecb32.png)
+[Contexto 7](../../assets/originals/fc23d9c0d20842735958f6c211007ab0d790fea5829a6747c514d31d757b2054.png)
+[Contexto 8](../../assets/originals/a5817163f48da5c88aba302613049af690cdbe3124ff7b4e81450ab03ad12bd6.png)
+[Contexto 9](../../assets/originals/f2b4a212876084bbef99546f9b244d0da0e4953e305b3cf205f158dc8bb70ccd.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/2c54658797d39ce67b586ec782de619a3670f7ccfc4170a67739751f4ec18e9a.png)
+
+```text
+emli, [2026.12.28 17:01]
+Hoje partilhei com o meu amigo as informações sobre a experiência do equipamento T4. Ele também ficou muito interessado e os 100 USDT já estão prontos!
+
+Eunice, [2026.12.28 17:03]
+Parabéns Susanna 👏🏻👏🏻
+
+edu, [2026.12.28 17:03]
+Se já foi dito que não é preciso mandar ok, bom dia, boa tarde e boa noite. É por que a sua presença é feita pelo número de seu ID do BonChat.. e nao mandando presente como se fosse uma sala de aula .. então parem de mandar essas mensagens pessoal
+
+Ronaldo, [2026.12.28 17:05]
+Parabéns
+
+PROSPERA, [2026.12.28 17:06]
+Ai que lindo
+
+Ferr.:, [2026.12.28 17:08]
+[ Foto ]
+
+TIMI, [2026.12.28 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:09]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Maria, [2026.12.28 17:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2b4a212876084bbef99546f9b244d0da0e4953e305b3cf205f158dc8bb70ccd.png)
+[Contexto 2](../../assets/originals/8057d61ba3d26c014a944a8bf52efb5f4de976a6c5693b0b36cf81bbe6f4dda8.png)
+[Contexto 3](../../assets/originals/936b3fd96f814e93909d0a32f2c395e2353376cc5b02438d770a2ee9b26fb33a.png)
+[Contexto 4](../../assets/originals/99219e415fa095d9499b658d2e7da937c8794347df20ad7934c28241d379e2d2.png)
+[Contexto 5](../../assets/originals/b709819a7ec66cfc122458f1c386d4f8245216732b21156f1fdab1bac797aa5b.png)
+[Contexto 6](../../assets/originals/448cbcfd333d32a5c3bc0644bc8ac487486d03f3158ab6752502e2ca537df464.png)
+[Contexto 7](../../assets/originals/e18f409af14ea3d00213da7fb163c501f6f25cad0781ff5e35ba7c0d31dd78f5.png)
+[Contexto 8](../../assets/originals/2c54658797d39ce67b586ec782de619a3670f7ccfc4170a67739751f4ec18e9a.png)
+
