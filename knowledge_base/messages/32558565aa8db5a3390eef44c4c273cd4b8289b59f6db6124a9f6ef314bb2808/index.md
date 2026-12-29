@@ -661,3 +661,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f573da9842a7f3ad3befa8eb37b97b9f94c1265cecda95b764c80661c3d36129.png)
 [Contexto 8](../../assets/originals/91786b14e5b416dc0ef8670d9e1aace7cb217971f237386e6de99789ceff94c0.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d8a9329e8e3be468af511bbe617f99f820dbc9f80a43aa60bf2f36e9cfd65d0f.png)
+
+```text
+VivianaSilva, [2026.12.28 21:53]
+boa noite
+
+keile souza, [2026.12.28 21:53]
+boa noite
+
+Ana Viegas, [2026.12.28 21:53]
+Boa noite
+
+Maria Pita, [2026.12.28 21:54]
+[ Foto ]
+
+ina, [2026.12.28 21:54]
+Sim
+
+Maria Pita, [2026.12.28 21:54]
+Tirei o 68
+
+ina, [2026.12.28 21:54]
+Olá
+
+Theodore, [2026.12.28 21:54]
+Muito bem dito. Recompensa de 50 dólares.
+
+Domingos Sardinha, [2026.12.28 21:55]
+boa.noite obrigado pela reuniao
+
+costa, [2026.12.28 21:55]
+Quero agradecer ao gestor Theodore e ao agente Ferr.: por ter ajudado a recrutar meu 2 direto.
+
+nuñez, [2026.12.28 21:55]
+Obrigada
+
+Junior Almeida, [2026.12.28 21:55]
+Parabéns a todos
+
+Santana Raposo, [2026.12.28 21:55]
+obrigada pela reunião
+
+Fernanda, [2026.12.28 21:55]
+Obrigada pela reunião. Boa noite
+
+Carlos Brandão, [2026.12.28 21:56]
+Obrigado pela reunião, pela reflexão. Serve tanto para nós refletirmos nos passos que queremos dar e orientar os nossos membros ou agentes a seguir os passos certos , de acordo com as suas motivações!
+
+Cremilde, [2026.12.28 21:56]
+obrigado pela informação desta noite
+
+Perpétua, [2026.12.28 21:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91786b14e5b416dc0ef8670d9e1aace7cb217971f237386e6de99789ceff94c0.png)
+[Contexto 2](../../assets/originals/675a95e3a18e43ed0f0e4f99ddd980370c5cb5c240c9f295c8050017327f86a1.png)
+[Contexto 3](../../assets/originals/4302acecc3729ec257181bf60721411881cfe4aeecb14b4f087f57579b10d877.png)
+[Contexto 4](../../assets/originals/3be37a3b0e80cca50411789a558a84efb580f418f979673790aab35e77aac0f3.png)
+[Contexto 5](../../assets/originals/abf24b2e1658913139bd05d917fe3e6e7ea6f57ee89bf5bfbb3703c315eb238d.png)
+[Contexto 6](../../assets/originals/f296eb19f2790c0ba0cc1e61e9a8cc3fa6587a0984f8579da7ebdd2262bfae0f.png)
+[Contexto 7](../../assets/originals/6aa69937c3f0021f39cc4090d40620b3859f7ef81d6e1d7d515423ec1ab4a67f.png)
+[Contexto 8](../../assets/originals/d8a9329e8e3be468af511bbe617f99f820dbc9f80a43aa60bf2f36e9cfd65d0f.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/ad77246e765b5c5b13359fb527e487853890477c56b319b56254b0d215a4c357.png)
+
+```text
+Andrea Bispo, [2026.12.28 21:51]
+👏👏👏🙏
+
+Aline, [2026.12.28 21:51]
+❤️🤝
+
+Maria, [2026.12.28 21:51]
+Reunião muito importante! vários pontos esclarecidos. Valeu a pena!
+
+Cabrita, [2026.12.28 21:51]
+Obrigado pela reunião , e boa noite a todos
+
+Fabiana Valente, [2026.12.28 21:51]
+👏🏽👏🏽👏🏽
+
+Elly, [2026.12.28 21:51]
+olá
+
+martins, [2026.12.28 21:52]
+muito útil... obrigado
+
+Eduardo Viegas, [2026.12.28 21:52]
+Obrigado pela reunião
+
+ECampos, [2026.12.28 21:52]
+0,85
+obrigada
+
+Marta pereira, [2026.12.28 21:52]
+Obrigada pela  reunião
+
+João Olívio, [2026.12.28 21:53]
+boa noite presente
+
+VivianaSilva, [2026.12.28 21:53]
+boa noite
+
+keile souza, [2026.12.28 21:53]
+boa noite
+
+Ana Viegas, [2026.12.28 21:53]
+Boa noite
+
+Maria Pita, [2026.12.28 21:54]
+[ Foto ]
+
+ina, [2026.12.28 21:54]
+Sim
+
+Maria Pita, [2026.12.28 21:54]
+Tirei o 68
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8a9329e8e3be468af511bbe617f99f820dbc9f80a43aa60bf2f36e9cfd65d0f.png)
+[Contexto 2](../../assets/originals/2294e0935c0e0b3704385fe6e7053f9692e35676e0623344357f45f5cd6f0c3a.png)
+[Contexto 3](../../assets/originals/ba23c3ade037e87367dab561b45c56ce9fda2abcf6fee0c8172b820a8eb42539.png)
+[Contexto 4](../../assets/originals/f69039d2bb6872e3dc54d1bc4ed63466f80efd1bcf0b20b4908d5cbe1bb37260.png)
+[Contexto 5](../../assets/originals/9dc8c567aff5d88ad421bc883429f5614f33f2185fb1234fc9f1daa2e062f835.png)
+[Contexto 6](../../assets/originals/a14a7e09917e15076fc92aab68de5720b638275dd19fa8d91835234ee51da15a.png)
+[Contexto 7](../../assets/originals/1d86e48aa342cabcbd02db47ef84833d598676e92da26f172e9a0e0aa6eec495.png)
+[Contexto 8](../../assets/originals/ad77246e765b5c5b13359fb527e487853890477c56b319b56254b0d215a4c357.png)
+
