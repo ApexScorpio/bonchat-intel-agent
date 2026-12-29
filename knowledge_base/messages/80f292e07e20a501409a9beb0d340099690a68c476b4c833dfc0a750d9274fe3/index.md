@@ -1153,3 +1153,37 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d78896f3c622a48a1c371f74f1f285156a161bf7dbec8cf7a4392f371f056f6d.png)
 [Contexto 8](../../assets/originals/9029f00e7f21347aa95206c36076121e1d7e361735e3871269d77f7f78c0d957.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/d66d18260d1a8bc558062ed5d423ea5a1d24ddc569774da02b1e167f6b1ee825.png)
+
+```text
+Epinto, [2026.12.27 23:33]
+[ Foto ]
+
+Monteiro, [2026.12.27 23:58]
+[ Foto ]
+
+Adelta Castro💪🏾🧠, [2026.12.28 00:03]
+[ Foto ]
+
+Cintia, [2026.12.28 00:04]
+[ Foto ]
+
+FialhoHellen, [2026.12.28 00:32]
+[ Foto ]
+
+matpuodzius, [2026.12.28 01:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/234df002ddbf632d050576b8ad24f31f3b4ebf5105302a22c0446d9e44449514.png)
+[Contexto 2](../../assets/originals/d529048dfbc0b75424cd8d9cb600220e01438f556646f170f2315db32762e401.png)
+[Contexto 3](../../assets/originals/229a2e80fc4f02110bbed361cfd7c017ec8fa65d732eb01ada8900936a62ef5c.png)
+[Contexto 4](../../assets/originals/963ff96da174cdbb09de3ce4a601107dd2076c02ae55905a00517c7b2a5024df.png)
+[Contexto 5](../../assets/originals/e96c910f984f6a782c3a6fbe0f1bbc988bfecb94eae72e7ffb70163b45b8a809.png)
+[Contexto 6](../../assets/originals/d5c798c3bf0d0448bcab43790b15c03f5bac48f348ae628108d3404025f67579.png)
+[Contexto 7](../../assets/originals/f757305b853bddf031a846ede286cfd318838562ea054d56ec25f2ff31524dc5.png)
+[Contexto 8](../../assets/originals/d66d18260d1a8bc558062ed5d423ea5a1d24ddc569774da02b1e167f6b1ee825.png)
+
