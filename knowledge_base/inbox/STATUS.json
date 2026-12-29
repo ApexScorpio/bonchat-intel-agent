@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T00:41:23.257243",
+  "at": "2026-12-29T00:42:37.586991",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-28",
@@ -23,14 +23,21 @@
       "normal_message_copy_complete": true
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 51.125,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718/index.md",
+      "remote_commit": "0e1a14ade7bfe64a1a283f0e0e1f9febba532390",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Grupo de reuniões": {
       "complete": true,
@@ -83,7 +90,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "ae0a6a1db332b234fe8719272621ef46182e837ef9d9c134790eb79bcef210eb",
-    "eddb068d23539547eeff81c9de9c3a805e9f369d4452cfa47d2799efdb80e7b4"
+    "eddb068d23539547eeff81c9de9c3a805e9f369d4452cfa47d2799efdb80e7b4",
+    "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -92,7 +100,7 @@
     "native_copy_seconds": 2.074,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 51.734,
+    "elapsed_seconds": 126.062,
     "native_batch_elapsed_seconds": 12.053,
     "native_batch_views": 1,
     "native_batch_messages": 3
@@ -3421,12 +3429,7 @@
       "channel": "TIMI-68",
       "frames": 0,
       "captured_at": "2026-12-29T00:29:34.764080"
-    },
-    {
-      "scan_key": "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
-      "captured_at": "2026-12-29T00:40:46.797349"
     }
-  ]
+  ],
+  "latest_native_commit": "0e1a14ade7bfe64a1a283f0e0e1f9febba532390"
 }
