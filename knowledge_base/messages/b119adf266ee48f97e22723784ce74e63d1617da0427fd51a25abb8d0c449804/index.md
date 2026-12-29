@@ -5849,3 +5849,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11e6970924948d12f3a6aac6c0462a75d382f5257449a7836e9697ca4f417e8e.png)
 [Contexto 8](../../assets/originals/a2ea0783d4719f846dd3d6cd9bcba45838163d3ade95c48d2c1f9532a2135d2f.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e41066a9cd155f4a921093a1b4fbf13eccb59e57781ea8dbb322310e7231a299.png)
+
+```text
+sequeira, [2026.12.28 19:31]
+boa tarde não há código hoje
+
+Miguel, [2026.12.28 19:31]
+boa noite
+
+Deopebela, [2026.12.28 19:33]
+boa noite
+
+Shain03, [2026.12.28 19:33]
+Boa noite
+
+Tavers, [2026.12.28 19:33]
+[ Foto ]
+
+Meire, [2026.12.28 19:34]
+[ Foto ]
+
+joaquim moita, [2026.12.28 19:34]
+Boa noite a todos
+
+Eduardo, [2026.12.28 19:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba3488231bdbc188d34904fdb7d53ed1e9c1fd25ed038d390eb6be6570ba27ab.png)
+[Contexto 2](../../assets/originals/b4d84d55c96aa1ab16a9aad901f5675223412aec3da0074d78722d345353477f.png)
+[Contexto 3](../../assets/originals/444250b49118176f92b424ad291187ea44bf67361b8165c1df6348d3ef1eed65.png)
+[Contexto 4](../../assets/originals/a3152355d1569ce4900f8b649b0e5923710a8f53f4d44d2b8448cbb37a2d31f0.png)
+[Contexto 5](../../assets/originals/2559332f5658145aeca96ef5ee86780f8943c5c67d7a0c2998bea45f66d029f5.png)
+[Contexto 6](../../assets/originals/48ca92d9f49bfb60779566efde4640dd42b78c998400a92f89a7eefa76abd59a.png)
+[Contexto 7](../../assets/originals/eaf90729311cd1269f481d506ab8ceb4ffe37909e24a29170dddd93522178fa3.png)
+[Contexto 8](../../assets/originals/e41066a9cd155f4a921093a1b4fbf13eccb59e57781ea8dbb322310e7231a299.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/595ea6565516096e7dfd26fc50dee669357d67a6b7d1280345c0100e995e1267.png)
+
+```text
+Loff Barbosa, [2026.12.28 19:27]
+[ Foto ]
+
+Usman Baldé, [2026.12.28 19:29]
+Boa noite
+
+Usman Baldé, [2026.12.28 19:29]
+Hoje não há código
+
+Fonseca, [2026.12.28 19:30]
+Bom dia
+
+kelsonn, [2026.12.28 19:31]
+[ Foto ]
+
+sequeira, [2026.12.28 19:31]
+boa tarde não há código hoje
+
+Miguel, [2026.12.28 19:31]
+boa noite
+
+Deopebela, [2026.12.28 19:33]
+boa noite
+
+Shain03, [2026.12.28 19:33]
+Boa noite
+
+Tavers, [2026.12.28 19:33]
+[ Foto ]
+
+Meire, [2026.12.28 19:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e41066a9cd155f4a921093a1b4fbf13eccb59e57781ea8dbb322310e7231a299.png)
+[Contexto 2](../../assets/originals/6e8b496acaccd502b52c5f676887a834f5d3290448dfb1887dd0df84ef5ecd42.png)
+[Contexto 3](../../assets/originals/c57ca38e47157b459c85615e86cdaee6591430684f102fe7eb80fb485ddec048.png)
+[Contexto 4](../../assets/originals/6df54c8a76e8ffdd67b490e93077172d6cbd00bd04aac30ad05da86a7e2e3748.png)
+[Contexto 5](../../assets/originals/c69a63e2bf730d84bc9f0e5f750b99784b899fdda0053578a08a6097f9ad82aa.png)
+[Contexto 6](../../assets/originals/465e603237b656e682a373a9c5752edc08d3102bf8a8045726401190b332dd27.png)
+[Contexto 7](../../assets/originals/d237ecadcfd13afd19bdef78272c20ab883825ad964b5f739f5d071a55d17efb.png)
+[Contexto 8](../../assets/originals/595ea6565516096e7dfd26fc50dee669357d67a6b7d1280345c0100e995e1267.png)
+
