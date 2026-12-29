@@ -10541,3 +10541,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dee98dddfa7127520830fff6aeeefafa32da5644ab95882535eb3437aaff3213.png)
 [Contexto 8](../../assets/originals/7e73da2451d09254d839e3c43ce24d7deb8a73dc3e8acc2f1f55aabe0faa7aff.png)
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/909476b7b8c2a8184508a07c86717b1d237b80712fe474a99d90a8b398a65a7f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 10:05]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Moon Anika, [2026.12.28 10:12]
+[ Foto ]
+
+João Olívio, [2026.12.28 10:12]
+bom dia
+
+Moon Anika, [2026.12.28 10:15]
+Convidei um amigo a comprar o equipamento T4 e a juntar-se à TIMI como parceiro TIMI.
+
+Rutinha, [2026.12.28 10:19]
+Bom dia
+
+Josiana, [2026.12.28 10:19]
+bom dia
+
+Frank, [2026.12.28 10:19]
+ola bom dia família TIMI
+
+Ediney007, [2026.12.28 10:21]
+bom dia
+
+Moon Anika, [2026.12.28 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e73da2451d09254d839e3c43ce24d7deb8a73dc3e8acc2f1f55aabe0faa7aff.png)
+[Contexto 2](../../assets/originals/d64dde2d790269af3f4ea145b821c343a2e6dac5f4d7d874e28a538c3a8b878d.png)
+[Contexto 3](../../assets/originals/147cbd65a14c6adce79799d758c3eab1128972ac1f4674cf98f6c4a0f78fd579.png)
+[Contexto 4](../../assets/originals/24224af22fc2c7d3db078364f5c059dd13ed2e9ed2f5b4e64c1d649deedf3de7.png)
+[Contexto 5](../../assets/originals/a39f28ee61c81f36f3dda0361a8972daf8593a642560725b73d9c3dde378c395.png)
+[Contexto 6](../../assets/originals/ca636051c449c47bf43fbbe3ff7a6cbc750460c8f440c23dbcf3ccfa265b28fb.png)
+[Contexto 7](../../assets/originals/19f576dc5218b1aa50fddaa58cb39d4f48d11be87838d9498fb2d09b84394afe.png)
+[Contexto 8](../../assets/originals/909476b7b8c2a8184508a07c86717b1d237b80712fe474a99d90a8b398a65a7f.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/305e4ca16932c1700e77fe81e8cf05524e8aa977f61902819bd9254c224d4e89.png)
+
+```text
+Theodore, [2026.12.27 23:26]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+TIMI Mall — Administrador, [2026.12.28 10:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:05]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Moon Anika, [2026.12.28 10:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/909476b7b8c2a8184508a07c86717b1d237b80712fe474a99d90a8b398a65a7f.png)
+[Contexto 2](../../assets/originals/77359c7022e48591b1744452f6bf11ec7247598e6adbb4d3f3a607b3bf75106c.png)
+[Contexto 3](../../assets/originals/7d5af4ade5af8c3ec66df0020cafddbb5a5c3df7b20bf549d7e0f5f1d25d95f9.png)
+[Contexto 4](../../assets/originals/a4e600024705f7ae3f041e60c4373c7ef122679f8cdff32fdc37dfe8a9654e18.png)
+[Contexto 5](../../assets/originals/0e8e37c5ccc969c70023a5c23ba9841e3d5cb0224113813e35d8155b1daccba0.png)
+[Contexto 6](../../assets/originals/da89ff4cd3593980a9c4974f1b0efc18fcc762adfb5259ab19aac24a661629cd.png)
+[Contexto 7](../../assets/originals/b4c332709f54f220f1647699b9cbb0e7acb2c5b6304cf38d0e70a98f70499bbc.png)
+[Contexto 8](../../assets/originals/305e4ca16932c1700e77fe81e8cf05524e8aa977f61902819bd9254c224d4e89.png)
+
