@@ -5780,3 +5780,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aa140d878a5502055dc13ab8ef6ffcdcf7bcc35dc57c09443cf09c3900d8efa5.png)
 [Contexto 8](../../assets/originals/e0fff2626a8bdbe9b8d643b24de3b5897d7ac545c1301405ac0b917390a44615.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/e5bc30f658089ca1c304207ea88b75aa437bb2c376b6d44b908e843ebfe7d9ed.png)
+
+```text
+Manuel, [2026.12.28 19:40]
+[ Foto ]
+
+Eunice, [2026.12.28 19:40]
+[ Foto ]
+
+TIMI, [2026.12.28 19:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:40]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Maria, [2026.12.28 19:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0fff2626a8bdbe9b8d643b24de3b5897d7ac545c1301405ac0b917390a44615.png)
+[Contexto 2](../../assets/originals/df7b2e8f479b4e5df2b4a5bff897143386e1a16e00cef814697dcdc119cc56c1.png)
+[Contexto 3](../../assets/originals/05e3bfca936170d0fbd6c7f23cd9a43c70cc5d4e7399e68f607b0cac05bc798b.png)
+[Contexto 4](../../assets/originals/2e6dd5340406d0d5c9e6633f984cef150ceab40120953ed806b7a0d5f69e6329.png)
+[Contexto 5](../../assets/originals/4ea88d28d27609c769d69340a37f8298bfbee97c6b9046196bc15e72268717c2.png)
+[Contexto 6](../../assets/originals/8959ed85e1d6ac4d0874fd2f04f268cecee679245c47b9f17cbfc91afaed5240.png)
+[Contexto 7](../../assets/originals/ccc3f7dec8d77f00d44e5002df71d46f924b799a7d07bd987b565573e60e5813.png)
+[Contexto 8](../../assets/originals/e5bc30f658089ca1c304207ea88b75aa437bb2c376b6d44b908e843ebfe7d9ed.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/a2ea0783d4719f846dd3d6cd9bcba45838163d3ade95c48d2c1f9532a2135d2f.png)
+
+```text
+Meire, [2026.12.28 19:34]
+[ Foto ]
+
+joaquim moita, [2026.12.28 19:34]
+Boa noite a todos
+
+Eduardo, [2026.12.28 19:37]
+[ Foto ]
+
+Manuel, [2026.12.28 19:40]
+[ Foto ]
+
+Eunice, [2026.12.28 19:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/741c96f685dc27c16fef386dd610c73426130a002ab09b41bda1a6aa324e047a.png)
+[Contexto 2](../../assets/originals/760b68815a49f70caf07cfe6d91a2be6cb096992018bd8f1c3254574ba22c28a.png)
+[Contexto 3](../../assets/originals/10d195ca34bb9067cd17ceb9744d537f3c6a7a66b8c7eb097ac9572b9dbadc54.png)
+[Contexto 4](../../assets/originals/3ceb959dda6486477638ec8258f096b6505b1b2415412a2f774536b420b900cb.png)
+[Contexto 5](../../assets/originals/6d3adc6efe0c5a091142047d9dd4014ee445ddc90274d66865b5451959e27bde.png)
+[Contexto 6](../../assets/originals/81eae44b2ca1730a03e43c30d207d2e3f988a7495a81647d36def52cfbb493e5.png)
+[Contexto 7](../../assets/originals/11e6970924948d12f3a6aac6c0462a75d382f5257449a7836e9697ca4f417e8e.png)
+[Contexto 8](../../assets/originals/a2ea0783d4719f846dd3d6cd9bcba45838163d3ade95c48d2c1f9532a2135d2f.png)
+
