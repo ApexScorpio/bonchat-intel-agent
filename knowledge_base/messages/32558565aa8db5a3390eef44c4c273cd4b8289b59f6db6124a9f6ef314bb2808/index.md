@@ -892,3 +892,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/da4b7fd52e54e61158fcf111df2d5d8e930a63315ab30f7d02a0032b3b42c666.png)
 [Contexto 8](../../assets/originals/0ce098d38afb974f48bb856522bd45f3f203eca5d8ea1c6e08c02cea6a67aaae.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ec4bafbab8020edbb4ef4fbb2e65307e87a181473742500edbbb8993ff40c636.png)
+
+```text
+isaias, [2026.12.28 21:50]
+[ Foto ]
+
+Armando, [2026.12.28 21:50]
+[ Foto ]
+
+Isabel FN😍, [2026.12.28 21:50]
+Mais do que pensar em nós, o objetivo principal de um líder e fazer crescer o seu grupo.
+Quem instruí bem, menos trabalho terá futuramente.
+
+Muito obrigada Theodore 😊
+
+maria galopim, [2026.12.28 21:50]
+boa noite theodore mais uma boa reunião
+
+miguel silva, [2026.12.28 21:50]
+[ Foto ]
+
+serifo Keita, [2026.12.28 21:50]
+não consegui o código
+
+Regina Marcelo, [2026.12.28 21:50]
+Obrigada pela reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ce098d38afb974f48bb856522bd45f3f203eca5d8ea1c6e08c02cea6a67aaae.png)
+[Contexto 2](../../assets/originals/e9b48a3e93874387ebea3f7381c7533928a50a0541171b5764116bace69145b4.png)
+[Contexto 3](../../assets/originals/48fd41dcadbfa18272448b05c3b7b58b679b75ad266d0081daa73d504dd2cc04.png)
+[Contexto 4](../../assets/originals/c9e56f73a317acaf048f9d77b60e771de3ce3c2f2cb51377ff6077d2be0ed323.png)
+[Contexto 5](../../assets/originals/58e57eecf0da52c6f135d85c0316f92b6048ef8375f9ff504c907dc63b29b8d6.png)
+[Contexto 6](../../assets/originals/d521c98398a1ed1d059e313b34030595b75999edb496ac7d090fdd76b95fa3bd.png)
+[Contexto 7](../../assets/originals/9b8481845b1eb1ed25f86ae144816433edadc3b2b1e179fa0be9a04b59dca032.png)
+[Contexto 8](../../assets/originals/ec4bafbab8020edbb4ef4fbb2e65307e87a181473742500edbbb8993ff40c636.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/1d6a30cec814e2b70630eb7cf01d2ece13c9805e80a9935369b2252ebaca6f1a.png)
+
+```text
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Ferreira, [2026.12.28 21:49]
+[ Vídeo ]
+
+heliodoro, [2026.12.28 21:49]
+Obrigado pela reunião
+
+Fraldas, [2026.12.28 21:49]
+Obrigado
+
+Maceio, [2026.12.28 21:49]
+Excelente reunião, boa noite .
+
+Gusttavo, [2026.12.28 21:50]
+Reunião excelente
+
+Margarida, [2026.12.28 21:50]
+excelente reunião Theodore , obrigada 
+boa noite
+
+isaias, [2026.12.28 21:50]
+[ Foto ]
+
+Armando, [2026.12.28 21:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af81802f895b8447aef92fce3f90baebac7034abdbafa0fa45491c8183e0ba86.png)
+[Contexto 2](../../assets/originals/55481ee8e8d2f69e8b36aaa178d330b7320ffa61840658cf959e078e57114265.png)
+[Contexto 3](../../assets/originals/68d9bd51c0c1e3df2ed1b4c8c0d8b7352e1b07db8216fa2b5830beb3edbf729d.png)
+[Contexto 4](../../assets/originals/06f416e8f0cd4f1798a42c12cd61935602623094cb1111d87a9f0743daf0d594.png)
+[Contexto 5](../../assets/originals/c4d8fb65f70a8d3458268f91ac28683c468e99058c15da4b2f37ffb9aad2cc2c.png)
+[Contexto 6](../../assets/originals/ba937fe94441c41cdddcf2baf1a20089b1ee47f766455b75cff6023001e11b3f.png)
+[Contexto 7](../../assets/originals/c16c37dbc5ab2cef51c168f3044686d067927d35a79c4f1ced24fc41248dfb22.png)
+[Contexto 8](../../assets/originals/1d6a30cec814e2b70630eb7cf01d2ece13c9805e80a9935369b2252ebaca6f1a.png)
+
