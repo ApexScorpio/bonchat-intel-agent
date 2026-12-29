@@ -6647,3 +6647,91 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/64f9e3e642470b2f316cef7ed9bcec795b67bde45a3abab80ff202194ad3ef59.png)
 [Contexto 10](../../assets/originals/a2ea2c48c6f277a4e7539bae5396c924ae359b79857b2bccff8728ddc14c66f6.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/010a67828b17c4dad0fa0bb943ba2f5431da16070bc6433e080b3e3513310bed.png)
+
+```text
+SiriusBar, [2026.12.28 18:35]
+[ Foto ]
+
+Aldo1x2, [2026.12.28 18:35]
+sempre
+
+Eduardo, [2026.12.28 18:35]
+meu jantar Sup top ontem ...meu muito obrigado meu Gestor James Vick pelo privilégio de me proporcionar esse jantar e quero agradecer também a toda equipe TIMI
+
+TIMI, [2026.12.28 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Tiago, [2026.12.28 18:41]
+Na verdade, todos têm oportunidade. A TIMI já tem atualmente mais de 1200 lojas parceiras, mas o objetivo da TIMI é chegar às 3000, por isso todos ainda têm oportunidade.
+
+Salvador, [2026.12.28 18:42]
+[ Foto ]
+
+Salvador, [2026.12.28 18:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2ea2c48c6f277a4e7539bae5396c924ae359b79857b2bccff8728ddc14c66f6.png)
+[Contexto 2](../../assets/originals/afaa2e2366238a7f7feacc84fe709e5098185b42d87c3ce911ca23ecbf1ecb5b.png)
+[Contexto 3](../../assets/originals/96e12974f5fb112ae263fe855220b6dafe29567165faaed0ad6550a4a107e811.png)
+[Contexto 4](../../assets/originals/9aaf80846cee61850eb39dfd1f3a0984d533f28629003d0d2c7da74413ad9f8f.png)
+[Contexto 5](../../assets/originals/41bed0e4ef8b7dbfaf13911b721991d19c521befe00b7a0e6a16ebf715d6c013.png)
+[Contexto 6](../../assets/originals/d28fe5e3f3085329caf265eb2e2a0daedf94792a0b99ed8c4e0e678322f99744.png)
+[Contexto 7](../../assets/originals/ff9a4e2451e5744a75564ad032f753fd2cee416dec2eb5968e4ed6be545dceca.png)
+[Contexto 8](../../assets/originals/010a67828b17c4dad0fa0bb943ba2f5431da16070bc6433e080b3e3513310bed.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/fed0d2f3eb03b26f9d89979cf7b1bc8f092966350a1c6ac3da948da2654d074b.png)
+
+```text
+Eduardo, [2026.12.28 18:34]
+[ Foto ]
+
+Eduardo, [2026.12.28 18:34]
+[ Foto ]
+
+André, [2026.12.28 18:35]
+Mas acho que também é bom conseguir encontrar 50 lojas para cooperar com a TIMI. Se encontrarmos 1 loja, podemos receber uma recompensa de 100 USDT; se encontrarmos 50 lojas, podemos receber 5000 USDT.
+
+SiriusBar, [2026.12.28 18:35]
+[ Foto ]
+
+Aldo1x2, [2026.12.28 18:35]
+sempre
+
+Eduardo, [2026.12.28 18:35]
+meu jantar Sup top ontem ...meu muito obrigado meu Gestor James Vick pelo privilégio de me proporcionar esse jantar e quero agradecer também a toda equipe TIMI
+
+TIMI, [2026.12.28 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/501deb59004717fb48d5f2d0b93b03389f205a058a51036e66f8590ad3acb281.png)
+[Contexto 2](../../assets/originals/fac6acb61251d8ab9b7440a54e172241a75620b403a0d67399786c7637e6a74b.png)
+[Contexto 3](../../assets/originals/503884fcf2ab78088fbcdf44ae69f06e4973ead1465d4d4f2a7cc82fbe55ac1d.png)
+[Contexto 4](../../assets/originals/9824a146655892f713b14ad3c0ee708cdf6dd1e3e380ea3ec63324ec9efb8f00.png)
+[Contexto 5](../../assets/originals/664d4cd85f865993803f7895317a11634f0edfdea201ac1226ca0828076686ca.png)
+[Contexto 6](../../assets/originals/43c9b542dfe0193acc88fcee78207bf7a9f06e2ea222fc6efde20306b5db11cc.png)
+[Contexto 7](../../assets/originals/b5fa23e54615639fd2e261e876999b4986c009bfeaad9ae21be2c754bdd3c82a.png)
+[Contexto 8](../../assets/originals/fed0d2f3eb03b26f9d89979cf7b1bc8f092966350a1c6ac3da948da2654d074b.png)
+
