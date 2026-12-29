@@ -4220,3 +4220,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/42246903d249020bfa6975a228691b294aa2bb31f980b087671dbad8d4e200b9.png)
 [Contexto 8](../../assets/originals/9d9ad954fc17fa087947be1ecf1efb72e81b47b1cb66b7e9bf33fcd925d94eca.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/f3e548ddd5188650a22132d5fb2dd863ea0ea7ce71df0814cfd6533d2a88a3f8.png)
+
+```text
+Sílvia Diogo, [2026.12.28 20:59]
+Boa noite!!
+
+Pardal, [2026.12.28 20:59]
+presente
+
+tobias, [2026.12.28 20:59]
+Boa noite
+
+Braz, [2026.12.28 20:59]
+💪
+
+Lopes, [2026.12.28 20:59]
+boas
+
+Josiana, [2026.12.28 21:00]
+boa noite presente
+
+Maria Pita, [2026.12.28 21:00]
+Boa noite
+
+Gênero da Cruz, [2026.12.28 21:00]
+boa noite
+
+kaue, [2026.12.28 21:00]
+Boa noite
+
+Helenice, [2026.12.28 21:00]
+😂
+
+Mónica Pinheiro, [2026.12.28 21:00]
+boa noite
+
+Igor, [2026.12.28 21:00]
+presente
+
+Paulo Ramalho, [2026.12.28 21:00]
+[ Foto ]
+
+Roque, [2026.12.28 21:00]
+boa noite
+
+Cristiana Calixto, [2026.12.28 21:00]
+presente
+
+Sérgio Sofia, [2026.12.28 21:00]
+😍
+
+Dennis Adones, [2026.12.28 21:00]
+🙏🏾
+
+Yuliia, [2026.12.28 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bb26db44a90c4d89d6f3548c04ec9352b4a50d98affbe9e8775c9fbd36545bb.png)
+[Contexto 2](../../assets/originals/c3a769708bab4947d3685f660a93f75154a2219c5d8c6c19b2f7d4db1acb2b57.png)
+[Contexto 3](../../assets/originals/a26583d3f901fe96f45e4608cfd7f3a2de2ff574dfe8c9f40835215790a28aab.png)
+[Contexto 4](../../assets/originals/85316e4e882b4efa0cf6d8ae7ffa49faa644c414b51ecf3f4a8ce317ff95080b.png)
+[Contexto 5](../../assets/originals/1dd7f504910fbb813ac0c27b0aaa7992347e2239b5e3753fa92f807752884458.png)
+[Contexto 6](../../assets/originals/c21d6c1c44ff3b54101bcc50ebe032e93599471bc25eac534a35349febc09400.png)
+[Contexto 7](../../assets/originals/a5afdb755c4de73c86e381404dc9cae0f68a1e82fee3bc6f83e585d315672d73.png)
+[Contexto 8](../../assets/originals/f3e548ddd5188650a22132d5fb2dd863ea0ea7ce71df0814cfd6533d2a88a3f8.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/da4a3df47ad58d85beddbf37d6db1070fae0e39de76ea4bcdc357ee789d415ed.png)
+
+```text
+Eduardo Pita, [2026.12.28 20:59]
+boa noite
+
+Marcelino, [2026.12.28 20:59]
+Boa noite
+
+MGouveia, [2026.12.28 20:59]
+Boa noite
+
+Lenia, [2026.12.28 20:59]
+presente
+
+Afonso, [2026.12.28 20:59]
+presentw
+
+Bruna Mendes, [2026.12.28 20:59]
+Presente
+
+TIMI, [2026.12.28 20:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:59]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Miguel Libanio, [2026.12.28 20:59]
+Aloo
+
+Sílvia Diogo, [2026.12.28 20:59]
+Boa noite!!
+
+Pardal, [2026.12.28 20:59]
+presente
+
+tobias, [2026.12.28 20:59]
+Boa noite
+
+Braz, [2026.12.28 20:59]
+💪
+
+Lopes, [2026.12.28 20:59]
+boas
+
+Josiana, [2026.12.28 21:00]
+boa noite presente
+
+Maria Pita, [2026.12.28 21:00]
+Boa noite
+
+Gênero da Cruz, [2026.12.28 21:00]
+boa noite
+
+kaue, [2026.12.28 21:00]
+Boa noite
+
+Helenice, [2026.12.28 21:00]
+😂
+
+Mónica Pinheiro, [2026.12.28 21:00]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3e548ddd5188650a22132d5fb2dd863ea0ea7ce71df0814cfd6533d2a88a3f8.png)
+[Contexto 2](../../assets/originals/2a471967730c545cf1df22f25e2047b7a93b10d36a34b4ee94cbc20b0f2c2198.png)
+[Contexto 3](../../assets/originals/67bd35df421379add17ecd9aafa91b73c508ed99b2465feeba466a0f36297ff8.png)
+[Contexto 4](../../assets/originals/29e6f5305ee07d309465a8dbaa6fe4289db4217727c817e59d74c8194fc165e3.png)
+[Contexto 5](../../assets/originals/1152eb48fcd8e899365d6bf83f8996c3f1b00e6ee96b20750e6efbe1c4b5fc06.png)
+[Contexto 6](../../assets/originals/b219bb1624f3c8154b13fa256913891c458b2d528f956a908196f7d29990aba9.png)
+[Contexto 7](../../assets/originals/07babe69d440096a8a7e84a7cbf8594c7a91d751009ad3a70c5a4d1dd5ec7d72.png)
+[Contexto 8](../../assets/originals/da4a3df47ad58d85beddbf37d6db1070fae0e39de76ea4bcdc357ee789d415ed.png)
+
