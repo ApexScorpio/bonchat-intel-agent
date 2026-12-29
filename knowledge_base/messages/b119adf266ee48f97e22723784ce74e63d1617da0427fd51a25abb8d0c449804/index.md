@@ -8507,3 +8507,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/875c74cad958b6059ac0446b5d72b4b1395ae995de756d62e305d7e033f97bf6.png)
 [Contexto 8](../../assets/originals/e1fe0608ce79ddea4eecb50d4dd562bfe3e5ab5c7232d9da6faa6a81ecf909ae.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/709faf8c2b07a2370976e5582bf09a355e8b96663f21838475175b8b9fd32373.png)
+
+```text
+Cristina, [2026.12.28 16:23]
+[ Foto ]
+
+Cristina, [2026.12.28 16:23]
+número da sorte especial,  92  recompensa de 10 usdc , muito obrigada
+
+Tico, [2026.12.28 16:23]
+verdade
+
+Joaquim, [2026.12.28 16:23]
+não consigo ver o código nem de resgate de de Goo
+
+Diego, [2026.12.28 16:23]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:23]
+hoje não tem
+
+edu, [2026.12.28 16:23]
+Talvez é mais por falta do que fazer ou estão carente de atenção e ficam colocando ok, sendo que o ADM já pediu para parar de dar ok, bom dia , boa tarde ou boa noite.. daí o chat pesa e não conseguem colocar o código
+
+jeff, [2026.12.28 16:23]
+Boa tarde
+
+Neydynha, [2026.12.28 16:24]
+Sei que devemos observar se estarmos atentos aos grupos, mas temos outros afazeres.
+Meu mesmo Neto está bem doente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea9a69792144a13287031d0615a6637bfda0efb962dd66cc50498ca0b1dc2a53.png)
+[Contexto 2](../../assets/originals/311dae52d1ade73ac6b7d037bbabec199824ab6a69ff8ac8a795ce974a542869.png)
+[Contexto 3](../../assets/originals/04e256b9277448f6bb145c937fc6efb36bfddb484c48610f558adae87109962c.png)
+[Contexto 4](../../assets/originals/e4395705bf4feed96492415dcbb04bd6fc73f1bc49c94232e7f091dfe9755499.png)
+[Contexto 5](../../assets/originals/64206cf2b2a09d2ab2455494615dd3e386b65fe82199a6aeb48e31cd7927143f.png)
+[Contexto 6](../../assets/originals/cbe236ad587b1d2ee67f5067ca87b66f7043366881fba60bf660a81e1541a636.png)
+[Contexto 7](../../assets/originals/194bfc3736f9d8ddd6a365752ecbf010245319157f40ffab51acdb60ece564f3.png)
+[Contexto 8](../../assets/originals/709faf8c2b07a2370976e5582bf09a355e8b96663f21838475175b8b9fd32373.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/dbec4dee969bd8ef9514c0ff92b06084da2168ef39a1fda50922834cfd311e05.png)
+
+```text
+Filipe, [2026.12.28 16:20]
+sim!
+
+rodrigues, [2026.12.28 16:20]
+E que não param com os ok e telas
+
+rodrigues, [2026.12.28 16:21]
+Ele enquanto não libertar o código devia de bloquear e mesmo depois de libertar devia bloquear mais 1 minutos
+
+Ivoneide, [2026.12.28 16:22]
+verdade
+
+Marquinhos95, [2026.12.28 16:22]
+Antes durante a semana conseguia pegar o código, agora não se consegue mais
+
+Naysa, [2026.12.28 16:22]
+Não consegui nem entrar na chamada de vídeo . Mandou para outra tela , e não aparecia nada. Desisto
+
+marcia, [2026.12.28 16:22]
+1.24
+
+Tico, [2026.12.28 16:22]
+esses ok.atrapalha a gente acompanhar quando chega o código
+
+Neydynha, [2026.12.28 16:22]
+Eu só conseguir uma vez
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:22]
+concordo, mas também acredito que as pessoas poderiam se comportar melhor e parar de mandar mensagens na hora que sabem que será enviado o código. fazem por palhaçada mesmo
+
+Naysa, [2026.12.28 16:22]
+Começa um monte de mensagem no grupo o celular até trava de tanto ok
+
+Cristina, [2026.12.28 16:23]
+[ Foto ]
+
+Cristina, [2026.12.28 16:23]
+número da sorte especial,  92  recompensa de 10 usdc , muito obrigada
+
+Tico, [2026.12.28 16:23]
+verdade
+
+Joaquim, [2026.12.28 16:23]
+não consigo ver o código nem de resgate de de Goo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/709faf8c2b07a2370976e5582bf09a355e8b96663f21838475175b8b9fd32373.png)
+[Contexto 2](../../assets/originals/77f517f6b5db2ffba39fd8a8a940f43da2d9f719d42631316cf9fcb8d05bb147.png)
+[Contexto 3](../../assets/originals/9b412b3b806e75060d31850511558c407248c4c8321a31e2fbd664a666e21eda.png)
+[Contexto 4](../../assets/originals/b197a0ffc8653ba0aed3b71c2d65bba9914a96b7f62de397498345f365c99d8a.png)
+[Contexto 5](../../assets/originals/7062118afc6099937e66412db9ae4ea20e84cd5606407a5a135d508c57c7f476.png)
+[Contexto 6](../../assets/originals/a3e6eee5eb1a57723127c00f518dd87b839e0b740b029db4e6d9790c5edd2a72.png)
+[Contexto 7](../../assets/originals/6aef832504490f7f882e1bc6ebcf8e5136e626312581da653dc17fc88558fea6.png)
+[Contexto 8](../../assets/originals/dbec4dee969bd8ef9514c0ff92b06084da2168ef39a1fda50922834cfd311e05.png)
+
