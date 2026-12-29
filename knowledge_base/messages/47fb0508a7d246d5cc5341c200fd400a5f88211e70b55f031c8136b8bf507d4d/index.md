@@ -6656,3 +6656,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/36a514541d139b8d75f25bef668458998d055ae952550310d3d2561c0a3f32a4.png)
 [Contexto 8](../../assets/originals/c76240405e40937acfa4e409f284ea79e94c47e54e8696e79958e9b4fa391016.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/acf4064c610e34695fd9d821d06a9eadcc85b6be3126f7a982e2ce42f314e62b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.28 20:35]
+[ Foto ]
+
+T.A, [2026.12.28 20:35]
+[ Foto ]
+
+Fernanda, [2026.12.28 20:35]
+Presente.
+
+Isabel FN😍, [2026.12.28 20:35]
+[ Foto ]
+
+Avelina Cobn8, [2026.12.28 20:36]
+Boaaaa
+
+JbAlberto, [2026.12.28 20:36]
+boas
+
+Helia Correia, [2026.12.28 20:36]
+presente
+
+Ana Mar, [2026.12.28 20:36]
+[ Foto ]
+
+pedrini, [2026.12.28 20:37]
+presente
+
+susana, [2026.12.28 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c76240405e40937acfa4e409f284ea79e94c47e54e8696e79958e9b4fa391016.png)
+[Contexto 2](../../assets/originals/a17e918ee05f93452335e848ad782ec1f02c2a19a3be3844a0ba326165743f03.png)
+[Contexto 3](../../assets/originals/7d77e88d9f3f361c7b7891f0786487d05426611521e40458f2080a99dcff4edd.png)
+[Contexto 4](../../assets/originals/6f6ad9e2a78cfb7c1b427950a732d3a2eda83c3a84cbe2d6ca851c5e63525f4d.png)
+[Contexto 5](../../assets/originals/8847863579b46387b6e59bd745a46aaba60e791110f66b2cb8dff5760ff5ba88.png)
+[Contexto 6](../../assets/originals/234451c255498b0b3402d5a13a2e425921e4498affd3b55a25cbf624ebe40dbd.png)
+[Contexto 7](../../assets/originals/b3e756207ab4e7da6fa77820f4ab90af241840fcc5273e4c21bb701f79763d1e.png)
+[Contexto 8](../../assets/originals/acf4064c610e34695fd9d821d06a9eadcc85b6be3126f7a982e2ce42f314e62b.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/93d48dff0c738405ee9e1bd5770913416a40fed8100088752fc71e4ca1982b01.png)
+
+```text
+Paula, [2026.12.28 20:34]
+Boas festas
+
+Bica, [2026.12.28 20:34]
+Olá  Malta.
+
+Elena Sirbu, [2026.12.28 20:34]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.28 20:35]
+[ Foto ]
+
+T.A, [2026.12.28 20:35]
+[ Foto ]
+
+Fernanda, [2026.12.28 20:35]
+Presente.
+
+Isabel FN😍, [2026.12.28 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acf4064c610e34695fd9d821d06a9eadcc85b6be3126f7a982e2ce42f314e62b.png)
+[Contexto 2](../../assets/originals/76128f99fb1ddb2b4d47d280d56a771409d442b39213b521a2bfbb7d0f55a127.png)
+[Contexto 3](../../assets/originals/6d56b61c4a19ec6cc72a0450ea722688846e9939a04eaa5e53b2e75520035654.png)
+[Contexto 4](../../assets/originals/e374cc329137ed305036e4db1188f237444ad6f3f2e33e09986e400c7765bb52.png)
+[Contexto 5](../../assets/originals/b7185f01c4b3982441f33cb049352825c2a307d524c59a9c94d727371b4ef4d6.png)
+[Contexto 6](../../assets/originals/90fa5b24fba0b5b64d86b0af82d94663f609fb432b7e9d78d8dc3bb35c825ab2.png)
+[Contexto 7](../../assets/originals/f7fd1d6406539af8aa3807e40b4d9e2941c0874f196fbf1be5815dd907abeca1.png)
+[Contexto 8](../../assets/originals/93d48dff0c738405ee9e1bd5770913416a40fed8100088752fc71e4ca1982b01.png)
+
