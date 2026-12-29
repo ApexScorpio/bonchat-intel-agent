@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T00:35:21.849541",
+  "at": "2026-12-29T00:41:23.257243",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-28",
@@ -24,7 +24,13 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Grupo de reuniões": {
       "complete": true,
@@ -45,35 +51,35 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "ae0a6a1db332b234fe8719272621ef46182e837ef9d9c134790eb79bcef210eb",
@@ -82,11 +88,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.074,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3.016
+    "elapsed_seconds": 51.734,
+    "native_batch_elapsed_seconds": 12.053,
+    "native_batch_views": 1,
+    "native_batch_messages": 3
   },
   "purpose": null,
   "scope_id": null,
@@ -3412,6 +3421,12 @@
       "channel": "TIMI-68",
       "frames": 0,
       "captured_at": "2026-12-29T00:29:34.764080"
+    },
+    {
+      "scan_key": "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-29T00:40:46.797349"
     }
   ]
 }

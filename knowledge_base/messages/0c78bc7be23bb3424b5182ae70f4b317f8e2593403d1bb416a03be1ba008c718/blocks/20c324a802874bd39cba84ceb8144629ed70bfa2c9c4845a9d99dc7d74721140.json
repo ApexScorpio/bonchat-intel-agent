@@ -1,0 +1,79 @@
+{
+  "raw_text": "Rui Santos, [2026.12.22 18:00]\r\n[ Foto ]\r\n\r\nRui Santos, [2026.12.27 13:24]\r\n[ Foto ]\r\n\r\nRui Santos, [2026.12.27 13:25]\r\n[27/12, 13:23] Rui Santos: \r\nVi isto numa brasileira pode ser útil as contas feitas\r\nEm euros, dólares e em reais",
+  "raw_sha256": "2767d9892c215dcd2328150ec7737530995fddd7084e3eedbde4c23179b3437c",
+  "native_headers": [
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "offset": 0
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-27",
+      "time": "13:24",
+      "offset": 44
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-27",
+      "time": "13:25",
+      "offset": 88
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    595,
+    739
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "copied_at": "2026-12-29T00:41:07.682819",
+  "clipboard_owner_pid": 27120,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 4.881181799981277,
+      "frame_hash": "7265c0450093dca4b1416673d2337e250eb2adbc6f1e5d55bb7f485cff730df2"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0741787999868393,
+  "elapsed_seconds": 12.052682900015498,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d0bd381cc85675953b8e3ccc6fc85d8997c523d0289c9c93877e9cfa824949b9",
+    "after_sha256": "d0bd381cc85675953b8e3ccc6fc85d8997c523d0289c9c93877e9cfa824949b9"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "7265c0450093dca4b1416673d2337e250eb2adbc6f1e5d55bb7f485cff730df2",
+      "original_sha256": "24a93ef3e247342b57c55efc9cb9ccf2dbe1dc3b7bdac5e1dacbe5083d5d5b89"
+    }
+  ],
+  "frame_hash": "7265c0450093dca4b1416673d2337e250eb2adbc6f1e5d55bb7f485cff730df2",
+  "original_sha256": "24a93ef3e247342b57c55efc9cb9ccf2dbe1dc3b7bdac5e1dacbe5083d5d5b89",
+  "scan_key": "0c78bc7be23bb3424b5182ae70f4b317f8e2593403d1bb416a03be1ba008c718",
+  "block_id": "20c324a802874bd39cba84ceb8144629ed70bfa2c9c4845a9d99dc7d74721140",
+  "context_images": [
+    {
+      "frame_hash": "7265c0450093dca4b1416673d2337e250eb2adbc6f1e5d55bb7f485cff730df2",
+      "original_sha256": "24a93ef3e247342b57c55efc9cb9ccf2dbe1dc3b7bdac5e1dacbe5083d5d5b89",
+      "image": "knowledge_base/assets/originals/24a93ef3e247342b57c55efc9cb9ccf2dbe1dc3b7bdac5e1dacbe5083d5d5b89.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/24a93ef3e247342b57c55efc9cb9ccf2dbe1dc3b7bdac5e1dacbe5083d5d5b89.png",
+  "context_image_kind": "conversation_screenshot"
+}
