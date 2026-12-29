@@ -23912,3 +23912,49 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c9bc8cda537c07aefe7c560ecfb0197e4e4fb477cf92a5af135148dbaeda604.png)
 [Contexto 8](../../assets/originals/4046b90ca5a2213bde321ec768d53dc9603f56cf65fce32c42bc80dbde3e497e.png)
 
+## Bloco 461
+
+[Imagem de contexto](../../assets/originals/977696fcc778379fa02d501c345b9f87903822384c702227f9ed70b9ea599a82.png)
+
+```text
+Moon Anika, [2026.12.28 10:11]
+[ Foto ]
+
+aelico, [2026.12.28 10:11]
+Bom dia pessoal. Bom início de semana
+
+João Olívio, [2026.12.28 10:12]
+bom dia
+
+João Victor, [2026.12.28 10:12]
+bom dia a todos!
+
+Moon Anika, [2026.12.28 10:12]
+[ Foto ]
+
+Silva, [2026.12.28 10:13]
+bom dia
+
+TIMI, [2026.12.28 10:13]
+[ Foto ]
+
+TIMI, [2026.12.28 10:13]
+[ Foto ]
+
+TIMI, [2026.12.28 10:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb513a58dd98276f06fcc366b1718f8cd713b0f2f97ccb737f87d3c2938bac56.png)
+[Contexto 2](../../assets/originals/6ce1104280289611f9db1b506720fe193d7053cfca7951577ec788c12e93303a.png)
+[Contexto 3](../../assets/originals/fd0bd344b1c1dcb8e7ce513ef2b12fbe4463820dc190ad8e4b355a4854609279.png)
+[Contexto 4](../../assets/originals/6c0bbfbe56feb984c23a8e9d9fd39120005145bbc225b3efe9117c72e03eb5aa.png)
+[Contexto 5](../../assets/originals/885191dcf57f9802535b83b74097d0bc26cf1f009713f5843f061b3e939cb012.png)
+[Contexto 6](../../assets/originals/19b5afea17c8e4e8b162a07f58a49a60734ac28c9ad5ed2def1b2e98d1f49f94.png)
+[Contexto 7](../../assets/originals/de761b7892b03564a163c3b32656a0a49d42362fbf8f0d948534cec2a3db113a.png)
+[Contexto 8](../../assets/originals/027818451088f206724c366290f8f79f2f5e3ca307090aa3eb0e6dcb834ab6e4.png)
+[Contexto 9](../../assets/originals/bdc16a378adb17fac7cf9e3367440ef2170fdd74399b4feb1581baf5dc1859a1.png)
+[Contexto 10](../../assets/originals/4c59597329cf25e16afa79a5ac0d8bf01046858dac7bc632948a99036522ba46.png)
+[Contexto 11](../../assets/originals/977696fcc778379fa02d501c345b9f87903822384c702227f9ed70b9ea599a82.png)
+
