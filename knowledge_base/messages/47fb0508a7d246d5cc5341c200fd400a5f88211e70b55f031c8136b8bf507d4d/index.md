@@ -8358,3 +8358,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c833c10f226ef5676301b056d19c351966fe0b23e256ea57fe721ce4e83ac7e1.png)
 [Contexto 8](../../assets/originals/3c5bd4545403e44c004e36bfbe83a60f2ba23373e7a1c73faf3b398e8a62319b.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/42b1494b1fcdf21916d528946bedf82b6b61cff7dc4d2a1c283432d39064f746.png)
+
+```text
+ana martins, [2026.12.28 15:27]
+[ Vídeo ]
+
+ana martins, [2026.12.28 15:27]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Adriana Pereira, [2026.12.28 15:29]
+[ Foto ]
+
+Custódio, [2026.12.28 15:35]
+[ Foto ]
+
+TIMI, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e437277dd170115b3f6fb677468a47aeadc7260f0533f3f225ea97a82617c39.png)
+[Contexto 2](../../assets/originals/dd3d041b8b8d40fef754ba76cd6f0d69311e578c67c8728983ef799916d481ab.png)
+[Contexto 3](../../assets/originals/3c2a3e2b4bf235efd691dda0eaa8c149b4e5cb21285f8cd609378e721285b418.png)
+[Contexto 4](../../assets/originals/f78467e183ff55f0760e1f686ad95b7ffaf63f430bc175486c18ace0ea41a0a1.png)
+[Contexto 5](../../assets/originals/c632d079b14d3015bfd3e353dc098c6dbea1f2a45f1ec685ec94794872d3145c.png)
+[Contexto 6](../../assets/originals/98197f09715b91dd92c2896270dee120e0f68b4601f8ed44c1213da0c78d9987.png)
+[Contexto 7](../../assets/originals/534211bf667637a2e8b424d10c505562d1ad9c999dfe280f506d8e6df1554e98.png)
+[Contexto 8](../../assets/originals/42b1494b1fcdf21916d528946bedf82b6b61cff7dc4d2a1c283432d39064f746.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/404982b85c5548d62360e0d13bdab3feddcada3ce827339b5985f4051954c90e.png)
+
+```text
+ana martins, [2026.12.28 15:27]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+ana martins, [2026.12.28 15:27]
+[ Foto ]
+
+ana martins, [2026.12.28 15:27]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+ana martins, [2026.12.28 15:27]
+[ Vídeo ]
+
+ana martins, [2026.12.28 15:27]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Adriana Pereira, [2026.12.28 15:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42b1494b1fcdf21916d528946bedf82b6b61cff7dc4d2a1c283432d39064f746.png)
+[Contexto 2](../../assets/originals/85690c3c7d013d73a55b05e47910dcc17c7fcb26865e65eee22879c6fab60a98.png)
+[Contexto 3](../../assets/originals/5f1986a1c918a473f08312786bd856733f6c5ab9d296601933a0c2262a36a1d5.png)
+[Contexto 4](../../assets/originals/bc26a11d848e66ad8c201d0154b5704f2a94ae3df6a660f426f4cbf572338b31.png)
+[Contexto 5](../../assets/originals/045083ca2ae0075eb60f8b4d7a5bd7f1fe184a21ca855cc4a404e404beab0bb8.png)
+[Contexto 6](../../assets/originals/2e1b76f011d0c3c75458b8d670bb1ec43c76f549d67c1ca2dde4a3955ca8285c.png)
+[Contexto 7](../../assets/originals/6dbc0e4a0794e32baa5ddb83d2e120a192e89992d7ecf74802f3007a63e9f724.png)
+[Contexto 8](../../assets/originals/404982b85c5548d62360e0d13bdab3feddcada3ce827339b5985f4051954c90e.png)
+
