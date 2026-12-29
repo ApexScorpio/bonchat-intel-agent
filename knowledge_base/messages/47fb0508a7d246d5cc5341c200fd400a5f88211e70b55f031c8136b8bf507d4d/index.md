@@ -3295,3 +3295,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f6c746e896bdf76bad4c9781baf7283c302eab7bac94fb1f433de933469d1e0.png)
 [Contexto 8](../../assets/originals/aac1efd6ec37b62d69574f82a223c7f0cb3bc3846b104cbde3fdfb25391b133c.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/6b250eac17b186a1062f6645d0e867442b670d57607c69ec40653e7397c26d72.png)
+
+```text
+Theodore, [2026.12.28 21:25]
+Se convidaste cinco membros para entrarem na equipa, recebeste as recompensas e o tratamento correspondentes, mas depois não lhes ligaste nada e deixaste-os tatear e desenvolver-se sozinhos, a tua consciência não te pesa?
+
+Theodore, [2026.12.28 21:25]
+Embora isto seja dito a brincar, a verdade por trás é muito realista.
+
+Theodore, [2026.12.28 21:25]
+Também já encontrei situações assim: quando o salário de agente atrasa um pouco, ligam-me mais de dez vezes seguidas a exigir que eu verifique imediatamente; mas quando os membros da equipa têm realmente problemas e precisam de ajuda, muitas vezes não consigo contactar o responsável.
+
+Theodore, [2026.12.28 21:26]
+Todos podem pensar: com este tipo de gestão, como é que a equipa pode desenvolver-se a longo prazo?
+
+Theodore, [2026.12.28 21:26]
+Não estou a exigir que cada responsável resolva pessoalmente tudo, mas espero que vocês cumpram pelo menos a gestão básica de responsabilidades:
+
+Theodore, [2026.12.28 21:26]
+Primeiro, responder a tempo às perguntas dos membros. Se não conseguirem resolver, têm de reportar rapidamente para cima, para não deixar os membros sempre à espera.
+
+Theodore, [2026.12.28 21:27]
+Segundo, fazer bem a orientação inicial dos novos membros. Ajudá-los a compreender as regras básicas, os procedimentos de operação e os pontos de atenção, em vez de os deixar por sua conta depois de os convidar a entrar.
+
+Theodore, [2026.12.28 21:27]
+Terceiro, conhecer periodicamente a situação da equipa. Acompanhar o progresso real dos membros, descobrir os problemas a tempo e prestar ajuda de acordo com a situação real.
+
+Theodore, [2026.12.28 21:28]
+Quarto, partilhar experiências proativamente. Os caminhos errados que já percorreram, os métodos acumulados e as experiências de trabalho eficazes podem todos ser partilhados com a equipa, para que mais pessoas evitem cometer os mesmos erros.
+
+Theodore, [2026.12.28 21:28]
+Quinto, formar membros capazes de assumir o trabalho de forma independente. Um bom responsável não agarra tudo nas próprias mãos, mas sim consegue formar mais pessoas capazes e responsáveis.
+
+Theodore, [2026.12.28 21:28]
+Estou disposto a continuar a oferecer apoio a todos e também a partilhar a minha experiência de gestão. Mas a equipa não pode depender eternamente de mim sozinho.
+
+Theodore, [2026.12.28 21:29]
+Já que beneficiam das oportunidades e do tratamento correspondente trazidos pelo desenvolvimento da equipa, devem assumir responsabilidades à altura.
+
+Theodore, [2026.12.28 21:30]
+A verdadeira liderança não se mede pelo que se ganhou, mas por quantos membros se ajudou, quantos problemas reais se resolveram e quantas pessoas capazes de assumir responsabilidades de forma independente se formaram.
+
+Theodore, [2026.12.28 21:30]
+Tomando a minha equipa como exemplo, atualmente há pelo menos mais de mil membros que conseguem obter mais de 200 dólares de rendimento por dia, e o rendimento fixo de todos também chega a 150 dólares por dia. Nunca exigi que todos fizessem demasiadas coisas extras; só espero que cada um faça bem o seu próprio trabalho, valorize as oportunidades existentes e seja responsável pela sua própria equipa e pelas suas funções.
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aac1efd6ec37b62d69574f82a223c7f0cb3bc3846b104cbde3fdfb25391b133c.png)
+[Contexto 2](../../assets/originals/705ad5ce5155f25a6162c67257fe1b0502f31cd072c680faafbf152d1a384a88.png)
+[Contexto 3](../../assets/originals/7e6baddf551a23b4d2745b8fba5b228a82a5daea9276da9b822c8093877409b8.png)
+[Contexto 4](../../assets/originals/87961b9a2024c6b3f81b1aac65cc22ca41a9e660ef8b7d2dfa3d2b4ef1dc8f81.png)
+[Contexto 5](../../assets/originals/6f7c1a4cf0868c6b87f60300a9e3d584544bbd11b1fd5fa3a0afbd3d87631a99.png)
+[Contexto 6](../../assets/originals/ec27de080960ea4b4e3cb6c11d6f9b023a579e80a8d491e56dcc7a6c6105d529.png)
+[Contexto 7](../../assets/originals/78150401ca2f432a44f32482e098587bd3e5286ea42bcaf749944c3a4f3bf064.png)
+[Contexto 8](../../assets/originals/6b250eac17b186a1062f6645d0e867442b670d57607c69ec40653e7397c26d72.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/97dcc1a249559450a4a129d27fd8f9a51e370dc213c6d631636bbe6597a8e116.png)
+
+```text
+Theodore, [2026.12.28 21:23]
+[ Foto ]
+
+Theodore, [2026.12.28 21:23]
+Atenção a um ponto aqui: depois de se tornar agente júnior, pode receber primeiro metade da recompensa.
+
+Theodore, [2026.12.28 21:23]
+Espero que, ao prestarem atenção a estes planos, todos compreendam também o ponto essencial por trás deles: um desenvolvimento de equipa verdadeiramente valioso não consiste apenas em aumentar o número de pessoas, mas em ajudar os membros a compreender as regras, dominar os métodos e, gradualmente, adquirir capacidade para trabalhar de forma independente.
+
+Theodore, [2026.12.28 21:24]
+No entanto, à medida que a escala da equipa continua a crescer e há cada vez mais membros, o trabalho que preciso de tratar também aumenta cada vez mais. Posso oferecer a todos direção, formação, experiência e apoio necessário, mas não é possível que eu trate pessoalmente, para sempre, dos problemas de cada membro.
+
+Theodore, [2026.12.28 21:24]
+Por isso, espero que cada agente possa gradualmente passar de um simples participante a um verdadeiro responsável de equipa capaz de assumir responsabilidades.
+
+Theodore, [2026.12.28 21:24]
+Eu costumo dizer em tom de brincadeira a todos:
+
+Theodore, [2026.12.28 21:25]
+Se convidaste cinco membros para entrarem na equipa, recebeste as recompensas e o tratamento correspondentes, mas depois não lhes ligaste nada e deixaste-os tatear e desenvolver-se sozinhos, a tua consciência não te pesa?
+
+Theodore, [2026.12.28 21:25]
+Embora isto seja dito a brincar, a verdade por trás é muito realista.
+
+Theodore, [2026.12.28 21:25]
+Também já encontrei situações assim: quando o salário de agente atrasa um pouco, ligam-me mais de dez vezes seguidas a exigir que eu verifique imediatamente; mas quando os membros da equipa têm realmente problemas e precisam de ajuda, muitas vezes não consigo contactar o responsável.
+
+Theodore, [2026.12.28 21:26]
+Todos podem pensar: com este tipo de gestão, como é que a equipa pode desenvolver-se a longo prazo?
+
+Theodore, [2026.12.28 21:26]
+Não estou a exigir que cada responsável resolva pessoalmente tudo, mas espero que vocês cumpram pelo menos a gestão básica de responsabilidades:
+
+Theodore, [2026.12.28 21:26]
+Primeiro, responder a tempo às perguntas dos membros. Se não conseguirem resolver, têm de reportar rapidamente para cima, para não deixar os membros sempre à espera.
+
+Theodore, [2026.12.28 21:27]
+Segundo, fazer bem a orientação inicial dos novos membros. Ajudá-los a compreender as regras básicas, os procedimentos de operação e os pontos de atenção, em vez de os deixar por sua conta depois de os convidar a entrar.
+
+Theodore, [2026.12.28 21:27]
+Terceiro, conhecer periodicamente a situação da equipa. Acompanhar o progresso real dos membros, descobrir os problemas a tempo e prestar ajuda de acordo com a situação real.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b250eac17b186a1062f6645d0e867442b670d57607c69ec40653e7397c26d72.png)
+[Contexto 2](../../assets/originals/7bdaa2b65072a40fa39bc82a18b84039b371752a2db0213b900438f8e6bc247d.png)
+[Contexto 3](../../assets/originals/80c582f5a0413dff6db070a8e1c51baf9c1603a2f27b4b9ce866ea89328a5cc9.png)
+[Contexto 4](../../assets/originals/0a0a4f67394c980819946318c726d1a67bfea604c391cb86b8e28fa59bafca42.png)
+[Contexto 5](../../assets/originals/8bd99638a81035f24c384dceb31f77faf8d8285d4ba1152882573e9c63448674.png)
+[Contexto 6](../../assets/originals/96c8d9226748a7648cc96795565426f654e957cb814c25b40795200237b6ec29.png)
+[Contexto 7](../../assets/originals/e563000ad5ea4b6dbe494f3a61ac7624979abc9e77b355d6fd21fa7f5ac8f0bc.png)
+[Contexto 8](../../assets/originals/019d9a4bad704355b459ee9da7c78835c5ef13e2d04c4716c1de6f08ccb61511.png)
+[Contexto 9](../../assets/originals/97dcc1a249559450a4a129d27fd8f9a51e370dc213c6d631636bbe6597a8e116.png)
+
