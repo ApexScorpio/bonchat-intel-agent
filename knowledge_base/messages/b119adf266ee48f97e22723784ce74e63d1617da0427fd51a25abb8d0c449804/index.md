@@ -3230,3 +3230,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/98a98072c72ebb458291c2f29b2cc2a2a32d86639c6a32e54a34bea077fe57c2.png)
 [Contexto 8](../../assets/originals/e89f8dc262b0b50965df851803ceb32d20263e43e2ae514856c3dd3c2378ccb1.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/8f24df89820558163020185b755674003f984ffc32064bebd1ac872530ab547e.png)
+
+```text
+Cely, [2026.12.28 21:02]
+[ Foto ]
+
+Fabiano, [2026.12.28 21:02]
+Presente
+
+Luhelen, [2026.12.28 21:02]
+presente
+
+Maria Eduarda, [2026.12.28 21:02]
+[ Foto ]
+
+igor, [2026.12.28 21:02]
+boa noite
+
+jerissi, [2026.12.28 21:02]
+[ Foto ]
+
+Davi Kailler, [2026.12.28 21:02]
+presente na reunião
+
+igor nascimento, [2026.12.28 21:02]
+Presente
+
+Faber, [2026.12.28 21:02]
+Presente
+
+conceição Portugal, [2026.12.28 21:02]
+a reunião e no 13
+
+David, [2026.12.28 21:02]
+presente
+
+Cristina, [2026.12.28 21:02]
+✌🏻
+
+mariocosta, [2026.12.28 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e89f8dc262b0b50965df851803ceb32d20263e43e2ae514856c3dd3c2378ccb1.png)
+[Contexto 2](../../assets/originals/a5b3f95ed4b0d64b3bcfe184c170cf1bc118e5b12372aaf8cf807d6fdf479889.png)
+[Contexto 3](../../assets/originals/c4aacfd10a964e4af96101aef978bea8896531e28830bc21e0579494a05ba7f4.png)
+[Contexto 4](../../assets/originals/b1b9fc55084f13c832af628f7af921b64400b7894ab47241b699417279d5c29b.png)
+[Contexto 5](../../assets/originals/bc0e515a73bee33c209e2111f731125f98080cb96ce6f4760a636e65eaeec92e.png)
+[Contexto 6](../../assets/originals/67d6e9d0786a052986d15ed602f07b9a8363ec79a3edaef096f0205add5f8c9d.png)
+[Contexto 7](../../assets/originals/ff5a5b86fb37f00695a0267e4aabcb3da09d7001b3e4ecb8215b50b576c17011.png)
+[Contexto 8](../../assets/originals/8f24df89820558163020185b755674003f984ffc32064bebd1ac872530ab547e.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/9133507f4c5b11c6ca804fcae57dc8fd302be69d66b27744f71e771fac0f0dbf.png)
+
+```text
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+
+vitorino, [2026.12.28 21:02]
+presente
+
+Nunes, [2026.12.28 21:02]
+presente
+
+Tiago, [2026.12.28 21:02]
+presente
+
+Yolanda, [2026.12.28 21:02]
+Theodore para o melhor gestor do ano 
+400.000
+Theodore
+
+Sara, [2026.12.28 21:02]
+boa noite
+
+kawã, [2026.12.28 21:02]
+presente
+
+Michele, [2026.12.28 21:02]
+presente
+
+Cely, [2026.12.28 21:02]
+[ Foto ]
+
+Fabiano, [2026.12.28 21:02]
+Presente
+
+Luhelen, [2026.12.28 21:02]
+presente
+
+Maria Eduarda, [2026.12.28 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/848d7662f9b972e5083962a44b5b6adb55209cd7bd465446ccf8042c6f8396b4.png)
+[Contexto 2](../../assets/originals/41fe93e6f75760adaada2c12ba4b59578ddcc1db0f5c25df6a6f1c07840f79ec.png)
+[Contexto 3](../../assets/originals/dbaa029148ca0848f95e67041a7bc9984796b50dd4b58ae0d0a391adae5f7cb4.png)
+[Contexto 4](../../assets/originals/8331282e18f9550e804b2be4443de53e3726fe90ffae9fade8933c5935479576.png)
+[Contexto 5](../../assets/originals/5f071cf4db8523bc86910b884f7389e668aea01909c7f65ab0ee820e2318484e.png)
+[Contexto 6](../../assets/originals/3de96dc2a56470e665de19888058960d3bb1de8380715f4e8813cfb774d310b5.png)
+[Contexto 7](../../assets/originals/c09e5f730009460515c7a21527fdec465fc9e5ea067041a864198a23da925926.png)
+[Contexto 8](../../assets/originals/9133507f4c5b11c6ca804fcae57dc8fd302be69d66b27744f71e771fac0f0dbf.png)
+
