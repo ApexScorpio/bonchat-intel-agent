@@ -1466,3 +1466,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07d752502a0336551544e85663c9e55f6b61c5cd5323e2c22c46342aae771aa3.png)
 [Contexto 8](../../assets/originals/4839dc52a06cf8532a5f644fcbca6bafb46fe489b2063836c84d8f78b98d52a4.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/c7f184b71099e1b022e18e4c4ca75e6f1f653bb1f7c9a0bc9657d9d107a6bf19.png)
+
+```text
+Vasyl, [2026.12.28 13:10]
+[ Foto ]
+
+Licínio Carvalho, [2026.12.28 13:11]
+Thedore o melhor gestor
+
+Claret, [2026.12.28 13:16]
+[ Foto ]
+
+Claret, [2026.12.28 13:16]
+recibí o investimento das sapatilhas e do capacete
+
+Simoes1974, [2026.12.28 13:18]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:19]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Thiago Madeira, [2026.12.28 13:19]
+Comprei o pacote de boas vindas. Mas ainda não recebi o cartão VIP. Como é feito?
+
+TIMI Mall — Administrador, [2026.12.28 13:19]
+Fiquem atentos às informações do grupo. Quando for possível receber o cartão VIP, irei notificar todos. Não se preocupem.
+
+Infinity, [2026.12.28 13:21]
+ok, obrigada 
+👍🏻😉😘
+
+marcus, [2026.12.28 13:21]
+Obrigado
+
+Sara Mira, [2026.12.28 13:30]
+Ok. Obrigada
+
+Thiago Madeira, [2026.12.28 13:32]
+Obrigado
+
+PROSPERA, [2026.12.28 13:34]
+Estava mesmo a querer entender quando chegaria o cartão
+
+Marcos, [2026.12.28 13:35]
+[ Foto ]
+
+Rosa, [2026.12.28 13:45]
+Bom dia . Alguém já conseguiu fazer sacar hoje?
+
+Andrea, [2026.12.28 13:46]
+hoje n da para sacar , a empresa está de férias
+
+Rosa, [2026.12.28 13:47]
+obrigada pensei que hoje era o último dia e que já dava.
+
+mazoni, [2026.12.28 13:48]
+Mas hoje teve código da sorte!!!
+
+PROSPERA, [2026.12.28 13:48]
+Código da sorte tem de segunda a segunda todos os dias
+
+mazoni, [2026.12.28 13:49]
+Mas não teve na quinta dia 24
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/864c76837bbe2a712b3e9ac3bb1cebabc13a4c8fab108aa6f0328931bf31b664.png)
+[Contexto 2](../../assets/originals/33ec40daedcb37378d82a4d10697e7ec59c98b25232b51b15ad03afbbf83639c.png)
+[Contexto 3](../../assets/originals/1ca0437e40c0487898fab94ae1d8526acf44bebd52ea635ca931e95ae8843ad0.png)
+[Contexto 4](../../assets/originals/b6d1fc1cf58f890a04c98d8d0e5e3aa722819fd100480beb0955cad4a42f4c16.png)
+[Contexto 5](../../assets/originals/d03c2455d7bbf65912b3a69487f4534cbc27901278225de69eb72f7ee86d9368.png)
+[Contexto 6](../../assets/originals/f293edaadd56d4522c049c09f9d499db8620fc0ffba414036fe3cc7e2e8d0c86.png)
+[Contexto 7](../../assets/originals/c729195a62aa1ae6e3ffb665c06d687160a76798c5fc4dbbe68b012f97d6109c.png)
+[Contexto 8](../../assets/originals/c7f184b71099e1b022e18e4c4ca75e6f1f653bb1f7c9a0bc9657d9d107a6bf19.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a816d23f40faa04979c488416697faf0d2f0e5cd5d7dcaac36eb006c0a18578d.png)
+
+```text
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+Gabriela, [2026.12.28 12:39]
+[ Foto ]
+
+Gabriela, [2026.12.28 12:39]
+Já ajudei um membro da equipa a concluir o carregamento mas aparece que não é possível comprar porque será
+
+Beatriz, [2026.12.28 12:41]
+Também não consigo comprar.
+
+TIMI Mall — Administrador, [2026.12.28 12:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:46]
+🔥 Caros parceiros, atenção por favor: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20:00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+Madalena, [2026.12.28 12:57]
+[ Foto ]
+
+Madalena, [2026.12.28 12:58]
+Ajude o meu L2 a preparar os fundos e aguardar pelas 20:00 desta noite para continuar a participar na compra.
+
+Nadisonc7, [2026.12.28 13:01]
+bom dia
+
+Vasyl, [2026.12.28 13:10]
+[ Foto ]
+
+Licínio Carvalho, [2026.12.28 13:11]
+Thedore o melhor gestor
+
+Claret, [2026.12.28 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c474eca04a0972af4d29e1eacc4b759d171342e88ce40385f4090207cfea608.png)
+[Contexto 2](../../assets/originals/c7a7d51a03abe8f52d266a4f66f5c02da8d304da726b4070caed13981d1b3ae8.png)
+[Contexto 3](../../assets/originals/19394d9a15bef9d46ed79527c57f420db8112222d5f8330291c3f1401f3e9a7c.png)
+[Contexto 4](../../assets/originals/55f2812940e3ec08bd7fa64f2483a11b7c584a22ddc1f3bbdf0bb4a994165508.png)
+[Contexto 5](../../assets/originals/ad03dcf72b7636c29f7548f0c56ef8d9472e68ce2a9f0d680003c30544e3509a.png)
+[Contexto 6](../../assets/originals/8d1fd03b7456982bc0edd9365f2b08ab03ce6bc3dc14e1ec0d991a78e4cc5754.png)
+[Contexto 7](../../assets/originals/adae48853bf5083c42e1a38493bb1824b82b7906e73736bebed6a5a0f33d5237.png)
+[Contexto 8](../../assets/originals/a816d23f40faa04979c488416697faf0d2f0e5cd5d7dcaac36eb006c0a18578d.png)
+
