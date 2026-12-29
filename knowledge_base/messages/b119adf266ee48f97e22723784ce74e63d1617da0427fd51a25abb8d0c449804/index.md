@@ -4355,3 +4355,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d0e3135328b72a60795be725403617e75bae0c46a029f72dc6158c40a7317a58.png)
 [Contexto 8](../../assets/originals/b5ed8bc531e7a4a67aee54db19103105e54187e89a0f888dc87a8b147e3ad38a.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/1bb2280e0040011275c5549ed1459ed10afebf5eaa131f905484d595af9d65b1.png)
+
+```text
+TIMI, [2026.12.28 20:40]
+[ Foto ]
+
+TIMI, [2026.12.28 20:40]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+Ferreira, [2026.12.28 20:41]
+Boa noite e continuação de boas festas.
+
+Rodrigo, [2026.12.28 20:41]
+[ Foto ]
+
+Daya, [2026.12.28 20:42]
+[ Foto ]
+
+Fati, [2026.12.28 20:42]
+Olá a todos, sou a Fulemata.
+
+Hoje consegui ajudar um , membro da equipa, a chegar ao nível “Elite S”!
+
+💰 Por isso, recebi um bónus de 100 USDT de “Construção de Equipa Elite”! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescerem juntos e a progredirem sempre! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f038cfcfe9fbcbabba08c5852a3048f901353797de4ae554efb9c90a2171b8f.png)
+[Contexto 2](../../assets/originals/9c3b50ef459c91b01ec4bd2ca4b2526ade3450cb7f30a318c5947389c8bc73a0.png)
+[Contexto 3](../../assets/originals/a53299ca833c6bb83b014f168d33fe5862353fa6f1bdd8cae0a50ca6748148f0.png)
+[Contexto 4](../../assets/originals/19983b8c2b35db511c3a3598bcad6957f5139c60a0ea37a75606f82951098947.png)
+[Contexto 5](../../assets/originals/1547e019d6cdf6b13db6199d58c865304f6eb7964e61f64dc4cf85f3f396c3d3.png)
+[Contexto 6](../../assets/originals/f627f19ecbedb28295cdf1b670d3d1a000a3c41c92059050e53a43e845297379.png)
+[Contexto 7](../../assets/originals/03b12b20ebf476209b2bb6d6adf0eec63da3134eed40d9574840e373cae08a87.png)
+[Contexto 8](../../assets/originals/1bb2280e0040011275c5549ed1459ed10afebf5eaa131f905484d595af9d65b1.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/ea908f328d49dfaedb5eed80f06ed7978972f9861c8e13fa5132d01fabb87345.png)
+
+```text
+Fernandes, [2026.12.28 20:40]
+[ Foto ]
+
+Meire, [2026.12.28 20:40]
+[ Foto ]
+
+TIMI, [2026.12.28 20:40]
+[ Foto ]
+
+TIMI, [2026.12.28 20:40]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+Ferreira, [2026.12.28 20:41]
+Boa noite e continuação de boas festas.
+
+Rodrigo, [2026.12.28 20:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bb2280e0040011275c5549ed1459ed10afebf5eaa131f905484d595af9d65b1.png)
+[Contexto 2](../../assets/originals/ac30734ea8dd6d340f24bf38c961817f3e97b1da2080bee18ad04ad4393ecc56.png)
+[Contexto 3](../../assets/originals/2992411012929a4f8d55098783536be46975e0f6a1ba92b15d1adaca368e6289.png)
+[Contexto 4](../../assets/originals/86a27b39bd83d0a87d272dc8e0424fd14c0a56b794c1cf711f86d76839083016.png)
+[Contexto 5](../../assets/originals/dfc0c97ec24c4edc82b2c2633365b69e8edd3059c454d1b867222cfafb971560.png)
+[Contexto 6](../../assets/originals/2b2ee6758bf59a722291de002ab5aed7e520d587706205d18a4b863fba625859.png)
+[Contexto 7](../../assets/originals/eabc80c5624de070750399c0a4532dd490043989c9db6949f5d3f1c17cc9e7fd.png)
+[Contexto 8](../../assets/originals/ea908f328d49dfaedb5eed80f06ed7978972f9861c8e13fa5132d01fabb87345.png)
+
