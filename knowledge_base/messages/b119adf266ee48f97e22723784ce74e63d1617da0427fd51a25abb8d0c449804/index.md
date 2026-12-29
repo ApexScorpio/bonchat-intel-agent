@@ -4586,3 +4586,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b54b9beadb55ce8b43ca39ece35d1fa5256c0ed94186bd316ec25fb9961d5577.png)
 [Contexto 8](../../assets/originals/80c3b02060979b17ee64eedcb0ca92881119f1a7ad7205d31f681d24fb36c792.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/f18a6e9b39b5f71467670fcb940023684be9d2d2bd37f45ee630c43977348798.png)
+
+```text
+Nascimento, [2026.12.28 20:30]
+[ Foto ]
+
+Juvenal Djú, [2026.12.28 20:31]
+Boa noite, irmãos!
+
+Ediney007, [2026.12.28 20:32]
+boa noite
+
+TIMI, [2026.12.28 20:32]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:32]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Edgar, [2026.12.28 20:32]
+[ Foto ]
+
+Edgar, [2026.12.28 20:32]
+[ Foto ]
+
+Edgar, [2026.12.28 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14ba7f4963c872138b5702f16d6eb7d3fed3d2282066f2f5cf479f65365dcd96.png)
+[Contexto 2](../../assets/originals/15ad4e862ceab4736aad18b59b1bdedda8a3a005a892fb7a12c138f619657e85.png)
+[Contexto 3](../../assets/originals/73301bf6581c1ebcee1d48d7f689d149ca4cdcc0690b870ebf95bc7be9c63339.png)
+[Contexto 4](../../assets/originals/73c872641089f258455d892bf271c5f530201fc168dda194946efa0a9266a07a.png)
+[Contexto 5](../../assets/originals/5ffd65a32bcc093f4ea586f7f886ca732fda47d4b631828f3fbc2b28d824f060.png)
+[Contexto 6](../../assets/originals/e42b1f1649cc6852d6f87a8615d6ad699701fe7dfee90d8858c7641c3d9a40c9.png)
+[Contexto 7](../../assets/originals/a8e146037cf83f2560011152d4b92b06a86a8866292af792edd989863a511d12.png)
+[Contexto 8](../../assets/originals/f18a6e9b39b5f71467670fcb940023684be9d2d2bd37f45ee630c43977348798.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/439b37912b9e873d03579784903bf535bb18355aa6c59ca5ecacb9da3b8d0fbd.png)
+
+```text
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+keliane, [2026.12.28 20:30]
+[ Foto ]
+
+Nascimento, [2026.12.28 20:30]
+[ Foto ]
+
+Juvenal Djú, [2026.12.28 20:31]
+Boa noite, irmãos!
+
+Ediney007, [2026.12.28 20:32]
+boa noite
+
+TIMI, [2026.12.28 20:32]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:32]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Edgar, [2026.12.28 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f18a6e9b39b5f71467670fcb940023684be9d2d2bd37f45ee630c43977348798.png)
+[Contexto 2](../../assets/originals/6ca9dce2231944f760226a5b018024a90a5eb894905d9ec3451f6bca2080efe6.png)
+[Contexto 3](../../assets/originals/dc0b28b81ac082e0fd10144e896666da4d390927569759890e45e455e802a085.png)
+[Contexto 4](../../assets/originals/6dec711fa884f62b11dbd8c30ea5f5b6b6b8c3b76b6e7e6f1230b88eab8cd236.png)
+[Contexto 5](../../assets/originals/07ec54b09236eb7f9a5f9b2a44c33aa8edd442443e7e90f9806f67742b23a9b6.png)
+[Contexto 6](../../assets/originals/441781942ad86be54f48fe779e76f44794bba1e385b4ab513c834ed32404793b.png)
+[Contexto 7](../../assets/originals/e4164d09e43eb84988df3e1fbbb1b9f95d1c19a7d5d7c920b88db3940dd27afb.png)
+[Contexto 8](../../assets/originals/439b37912b9e873d03579784903bf535bb18355aa6c59ca5ecacb9da3b8d0fbd.png)
+
