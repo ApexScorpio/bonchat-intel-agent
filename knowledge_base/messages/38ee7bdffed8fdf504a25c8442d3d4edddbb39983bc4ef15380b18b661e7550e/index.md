@@ -13198,3 +13198,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6f97af4a42e2603aff48d3b8177a85123bd3afa60c75074d71f1ce11fba67b3.png)
 [Contexto 8](../../assets/originals/1f07b501e4257a631b8873a696ac9737bdeceb6d17834b1225be0e1980188a86.png)
 
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/79af3213f05d15feb227768fa85a5497a0e92e7d7c64da96a4b10782cf6adda4.png)
+
+```text
+Perpétua, [2026.12.28 15:49]
+Sou a Perpétua e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 835 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Nini, [2026.12.28 15:49]
+ola
+
+sirlene, [2026.12.28 15:49]
+[ Foto ]
+
+gigante, [2026.12.28 15:50]
+pois é,tbm quero saber se dia 1° vai funcionar normal
+
+Genuino, [2026.12.28 15:51]
+Presente
+
+susana, [2026.12.28 15:51]
+[ Foto ]
+
+jhoncunha, [2026.12.28 15:51]
+ola boa tarde
+
+miss, [2026.12.28 15:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c89ee25d2925993fe9a83ebcbb818a6129062a91557fd469c0179ddcdf61551d.png)
+[Contexto 2](../../assets/originals/56cb33605b12a93a52437cd40a634e4b8372604f821adcfd67229fb24770f8e3.png)
+[Contexto 3](../../assets/originals/63b5cd80ec7bc1b2a3081d2bb0485374333b91a25c575b775dad973b257fcf43.png)
+[Contexto 4](../../assets/originals/7ca9a7be0ab4db104d2c225268ef8ca65bb1684b00cefe638f0ad268929f6ab3.png)
+[Contexto 5](../../assets/originals/5c029c2211aa84921988c9ff81bdd0740e3bcdf75523ef595c27107c9e2bd435.png)
+[Contexto 6](../../assets/originals/6a1cf565a8140ba4155b84c1a28482c1526431bb02f1e6ba4d13dffd7697ba07.png)
+[Contexto 7](../../assets/originals/0934783ffabeab1f73abfbad17c88396beedc2c394c1d1d939f5cf612966cc1b.png)
+[Contexto 8](../../assets/originals/79af3213f05d15feb227768fa85a5497a0e92e7d7c64da96a4b10782cf6adda4.png)
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/17a68dc59825501633764008ad35959043fecab198eb6ddea1bc82459e7cec81.png)
+
+```text
+Perpétua, [2026.12.28 15:48]
+[ Vídeo ]
+
+Lisley Silva, [2026.12.28 15:48]
+Pelo que entendi na última reunião, amanhã voltamos a rodar as bicicletas. 
+Mas eles não informaram se terá uma pausa no final do ano.
+
+sirlene, [2026.12.28 15:49]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:49]
+Sou a Perpétua e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 835 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Nini, [2026.12.28 15:49]
+ola
+
+sirlene, [2026.12.28 15:49]
+[ Foto ]
+
+gigante, [2026.12.28 15:50]
+pois é,tbm quero saber se dia 1° vai funcionar normal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79af3213f05d15feb227768fa85a5497a0e92e7d7c64da96a4b10782cf6adda4.png)
+[Contexto 2](../../assets/originals/f492641fe3f89144d87df4613e672adf73a26fb1a579838e47ca02cd7d635ec1.png)
+[Contexto 3](../../assets/originals/00d35836c7aa38fda7f528ca7a84143d06d0d6239696401c79061faa826dbf7a.png)
+[Contexto 4](../../assets/originals/90b81be179acf6261efca961187864207bf8515f3e0faa5cc7cb0f6f21e9d19f.png)
+[Contexto 5](../../assets/originals/c54357270b8f4cdcfbfa65f681b07171de9228b68c3ccee9167d56946ff431ec.png)
+[Contexto 6](../../assets/originals/13984b60072a5a1a3175f7a0da1099f82964532e428640a7213055cf6da8225f.png)
+[Contexto 7](../../assets/originals/607524168dcf3c77933f70447f81da81c2a15ad5b1b1b5fe2aaab14e20dd07b5.png)
+[Contexto 8](../../assets/originals/17a68dc59825501633764008ad35959043fecab198eb6ddea1bc82459e7cec81.png)
+
