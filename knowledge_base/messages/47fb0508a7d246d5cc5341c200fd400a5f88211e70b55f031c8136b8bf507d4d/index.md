@@ -7575,3 +7575,107 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/84fd962e47759242d215dd1c8461ba7565afc9b707c2fe662b267e35f6c87596.png)
 [Contexto 11](../../assets/originals/c69ec6c78c67aafb6a53b6394187f4474a3553a2a25573ca3e4a3bcddd96b00c.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/054c5c226787b21f32845b112c18fcef02cee3528e2578cb892d67e813ce63fc.png)
+
+```text
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+nuñez, [2026.12.28 18:55]
+boa noite
+
+Tiago, [2026.12.28 18:56]
+[ Foto ]
+
+Tiago, [2026.12.28 18:56]
+A preparação da experiência do equipamento T4 do meu amigo está concluída. Os 100 USDT já estão prontos!
+
+onesimo maia, [2026.12.28 18:57]
+boa tarde
+
+onesimo maia, [2026.12.28 18:58]
+boa tarde
+
+onesimo maia, [2026.12.28 18:59]
+ja sabem o código desta noite
+
+Miguel, [2026.12.28 19:01]
+[ Foto ]
+
+Miguel, [2026.12.28 19:01]
+Consegui ajudar o meu amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI.
+
+Miguel, [2026.12.28 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c69ec6c78c67aafb6a53b6394187f4474a3553a2a25573ca3e4a3bcddd96b00c.png)
+[Contexto 2](../../assets/originals/f252851211fa0ff99286382e782162b01af0a52e0cbba3ed95d7d330ee52d9e5.png)
+[Contexto 3](../../assets/originals/dde044149db31eab8df9485931acaedd845bfba14b0d0caf6c63ba0a0507fe5f.png)
+[Contexto 4](../../assets/originals/abafb5aa1f4e6b09a2048c62269c557a9d318a66c111e22395e0529cf9a40697.png)
+[Contexto 5](../../assets/originals/aa917c839a7fca8d3c414b8b58ab595f247fbd69b6a9240756f37e1783ccb82c.png)
+[Contexto 6](../../assets/originals/f6bc48371fb90921e481d0fca3af7170a452f3f0d288ec8831ffd92b5658cd14.png)
+[Contexto 7](../../assets/originals/a001f66de024a59e078117c2c769dda5b7060f4728c868428ce2dc31ec63dd84.png)
+[Contexto 8](../../assets/originals/054c5c226787b21f32845b112c18fcef02cee3528e2578cb892d67e813ce63fc.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/0b97a7dc03e5969109fc98ea8b30e46711dc419d654e7e6428557e779518c5b2.png)
+
+```text
+TIMI, [2026.12.28 18:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+SiriusBar, [2026.12.28 18:40]
+[ Foto ]
+
+SiriusBar, [2026.12.28 18:40]
+Mais um investimento concluído..
+
+renato, [2026.12.28 18:42]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4 🙏
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+nuñez, [2026.12.28 18:55]
+boa noite
+
+Tiago, [2026.12.28 18:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/054c5c226787b21f32845b112c18fcef02cee3528e2578cb892d67e813ce63fc.png)
+[Contexto 2](../../assets/originals/a32137d0d7d35317c0e46cddee2c96e823fc7f600527b464e203563a19c32db2.png)
+[Contexto 3](../../assets/originals/6589c62465edb20f1602d8a4203aeb27fc128ff52c5662a9b97925985607b664.png)
+[Contexto 4](../../assets/originals/0b53d8c967a38908aaeb2ac123861d142a954ec8e27cea462995c2c147b56e14.png)
+[Contexto 5](../../assets/originals/227c76ef56ea8f6a2f2bfa88cad7c9c8178d0c58b0c49ae75bdda10174e6a90c.png)
+[Contexto 6](../../assets/originals/4c0ffaab245a7a46e536682a1cb2d77a802160645fe096deec0aef76c0be5b8e.png)
+[Contexto 7](../../assets/originals/e55f7a16e95342ff55c18b5511189a0660d5228d6005d4b33a16413a6aa59e48.png)
+[Contexto 8](../../assets/originals/0b97a7dc03e5969109fc98ea8b30e46711dc419d654e7e6428557e779518c5b2.png)
+
