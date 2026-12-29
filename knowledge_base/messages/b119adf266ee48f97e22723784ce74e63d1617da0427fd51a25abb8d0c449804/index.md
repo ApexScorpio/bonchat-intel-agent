@@ -9180,3 +9180,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/264fdc33941bc66939d8e7979d897cee5e9d95f099b72bbb0fbbd035798f8320.png)
 [Contexto 8](../../assets/originals/1549e71c1424076a06139477677907d570801c2cb3285a929dc92af95fea80e2.png)
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/0abf00aed98c4f11123aff00c8305c2f2e360811894f82e2dc6bcd6e0d7f0446.png)
+
+```text
+Gleicy mello, [2026.12.28 16:17]
+Boa tarde
+
+Jessé, [2026.12.28 16:17]
+ok está ajudando bastante
+
+Silva, [2026.12.28 16:17]
+ola
+
+lei, [2026.12.28 16:17]
+obrigado
+
+Davi_MK, [2026.12.28 16:17]
+obrigado
+
+Ana Cunha, [2026.12.28 16:17]
+Esgotou muito rápido
+
+Sabrina, [2026.12.28 16:17]
+esgotou em um minuto
+
+Fénix Infinity, [2026.12.28 16:17]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 16:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,80$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Alicia, [2026.12.28 16:17]
+Concordo
+
+Moraes, [2026.12.28 16:17]
+Rapaz, é a terceira reunião que eu participou e não dá tempo de resgatar, assim é complicado.
+
+Meire, [2026.12.28 16:17]
+concordo com vc
+
+MONICA, [2026.12.28 16:17]
+0,92
+
+edivana, [2026.12.28 16:17]
+concordo também
+
+valerio Rosario Vaz, [2026.12.28 16:17]
+Desculpa. Já mretirei
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1549e71c1424076a06139477677907d570801c2cb3285a929dc92af95fea80e2.png)
+[Contexto 2](../../assets/originals/9e3040456b4cf5b97393a54ac43dcaa75842ee37254b99e5db8f31e21723b421.png)
+[Contexto 3](../../assets/originals/d09a46af7dddab19f7287a28d8a1c226b1dc8cf228cbbe118d76add4c83323ff.png)
+[Contexto 4](../../assets/originals/82bc4a286048e2fda57ed211d6e39b220a8dc092153021292a8160cf7e0e9e9f.png)
+[Contexto 5](../../assets/originals/0c620dc327c20fbc0581107725dd1633a390176bb8de113cd4c810aaffee79bf.png)
+[Contexto 6](../../assets/originals/1988e29e8e9ac248a4131cdc9448877988e5ddf5c1f86f5cb4fe880c95c58113.png)
+[Contexto 7](../../assets/originals/c2ad4e0501039ce9d1043f4bc8f6bf937bc2b7d459f077c02d3f8d366c6a8703.png)
+[Contexto 8](../../assets/originals/0abf00aed98c4f11123aff00c8305c2f2e360811894f82e2dc6bcd6e0d7f0446.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/ec4e5bd42ce02e8a6551256b6074e0899061587419deb2d3ee51128585f433a9.png)
+
+```text
+Darck, [2026.12.28 16:17]
+0.96
+
+Davi_MK, [2026.12.28 16:17]
+0.04
+
+frances, [2026.12.28 16:17]
+1/2 segundo kk
+
+Mateus, [2026.12.28 16:17]
+sempre esgotado 😭
+
+CarlosVarela, [2026.12.28 16:17]
+porque o chat não fica bloqueado até a saida do número da sorte? o pessoal não entende que não é para dizer ok porque atrapalha a visualização do número!
+
+Selma Paz, [2026.12.28 16:17]
+È muita gente carente nesse grupo, tem necessidade de dar bom dia boa tarde boa noite quando não podem e ficarem falando quando não pode…. Meu Deus
+
+Vitorino, [2026.12.28 16:17]
+tanto ok ninguém consegue apanhar o código nao e justo para que esteve assistir
+
+Ana Ferreira, [2026.12.28 16:17]
+gente não é pra tirar captura de tela já foi avisado
+
+Daniel, [2026.12.28 16:17]
+muito rapido
+
+lei, [2026.12.28 16:17]
+00,5
+
+MORETTO, [2026.12.28 16:17]
+💸💸💸
+
+Lisa, [2026.12.28 16:17]
+0,24 obg
+
+Gleicy mello, [2026.12.28 16:17]
+Boa tarde
+
+Jessé, [2026.12.28 16:17]
+ok está ajudando bastante
+
+Silva, [2026.12.28 16:17]
+ola
+
+lei, [2026.12.28 16:17]
+obrigado
+
+Davi_MK, [2026.12.28 16:17]
+obrigado
+
+Ana Cunha, [2026.12.28 16:17]
+Esgotou muito rápido
+
+Sabrina, [2026.12.28 16:17]
+esgotou em um minuto
+
+Fénix Infinity, [2026.12.28 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0abf00aed98c4f11123aff00c8305c2f2e360811894f82e2dc6bcd6e0d7f0446.png)
+[Contexto 2](../../assets/originals/db7dbc2e33966784d9d0b479837b6d6a5f5469819befed04c3e862d36468213d.png)
+[Contexto 3](../../assets/originals/977cb2d7e1d2e01bc08b36ca4f838843d58f30ba2108ed8e0ed1c4ef8c468a0b.png)
+[Contexto 4](../../assets/originals/c4abc48235cdb2c566b848e11a8f1bce5b1357f45f1610c5b1a854e74d395bb9.png)
+[Contexto 5](../../assets/originals/f4671597d7f782ba5507e30925985a18cd83b1bd200d2b8c81a6a2874394fba8.png)
+[Contexto 6](../../assets/originals/0fd4fd7c227da5764ead39e9d67760d8b123876ab3a9102fb3a2949423e39d34.png)
+[Contexto 7](../../assets/originals/a53e6edf9acd721546380224385b46cef227fbeb183924fbefba60688b212cf8.png)
+[Contexto 8](../../assets/originals/ec4e5bd42ce02e8a6551256b6074e0899061587419deb2d3ee51128585f433a9.png)
+
