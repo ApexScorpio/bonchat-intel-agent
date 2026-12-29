@@ -2573,3 +2573,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca52220a7d97207df153aaf42675bca867464026df38d188b8367a5d57088fd0.png)
 [Contexto 8](../../assets/originals/66751f509bd4f6ea619f2a860103c6c17525bc150940feb3eccd2ba0b523315b.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/40ea9313881c4a6b04b8da52eeb9015d1fb61c5942c790883a0dbabb92a8c38b.png)
+
+```text
+rosi, [2026.12.28 21:08]
+para ligar a bike só amanhã
+
+Gia ❤️🎶💚🎶❤️, [2026.12.28 21:08]
+então este Ano não dá tempo levantar fundos da Timi nem Tjmi Mall
+
+edmar, [2026.12.28 21:09]
+presente
+
+Olinda, [2026.12.28 21:09]
+presente
+
+Diana Pereira, [2026.12.28 21:09]
+Presente
+
+Thaty, [2026.12.28 21:09]
+presente
+
+Cardoso, [2026.12.28 21:09]
+eu levantei no dia 23 agora só chega pro ano
+
+ViviVilma, [2026.12.28 21:09]
+presente
+
+Cardoso, [2026.12.28 21:09]
+no timi mall
+
+Nazária, [2026.12.28 21:10]
+presente
+
+Cardoso, [2026.12.28 21:10]
+presente
+
+Klebson, [2026.12.28 21:10]
+presente
+
+Laenamalaquias_oficial, [2026.12.28 21:10]
+Boa noite alguém tem o código de hoje. A noite
+
+Cardoso, [2026.12.28 21:10]
+692656
+
+Laura, [2026.12.28 21:10]
+presente
+
+flavia, [2026.12.28 21:10]
+da bike só amanhã
+
+D. Reis, [2026.12.28 21:10]
+Parem de mandar “presente” Já.
+Ridículo, não conhecem as regras vocês???????
+
+flavia, [2026.12.28 21:10]
+e o da sorte só depois da reunião
+
+bruno silva, [2026.12.28 21:10]
+presente
+
+D. Reis, [2026.12.28 21:10]
+Não é permitido
+
+sofia, [2026.12.28 21:11]
+boa noite
+
+Ed, [2026.12.28 21:11]
+Boa noite
+
+TIMI, [2026.12.28 21:11]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66751f509bd4f6ea619f2a860103c6c17525bc150940feb3eccd2ba0b523315b.png)
+[Contexto 2](../../assets/originals/14ca5391d3510fd97b66cc33883a714201b6a9853a16a770708a084f8a81ef56.png)
+[Contexto 3](../../assets/originals/84e6c6f0f3e4f1724a24770c4b01e3e13ea5408a80eaca44fd9189b0190d9ab7.png)
+[Contexto 4](../../assets/originals/f69311b761cc44664a4b84e731f99a592e5b45977614172dac4854080d13b56c.png)
+[Contexto 5](../../assets/originals/8bbca2d7cc168e53f1b020bb1fe2f99cd657c26936d9f479a8f36c9d49ad8a0e.png)
+[Contexto 6](../../assets/originals/bef7116eff48e7e77343b5d7a69a239ee9afb634123837296e91dea488de19b6.png)
+[Contexto 7](../../assets/originals/433ccec2358e969d406f13b329e486328bf45afc643cfc459fd6f56fc3c9c350.png)
+[Contexto 8](../../assets/originals/40ea9313881c4a6b04b8da52eeb9015d1fb61c5942c790883a0dbabb92a8c38b.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/f6332d9471ab98a44030784685cc75d6883b0f8e9fce2e46084f69feda5019f4.png)
+
+```text
+Almeida ribeiro, [2026.12.28 21:08]
+presente
+
+pereira, [2026.12.28 21:08]
+presente
+
+Jose Balbino, [2026.12.28 21:08]
+presente
+
+Francisco, [2026.12.28 21:08]
+vamos a luta...
+
+David, [2026.12.28 21:08]
+presente
+
+João Olívio, [2026.12.28 21:08]
+boa noite presente
+
+Erica, [2026.12.28 21:08]
+presente
+
+Rui Brito, [2026.12.28 21:08]
+cheguei
+boa noite
+
+Nquintas, [2026.12.28 21:08]
+Hoje não tem código ?
+
+Nquintas, [2026.12.28 21:08]
+Presente
+
+João Olívio, [2026.12.28 21:08]
+boa noite presente
+
+flavia, [2026.12.28 21:08]
+depois da reunião
+
+Francisco, [2026.12.28 21:08]
+só amanhã
+
+rosi, [2026.12.28 21:08]
+para ligar a bike só amanhã
+
+Gia ❤️🎶💚🎶❤️, [2026.12.28 21:08]
+então este Ano não dá tempo levantar fundos da Timi nem Tjmi Mall
+
+edmar, [2026.12.28 21:09]
+presente
+
+Olinda, [2026.12.28 21:09]
+presente
+
+Diana Pereira, [2026.12.28 21:09]
+Presente
+
+Thaty, [2026.12.28 21:09]
+presente
+
+Cardoso, [2026.12.28 21:09]
+eu levantei no dia 23 agora só chega pro ano
+
+ViviVilma, [2026.12.28 21:09]
+presente
+
+Cardoso, [2026.12.28 21:09]
+no timi mall
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/695d62efefa57e0b321767bf1efb400c069713f925fdb9f5a769f07b3998a47a.png)
+[Contexto 2](../../assets/originals/51bd2145a50f64f6ab14c6a662041c3f6a055354eeca2b47c152ecc2980574bc.png)
+[Contexto 3](../../assets/originals/d2f9208f15c67c1a3c934114c52b5a91d1288837d60d1fdbc7bca0de36bcae10.png)
+[Contexto 4](../../assets/originals/af30553544a9521e5627ff088ff93127ccd92090557063b598291a8c9ba377b7.png)
+[Contexto 5](../../assets/originals/2ac291e989e750b3fe6bb070309cf3cb81b15c842d565e5827a8b2d2ae8ecc37.png)
+[Contexto 6](../../assets/originals/e314a391d7e82761beac4ff23466f595c321781e29ac8d3df8ad1b2250ae5298.png)
+[Contexto 7](../../assets/originals/66cda762b511e75f3f2e6065e92bc20a22c7dfa9613358552391d0488df25a34.png)
+[Contexto 8](../../assets/originals/f6332d9471ab98a44030784685cc75d6883b0f8e9fce2e46084f69feda5019f4.png)
+
