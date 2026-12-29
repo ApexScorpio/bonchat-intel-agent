@@ -1609,3 +1609,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/adae48853bf5083c42e1a38493bb1824b82b7906e73736bebed6a5a0f33d5237.png)
 [Contexto 8](../../assets/originals/a816d23f40faa04979c488416697faf0d2f0e5cd5d7dcaac36eb006c0a18578d.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b3e0fcaa4bfddac767cf8a6ced976477b88336244bb6a388a70b0a3f3b1f2c2b.png)
+
+```text
+Mauro Silva, [2026.12.28 12:30]
+[ Foto ]
+
+Moon Anika, [2026.12.28 12:33]
+[ Foto ]
+
+Juliana, [2026.12.28 12:35]
+[ Foto ]
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+Gabriela, [2026.12.28 12:39]
+[ Foto ]
+
+Gabriela, [2026.12.28 12:39]
+Já ajudei um membro da equipa a concluir o carregamento mas aparece que não é possível comprar porque será
+
+Beatriz, [2026.12.28 12:41]
+Também não consigo comprar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a816d23f40faa04979c488416697faf0d2f0e5cd5d7dcaac36eb006c0a18578d.png)
+[Contexto 2](../../assets/originals/95f5e2a4f73d7541ec0e0d72772ee665aa091d2c05b184393b1438560dc0be53.png)
+[Contexto 3](../../assets/originals/c898badc30f80e3d151f240f8bc48816d95e3b50b7b63021414c0c0cf11ac9ac.png)
+[Contexto 4](../../assets/originals/2e6922f8a3128860726e8f12631e755efcbf5c001ac970a6bec8a13c75e49efe.png)
+[Contexto 5](../../assets/originals/4eebb65732508cf233997d3cd1fcacfd997a781735e441b94cf063170c6c8b2f.png)
+[Contexto 6](../../assets/originals/b37ea563403c58a325ee8dc1d74279c87c47fe20551eb0999aa0c5a716665f79.png)
+[Contexto 7](../../assets/originals/9fff61c2984936da8965982993c98ad5e5df9aa81756c62792a9d40023f76456.png)
+[Contexto 8](../../assets/originals/b3e0fcaa4bfddac767cf8a6ced976477b88336244bb6a388a70b0a3f3b1f2c2b.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/451a43aaa6f3f3481b002f903a59b017581c9b7a2508f2270c4ab358778c1f74.png)
+
+```text
+Aldegunda, [2026.12.28 12:26]
+[ Foto ]
+
+Artur Semedo, [2026.12.28 12:27]
+[ Foto ]
+
+Artur Semedo, [2026.12.28 12:27]
+[ Foto ]
+
+Escolástica, [2026.12.28 12:27]
+[ Foto ]
+
+Mauro Silva, [2026.12.28 12:30]
+[ Foto ]
+
+Moon Anika, [2026.12.28 12:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3e0fcaa4bfddac767cf8a6ced976477b88336244bb6a388a70b0a3f3b1f2c2b.png)
+[Contexto 2](../../assets/originals/8576a1173bb8fb23b7b30f580afe8413ca2e8d289458b16aaee9862dc94b8f65.png)
+[Contexto 3](../../assets/originals/b6a6e4bbc4de9fee3be29f755e1044d6bad31fcfe68f23e676c4617cafa9e0a7.png)
+[Contexto 4](../../assets/originals/d4862e796bdd6a7c8f8b01fdc972b829bbd45254fd44740e782c7498fa0cebb3.png)
+[Contexto 5](../../assets/originals/e58a07addf63de20908fb3a41ba44192a43eaf31cd5bbf45086ee21537fb8496.png)
+[Contexto 6](../../assets/originals/ff7b642eadf0b04895303ffd186d0c7506d343b5f6350e8538747b725b95b2bd.png)
+[Contexto 7](../../assets/originals/6c7dd4d060590968ad66d8b060aee498f115fb51672162203e90e08ac063ab8a.png)
+[Contexto 8](../../assets/originals/451a43aaa6f3f3481b002f903a59b017581c9b7a2508f2270c4ab358778c1f74.png)
+
