@@ -9606,3 +9606,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eedcec52f4e51a26a296a3a604a7ec3bc690ff15a23704bd61c4db26de4a2c0f.png)
 [Contexto 8](../../assets/originals/7d02e8ca17833fd8c6187947550996fe3edf044466f8beed7746cb1af734cfb2.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/f06d55e209affc07e40dad58f88f2ec01b498db0cf921dacc730e8c87f949e45.png)
+
+```text
+Sergio Santos, [2026.12.28 16:16]
+[ Foto ]
+
+Marquinhos95, [2026.12.28 16:16]
+Já esgotou
+
+Flávia Mestre, [2026.12.28 16:16]
+Esgotado
+
+Francisco, [2026.12.28 16:16]
+0,36
+
+Pedro Tiago, [2026.12.28 16:16]
+agradeço
+
+Santos, [2026.12.28 16:16]
+Nao é possível 
+Quando mais dizem para parar, mais fazem
+
+Laura, [2026.12.28 16:16]
+0,43
+
+Ray, [2026.12.28 16:16]
+0,54
+
+Ale, [2026.12.28 16:16]
+Caramba muito rápido cara
+
+melo, [2026.12.28 16:16]
+0,42
+
+vitinho, [2026.12.28 16:16]
+Obrigado
+
+vitinho, [2026.12.28 16:16]
+Pela reunião
+
+Ale, [2026.12.28 16:16]
+Não vale a pena não
+
+Tiago, [2026.12.28 16:16]
+obrigado
+
+MORETTO, [2026.12.28 16:16]
+Valeu Timiii
+
+Edgar Afonso, [2026.12.28 16:16]
+esgotado
+
+maria neves, [2026.12.28 16:16]
+0,82 obrigada
+
+liz, [2026.12.28 16:16]
+0,92
+
+ilailson, [2026.12.28 16:16]
+0.63
+
+Marcia Ferreira, [2026.12.28 16:16]
+😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d02e8ca17833fd8c6187947550996fe3edf044466f8beed7746cb1af734cfb2.png)
+[Contexto 2](../../assets/originals/289e9cc4f2c7548b30035c0c5b2ddfba94334b780a4ea11123a887817101be1a.png)
+[Contexto 3](../../assets/originals/4c5819b3e36baea990f4b49e1c06d2b23197685276e4136605954aac362661d0.png)
+[Contexto 4](../../assets/originals/7a14d4e2c0d5adae8f2365ca56d3fdd17c632e084a8bce6c58c01d4ab244a134.png)
+[Contexto 5](../../assets/originals/f723a0b010d81185dcd0beed5db23d46acf2f6bda400afa95263dfad7621cccd.png)
+[Contexto 6](../../assets/originals/3b124898fd2585cbd2f4dea926302bc26cf8ea4caa6d5c0e69afc7946d8a672c.png)
+[Contexto 7](../../assets/originals/2df65f880ab64ab9eef3a1b41a87e735dda1bd9ccf9bc84188aa9cd94bc7ce86.png)
+[Contexto 8](../../assets/originals/f06d55e209affc07e40dad58f88f2ec01b498db0cf921dacc730e8c87f949e45.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/c57f3880f35451bd2cfa506b62e61646ca9ac28ca0cc980d9c0d2a321a61a962.png)
+
+```text
+Tiago, [2026.12.28 16:15]
+[ Foto ]
+
+paka, [2026.12.28 16:15]
+0,97
+
+simone, [2026.12.28 16:15]
+0.79
+
+Francisco, [2026.12.28 16:16]
+ok
+
+Daisy, [2026.12.28 16:16]
+0,22 obrigada
+
+Romy, [2026.12.28 16:16]
+1.18
+
+Jessica, [2026.12.28 16:16]
+esgotado
+
+Ana Mafalda, [2026.12.28 16:16]
+esgotou rápido
+
+Conceição, [2026.12.28 16:16]
+Esgotado
+
+miguel, [2026.12.28 16:16]
+Esgotado nem um minuto passou
+
+Iolanda Gomes, [2026.12.28 16:16]
+👏👏
+
+Alicia, [2026.12.28 16:16]
+Muito rápido
+
+Sergio Santos, [2026.12.28 16:16]
+[ Foto ]
+
+Marquinhos95, [2026.12.28 16:16]
+Já esgotou
+
+Flávia Mestre, [2026.12.28 16:16]
+Esgotado
+
+Francisco, [2026.12.28 16:16]
+0,36
+
+Pedro Tiago, [2026.12.28 16:16]
+agradeço
+
+Santos, [2026.12.28 16:16]
+Nao é possível 
+Quando mais dizem para parar, mais fazem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee23375c17e6f537d8f02a6af1e204792cf26cfe87465f0dd7d946eb8c9663b1.png)
+[Contexto 2](../../assets/originals/8669094f8370d79f439ab8dd9c4a06435fa16c4ae51ba9b86da684c383c1e3c4.png)
+[Contexto 3](../../assets/originals/3e7f26fb5e3561372c00efd373a453bcdc3d12d50c83fab0969aca1d961b38bf.png)
+[Contexto 4](../../assets/originals/3cede1af82c2c152ab0408c7f92d6a979cd0864d15f882e11c313cbc65043073.png)
+[Contexto 5](../../assets/originals/730fa5236d459b83494086da3e2408c0723e9fceeacb33582bf163558e1476ab.png)
+[Contexto 6](../../assets/originals/620869d9e1a90bef782fa96420d36bd1e9fe5047b634a2e0eb0ad4637a3ca510.png)
+[Contexto 7](../../assets/originals/14221d031600c672a03498a95cca8493e65284a432aba27ea425099ce4ff1f94.png)
+[Contexto 8](../../assets/originals/c57f3880f35451bd2cfa506b62e61646ca9ac28ca0cc980d9c0d2a321a61a962.png)
+
