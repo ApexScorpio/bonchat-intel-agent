@@ -9323,3 +9323,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a53e6edf9acd721546380224385b46cef227fbeb183924fbefba60688b212cf8.png)
 [Contexto 8](../../assets/originals/ec4e5bd42ce02e8a6551256b6074e0899061587419deb2d3ee51128585f433a9.png)
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/2a48b9bf07f46abec491c3680553c5afbf1693b753d5d621cb6cbe1beeb90724.png)
+
+```text
+Silva, [2026.12.28 16:16]
+olá parece que não
+
+Meire, [2026.12.28 16:16]
+por isso muitos nao consegui pegar o código
+
+Francisco, [2026.12.28 16:16]
+agradeço timi
+
+Jessé, [2026.12.28 16:16]
+continuem colocando ok.
+
+frances, [2026.12.28 16:16]
+pois
+
+Ticiane, [2026.12.28 16:16]
+[ Foto ]
+
+MORETTO, [2026.12.28 16:16]
+tem que ser rapido no gatilho
+
+Darck, [2026.12.28 16:17]
+0.96
+
+Davi_MK, [2026.12.28 16:17]
+0.04
+
+frances, [2026.12.28 16:17]
+1/2 segundo kk
+
+Mateus, [2026.12.28 16:17]
+sempre esgotado 😭
+
+CarlosVarela, [2026.12.28 16:17]
+porque o chat não fica bloqueado até a saida do número da sorte? o pessoal não entende que não é para dizer ok porque atrapalha a visualização do número!
+
+Selma Paz, [2026.12.28 16:17]
+È muita gente carente nesse grupo, tem necessidade de dar bom dia boa tarde boa noite quando não podem e ficarem falando quando não pode…. Meu Deus
+
+Vitorino, [2026.12.28 16:17]
+tanto ok ninguém consegue apanhar o código nao e justo para que esteve assistir
+
+Ana Ferreira, [2026.12.28 16:17]
+gente não é pra tirar captura de tela já foi avisado
+
+Daniel, [2026.12.28 16:17]
+muito rapido
+
+lei, [2026.12.28 16:17]
+00,5
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d16bfc45c6fb11fbf3e875236d00a3ecdcd7efb29d7fa04eed9e60f9d83fbcef.png)
+[Contexto 2](../../assets/originals/1746a04545b6231607918f4f980bb7d9107f5091ebbcd71376f5607e9de2ec59.png)
+[Contexto 3](../../assets/originals/6b18c06d9890647a2ef27710a1fa2a0faf6321af2d207da8783645cb41bcf842.png)
+[Contexto 4](../../assets/originals/f0b86b52cc1f3abec8ff5c6490ba51598ced3e6a8b4b3d00d6933381cbf50130.png)
+[Contexto 5](../../assets/originals/58c2efe0c122b8adf40d6facc48f1fdd3a572dcceb2adfd75c2bf66623fc9fdb.png)
+[Contexto 6](../../assets/originals/550125a2185296ac86e03c5ddcd271200fb0589a03e44d3849e3b25f8302b48f.png)
+[Contexto 7](../../assets/originals/207e64821d3d4d3ca7bce2471e933e5772df75c951fe543f76b42f7af2c657d1.png)
+[Contexto 8](../../assets/originals/2a48b9bf07f46abec491c3680553c5afbf1693b753d5d621cb6cbe1beeb90724.png)
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/112d7fbbe99a636e993ae749fb5153278c5917316fdf85e641fea47ddb63088a.png)
+
+```text
+Patrícia, [2026.12.28 16:16]
+C
+
+Ticiane, [2026.12.28 16:16]
+[ Foto ]
+
+Ivoneide, [2026.12.28 16:16]
+esgotou rápido  kkk
+
+Josimar Barreto, [2026.12.28 16:16]
+0,74
+
+Dhyne, [2026.12.28 16:16]
+muito rápido
+
+Débora, [2026.12.28 16:16]
+esgotado
+
+alexsandro duttra, [2026.12.28 16:16]
+1.0
+
+frances, [2026.12.28 16:16]
+kkk
+
+Silva, [2026.12.28 16:16]
+olá parece que não
+
+Meire, [2026.12.28 16:16]
+por isso muitos nao consegui pegar o código
+
+Francisco, [2026.12.28 16:16]
+agradeço timi
+
+Jessé, [2026.12.28 16:16]
+continuem colocando ok.
+
+frances, [2026.12.28 16:16]
+pois
+
+Ticiane, [2026.12.28 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a48b9bf07f46abec491c3680553c5afbf1693b753d5d621cb6cbe1beeb90724.png)
+[Contexto 2](../../assets/originals/2aa27d9da8df926f5f8689ea61afe814c465ed38c752ae55c842ae3ac8414a14.png)
+[Contexto 3](../../assets/originals/2ed41c8eea6a2a62f7db10a174de7f092cc6f1f67ed2bbff06cad77ad9422ac9.png)
+[Contexto 4](../../assets/originals/5fe2d3ee67e84027740527e977bd6f6e52dda7c525bddd82cf755cf558227ebb.png)
+[Contexto 5](../../assets/originals/fb0fa632e56d3dce134cf51cdf1153c5573ade75986c3ba470b2ddc86975a6f1.png)
+[Contexto 6](../../assets/originals/c4da56245d52e7f328dda192b58475a7a76bf50de314a0f710aef92aa27f03f7.png)
+[Contexto 7](../../assets/originals/f545337812e4a576a3bb151306ef062ae18ff732d89016dd5ab35b9495dfadd2.png)
+[Contexto 8](../../assets/originals/112d7fbbe99a636e993ae749fb5153278c5917316fdf85e641fea47ddb63088a.png)
+
