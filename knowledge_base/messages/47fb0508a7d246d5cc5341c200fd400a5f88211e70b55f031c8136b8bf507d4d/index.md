@@ -10272,3 +10272,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfaf27fd6be7ff15421df20b9b2bd45b688daa50527e0300d59d1caa0546fe32.png)
 [Contexto 8](../../assets/originals/598d00651e87158309deb797b2fba19846adbb6aea048950a4d17a6c3a550bf3.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/812abe1b45d0a92c5ce09d45256c17ad2a41063314a1fb50dc71334e7e622a8d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 10:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:49]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Ferr.:, [2026.12.28 10:51]
+Obrigado meu gestor Theodore
+
+Ferr.:, [2026.12.28 10:51]
+[ Foto ]
+
+Custódio, [2026.12.28 10:52]
+[ Vídeo ]
+
+Custódio, [2026.12.28 10:52]
+Sou o Custódio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c6848184590dfc4cb0ff8c81f56d0931472aef97a477e50061c35b123e8cb19.png)
+[Contexto 2](../../assets/originals/69f3abb707003e8fc1e62f763ea18d6053b6c750590b79aee6e6a3317010a227.png)
+[Contexto 3](../../assets/originals/91627d926c3830473bbf4f832120f1039cd5bbc02e3659bf28b8a592ae5a8ee8.png)
+[Contexto 4](../../assets/originals/9c962357041044105fec5ab7ce719e2aa7c298eae7aec193788f2d2719d60b1f.png)
+[Contexto 5](../../assets/originals/8fac4737e8664c14de1c73caf3da4aac052e21e8f70dc4da0e059f9e2dd507e6.png)
+[Contexto 6](../../assets/originals/6516d87f045dea727b3201c0c9624386817550175d11dc8d134f5f9f5b4d2ce0.png)
+[Contexto 7](../../assets/originals/6c7b2723ae423fe0726d0aca41af4382c98fe11fc4d5c420fabcdd201310b7d5.png)
+[Contexto 8](../../assets/originals/812abe1b45d0a92c5ce09d45256c17ad2a41063314a1fb50dc71334e7e622a8d.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/240a609d1bee8b419a936ba7b737ba833eb61f60a19268ce9ad339b4a0c0655c.png)
+
+```text
+Jacinto, [2026.12.28 10:40]
+Agradeço ao parceiro da equipa por me ter ajudado a carregar 100 USDT na minha conta TIMI MALL, que vou usar para comprar o pacote de boas-vindas para novos membros.
+
+Carlos, [2026.12.28 10:42]
+bom dia
+
+Custódio, [2026.12.28 10:45]
+[ Foto ]
+
+Custódio, [2026.12.28 10:47]
+Convidei o meu colega para se juntar à TIMI e ele comprou o equipamento T5 tornando-se parceiro TIMI e eu também já recebi a recompensa da comissão de convite obrigado TIMI e obrigado ao meu gestor
+
+Custódio, [2026.12.28 10:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:49]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7a802499750485d8f1232ab588bceb13f938d8c6684b2a9eb22a2074dbb82df.png)
+[Contexto 2](../../assets/originals/00f88244823cbcfc172cc21a1e7603a3054e86c09cc8801c250f2f74035f91a4.png)
+[Contexto 3](../../assets/originals/0e43c800072ca1cae1574a524d19b16abc8fe62a746a2e71e114e14eed6bb092.png)
+[Contexto 4](../../assets/originals/c3e7b2654981315e4ab612aeaae30e17f4febd42ed60b2e412dc263280a3024b.png)
+[Contexto 5](../../assets/originals/f0bfcfb0f6aac312881aba6eda060f5f2ae85fc7c0fd6de546375fda87536a35.png)
+[Contexto 6](../../assets/originals/21fcce913cd0bb240a8d6bc9c915766cf949d5a151894612356304fe482b5436.png)
+[Contexto 7](../../assets/originals/ba31b31cd160ce8ed6f8ea1cf912ae6ac82097067743615164df13d8da167ca4.png)
+[Contexto 8](../../assets/originals/240a609d1bee8b419a936ba7b737ba833eb61f60a19268ce9ad339b4a0c0655c.png)
+
