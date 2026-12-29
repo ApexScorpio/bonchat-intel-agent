@@ -14004,3 +14004,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd3f2868ad5dbfae2e802f112811faefc0a68a71da507aee3a940e2a8eb1fb15.png)
 [Contexto 8](../../assets/originals/6092a1d457fac5ea832cd401016c632a25819651a87c33c2e69c8ad888d86a7c.png)
 
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/7d34e66ae4dfff9c9db112d7673b9d7743e74313eb09721d2ae45d7f80f71c55.png)
+
+```text
+miss, [2026.12.28 14:47]
+[ Foto ]
+
+miss, [2026.12.28 14:47]
+Hoje ajudei o meu vizinho a comprar um dispositivo T4
+
+miss, [2026.12.28 14:47]
+[ Foto ]
+
+Neto, [2026.12.28 14:50]
+mesmo não sendo agente posso mudar pro equipamento T5?
+
+Esteves, [2026.12.28 14:50]
+Sim
+
+Neto, [2026.12.28 14:52]
+ah sim
+
+TIMI, [2026.12.28 14:55]
+[ Foto ]
+
+TIMI, [2026.12.28 14:55]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Norberto, [2026.12.28 15:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa46125e1beab065d3c52e6de358479eb965edc1c1a0cfb1f7996148b90a736a.png)
+[Contexto 2](../../assets/originals/59e56b0a7e48e4a7123b10a7f2edc3215605fd8930d68ac42538bd6ab86fcd25.png)
+[Contexto 3](../../assets/originals/182336b737a6fe690e91723149e37222be8ee185c46c39925dfa2258fe5defba.png)
+[Contexto 4](../../assets/originals/115e21526ab51d9c8684cafe5243fccc614cb4f253627cee4e8f62a4d1de1ba0.png)
+[Contexto 5](../../assets/originals/9870e458a76d2f06e5b66279993b2ef38df7655d911138cbbb47a12153fa9160.png)
+[Contexto 6](../../assets/originals/f79c41e2a88addfa040138d63d9253d2ca24bafc1b8b6b506463f0dd688b6f57.png)
+[Contexto 7](../../assets/originals/3762bec40bb2c3f750f5a755c8a71088f7d6239397a42ca8052c713b02f2f2f7.png)
+[Contexto 8](../../assets/originals/87230e926e8c3f9844c369888b4c7e39142763933ce6c2fdf3a8aaa5406cfcdd.png)
+[Contexto 9](../../assets/originals/149a5f99fd4c0889f045110daa037e0758eccd3811dc9f1fe97561e69910e62f.png)
+[Contexto 10](../../assets/originals/7d34e66ae4dfff9c9db112d7673b9d7743e74313eb09721d2ae45d7f80f71c55.png)
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/c731fe46732e1404d9e6d8fd9596bf6b43c57b99420bd806ef31fb10f893f2ff.png)
+
+```text
+Raquel Raimundo, [2026.12.28 14:41]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.28 14:41]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.28 14:41]
+[ Vídeo ]
+
+miss, [2026.12.28 14:45]
+[ Foto ]
+
+miss, [2026.12.28 14:47]
+[ Foto ]
+
+miss, [2026.12.28 14:47]
+Hoje ajudei o meu vizinho a comprar um dispositivo T4
+
+miss, [2026.12.28 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/862700fe308c9482cbda7c3e05c6624ec5d62682a92bae57709cc95850ca7145.png)
+[Contexto 2](../../assets/originals/470f116eb879c2d824f64e28f4630aaac935299feb3e61e8e7879b5af0f01e78.png)
+[Contexto 3](../../assets/originals/64f5628b36757414392b3fd0f19b4d9b5a453f049687f4a7625ca1cca4bb50b4.png)
+[Contexto 4](../../assets/originals/75d0718d88a9caa32a47b86381167c736ba5a0fe9d0b08a7203021ac84cb5d1a.png)
+[Contexto 5](../../assets/originals/0c67004b165f8ff812e43d974b7fc780126be5d98c447bb5beddb330af034b61.png)
+[Contexto 6](../../assets/originals/caed441cb380e29007f14c16cf8492d193c1d2cb129cdc91335da6055d3d8df7.png)
+[Contexto 7](../../assets/originals/40766d4a4f42fbebbc7623fa34f5dfc5b11ea3e2149a7de913ede2dd16887e4a.png)
+[Contexto 8](../../assets/originals/c731fe46732e1404d9e6d8fd9596bf6b43c57b99420bd806ef31fb10f893f2ff.png)
+
