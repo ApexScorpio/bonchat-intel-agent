@@ -21055,3 +21055,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e77126f3dc112bdcc2de53f27ac0a09fc8d31c65ecf9a22e6f512b649c81745e.png)
 [Contexto 8](../../assets/originals/83ad908d707726d057d767cc5c205c29871289f6ebe58eb33a9dfb0226dcd3a5.png)
 
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/325fa40503a67db3aa0cd9deb7296d7cc2566f35d48b45a3e3082a6b1045226d.png)
+
+```text
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+
+jonhyzao, [2026.12.28 11:56]
+tem codigo hoje?
+
+Fénix Infinity, [2026.12.28 11:56]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:56]
+Sou a Escolástica e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+jonhyzao, [2026.12.28 11:56]
+alguem sabe do codigo?
+
+Fénix Infinity, [2026.12.28 11:56]
+Bom dia Jonhy
+Não.
+Hoje não tem código.
+
+Joana Assistente, [2026.12.28 11:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83ad908d707726d057d767cc5c205c29871289f6ebe58eb33a9dfb0226dcd3a5.png)
+[Contexto 2](../../assets/originals/2ac437c791f77bed86196cff6638cf907c201e74944bda2a822938eb64696c48.png)
+[Contexto 3](../../assets/originals/d611d87b121390226b05ce362c541a922c0bc4a343b310e48393aac5067302bf.png)
+[Contexto 4](../../assets/originals/0f8ba92a6fb913e72bcbb102a54954adbf33ec76a037f133d08a6aacd1b57d08.png)
+[Contexto 5](../../assets/originals/c28142301a7d5c56349aa7b4656a0a78d7e477d210173d124cc45d28040d8f07.png)
+[Contexto 6](../../assets/originals/04d87af9779e2f5b4c42b31a4da95025c7ffe71bd8bdd762e0d47ebf0abbc71e.png)
+[Contexto 7](../../assets/originals/d1eb0c78fd8634866cad6c18b66f9789c9bd222ccd45d7e2aa92da20b90553cc.png)
+[Contexto 8](../../assets/originals/325fa40503a67db3aa0cd9deb7296d7cc2566f35d48b45a3e3082a6b1045226d.png)
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/965ba336ac9b9e4fa56b275d1148a4a90d193d6c20c769c00b7078082a1dde96.png)
+
+```text
+Fénix Infinity, [2026.12.28 11:55]
+Bom dia.
+Claro que sim Iris.
+Já lhe enviei por WhatsApp.
+A quem precisar, disponha.
+👍🏻😉😘
+
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+
+jonhyzao, [2026.12.28 11:56]
+tem codigo hoje?
+
+Fénix Infinity, [2026.12.28 11:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12a515ace9843ca91e586972c97c4e32ece7b6ac658d58bfb2ff2d30e68ad01a.png)
+[Contexto 2](../../assets/originals/6e91df426acad9ae3de9211c639fdf963e7dd99fed5d07d341d7876aaf6c1498.png)
+[Contexto 3](../../assets/originals/ede787ec410a16f8aca3c6802483961a7ee976a91ce47cf1c86833ac616b3142.png)
+[Contexto 4](../../assets/originals/fcd55999960fbf5dfbf2dafd876e11d83e187159cd159b673b941f88c41cf579.png)
+[Contexto 5](../../assets/originals/db3bd784712f2d295d8f7e46e2872a2eae449f7ed4f2d59b7ae2224f284e4e1b.png)
+[Contexto 6](../../assets/originals/713f4a8988c0fd253d210fe5f5dd42f416a2291fce0d61c113629eb1fc6df9b4.png)
+[Contexto 7](../../assets/originals/e46c96e55abf9f3bf50079d509efb1cf25a0d2818a6c111f9f8b02244c3ee84b.png)
+[Contexto 8](../../assets/originals/42a94fb1a6bd7c3c565dd0efc4bdc638bebe1ac1ee7f92c69737ae94757a0d17.png)
+[Contexto 9](../../assets/originals/77cf1b48e3d054f6c21b10ac6b6e7c02a0f069056854eb025a9e1d0b683322d3.png)
+[Contexto 10](../../assets/originals/965ba336ac9b9e4fa56b275d1148a4a90d193d6c20c769c00b7078082a1dde96.png)
+
