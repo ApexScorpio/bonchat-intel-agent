@@ -16518,3 +16518,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a99e36486db5a9e8bc3d9fc0ddd1a1f6736610fef312edf4e28ac28a6a06f2c7.png)
 [Contexto 8](../../assets/originals/d65d55e484403e2e1603962b7376302819f5080530cd201bd6d5af5d2b42d3fe.png)
 
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/e50733ace133fb3fb861c219c273dbdb9bbde2b3d2bba5a5baf0b043b56eeca6.png)
+
+```text
+JÚLIO TIMI, [2026.12.28 13:13]
+[ Foto ]
+
+Sergio Santos, [2026.12.28 13:13]
+0.51 obrigado
+
+João Batista, [2026.12.28 13:14]
+0.46
+
+Osvaldina, [2026.12.28 13:14]
+0,02
+
+Diana Barbosa, [2026.12.28 13:14]
+Obrigada!
+
+Francisco, [2026.12.28 13:14]
+bom dia
+
+Elena, [2026.12.28 13:14]
+0,89 obrigada
+
+Sousa, [2026.12.28 13:14]
+[ Foto ]
+
+Josimar Barreto, [2026.12.28 13:14]
+obrigado
+
+Jacyra Sebastião, [2026.12.28 13:14]
+1.0
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d65d55e484403e2e1603962b7376302819f5080530cd201bd6d5af5d2b42d3fe.png)
+[Contexto 2](../../assets/originals/a021cb642b32df3d68621ee51e158e3bf84ebc0ca42e645c0b17f4de70fb012d.png)
+[Contexto 3](../../assets/originals/4e9fbc2bc955795a336e457da07d7756bcd6a26976889bfe0d866c3e715e9ac9.png)
+[Contexto 4](../../assets/originals/050f9b7ee78574d516e3e39634e68b46c975f950a1084b59dce9bab8fd971c5d.png)
+[Contexto 5](../../assets/originals/b4b91df142fc125f44f55faa1d5c3d2405a381b9be31e43f5c4815e71aba72ee.png)
+[Contexto 6](../../assets/originals/869b0c7c3957f6a9691f990018c0cd19bbd2db45257c93b645f84fcceac4f873.png)
+[Contexto 7](../../assets/originals/8827a3e1134a6a4fc965bc8b0080bf45974ff759e24208503787e82721ad79e1.png)
+[Contexto 8](../../assets/originals/e50733ace133fb3fb861c219c273dbdb9bbde2b3d2bba5a5baf0b043b56eeca6.png)
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/d129dbd32faeac611edc3f4b3f0be8e0ee6b2cefd91b4b275093b792444d3d01.png)
+
+```text
+Miguel, [2026.12.28 13:13]
+[ Foto ]
+
+Alicia, [2026.12.28 13:13]
+Obrigada
+
+nunes, [2026.12.28 13:13]
+[ Foto ]
+
+Lucia, [2026.12.28 13:13]
+0,54
+Obrigada TIMI
+
+Pedro Tiago, [2026.12.28 13:13]
+agradeço ☺️
+
+Licínio Carvalho, [2026.12.28 13:13]
+0.05
+
+JÚLIO TIMI, [2026.12.28 13:13]
+[ Foto ]
+
+Sergio Santos, [2026.12.28 13:13]
+0.51 obrigado
+
+João Batista, [2026.12.28 13:14]
+0.46
+
+Osvaldina, [2026.12.28 13:14]
+0,02
+
+Diana Barbosa, [2026.12.28 13:14]
+Obrigada!
+
+Francisco, [2026.12.28 13:14]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb681d25bea82acabe3057641fc5bec5185698ec56857c30d534ff88794eb939.png)
+[Contexto 2](../../assets/originals/f9981487442e0ed08d9f0c0585a6c73865396d3838eadd8f69d8cb7f6d43e9eb.png)
+[Contexto 3](../../assets/originals/510468fa81b1a5714f913c60c0138819598a0c3c641296569f6520a6698e2da6.png)
+[Contexto 4](../../assets/originals/a73dc9c398d8f28a271842f78821353516572c48751f542acea12458e95b8e10.png)
+[Contexto 5](../../assets/originals/2b8677fbc4f58dce56c1edc3a5e550c28850992acce65b305196490a32ff58a7.png)
+[Contexto 6](../../assets/originals/9812c1ca1f18fa90372fabfe225aa4b104eca49be054c9554b21b3179659ca58.png)
+[Contexto 7](../../assets/originals/9cb2c00e1d8fa7acba5160ee622369f46604d977b38da4ca32e07968982c0d33.png)
+[Contexto 8](../../assets/originals/d129dbd32faeac611edc3f4b3f0be8e0ee6b2cefd91b4b275093b792444d3d01.png)
+
