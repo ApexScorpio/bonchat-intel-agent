@@ -11491,3 +11491,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a3afdc26a529c57afb55ea347e9af4e517b4c6085d6ed9e0733e4780fcfa3737.png)
 [Contexto 8](../../assets/originals/c6403be345e952a9392815a00d2cde899c8c475751000b33bcf47107b9e3f10c.png)
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/140431713f5239ee172e7a302f3a17676de94efbe43d8478bf98645597e20e7d.png)
+
+```text
+Marilda, [2026.12.28 16:06]
+A
+
+edmar, [2026.12.28 16:06]
+abcd
+
+TIMI, [2026.12.28 16:06]
+❤️❤️❤️❤️❤️
+
+Cido, [2026.12.28 16:06]
+d
+
+Lucas, [2026.12.28 16:06]
+D
+
+Bertha Perez Machiz, [2026.12.28 16:06]
+d
+
+Michele, [2026.12.28 16:06]
+A
+
+Naysa, [2026.12.28 16:06]
+D
+
+Davi_MK, [2026.12.28 16:06]
+D
+
+Thaiz GM, [2026.12.28 16:06]
+A
+
+Admar, [2026.12.28 16:06]
+D
+
+Luiza, [2026.12.28 16:06]
+D
+
+Silvia, [2026.12.28 16:06]
+D e A
+
+Nini, [2026.12.28 16:06]
+as 3 opções
+
+Snejana, [2026.12.28 16:06]
+A
+
+Mariana, [2026.12.28 16:06]
+A
+
+Elizabete, [2026.12.28 16:06]
+B
+
+John ferreira, [2026.12.28 16:06]
+A
+
+Bel Picoli, [2026.12.28 16:06]
+c
+
+Ana Silva, [2026.12.28 16:06]
+a b c d
+
+Joana, [2026.12.28 16:06]
+Todas
+
+Nicoly, [2026.12.28 16:06]
+todas
+
+Anabela Pires, [2026.12.28 16:06]
+D
+
+Luh Ramirez, [2026.12.28 16:06]
+c
+
+Erica e Ralf, [2026.12.28 16:06]
+todas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/221c53190bb7637fa9aa6b1f47ff972435b9a8949637ef629ebb37ee11c73bdd.png)
+[Contexto 2](../../assets/originals/de39308722588cd92b694f99785e3ed502085c1a2bd8e8254f14fb2eee89b29b.png)
+[Contexto 3](../../assets/originals/d3fabc52540abda5aedb9f6867deffe84886452b519d49f974f25ad6e7c63f16.png)
+[Contexto 4](../../assets/originals/ddfb85b3f48e3cf2de10befe5dfe1315bfc6fab4f39f5ef6455eceaf6f7240b7.png)
+[Contexto 5](../../assets/originals/afaa77c249d66b096215a3e1fc9a1a84474eb8c463cd58e128118246d3d7f8fb.png)
+[Contexto 6](../../assets/originals/12ed759789374fb308654b90391401fa39d9da020dfc597715d1b2e56c82dbca.png)
+[Contexto 7](../../assets/originals/97d7470ae814792e9cbce8628518c924f55c003311c4a4b4279fc5a1580f15dd.png)
+[Contexto 8](../../assets/originals/140431713f5239ee172e7a302f3a17676de94efbe43d8478bf98645597e20e7d.png)
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/8e5f5011bcbaee173ff3fc5f313c1ec24fc9f82f5c4f88b25d9e9078afcf22cb.png)
+
+```text
+Ana Cunha, [2026.12.28 16:06]
+d
+
+barata, [2026.12.28 16:06]
+D
+
+ramonsampaio, [2026.12.28 16:06]
+d
+
+odete fugareu, [2026.12.28 16:06]
+D
+
+Lu, [2026.12.28 16:06]
+D
+
+Lopez, [2026.12.28 16:06]
+D
+
+Rogério, [2026.12.28 16:06]
+c
+
+Almeida, [2026.12.28 16:06]
+D
+
+PADRINHO, [2026.12.28 16:06]
+Todas
+
+melo, [2026.12.28 16:06]
+D
+
+Nicoly, [2026.12.28 16:06]
+a
+
+Débora, [2026.12.28 16:06]
+c
+
+fernando, [2026.12.28 16:06]
+D
+
+Alessandra Pereira, [2026.12.28 16:06]
+A e D
+
+Marilda, [2026.12.28 16:06]
+A
+
+edmar, [2026.12.28 16:06]
+abcd
+
+TIMI, [2026.12.28 16:06]
+❤️❤️❤️❤️❤️
+
+Cido, [2026.12.28 16:06]
+d
+
+Lucas, [2026.12.28 16:06]
+D
+
+Bertha Perez Machiz, [2026.12.28 16:06]
+d
+
+Michele, [2026.12.28 16:06]
+A
+
+Naysa, [2026.12.28 16:06]
+D
+
+Davi_MK, [2026.12.28 16:06]
+D
+
+Thaiz GM, [2026.12.28 16:06]
+A
+
+Admar, [2026.12.28 16:06]
+D
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/140431713f5239ee172e7a302f3a17676de94efbe43d8478bf98645597e20e7d.png)
+[Contexto 2](../../assets/originals/0acac833e9cf46dc015192213469b1d9b6f5d588a18d050a3b1ac7fc110d5a3f.png)
+[Contexto 3](../../assets/originals/eb68e3a1d93a70a2df5104ab589e8cb013bea6816267b98952d5be5087c5e4ac.png)
+[Contexto 4](../../assets/originals/044f6fb0a8857190255b13a4fdb31d5c733b67c70cd00172303686bab5f64f2c.png)
+[Contexto 5](../../assets/originals/c996275b65135846eb4f7e96e9a69e112d27158035212f5f101072376e5e31be.png)
+[Contexto 6](../../assets/originals/714fc57b98918fa69158e7cce8927a9dc82898654dc7538a1e09f3f9885cb06a.png)
+[Contexto 7](../../assets/originals/eba97f98e0f82a9d3bf9d23d48e627c1a7e5f6257ebdd89323086b45292cc6ee.png)
+[Contexto 8](../../assets/originals/8e5f5011bcbaee173ff3fc5f313c1ec24fc9f82f5c4f88b25d9e9078afcf22cb.png)
+
