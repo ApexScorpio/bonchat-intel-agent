@@ -14619,3 +14619,62 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7eb067d60efeb71a3f90d2fe6440c707f119483cec1af47d446668b2992a8aaa.png)
 [Contexto 8](../../assets/originals/56ee155cf31accb245a6417aab586008e9887a86ad33a7793a3c62d188a6d324.png)
 
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/cd50e190ea3cbfd45098e68f795f17e174b720748b7ef254d813a33171435a2b.png)
+
+```text
+Nunes, [2026.12.28 14:13]
+[ Foto ]
+
+MartinhoVicente, [2026.12.28 14:13]
+[ Foto ]
+
+Emerenciana, [2026.12.28 14:14]
+[ Foto ]
+
+Emerenciana, [2026.12.28 14:14]
+Convidei um amigo para comprar o equipamento T4 e ele juntou-se com sucesso à TIMI como parceiro TIMI. A comissão de convite de 195 USDT já está na minha conta TIMI.
+
+Repuche, [2026.12.28 14:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57e74ea678bdf7643837227a93041516cab7cabc0e6d257a9cd31e325bf829e7.png)
+[Contexto 2](../../assets/originals/165248c338470d9c48981c34ed7aa3ce6d736b8f7d86755c6bb86446e80146d7.png)
+[Contexto 3](../../assets/originals/c655d2b2752b29cef65ad73b34537be55caee43fd333539c6d74bb48f636f9d4.png)
+[Contexto 4](../../assets/originals/d47b526979631fca57f14379f1f4736cca00abc735b7ae8dd06bdde9f2c31371.png)
+[Contexto 5](../../assets/originals/db21cf33988d20b92a7f912aa1dff891d98f63fb08a2de9e59e81107e22e8887.png)
+[Contexto 6](../../assets/originals/80070fb89bb0bfcf5a6b520d6fa5b2720e7851c42f551ed0a12f84966b395406.png)
+[Contexto 7](../../assets/originals/aa836a580f7401f2d2a327b0d70f2d78dca188555236f221db4199d739afc0d7.png)
+[Contexto 8](../../assets/originals/cd50e190ea3cbfd45098e68f795f17e174b720748b7ef254d813a33171435a2b.png)
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/fc76b4fa014a14e77f1c5b6bbb6fc25432872af73e6b15ec2b96889ded2100f0.png)
+
+```text
+Andreia B., [2026.12.28 14:12]
+[ Foto ]
+
+Rian, [2026.12.28 14:12]
+[ Foto ]
+
+Nunes, [2026.12.28 14:13]
+[ Foto ]
+
+MartinhoVicente, [2026.12.28 14:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ccd82b14f0ed5128db6c888cf4b50a842d21b2ad6179752fa7328545d927f25.png)
+[Contexto 2](../../assets/originals/b12a32071b04fcb063b4038818817213714af10f23f5da14736bb51344a22130.png)
+[Contexto 3](../../assets/originals/610d63e4d0eefd97b49d9e3a8b7ba078a984fbd18e41fae7a479e9b68dfd086b.png)
+[Contexto 4](../../assets/originals/900f761e374a614e13a14057b5b80317872f379f923ca7fefc201c2b81463cbd.png)
+[Contexto 5](../../assets/originals/edcc051e695d3fad2b2f9e9fce32e8a72f728b57b69aca0ae45a568afbbbf3f7.png)
+[Contexto 6](../../assets/originals/14807490b540d251f554bc09d4148377bbdda45a303bcd3dca4e75fdc75e8708.png)
+[Contexto 7](../../assets/originals/0ddd85aeea48cef467ca43fc37081cbaa83d3d1d64988718f6c8238f73f5b56d.png)
+[Contexto 8](../../assets/originals/fc76b4fa014a14e77f1c5b6bbb6fc25432872af73e6b15ec2b96889ded2100f0.png)
+
