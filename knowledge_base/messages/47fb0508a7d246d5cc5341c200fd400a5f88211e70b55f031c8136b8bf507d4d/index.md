@@ -7779,3 +7779,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b6c2c9032be8a82df224f41b41cf869525fac981d95256aade9e0c80b20d24ad.png)
 [Contexto 8](../../assets/originals/f33486c56d7c561de9acf90aeb3666506c0851803a1bd0587ef14d9fd5cfcbe7.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/814d43abf4fa2f131095764dfce8f34e78e43a3c307fb0d6b6ffbfbaa8013b5f.png)
+
+```text
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI Mall — Administrador, [2026.12.28 18:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 18:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Theodore, [2026.12.28 18:16]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Gicu, [2026.12.28 18:17]
+OK
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f33486c56d7c561de9acf90aeb3666506c0851803a1bd0587ef14d9fd5cfcbe7.png)
+[Contexto 2](../../assets/originals/a4475a5697a986cc5cbb80d24f10107558ba19327a996114336d69de2d4267a4.png)
+[Contexto 3](../../assets/originals/d820faac9669e9446a815ee44c22c52cad5b7cb4173a0b795d70cbbcdc5623ac.png)
+[Contexto 4](../../assets/originals/caa7ce8df77fc5368f79d655191d0c04bb0d966f780ee2ac6fcd457f76903fd6.png)
+[Contexto 5](../../assets/originals/ce6eb770eee6eba7bbe61ec2c28e9588b12a1087e6aa64b576b54f48a00232b8.png)
+[Contexto 6](../../assets/originals/72e3191e323f9bbbd0f88bca496768cd2ebf4185c170efb80325596b6d9084d0.png)
+[Contexto 7](../../assets/originals/a90e9bbe3acf0dba5d471954b29500b50a187168bca72b820df7f42308db83c8.png)
+[Contexto 8](../../assets/originals/814d43abf4fa2f131095764dfce8f34e78e43a3c307fb0d6b6ffbfbaa8013b5f.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/a97b7929320e61faf85867756de0d64c8ce0cde514c9d1074abc7b7d7acac1a7.png)
+
+```text
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🎊 Parabéns à Anaisa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.28 17:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:30]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI Mall — Administrador, [2026.12.28 18:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/814d43abf4fa2f131095764dfce8f34e78e43a3c307fb0d6b6ffbfbaa8013b5f.png)
+[Contexto 2](../../assets/originals/fcaa3f014d28f17ccb6e8c287ab6599c681229e98ec332204cc833fb994f976b.png)
+[Contexto 3](../../assets/originals/9f297bfb88f945463d58f80c076f2d554e5ad705dd22348cf49f944b5e1d9198.png)
+[Contexto 4](../../assets/originals/79014eaca114d80021b61d1bfd5587774f4830af74a621ff59173d3a8c2034ad.png)
+[Contexto 5](../../assets/originals/5afe98938009d5289c729e51249a6741414658a78f3af2f32ad0060eecf31f08.png)
+[Contexto 6](../../assets/originals/a45a46051f638a6a12cbf3afc30275d7592d79eb16b780c2fd666ea79d5e5cf9.png)
+[Contexto 7](../../assets/originals/238a2cf8bbc9b484e626b5e8194387f1e90fbe5c6f52c81510102280dcd04820.png)
+[Contexto 8](../../assets/originals/a97b7929320e61faf85867756de0d64c8ce0cde514c9d1074abc7b7d7acac1a7.png)
+
