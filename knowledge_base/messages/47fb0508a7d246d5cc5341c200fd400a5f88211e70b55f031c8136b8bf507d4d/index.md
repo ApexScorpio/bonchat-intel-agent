@@ -3197,3 +3197,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f10a3d4bdbf4428b862458698f1f20ffb06c9cbaa890522b2f71d62511959ca3.png)
 [Contexto 8](../../assets/originals/5895119b08cf94b1d3bbe990c4c5c46a43d3b3b85416d0b68cc9e369c0ecc0a7.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/5ae92269fda81b391bfbe0eda06e2599830d3b04b184f25f850f04d1370890cc.png)
+
+```text
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:32]
+A seguir, vou falar sobre o meu planeamento para 2027.
+
+Theodore, [2026.12.28 21:32]
+A empresa tem o seu planeamento e eu também tenho os meus objetivos. Espero ajudar pelo menos mais de metade dos membros da equipa a lutar por alcançar um rendimento líquido estável superior a 2.500 euros por mês. Esta é a direção do nosso esforço conjunto no próximo ano, e não uma garantia de rendimento para ninguém.
+
+Theodore, [2026.12.28 21:33]
+Para alcançar este objetivo, não basta prestar atenção ao número de pessoas da equipa; é ainda mais necessário melhorar os mecanismos de formação e formar responsáveis capazes de gerir a equipa de forma independente. Cada responsável deve elaborar um plano de desenvolvimento, acompanhar continuamente a situação real dos membros, ajudá-los a melhorar as suas capacidades e prestar atenção ao rendimento real, aos custos operacionais e à sustentabilidade do desenvolvimento.
+
+Theodore, [2026.12.28 21:34]
+Em 2027, também vamos estabelecer mais centros de formação em lojas de experiência, para que mais parceiros excelentes partilhem experiências, os membros com dificuldades recebam orientação e as pessoas com potencial tenham mais oportunidades de crescimento.
+
+Theodore, [2026.12.28 21:34]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5895119b08cf94b1d3bbe990c4c5c46a43d3b3b85416d0b68cc9e369c0ecc0a7.png)
+[Contexto 2](../../assets/originals/04ecb9a4ddb412aaf32b8b2e8ec43de06cae9d7cd0a8a2cd94728bebc044536b.png)
+[Contexto 3](../../assets/originals/0d15bda413397db4deaa52d14e2ac266ba1bc27e4d0c80be7b6e49efb7828902.png)
+[Contexto 4](../../assets/originals/f69a6e83f6795a8d36bb74a7ce8a358be1eaa849051215f07a4e99a39b8caa59.png)
+[Contexto 5](../../assets/originals/d88e5d7dae0b0a6f15350580e449087bb9d49933f8a5d6cf5ffeb8bb534c2055.png)
+[Contexto 6](../../assets/originals/d38d13337c6467cb615ec39fb675cb6e96a5cad7fe7b6443816ce5649d2a0a2c.png)
+[Contexto 7](../../assets/originals/75fdddab8981b907b2393f3eaae91e35c04f78c84c23b3c5ab12b20e75b5af63.png)
+[Contexto 8](../../assets/originals/5ae92269fda81b391bfbe0eda06e2599830d3b04b184f25f850f04d1370890cc.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/aac1efd6ec37b62d69574f82a223c7f0cb3bc3846b104cbde3fdfb25391b133c.png)
+
+```text
+Theodore, [2026.12.28 21:28]
+Quarto, partilhar experiências proativamente. Os caminhos errados que já percorreram, os métodos acumulados e as experiências de trabalho eficazes podem todos ser partilhados com a equipa, para que mais pessoas evitem cometer os mesmos erros.
+
+Theodore, [2026.12.28 21:28]
+Quinto, formar membros capazes de assumir o trabalho de forma independente. Um bom responsável não agarra tudo nas próprias mãos, mas sim consegue formar mais pessoas capazes e responsáveis.
+
+Theodore, [2026.12.28 21:28]
+Estou disposto a continuar a oferecer apoio a todos e também a partilhar a minha experiência de gestão. Mas a equipa não pode depender eternamente de mim sozinho.
+
+Theodore, [2026.12.28 21:29]
+Já que beneficiam das oportunidades e do tratamento correspondente trazidos pelo desenvolvimento da equipa, devem assumir responsabilidades à altura.
+
+Theodore, [2026.12.28 21:30]
+A verdadeira liderança não se mede pelo que se ganhou, mas por quantos membros se ajudou, quantos problemas reais se resolveram e quantas pessoas capazes de assumir responsabilidades de forma independente se formaram.
+
+Theodore, [2026.12.28 21:30]
+Tomando a minha equipa como exemplo, atualmente há pelo menos mais de mil membros que conseguem obter mais de 200 dólares de rendimento por dia, e o rendimento fixo de todos também chega a 150 dólares por dia. Nunca exigi que todos fizessem demasiadas coisas extras; só espero que cada um faça bem o seu próprio trabalho, valorize as oportunidades existentes e seja responsável pela sua própria equipa e pelas suas funções.
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:32]
+A seguir, vou falar sobre o meu planeamento para 2027.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ae92269fda81b391bfbe0eda06e2599830d3b04b184f25f850f04d1370890cc.png)
+[Contexto 2](../../assets/originals/0411f9a8e29519c15db08fe8a26a81d10e6ca1b93c9aa8e5a5cb5d6e3303f59d.png)
+[Contexto 3](../../assets/originals/f448b4e0516fe98b9b005511cf5ef13f4af4174717fac534d4bdf47a8779a8ef.png)
+[Contexto 4](../../assets/originals/f242008b86ad1be2992f24b3f1ff017f6b3010db80986ffa534c9dbe7e315a20.png)
+[Contexto 5](../../assets/originals/d8000b8165c8ebe7394044017bd96a096ac9f3842930018b8b3ab0c65e1f8126.png)
+[Contexto 6](../../assets/originals/c0cfca4754b26aa6c48bac103ef1daecf99a7396eef346947a443e8f3f8e8e3b.png)
+[Contexto 7](../../assets/originals/9f6c746e896bdf76bad4c9781baf7283c302eab7bac94fb1f433de933469d1e0.png)
+[Contexto 8](../../assets/originals/aac1efd6ec37b62d69574f82a223c7f0cb3bc3846b104cbde3fdfb25391b133c.png)
+
