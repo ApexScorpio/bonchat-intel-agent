@@ -2694,3 +2694,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e280df88263d4d9dbaa3ed5f078e066708ef8c9d4c4db92ac365cdfbdb075b6.png)
 [Contexto 8](../../assets/originals/78441e81e5b0cc0b1d9316aed9d8eefe75d21952c2135391df7468244479c03f.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/9a6c6f8b7f610e1fb4cdad6ac04cda3b885c4aadb5f892d136c552c01294e74a.png)
+
+```text
+Williams, [2026.12.28 21:45]
+👏
+
+Albertino Costa, [2026.12.28 21:45]
+,066 obrigado pela recompensa e reunião
+
+Radu, [2026.12.28 21:45]
+39
+
+João Victor, [2026.12.28 21:45]
+esgotado instantâneo
+
+Nuno Rebelo, [2026.12.28 21:45]
+muito boa reunião 💫👏👏👏👏⭐️
+
+mariana, [2026.12.28 21:45]
+0.23 obrigada
+
+Jorgedias, [2026.12.28 21:45]
+total 0.72
+
+André, [2026.12.28 21:45]
+0.67
+
+michele, [2026.12.28 21:45]
+esgotado
+
+Sara, [2026.12.28 21:45]
+0,09
+
+Hugo, [2026.12.28 21:45]
+obrigado
+
+Lenia, [2026.12.28 21:45]
+esgotado 😒😒😒😒
+
+Elizângela 0linda, [2026.12.28 21:45]
+0
+0.91
+
+Laura, [2026.12.28 21:45]
+obrigado
+
+Amaral, [2026.12.28 21:45]
+Obrigado
+
+Laura, [2026.12.28 21:45]
+0,22
+
+Regivaldo, [2026.12.28 21:45]
+0.24
+
+Nàdiia Pinto 🦋, [2026.12.28 21:45]
+Obrigada
+
+joao, [2026.12.28 21:45]
+007
+
+Laura, [2026.12.28 21:45]
+obrigado
+
+Juliana, [2026.12.28 21:45]
+0,74
+
+roxana montes, [2026.12.28 21:45]
+Presente
+
+Mily, [2026.12.28 21:45]
+0,87
+
+Sara, [2026.12.28 21:45]
+esgotado
+
+Richar, [2026.12.28 21:45]
+É por não lavar vem às mãos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78441e81e5b0cc0b1d9316aed9d8eefe75d21952c2135391df7468244479c03f.png)
+[Contexto 2](../../assets/originals/b355ef1e8660ea11a117f007f82488ca3947a08980123a6a44ba7c4e80224a2e.png)
+[Contexto 3](../../assets/originals/e462e5f123681773f0c29719ca5be09010e49409b3e8ffae5420f767ea5f0847.png)
+[Contexto 4](../../assets/originals/787c3f962f862cbb69cf021d27d1c6128e7ed0130ca1358e93f8998380effcc7.png)
+[Contexto 5](../../assets/originals/81b525a082f8f1e28da8c5b243238610e730d25f24a3d0fd58d81f847af84b08.png)
+[Contexto 6](../../assets/originals/5681dac2804ce85bd027b1aaee6a0fd29e05f2058b47c7051a8cfa5a8a58e7ba.png)
+[Contexto 7](../../assets/originals/1e69486af6b9f9b88367f153ed3e79585d3eb45f0d8ba19afe8dc2910b684cc3.png)
+[Contexto 8](../../assets/originals/9a6c6f8b7f610e1fb4cdad6ac04cda3b885c4aadb5f892d136c552c01294e74a.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/b4c39c98d6f2a3fb0ffe3cc959e014e76accd0461f2b0929990f06654bb5f4e2.png)
+
+```text
+Dennis Adones, [2026.12.28 21:45]
+0,92
+
+João Batista, [2026.12.28 21:45]
+esgotado kkkkk
+
+Paula Morais, [2026.12.28 21:45]
+0,78
+
+mendes, [2026.12.28 21:45]
+022
+
+Amaral, [2026.12.28 21:45]
+0.58
+
+oliveira, [2026.12.28 21:45]
+esgotado
+
+Cardoso, [2026.12.28 21:45]
+esgotou
+
+Jose Balbino, [2026.12.28 21:45]
+0.57
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:45]
+0.51
+
+Agnalda, [2026.12.28 21:45]
+obrigada
+
+Paulo, [2026.12.28 21:45]
+1,01
+
+rodrigues, [2026.12.28 21:45]
+0.83 foi quase la
+
+Olga, [2026.12.28 21:45]
+0,21
+
+Paulo, [2026.12.28 21:45]
+0,81
+
+Williams, [2026.12.28 21:45]
+👏
+
+Albertino Costa, [2026.12.28 21:45]
+,066 obrigado pela recompensa e reunião
+
+Radu, [2026.12.28 21:45]
+39
+
+João Victor, [2026.12.28 21:45]
+esgotado instantâneo
+
+Nuno Rebelo, [2026.12.28 21:45]
+muito boa reunião 💫👏👏👏👏⭐️
+
+mariana, [2026.12.28 21:45]
+0.23 obrigada
+
+Jorgedias, [2026.12.28 21:45]
+total 0.72
+
+André, [2026.12.28 21:45]
+0.67
+
+michele, [2026.12.28 21:45]
+esgotado
+
+Sara, [2026.12.28 21:45]
+0,09
+
+Hugo, [2026.12.28 21:45]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f9e40518adb665afdbebfbdd51178a361205a7e6cae507fee3b9a328db6c051.png)
+[Contexto 2](../../assets/originals/612d9f1d896fe06f994b467b0eb3fca7bd56442adff38a221294938b2f37a30c.png)
+[Contexto 3](../../assets/originals/d8b2c87d001aa55db79460107ce04373dbaaccb6d3fc142326efbc193f23cf11.png)
+[Contexto 4](../../assets/originals/dc35e0df9c1d0da5e7dd1e73ee432aa21881cf9bbc9d23c0860fb97e45df5f22.png)
+[Contexto 5](../../assets/originals/0ffbee06903a48cd85d96abf6b00e0aecfae66ae9c8383917f4561ce15ddfa9c.png)
+[Contexto 6](../../assets/originals/6c7130eb9ff72b08736773bb81e64b5824d9772a03b262eb834c01cc415e40df.png)
+[Contexto 7](../../assets/originals/bbaa08ff8a2c03ecd6e98e4692508e91587433b94e2557b3dd138bec07111eae.png)
+[Contexto 8](../../assets/originals/b4c39c98d6f2a3fb0ffe3cc959e014e76accd0461f2b0929990f06654bb5f4e2.png)
+
