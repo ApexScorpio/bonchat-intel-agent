@@ -14813,3 +14813,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08311152b1dad2157d4d4f4802368938825d7bfb1ff2840611599ff2558d518d.png)
 [Contexto 8](../../assets/originals/eeb1a80d89dfaf44ab307255ba6e56c3f6ac9219c54c2bff9a0848afcb6b94c6.png)
 
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/d8e378c20ff23d12c4c1bb77268a6cd7cba29bff882c47a1f70dc71d375a8fee.png)
+
+```text
+Roberto, [2026.12.28 13:59]
+[ Foto ]
+
+PROSPERA, [2026.12.28 13:59]
+☀️ ATENÇÃO, ATENÇÃO, PESSOAL! ☀️
+Hoje, segunda, funciona assim: 👇
+
+💵 Os dólares são derramados normalmente, das 10h05 às 10h15 e das 13h05 às 13h15.
+⏰ Lembrando que você tem apenas 1 minuto para fazer o resgate de pontos!
+
+🚲 Já a rodagem da bicicleta hoje não funciona, porque é domingo. Ela volta na segunda-feira.
+
+Um domingo lindo e abençoado, família TIMI! 💚
+
+Roberto, [2026.12.28 13:59]
+boa tarde a todos
+
+Eugeniu, [2026.12.28 14:01]
+[ Foto ]
+
+Eugeniu, [2026.12.28 14:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/407bddc1353b4161bccc7197e80ce2a28693e88ee30dba264ba823c30e87de6e.png)
+[Contexto 2](../../assets/originals/0831a48b275cb5096ef39d89798c11fb01223eed8cb1b65308bf971f32b4cde5.png)
+[Contexto 3](../../assets/originals/a698fce068b5de3136fc403d0f3d58471bba9919bcf27530a808fe08a0e92d05.png)
+[Contexto 4](../../assets/originals/c43ef12f7b55fb27efeb5859202003d8fbb88b165693c7a4e941890fa07f8581.png)
+[Contexto 5](../../assets/originals/080cf94b541aa0ae3535388009465436612c804e1224a3a8f027f54e6a0832fb.png)
+[Contexto 6](../../assets/originals/117f22615bdda1ecf847b49c04cd8f98a06339a9928838bd83b1326042e1df0c.png)
+[Contexto 7](../../assets/originals/23242ac5ca8cd52a94cb43cbed0c0fa0cbac50e8306704ce2fb4de4f43c37026.png)
+[Contexto 8](../../assets/originals/d8e378c20ff23d12c4c1bb77268a6cd7cba29bff882c47a1f70dc71d375a8fee.png)
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/61d45c2666142f1420b43e669974253feacabab287e51a9cae7aa373d6634ce3.png)
+
+```text
+TIMI, [2026.12.28 13:58]
+[ Foto ]
+
+TIMI, [2026.12.28 13:58]
+🎁 Um presente de Natal para dar mais calor à amizade!
+
+🎉Vamos enviar aos nossos amigos surpresas natalícias e saudações sinceras!
+
+❤️ Que a TIMI seja o elo que transmite amizade e calor!
+
+Fénix Infinity, [2026.12.28 13:58]
+[ Foto ]
+
+Bruna Marques, [2026.12.28 13:58]
+Hoje não ouve código
+
+Bruna Marques, [2026.12.28 13:59]
+???
+
+PROSPERA, [2026.12.28 13:59]
+Ouve sim
+
+Roberto, [2026.12.28 13:59]
+[ Foto ]
+
+PROSPERA, [2026.12.28 13:59]
+☀️ ATENÇÃO, ATENÇÃO, PESSOAL! ☀️
+Hoje, segunda, funciona assim: 👇
+
+💵 Os dólares são derramados normalmente, das 10h05 às 10h15 e das 13h05 às 13h15.
+⏰ Lembrando que você tem apenas 1 minuto para fazer o resgate de pontos!
+
+🚲 Já a rodagem da bicicleta hoje não funciona, porque é domingo. Ela volta na segunda-feira.
+
+Um domingo lindo e abençoado, família TIMI! 💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8e378c20ff23d12c4c1bb77268a6cd7cba29bff882c47a1f70dc71d375a8fee.png)
+[Contexto 2](../../assets/originals/97154820fbc6c55f1fc8641711115507d1865c46231f9689812f370c4bd47c66.png)
+[Contexto 3](../../assets/originals/3ab531efbbd2684195297274fe8cf6dfe01b358327af95e178ac497580b174c0.png)
+[Contexto 4](../../assets/originals/c9fbf75b58a9e152911959c71841fdc57a9289c2b23d83b34131508facb5432f.png)
+[Contexto 5](../../assets/originals/915dc5936506eadd2cd67464e2db8b81f71f73fb001c3d4a057218f4383d0aa2.png)
+[Contexto 6](../../assets/originals/ad37478c453abf9833d94b4c1536c8fa2c1b22abfe1e50faebf5541aec187f5e.png)
+[Contexto 7](../../assets/originals/dda9220b97e4f741c592f8df34a8335f471b909f5f9870def534c8b60732df16.png)
+[Contexto 8](../../assets/originals/61d45c2666142f1420b43e669974253feacabab287e51a9cae7aa373d6634ce3.png)
+
