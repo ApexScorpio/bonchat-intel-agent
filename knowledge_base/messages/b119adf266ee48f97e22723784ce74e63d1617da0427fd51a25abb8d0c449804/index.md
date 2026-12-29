@@ -8790,3 +8790,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aa79542110ecc0c679789f709adddf643908428a7b9d4a3f6e31b53dc6edbe4f.png)
 [Contexto 8](../../assets/originals/6f4fb7c8b5c02e3adb3da86ece6837534ec96392badfc6e4c8ce8626af23c6fd.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/7a6f94c7ef0be54d1511bb34bfd382e88446238af51b5df67a3f7fdece70d3f7.png)
+
+```text
+Neves, [2026.12.28 16:19]
+[ Foto ]
+
+Cardoso, [2026.12.28 16:19]
+amanhã tem mais
+
+Ka, [2026.12.28 16:19]
+Certo
+
+Neydynha, [2026.12.28 16:19]
+Acho que deveria ter um limite de conversas mesmo
+
+Brys177, [2026.12.28 16:19]
+[ Foto ]
+
+Daniele, [2026.12.28 16:20]
+Olá a todos! Sou a Daniele.
+
+Consegui recrutar 3 membros para a minha equipa e fui promovida a Agente de Elite S Júnior.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente Júnior: 80 USDT
+Prémio de Agente de Elite S Júnior: 150 USDT
+
+💰 Total de prémios recebidos: 286 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa! 👏
+
+NadiyaR, [2026.12.28 16:20]
+[ Foto ]
+
+edmar, [2026.12.28 16:20]
+o código vai p o grupo agente aqui fica na pista😠
+
+Alicia, [2026.12.28 16:20]
+Tem código pra rodar a bicicleta e ainda libera pouco pra resgatar o código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f4fb7c8b5c02e3adb3da86ece6837534ec96392badfc6e4c8ce8626af23c6fd.png)
+[Contexto 2](../../assets/originals/1245d18c5496bb71724a2134323c49f616ad857452cae8f3aa783e33972e8a58.png)
+[Contexto 3](../../assets/originals/beb65f47ddb1a3fbb1ffd23969cc2b9f93b9f194bc90927012c32fec26122392.png)
+[Contexto 4](../../assets/originals/5619c591b9cbd22d1f74cc4fbd5086ce3ce3844dce10992d7c2018a8d037c652.png)
+[Contexto 5](../../assets/originals/fa8f9871c7fc495082afde34a60a271f75d9f938159ab034bd151d73e75a734e.png)
+[Contexto 6](../../assets/originals/7569341b53eba5996628600d7e667569da5463fadac686d4bf27c4547a077f68.png)
+[Contexto 7](../../assets/originals/dee3d5f131ad1dfbd8e435b36a8bcad3b65d009024f35c38d1d3aa1e90cb9704.png)
+[Contexto 8](../../assets/originals/7a6f94c7ef0be54d1511bb34bfd382e88446238af51b5df67a3f7fdece70d3f7.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/3b1c33db97b05362aad4b92985125320b25a00546f62059c7b02f4c7cc1585e1.png)
+
+```text
+Stéphanie, [2026.12.28 16:19]
+[ Foto ]
+
+CarlosVarela, [2026.12.28 16:19]
+esses ok são todos de propósito! quem o faz sabe porquê. já foi pedido para que não o fizessem!
+
+Neves, [2026.12.28 16:19]
+[ Foto ]
+
+Cardoso, [2026.12.28 16:19]
+amanhã tem mais
+
+Ka, [2026.12.28 16:19]
+Certo
+
+Neydynha, [2026.12.28 16:19]
+Acho que deveria ter um limite de conversas mesmo
+
+Brys177, [2026.12.28 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a6f94c7ef0be54d1511bb34bfd382e88446238af51b5df67a3f7fdece70d3f7.png)
+[Contexto 2](../../assets/originals/587e17b0b447336a9cf3e0a32721b568a0687146c99c07d8a2f3b3ec40eb44d3.png)
+[Contexto 3](../../assets/originals/71c2494f7bc3778cf6088a91ed5f7bca932edb276f325d93ac52fa56e905479e.png)
+[Contexto 4](../../assets/originals/cd749c9d48fb756ae1b7d2c8df9740dde9e2535acf14cfff1fa0de999162639b.png)
+[Contexto 5](../../assets/originals/98a02c6b7244cd8c0f984380c1178df441f8d3c0e372ceb773de9b9c8f5d6475.png)
+[Contexto 6](../../assets/originals/9e921990b88078d686a82a72d337731e09efa252c3b897e9a83d62356605708e.png)
+[Contexto 7](../../assets/originals/6023519f1aa583ccb8d7b7de543459cc92ec74900764086ef8186e9bebe3b2aa.png)
+[Contexto 8](../../assets/originals/3b1c33db97b05362aad4b92985125320b25a00546f62059c7b02f4c7cc1585e1.png)
+
