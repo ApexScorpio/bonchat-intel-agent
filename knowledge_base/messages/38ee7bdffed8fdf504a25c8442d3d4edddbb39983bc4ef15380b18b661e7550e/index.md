@@ -20184,3 +20184,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fcfcaf843b2a5636c6d10df83b1b1e920fd65fa48244c6a41975ed6fe54b761b.png)
 [Contexto 8](../../assets/originals/f6a8604ad39ad65af6f830f8615097ba4e92808027b6584ea8feae2656804762.png)
 
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/4b30fcf31a553ff03a057e7bd4585596b60ae7d6ffc2ba777e5eea911c5f2c3b.png)
+
+```text
+Delfina, [2026.12.28 12:45]
+[ Foto ]
+
+Delfina, [2026.12.28 12:46]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Ferr.:, [2026.12.28 12:48]
+[ Foto ]
+
+isael, [2026.12.28 12:50]
+presente
+
+Daniele, [2026.12.28 12:50]
+🙋
+
+mariocosta, [2026.12.28 12:51]
+[ Foto ]
+
+Maria, [2026.12.28 12:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29342d8a463263e28bf8d3396caf0b82c493c619661d9e1a32cbabc9958c39e2.png)
+[Contexto 2](../../assets/originals/9ceb9adc6874fc3931e4aa383074f26172fc730a08396012d3576bb727d0c560.png)
+[Contexto 3](../../assets/originals/fd20027627f13db1b6594cf7d3362446d901fb77e4645c7e9066e34d270df93d.png)
+[Contexto 4](../../assets/originals/d0e0ba3e18b0d0e050ddb98b31ac6700b4bb20a4bcf2f0008683446d3a2f878f.png)
+[Contexto 5](../../assets/originals/c37d29e2e54d9b83ea61e13bdc630820cf8a774e5ea81a812e21f57b190b0bfd.png)
+[Contexto 6](../../assets/originals/f1fad6998d723b5cdc5850c5ff06a351b63ed6327c3ac01ed82aff4457131bf1.png)
+[Contexto 7](../../assets/originals/389c8845d4597a8451a09b565aa8d319144943fc43397f4ff4b6182f33b3e18e.png)
+[Contexto 8](../../assets/originals/4b30fcf31a553ff03a057e7bd4585596b60ae7d6ffc2ba777e5eea911c5f2c3b.png)
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/dcb382e65988c367fdab6bfcb1bc0aeff0646b617755af544348c7a1f404c0ba.png)
+
+```text
+Eduardo, [2026.12.28 12:43]
+[ Foto ]
+
+gilliardsoares, [2026.12.28 12:45]
+[ Foto ]
+
+Delfina, [2026.12.28 12:45]
+[ Foto ]
+
+Delfina, [2026.12.28 12:46]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Ferr.:, [2026.12.28 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/583d7b19347cbc1bb98e5afe2aa1f484711f5d613411a62ee452ad6f2366f4d9.png)
+[Contexto 2](../../assets/originals/7097972816617509f85dcdb74d98cc5f361f24b48a1316c184b8e8280e734834.png)
+[Contexto 3](../../assets/originals/ff9135506fbe106e87fc88c9f41f4770425dc3504709072d0d99c25587962981.png)
+[Contexto 4](../../assets/originals/9d776cd780fcace6697c1ec4689922b95572e0fe45e3d697772b6786c01f27d8.png)
+[Contexto 5](../../assets/originals/2780c7d5a4477b771541ad0d1e357647e1fb61f845ba2000d0346467d97bc716.png)
+[Contexto 6](../../assets/originals/05b403a67db7cf4a94e9f6566b1b4de96b88d49582160ced375c54d7e37aa025.png)
+[Contexto 7](../../assets/originals/d50572fe6dea3e9927500dc8acc8cd7eee64c58ce0de3049b8c1aaa2387c2517.png)
+[Contexto 8](../../assets/originals/dcb382e65988c367fdab6bfcb1bc0aeff0646b617755af544348c7a1f404c0ba.png)
+
