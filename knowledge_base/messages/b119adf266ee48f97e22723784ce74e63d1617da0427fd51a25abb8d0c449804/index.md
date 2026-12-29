@@ -8283,3 +8283,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/70fe8d2066bab3fcc49e97af50fb96b77b6bf40c3dfb3cb156a5f6c01a5f0e98.png)
 [Contexto 8](../../assets/originals/a337a7e62ea79dc59d6db6048f13a514640fb4717edf8e30c688a5ae9e6e65ba.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/2d5bc343b79ae671dc402cbc5f001ead0fd86670d6bb6ae3bc88a7ed0b81d25b.png)
+
+```text
+Suelen, [2026.12.28 16:27]
+acho q menos de dez segundos pra se pegar o código
+
+Suelen, [2026.12.28 16:27]
+muito pouco tempo
+
+Mayeuris, [2026.12.28 16:28]
+concordo dificulta perceber
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:28]
+tens que aprender a entender melhor como funciona. não é por tempo, mas por quantidade. quando chega ao limite de 10.000 encerra.
+
+Laura.timi, [2026.12.28 16:28]
+kkk mas é de propósito
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:28]
+quanto mais pessoas resgatando, mais rápido termina
+
+Ivoneide, [2026.12.28 16:29]
+[ Foto ]
+
+CarlosVarela, [2026.12.28 16:29]
+se bloqueiam o chat para as reuniões e o código da sorte e dado nessa reunião só tinham de deixar o chat bloqueado mesmo depois de mandarem o código da sorte. (minha opinião não se ofendam)
+
+Neydynha, [2026.12.28 16:29]
+Eu estou chateada com tantas conversas paralelas desnecessário
+
+Neydynha, [2026.12.28 16:30]
+Boaaaa
+
+edu, [2026.12.28 16:30]
+Agora é tentar pegar o código em 1 segundo ..
+
+rodrigues, [2026.12.28 16:30]
+Quais conversas paralelas também gostas de pôr o ok e mandar bom boa tarde e boa noite e isso?
+
+Marquinhos95, [2026.12.28 16:30]
+Isto aí
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72a231adbb2150918a0a8fa94b9a9e0bdd5c005c5fa31b1e2a293f86fee0696b.png)
+[Contexto 2](../../assets/originals/911d55cb312d9bde86dee341496ef7e0c58cdb066723e47085ec6f35c78050d5.png)
+[Contexto 3](../../assets/originals/6e3419d01e1712bcb98ebb5c2ffc9c11dcd810ec8e2f28f6928f1e58335eb153.png)
+[Contexto 4](../../assets/originals/a2e4bc026783d8e5d929bae0cb8839d15b658eb4d83db54ce2cf9ed952457d36.png)
+[Contexto 5](../../assets/originals/b30af0a645816d64e63159d0441439c889766539b621ac18bd2aacf514835fec.png)
+[Contexto 6](../../assets/originals/2499372876fc79ef835d726ffd2e0338aae6e2a8835c03fe7e81f646c7657ada.png)
+[Contexto 7](../../assets/originals/054b6d220ff3a4746e33a9df58b62a52c380eb1bfeadc43c6b76f62ef8e53122.png)
+[Contexto 8](../../assets/originals/2d5bc343b79ae671dc402cbc5f001ead0fd86670d6bb6ae3bc88a7ed0b81d25b.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/446f1318f6aaf9cb8ce8e44017045d3d00226b9b714f82ea70c4d4ac64845923.png)
+
+```text
+Jéssica, [2026.12.28 16:26]
+[ Foto ]
+
+Suelen, [2026.12.28 16:26]
+qual grupo? não é nesse aqui não onde é feito a reunião
+
+edu, [2026.12.28 16:26]
+Hoje não peguei o código das 13h e das 16h , lamentável as pessoas que mandam mensagens aleatórias e temos que ficar rolando as mensagens para com e trava o chat
+
+Suelen, [2026.12.28 16:26]
+verdade
+
+Neydynha, [2026.12.28 16:26]
+Tem que ter ordem e decência, se é pra falar o necessário dispensa comentários desnecessário
+
+Suelen, [2026.12.28 16:27]
+e o tempo tá pouco
+
+Ale, [2026.12.28 16:27]
+Bom se você acha que é isso ótimo, mas eu tenho provas aqui que antes os códigos duravam mais tempo, eu e meus amigos sempre pegávamos os codigos, sempre estamos nas reuniões, não é só eu que percebi essa questão
+
+Suelen, [2026.12.28 16:27]
+acho q menos de dez segundos pra se pegar o código
+
+Suelen, [2026.12.28 16:27]
+muito pouco tempo
+
+Mayeuris, [2026.12.28 16:28]
+concordo dificulta perceber
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:28]
+tens que aprender a entender melhor como funciona. não é por tempo, mas por quantidade. quando chega ao limite de 10.000 encerra.
+
+Laura.timi, [2026.12.28 16:28]
+kkk mas é de propósito
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:28]
+quanto mais pessoas resgatando, mais rápido termina
+
+Ivoneide, [2026.12.28 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d5bc343b79ae671dc402cbc5f001ead0fd86670d6bb6ae3bc88a7ed0b81d25b.png)
+[Contexto 2](../../assets/originals/2f6adc5a5b1865622b89aedb1cf07e1d3a7b1147bf9404fb5adf4acc56d954f3.png)
+[Contexto 3](../../assets/originals/af62183651c973ee5b5d4c3372199f655185ed65ab6ddbfcaf535c9de86c17cd.png)
+[Contexto 4](../../assets/originals/cd40b3b4e871cb3faf3a0b7d3b826e27c0dbaf51aacd292378369d46d308dc85.png)
+[Contexto 5](../../assets/originals/14b16d71ce8c7ace94713fbd5bb73102dd6107bc3eb5ed7162f335df2e78655e.png)
+[Contexto 6](../../assets/originals/0d5daf2bec442ee0fa45e9a0e83e78b92a4817e3111944c5c2b52d1005d79294.png)
+[Contexto 7](../../assets/originals/431c8fd50c8bdeb4a60bafbaec97eaf7bffccb2cdd88f4e359975f011fedc9fa.png)
+[Contexto 8](../../assets/originals/446f1318f6aaf9cb8ce8e44017045d3d00226b9b714f82ea70c4d4ac64845923.png)
+
