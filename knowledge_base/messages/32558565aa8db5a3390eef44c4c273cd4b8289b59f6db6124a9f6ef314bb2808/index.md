@@ -1350,3 +1350,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e691d4c5f4fd691af8ae1f412e9e95dff8812212b07a1a3f75b9356db9edaf6.png)
 [Contexto 8](../../assets/originals/9e0faa638a970244d4ce0af3c9184b3899ead9488090b29f41c2ca603a3678d3.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/67a83d3e5b36f23d5b3b975d4e3383b953f7c87fcdae46b9c092e30c9a728067.png)
+
+```text
+Adib Junior, [2026.12.28 21:47]
+Boa noite
+
+Prudêncio, [2026.12.28 21:47]
+excelente reunião
+
+Daisy, [2026.12.28 21:48]
+😄😄
+
+Nuno, [2026.12.28 21:48]
+boa noite
+
+seven, [2026.12.28 21:48]
+bela reunião. directa.dura.nua e crua sim senhora.os pontos nos is.
+grande theodore
+
+Maria Esteves, [2026.12.28 21:48]
+Tenha um excelente Ano Novo. Obrigado pela reunião
+
+Prudêncio, [2026.12.28 21:48]
+obrigado SR THEODORO
+
+Anita, [2026.12.28 21:48]
+obrigado!!
+
+Alicia, [2026.12.28 21:48]
+Obrigada Theodore
+
+Helenice, [2026.12.28 21:48]
+Sensacional Theodore!! 👏👏👏👏👏👏👏
+
+Tatiane, [2026.12.28 21:48]
+a reunião foi muito importante, obrigada pelas informações Theodore
+
+Cunha, [2026.12.28 21:48]
+Muito obrigado
+
+Adaisa, [2026.12.28 21:48]
+obrigada pela reunião
+
+silvia marcelino, [2026.12.28 21:48]
+Obrigada pela reunião
+
+Claudia, [2026.12.28 21:48]
+Boa noite a todos
+
+Nàdiia Pinto 🦋, [2026.12.28 21:48]
+[ Foto ]
+
+mb1903, [2026.12.28 21:48]
+Obrigado pela reunião!
+
+Aline, [2026.12.28 21:48]
+Acho extremamente importante o tema que o Teodoro trouxe hoje à reunião. Muitas vezes, esquecemo-nos de que ser agente não significa apenas alcançar um nível ou receber uma remuneração. Significa, acima de tudo, assumir uma responsabilidade perante as pessoas que fazem parte da nossa equipa.
+
+Concordo plenamente que devemos estar mais presentes, orientar, acompanhar e ajudar os nossos membros a evoluir. Falo também pela minha experiência, pois tenho a responsabilidade de gerir uma loja e ajudar dezenas de pessoas diariamente. E sei bem que isso exige tempo, paciência e dedicação. Agora imaginem a dimensão da responsabilidade de quem tem de acompanhar centenas, milhares ou até mais pessoas.
+
+Por isso, temos de saber compreender, mas também temos de fazer a nossa parte. Se chegámos ao nível de agente, é porque assumimos um compromisso e temos uma função a desempenhar. Somos remunerados para ajudar, orientar e contribuir para o crescimento de outras pessoas. Se não cumprirmos essa missão, então qual é o verdadeiro sentido de sermos agentes?
+
+Nada acontece por acaso, o dinheiro não cai do céu e nenhuma recompensa existe sem responsabilidade. Temos de deixar de olhar apenas para aquilo que podemos receber e começar a olhar também para aquilo que podemos oferecer à nossa equipa. Porque o verdadeiro crescimento acontece quando crescemos todos juntos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e0faa638a970244d4ce0af3c9184b3899ead9488090b29f41c2ca603a3678d3.png)
+[Contexto 2](../../assets/originals/29341b769c806e94d196be4b09ff04e0441d75b1c16f96f7b7aba2d8ed2edb0e.png)
+[Contexto 3](../../assets/originals/6c6e695ce3086ef37959605e5de5705e38f874e149fd9e1014ed2b6d82152296.png)
+[Contexto 4](../../assets/originals/4673e319f03d029a1aa9a8f6b6d9d8e4e594fa9e49ddf2bdcffebefd5063ba55.png)
+[Contexto 5](../../assets/originals/f52bd5c88a546ca823f4ba30f6c2458bfaad11bdc278ce7c2c1b0341ecdc0879.png)
+[Contexto 6](../../assets/originals/938756a204c80ce30ab5422c83883ef7e2e88741d2b25066d198c84bdfcca758.png)
+[Contexto 7](../../assets/originals/acd0985c325f0116f3f2a9126d5f6258e544f3a8659a046b4f2ff2097164bb32.png)
+[Contexto 8](../../assets/originals/67a83d3e5b36f23d5b3b975d4e3383b953f7c87fcdae46b9c092e30c9a728067.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/27d05433a0f6853aaffbc030aec17ef194a083713c499798801eeaedc8fc7ea8.png)
+
+```text
+Ncono, [2026.12.28 21:47]
+obrigado
+
+laudylene, [2026.12.28 21:47]
+Boa noite
+
+Prudêncio, [2026.12.28 21:47]
+boa reunião
+
+Ludovino, [2026.12.28 21:47]
+Normal
+
+Helenice, [2026.12.28 21:47]
+😂
+
+Wagner, [2026.12.28 21:47]
+obrigado
+
+Alexandra Salvador, [2026.12.28 21:47]
+[ Foto ]
+
+Claudia, [2026.12.28 21:47]
+Obrigada pela reunião Theodore
+
+Adib Junior, [2026.12.28 21:47]
+Boa noite
+
+Prudêncio, [2026.12.28 21:47]
+excelente reunião
+
+Daisy, [2026.12.28 21:48]
+😄😄
+
+Nuno, [2026.12.28 21:48]
+boa noite
+
+seven, [2026.12.28 21:48]
+bela reunião. directa.dura.nua e crua sim senhora.os pontos nos is.
+grande theodore
+
+Maria Esteves, [2026.12.28 21:48]
+Tenha um excelente Ano Novo. Obrigado pela reunião
+
+Prudêncio, [2026.12.28 21:48]
+obrigado SR THEODORO
+
+Anita, [2026.12.28 21:48]
+obrigado!!
+
+Alicia, [2026.12.28 21:48]
+Obrigada Theodore
+
+Helenice, [2026.12.28 21:48]
+Sensacional Theodore!! 👏👏👏👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67a83d3e5b36f23d5b3b975d4e3383b953f7c87fcdae46b9c092e30c9a728067.png)
+[Contexto 2](../../assets/originals/a4cc3cb3837e4bb379c06f226c92e1f6df0cccf840eb426a5375ba910a132571.png)
+[Contexto 3](../../assets/originals/9619a63c028ff10bcd1cbd30c0ab0f147a7118dd2d0a0c7035eb552c753eface.png)
+[Contexto 4](../../assets/originals/b7274b1e8da1966ad028067a7936686c8d1ecd57251feba9bb4b07dfea958609.png)
+[Contexto 5](../../assets/originals/25a238c300a4acaeb8ab4f2fd123639b4abb672bd8800ae90bbc1c9ae08fed66.png)
+[Contexto 6](../../assets/originals/f6b77fd9b13cc9d5c2b0217be40e27c549b29052ab778bb456d1bda5b2ce0d99.png)
+[Contexto 7](../../assets/originals/5b69cd3ded8a7e82ee39c4ce4b5c8b341e3d7af8b3a841277d408a25d8119536.png)
+[Contexto 8](../../assets/originals/27d05433a0f6853aaffbc030aec17ef194a083713c499798801eeaedc8fc7ea8.png)
+
