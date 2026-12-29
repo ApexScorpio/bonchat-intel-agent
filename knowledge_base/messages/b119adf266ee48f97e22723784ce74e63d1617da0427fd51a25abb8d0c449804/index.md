@@ -632,3 +632,119 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/3e7d72eb5dd49b71534f498ebb4332e5856266c45cc49c581301f7c20599378b.png)
 [Contexto 9](../../assets/originals/2fa124a775b5145f0b9fc946dbc49252d2468ef597ef7ada52c60a88a4d87c90.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c72899478107250dcfe8e21b708786d8f0ee3fd5171b7d42aa9f768a38d534bb.png)
+
+```text
+Carolina, [2026.12.28 22:07]
+obrigada☺️
+
+MORETTO, [2026.12.28 22:07]
+👍
+
+Elaine, [2026.12.28 22:08]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:09]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:09]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:09]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:10]
+[ Foto ]
+
+Elaine, [2026.12.28 22:10]
+### 📈 Plano de Crescimento TIMI
+
+🥇 Elite S
+
+* 5 membros diretos L1 com equipamento T3 ou superior.
+
+* Recompensa: 780 USDT.
+
+* Bónus de apoio à equipa: até 1.000 USDT.
+
+👑 Elite SS
+
+* 5 membros diretos L1 com equipamento T4 ou superior.
+
+* Recompensa: 2.175 USDT.
+
+* Bónus de apoio à equipa: até 2.500 USDT.
+
+🎯 Objetivo: Crescer, desenvolver a equipa e ajudar os membros a criar as suas próprias equipas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/943bad36d7d32c1f515d629e318ff6d0454b5d0f2e26d1758b405fb23c875ef2.png)
+[Contexto 2](../../assets/originals/cb997a64c00aa46b5fdbfa4350b592341a2e46e05c7bc89e63438800efa66cd5.png)
+[Contexto 3](../../assets/originals/f457d6fda71669a748b9aa8e13c67d835a9febde7d58bf4236b2363375c6cdb8.png)
+[Contexto 4](../../assets/originals/7bf908ef83b6f2dd8d8c23fe8655820143005fd5a71270d623b5f65dc777a7bb.png)
+[Contexto 5](../../assets/originals/56233e85a6cfb065c84b70dcac1de7c355be787b1c6a366e5ddd70c00d5caf93.png)
+[Contexto 6](../../assets/originals/9343e481a25c89500080185e8bd0719323509787b304b24a31407f9c2ded2dbf.png)
+[Contexto 7](../../assets/originals/4e13c492253ac40634551834fd506e6a3ae3e385f04de036294dad90d6b8d756.png)
+[Contexto 8](../../assets/originals/c72899478107250dcfe8e21b708786d8f0ee3fd5171b7d42aa9f768a38d534bb.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/eaa9222becbd3688e8622af4c8eb7f720b92413151f764f6175e49a3bf48de60.png)
+
+```text
+Carlos Leituga, [2026.12.28 22:05]
+Codigos de equipas ficam nas equipas!!!!
+
+Thailla, [2026.12.28 22:05]
+Exatamente
+
+Carlos Leituga, [2026.12.28 22:05]
+N partilhem codigos das reunioes noutros chat
+
+Carlos Leituga, [2026.12.28 22:05]
+Ou quem pertence na vossa equipa perde a oportunidade de receber tambem
+
+Dricasena, [2026.12.28 22:06]
+😊
+
+Carlos Leituga, [2026.12.28 22:06]
+Um bom 2027 pra todos e muito sucesso pra todas as equipas !
+
+MORETTO, [2026.12.28 22:06]
+As Lives do Davison são normalmente as 16:30 hs daqui do Brasil aí em Portugal ja seria as 19:30hs as do Gustavo são segundas/ quartas e sextas salvo me engano, mas as do Gustavo num lembro os horários
+
+Dias, [2026.12.28 22:07]
+boas festas
+
+MORETTO, [2026.12.28 22:07]
+👏
+
+Carolina, [2026.12.28 22:07]
+obrigada☺️
+
+MORETTO, [2026.12.28 22:07]
+👍
+
+Elaine, [2026.12.28 22:08]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:09]
+[ Vídeo ]
+
+Elaine, [2026.12.28 22:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c72899478107250dcfe8e21b708786d8f0ee3fd5171b7d42aa9f768a38d534bb.png)
+[Contexto 2](../../assets/originals/cf9722842de5c488a7c83d74928b6e4cd8bbba9093bc321f82d975caa7bd20fb.png)
+[Contexto 3](../../assets/originals/d929c1124f5c3b718e07a7223f85b38466b7d151b3da1905abd74a99ba1c104b.png)
+[Contexto 4](../../assets/originals/40a5fb47ca57de8492d3f188d7df23f2139af944855f25d8a114f713b8f8ded8.png)
+[Contexto 5](../../assets/originals/cf3a2a36af48ce997c9c458af0dda8c90995f03070b5f47061fefa4fd665a800.png)
+[Contexto 6](../../assets/originals/dbc5bd4b7d2ee51abc7c00a8f1843bc3214777c3a93a4fb89d4c808c57e0f750.png)
+[Contexto 7](../../assets/originals/a199fa6221bdba0d6d7da90805811d5fcf45e867ac3fbc8734e2448c7f35f2b0.png)
+[Contexto 8](../../assets/originals/eaa9222becbd3688e8622af4c8eb7f720b92413151f764f6175e49a3bf48de60.png)
+
