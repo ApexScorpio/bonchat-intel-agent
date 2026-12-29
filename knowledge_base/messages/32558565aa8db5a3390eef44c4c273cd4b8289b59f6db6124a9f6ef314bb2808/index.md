@@ -2330,3 +2330,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3cca7b8ef4647146d6073e71e25d8a1b89a22835a475001830282c0050184f80.png)
 [Contexto 8](../../assets/originals/e13beecb4f9636befa15a2c98e8ed290f53bf882c56488fac63d5c5026f6120e.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/d4fa539f762be7bbcda4734b034d2c0f96f13a3e59ba47b422bd744f2bc57b51.png)
+
+```text
+alan, [2026.12.28 21:46]
+obrigado
+
+michele, [2026.12.28 21:46]
+18:45 o código foi esgotado
+
+OC, [2026.12.28 21:46]
+Esgotado
+
+Pedro Azevedo, [2026.12.28 21:46]
+obrigado
+
+Jorge Santos, [2026.12.28 21:46]
+não consigo ver o código
+
+Silvia, [2026.12.28 21:46]
+obrigada
+
+LenaMoreira, [2026.12.28 21:46]
+esgotado
+
+Manoel, [2026.12.28 21:46]
+0,84
+
+joao pedro, [2026.12.28 21:46]
+O código já esgotou
+
+Leandro, [2026.12.28 21:46]
+0,64 e 0,48
+
+Jessica, [2026.12.28 21:46]
+Esgotado
+
+Sonia, [2026.12.28 21:46]
+Esgotado rápido !!!!!
+
+Regivaldo, [2026.12.28 21:46]
+0.26
+
+Carlos Brandão, [2026.12.28 21:46]
+quase
+
+Paula Silva, [2026.12.28 21:46]
+esgotado
+
+Sirlei Aparecida Silva, [2026.12.28 21:46]
+hoje não consegui nenhum toda vez esgotado
+
+Iuliana Sacara, [2026.12.28 21:46]
+obrigada
+
+Célia, [2026.12.28 21:46]
+esgotado
+
+Maria Soares, [2026.12.28 21:46]
+esgotado 😠
+
+Jessica, [2026.12.28 21:46]
+Tudo
+
+Rodrigo M, [2026.12.28 21:46]
+esgutado
+
+Mariana Paladii, [2026.12.28 21:46]
+0.26
+
+Andrea Bispo, [2026.12.28 21:46]
+Esgotado. 🤣
+
+jociel soares, [2026.12.28 21:46]
+obrigado  Theodore  pela reunião, muito produtiva  mesmo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d4ed55ab261fda3295877f2ea816919c89274ba70f9624d358984903d02b3c8.png)
+[Contexto 2](../../assets/originals/b75fb89f41a244b8f37f9d77a4930df333f7682cf6d3fe39992898b20c8f1132.png)
+[Contexto 3](../../assets/originals/22e6115739e838c1f79e433a008b812c62ac053930b7cb32e58b734c4060798f.png)
+[Contexto 4](../../assets/originals/0dd3def241669ab768738d44316e856c56becd6efba1ab1db1b5fcbccf405bea.png)
+[Contexto 5](../../assets/originals/74615b88940fe01993c29cb74a8cec6cd537786966fcdcd87e498f045e55c968.png)
+[Contexto 6](../../assets/originals/5bdf707ba8c5cf8192910cefc5470f7d0f44464884cd65509dd6b7548b1fbb32.png)
+[Contexto 7](../../assets/originals/d9eb52e45ac2db0b9b9943e028ca530b72c3bb1af4416c58f4d99bfa6f989558.png)
+[Contexto 8](../../assets/originals/d4fa539f762be7bbcda4734b034d2c0f96f13a3e59ba47b422bd744f2bc57b51.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8b274d41659fd718b5867923cd827ac507c006046b064051aa134a036ff33742.png)
+
+```text
+Landeiro, [2026.12.28 21:46]
+0.98
+
+Odália, [2026.12.28 21:46]
+22
+
+Miguel, [2026.12.28 21:46]
+obrigado
+
+sandro, [2026.12.28 21:46]
+029
+
+Jorgedias, [2026.12.28 21:46]
+obrigado Theodore! boa noite
+
+Martins, [2026.12.28 21:46]
+obrigado
+
+Muller, [2026.12.28 21:46]
+Esgotado
+
+Esthefany, [2026.12.28 21:46]
+Esgotado
+
+simone, [2026.12.28 21:46]
+0.09
+
+Angela Sousa, [2026.12.28 21:46]
+Menos de segundos esgotou
+
+nunes, [2026.12.28 21:46]
+Obrigado Teodoro
+
+Cleitin, [2026.12.28 21:46]
+obrigado
+
+Suely Domingues, [2026.12.28 21:46]
+Boa noite a todos
+
+cheila, [2026.12.28 21:46]
+Nunca dá pra mim
+
+alan, [2026.12.28 21:46]
+obrigado
+
+michele, [2026.12.28 21:46]
+18:45 o código foi esgotado
+
+OC, [2026.12.28 21:46]
+Esgotado
+
+Pedro Azevedo, [2026.12.28 21:46]
+obrigado
+
+Jorge Santos, [2026.12.28 21:46]
+não consigo ver o código
+
+Silvia, [2026.12.28 21:46]
+obrigada
+
+LenaMoreira, [2026.12.28 21:46]
+esgotado
+
+Manoel, [2026.12.28 21:46]
+0,84
+
+joao pedro, [2026.12.28 21:46]
+O código já esgotou
+
+Leandro, [2026.12.28 21:46]
+0,64 e 0,48
+
+Jessica, [2026.12.28 21:46]
+Esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4fa539f762be7bbcda4734b034d2c0f96f13a3e59ba47b422bd744f2bc57b51.png)
+[Contexto 2](../../assets/originals/bedc980390b4692a251090af8e0ef6908e8f0a72b25e19ab2259410906ead4d2.png)
+[Contexto 3](../../assets/originals/de1e0335d45cccda0cf46e9d7074d8717dea31d7f2d9a1a3008ae3bd19ba1c29.png)
+[Contexto 4](../../assets/originals/5e3f5ee6b9e9fcf5acedbb8abfb38b838c4201f01ede44ac59f2abf72370ecf0.png)
+[Contexto 5](../../assets/originals/e82053a2f3ae0960987e877c5364cd13a72b56fe81e8bb882771dc46b82c8e79.png)
+[Contexto 6](../../assets/originals/39f37112008a77af9e73b92d7ffb1c1f1eb03d544802f17aaaa7cdd840f59849.png)
+[Contexto 7](../../assets/originals/f3dda6552f077577543e3765d82db0ef0b88cc2d82fb5dbe576dac48a62f2a5a.png)
+[Contexto 8](../../assets/originals/8b274d41659fd718b5867923cd827ac507c006046b064051aa134a036ff33742.png)
+
