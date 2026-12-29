@@ -3650,3 +3650,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5ce2ad14c98f12f7e1762ff260cb2e04234be30f16b050045c4a6f01a15cdd00.png)
 [Contexto 8](../../assets/originals/4a32cb54ccb2305ff8a408becdb80313bd1e343853fc1b3e2b2672003313601b.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/04de3deb29de2b0da19ca27ce610be9f3d983b1b369a9170a91418d75a8bf6ee.png)
+
+```text
+Theodore, [2026.12.28 21:11]
+Além disso, os recomendadores que cumpram as regras da atividade podem receber uma comissão de recomendação de 10 USDT. Se o novo parceiro decidir posteriormente entrar oficialmente para a empresa, ainda podes receber a recompensa de convite original.
+
+Theodore, [2026.12.28 21:11]
+[ Foto ]
+
+Theodore, [2026.12.28 21:12]
+Atualmente há também atividades de sorteio relacionadas. Os participantes que cumpram as regras e concluam com sucesso as condições designadas podem obter as oportunidades de sorteio correspondentes. Para mais detalhes, clica na imagem.
+
+Theodore, [2026.12.28 21:12]
+Recentemente, muitos parceiros ofereceram presentes de Natal a amigos, colegas e vizinhos. Espero que todos aproveitem bem esta oportunidade e liguem proativamente às pessoas que receberam os presentes, não só para expressar votos de boas festas, mas também para aproveitar para apresentar a atual atividade de experiência de três dias com o equipamento T4 por 100 USDT.
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a32cb54ccb2305ff8a408becdb80313bd1e343853fc1b3e2b2672003313601b.png)
+[Contexto 2](../../assets/originals/cc38d996714b5564db2faeb3034ad9c7e15f942e278727b1f2cc72a9837dc234.png)
+[Contexto 3](../../assets/originals/32ae34eb504887eb6b0d16f05baab0e7f5e6d3901c4fbb636289007dae4f4bad.png)
+[Contexto 4](../../assets/originals/6acae50bf50f60623a83838cf5c849c63b85fef3546b856a4c3c2adaf5f30d14.png)
+[Contexto 5](../../assets/originals/27b71bf731af1c19b82d599278cdc983432c1291ce75e4dcbadeede6d187fa8c.png)
+[Contexto 6](../../assets/originals/47851d163e0cf18f51e96ac1cc75c87ca1c440c5435b3c304b9fadba426f255f.png)
+[Contexto 7](../../assets/originals/80a1f5739bd61df7194959b0dd62fece87d9f9470a7dfd17879c24b01e4ebbde.png)
+[Contexto 8](../../assets/originals/19dcbf58dcc718c020eb6f4d440f6f1b5df895f53da80763ff5a01d79be12a39.png)
+[Contexto 9](../../assets/originals/f60fdb86387d9d022250c2f3479ef7cde414b1d22cfefe619f35623cc8d27caa.png)
+[Contexto 10](../../assets/originals/04de3deb29de2b0da19ca27ce610be9f3d983b1b369a9170a91418d75a8bf6ee.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/569c0aad4b4c9df80b6bbff1e389c2b41f53f28185c0ffb0e9324135236bcf4c.png)
+
+```text
+Theodore, [2026.12.28 21:09]
+No tempo que se segue, temos de transformar os objetivos em trabalho concreto, comunicar a tempo, resolver problemas e fazer bem, uma a uma, as coisas que conseguimos fazer bem.
+
+Theodore, [2026.12.28 21:09]
+Além das recompensas anuais, a empresa lançou também atualmente a atividade de experiência de três dias com o equipamento T4 por 100 USDT e a atividade de sorteio por tempo limitado.
+
+Theodore, [2026.12.28 21:09]
+[ Foto ]
+
+Theodore, [2026.12.28 21:11]
+De acordo com as regras atualmente divulgadas, os novos membros podem usar 100 USDT para participar na experiência de três dias com o equipamento T4. A página da atividade mostra que, após a experiência, o saldo da conta fica em 190 USDT; o equipamento também pode ser ligado ao fim de semana e pode ser submetido o pedido de levantamento, com um tempo de processamento de chegada à conta de 30 minutos.
+
+Theodore, [2026.12.28 21:11]
+Além disso, os recomendadores que cumpram as regras da atividade podem receber uma comissão de recomendação de 10 USDT. Se o novo parceiro decidir posteriormente entrar oficialmente para a empresa, ainda podes receber a recompensa de convite original.
+
+Theodore, [2026.12.28 21:11]
+[ Foto ]
+
+Theodore, [2026.12.28 21:12]
+Atualmente há também atividades de sorteio relacionadas. Os participantes que cumpram as regras e concluam com sucesso as condições designadas podem obter as oportunidades de sorteio correspondentes. Para mais detalhes, clica na imagem.
+
+Theodore, [2026.12.28 21:12]
+Recentemente, muitos parceiros ofereceram presentes de Natal a amigos, colegas e vizinhos. Espero que todos aproveitem bem esta oportunidade e liguem proativamente às pessoas que receberam os presentes, não só para expressar votos de boas festas, mas também para aproveitar para apresentar a atual atividade de experiência de três dias com o equipamento T4 por 100 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04de3deb29de2b0da19ca27ce610be9f3d983b1b369a9170a91418d75a8bf6ee.png)
+[Contexto 2](../../assets/originals/50a87ae778d70da3b9977b03bf112254b17669546b29d1fa387a151fbd166a4d.png)
+[Contexto 3](../../assets/originals/0b09c10588c7c2fac2859e5af054b643dd6190514e0ace355ec75f9cdb26f9af.png)
+[Contexto 4](../../assets/originals/31af753e489c5b031d8272d3e1ab1a587a8a6170f14841db730921fb6dd48b2d.png)
+[Contexto 5](../../assets/originals/72edaa8b841bf26c5c30ae04fe13b2486d66f2d7edc7fd9960a2d96a4f51b4ce.png)
+[Contexto 6](../../assets/originals/665bd5803149421ed5c4b893e8d49e90984782f17e94941f3b8e2642361bb560.png)
+[Contexto 7](../../assets/originals/22c7031483a22f10385757c07226145c5107b516a656123bbd9ec19551b3e9aa.png)
+[Contexto 8](../../assets/originals/569c0aad4b4c9df80b6bbff1e389c2b41f53f28185c0ffb0e9324135236bcf4c.png)
+
