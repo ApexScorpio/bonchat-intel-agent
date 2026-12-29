@@ -1755,3 +1755,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ffd734d8733432bfd79647d62f325a2615fde3a0f4f1b7d4e7c15eea4efff59a.png)
 [Contexto 8](../../assets/originals/55dc8341714193765e564c0ad67783f0f6412a420c723e49ab29b0f7519f2389.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/04876226b40e20eacebfe4c956b466cbde4628ba9e9c0c7aa45caca30fb75af6.png)
+
+```text
+Lisandrodasilva, [2026.12.28 21:47]
+esgotado
+
+Iwurgue, [2026.12.28 21:47]
+0,16
+
+Agnalda, [2026.12.28 21:47]
+por um triz 😔
+
+Josephine Finney, [2026.12.28 21:47]
+[ Foto ]
+
+Salomé, [2026.12.28 21:47]
+esgoto??? 😂
+
+Costa, [2026.12.28 21:47]
+muito pouco  tempo, e, esgotado.....
+
+MNEVES, [2026.12.28 21:47]
+obrigado
+
+lucio, [2026.12.28 21:47]
+obrigado b noite
+
+Antonio Luis, [2026.12.28 21:47]
+0brigado pela reunião
+
+Bob, [2026.12.28 21:47]
+boa reunião
+
+Sara, [2026.12.28 21:47]
+já dá esgoto o seguro código
+
+Neusa, [2026.12.28 21:47]
+obrigado theodor boa noifs
+
+Samuel jr, [2026.12.28 21:47]
+valeu
+
+isaias, [2026.12.28 21:47]
+foi menos que segundos
+
+renato, [2026.12.28 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55dc8341714193765e564c0ad67783f0f6412a420c723e49ab29b0f7519f2389.png)
+[Contexto 2](../../assets/originals/4cb50c6dd76a404083a15c6f9ec1660041b13e2481b244067f3741df8116286a.png)
+[Contexto 3](../../assets/originals/9c1800ed61e123c02ccf31fa65022367cbf729bf13e81da5ca6bbea161eccc3a.png)
+[Contexto 4](../../assets/originals/d0d67b0260fc853fdd1848bfb78ac7f118c93d40e293ed4c47412de2ce93acbe.png)
+[Contexto 5](../../assets/originals/de0b10f988329895eb682a84118e85c44737e269c8ca9464a96dd4272d1e66a1.png)
+[Contexto 6](../../assets/originals/bd28fe58bca75607de195ef226006f9bad8ba24b243c0cdf08355c246261ce22.png)
+[Contexto 7](../../assets/originals/770e257ca4352549fb05bf6181b31d190d6b5e368801023b8bedc88479922915.png)
+[Contexto 8](../../assets/originals/04876226b40e20eacebfe4c956b466cbde4628ba9e9c0c7aa45caca30fb75af6.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5b6c22087ba4cc5f0945f4d4590aa046ff871a34a988134e200cbae5361626e7.png)
+
+```text
+Martins, [2026.12.28 21:46]
+esgotado
+
+Rodrigo Carvalho, [2026.12.28 21:47]
+[ Foto ]
+
+Duarte, [2026.12.28 21:47]
+[ Vídeo ]
+
+Carlos, [2026.12.28 21:47]
+obrigado
+
+Joaquim Pita, [2026.12.28 21:47]
+obrigado por esta noite
+
+Rodrigo Carvalho, [2026.12.28 21:47]
+[ Foto ]
+
+bruno silva, [2026.12.28 21:47]
+presente
+
+cavalcante, [2026.12.28 21:47]
+Obrigada pela reunião
+
+Cláudia, [2026.12.28 21:47]
+Obrigada Theodoro!
+
+Faria, [2026.12.28 21:47]
+obrigado theodore
+
+Lisandrodasilva, [2026.12.28 21:47]
+esgotado
+
+Iwurgue, [2026.12.28 21:47]
+0,16
+
+Agnalda, [2026.12.28 21:47]
+por um triz 😔
+
+Josephine Finney, [2026.12.28 21:47]
+[ Foto ]
+
+Salomé, [2026.12.28 21:47]
+esgoto??? 😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04876226b40e20eacebfe4c956b466cbde4628ba9e9c0c7aa45caca30fb75af6.png)
+[Contexto 2](../../assets/originals/6768221090ef78b30ea4d9c5d854e6b93291adbfd7feba13ef2fa59eaea40fa5.png)
+[Contexto 3](../../assets/originals/d24fa7fe84f3c72d3e33355006c66fa53c0890149f3fa812bfd37cd04f7db745.png)
+[Contexto 4](../../assets/originals/6249db06600a874d739f4499580b882f0c41f1626b94c72f8842cba7df9ef944.png)
+[Contexto 5](../../assets/originals/b9ee5578fb40efec65d2b36d93fb7939d3180e71559de6f36cbed7027828be57.png)
+[Contexto 6](../../assets/originals/27aa128995adab0806c14cb7640bf031a9f9849ad4df42c44cb52132dcb5c667.png)
+[Contexto 7](../../assets/originals/80fa8cd8d42729aad59134ac51ca10860158bcb325f0124036c8b9e89bd0802a.png)
+[Contexto 8](../../assets/originals/5b6c22087ba4cc5f0945f4d4590aa046ff871a34a988134e200cbae5361626e7.png)
+
