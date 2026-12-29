@@ -3588,3 +3588,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99088f67546cfdbfe7b2fea1a297e9d62a80aaf35e572acebe845c995d586fa3.png)
 [Contexto 8](../../assets/originals/0ae8a0e6d26a7a7ce1a0d55032f7929d2cb7da545c4f04891bb246730ed0edb9.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/5e451f535150e5fcbe77ac56459354969fe9a708002e05264dabe562edbb1702.png)
+
+```text
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+Se a outra pessoa concordar e estiver disposta a participar, podes fornecer a orientação necessária; se a outra pessoa tiver mais interesse na TIMI, também podes aproveitar para desenvolver a tua própria equipa e procurar parceiros com os mesmos objetivos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6b16a658dea9b27e14eaa3dff5820ee306788f047d56fcb6ea6a1ffc88e846f.png)
+[Contexto 2](../../assets/originals/39fa8bfff77e99f245e8f1c58935c383ecbb889a1781e46e674abf474c050790.png)
+[Contexto 3](../../assets/originals/53822c918b311d8ebaf6e178e67b32e3a65eefbc73ca39b8da70a8bd918218ea.png)
+[Contexto 4](../../assets/originals/b7b568e89821f35a6dcb27e7301dd945624ef2e015fa52fb42cc2557841eddb5.png)
+[Contexto 5](../../assets/originals/4a1bee3cfc019aab10196e0cc9be773f9cc29b0dd05db8d3fbbf42b6e0c4e8b0.png)
+[Contexto 6](../../assets/originals/9c682735493086e70a34f20a010f5f832436d276d1461ece045e926976c4334c.png)
+[Contexto 7](../../assets/originals/6e9f2903209f31c8910ecf5acf840dde0023a8bc2fff0fa02bd3ad0aba2815ab.png)
+[Contexto 8](../../assets/originals/5e451f535150e5fcbe77ac56459354969fe9a708002e05264dabe562edbb1702.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4a32cb54ccb2305ff8a408becdb80313bd1e343853fc1b3e2b2672003313601b.png)
+
+```text
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:13]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/497c82007127f79cc622f0486b6a37d5dcdba30a71b482b42a98bbf3f471d38a.png)
+[Contexto 2](../../assets/originals/f0deb913cf3d161e32fd421340a20ada61b6986ac24442fcf265ddd8faa459fd.png)
+[Contexto 3](../../assets/originals/58d1e68262567ab0d8c192096e33ce0d75b4fbc2bf224721c0ae06dbcb09b11d.png)
+[Contexto 4](../../assets/originals/7d6000979d9af49a696f636c2efd0727bdff636d345a10bc5cb314c872a96676.png)
+[Contexto 5](../../assets/originals/c8fe5899827914935f5c010098fec21214b5997d9d924c34c1304e406cd73d43.png)
+[Contexto 6](../../assets/originals/b9c1d0f689ad644f0b280539164e105ad3822d460bf47b2e53c8330256d24ca3.png)
+[Contexto 7](../../assets/originals/5ce2ad14c98f12f7e1762ff260cb2e04234be30f16b050045c4a6f01a15cdd00.png)
+[Contexto 8](../../assets/originals/4a32cb54ccb2305ff8a408becdb80313bd1e343853fc1b3e2b2672003313601b.png)
+
