@@ -1287,3 +1287,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47ad0bb3829b29f955c55db29e0788c93888c701581c583a1665a10316ce3cab.png)
 [Contexto 8](../../assets/originals/e924156b2d1c30ee5bf68199caa804602bc4b08ea20369cda1e954ab05bbee71.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/303c5685bf61109fe42801ecef29a624bc8403aa23cb279b57d3d85ad15ae784.png)
+
+```text
+iris, [2026.12.28 13:56]
+amanhã deve receber
+
+PROSPERA, [2026.12.28 13:56]
+Concertei
+
+Duarte, [2026.12.28 13:57]
+[ Foto ]
+
+mazoni, [2026.12.28 13:57]
+Pois é mas na sexta é feriado!!! Pedindo amanhã só na segunda 04/01… não são 72h?
+
+PROSPERA, [2026.12.28 13:58]
+Aí já não sei te falar pq desta parte não domino bem
+
+PROSPERA, [2026.12.28 13:58]
+Veja com seu líder
+
+Infinity, [2026.12.28 13:59]
+Errado, 
+Atenção que ao fim de semana também.
+Não é só de segunda a Segunda.
+
+José Gonçalves, [2026.12.28 14:00]
+[ Foto ]
+
+PROSPERA, [2026.12.28 14:01]
+Aqui no Brasil de segunda a segunda quer dizer não falha nenhum
+Dia.
+
+José Gonçalves, [2026.12.28 14:01]
+Mais uma compra que fiz na TIMI MALL.
+
+PROSPERA, [2026.12.28 14:01]
+Aí já não entendo como funciona
+
+Infinity, [2026.12.28 14:02]
+Essa informação está toda errada.
+Retire por favor e corrija.
+
+Cardoso, [2026.12.28 14:03]
+ahahah pois está ahah
+
+mazoni, [2026.12.28 14:03]
+Tranquilo!
+
+Cardoso, [2026.12.28 14:03]
+derramados? 😂🤣🤣
+
+Aldegunda, [2026.12.28 14:11]
+[ Foto ]
+
+PROSPERA, [2026.12.28 14:14]
+Ok desculpe 
+Pode nos dizer como é então?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e924156b2d1c30ee5bf68199caa804602bc4b08ea20369cda1e954ab05bbee71.png)
+[Contexto 2](../../assets/originals/a8c6b355b91afeb8a29b4b0d1c2bd1d777b388d0ec04965b868ab84789b190f2.png)
+[Contexto 3](../../assets/originals/3e5cf709913df7266bfb0538809088a2bdda6aa786eb66593b9d9c938ce46d29.png)
+[Contexto 4](../../assets/originals/5b364b0ffc0b001598a8661d37710611f6d754d512bce0d771eb8e27fc8c2510.png)
+[Contexto 5](../../assets/originals/10d853b3d02dd8f2b3cb68c04f5e478dbc76f8f6f1843cb28b25ff57f42ee593.png)
+[Contexto 6](../../assets/originals/6fdc83a9b9bb9a0dab036ed30194279c30daeb73686f0f570cf3c4e168ee002c.png)
+[Contexto 7](../../assets/originals/be58d142e16c7126b902572799a7fe87ca5f6620bd11c98bced3dcb945fc965f.png)
+[Contexto 8](../../assets/originals/303c5685bf61109fe42801ecef29a624bc8403aa23cb279b57d3d85ad15ae784.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/4839dc52a06cf8532a5f644fcbca6bafb46fe489b2063836c84d8f78b98d52a4.png)
+
+```text
+Marcos, [2026.12.28 13:35]
+[ Foto ]
+
+Rosa, [2026.12.28 13:45]
+Bom dia . Alguém já conseguiu fazer sacar hoje?
+
+Andrea, [2026.12.28 13:46]
+hoje n da para sacar , a empresa está de férias
+
+Rosa, [2026.12.28 13:47]
+obrigada pensei que hoje era o último dia e que já dava.
+
+mazoni, [2026.12.28 13:48]
+Mas hoje teve código da sorte!!!
+
+PROSPERA, [2026.12.28 13:48]
+Código da sorte tem de segunda a segunda todos os dias
+
+mazoni, [2026.12.28 13:49]
+Mas não teve na quinta dia 24
+
+mazoni, [2026.12.28 13:49]
+Final de semana também não teve por conta do recesso e hoje teve!! O recesso não é até amanhã
+
+PROSPERA, [2026.12.28 13:50]
+☀️ ATENÇÃO, ATENÇÃO, PESSOAL! ☀️
+Hoje, domingo, funciona assim: 👇
+
+💵 Os dólares são derramados normalmente, das 10h05 às 10h15 e das 13h05 às 13h15.
+⏰ Lembrando que você tem apenas 1 minuto para fazer o resgate de pontos!
+
+🚲 Já a rodagem da bicicleta hoje não funciona, porque é domingo. Ela volta na segunda-feira.
+
+Um domingo lindo e abençoado, família TIMI! 💚
+
+PROSPERA, [2026.12.28 13:51]
+Teve todos os dias
+
+PROSPERA, [2026.12.28 13:51]
+Só não teve a rodagem da bicicleta
+
+PROSPERA, [2026.12.28 13:51]
+Creio que vc não tá conseguindo acompanhar o grupo
+
+mazoni, [2026.12.28 13:52]
+Sinceramente pra mim não apareceu na timi08
+
+mazoni, [2026.12.28 13:52]
+Vi hoje somente
+
+PROSPERA, [2026.12.28 13:52]
+Mais veio tá mazoni
+
+PROSPERA, [2026.12.28 13:52]
+Manzoni
+
+PROSPERA, [2026.12.28 13:55]
+☀️ ATENÇÃO, ATENÇÃO, PESSOAL! ☀️
+Hoje, segunda, funciona assim: 👇
+
+💵 Os dólares são derramados normalmente, das 10h05 às 10h15 e das 13h05 às 13h15.
+⏰ Lembrando que você tem apenas 1 minuto para fazer o resgate de pontos!
+
+🚲 Já a rodagem da bicicleta hoje não funciona, porque é domingo. Ela volta na segunda-feira.
+
+Um domingo lindo e abençoado, família TIMI! 💚
+
+mazoni, [2026.12.28 13:56]
+De boa!!!
+
+mazoni, [2026.12.28 13:56]
+Queria mesmo era saque das sapatilhas que está desde o dia 26/12
+
+PROSPERA, [2026.12.28 13:56]
+Estamos juntos
+
+Polly, [2026.12.28 13:56]
+hoje é segunda
+
+iris, [2026.12.28 13:56]
+amanhã deve receber
+
+PROSPERA, [2026.12.28 13:56]
+Concertei
+
+Duarte, [2026.12.28 13:57]
+[ Foto ]
+
+mazoni, [2026.12.28 13:57]
+Pois é mas na sexta é feriado!!! Pedindo amanhã só na segunda 04/01… não são 72h?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/303c5685bf61109fe42801ecef29a624bc8403aa23cb279b57d3d85ad15ae784.png)
+[Contexto 2](../../assets/originals/304d62ac6eccac3a22374bcbb780d052a50c88a112db46453fd31c3d4ad56f02.png)
+[Contexto 3](../../assets/originals/6321728d84bea8ca6d62283726f2483f3c3000964b57da2eded578909b6d4bfe.png)
+[Contexto 4](../../assets/originals/75d32e828b66fbf4bf48dc6fb297b4bd763c0997e21caf088d1cbab95052769d.png)
+[Contexto 5](../../assets/originals/7d1485c28c9c45b9900b05d86cf386dc9be960cf009ad70239fc0452aaec275f.png)
+[Contexto 6](../../assets/originals/63a8b5e436817a9c954daa33e34e65d75962f6d1b558a55a1125337f674816b5.png)
+[Contexto 7](../../assets/originals/07d752502a0336551544e85663c9e55f6b61c5cd5323e2c22c46342aae771aa3.png)
+[Contexto 8](../../assets/originals/4839dc52a06cf8532a5f644fcbca6bafb46fe489b2063836c84d8f78b98d52a4.png)
+
