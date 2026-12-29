@@ -233,3 +233,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e6cf6cc8311790a98f57ba259a51bc54e7faa8b67bdf3dcb854896fbe982016.png)
 [Contexto 8](../../assets/originals/eeb7f8d40b53c9cbc352057f7f8fcfeb1f867f76d014b8104c4c1c730cf3d8d1.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/3e7fad0921c65d4ecb71964964dbfc0ef3292f695e341be3dcc0765f0565e916.png)
+
+```text
+Andrea Bispo, [2026.12.28 21:46]
+[ Foto ]
+
+Letycia, [2026.12.28 21:47]
+Show
+
+Gusttavo, [2026.12.28 21:49]
+Boa tarde
+
+Manuel, [2026.12.28 21:52]
+[ Foto ]
+
+Elly, [2026.12.28 21:52]
+olá
+
+Manuel, [2026.12.28 21:53]
+Mais um investimento concluído
+
+melo, [2026.12.28 21:55]
+[ Foto ]
+
+melo, [2026.12.28 21:55]
+Mais um investimento concluído
+
+costa, [2026.12.28 21:55]
+Quero agradecer ao gestor Theodore e ao agente Ferr.: por ter ajudado a recrutar meu 2 direto.
+
+diogo.31, [2026.12.28 22:16]
+Boa noite mais alguém está com dificuldade a sacar o dinheiro na timi mall ?
+
+Neves, [2026.12.28 22:19]
+[ Foto ]
+
+Neves, [2026.12.28 22:19]
+amanhã já volta a normalidade hoje não há saques, faz parte das férias
+
+diogo.31, [2026.12.28 22:20]
+Ok agradeço amigo
+
+bruno silva, [2026.12.28 22:25]
+Olá
+
+Manuel, [2026.12.28 22:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eeb7f8d40b53c9cbc352057f7f8fcfeb1f867f76d014b8104c4c1c730cf3d8d1.png)
+[Contexto 2](../../assets/originals/d102cece61c79cdd6e797bdf69b9e8356ec91c8920757da00c996609f5450b0f.png)
+[Contexto 3](../../assets/originals/ade60fcae14843b5e44182962c3173d2b712ae46c808cc46f0e022cb709a669a.png)
+[Contexto 4](../../assets/originals/94bae4fc7bc3733a79b88c76907f27a49983895c56faab45ecc3d8d8810362e5.png)
+[Contexto 5](../../assets/originals/fcf99b32973184e04bc66060b6208512ee969faf9475b5ac9aab5767303ba4b2.png)
+[Contexto 6](../../assets/originals/085eb6ba875dc0058e91102902aaad9d9097bb1b92cca83c1bc86fcd49d58c57.png)
+[Contexto 7](../../assets/originals/affba425b9738810c8e71cf8eee81163fb43fb6b417de2924f7860f474c5e9fb.png)
+[Contexto 8](../../assets/originals/3e7fad0921c65d4ecb71964964dbfc0ef3292f695e341be3dcc0765f0565e916.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/07d618c794c8727a35d23c65b2871d0f756065eecc2bb8cbbad92d5f8ec11e47.png)
+
+```text
+Andrea Bispo, [2026.12.28 21:20]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 21:21]
+[ Foto ]
+
+Klebson, [2026.12.28 21:23]
+presente
+
+Jvieira Assistente, [2026.12.28 21:26]
+[ Foto ]
+
+Amadeu, [2026.12.28 21:30]
+[ Foto ]
+
+Pedro Tomas, [2026.12.28 21:42]
+obrigado Gestor Theodore pela reunião
+
+Andrea Bispo, [2026.12.28 21:46]
+[ Foto ]
+
+Letycia, [2026.12.28 21:47]
+Show
+
+Gusttavo, [2026.12.28 21:49]
+Boa tarde
+
+Manuel, [2026.12.28 21:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e106076ecbaad0912619d10d83d9e21aafe016e1dee2e0c01d955cdb97e461bd.png)
+[Contexto 2](../../assets/originals/b4ba60e7f6bc4d4f374564751e058c07e29e62a20c183a1d68af1369a97363ef.png)
+[Contexto 3](../../assets/originals/cb8c71d585b0c2bc8b5da0b384f3995ad09193ddd30fcc4481e8964cf6cc3499.png)
+[Contexto 4](../../assets/originals/26f575db29a58850ffa39dc589b11f5e391b8cec4ed8955139c3c29c5ee5eacd.png)
+[Contexto 5](../../assets/originals/7411a21c53c2bc5729413c075534d51f262c21f7c7690c27720de99848598793.png)
+[Contexto 6](../../assets/originals/95350bbe4e844d3ebba00ad9f1a7e56e07be4ee446247587654b56d4265c9c48.png)
+[Contexto 7](../../assets/originals/29e2df0a865d7b9549b5177bc36c73bac224a7deee3505f7bf8959fc1ca8860b.png)
+[Contexto 8](../../assets/originals/07d618c794c8727a35d23c65b2871d0f756065eecc2bb8cbbad92d5f8ec11e47.png)
+
