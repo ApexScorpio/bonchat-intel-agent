@@ -6082,3 +6082,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c04e9bcda2a9578bf11ae78b9722aa48a442eccc51da411e9163ad517f5c520.png)
 [Contexto 8](../../assets/originals/abb9bb22928aad1ddfe7174e081e160b7ab66de022a823d07d52a510298be7ab.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/0243c42c6adb621676e48d264d12b4538fda5c9b721f81c2ba549e3b85cc57c1.png)
+
+```text
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Pedro, [2026.12.28 19:23]
+Ajudei o meu amigo a preparar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abb9bb22928aad1ddfe7174e081e160b7ab66de022a823d07d52a510298be7ab.png)
+[Contexto 2](../../assets/originals/bce0320f4ce30c245c655c35fda631c044ab1514fe498c1f278795967a3edf2d.png)
+[Contexto 3](../../assets/originals/c8a68afba6a871e557cd47eac4a2b443efcadd618f8934c32bfdab5dd388ef53.png)
+[Contexto 4](../../assets/originals/89f2481f0e8d3535e36bc498b5321b7d2caea831cee07b9d6c31a0511b6d526b.png)
+[Contexto 5](../../assets/originals/49b367dd1363be1f60df7d6e5ab96c9e299066293f1d3a7d705f066507db0d0b.png)
+[Contexto 6](../../assets/originals/27048943115d920ec0bc4d32a1fdaf6c34552ed71273070fe26508ebcbe393da.png)
+[Contexto 7](../../assets/originals/4e3623c03f63904c29749bfbec773d2c9b8f32dd322d4d0a0b4e7c55433ef3a2.png)
+[Contexto 8](../../assets/originals/0243c42c6adb621676e48d264d12b4538fda5c9b721f81c2ba549e3b85cc57c1.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/7d7bbb022acc6c8c793d01870eaff154bd797f6ba296cdacb371f671040057d0.png)
+
+```text
+Júlia, [2026.12.28 19:21]
+[ Vídeo ]
+
+Gênero da Cruz, [2026.12.28 19:22]
+boa noite pessoal Timi
+
+Pedro, [2026.12.28 19:22]
+[ Foto ]
+
+Mily, [2026.12.28 19:22]
+Parabéns
+
+Danila, [2026.12.28 19:22]
+Boa noite
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Danila, [2026.12.28 19:23]
+Alguem sabe do codigo
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Pedro, [2026.12.28 19:23]
+Ajudei o meu amigo a preparar 100 USDT para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Neves, [2026.12.28 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15a9b1c37d3a24d6e437a69c7d1a24fbaa5a0b262ffd9a375c029bec603c7b5a.png)
+[Contexto 2](../../assets/originals/dc85edcdb9c128115453d757f1dfed338656557eef1c5768000e265c8f897174.png)
+[Contexto 3](../../assets/originals/8575b97fbf105ab1192f8d825c8e028681f0a51b04e75b7bb7992cd908075e6b.png)
+[Contexto 4](../../assets/originals/cbfc4f24724a0e1948bb75965b0e34ae7f00f1eb700e82ae2ddbb2044a96c25d.png)
+[Contexto 5](../../assets/originals/8bcf697e8e7a8495f06e6a7238702e93d4e803425dcf9043c061906cc5a18795.png)
+[Contexto 6](../../assets/originals/147fdf7b2ad3d61863080824d434917e7b3ecd45a369ec58caca0da424ca6694.png)
+[Contexto 7](../../assets/originals/8141a7019213543ffc0cf5a1f1d9477a93f6c4d4f048f655f439b97d99f2524d.png)
+[Contexto 8](../../assets/originals/f85f517a2dec8137b37c31683f1e754f6377c1cca6c1ae8db6e5bb8b894f1cc9.png)
+[Contexto 9](../../assets/originals/6f805708cac7d3ee3ff954d4c155948822dc6da7a36a196bf7b8487f8234d949.png)
+[Contexto 10](../../assets/originals/8d28aff4a6f56aede4cc037880e6b7ba1138d7208213d4e22d874e8a71c78d6e.png)
+[Contexto 11](../../assets/originals/7d7bbb022acc6c8c793d01870eaff154bd797f6ba296cdacb371f671040057d0.png)
+
