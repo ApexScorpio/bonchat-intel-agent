@@ -2405,3 +2405,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f34991546b20f6b8e0c35c87a1dc2d0371649e8d3230b6296a54f151ececbb8.png)
 [Contexto 8](../../assets/originals/6350ad96d72cce7c1e5905fa18a9d3247788398965fa31f431385fdbddacfe42.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/5cb6c45503cfe3e0093ff6e1cf016c617c7134c360c22068874406723e93f5a4.png)
+
+```text
+dania maia, [2026.12.28 21:12]
+Boa alguém me sabe dizer se amanhã o código é horário normal ?
+
+miranda, [2026.12.28 21:12]
+foi o código das 16h
+
+Thailla, [2026.12.28 21:12]
+Sim
+
+Nhaka, [2026.12.28 21:12]
+💪
+
+Cardoso, [2026.12.28 21:13]
+pois exato, viva TIMI
+
+Emy, [2026.12.28 21:13]
+Sim
+
+keliane, [2026.12.28 21:13]
+Sim
+
+fransales, [2026.12.28 21:13]
+😂
+
+Cátia, [2026.12.28 21:13]
+sim. amanhã a empresa retoma a atividade normal nos horarios habituais
+
+marina, [2026.12.28 21:13]
+Boa noite
+
+paulo marques, [2026.12.28 21:13]
+Código da noite já expirou?
+
+Aynara, [2026.12.28 21:13]
+presente 🎁🤩😍
+
+vitorino, [2026.12.28 21:13]
+ja
+
+Marta pereira, [2026.12.28 21:13]
+boa noite  a todos
+
+Cátia, [2026.12.28 21:13]
+hoje não há codigo ainda
+
+vihmorais, [2026.12.28 21:13]
+não mandaram ainda
+
+rodolfo, [2026.12.28 21:14]
+Boa noite família TIMI
+
+Cátia, [2026.12.28 21:14]
+amanhã
+
+Edivan Nascimento, [2026.12.28 21:14]
+👽
+
+miranda, [2026.12.28 21:14]
+ainda não disseram
+
+Marta pereira, [2026.12.28 21:14]
+boa noite a todos
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:14]
+Esperando a reunião começar...
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6350ad96d72cce7c1e5905fa18a9d3247788398965fa31f431385fdbddacfe42.png)
+[Contexto 2](../../assets/originals/04dc6910008775fa1f511e259b6193d681273d79fbbef9b32d4e225c02da0f4b.png)
+[Contexto 3](../../assets/originals/f1fc55295d50a2bbe2fabd899be386da25a9ee97f8d4bde59d29f6238fe3741b.png)
+[Contexto 4](../../assets/originals/6466138cf571c7e03e5786e66e53d491c082383164a407fb025d9e308cd20728.png)
+[Contexto 5](../../assets/originals/4b07bc297665e62c87cf6c14678ba38870dd7aaa9cc550fc6d7e7ad239c48bde.png)
+[Contexto 6](../../assets/originals/926e63f5079907defa04194038962ce32bd915f0355b637f3062b358d23415ac.png)
+[Contexto 7](../../assets/originals/a6716bfddcaeea450cd34f6e1454d9f624c37b5936fab8612930f08ac45edb32.png)
+[Contexto 8](../../assets/originals/5cb6c45503cfe3e0093ff6e1cf016c617c7134c360c22068874406723e93f5a4.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/66751f509bd4f6ea619f2a860103c6c17525bc150940feb3eccd2ba0b523315b.png)
+
+```text
+Laenamalaquias_oficial, [2026.12.28 21:10]
+Boa noite alguém tem o código de hoje. A noite
+
+Cardoso, [2026.12.28 21:10]
+692656
+
+Laura, [2026.12.28 21:10]
+presente
+
+flavia, [2026.12.28 21:10]
+da bike só amanhã
+
+D. Reis, [2026.12.28 21:10]
+Parem de mandar “presente” Já.
+Ridículo, não conhecem as regras vocês???????
+
+flavia, [2026.12.28 21:10]
+e o da sorte só depois da reunião
+
+bruno silva, [2026.12.28 21:10]
+presente
+
+D. Reis, [2026.12.28 21:10]
+Não é permitido
+
+sofia, [2026.12.28 21:11]
+boa noite
+
+Ed, [2026.12.28 21:11]
+Boa noite
+
+TIMI, [2026.12.28 21:11]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.❤️❤️❤️
+
+TIMI, [2026.12.28 21:11]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.❤️❤️❤️
+
+D. Reis, [2026.12.28 21:11]
+Existe uma sondagem
+
+fransales, [2026.12.28 21:12]
+esse código está esgota
+
+dania maia, [2026.12.28 21:12]
+Boa alguém me sabe dizer se amanhã o código é horário normal ?
+
+miranda, [2026.12.28 21:12]
+foi o código das 16h
+
+Thailla, [2026.12.28 21:12]
+Sim
+
+Nhaka, [2026.12.28 21:12]
+💪
+
+Cardoso, [2026.12.28 21:13]
+pois exato, viva TIMI
+
+Emy, [2026.12.28 21:13]
+Sim
+
+keliane, [2026.12.28 21:13]
+Sim
+
+fransales, [2026.12.28 21:13]
+😂
+
+Cátia, [2026.12.28 21:13]
+sim. amanhã a empresa retoma a atividade normal nos horarios habituais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cb6c45503cfe3e0093ff6e1cf016c617c7134c360c22068874406723e93f5a4.png)
+[Contexto 2](../../assets/originals/630b35c81b7b65b710fba606f19894e777808f2c46ba4a56a3506b52458d67e1.png)
+[Contexto 3](../../assets/originals/bc90f86e2413627bb17292ff7596cfca46bfa3b066213e0cc64befe95fd4c450.png)
+[Contexto 4](../../assets/originals/d6196c1f7ea011b0ba9fee98b654038fa3af8b5b77e3d45e13227671738d8a58.png)
+[Contexto 5](../../assets/originals/d367cd218ea701929029899ed4b0ba333a86f55d6bf85dd982134cb5b8860918.png)
+[Contexto 6](../../assets/originals/624a7be8ed4894b3451b1438386b347ea4f01f06786a600d3c504b9285169d44.png)
+[Contexto 7](../../assets/originals/ca52220a7d97207df153aaf42675bca867464026df38d188b8367a5d57088fd0.png)
+[Contexto 8](../../assets/originals/66751f509bd4f6ea619f2a860103c6c17525bc150940feb3eccd2ba0b523315b.png)
+
