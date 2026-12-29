@@ -19367,3 +19367,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d8b75e6ed3d0febb48e451314f072f60f714fac839e91d8e5552226833dc85a.png)
 [Contexto 8](../../assets/originals/8ead5ec5d33bb17d6a7c8bad388b2275035726f41684dd76b3eee16cdb210bec.png)
 
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/31801a9354273986c7f54f6ae18ad03dab709a117e9914596fb23942d432bebe.png)
+
+```text
+Meire, [2026.12.28 13:03]
+400 mil
+
+Anna, [2026.12.28 13:03]
+400000
+
+yhan, [2026.12.28 13:03]
+2 mil
+
+Marcia, [2026.12.28 13:03]
+400mil
+
+Marcelino, [2026.12.28 13:03]
+400000
+
+Ellen, [2026.12.28 13:03]
+400
+
+ramonsampaio, [2026.12.28 13:03]
+400k
+
+edu, [2026.12.28 13:03]
+400.000
+
+Jacyra Sebastião, [2026.12.28 13:03]
+400 mil
+
+Gilberto, [2026.12.28 13:03]
+400.000
+
+Joao Ursu, [2026.12.28 13:03]
+1000000
+
+gleide, [2026.12.28 13:03]
+400.000
+
+Moraes, [2026.12.28 13:03]
+400k USDT
+
+Pedro, [2026.12.28 13:03]
+400000
+
+Juvenil, [2026.12.28 13:03]
+400
+
+Jadhy, [2026.12.28 13:03]
+400 mil
+
+Simone Duarte, [2026.12.28 13:03]
+400
+
+Davi, [2026.12.28 13:03]
+400k usdt
+
+Dalva stehlgens, [2026.12.28 13:03]
+400,000
+
+simone, [2026.12.28 13:03]
+400 mil
+
+Tiago Mariano, [2026.12.28 13:03]
+400
+
+António Gomes, [2026.12.28 13:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ead5ec5d33bb17d6a7c8bad388b2275035726f41684dd76b3eee16cdb210bec.png)
+[Contexto 2](../../assets/originals/8a516fb61c5c980115d967baa6f63d78fb70bfc06c0eace50543963973c11056.png)
+[Contexto 3](../../assets/originals/450ff166049625ead4500befb7fb69e6fbc2e7f320bb175364bdcb9a097de924.png)
+[Contexto 4](../../assets/originals/43c243b38609dbba0f8295de40e46a864ae9bbf7cb456f030261b34b0e35bf33.png)
+[Contexto 5](../../assets/originals/b715f281f2a13dc4681a96e5f36a12a1a69753de2c451584a97e55942eda2e51.png)
+[Contexto 6](../../assets/originals/98932a8f4bc9df0bb05ef3cb59f70bf4c4903a7a1c5b80d41be0b97b0aad03cd.png)
+[Contexto 7](../../assets/originals/0e0aaea16a9e1e444638bfe02010611c658c663728b51aad12868464bcf60d30.png)
+[Contexto 8](../../assets/originals/31801a9354273986c7f54f6ae18ad03dab709a117e9914596fb23942d432bebe.png)
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/534771a012cba353bb6b35335a7dbe977e150d4868ee486f5af4903b60a6de73.png)
+
+```text
+Karollayne, [2026.12.28 13:03]
+400000
+
+Elisabete Fernanda, [2026.12.28 13:03]
+400 mil
+
+Selma Paz, [2026.12.28 13:03]
+400 mil
+
+Iolanda Gomes, [2026.12.28 13:03]
+400
+
+Luciane, [2026.12.28 13:03]
+400 mil
+
+Micaela Meireles, [2026.12.28 13:03]
+400.000
+
+almada, [2026.12.28 13:03]
+400 mil
+
+MORETTO, [2026.12.28 13:03]
+400.000 USDT
+
+Karyn, [2026.12.28 13:03]
+400
+
+Arego, [2026.12.28 13:03]
+400 mil
+
+Edu, [2026.12.28 13:03]
+400.000usdt
+
+MONICA, [2026.12.28 13:03]
+400 mil
+
+santos, [2026.12.28 13:03]
+400000
+
+Meire, [2026.12.28 13:03]
+400 mil
+
+Anna, [2026.12.28 13:03]
+400000
+
+yhan, [2026.12.28 13:03]
+2 mil
+
+Marcia, [2026.12.28 13:03]
+400mil
+
+Marcelino, [2026.12.28 13:03]
+400000
+
+Ellen, [2026.12.28 13:03]
+400
+
+ramonsampaio, [2026.12.28 13:03]
+400k
+
+edu, [2026.12.28 13:03]
+400.000
+
+Jacyra Sebastião, [2026.12.28 13:03]
+400 mil
+
+Gilberto, [2026.12.28 13:03]
+400.000
+
+Joao Ursu, [2026.12.28 13:03]
+1000000
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/051c865ba31fd5c5a834a5a579d77aa1ef1ee0395882fa12faf3a1d257a6ec5c.png)
+[Contexto 2](../../assets/originals/a6508173afa02fee2f806f7a51e83bafc2497eedac36336c4602336b14ea59ae.png)
+[Contexto 3](../../assets/originals/d98f1fc329e724b319ccec2be6c99ec513cad8850c1cb07256ba6b02253be421.png)
+[Contexto 4](../../assets/originals/234b532a46e856e62446238c5a54dcbe42fa029bb7cfe5e28314e5ad9686574d.png)
+[Contexto 5](../../assets/originals/3f40dbbb8a37c53599c5615a0c846ca50a85c7fcb3364265e427c97af4dd53b1.png)
+[Contexto 6](../../assets/originals/23310aabb1da96d8576eb76a55457cf0902e4a21bd0b876c97115d27959a1009.png)
+[Contexto 7](../../assets/originals/09f4baf4947e83a939c303d90d4f0b273e2302c4b60f38acbc34982ef48fdb57.png)
+[Contexto 8](../../assets/originals/534771a012cba353bb6b35335a7dbe977e150d4868ee486f5af4903b60a6de73.png)
+
