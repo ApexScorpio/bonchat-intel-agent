@@ -5160,3 +5160,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d4e14cab46065736a7aea76bb24ca02f646b1ee9872e0963289bb62b01dee368.png)
 [Contexto 8](../../assets/originals/83d15861358338d0c590334fad2c2f33e134927c504287de68d4795934e813d4.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/fad31d1494b388ca8cc0dec6485ce14805c1b9f59760c3c538c8f7cee3fd515c.png)
+
+```text
+Amanda, [2026.12.28 20:56]
+Boa noite presente!!!
+
+Ana María, [2026.12.28 20:56]
+Boa noite
+
+Kátia, [2026.12.28 20:56]
+boa noite
+
+susana, [2026.12.28 20:56]
+[ Foto ]
+
+Sandra, [2026.12.28 20:56]
+presente
+
+Leandro, [2026.12.28 20:56]
+Vamos lá pra mais uma reunião uruu
+
+Aliona, [2026.12.28 20:56]
+[ Foto ]
+
+oliveira, [2026.12.28 20:56]
+boa
+
+Paula Morais, [2026.12.28 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/737dae1a9db771e3c4997a776c34797ed0287ee35e335ee2a478586ac3c75f73.png)
+[Contexto 2](../../assets/originals/a0248e0cd9a260b3a257f3808e3376ee95dfe7bb557a2341e0fe48359b4f58bb.png)
+[Contexto 3](../../assets/originals/b334da7f7a76919019ffb4fbbc394058bd33c8782d7bba56e6a4d051d249dbfa.png)
+[Contexto 4](../../assets/originals/2484ec14848547ba36069eb6b6b5ca426f048525b500ef53d4edf5f4e8983810.png)
+[Contexto 5](../../assets/originals/e090b2955c9df3c656760c39f6a36679fee15a11d6567d6b1cd8b8b6c6868494.png)
+[Contexto 6](../../assets/originals/722181c1d45c4828f79f0946d7ce9c1660c6bdc346d530a0699ea6673dee5d0d.png)
+[Contexto 7](../../assets/originals/aa79fb40d01f8b912af13cd953025ac2e3f7b0319e37abe737455c453a775bfd.png)
+[Contexto 8](../../assets/originals/fad31d1494b388ca8cc0dec6485ce14805c1b9f59760c3c538c8f7cee3fd515c.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/7644545a7a952599c582d8c28be253f621b7d42ed6d8219ab607fc53ae732727.png)
+
+```text
+Fatima Carvalho, [2026.12.28 20:55]
+[ Foto ]
+
+Aliona Frunza, [2026.12.28 20:56]
+[ Foto ]
+
+Baron, [2026.12.28 20:56]
+Boa noite
+
+ajay, [2026.12.28 20:56]
+boa noite
+
+Amanda, [2026.12.28 20:56]
+Boa noite presente!!!
+
+Ana María, [2026.12.28 20:56]
+Boa noite
+
+Kátia, [2026.12.28 20:56]
+boa noite
+
+susana, [2026.12.28 20:56]
+[ Foto ]
+
+Sandra, [2026.12.28 20:56]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fad31d1494b388ca8cc0dec6485ce14805c1b9f59760c3c538c8f7cee3fd515c.png)
+[Contexto 2](../../assets/originals/4d2cf4012b5657d30594e86146f2d0d5bb75aee282418dd3411de86306e15d7e.png)
+[Contexto 3](../../assets/originals/f123e36f5bc8c90e548d20f2962b4506dfd4033c5cffe2ad514fd6d7bca79c3a.png)
+[Contexto 4](../../assets/originals/9208ca2a00c9c3f4046f8a77328bcb44488c56c6fbce70dc6af68c97c37d0122.png)
+[Contexto 5](../../assets/originals/bfe7b4feb9c37a02a9e8bf64c773d04408607ff4794a3a410bca08a6dbb8f6d8.png)
+[Contexto 6](../../assets/originals/ff55e7fcc67a333c8a844d603d3cce86276c5d078ef629764489ad21cf1effa6.png)
+[Contexto 7](../../assets/originals/8093b53fcb79f533aab4f9db6dabff19d90b0b0e8a652f93ca53f3b89e15bb7f.png)
+[Contexto 8](../../assets/originals/7644545a7a952599c582d8c28be253f621b7d42ed6d8219ab607fc53ae732727.png)
+
