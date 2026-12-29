@@ -11858,3 +11858,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9562da474cc599c4e3b3ad3259fe8a4ff7e95982d8c935652125224c8e9c67ce.png)
 [Contexto 8](../../assets/originals/d1966f817f22758697316c2974204356985d76a07a170e019380c339937e5e8d.png)
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/57efc092d011f2a07a1f9378448bf3ee09ba29214f008f986d80eb7a310b7b1a.png)
+
+```text
+Junior, [2026.12.28 16:06]
+C D
+
+Vanessa Cardoso, [2026.12.28 16:06]
+a
+
+Nicoly, [2026.12.28 16:06]
+todas as opco
+
+Carlos Sampaio, [2026.12.28 16:06]
+D
+
+Juvenil, [2026.12.28 16:06]
+D
+
+Dalva stehlgens, [2026.12.28 16:06]
+D
+
+Dias, [2026.12.28 16:06]
+despesas
+
+Manoel, [2026.12.28 16:06]
+D
+
+mariocosta, [2026.12.28 16:06]
+Todos
+
+MONICA, [2026.12.28 16:06]
+D
+
+valerio Rosario Vaz, [2026.12.28 16:06]
+A. B.
+
+Rick, [2026.12.28 16:06]
+d
+
+oliveira, [2026.12.28 16:06]
+A
+
+Tatiana, [2026.12.28 16:06]
+A
+
+marcia, [2026.12.28 16:06]
+D
+
+Amadeu, [2026.12.28 16:06]
+D
+
+Luiz Zeidan, [2026.12.28 16:06]
+C
+
+Karollayne, [2026.12.28 16:06]
+d
+
+Lucília, [2026.12.28 16:06]
+D
+
+lorena, [2026.12.28 16:06]
+D
+
+Jaqueline, [2026.12.28 16:06]
+A
+
+castanheira, [2026.12.28 16:06]
+D
+
+Edu, [2026.12.28 16:06]
+D
+
+ismael, [2026.12.28 16:06]
+c
+
+Mily, [2026.12.28 16:06]
+C
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1966f817f22758697316c2974204356985d76a07a170e019380c339937e5e8d.png)
+[Contexto 2](../../assets/originals/c4dc18157a2af41d4d17679940fc8e129e155cd1c54fe6334a951dda81f1d776.png)
+[Contexto 3](../../assets/originals/021cb17074cc1939255cb88872f65843ec81f1a6b38ab8efb0feb6cd38c8fa03.png)
+[Contexto 4](../../assets/originals/5d41cf2620858502b3c8de59a1f1607d81180908cb19cb592b98acac35cc59fa.png)
+[Contexto 5](../../assets/originals/d0aeea43b8e79242f667a7b6e48316c34cc39ecb6b77369ae9e1bf103c0c1f24.png)
+[Contexto 6](../../assets/originals/6bc4ad46412171c45f2b91e1aea79787231c6a58c2e214b07c462bd11199fb9b.png)
+[Contexto 7](../../assets/originals/db59173a6b49b9ab5af24cffa1b568d5d654eeec2630c2d133d5c7338184e9aa.png)
+[Contexto 8](../../assets/originals/57efc092d011f2a07a1f9378448bf3ee09ba29214f008f986d80eb7a310b7b1a.png)
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/fe20765f07cd0c849682f584ac3b12bef4f4d4309d1e73be0183ec17273c61a1.png)
+
+```text
+Almeida, [2026.12.28 16:05]
+a
+
+Raphael Finotti, [2026.12.28 16:05]
+A e D
+
+Pedro, [2026.12.28 16:05]
+CD
+
+Wellington, [2026.12.28 16:05]
+a
+
+Carlos, [2026.12.28 16:05]
+A
+
+susana, [2026.12.28 16:05]
+d
+
+Leticia, [2026.12.28 16:05]
+A
+
+Diego Lopes, [2026.12.28 16:05]
+D
+
+Amanda, [2026.12.28 16:05]
+D
+
+Calebe, [2026.12.28 16:05]
+D
+
+Bruno, [2026.12.28 16:05]
+Abcd
+
+Célia, [2026.12.28 16:05]
+d
+
+Braz, [2026.12.28 16:05]
+D
+
+Antonio, [2026.12.28 16:05]
+d
+
+Elaine, [2026.12.28 16:06]
+d
+
+Junior, [2026.12.28 16:06]
+C D
+
+Vanessa Cardoso, [2026.12.28 16:06]
+a
+
+Nicoly, [2026.12.28 16:06]
+todas as opco
+
+Carlos Sampaio, [2026.12.28 16:06]
+D
+
+Juvenil, [2026.12.28 16:06]
+D
+
+Dalva stehlgens, [2026.12.28 16:06]
+D
+
+Dias, [2026.12.28 16:06]
+despesas
+
+Manoel, [2026.12.28 16:06]
+D
+
+mariocosta, [2026.12.28 16:06]
+Todos
+
+MONICA, [2026.12.28 16:06]
+D
+
+valerio Rosario Vaz, [2026.12.28 16:06]
+A. B.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57efc092d011f2a07a1f9378448bf3ee09ba29214f008f986d80eb7a310b7b1a.png)
+[Contexto 2](../../assets/originals/1cd87f1465eee392e390d2aa9c4939b9fce4efdc2223aa318582c9f15a2d51b2.png)
+[Contexto 3](../../assets/originals/589d932f94f91a4ff57504d940c3ec434b8e34a32e4df54fb49740ca672ae868.png)
+[Contexto 4](../../assets/originals/63d42efee6637af24faf16c16246d17879e376f2e8d6a34a2bb822c42509cd7e.png)
+[Contexto 5](../../assets/originals/7660fac13123ca2e56ed75b29221cd25a17e7e845d46d7f8606acb9ff32318de.png)
+[Contexto 6](../../assets/originals/074f7a87f55e08ecef95113e4430de678b1b972ec83ef9ddecceb7abce382f36.png)
+[Contexto 7](../../assets/originals/0e8518ddb3c3edd1679553197dea508df81844495ff7f6a8168283cdee6213ec.png)
+[Contexto 8](../../assets/originals/fe20765f07cd0c849682f584ac3b12bef4f4d4309d1e73be0183ec17273c61a1.png)
+
