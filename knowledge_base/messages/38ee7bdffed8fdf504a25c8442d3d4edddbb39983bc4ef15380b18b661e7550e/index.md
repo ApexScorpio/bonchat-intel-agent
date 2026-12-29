@@ -18370,3 +18370,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1a468eb833473471edce195487acfd62f543352a67982b7b1876c79f976eeae8.png)
 [Contexto 8](../../assets/originals/9bac18d3c70efcc977ef68023a04fb655b634a07f47b0449b2dd45ad5909d5f3.png)
 
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/9890bc0c805d15095c101525fd95a4ddf11b34e158612b714c5c6ae77e877269.png)
+
+```text
+Henrique Santos, [2026.12.28 13:08]
+Alexey
+
+Jessica, [2026.12.28 13:08]
+o meu gestor
+
+Dias, [2026.12.28 13:08]
+gestor
+
+nuñez, [2026.12.28 13:08]
+o gestor
+
+Rodrigues, [2026.12.28 13:08]
+o meu gestor Alexey
+
+Guilherme, [2026.12.28 13:08]
+Theo
+
+Isabel, [2026.12.28 13:08]
+o gestor
+
+Simoes1974, [2026.12.28 13:08]
+o meu gestor
+
+Manuel Amândio, [2026.12.28 13:08]
+[ Foto ]
+
+Neusa, [2026.12.28 13:08]
+Alexey
+
+Rogerio, [2026.12.28 13:08]
+sistema
+
+jhenifer, [2026.12.28 13:08]
+JAMES
+
+mimi, [2026.12.28 13:08]
+O gestor Theodore
+
+LL, [2026.12.28 13:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bac18d3c70efcc977ef68023a04fb655b634a07f47b0449b2dd45ad5909d5f3.png)
+[Contexto 2](../../assets/originals/8eb37275003e12db406e90c9b100738f9ec3fbbc24ace53e15a809531add002d.png)
+[Contexto 3](../../assets/originals/077ba54ce7c767c2c34410da87d40c1b2d52ba3a382fc4acf5516f0b5bbafeb1.png)
+[Contexto 4](../../assets/originals/b127e1af7c67330db566aad4af77a71f2fd977e85bcc386ec2a75bc19b76e6c0.png)
+[Contexto 5](../../assets/originals/002cb5ad19080cfc147de3e3b607663ae715602bb4f77cedfa4c11ccb3332976.png)
+[Contexto 6](../../assets/originals/cb29d70e9cfbb4d10756bd1eec1380394cd122454cc81b223ae5478dcfd31857.png)
+[Contexto 7](../../assets/originals/7c4738fb2b0577110726d209d2559561916b362dfa75124bf267b5b4e90e6f5f.png)
+[Contexto 8](../../assets/originals/9890bc0c805d15095c101525fd95a4ddf11b34e158612b714c5c6ae77e877269.png)
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/e11665913b16436f2ec9b0eb1e8b031cbbc878e70e2ae71aee3e418c1d234504.png)
+
+```text
+TIMI, [2026.12.28 13:08]
+Não se esqueçam de que há também o Prémio de Melhor Proatividade do Ano, no valor de 20.000 USDT, bem como o Prémio de Melhor Equipa, o Prémio de Melhor Agente e o Prémio de Melhor Liderança da MALL.
+
+TIMI, [2026.12.28 13:08]
+Como é que o diretor-geral Jonathan sabe quais foram as suas contribuições para a TIMI ao longo deste ano? E quem melhor conhece o seu desempenho habitual no trabalho?
+
+Teixeira, [2026.12.28 13:08]
+Sim. Alexey
+
+mariocosta, [2026.12.28 13:08]
+O meu gestor
+
+Pedro Tiago, [2026.12.28 13:08]
+o gestor
+
+Selma Paz, [2026.12.28 13:08]
+Crescimento na empresa
+
+Madalena, [2026.12.28 13:08]
+Através do nosso gestor, que recomenda o nosso nome ao diretor-geral Jonathan.
+
+Vjevo, [2026.12.28 13:08]
+James
+
+Marco, [2026.12.28 13:08]
+pelo gestor Theodore
+
+Arminda, [2026.12.28 13:08]
+Alexey
+
+Mily, [2026.12.28 13:08]
+O meu gestor
+
+Tortosa, [2026.12.28 13:08]
+el gestor
+
+Henrique Santos, [2026.12.28 13:08]
+Alexey
+
+Jessica, [2026.12.28 13:08]
+o meu gestor
+
+Dias, [2026.12.28 13:08]
+gestor
+
+nuñez, [2026.12.28 13:08]
+o gestor
+
+Rodrigues, [2026.12.28 13:08]
+o meu gestor Alexey
+
+Guilherme, [2026.12.28 13:08]
+Theo
+
+Isabel, [2026.12.28 13:08]
+o gestor
+
+Simoes1974, [2026.12.28 13:08]
+o meu gestor
+
+Manuel Amândio, [2026.12.28 13:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9890bc0c805d15095c101525fd95a4ddf11b34e158612b714c5c6ae77e877269.png)
+[Contexto 2](../../assets/originals/6bfc267bd4a9548075cf1ebe1465476d4ea4470800279882e6db1ff8f61ef1dc.png)
+[Contexto 3](../../assets/originals/6d5dfb2b54c4733001161394b97225a79ba84fb762df58aadc534bec6788d4c5.png)
+[Contexto 4](../../assets/originals/238e492937a21319d456110ebae07c1950528058abaa433483f0fdd41abd1e49.png)
+[Contexto 5](../../assets/originals/60002189ab5adc8429de670b30072feb7a8e69d2de8f0205d020a90e5884606b.png)
+[Contexto 6](../../assets/originals/6c2bd42e6b3967fb9d9daed2cbf0ef10bb8944411ca593ea160b5f3f13c8d559.png)
+[Contexto 7](../../assets/originals/a106a21c287fde93131a52d9451a9ad03c9ea04f28f70a82bd0332e5b478fe11.png)
+[Contexto 8](../../assets/originals/e11665913b16436f2ec9b0eb1e8b031cbbc878e70e2ae71aee3e418c1d234504.png)
+
