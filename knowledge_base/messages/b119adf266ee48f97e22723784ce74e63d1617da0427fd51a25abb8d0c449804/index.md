@@ -3854,3 +3854,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/757c2a84ab06d3520434a0cc5bd9b4a7c6301ca9def9e80be7de118d70a8e857.png)
 [Contexto 8](../../assets/originals/b552b0c132e8337da6885a56d72f880893b0ef993427b710fc5aab280620e81e.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4f3b770b1fbbb887a3538fe000fa0a1b90f40b2fee47281811a265ff66798a45.png)
+
+```text
+Faber, [2026.12.28 20:59]
+Boa noite a todos
+
+Ângela, [2026.12.28 20:59]
+[ Foto ]
+
+martim neves, [2026.12.28 20:59]
+Boas
+
+Almeida ribeiro, [2026.12.28 20:59]
+Boa kpitboa
+
+Almeida ribeiro, [2026.12.28 20:59]
+Boa noite
+
+carlos, [2026.12.28 20:59]
+presente
+
+Ly Viegas, [2026.12.28 20:59]
+[ Foto ]
+
+Dennis Adones, [2026.12.28 20:59]
+🙌🏾
+
+Lavres, [2026.12.28 20:59]
+presente
+
+TIMI, [2026.12.28 20:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:59]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3f4820b036a8b0dcb7b7c28d3bc438465dc56c1b815f233d1f641a566bbbbca.png)
+[Contexto 2](../../assets/originals/c1acb95f09691abe8052fa885eb00641694be5e570e2a66974a5757b0f53913c.png)
+[Contexto 3](../../assets/originals/5a6b81633ee485bccbedfe48f90b8d8824f14e58624f38a0553ea77fdea85ed4.png)
+[Contexto 4](../../assets/originals/830b851049d1ab2deb7bab3be6485ff2d04f3bb2cb40fea2660f56f42b1f9f36.png)
+[Contexto 5](../../assets/originals/1e304ad3ecfa2b494a4a068e1b672f949dac2711f57c0d9e755636e6da95e35b.png)
+[Contexto 6](../../assets/originals/3fe6aa280dd366ee1f528e00747f33837b1c1ab74ddb6119cca5cfb163ddfef5.png)
+[Contexto 7](../../assets/originals/650661af58e9f19079cd39c4ad36209bf109c4d2f87c3c18e46014743291caa0.png)
+[Contexto 8](../../assets/originals/e423b444972f45cdf511f4b3d692211d97c265b116b9eb5139134a82cf95f6b4.png)
+[Contexto 9](../../assets/originals/4f3b770b1fbbb887a3538fe000fa0a1b90f40b2fee47281811a265ff66798a45.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/a7e0f068c1c0d9d69661ce46bcc792f793091107549a6aeec45cdf5c97969a57.png)
+
+```text
+edivana, [2026.12.28 20:56]
+[ Foto ]
+
+Bernardes, [2026.12.28 20:57]
+boa noite
+
+Fernandes, [2026.12.28 20:57]
+Boa noite
+
+Luis F., [2026.12.28 20:57]
+[ Foto ]
+
+vitorino, [2026.12.28 20:58]
+boa noite
+
+Lemis, [2026.12.28 20:58]
+Boa noite
+
+António, [2026.12.28 20:58]
+✌✌
+
+Batista, [2026.12.28 20:59]
+Boa noite
+
+Faber, [2026.12.28 20:59]
+Boa noite a todos
+
+Ângela, [2026.12.28 20:59]
+[ Foto ]
+
+martim neves, [2026.12.28 20:59]
+Boas
+
+Almeida ribeiro, [2026.12.28 20:59]
+Boa kpitboa
+
+Almeida ribeiro, [2026.12.28 20:59]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f3b770b1fbbb887a3538fe000fa0a1b90f40b2fee47281811a265ff66798a45.png)
+[Contexto 2](../../assets/originals/e779fee11dcb4bafed9ed2775a25f47a40d55fc568924b4e508665ce82880e48.png)
+[Contexto 3](../../assets/originals/65e934938b44369245d46ba60b37a41371d3cb8e4c8c717dbe1bb029283b5c2f.png)
+[Contexto 4](../../assets/originals/c4da77d16f6980d1adc9da5b52db3b1b5a2b311800d4aa852dfff03baeee971f.png)
+[Contexto 5](../../assets/originals/2edd00c5f2bc11db53bc8b324811ad7759f0525af271830a0c66887d7d243a22.png)
+[Contexto 6](../../assets/originals/a48f849bdc3007767146451683f34cd12161dad784d9bd5866ace78c6820c91d.png)
+[Contexto 7](../../assets/originals/cdf37db4a03d4054ccd5283f58c4cbd60f80a969d6d0d916d253e320d2271784.png)
+[Contexto 8](../../assets/originals/a7e0f068c1c0d9d69661ce46bcc792f793091107549a6aeec45cdf5c97969a57.png)
+
