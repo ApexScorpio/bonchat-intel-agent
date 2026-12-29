@@ -1261,3 +1261,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ebc7efd88b9130864a768af7e8325a1531fd671f621f710a277d0524e5600aa6.png)
 [Contexto 8](../../assets/originals/1eef1f1f4a1502c3d5805c17c9153471e6c33b34b936823b8a549b69327a8fb2.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/79aeb5ce65747c51bb409ff484b0848bfeebe6cc18c76486f21818c1840535e8.png)
+
+```text
+Aline, [2026.12.28 21:48]
+Acho extremamente importante o tema que o Teodoro trouxe hoje à reunião. Muitas vezes, esquecemo-nos de que ser agente não significa apenas alcançar um nível ou receber uma remuneração. Significa, acima de tudo, assumir uma responsabilidade perante as pessoas que fazem parte da nossa equipa.
+
+Concordo plenamente que devemos estar mais presentes, orientar, acompanhar e ajudar os nossos membros a evoluir. Falo também pela minha experiência, pois tenho a responsabilidade de gerir uma loja e ajudar dezenas de pessoas diariamente. E sei bem que isso exige tempo, paciência e dedicação. Agora imaginem a dimensão da responsabilidade de quem tem de acompanhar centenas, milhares ou até mais pessoas.
+
+Por isso, temos de saber compreender, mas também temos de fazer a nossa parte. Se chegámos ao nível de agente, é porque assumimos um compromisso e temos uma função a desempenhar. Somos remunerados para ajudar, orientar e contribuir para o crescimento de outras pessoas. Se não cumprirmos essa missão, então qual é o verdadeiro sentido de sermos agentes?
+
+Nada acontece por acaso, o dinheiro não cai do céu e nenhuma recompensa existe sem responsabilidade. Temos de deixar de olhar apenas para aquilo que podemos receber e começar a olhar também para aquilo que podemos oferecer à nossa equipa. Porque o verdadeiro crescimento acontece quando crescemos todos juntos.
+
+Adaisa, [2026.12.28 21:48]
+boa noite á todos
+
+nuñez, [2026.12.28 21:48]
+[ Foto ]
+
+Cardoso, [2026.12.28 21:48]
+Hoje tavam todos atentos o codigo esgotou muito rapido 😂
+
+Sílvia Diogo, [2026.12.28 21:48]
+Obrigada Theodore pela reunião, foi excelente e muitos pontos fulcrais ditos 👏👏👏
+
+Gabriel, [2026.12.28 21:48]
+Muito obrigado!! ótima reunião!!!
+
+Maria Anjos, [2026.12.28 21:48]
+obrigada pela reunião
+
+Fernanda, [2026.12.28 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eef1f1f4a1502c3d5805c17c9153471e6c33b34b936823b8a549b69327a8fb2.png)
+[Contexto 2](../../assets/originals/d5747376076e391b695a6b12e596a865912c9eac4a098c88ee712a2e794cac8f.png)
+[Contexto 3](../../assets/originals/0c8110a4da195b464142ed6a699ff727742675928ca4313289ab200232c84c07.png)
+[Contexto 4](../../assets/originals/65de87d65d640fa604f87efa2b0c9c75eb8a5d2749d68bb5694739ff98f4cb87.png)
+[Contexto 5](../../assets/originals/d3fae2b93e87c8ae635235262b196eaa94d95d65c495d994bd576f62b162209c.png)
+[Contexto 6](../../assets/originals/97f2a126d9dd125ac2eb3c88a934003bb2297a84898dadd00930edd61bf7b3e0.png)
+[Contexto 7](../../assets/originals/80019e1ab0619bbf15d9c3ff28e70b1f58125f7a2e42205929ae15d9463e67ec.png)
+[Contexto 8](../../assets/originals/79aeb5ce65747c51bb409ff484b0848bfeebe6cc18c76486f21818c1840535e8.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/9e0faa638a970244d4ce0af3c9184b3899ead9488090b29f41c2ca603a3678d3.png)
+
+```text
+silvia marcelino, [2026.12.28 21:48]
+Obrigada pela reunião
+
+Claudia, [2026.12.28 21:48]
+Boa noite a todos
+
+Nàdiia Pinto 🦋, [2026.12.28 21:48]
+[ Foto ]
+
+mb1903, [2026.12.28 21:48]
+Obrigado pela reunião!
+
+Aline, [2026.12.28 21:48]
+Acho extremamente importante o tema que o Teodoro trouxe hoje à reunião. Muitas vezes, esquecemo-nos de que ser agente não significa apenas alcançar um nível ou receber uma remuneração. Significa, acima de tudo, assumir uma responsabilidade perante as pessoas que fazem parte da nossa equipa.
+
+Concordo plenamente que devemos estar mais presentes, orientar, acompanhar e ajudar os nossos membros a evoluir. Falo também pela minha experiência, pois tenho a responsabilidade de gerir uma loja e ajudar dezenas de pessoas diariamente. E sei bem que isso exige tempo, paciência e dedicação. Agora imaginem a dimensão da responsabilidade de quem tem de acompanhar centenas, milhares ou até mais pessoas.
+
+Por isso, temos de saber compreender, mas também temos de fazer a nossa parte. Se chegámos ao nível de agente, é porque assumimos um compromisso e temos uma função a desempenhar. Somos remunerados para ajudar, orientar e contribuir para o crescimento de outras pessoas. Se não cumprirmos essa missão, então qual é o verdadeiro sentido de sermos agentes?
+
+Nada acontece por acaso, o dinheiro não cai do céu e nenhuma recompensa existe sem responsabilidade. Temos de deixar de olhar apenas para aquilo que podemos receber e começar a olhar também para aquilo que podemos oferecer à nossa equipa. Porque o verdadeiro crescimento acontece quando crescemos todos juntos.
+
+Adaisa, [2026.12.28 21:48]
+boa noite á todos
+
+nuñez, [2026.12.28 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79aeb5ce65747c51bb409ff484b0848bfeebe6cc18c76486f21818c1840535e8.png)
+[Contexto 2](../../assets/originals/bcd2a6efa288653f945816305eed675a350e7be0f03eea76a77ee2c407cbeae0.png)
+[Contexto 3](../../assets/originals/2a9ed42ffe0b08449538ddd7f10346aca02df4d4a26b194e172fdd9edbfc9833.png)
+[Contexto 4](../../assets/originals/57d8efc3761f6271bcc98576d9db165f68f3078d6d56fc15f15b7156f12f6816.png)
+[Contexto 5](../../assets/originals/fd8189ba5f6d4d91da9eb04a7aaa3f1ea699405c7bca347ad8984a5721bd5bc1.png)
+[Contexto 6](../../assets/originals/58d2319f84915f8f7ae26f27246924d3692e518dfc9c5a2e39573990ab14994c.png)
+[Contexto 7](../../assets/originals/0e691d4c5f4fd691af8ae1f412e9e95dff8812212b07a1a3f75b9356db9edaf6.png)
+[Contexto 8](../../assets/originals/9e0faa638a970244d4ce0af3c9184b3899ead9488090b29f41c2ca603a3678d3.png)
+
