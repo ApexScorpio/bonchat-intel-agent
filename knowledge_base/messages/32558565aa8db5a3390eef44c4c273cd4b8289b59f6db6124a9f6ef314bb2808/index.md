@@ -411,3 +411,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/508e46c8e744dca1745bc576005ea3493ab3c3aa18d39a65c175490ce399fb5b.png)
 [Contexto 8](../../assets/originals/cb97b4f6e218a5f7c2a250ad0ccd57bfc50106c351db8184f8999892a53c5d1d.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/346c0511bb4bb426fd59896f60c58f08bd6cfe8006020d6e2dc0b3894f4e2e01.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.28 22:05]
+obrigado
+
+Dias, [2026.12.28 22:07]
+boas festas
+
+Carlos Brandão, [2026.12.28 22:07]
+👏👏
+
+Odália, [2026.12.28 22:07]
+Obrigada boa noite
+
+Aline, [2026.12.28 22:07]
+[ Foto ]
+
+Aline, [2026.12.28 22:07]
+Muito obrigada líder.
+Estamos juntos nesta caminhada! A nossa missão é transmitir e ensinar tudo o que aprendemos. Grata por me ter ensinado, para que um dia eu pudesse ensinar.
+
+Andrea Bispo, [2026.12.28 22:11]
+👏👏👏👍
+
+silva, [2026.12.28 22:12]
+Obrigada muito boa noite
+
+Maria, [2026.12.28 22:13]
+[ Foto ]
+
+Maria, [2026.12.28 22:14]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias.
+
+Geovanna Vitoria, [2026.12.28 22:16]
+Boa noite 🙏🏻
+
+Andrea Bispo, [2026.12.28 22:16]
+👏👏👏👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/031cb44886704cbcdb8441fd55573167933f27412dc46120eecce235b56c5b19.png)
+[Contexto 2](../../assets/originals/2b5b9d3afdd90282ba37e533216450a0b120d57c0740dda639871f144b526630.png)
+[Contexto 3](../../assets/originals/6ce257f85ee5045c5674e52ea0673da5e2c908de8b835eda14153a45e71b8594.png)
+[Contexto 4](../../assets/originals/2c38fe141271d960239bc0a491d02a2608920d75254de8b8d51f18ea0fe728a7.png)
+[Contexto 5](../../assets/originals/c11b25291d5a54246d2a21abec32d132a9962540af94379cdfe1d5b8b5272ac4.png)
+[Contexto 6](../../assets/originals/c66d478b215d991285b18af48a5f31fac0426bb974d573826d74a71fc6c37106.png)
+[Contexto 7](../../assets/originals/c60f6e5bfa33b9ab07b5fc246ad49f7d3a7c9846bdd9fee6ffb0c0852ccb0718.png)
+[Contexto 8](../../assets/originals/346c0511bb4bb426fd59896f60c58f08bd6cfe8006020d6e2dc0b3894f4e2e01.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/421139778952a75239476a923fb3041212177ceacf32cad22f89ad4b29562fb3.png)
+
+```text
+Perpétua, [2026.12.28 21:59]
+[ Vídeo ]
+
+barata, [2026.12.28 21:59]
+Reunião motivadora e esclarecedora! Obrigada Theodore 🙏
+
+Perpétua, [2026.12.28 21:59]
+Sou a Perpétua e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Dora, [2026.12.28 21:59]
+Olá boas festa
+
+Adry, [2026.12.28 22:00]
+boa noite.
+boa festas.
+
+Odália, [2026.12.28 22:02]
+Boa festa e um feliz ano novo a todos
+
+Ana Goreti, [2026.12.28 22:02]
+boas festas e um excelente 2027
+
+Regivaldo, [2026.12.28 22:03]
+ótima Reunião obg Theodore
+
+carvalho, [2026.12.28 22:03]
+Obrigada pela reunião
+
+Margarida, [2026.12.28 22:04]
+Excelente 2027 para todos
+
+Gualter, [2026.12.28 22:05]
+Boa noite
+
+Alexandre Souza - Brasil, [2026.12.28 22:05]
+obrigado
+
+Dias, [2026.12.28 22:07]
+boas festas
+
+Carlos Brandão, [2026.12.28 22:07]
+👏👏
+
+Odália, [2026.12.28 22:07]
+Obrigada boa noite
+
+Aline, [2026.12.28 22:07]
+[ Foto ]
+
+Aline, [2026.12.28 22:07]
+Muito obrigada líder.
+Estamos juntos nesta caminhada! A nossa missão é transmitir e ensinar tudo o que aprendemos. Grata por me ter ensinado, para que um dia eu pudesse ensinar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28e438c1087d19407cba5ef1cf27514c1df212253c5d2bcbcc9eef3a043eaa0a.png)
+[Contexto 2](../../assets/originals/41fa342ff5329a44f918c5279bd5e55bb804f70aea810807fc35a2a189edc140.png)
+[Contexto 3](../../assets/originals/14019f94b1a4a73f63ad68e177d5023293c0d42103e1e528a60b5ba9f4748800.png)
+[Contexto 4](../../assets/originals/d270a5d32e8385c8d81a3ea094fe73247310da65d6791f8b7af69390ad05e550.png)
+[Contexto 5](../../assets/originals/5401cef6a9783ed61bc8472a49e6f3098e1fb808c21628d08bf76a8780bd9c5c.png)
+[Contexto 6](../../assets/originals/2c1ba9cb3b9dbe06e3227e5f72e6fdc66f530ec96c507b547db41d821222a91f.png)
+[Contexto 7](../../assets/originals/364172f8bc67600d5ae1b819ca08d06c3c15aad829b42ad4aca5d721ae99dddb.png)
+[Contexto 8](../../assets/originals/421139778952a75239476a923fb3041212177ceacf32cad22f89ad4b29562fb3.png)
+
