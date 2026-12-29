@@ -5705,3 +5705,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/56358548bc493b6ee551a5fac3398e57807a7d992cd3cbbf5443bb88a7df29f9.png)
 [Contexto 8](../../assets/originals/d277d6f1b9b22359160c9dc60b9c1388bfbc651587d40a9a2b5c15a0811c0a29.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/e7b42e1de35471b09113e1836bf10203d8e709dce9d0fe75b69c3d8cd6d68bd7.png)
+
+```text
+Rogério, [2026.12.28 19:42]
+[ Foto ]
+
+Maria, [2026.12.28 19:43]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:46]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:46]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:46]
+Quero agradecer a Timi e ao meu gestor James por mais um reembolso, muito obrigado 💚
+
+TIMI, [2026.12.28 19:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d61d5cb74de46cbfeb76b789409e5a589a378fc54798ce24dee733bf72006f31.png)
+[Contexto 2](../../assets/originals/b77aa5cd136c08ab20ff09106e02328e94cd3398a5705e351adc7f76b85bccf8.png)
+[Contexto 3](../../assets/originals/831a9899b4b88ecceb8c5aaac5ba1252230c45102b2e33cdebfa2f05c26f1329.png)
+[Contexto 4](../../assets/originals/e508f49213c7913171ccf85ff35d2a26b7776c723a17785b18aadece2a26a012.png)
+[Contexto 5](../../assets/originals/579db2d801524bc37bf4efd242400f1ac3a18629d8eac7d6a8a4c92068fa827c.png)
+[Contexto 6](../../assets/originals/55c10144bbc22ba6279643fb5e5931170ea7c0980d724e012a14ec0981aac8c0.png)
+[Contexto 7](../../assets/originals/27925a48553b696813162bb3c7e923c63d78eb4d76325b18b30d26da00fb4853.png)
+[Contexto 8](../../assets/originals/e7b42e1de35471b09113e1836bf10203d8e709dce9d0fe75b69c3d8cd6d68bd7.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/e0fff2626a8bdbe9b8d643b24de3b5897d7ac545c1301405ac0b917390a44615.png)
+
+```text
+TIMI, [2026.12.28 19:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:40]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Maria, [2026.12.28 19:41]
+[ Foto ]
+
+Rogério, [2026.12.28 19:42]
+[ Foto ]
+
+Maria, [2026.12.28 19:43]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d61f0bcc8c9cd4d88645182cffabc8cb5ceec3284bbacef2bbd1879cd0934ba.png)
+[Contexto 2](../../assets/originals/f29e3e365430f62113ce0d5c6996cd70dfb9d8d97a46e8bf2a742caf5b7b7d7d.png)
+[Contexto 3](../../assets/originals/90908f8ea7dfc43d2d7dcf160a0c765dda4e59238314cf8cc64c713037fe931c.png)
+[Contexto 4](../../assets/originals/b61c4ae6789fe7e50d8e2f6e04e3e4c81c3b116b018b7e98221748670b58a290.png)
+[Contexto 5](../../assets/originals/6357b331188aca6c5e8b93b968368f175ce260d3f11b461136dfa20a5d760241.png)
+[Contexto 6](../../assets/originals/1ce76d70a8e14466490bd4088219702e4862115d9dafce638661410094443428.png)
+[Contexto 7](../../assets/originals/aa140d878a5502055dc13ab8ef6ffcdcf7bcc35dc57c09443cf09c3900d8efa5.png)
+[Contexto 8](../../assets/originals/e0fff2626a8bdbe9b8d643b24de3b5897d7ac545c1301405ac0b917390a44615.png)
+
