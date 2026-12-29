@@ -23440,3 +23440,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/afa6c5866c132e838ab6b874767226ef0568526f3b19af5d2c872f282566c3fc.png)
 [Contexto 8](../../assets/originals/2de6e5371fada0d057d57666b7d8fb4a2213838c0d4eeb63bbec5f94db1ddf4e.png)
 
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/c425143d7cc7eb0a6b0acf2df0cbd84f16353cf81b71bc31e5d15645b7e86af6.png)
+
+```text
+Alda, [2026.12.28 10:32]
+Bom dia
+
+Renata, [2026.12.28 10:33]
+Bom dia. Em Portugal não é feriado. Apenas dia 1
+
+renato, [2026.12.28 10:33]
+Bons dias e uma boa semana para todos
+
+Carolina Costa, [2026.12.28 10:33]
+[ Foto ]
+
+Débora, [2026.12.28 10:33]
+conta como férias 😃 só volta amanhã 29/12
+
+TIMI, [2026.12.28 10:34]
+[ Foto ]
+
+TIMI, [2026.12.28 10:34]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c1578758c705057c1a567d74b9b309ff32c776a26ea1e230ca00111b7105008.png)
+[Contexto 2](../../assets/originals/738d1482a6d06d1689efccf4275026bf4da3c8a059ebc2cc5b8e9fa873daac63.png)
+[Contexto 3](../../assets/originals/2187ff164d23fab0e0cde6a290568fe6dc52b42929cea39f0159dd693d4e9eb0.png)
+[Contexto 4](../../assets/originals/79e7c0e16ab7bd3d0c8cffc83d21dd0309976a4579f90de0f801c6abd72af0e7.png)
+[Contexto 5](../../assets/originals/67b5521b8a5bd1932eb07a01f1ffdbc6af988fa1f06bbcef282a418879c66f25.png)
+[Contexto 6](../../assets/originals/2a9efe402bb01c209e6b35670a03eb6f719f6cb9460274433789b787454af207.png)
+[Contexto 7](../../assets/originals/80209ba0c3ff30b3346e97e6570d60dc77dc5f9383df8cc4ba2bc76fe6cd186d.png)
+[Contexto 8](../../assets/originals/c425143d7cc7eb0a6b0acf2df0cbd84f16353cf81b71bc31e5d15645b7e86af6.png)
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/9b03d4f8b0a2e76bf6e0600064fc0cf4196a5ca226357abbbdd20f8fe93dab9b.png)
+
+```text
+Eunice, [2026.12.28 10:29]
+Sim é verdade amanhã já é possível levantar
+
+Lourenço, [2026.12.28 10:29]
+Obrigado
+
+Jameson, [2026.12.28 10:29]
+Bom dia TIMI hoje não tem código né??
+
+TIMI, [2026.12.28 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 10:30]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Fátima Pires, [2026.12.28 10:30]
+Só amanhã é que haverá
+
+Jameson, [2026.12.28 10:30]
+Obrigado
+
+Fabíola Mourão, [2026.12.28 10:30]
+Bom dia hoje é feriado?
+
+Mayara, [2026.12.28 10:31]
+Bom dia 🙌
+
+Alda, [2026.12.28 10:32]
+Bom dia
+
+Renata, [2026.12.28 10:33]
+Bom dia. Em Portugal não é feriado. Apenas dia 1
+
+renato, [2026.12.28 10:33]
+Bons dias e uma boa semana para todos
+
+Carolina Costa, [2026.12.28 10:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c425143d7cc7eb0a6b0acf2df0cbd84f16353cf81b71bc31e5d15645b7e86af6.png)
+[Contexto 2](../../assets/originals/6eb19dcf7187aa1721917fbae5356d5bbee278798b8f4156d17840aee57f5052.png)
+[Contexto 3](../../assets/originals/4e11a1af360ebdc54ef2235372d07f2c767809d21ae7d40703b948a73250b343.png)
+[Contexto 4](../../assets/originals/e92d8ffd80a6be155faf7af48ca816815bbd4594d42a4c23217adbc875c701b6.png)
+[Contexto 5](../../assets/originals/4b8bb05c24111f212da0fb4bd28535235d1251a8766717208ad95c3f9c73a966.png)
+[Contexto 6](../../assets/originals/f5de2da8f47a72bba9b6a7466ee6d0b28ed3b75d54fe03e90560247206186fb7.png)
+[Contexto 7](../../assets/originals/87495d580a6d241e54edba62df41b7ae7cb0d9aaddfc0079a0a230306162e278.png)
+[Contexto 8](../../assets/originals/9b03d4f8b0a2e76bf6e0600064fc0cf4196a5ca226357abbbdd20f8fe93dab9b.png)
+
