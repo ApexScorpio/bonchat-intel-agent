@@ -2523,3 +2523,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c40d3b8052395ded219960c05ac2e9f4013b889e7b8ccabdd5bd384defff5a71.png)
 [Contexto 8](../../assets/originals/a089cc46f51cb0c8c012597e2b12485204bd5dc4c5b2152d9e8aed31ce08413d.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/594761cd60d0c35e3c51ab804dd3599662352e6142aba70f4090569d1fc6de3c.png)
+
+```text
+Susanna, [2026.12.28 10:20]
+[ Foto ]
+
+Pedro, [2026.12.28 10:22]
+[ Foto ]
+
+Pedro, [2026.12.28 10:22]
+[ Foto ]
+
+Pedro, [2026.12.28 10:23]
+[ Foto ]
+
+Pedro, [2026.12.28 10:23]
+[ Foto ]
+
+Pedro, [2026.12.28 10:23]
+[ Foto ]
+
+Susanna, [2026.12.28 10:23]
+Também já preparei 100 USDT na conta TIMI MALL da minha família. Às 12h compra-se o pacote de boas-vindas para novos membros.
+
+Pedro, [2026.12.28 10:23]
+Já recebi com sucesso o capital do benefício dos ténis desportivos de 1800 USDT, bem como os rendimentos de 624 USDT. Amanhã já poderei levantar os fundos. Agradeço ao meu gestor pela ajuda que me deu.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a089cc46f51cb0c8c012597e2b12485204bd5dc4c5b2152d9e8aed31ce08413d.png)
+[Contexto 2](../../assets/originals/ec562a10fdb5d424fe89e8c11b5725a07a916ccdfa75937e162ee513626077da.png)
+[Contexto 3](../../assets/originals/56f5d78a4e514f7a0c8ec4ec19372611d386eac899fe87710a05f5f6721a327d.png)
+[Contexto 4](../../assets/originals/4936de87001e7af8103ffa042fb16e149e82fbaf2addc938ae42127e6ca07ef9.png)
+[Contexto 5](../../assets/originals/2e87bf491984ec11b8628e0638c582903d49337191d75ed8c60528539a7f2220.png)
+[Contexto 6](../../assets/originals/e41c393e0bbdba20a748d607084e6719cdedf058b22da370564b7d70a49aac2a.png)
+[Contexto 7](../../assets/originals/59fbe37bf93e0137380b30dc5607fabbf789f80943ef6f7432d03daf3080510d.png)
+[Contexto 8](../../assets/originals/594761cd60d0c35e3c51ab804dd3599662352e6142aba70f4090569d1fc6de3c.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/b2606222b925820e81dc013417263450aed599aa41578db173256ecb19dc384e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 10:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:06]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Edu, [2026.12.28 10:07]
+[ Foto ]
+
+Edu, [2026.12.28 10:08]
+Mais um investimento feito💪🙏💚
+
+Bernardo, [2026.12.28 10:08]
+alguém me pode dar o link do TIMI mall sff
+
+Carolina Costa, [2026.12.28 10:10]
+[ Foto ]
+
+mariocosta, [2026.12.28 10:13]
+Pede ao teu patrocinador da TIMI
+
+TIMI Mall — Administrador, [2026.12.28 10:15]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Susanna, [2026.12.28 10:20]
+[ Foto ]
+
+Pedro, [2026.12.28 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/594761cd60d0c35e3c51ab804dd3599662352e6142aba70f4090569d1fc6de3c.png)
+[Contexto 2](../../assets/originals/fbaea8dd686fa0bf0050e03fadc86e56c0f10c4e54bf6981fa1e51526eaf46a9.png)
+[Contexto 3](../../assets/originals/7a25c9d0592735959dfbe3e9eb10688f55e51ac87a0705e6d2b1e3bba39c44bf.png)
+[Contexto 4](../../assets/originals/c7dedf2add470fd98ca81e42d1b58f35ca4fcb740f45dfcbee485abc076d453b.png)
+[Contexto 5](../../assets/originals/a8513f2abf4ac7651c62106a74455b1961cc0cc108e5d630a02d4ee7ec6a7c54.png)
+[Contexto 6](../../assets/originals/f2f671f7133ecfad3be8542f206395e1f6962779030e97e985a1ac7a74a0bb5d.png)
+[Contexto 7](../../assets/originals/522cb6afe7160ada4fb96352dde80cc066f6f58b9eb96466970fbc84dc3dd414.png)
+[Contexto 8](../../assets/originals/b2606222b925820e81dc013417263450aed599aa41578db173256ecb19dc384e.png)
+
