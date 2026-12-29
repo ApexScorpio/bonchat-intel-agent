@@ -2279,3 +2279,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e8c4a68d8fadc2df7de17860caaf9dae4d71cc42f9df18f1d7616445d226b52d.png)
 [Contexto 8](../../assets/originals/677e1a3ddeb2520f3477a73294c0942e001636a7077d3866653e6cf2624455a5.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/29d5952e820c65c2e66bbba1e278f735485b0639383777068cf1ea0684c42dbe.png)
+
+```text
+Maria, [2026.12.28 21:14]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:14]
+é No Grupo 68 mano
+
+MORETTO, [2026.12.28 21:15]
+👍👍👍
+
+Naldo, [2026.12.28 21:15]
+boa noite
+
+Maria, [2026.12.28 21:15]
+Hoje ajudei o meu amigo a preparar 100 USDT para primeiro experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar, o meu amigo junta-se à TIMI como parceiro TIMI e basta completar a diferença. 😊
+
+Yolanda, [2026.12.28 21:17]
+???
+colocaram crianças na Timi?
+
+Francisco, [2026.12.28 21:18]
+onde está esse grupo 68?
+
+bruno silva, [2026.12.28 21:18]
+presente
+
+Eunice, [2026.12.28 21:18]
+É normal não estares porque gestores diferentes têm grupos diferentes
+
+edmar, [2026.12.28 21:19]
+estou aqui em
+
+Pedro Tomas, [2026.12.28 21:19]
+estamos na reunião do melhor gestor do ano
+
+Rita, [2026.12.28 21:19]
+Onde e o grupo
+
+kenia semedo, [2026.12.28 21:20]
+estou aqui boa noite
+
+thay, [2026.12.28 21:20]
+Grupo 13
+
+Victor De Avila, [2026.12.28 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/677e1a3ddeb2520f3477a73294c0942e001636a7077d3866653e6cf2624455a5.png)
+[Contexto 2](../../assets/originals/6d6f05a756046acc6ab43577815091b2a9689c1908cd8cb20d7f5f32d77cb156.png)
+[Contexto 3](../../assets/originals/0bdcd244c04e2c9ab60397f9109ca6d79be1148d8674655f96f3c44ca62584eb.png)
+[Contexto 4](../../assets/originals/fa5cbc5da2884b05d6d3fa3cac28ae4a7af6c3ce00d2d78d4d48ce92c9b9b160.png)
+[Contexto 5](../../assets/originals/732b1cce25e1b27d36938dd4d5fae078e15963efe1cbbd573a41c41cb89d321c.png)
+[Contexto 6](../../assets/originals/865f1c714bea52c5ffe16aaa8bad421d09896a5aa30b5ae7a341fe0883956621.png)
+[Contexto 7](../../assets/originals/f3ecc50a3d8a171ccf5305ec009c033a1a70d36581c03532bba9d613d2695ce1.png)
+[Contexto 8](../../assets/originals/29d5952e820c65c2e66bbba1e278f735485b0639383777068cf1ea0684c42dbe.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/6350ad96d72cce7c1e5905fa18a9d3247788398965fa31f431385fdbddacfe42.png)
+
+```text
+vitorino, [2026.12.28 21:13]
+ja
+
+Marta pereira, [2026.12.28 21:13]
+boa noite  a todos
+
+Cátia, [2026.12.28 21:13]
+hoje não há codigo ainda
+
+vihmorais, [2026.12.28 21:13]
+não mandaram ainda
+
+rodolfo, [2026.12.28 21:14]
+Boa noite família TIMI
+
+Cátia, [2026.12.28 21:14]
+amanhã
+
+Edivan Nascimento, [2026.12.28 21:14]
+👽
+
+miranda, [2026.12.28 21:14]
+ainda não disseram
+
+Marta pereira, [2026.12.28 21:14]
+boa noite a todos
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:14]
+Esperando a reunião começar...
+
+Emy, [2026.12.28 21:14]
+400,mill
+
+Maria, [2026.12.28 21:14]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:14]
+é No Grupo 68 mano
+
+MORETTO, [2026.12.28 21:15]
+👍👍👍
+
+Naldo, [2026.12.28 21:15]
+boa noite
+
+Maria, [2026.12.28 21:15]
+Hoje ajudei o meu amigo a preparar 100 USDT para primeiro experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar, o meu amigo junta-se à TIMI como parceiro TIMI e basta completar a diferença. 😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22266583810a09e610ef7c1c11b50c6701c61ed884dde52124b33473f507c19e.png)
+[Contexto 2](../../assets/originals/824915e497949caae60b14b515ba4e0ebf19aba02e20a3bc4f0219c7ac4a65fd.png)
+[Contexto 3](../../assets/originals/ad097b1dc6625165fbd7692d1f04d4d7757684f505aadaffae2bc0a9b89c2dae.png)
+[Contexto 4](../../assets/originals/5f6b5e5b585dadef8daade4f5015a43595c5393897c7a21df69cb2d29fe21e1a.png)
+[Contexto 5](../../assets/originals/b032401f89e8ff8977051fa0760ebbadc4c242caa0fc5ecf152f7342bdb138bd.png)
+[Contexto 6](../../assets/originals/55ff373a17fca2a318bce76390832283a7ed39999fdf94a0f7c9b2966bc259dc.png)
+[Contexto 7](../../assets/originals/8f34991546b20f6b8e0c35c87a1dc2d0371649e8d3230b6296a54f151ececbb8.png)
+[Contexto 8](../../assets/originals/6350ad96d72cce7c1e5905fa18a9d3247788398965fa31f431385fdbddacfe42.png)
+
