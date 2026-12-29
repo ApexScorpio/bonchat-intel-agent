@@ -8458,3 +8458,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6dbc0e4a0794e32baa5ddb83d2e120a192e89992d7ecf74802f3007a63e9f724.png)
 [Contexto 8](../../assets/originals/404982b85c5548d62360e0d13bdab3feddcada3ce827339b5985f4051954c90e.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/4299aa72a186f9967078fe07d9729c089c943e6ba325bfc56fdf10b1a43a8902.png)
+
+```text
+TIMI, [2026.12.28 15:21]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+TIMI, [2026.12.28 15:26]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:26]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+ana martins, [2026.12.28 15:27]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+ana martins, [2026.12.28 15:27]
+[ Foto ]
+
+ana martins, [2026.12.28 15:27]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/404982b85c5548d62360e0d13bdab3feddcada3ce827339b5985f4051954c90e.png)
+[Contexto 2](../../assets/originals/191bf0c10a9b05ee845e93d79f54df2d95e6c59f4f9bfb14a343fe058987ab95.png)
+[Contexto 3](../../assets/originals/6b3681ada295af1511c97f1267c27f58d56d1408c771b796e148657a03b51bba.png)
+[Contexto 4](../../assets/originals/47125b5f62ca2430b6fa65c356a058edef3bc36cd40f1e4af69451870b8b2ade.png)
+[Contexto 5](../../assets/originals/6269a9c6f724450af0ba6f258679cadd7ac8f3ab4a988130d99eea61b03ea2e1.png)
+[Contexto 6](../../assets/originals/d40964249de90aaba44b1638ffae18b0961c8cef3b1c5bf665ae0a3d8c088fdf.png)
+[Contexto 7](../../assets/originals/d4b3b71416217f9f269eccc6494712f6394b7963ddf19bb28dfc5cb1753be9a0.png)
+[Contexto 8](../../assets/originals/4299aa72a186f9967078fe07d9729c089c943e6ba325bfc56fdf10b1a43a8902.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/583a600a69599878c992f64e0bb3aee325533b7ea4a65b38fa11d4c63fd2d54c.png)
+
+```text
+Moon Anika, [2026.12.28 15:19]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+TIMI, [2026.12.28 15:26]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:26]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+ana martins, [2026.12.28 15:27]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4299aa72a186f9967078fe07d9729c089c943e6ba325bfc56fdf10b1a43a8902.png)
+[Contexto 2](../../assets/originals/71bb42c0f9fca21b9ba6216cb86a4629819eba8a1b94560b27e212effcdbfc54.png)
+[Contexto 3](../../assets/originals/134b19e5b6974137c6e65e6176f93e51f7211868e845dd09745e927217580438.png)
+[Contexto 4](../../assets/originals/30140c5c10b6ebfe956f6739dc4cf3aac8973f33a155ef9855fb42167eb83271.png)
+[Contexto 5](../../assets/originals/5daeaa76cbd04a4a3f77a48c10f77791ed41e8b534711b11b675ccc471cb6ff8.png)
+[Contexto 6](../../assets/originals/ea0ace84107f5074ad57b1b72400ba3817958e70604331eee5be93f670d96831.png)
+[Contexto 7](../../assets/originals/6f863d7c2bd304414d41521a735de1c68535ba35116b27406ec0f85f3b5b4c97.png)
+[Contexto 8](../../assets/originals/583a600a69599878c992f64e0bb3aee325533b7ea4a65b38fa11d4c63fd2d54c.png)
+
