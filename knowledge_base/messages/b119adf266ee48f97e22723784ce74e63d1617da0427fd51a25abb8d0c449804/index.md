@@ -446,3 +446,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7816c8ca969c18378d0beda683a9fdb0496c438506a80899517bf6b67a0e075.png)
 [Contexto 8](../../assets/originals/80c1bae2bd2d6ec6a9527b2e1707fc74a55f0c0af0d39f58963e450a14fdd973.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/a250d449bfded12e0477d74d8bd1145ea14ed46501522019202c91bc70544551.png)
+
+```text
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+### 📈 Plano de Crescimento TIMI
+
+🥇 Elite S
+
+* 5 membros diretos L1 com equipamento T3 ou superior.
+
+* Recompensa: 780 USDT.
+
+* Bónus de apoio à equipa: até 1.000 USDT.
+
+👑 Elite SS
+
+* 5 membros diretos L1 com equipamento T4 ou superior.
+
+* Recompensa: 2.175 USDT.
+
+* Bónus de apoio à equipa: até 2.500 USDT.
+
+🎯 Objetivo: Crescer, desenvolver a equipa e ajudar os membros a criar as suas próprias equipas.
+
+Neves, [2026.12.28 22:14]
+[ Foto ]
+
+Maria, [2026.12.28 22:14]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias.
+
+Cátia, [2026.12.28 22:21]
+[ Vídeo ]
+
+Cátia, [2026.12.28 22:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83c69d639826b0b3d37e23867fd31d9f2397614f12b675f4634fb132ac25beae.png)
+[Contexto 2](../../assets/originals/d523402aea33de6c16dd379a09d8e441de9bd67be76c32b12e2c11f7dcd07cc6.png)
+[Contexto 3](../../assets/originals/1c7a489d0f7038ffbfa5e5cfff334039ca23da378949f6affbcbb326fa1271d3.png)
+[Contexto 4](../../assets/originals/815bb4bf92da7f55972a455755bc2dd94a51588d3e953248e785b07c42960935.png)
+[Contexto 5](../../assets/originals/af4bddd6038cc54ddabe50fe47387c639f3fc1cabde872b9b114feb53f4b1856.png)
+[Contexto 6](../../assets/originals/f8067cc6ede8f290520ad94bc62a80975f5ceea52ee995bc1deeb95c0053fa90.png)
+[Contexto 7](../../assets/originals/4bb732d5cc996f5d8505850bd9799a67dbac466b9ba7ab0a4f069335b2294227.png)
+[Contexto 8](../../assets/originals/a250d449bfded12e0477d74d8bd1145ea14ed46501522019202c91bc70544551.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/ccfdd70080663f207748d854ca87a9267c0b374e19a0ffd65f64396c318010f9.png)
+
+```text
+Andrea Bispo, [2026.12.28 22:13]
+[ Foto ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+### 📈 Plano de Crescimento TIMI
+
+🥇 Elite S
+
+* 5 membros diretos L1 com equipamento T3 ou superior.
+
+* Recompensa: 780 USDT.
+
+* Bónus de apoio à equipa: até 1.000 USDT.
+
+👑 Elite SS
+
+* 5 membros diretos L1 com equipamento T4 ou superior.
+
+* Recompensa: 2.175 USDT.
+
+* Bónus de apoio à equipa: até 2.500 USDT.
+
+🎯 Objetivo: Crescer, desenvolver a equipa e ajudar os membros a criar as suas próprias equipas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a250d449bfded12e0477d74d8bd1145ea14ed46501522019202c91bc70544551.png)
+[Contexto 2](../../assets/originals/9ed108582b5eb5ee3f3b56ebdb461a00e89ab2c591328eb36c9801167d37c5a2.png)
+[Contexto 3](../../assets/originals/90fb2ec042bd784f13d2d9e5df1ec3022d310551a9b3919be510ee03ef09c141.png)
+[Contexto 4](../../assets/originals/93e0e21fe3fdee190b7a5b4414175fd37667163a7be80fe5414abd5da9c035c4.png)
+[Contexto 5](../../assets/originals/b8b2ca52846a36e9b67b58c3d674e59d7f3afadb031d40f25047f28af9e08082.png)
+[Contexto 6](../../assets/originals/40f62cb7d2d4124fd84b046ce8a4bea489fd47dde654ad3d08a8608561c42990.png)
+[Contexto 7](../../assets/originals/fea7770254429dcd0d94c44161e7e5a536a9d9af8f2a90bd1553c64f413e84f8.png)
+[Contexto 8](../../assets/originals/ccfdd70080663f207748d854ca87a9267c0b374e19a0ffd65f64396c318010f9.png)
+
