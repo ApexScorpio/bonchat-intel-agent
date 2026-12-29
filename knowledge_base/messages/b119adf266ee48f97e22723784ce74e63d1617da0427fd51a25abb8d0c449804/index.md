@@ -6382,3 +6382,80 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/f8ca778cf1661dd185a1f9137ffb522927fe3662e13c18a10ab2c00b229ebbd1.png)
 [Contexto 11](../../assets/originals/42c04f2f8a8224a948801273d53e2f258876117804441a486e549218d52885a4.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/f7e8f627c273c81db59f5008a1a2b157bef47ec10deca6cf8ba067a246c10aa9.png)
+
+```text
+marcinha do litoral sp, [2026.12.28 18:56]
+[ Foto ]
+
+Tiago, [2026.12.28 18:56]
+[ Foto ]
+
+Tiago, [2026.12.28 18:56]
+A preparação da experiência do equipamento T4 do meu amigo está concluída. Os 100 USDT já estão prontos!
+
+Miguel, [2026.12.28 19:01]
+[ Foto ]
+
+Miguel, [2026.12.28 19:01]
+Consegui ajudar o meu amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI.
+
+Yolanda, [2026.12.28 19:02]
+parabéns
+
+Miguel, [2026.12.28 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42c04f2f8a8224a948801273d53e2f258876117804441a486e549218d52885a4.png)
+[Contexto 2](../../assets/originals/84a870f15c43876d5f0d1c0d11a65c50af5dba4f60d297cafbb1e17d5d92baec.png)
+[Contexto 3](../../assets/originals/0562d43ff91e84efd20ce80d3cf0168fbf78a8f3bd7bd428e9e2e7e305b07054.png)
+[Contexto 4](../../assets/originals/951b1ea38a5d6db46ea73ae18aec3b06306e0af66d353fd400341c31beed0085.png)
+[Contexto 5](../../assets/originals/325663d511cafb3760c5d426c370b2dd59b452f0927f7c24147745d667f850ce.png)
+[Contexto 6](../../assets/originals/fa88b389978d94256e73674343381c2d73e131dff07e250dc179a7c80eb5feba.png)
+[Contexto 7](../../assets/originals/7d3ad552d0519ca1a772fc6de52fe03694ce713c572f5c3777dd38eae6442180.png)
+[Contexto 8](../../assets/originals/f7e8f627c273c81db59f5008a1a2b157bef47ec10deca6cf8ba067a246c10aa9.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/4f34b8be8d9becb8e9d2cdd9af483f2c34888101f679d74a156dbdeafb75f11d.png)
+
+```text
+Júlia, [2026.12.28 18:50]
+[ Vídeo ]
+
+Júlia, [2026.12.28 18:50]
+Loja de retalho
+
+Nome: ISABELE QUINTAO (TIMI-NO.1242)
+
+Endereço Google: https://maps.app.goo.gl/wtpJZJZVax8hAQVXA
+
+Região: Brasil
+
+Tiago, [2026.12.28 18:51]
+A este ritmo é realmente muito rápido. Há poucos dias ainda vi menos de 1200 lojas parceiras.
+
+Denis Cabral, [2026.12.28 18:54]
+[ Foto ]
+
+marcinha do litoral sp, [2026.12.28 18:56]
+[ Foto ]
+
+Tiago, [2026.12.28 18:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7e8f627c273c81db59f5008a1a2b157bef47ec10deca6cf8ba067a246c10aa9.png)
+[Contexto 2](../../assets/originals/53025bb0f8e8cde11b057bb8ccc95ab296d04bdeeb35f6757da3fb331171b16e.png)
+[Contexto 3](../../assets/originals/b7086c414f40fab537e245bec15c85d36f27bf9960ec6c4ee004c4b09f1348be.png)
+[Contexto 4](../../assets/originals/c5e42a4020d3201443c6499f78dac29c258f80ccdd772e0c2bc1685b00f5b51c.png)
+[Contexto 5](../../assets/originals/58e9adb5b1b9ab8b0e019d862dfca9794f1adb6b8f521c7a8561375712806ab7.png)
+[Contexto 6](../../assets/originals/14bdcc9c7367617085163e5e2def901d9b55b764523096dab4d6c7621b6e8aea.png)
+[Contexto 7](../../assets/originals/8f48293fd037225b66ac1c1af5ce0e4f0fa795501f5519fa63ac45f827b4b168.png)
+[Contexto 8](../../assets/originals/4f34b8be8d9becb8e9d2cdd9af483f2c34888101f679d74a156dbdeafb75f11d.png)
+
