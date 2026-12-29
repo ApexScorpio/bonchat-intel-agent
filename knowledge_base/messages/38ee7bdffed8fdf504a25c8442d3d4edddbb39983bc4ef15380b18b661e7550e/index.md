@@ -14173,3 +14173,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bcaedc27393131463deb6e69e62416e4a50a02e5b42020bed9888ca5d882f298.png)
 [Contexto 8](../../assets/originals/3464da8ceb731fefc66574c2d2598d806bc318e0f1b2ac7426fb36781bd3b8c0.png)
 
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/f061f1b00cde279f512665e9338d72ca48dca7de69130efef722b8ddc99f59e2.png)
+
+```text
+Raquel Raimundo, [2026.12.28 14:40]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/348b2470f82fe390cfe33c29d33635baf09c0a2639d6dd10fd48f3bd07ecd799.png)
+[Contexto 2](../../assets/originals/2e5079583307da251eef8d7705155d550f65afc25021c732b7f938ede73b9833.png)
+[Contexto 3](../../assets/originals/c45a406ffab941ba481ee1aceb34f08a2570c694e87b4edcfd8cc395e3355bae.png)
+[Contexto 4](../../assets/originals/18a4b4496fb03f58bed0024a212d6b57970ffb2ab1effe5fd6ee0dedfe5e5461.png)
+[Contexto 5](../../assets/originals/0590bf5bdb1bbec4e2e730b86c59cdd38e4747523db9a73d31e1c20e40f14781.png)
+[Contexto 6](../../assets/originals/d064db1435c43bd0e8f47e9edd693e0235df2c41ac614554b270f0b67286a71a.png)
+[Contexto 7](../../assets/originals/faf795d0537df8485bb0d6b8381bd7d0dc1ad4da5bb60541fbf9632022799e08.png)
+[Contexto 8](../../assets/originals/f061f1b00cde279f512665e9338d72ca48dca7de69130efef722b8ddc99f59e2.png)
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/61760e3decfb9fa5d1ad2dfcfe1fb7934476013639e02a4d770696f2036e1a14.png)
+
+```text
+Cristina, [2026.12.28 14:37]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:39]
+Dia do Natal com muita paz no coração, muito amor e gratidão a Deus primeiramente.
+Realizamos mais um ano de Natal solidário em Moçambique 🇲🇿,
+Um das melhores coisas que faço na minha vida é quando cumprimos missões, esse Natal solidário teve a participação da empresa TIMI 💚
+Toda a minha gratidão ao meu marido Rui Raimundo ( Parceiro TIMI ) que como todos os anos, abraça essa causa comigo, esse ano foi com a ajuda da TIMI 🙌🏽.
+Com certeza fez toda a diferença  na vida de centenas de crianças.
+Que Deus em sua infinita misericórdia abençoe esse povo tão sofrido 🙏🏼
+
+
+
+#africa #mocambique #natalsolidario #timi #jesus
+
+Raquel Raimundo, [2026.12.28 14:39]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a297eee6ce56dea0493285790eadb12db29e26435a360c88a2fdefe1689a861.png)
+[Contexto 2](../../assets/originals/897cad86789030c4117f1ad1d62730805ba8bc9d052116b5337fd30132e48dab.png)
+[Contexto 3](../../assets/originals/bd8ce3ec1b2ee90f2c5b502dfde78edb1d750f5f424ec21542f6c8f8dd25de02.png)
+[Contexto 4](../../assets/originals/ccd57e17eaf663c2c4fd8889ce23d493c829446459aa8bfa7d9948b4e6b9deb2.png)
+[Contexto 5](../../assets/originals/c0174f6baad31703e256ccb35326182cecf8716817a31cf4c9a961f613d910b8.png)
+[Contexto 6](../../assets/originals/d331cfab5a2ef69b97d2daaa6ebd241dfb4b6dbc46eb00e943446c88595b8db5.png)
+[Contexto 7](../../assets/originals/5e4d0ee799c525bd31b90a06b9d16a850ee45b7efe3d1b0dfe67ae41fedc4ee7.png)
+[Contexto 8](../../assets/originals/7403b4d1dca9fb4844539fb415b2b738993be44c19cd017ffe06f36afa7b7c28.png)
+[Contexto 9](../../assets/originals/61760e3decfb9fa5d1ad2dfcfe1fb7934476013639e02a4d770696f2036e1a14.png)
+
