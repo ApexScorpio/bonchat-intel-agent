@@ -340,3 +340,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/29e2df0a865d7b9549b5177bc36c73bac224a7deee3505f7bf8959fc1ca8860b.png)
 [Contexto 8](../../assets/originals/07d618c794c8727a35d23c65b2871d0f756065eecc2bb8cbbad92d5f8ec11e47.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/a1368a156ab85d5e8a1edf17c64fc8b398915bdf42811ba377a8ffe0c94b4b2f.png)
+
+```text
+Neto, [2026.12.28 20:38]
+[ Foto ]
+
+Neto, [2026.12.28 20:38]
+[ Foto ]
+
+Isabel FN😍, [2026.12.28 20:38]
+123456
+
+Neto, [2026.12.28 20:38]
+tenta 123456
+
+Neto, [2026.12.28 20:38]
+a minha é 4 dígitos
+
+Ferreira, [2026.12.28 20:42]
+Boa noite e continuação de boas festas.
+
+Hilda, [2026.12.28 20:55]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:59]
+Hoje é feriado, não é possível levantar fundos. Aguardem até amanhã de manhã para poderem levantar os fundos.
+
+Cardoso, [2026.12.28 21:11]
+Hoje é feriado ?
+
+Cardoso, [2026.12.28 21:11]
+onde?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.28 21:11]
+são férias de empresa
+
+RPM, [2026.12.28 21:13]
+🤣🤣🤣🤣
+
+Andrea Bispo, [2026.12.28 21:20]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6f2e82e675468afebcbb9f5adadc41f1fb0014eb889fed5ff1eb5c68697e138.png)
+[Contexto 2](../../assets/originals/32fb4f570ff4f73aacfca4f580f6819fd48d7077df652a35a14a9e70d2bfd565.png)
+[Contexto 3](../../assets/originals/304c71c951d0e33d64427dbdddd558930ec6ae5ccc31fe1324776e9896696e17.png)
+[Contexto 4](../../assets/originals/806af1d4e831137a0263236fbd8197a6fd71127f4e215e2a95d3727ce76980a8.png)
+[Contexto 5](../../assets/originals/cda91e1176bf7bd44f88884be0ef99ec5dbf230324fe746be1cbb8f264085555.png)
+[Contexto 6](../../assets/originals/69c8c6953426549db9c94aa45f188b9c57e8ec53143c1df5e0d54f633c2b6339.png)
+[Contexto 7](../../assets/originals/871d93c01949004e8b71e85a0212e2b5f2f363bc222641052aa7541f7df922bb.png)
+[Contexto 8](../../assets/originals/a1368a156ab85d5e8a1edf17c64fc8b398915bdf42811ba377a8ffe0c94b4b2f.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/475aadd7f7cc55d5268f8c472ecc782ccd5d9c460678b7c3151c4a12fada3f1f.png)
+
+```text
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Silva, [2026.12.28 20:34]
+Boa noite
+
+Francisco, [2026.12.28 20:34]
+[ Foto ]
+
+Renato, [2026.12.28 20:36]
+Boa noite
+
+Renato, [2026.12.28 20:36]
+Preciso da senha de transação?
+
+Neto, [2026.12.28 20:38]
+[ Foto ]
+
+Neto, [2026.12.28 20:38]
+[ Foto ]
+
+Isabel FN😍, [2026.12.28 20:38]
+123456
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1368a156ab85d5e8a1edf17c64fc8b398915bdf42811ba377a8ffe0c94b4b2f.png)
+[Contexto 2](../../assets/originals/22b47300545c736a6365c4f6e64390f5471b7682ac970b725b2f37c5864f5148.png)
+[Contexto 3](../../assets/originals/ccf7670fce4d98b27f05eab5b323e719e18a461d5b475b7b87260f8f7ad01d91.png)
+[Contexto 4](../../assets/originals/e35927dd95c3880c8d0b4c06ec1450056af05c303eb33d67473f7f2c298619c4.png)
+[Contexto 5](../../assets/originals/f45ed6be2903270a707d7f0484bf6b8ebe4979527388e54831458fa3818063a8.png)
+[Contexto 6](../../assets/originals/9224f43e8e18267a5c24a462328a6a99d1be8b88dea7b70ddba359cfb77c5d55.png)
+[Contexto 7](../../assets/originals/2994f60fbd334d7c3a836869663cbb40945681a992e4396c69ffdb9cc36ac19a.png)
+[Contexto 8](../../assets/originals/475aadd7f7cc55d5268f8c472ecc782ccd5d9c460678b7c3151c4a12fada3f1f.png)
+
