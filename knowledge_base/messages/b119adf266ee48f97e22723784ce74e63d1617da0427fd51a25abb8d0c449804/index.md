@@ -8880,3 +8880,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6023519f1aa583ccb8d7b7de543459cc92ec74900764086ef8186e9bebe3b2aa.png)
 [Contexto 8](../../assets/originals/3b1c33db97b05362aad4b92985125320b25a00546f62059c7b02f4c7cc1585e1.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/cbcc447540d476395de67a7682e0282491929df0cb517f483539c136a2fed729.png)
+
+```text
+Lilian, [2026.12.28 16:19]
+nem eu consegui
+
+Selma Paz, [2026.12.28 16:19]
+Tudo è importante 😧
+
+Joaquim, [2026.12.28 16:19]
+hoje não á código??
+
+Cardoso, [2026.12.28 16:19]
+certo
+
+Ivoneide, [2026.12.28 16:19]
+já foi
+
+NadiyaR, [2026.12.28 16:19]
+[ Foto ]
+
+Stéphanie, [2026.12.28 16:19]
+[ Foto ]
+
+CarlosVarela, [2026.12.28 16:19]
+esses ok são todos de propósito! quem o faz sabe porquê. já foi pedido para que não o fizessem!
+
+Neves, [2026.12.28 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ce2f71a47b2aad40c3d354ee6a3d95a25838997514baab1de5d9f74ba92f3be.png)
+[Contexto 2](../../assets/originals/bcf47b48af0617c6155e4abfd5276996706859aeacd73940047bb31ec13900f6.png)
+[Contexto 3](../../assets/originals/bce6063369d23abf8732a4e9960c903d3ff820fdb4f5a7b51027e74abc985d32.png)
+[Contexto 4](../../assets/originals/15e83c252f2c723bb0806414b83e303af80ac05b026b73f8312f743d9903b822.png)
+[Contexto 5](../../assets/originals/6bf200491dc516d1c6757ccf2c2dbc9f5932047286fcc33261bfc9292bc9b458.png)
+[Contexto 6](../../assets/originals/d3b044fe1c4f95e96d24f40b2259d416a66a3ee11790aa72f47d2ba8f9842ee7.png)
+[Contexto 7](../../assets/originals/ebb5e0db074904e245e2f4e795f6ed2b87ac1ec87c85e957cd20a478d83a61bd.png)
+[Contexto 8](../../assets/originals/cbcc447540d476395de67a7682e0282491929df0cb517f483539c136a2fed729.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/963b9902a65286b88cd92e728a3207dc8b652f60818c1b011424a20201c0148e.png)
+
+```text
+Andreia B., [2026.12.28 16:18]
+[ Foto ]
+
+Carol, [2026.12.28 16:18]
+não consegui também
+
+Cardoso, [2026.12.28 16:19]
+brem os olhos
+
+rodrigues, [2026.12.28 16:19]
+Esgotado possas parem com os ok para depois tiram tela na mesma
+
+monica, [2026.12.28 16:19]
+que raiva
+
+Vitorino, [2026.12.28 16:19]
+sim mas também nao ha necessidade disto
+
+Marquinhos95, [2026.12.28 16:19]
+@Vitorino disse tudo
+
+Lilian, [2026.12.28 16:19]
+nem eu consegui
+
+Selma Paz, [2026.12.28 16:19]
+Tudo è importante 😧
+
+Joaquim, [2026.12.28 16:19]
+hoje não á código??
+
+Cardoso, [2026.12.28 16:19]
+certo
+
+Ivoneide, [2026.12.28 16:19]
+já foi
+
+NadiyaR, [2026.12.28 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbcc447540d476395de67a7682e0282491929df0cb517f483539c136a2fed729.png)
+[Contexto 2](../../assets/originals/816f22d8199be00337321babf9043e89fab970ad132dfd877822ed92a0f4d550.png)
+[Contexto 3](../../assets/originals/dfe386510a831881f78ebadf1c03693fd23f9e7721a386ccff32cb360ec1e747.png)
+[Contexto 4](../../assets/originals/22a202688241a95cbfa1951c429a7caeb7652ede09e2caca2bff60b4e39cd8c2.png)
+[Contexto 5](../../assets/originals/5828aad03a618053f28b39ce5770db85e88622662b5a9e38df0a19aa83256d86.png)
+[Contexto 6](../../assets/originals/ee100a84cd9a5cf9f1567ffdf4d1e62a5df6191a5c12d6b7f448b8831a6a211d.png)
+[Contexto 7](../../assets/originals/e167d5bfb612107e8abff9eb6b595e5af881528c1409a05e3ab26de121c35500.png)
+[Contexto 8](../../assets/originals/963b9902a65286b88cd92e728a3207dc8b652f60818c1b011424a20201c0148e.png)
+
