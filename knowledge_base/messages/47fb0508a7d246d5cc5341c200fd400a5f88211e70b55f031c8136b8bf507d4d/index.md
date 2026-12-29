@@ -6560,3 +6560,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07066078fba7f7a6ac42a92ff9d95790a65786d993e82b95a4677614a065051e.png)
 [Contexto 8](../../assets/originals/a7b42c6891e9b535bf13900d63fe3bb6654054eca5dfda745b1c9e152ec5bc41.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/c745463ec6697066942a74cf8334d523f08e07c5ee53da998de002cf3ba0400b.png)
+
+```text
+susana, [2026.12.28 20:37]
+[ Foto ]
+
+Caetano, [2026.12.28 20:37]
+Boas
+
+wander paquete, [2026.12.28 20:38]
+boas.
+
+miguel silva, [2026.12.28 20:38]
+boas
+
+Tati, [2026.12.28 20:38]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Silvia Marjineanu, [2026.12.28 20:39]
+[ Foto ]
+
+Paula Ferreira, [2026.12.28 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8873c4e17d2cff693f92b4f137e130fee46337582ad2021d9d4884969cde90a0.png)
+[Contexto 2](../../assets/originals/094fe3ed4a171c35ff4c24c874a919cfe4668fdbc13b0159c3e9b9ae3630afe6.png)
+[Contexto 3](../../assets/originals/2e2cbf352385ff1dc5044329e537d6649221d64d9d35b264da1a67946c259b00.png)
+[Contexto 4](../../assets/originals/dd56d5e50c1b8311a3385fff73a6f5302d4e20aa6b91e4940acf17ace9b89de7.png)
+[Contexto 5](../../assets/originals/156c14abc21e378d0110d876cb270c115d70b882a4102e0723e02b1a3c728fa9.png)
+[Contexto 6](../../assets/originals/fc0655d324c0e62045a395cc395da8f50f61f594697017e082ee24135cc5e52e.png)
+[Contexto 7](../../assets/originals/cd2af70ec916f440b4630d7b9ea139d75118eefa4152b881431cf8022ebf2c21.png)
+[Contexto 8](../../assets/originals/c745463ec6697066942a74cf8334d523f08e07c5ee53da998de002cf3ba0400b.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/c76240405e40937acfa4e409f284ea79e94c47e54e8696e79958e9b4fa391016.png)
+
+```text
+Helia Correia, [2026.12.28 20:36]
+presente
+
+Ana Mar, [2026.12.28 20:36]
+[ Foto ]
+
+pedrini, [2026.12.28 20:37]
+presente
+
+susana, [2026.12.28 20:37]
+[ Foto ]
+
+Caetano, [2026.12.28 20:37]
+Boas
+
+wander paquete, [2026.12.28 20:38]
+boas.
+
+miguel silva, [2026.12.28 20:38]
+boas
+
+Tati, [2026.12.28 20:38]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Silvia Marjineanu, [2026.12.28 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4629975eec70b586e0a2ac58937d993cf96daa253c9c57b9073f6a4613079772.png)
+[Contexto 2](../../assets/originals/2cd66f61d267d94d742eb527d04f2ed128dd5da5dd4e7929bb7be67fba382b79.png)
+[Contexto 3](../../assets/originals/2adec25abd52d6d7abc52979c06442ebf3650a2b0e18d6a86daab6dce9ecb47d.png)
+[Contexto 4](../../assets/originals/019a926cb665b406e01710cf76151e0b5f1dc26bd2c845e10eb6f8261b5db390.png)
+[Contexto 5](../../assets/originals/5020fc4b10ff01f122e3510f77a6f1158e8217dba2813c12bddea3fa7415e7f2.png)
+[Contexto 6](../../assets/originals/3031e7d953d5bff3ddd777d976b51972cb364dcbaa705f858fff99e62563f80c.png)
+[Contexto 7](../../assets/originals/36a514541d139b8d75f25bef668458998d055ae952550310d3d2561c0a3f32a4.png)
+[Contexto 8](../../assets/originals/c76240405e40937acfa4e409f284ea79e94c47e54e8696e79958e9b4fa391016.png)
+
