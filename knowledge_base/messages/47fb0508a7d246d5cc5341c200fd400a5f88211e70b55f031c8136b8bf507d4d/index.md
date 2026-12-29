@@ -10460,3 +10460,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b4d2a8fcd724930506dbf3861cbf35309da7e9b108518f2327fd682e91b5c679.png)
 [Contexto 8](../../assets/originals/ff038cda9227fcda5b6e45fc9ce81324b2f937bb797011a9ab6dc54c5f47b9a3.png)
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/c3dd328ce694baf67afb8f81d8199d4a47f9f0e60b29a294c6b66145019f2ac8.png)
+
+```text
+Moon Anika, [2026.12.28 10:22]
+[ Foto ]
+
+Moon Anika, [2026.12.28 10:23]
+[ Foto ]
+
+Susanna, [2026.12.28 10:24]
+[ Foto ]
+
+Moon Anika, [2026.12.28 10:24]
+Sou a Moon Anika e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+rosa, [2026.12.28 10:25]
+bom dia
+
+Susanna, [2026.12.28 10:27]
+Também já preparei 100 USDT na conta TIMI MALL da minha família. Às 12h compra-se o pacote de boas-vindas para novos membros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff038cda9227fcda5b6e45fc9ce81324b2f937bb797011a9ab6dc54c5f47b9a3.png)
+[Contexto 2](../../assets/originals/e2626ab832180b2ba9b6ca3868726e4ca16ab77a6fe58f586302996350db2a43.png)
+[Contexto 3](../../assets/originals/8190b7257f409efd76f622e068678d6ca3409cd9799898c972fac557d6832404.png)
+[Contexto 4](../../assets/originals/25de5461fea19e29772a7a879b57304a19520950cfb592600b2d3fa69564a02b.png)
+[Contexto 5](../../assets/originals/a81569361e53fffb7e8e753c00b0cab5999e092015af561696e96de142018271.png)
+[Contexto 6](../../assets/originals/24168addc89da4e7b7c50ea5e694398bc49966aefcec0db9603f2f17d3ee9d22.png)
+[Contexto 7](../../assets/originals/7cace0d31d081e96086d1abfd7e24507e99cd5610977dfff9e76c8ffa4818d93.png)
+[Contexto 8](../../assets/originals/c3dd328ce694baf67afb8f81d8199d4a47f9f0e60b29a294c6b66145019f2ac8.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/7e73da2451d09254d839e3c43ce24d7deb8a73dc3e8acc2f1f55aabe0faa7aff.png)
+
+```text
+Moon Anika, [2026.12.28 10:15]
+Convidei um amigo a comprar o equipamento T4 e a juntar-se à TIMI como parceiro TIMI.
+
+Rutinha, [2026.12.28 10:19]
+Bom dia
+
+Josiana, [2026.12.28 10:19]
+bom dia
+
+Frank, [2026.12.28 10:19]
+ola bom dia família TIMI
+
+Ediney007, [2026.12.28 10:21]
+bom dia
+
+Moon Anika, [2026.12.28 10:22]
+[ Foto ]
+
+Moon Anika, [2026.12.28 10:22]
+[ Foto ]
+
+Moon Anika, [2026.12.28 10:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bfcb9ec46b042f7357b3983ee3b598bcb33eb716c4d4cc00bf35f5571d54aa4.png)
+[Contexto 2](../../assets/originals/0e1a5136b4969499c7e9a0c2961798b0a83e5d7a44f0a919c456482847a843c2.png)
+[Contexto 3](../../assets/originals/dc3e0b9006bfc00654998602c2ed0c6d0f6f00ba1b1e2486f2374c537541f706.png)
+[Contexto 4](../../assets/originals/47804ddf6750ccf92c190146ae3e899ee67d43dadb9d3b0372b735960f62e0be.png)
+[Contexto 5](../../assets/originals/32315f6038b6791065311eaaeaf116cd440db4e4fc9aeaf8e67ba86efa138e60.png)
+[Contexto 6](../../assets/originals/8b3cbf4dcad2be5796cff786cf9cad18b0f7131131f3fd4d0613dac0a00d254f.png)
+[Contexto 7](../../assets/originals/dee98dddfa7127520830fff6aeeefafa32da5644ab95882535eb3437aaff3213.png)
+[Contexto 8](../../assets/originals/7e73da2451d09254d839e3c43ce24d7deb8a73dc3e8acc2f1f55aabe0faa7aff.png)
+
