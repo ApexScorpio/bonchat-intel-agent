@@ -6355,3 +6355,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3791b4ae40c649c08f0c983fe6e9642f4ac861d460b25a9e68cd9c1a65c6217c.png)
 [Contexto 8](../../assets/originals/201bf05556403fadfee726ff7afc836121283757843436411797ab38a8746c3a.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/e6955fcc7ce266d954ca34a39143e1ca5ea6b5c2c01519d52db58df5ea079320.png)
+
+```text
+Costa, [2026.12.28 20:41]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+ina, [2026.12.28 20:42]
+[ Foto ]
+
+Ferreira, [2026.12.28 20:42]
+Boa noite e continuação de boas festas.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:42]
+[ Vídeo ]
+
+carla, [2026.12.28 20:42]
+[ Foto ]
+
+Prudêncio, [2026.12.28 20:42]
+boa noite
+
+Prudêncio, [2026.12.28 20:42]
+presente
+
+Cristina, [2026.12.28 20:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6be4424c6847abbe5e96a6a2b5af3f1a86c13c82ef270ffd007e6f3443d504fe.png)
+[Contexto 2](../../assets/originals/8971f8c40cc5742ea12c448484b6d8cf6b3fdf8fab8d73ed08476e42501482c1.png)
+[Contexto 3](../../assets/originals/1dc0b21b8c62aebadf12a4d1adb8e5f79dc26c148dff3b003ef0322e4056eec5.png)
+[Contexto 4](../../assets/originals/80dfbb50d7f536a5bfa702ef8a0b8c70261b878a13c2dda3a42cb2e4c15fc19c.png)
+[Contexto 5](../../assets/originals/07bb3925b350edeaade1499c83c19ddb4cb6c9b11e69faefaeb8ddb14d2114d6.png)
+[Contexto 6](../../assets/originals/3842da20939d274a7ca353ecdf463040cbb31851611d74d21ecabe446ae3f268.png)
+[Contexto 7](../../assets/originals/dbecb1c5b04b3af273c93037d7dd3b1333f3ef23415e705f17a012d29c02d3fa.png)
+[Contexto 8](../../assets/originals/e6955fcc7ce266d954ca34a39143e1ca5ea6b5c2c01519d52db58df5ea079320.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/f10fe41c94031371d5738d0c90cfbcc4d68636640bfe4fef2d0f8af7b088055c.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:41]
+[ Foto ]
+
+Gicu, [2026.12.28 20:41]
+[ Foto ]
+
+Costa, [2026.12.28 20:41]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+ina, [2026.12.28 20:42]
+[ Foto ]
+
+Ferreira, [2026.12.28 20:42]
+Boa noite e continuação de boas festas.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:42]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6955fcc7ce266d954ca34a39143e1ca5ea6b5c2c01519d52db58df5ea079320.png)
+[Contexto 2](../../assets/originals/7c58be18f71421f6deafbf48c2484cee4edf6e6a363a74680a9bdaaa31781181.png)
+[Contexto 3](../../assets/originals/2b9c4f4c56b0ee8318a3feacfe70e3f0287e719f39b0029beeab359b0bb7265d.png)
+[Contexto 4](../../assets/originals/91e8237909ea56df640973420363c90717c213f1a400864681a902aab7209d4e.png)
+[Contexto 5](../../assets/originals/f9128c7a2a69c48e74a4b151d5c5d9f919830b94ad8163a4c0866d24c419ae81.png)
+[Contexto 6](../../assets/originals/7beb9ff8c5552079ce3aeca3b7c76d6136079bd95e2e30d2f58de8d1747784ae.png)
+[Contexto 7](../../assets/originals/823cbc5cb31e9f7c04375e1a764a381604cb3ac7d985d66f3d7ab6c0bc0404cd.png)
+[Contexto 8](../../assets/originals/f10fe41c94031371d5738d0c90cfbcc4d68636640bfe4fef2d0f8af7b088055c.png)
+
