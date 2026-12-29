@@ -4670,3 +4670,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4164d09e43eb84988df3e1fbbb1b9f95d1c19a7d5d7c920b88db3940dd27afb.png)
 [Contexto 8](../../assets/originals/439b37912b9e873d03579784903bf535bb18355aa6c59ca5ecacb9da3b8d0fbd.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a7913c4882ebb4e6a7f5f76af7ad1eaa49d12ecad26bab5f7eadd7622a831019.png)
+
+```text
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+keliane, [2026.12.28 20:30]
+[ Foto ]
+
+Nascimento, [2026.12.28 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/439b37912b9e873d03579784903bf535bb18355aa6c59ca5ecacb9da3b8d0fbd.png)
+[Contexto 2](../../assets/originals/0148f8fac06f6a7aebda0a7111ca9187f64033341c755f7fc2d5e2aca4dc3ea1.png)
+[Contexto 3](../../assets/originals/7d3141ab903b2d742ff3c6c2caf93512c988a09fc865b850f1e3eec9a21337b7.png)
+[Contexto 4](../../assets/originals/7e3fd0562e3416df30cd3a409695bd4da64ed0b2f77c5dbf2afca8329c976268.png)
+[Contexto 5](../../assets/originals/8c00acc158ab56ad13e0ae8219bf1388fc311e9bd8c78edfe82a4a39601c627b.png)
+[Contexto 6](../../assets/originals/0be478af4e9c83722c42446009a8ebb696b83e775c4c68928b4aca56d18f7479.png)
+[Contexto 7](../../assets/originals/cc6165b073a44eff7c49300a1797c900d2157ba95d5edcbc9168fc5234c566ad.png)
+[Contexto 8](../../assets/originals/a7913c4882ebb4e6a7f5f76af7ad1eaa49d12ecad26bab5f7eadd7622a831019.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/76642365b604ee33bac8364eb3c35e444a5397527ac454e5ca200c4be94fbcf5.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.28 20:27]
+[ Foto ]
+
+silva, [2026.12.28 20:27]
+Boa noite e boas festas 🎁🎄
+
+Edgar, [2026.12.28 20:28]
+PF deixem de enviar boa noite,bom dia,boa tarde,estão pessoas a perder oportunidade de terem os códigos e não conseguem por causa disso.
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+
+Simoes1974, [2026.12.28 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7913c4882ebb4e6a7f5f76af7ad1eaa49d12ecad26bab5f7eadd7622a831019.png)
+[Contexto 2](../../assets/originals/fc92e5e24be7d0565a7b2cfc655e5beffa6fe527d6b36084461c28438c00bfc8.png)
+[Contexto 3](../../assets/originals/45307e66485c61aea402a48912642d3bc0a94a681c1b7dbcb99de4a99868b718.png)
+[Contexto 4](../../assets/originals/f656361041130f6742e6abea8e6237a03010648c976019b25f1f0639d2054c2a.png)
+[Contexto 5](../../assets/originals/cc10f46f57caa9267ead678f14b1ae683b4d6f239ff4ac77d445b8e5dd8e0623.png)
+[Contexto 6](../../assets/originals/65d778abdab80d8fbb6467dbef8ba75e334d1d93e6bb8ec78ba2a0f319e06818.png)
+[Contexto 7](../../assets/originals/52a1e2bbfb0bf3ef4b84c1423bbb0c2c4e36fa920da22fe6062807736d03d234.png)
+[Contexto 8](../../assets/originals/76642365b604ee33bac8364eb3c35e444a5397527ac454e5ca200c4be94fbcf5.png)
+
