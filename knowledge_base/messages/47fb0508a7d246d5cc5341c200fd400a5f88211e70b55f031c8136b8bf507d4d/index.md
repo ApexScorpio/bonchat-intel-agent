@@ -3415,3 +3415,87 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/019d9a4bad704355b459ee9da7c78835c5ef13e2d04c4716c1de6f08ccb61511.png)
 [Contexto 9](../../assets/originals/97dcc1a249559450a4a129d27fd8f9a51e370dc213c6d631636bbe6597a8e116.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/82f0eac98473b56ce1a9136da3f92f87edeaa65abf28a54760c903f523db5c8e.png)
+
+```text
+Theodore, [2026.12.28 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:22]
+[ Foto ]
+
+Theodore, [2026.12.28 21:22]
+Pelo plano de recompensas, a empresa espera, através dos correspondentes mecanismos de desenvolvimento e apoio à equipa, incentivar os parceiros com capacidade de gestão a melhorar ainda mais a capacidade de organização e formação da equipa.
+
+Theodore, [2026.12.28 21:23]
+[ Foto ]
+
+Theodore, [2026.12.28 21:23]
+Atenção a um ponto aqui: depois de se tornar agente júnior, pode receber primeiro metade da recompensa.
+
+Theodore, [2026.12.28 21:23]
+Espero que, ao prestarem atenção a estes planos, todos compreendam também o ponto essencial por trás deles: um desenvolvimento de equipa verdadeiramente valioso não consiste apenas em aumentar o número de pessoas, mas em ajudar os membros a compreender as regras, dominar os métodos e, gradualmente, adquirir capacidade para trabalhar de forma independente.
+
+Theodore, [2026.12.28 21:24]
+No entanto, à medida que a escala da equipa continua a crescer e há cada vez mais membros, o trabalho que preciso de tratar também aumenta cada vez mais. Posso oferecer a todos direção, formação, experiência e apoio necessário, mas não é possível que eu trate pessoalmente, para sempre, dos problemas de cada membro.
+
+Theodore, [2026.12.28 21:24]
+Por isso, espero que cada agente possa gradualmente passar de um simples participante a um verdadeiro responsável de equipa capaz de assumir responsabilidades.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97dcc1a249559450a4a129d27fd8f9a51e370dc213c6d631636bbe6597a8e116.png)
+[Contexto 2](../../assets/originals/0c2cbffafbe7529ba26222b0695a46f2005f99cdbfc15c3605876078ac80fa92.png)
+[Contexto 3](../../assets/originals/e8c9b962ce094c06c57eccfc84b42c852d73b5bc81a0c76884f3dc10bddb2a33.png)
+[Contexto 4](../../assets/originals/9e1f3d3ccafb88a831b40da4e1553e06564e024eac69d2177fa9eb38b91de45a.png)
+[Contexto 5](../../assets/originals/f0cac389c63b392e4619d5d7c82463098415ccc8a16fad1e78b1addeec4d88b1.png)
+[Contexto 6](../../assets/originals/ce1121d3e84a64ce969920bfe6720dbf8b70238eec5659008336320bbf7c193e.png)
+[Contexto 7](../../assets/originals/d5a7c3f19a139b394bf062e936a3334a919e95874922804699e4e4b0c2f2c611.png)
+[Contexto 8](../../assets/originals/82f0eac98473b56ce1a9136da3f92f87edeaa65abf28a54760c903f523db5c8e.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/7b6e66e7cff12e0f15951bbae98608a6cfb002227265910df067b7fc8d860006.png)
+
+```text
+Theodore, [2026.12.28 21:19]
+[ Foto ]
+
+Theodore, [2026.12.28 21:19]
+A reunião de hoje à noite foi um pouco longa. A seguir vou enviar primeiro uma recompensa de sorte; todos podem recebê-la. O número terminado em 68 pode receber um perfume no valor de 50 dólares. Lembrem-se de tirar uma captura de ecrã e vir ter comigo para o receber.
+
+Theodore, [2026.12.28 21:20]
+Código da sorte: 014144
+
+Theodore, [2026.12.28 21:21]
+A seguir, vamos ver também as recompensas relacionadas com Elite SS e Elite S.
+
+Theodore, [2026.12.28 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.28 21:22]
+[ Foto ]
+
+Theodore, [2026.12.28 21:22]
+Pelo plano de recompensas, a empresa espera, através dos correspondentes mecanismos de desenvolvimento e apoio à equipa, incentivar os parceiros com capacidade de gestão a melhorar ainda mais a capacidade de organização e formação da equipa.
+
+Theodore, [2026.12.28 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82f0eac98473b56ce1a9136da3f92f87edeaa65abf28a54760c903f523db5c8e.png)
+[Contexto 2](../../assets/originals/54dbc72f74cc996b3320f8920aa101530dc72cbf495a69c2caa7ca038dfb569f.png)
+[Contexto 3](../../assets/originals/5e15edf774e80d2b3eda55ad2a26f17e04f3fdf80cb18c3814155e2667368c4f.png)
+[Contexto 4](../../assets/originals/b474960d4df2c82f181c45da7228274bf3c82c802373478c6470bb34e2f193ca.png)
+[Contexto 5](../../assets/originals/8e9ef5909dc50be9c6e375e0aa5521b8edd833402532d1472e9fff702177acd7.png)
+[Contexto 6](../../assets/originals/c8e2e76219538d262a977df170792d30a6a12bf5e0f65482ab856eb37d7dfd9a.png)
+[Contexto 7](../../assets/originals/116d74c3d2d98c76609331aed6f769711c1bee6e85d3a7bc04281cc3a7c2c0f2.png)
+[Contexto 8](../../assets/originals/62c80e6ff655e98e18f88ec8c80587f02e853c08b9ef81b7677400c70c150461.png)
+[Contexto 9](../../assets/originals/7b6e66e7cff12e0f15951bbae98608a6cfb002227265910df067b7fc8d860006.png)
+
