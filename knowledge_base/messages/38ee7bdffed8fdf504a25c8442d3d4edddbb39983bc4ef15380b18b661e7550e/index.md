@@ -16010,3 +16010,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/768b6e8eef5f0bdaeaf39ff813382a30002346546af9c550e439f09e013dcae0.png)
 [Contexto 8](../../assets/originals/bfa22892d1fe33b9a4497e0a2af2069e0e8f5db4febd33e4256605d262055516.png)
 
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/298ceb5c2c8ba2186dbe2fee4b1f449ae1677b52935be8d61864eab36fdcebe8.png)
+
+```text
+Camila, [2026.12.28 13:15]
+[ Foto ]
+
+LenaMoreira, [2026.12.28 13:15]
+esgotou logo como é  possível
+
+wesley, [2026.12.28 13:15]
+[ Foto ]
+
+godoi, [2026.12.28 13:15]
+Desse jeito fica difícil
+
+nunes, [2026.12.28 13:15]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.28 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27ed1000ffad8e6602114c16846e2f6c1e05004b72fbca40eb5f7fb5628a1ceb.png)
+[Contexto 2](../../assets/originals/407bbe1969ba6159af65cf3dc805f45fdad0ec6b652d2a4ed41bf8faab624b18.png)
+[Contexto 3](../../assets/originals/186770b95192c03e48b562b7ea3917755a08705419e3617d716217d9c9fe4d44.png)
+[Contexto 4](../../assets/originals/28c0f78bc206b1ac2bd3973582e7e80ce9a3d5d0100f7e5d41bd8cc841d4fd4a.png)
+[Contexto 5](../../assets/originals/8d43325736a9afa323a12c9cd132a749335a2c85068720f53c8ec19f6f9a92e1.png)
+[Contexto 6](../../assets/originals/1cb8021070d83ac6e8be02384041a92b0e0ecb1fc57b31c6e0c8fbe084136a0d.png)
+[Contexto 7](../../assets/originals/c87ad4d7034d3a5bea37dae0959031e18b8c474e7d92fb2a266e32bd4feb0b39.png)
+[Contexto 8](../../assets/originals/298ceb5c2c8ba2186dbe2fee4b1f449ae1677b52935be8d61864eab36fdcebe8.png)
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/5cfe45da3416c9c06c76f4f9544767dd9599ff1ccf2c3219934969922e2bed83.png)
+
+```text
+tinoco, [2026.12.28 13:15]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.28 13:15]
+esgotado
+
+godoi, [2026.12.28 13:15]
+O povo não para de mandar mensagem
+
+Jessé, [2026.12.28 13:15]
+menos de 1 minuto,  esgotado
+
+godoi, [2026.12.28 13:15]
+Credo
+
+Rozelia, [2026.12.28 13:15]
+ganhei os 10 USDT
+
+tinoco, [2026.12.28 13:15]
+Obrigado Timi👍💪
+
+Renata, [2026.12.28 13:15]
+obrigada Theodore
+
+Camila, [2026.12.28 13:15]
+[ Foto ]
+
+LenaMoreira, [2026.12.28 13:15]
+esgotou logo como é  possível
+
+wesley, [2026.12.28 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0958689ff4e68f3db8adab880e72e1a6522568a202c56200799d1d042e53ac5.png)
+[Contexto 2](../../assets/originals/729e271ae807f3f4650586aad79251867195c5934b65fe8e2d377d5b3eba6a57.png)
+[Contexto 3](../../assets/originals/aa382a6ed0fd60fe031acd11aea77bf87984e1318e9724445b43469fc679e3cc.png)
+[Contexto 4](../../assets/originals/b7490251c21968b1f597ecd615a05e5080d2721bbd925d11c822992bd7ec23ef.png)
+[Contexto 5](../../assets/originals/4fc520983d7b15635f13910dce98660f103566cdf2f6408a86c93ae7fd79492f.png)
+[Contexto 6](../../assets/originals/da37d2be21d8b69c92d7549cfa4a05f19feb5733758d06bb590f0991e404ccec.png)
+[Contexto 7](../../assets/originals/ae39fdb7b8893023781ac112634a5f2e96214164c7c5b99a10514c922f1a7721.png)
+[Contexto 8](../../assets/originals/5cfe45da3416c9c06c76f4f9544767dd9599ff1ccf2c3219934969922e2bed83.png)
+
