@@ -19131,3 +19131,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e90853564200e798a9a5c9e8bdf95ac5fe9fa0ce4e1cbd6f93e4ecd2c0030512.png)
 [Contexto 8](../../assets/originals/a454b92f9eaeae9c25d112559bec5f27a3a91fd5ce40788089b2a1dda81c73db.png)
 
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/709950882ca288ff9c54e98766d37a20d0b0747791a83bddd959676d2dc8d52b.png)
+
+```text
+TIMI, [2026.12.28 13:04]
+Para agradecer aos parceiros que se esforçaram pelo desenvolvimento da TIMI ao longo deste ano, o diretor-geral Jonathan planeia solicitar especialmente um conjunto de prémios de fim de ano, para reconhecer os parceiros excelentes que se destacaram na expansão de mercado, na construção de equipas e na formação de talentos.
+
+TIMI, [2026.12.28 13:04]
+[ Foto ]
+
+TIMI, [2026.12.28 13:04]
+Plano de prémios para 2026
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 vagas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 vagas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (20 vagas)
+Prémio de Melhor Liderança da MALL do Ano: 1.000 USDT (30 vagas)
+
+TIMI, [2026.12.28 13:04]
+Gostariam que o vosso gestor pudesse receber este prémio de Melhor Gestor do Ano, no valor de 400 mil USDT?
+
+TIMI, [2026.12.28 13:05]
+Ou melhor: que tipo de recompensa gostaria de receber?
+
+Dias, [2026.12.28 13:05]
+400
+
+Agri, [2026.12.28 13:05]
+muito bom
+
+Wellington, [2026.12.28 13:05]
+usdt também
+
+MBarber, [2026.12.28 13:05]
+Sim T6
+
+Jadhy, [2026.12.28 13:05]
+simmm, Alexey
+
+Licínio Carvalho, [2026.12.28 13:05]
+bom dia pessoal
+
+Santos, [2026.12.28 13:05]
+Claro que sim
+
+Meire, [2026.12.28 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a454b92f9eaeae9c25d112559bec5f27a3a91fd5ce40788089b2a1dda81c73db.png)
+[Contexto 2](../../assets/originals/f749ef0bbe966e109795070746a32e263761325e4cbe6eaeae39fe478c4afcad.png)
+[Contexto 3](../../assets/originals/fc067066bcb5b96d6d9208926b9498a736e7e7ce4bf82e42de536354e6535de0.png)
+[Contexto 4](../../assets/originals/663669a1f88e71c3fd602fd8cb31bbe7e39760b4d9c9a99e33dd878b6985923a.png)
+[Contexto 5](../../assets/originals/6f5ca01750fa576a1c304313bd9bbc6e363f3b85328d33916dfc41ea40486dd1.png)
+[Contexto 6](../../assets/originals/1501d90ae9e856f08b719666806381cc9a96c2b35b865e482723d265216e72b1.png)
+[Contexto 7](../../assets/originals/716233ff3107455d70e173988a6fcefe792b97cff37bc76180a728cc41c6b90c.png)
+[Contexto 8](../../assets/originals/709950882ca288ff9c54e98766d37a20d0b0747791a83bddd959676d2dc8d52b.png)
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/7f9a93b3c36d14a57f4a28c534701b7fde7674a53ee3c1a0bc279119a401d6e0.png)
+
+```text
+Yolanda, [2026.12.28 13:03]
+[ Foto ]
+
+Pedro Soares, [2026.12.28 13:03]
+Muito feliz
+
+Omar, [2026.12.28 13:03]
+400000
+
+Fernandes, [2026.12.28 13:03]
+[ Foto ]
+
+TIMI, [2026.12.28 13:03]
+Exatamente! Prémio de Melhor Gestor do Ano: 400.000 USDT!
+
+TIMI, [2026.12.28 13:04]
+Para agradecer aos parceiros que se esforçaram pelo desenvolvimento da TIMI ao longo deste ano, o diretor-geral Jonathan planeia solicitar especialmente um conjunto de prémios de fim de ano, para reconhecer os parceiros excelentes que se destacaram na expansão de mercado, na construção de equipas e na formação de talentos.
+
+TIMI, [2026.12.28 13:04]
+[ Foto ]
+
+TIMI, [2026.12.28 13:04]
+Plano de prémios para 2026
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 vagas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 vagas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (20 vagas)
+Prémio de Melhor Liderança da MALL do Ano: 1.000 USDT (30 vagas)
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/709950882ca288ff9c54e98766d37a20d0b0747791a83bddd959676d2dc8d52b.png)
+[Contexto 2](../../assets/originals/3bd9af0cb5533bd19c2fa7ee4293a6dc565ca55d6b7072659e9266f287372737.png)
+[Contexto 3](../../assets/originals/90f6d3be08aa180f9d25cc91dc50e5b811b5e9911179c0092205e0faa4418e42.png)
+[Contexto 4](../../assets/originals/e19d747c07a6ace66947c7101c94e51deb936701cef3e1a525471fbcd0528eba.png)
+[Contexto 5](../../assets/originals/39637db3fe3d1b373a70dbf52633830e7ee8f3debbe4ef55f458688052d45407.png)
+[Contexto 6](../../assets/originals/1142f4eddbffb6e916d7d9c75eb80915aa03477e79c8a9927f5bc38b5d07a97b.png)
+[Contexto 7](../../assets/originals/3a39a0c0eb37762375a43df13e4384b2f00f4dc1d2b9cf27d8e19a9b504f5ad2.png)
+[Contexto 8](../../assets/originals/7f9a93b3c36d14a57f4a28c534701b7fde7674a53ee3c1a0bc279119a401d6e0.png)
+
