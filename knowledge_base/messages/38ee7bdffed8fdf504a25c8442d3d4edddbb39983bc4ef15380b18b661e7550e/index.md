@@ -15906,3 +15906,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f863aea1b03f341ef1049469b12f150bf3e9bea9c16eaf30a7f988563c677014.png)
 [Contexto 8](../../assets/originals/83fffe2de51957b339bd483899c70011f98c40b95922c0d8ec683a9d4b1419af.png)
 
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/f2596bd2fec4a366473fc69e384b1fd9fe4048505f243e916241061e3523c5d6.png)
+
+```text
+elizangela luz, [2026.12.28 13:15]
+400000
+
+Yolanda, [2026.12.28 13:15]
+não pode!
+
+Galyna, [2026.12.28 13:15]
+parabens!!!voçe ganho 10 usdt.👏👏👏
+
+MORETTO, [2026.12.28 13:15]
+Valeu TIMIIII
+
+Graciano, [2026.12.28 13:15]
+código esta esgotar muito cedo
+
+Murilo Olympio, [2026.12.28 13:16]
+esgotado
+
+Aldegunda, [2026.12.28 13:16]
+[ Foto ]
+
+isabelle, [2026.12.28 13:16]
+bonjour
+
+Yolanda, [2026.12.28 13:16]
+impossível
+
+Galyna, [2026.12.28 13:16]
+parabens!!!voçe ganho 10 usdt.👏👏👏
+
+MORETTO, [2026.12.28 13:16]
+💸💸💸
+
+MORETTO, [2026.12.28 13:16]
+💸💸💸
+
+Aldegunda, [2026.12.28 13:16]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Dalva stehlgens, [2026.12.28 13:16]
+mandou antes do horário e esgotou tão rápido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83fffe2de51957b339bd483899c70011f98c40b95922c0d8ec683a9d4b1419af.png)
+[Contexto 2](../../assets/originals/a06438d178217bcca82a0e5b2ac2cf6661f029198eb60eb33604839cf561a91b.png)
+[Contexto 3](../../assets/originals/3baf8a301c76d9f5cc061c8989eae63c56c2822edbf16ed7022c822eb75a360f.png)
+[Contexto 4](../../assets/originals/3f07f56a7fb99494bc66f1940e6bdbc4695092789ac4fdaede92db371133171a.png)
+[Contexto 5](../../assets/originals/eb6b7297ca875857a157d83333250a53bffb155cc030d16709aed4c0f9d0ae7d.png)
+[Contexto 6](../../assets/originals/1a36d1758f57b867d4db745e6cd9270b7daa7ac9b464610bbc206ba3a6730e6f.png)
+[Contexto 7](../../assets/originals/aa6f5ccb8a0b653085a840a2dd0750197accf3399bd195044b2f57bcdd868f2b.png)
+[Contexto 8](../../assets/originals/f2596bd2fec4a366473fc69e384b1fd9fe4048505f243e916241061e3523c5d6.png)
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/bfa22892d1fe33b9a4497e0a2af2069e0e8f5db4febd33e4256605d262055516.png)
+
+```text
+nunes, [2026.12.28 13:15]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.28 13:15]
+[ Foto ]
+
+Jessica, [2026.12.28 13:15]
+Esgotado
+
+elizangela luz, [2026.12.28 13:15]
+400000
+
+Yolanda, [2026.12.28 13:15]
+não pode!
+
+Galyna, [2026.12.28 13:15]
+parabens!!!voçe ganho 10 usdt.👏👏👏
+
+MORETTO, [2026.12.28 13:15]
+Valeu TIMIIII
+
+Graciano, [2026.12.28 13:15]
+código esta esgotar muito cedo
+
+Murilo Olympio, [2026.12.28 13:16]
+esgotado
+
+Aldegunda, [2026.12.28 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2596bd2fec4a366473fc69e384b1fd9fe4048505f243e916241061e3523c5d6.png)
+[Contexto 2](../../assets/originals/573d74df98cc23a60cbf7d92064739cf32176dc046c37589081aff779d146784.png)
+[Contexto 3](../../assets/originals/04436d5088e48f0306e89f33fdd160ed84bd742d9c4343255edbb07aa53ff9e8.png)
+[Contexto 4](../../assets/originals/58dcda69e49fea575957282097871e506f3f90f883c1d4376040c64f66eb7456.png)
+[Contexto 5](../../assets/originals/6c08ec4eba5f03bfb49513d726c0e9b2d31db5040b043026c4b04f9ae72e8d47.png)
+[Contexto 6](../../assets/originals/cbc22ea2177c9a94ea3feddea82d375d5d9b56192052d0f01d5b9594acb8154e.png)
+[Contexto 7](../../assets/originals/768b6e8eef5f0bdaeaf39ff813382a30002346546af9c550e439f09e013dcae0.png)
+[Contexto 8](../../assets/originals/bfa22892d1fe33b9a4497e0a2af2069e0e8f5db4febd33e4256605d262055516.png)
+
