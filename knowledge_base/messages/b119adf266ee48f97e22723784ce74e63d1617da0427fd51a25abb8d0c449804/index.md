@@ -3339,3 +3339,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c09e5f730009460515c7a21527fdec465fc9e5ea067041a864198a23da925926.png)
 [Contexto 8](../../assets/originals/9133507f4c5b11c6ca804fcae57dc8fd302be69d66b27744f71e771fac0f0dbf.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/c7623d18ac4dc43bc6c66393a10e6570be9f7199de2d844f8578d6a9625bfb59.png)
+
+```text
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+
+Mayeuris, [2026.12.28 21:02]
+presente
+
+Dreds, [2026.12.28 21:02]
+presente
+
+leandro, [2026.12.28 21:02]
+presente
+
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+
+vitorino, [2026.12.28 21:02]
+presente
+
+Nunes, [2026.12.28 21:02]
+presente
+
+Tiago, [2026.12.28 21:02]
+presente
+
+Yolanda, [2026.12.28 21:02]
+Theodore para o melhor gestor do ano 
+400.000
+Theodore
+
+Sara, [2026.12.28 21:02]
+boa noite
+
+kawã, [2026.12.28 21:02]
+presente
+
+Michele, [2026.12.28 21:02]
+presente
+
+Cely, [2026.12.28 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9133507f4c5b11c6ca804fcae57dc8fd302be69d66b27744f71e771fac0f0dbf.png)
+[Contexto 2](../../assets/originals/44ce27d8f6edf2fd3ff88c7b46ec9123c701bef2dda3c866608f53e5484cedc0.png)
+[Contexto 3](../../assets/originals/d19bce4fc9c0f4f27ebde52612ced8fbacf1bce5fad358a9436e766d9ec3864c.png)
+[Contexto 4](../../assets/originals/3b42c4ebfb648db1384a1ab1946fe1457caf78426f2a2ac4ff56585de771f3cb.png)
+[Contexto 5](../../assets/originals/62180d8f8d9f26af62c0e20b07d11a31d63aeaf9511fb4c4a65f48ae1c623c48.png)
+[Contexto 6](../../assets/originals/22f929cf428918377ad71697ad22899af8b9d436c7f0267cfb060cdb8242cba3.png)
+[Contexto 7](../../assets/originals/d6ea7438c191549fa91132f62c91765d64c404cde726f3322e8227191cc2088f.png)
+[Contexto 8](../../assets/originals/c7623d18ac4dc43bc6c66393a10e6570be9f7199de2d844f8578d6a9625bfb59.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/fc8c0598d3142f6959b611569c73ed92a6890bd9797d1ec52751cfcfb2b61155.png)
+
+```text
+Brys177, [2026.12.28 21:01]
+Presente
+
+Ladeira, [2026.12.28 21:01]
+👍
+
+isabelle, [2026.12.28 21:01]
+bonsoir
+
+Gabi, [2026.12.28 21:01]
+Presente
+
+kawã, [2026.12.28 21:01]
+boa noite
+
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+
+Mylla, [2026.12.28 21:02]
+presente
+
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+
+Mayeuris, [2026.12.28 21:02]
+presente
+
+Dreds, [2026.12.28 21:02]
+presente
+
+leandro, [2026.12.28 21:02]
+presente
+
+Escolástica, [2026.12.28 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4325c492fd7e1e181adcada50656342f53fcfef11cff05df73b47e1146b7dad9.png)
+[Contexto 2](../../assets/originals/e51e2460f6be6ed1c97f6308ecbe150060ab31e2091d125da116ee101097b3cc.png)
+[Contexto 3](../../assets/originals/066fd5869fe0ee722cea34bfe6a1a328fbacddb5263fdddbc84756caff3291a1.png)
+[Contexto 4](../../assets/originals/1d78145fc2b290b9875298f1ba6137dff8eb5361ae8ad66681af72958d798c3c.png)
+[Contexto 5](../../assets/originals/e7cfd59bc28df9cc664b3dea384906084308cfbdbf975feb8cca902281f96b0d.png)
+[Contexto 6](../../assets/originals/b38d8fb144520168e1f4670394fbac0a647f907ce33a7020334d0d9ca1464de9.png)
+[Contexto 7](../../assets/originals/facdbf562e3c77fffbe9aebc3f7b4e5870ee7ce37b2b6000238674ab7038c579.png)
+[Contexto 8](../../assets/originals/fc8c0598d3142f6959b611569c73ed92a6890bd9797d1ec52751cfcfb2b61155.png)
+
