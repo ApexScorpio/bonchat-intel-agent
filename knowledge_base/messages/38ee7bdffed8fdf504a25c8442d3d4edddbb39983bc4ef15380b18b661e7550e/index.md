@@ -23291,3 +23291,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbe1f937c24f51bcf5fff15077b92b2a3a27edb6eab1e3428e45ad1fcc8a3adb.png)
 [Contexto 8](../../assets/originals/cf7e3e1faccef3caa194a9143f5a632ba18d82f5e813f03ea99cba72a95ade94.png)
 
+## Bloco 445
+
+[Imagem de contexto](../../assets/originals/a651b5e72326fd9e4cfa8649f726d1a8842299810c50dd840b3d11709c56dbf9.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.28 10:42]
+[ Foto ]
+
+Aspr, [2026.12.28 10:42]
+[ Arquivo : Screenshot_20261228_103239_WhatsApp.jpg ]
+
+Gelson, [2026.12.28 10:42]
+[ Foto ]
+
+Custódio, [2026.12.28 10:45]
+[ Foto ]
+
+Custódio, [2026.12.28 10:46]
+Convidei o meu colega para se juntar à TIMI e ele comprou o equipamento T5 tornando-se parceiro TIMI e eu também já recebi a recompensa da comissão de convite obrigado TIMI e obrigado ao meu gestor
+
+MENTE MILIONÁRIA, [2026.12.28 10:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf7e3e1faccef3caa194a9143f5a632ba18d82f5e813f03ea99cba72a95ade94.png)
+[Contexto 2](../../assets/originals/7a8d712c0b59175d7b56cb6bff00278add45c7d53b38cae3806d3f8579567ee4.png)
+[Contexto 3](../../assets/originals/4d8861ae509cb1304a74d32cd57bed186ea1d95a86b2648716c226517aaee6ef.png)
+[Contexto 4](../../assets/originals/34a23c44e0fac274ab7d2a4179c85b16097d0f87246bd883e59caecdf73a501f.png)
+[Contexto 5](../../assets/originals/2c814a680746ef08d0f22329f4b245fe541170f509c28f4badb8fab6662484b3.png)
+[Contexto 6](../../assets/originals/2ada4521478ec894893216e294f5d29cecf50402b3e99176eb118d6381079d5c.png)
+[Contexto 7](../../assets/originals/1f77c8ccdbea8944a115cc260e8df5b8f60965af7a6632438cdd6c228397b904.png)
+[Contexto 8](../../assets/originals/a651b5e72326fd9e4cfa8649f726d1a8842299810c50dd840b3d11709c56dbf9.png)
+
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/18d71c0cb0ffd501a718ced4d1f17dea4b3f789d83438dfd2e5fd0c644e6e114.png)
+
+```text
+Jacinto, [2026.12.28 10:40]
+Agradeço ao parceiro da equipa por me ter ajudado a carregar 100 USDT na minha conta TIMI MALL, que vou usar para comprar o pacote de boas-vindas para novos membros.
+
+taisa, [2026.12.28 10:40]
+[ Arquivo : vft826880061396969657.jpg ]
+
+jessica, [2026.12.28 10:40]
+Bom diaaaa
+
+Neydynha, [2026.12.28 10:41]
+Olá! família Timi
+
+Eunice, [2026.12.28 10:42]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.28 10:42]
+[ Foto ]
+
+Aspr, [2026.12.28 10:42]
+[ Arquivo : Screenshot_20261228_103239_WhatsApp.jpg ]
+
+Gelson, [2026.12.28 10:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f20b3362632232a266b63e5899fa5805dac76e6eb21f952b37d69d6d0e99d37.png)
+[Contexto 2](../../assets/originals/d1729dbf6111f4dac492ed13d132c2ced3ea9e1ca1fcceed389cb8e3bf7a8c79.png)
+[Contexto 3](../../assets/originals/09d62478cfe3d8dbb56323a88d541008ec53d85a6391866ebf76c9d6e86b7ffb.png)
+[Contexto 4](../../assets/originals/fb240b9cb03567de7af90428362341ecdf31786af8afd9cfc38a99a802069084.png)
+[Contexto 5](../../assets/originals/c274fc158960b27050393cefaa6295496ae7874b08efabb6db048c510f4b111b.png)
+[Contexto 6](../../assets/originals/3fec4ee41fc912af9e734913af117e77f80a250a1d9771b7dae8740f376c9b68.png)
+[Contexto 7](../../assets/originals/32cf347f43008b4483935272b2863412dec40e856a351c2086e172716a300372.png)
+[Contexto 8](../../assets/originals/18d71c0cb0ffd501a718ced4d1f17dea4b3f789d83438dfd2e5fd0c644e6e114.png)
+
