@@ -8612,3 +8612,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6aef832504490f7f882e1bc6ebcf8e5136e626312581da653dc17fc88558fea6.png)
 [Contexto 8](../../assets/originals/dbec4dee969bd8ef9514c0ff92b06084da2168ef39a1fda50922834cfd311e05.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/0072eb7f735902c73823f8d1413f9468273ef6d63dd404ee7877a67d2fc699fd.png)
+
+```text
+NadiyaR, [2026.12.28 16:20]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 16:20]
+É facil
+Quando estão a dizer comprar, obviamente que é investir, não vai receber nada físico, mas vai receber um bom rendimento de Juros pelo investimento.
+compreendeu?
+
+Neydynha, [2026.12.28 16:20]
+Chatisse, povo fala besteira
+
+valerio Rosario Vaz, [2026.12.28 16:20]
+[ Foto ]
+
+Filipe, [2026.12.28 16:20]
+sim!
+
+rodrigues, [2026.12.28 16:20]
+E que não param com os ok e telas
+
+rodrigues, [2026.12.28 16:21]
+Ele enquanto não libertar o código devia de bloquear e mesmo depois de libertar devia bloquear mais 1 minutos
+
+Ivoneide, [2026.12.28 16:22]
+verdade
+
+Marquinhos95, [2026.12.28 16:22]
+Antes durante a semana conseguia pegar o código, agora não se consegue mais
+
+Naysa, [2026.12.28 16:22]
+Não consegui nem entrar na chamada de vídeo . Mandou para outra tela , e não aparecia nada. Desisto
+
+marcia, [2026.12.28 16:22]
+1.24
+
+Tico, [2026.12.28 16:22]
+esses ok.atrapalha a gente acompanhar quando chega o código
+
+Neydynha, [2026.12.28 16:22]
+Eu só conseguir uma vez
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:22]
+concordo, mas também acredito que as pessoas poderiam se comportar melhor e parar de mandar mensagens na hora que sabem que será enviado o código. fazem por palhaçada mesmo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbec4dee969bd8ef9514c0ff92b06084da2168ef39a1fda50922834cfd311e05.png)
+[Contexto 2](../../assets/originals/9cb8cf072d5674600474f8e07e800f507718b8d015ac702e8a09b8006bc0495c.png)
+[Contexto 3](../../assets/originals/42be29b5bcd40299cf6e0e2efef2753da9ce4122274057ce4c8bc01aa1306e91.png)
+[Contexto 4](../../assets/originals/6a3254e825be8b58631f4674c181bd1bfd43c8874f901efda01f55e1185d88bc.png)
+[Contexto 5](../../assets/originals/2ff25f930f76cdcc778c5294f211b451b50f9e119024aa0e3b1bf650a044b7a2.png)
+[Contexto 6](../../assets/originals/4fed81a80667617c338d57cf9df9c693b1c6d5b009796c1f5be4fc743ed457fe.png)
+[Contexto 7](../../assets/originals/1f8c2696e8f0c021e4c4a244eb4fbd1eae62d6201025c4bac2de6d2023572fab.png)
+[Contexto 8](../../assets/originals/0072eb7f735902c73823f8d1413f9468273ef6d63dd404ee7877a67d2fc699fd.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/f444e19201fbf0235213716b0da256be58774c61b091e488a28b1c536e463030.png)
+
+```text
+Lilian, [2026.12.28 16:20]
+verdade
+
+Pedro Tiago, [2026.12.28 16:20]
+[ Foto ]
+
+NadiyaR, [2026.12.28 16:20]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 16:20]
+É facil
+Quando estão a dizer comprar, obviamente que é investir, não vai receber nada físico, mas vai receber um bom rendimento de Juros pelo investimento.
+compreendeu?
+
+Neydynha, [2026.12.28 16:20]
+Chatisse, povo fala besteira
+
+valerio Rosario Vaz, [2026.12.28 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0072eb7f735902c73823f8d1413f9468273ef6d63dd404ee7877a67d2fc699fd.png)
+[Contexto 2](../../assets/originals/bcdf3edb5aac2976827a5fc5616ea7eec716420002cdf95a8ccb49c2ada2a1df.png)
+[Contexto 3](../../assets/originals/2acaf5c12e2596761901a24bfe934e101813fcf1600a2db330bfc0ae97acf145.png)
+[Contexto 4](../../assets/originals/bee770171e767f6614ebc5f416ffb7e97458100e9df6b749da7e7c02aabd7d34.png)
+[Contexto 5](../../assets/originals/dd4a7a839f19736c535fa03fdc33b81d6a4be966f93c10791656c0e09b607c1f.png)
+[Contexto 6](../../assets/originals/16cffc1a9a96e560b1d59f8c1967b6a70105761c89e15d9cf42d625105a44474.png)
+[Contexto 7](../../assets/originals/8c3cac9b6f6b8988d058fc8c96fcbdfba9b6a0736a3df10736c06879787740d1.png)
+[Contexto 8](../../assets/originals/f444e19201fbf0235213716b0da256be58774c61b091e488a28b1c536e463030.png)
+
