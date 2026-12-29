@@ -15080,3 +15080,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/df0b778c4f4b2be81cd70414717cfddaf479087bcd598302812cb704dce37088.png)
 [Contexto 8](../../assets/originals/fbe64e499d7d83f63e2abf8cee53a582ede17f96c48cd31927d55dc62cde3a11.png)
 
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/e474721b27762385ff5ebc07df28fec798378a865cdb2bfc3daa93937c269cb0.png)
+
+```text
+Fénix Infinity, [2026.12.28 13:36]
+Já explicamos nas mensagens em cima.
+O memorando ou programa que tenho enviado e partilhado cedido pela TIMI 
+Anuncia que a empresa vai estar de férias de 24 a 28 de Dezembro.
+Portanto nesse período não vai haver código para activação das bicicletas.
+
+Também diz que:
+As operações de marketing e de negócio continuarão a funcionar normalmente.
+Ou seja também as reuniões e interacções.
+👍🏻😉😘
+
+MORETTO, [2026.12.28 13:39]
+👏
+
+Escolástica, [2026.12.28 13:39]
+[ Foto ]
+
+Escolástica, [2026.12.28 13:40]
+Ajudar o meu amigo a conhecer o equipamento T4 é apenas o primeiro passo. Primeiro, prepara 100 USDT para a experiência de 3 dias. 😊
+
+MORETTO, [2026.12.28 13:40]
+👏👏👏
+
+vasco alves, [2026.12.28 13:40]
+[ Foto ]
+
+vasco alves, [2026.12.28 13:41]
+Mais uma retirada com sucesso. 💪💪💪
+
+TIMI, [2026.12.28 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f52dcc0f74a85b101b1d2ba4db4867e065cdc27e524280b937bbed155a8e2110.png)
+[Contexto 2](../../assets/originals/769a1068e3d39e3d9a0ce4f1fd146f34ef4117471bb58c5d1fd313c7ad88ea05.png)
+[Contexto 3](../../assets/originals/b89573fb7f1fe50a33354fff7550e826e17ea9643d120fff71e3d07d767efc89.png)
+[Contexto 4](../../assets/originals/de3b4cc63a17c3d8fca7154d416810c7c2d522daa8a278c640f74afc41813554.png)
+[Contexto 5](../../assets/originals/c111676ea336440b4ae099bd2a63f0e4ac57a4a2cb8f6d305d4c82619c33c955.png)
+[Contexto 6](../../assets/originals/63bd5a1dd7c8227274decf57a68c4b24d466bab410282716bbe6a12a38132a42.png)
+[Contexto 7](../../assets/originals/cab98fd3cf27c3ea9e74d9e927320d4015082e9c9a36b37055e7246da9482772.png)
+[Contexto 8](../../assets/originals/e474721b27762385ff5ebc07df28fec798378a865cdb2bfc3daa93937c269cb0.png)
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/ced1190be8ccb232db932bdb4c433079e2da31bd65edea6b46f78585b44525b0.png)
+
+```text
+Dino Silva, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+minha apresentação da timi a amigos 😉
+
+Fénix Infinity, [2026.12.28 13:36]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 13:36]
+Já explicamos nas mensagens em cima.
+O memorando ou programa que tenho enviado e partilhado cedido pela TIMI 
+Anuncia que a empresa vai estar de férias de 24 a 28 de Dezembro.
+Portanto nesse período não vai haver código para activação das bicicletas.
+
+Também diz que:
+As operações de marketing e de negócio continuarão a funcionar normalmente.
+Ou seja também as reuniões e interacções.
+👍🏻😉😘
+
+MORETTO, [2026.12.28 13:39]
+👏
+
+Escolástica, [2026.12.28 13:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e474721b27762385ff5ebc07df28fec798378a865cdb2bfc3daa93937c269cb0.png)
+[Contexto 2](../../assets/originals/789d2b6baded81affb583bb45414c4e1376b860afa2daf8d69b33154b960c9a0.png)
+[Contexto 3](../../assets/originals/5cbc17bfb9910f91d86acd29fb4fddffb097d1b048951f24502afe9cc23be346.png)
+[Contexto 4](../../assets/originals/1b1fea78725467ec3b5905bfbcaf7751720eb3e7399ee6ef0074e358f2d64b2e.png)
+[Contexto 5](../../assets/originals/54e673bd5edf7a78f670f1c43e9b8b1d6a0a95077a82652ac731778672984bb0.png)
+[Contexto 6](../../assets/originals/05aa72e2c914abefad6d1d42fb0eba48909c8be88fabeba73b7ee23109e4c646.png)
+[Contexto 7](../../assets/originals/b4bd8370d39f6fedff466ad0b60d86efdc2034c30872bd5de2c974b0fab84094.png)
+[Contexto 8](../../assets/originals/ced1190be8ccb232db932bdb4c433079e2da31bd65edea6b46f78585b44525b0.png)
+
