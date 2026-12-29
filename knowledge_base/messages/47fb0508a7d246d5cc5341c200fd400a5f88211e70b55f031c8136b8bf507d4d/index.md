@@ -10150,3 +10150,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baae6370929c3f5e9e3c825adfc1cb0aaea62ea74a8b0dac9f2f8c293ac85ef7.png)
 [Contexto 8](../../assets/originals/b501e682ca888e75aed9a4e9d43667913343c57f34fb62fab1728f0c037395bd.png)
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/1d6526cf3cc951ab21ed501bcd635432430ab9f86ea33b48c72795d8b9c2e49c.png)
+
+```text
+Carol rocha, [2026.12.28 11:03]
+bom dia
+
+Sousa, [2026.12.28 11:06]
+Bom dia
+
+Arruda, [2026.12.28 11:07]
+bom dia
+
+Tiago, [2026.12.28 11:07]
+bom dia
+
+Duarte, [2026.12.28 11:07]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 50 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Gênero da Cruz, [2026.12.28 11:11]
+bom dia
+
+Lucaspedro, [2026.12.28 11:13]
+bom dia
+
+Guilherme, [2026.12.28 11:14]
+Bom dia família timi 🙌🏽
+
+João Olívio, [2026.12.28 11:14]
+bom dia
+
+Lim10H, [2026.12.28 11:15]
+Bom dia malta ☺️
+
+Oliveira, [2026.12.28 11:16]
+Bom dia
+
+Emanuel Q, [2026.12.28 11:17]
+Bom dia família TIMI... hoje descansamos as pernas... eh eh eh
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b501e682ca888e75aed9a4e9d43667913343c57f34fb62fab1728f0c037395bd.png)
+[Contexto 2](../../assets/originals/236ac83b8b7c1b152b38366557f02967890c2efa1fe6cb13169e57cc7b22465d.png)
+[Contexto 3](../../assets/originals/1ff5a95f746a0d1f59af7ca38f951672cee9ee1dae23a6e81bd474207d12cfe8.png)
+[Contexto 4](../../assets/originals/362fab07e2ebd955deaf91046df026b7f9ea537e77a61c7aba208bf35f99e3ae.png)
+[Contexto 5](../../assets/originals/2f24188d579dbdf04c7fec7cef4e599c630f4246b39e7c252bdb613e15fe82cd.png)
+[Contexto 6](../../assets/originals/0093ccf100d347e79e2f33a80d366c1a150bc075ae1307cbd6c5c66c6b352b01.png)
+[Contexto 7](../../assets/originals/7235342ced5d2705bc0b5980ba5205910fc90faacea252908441b088e2527530.png)
+[Contexto 8](../../assets/originals/1d6526cf3cc951ab21ed501bcd635432430ab9f86ea33b48c72795d8b9c2e49c.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/598d00651e87158309deb797b2fba19846adbb6aea048950a4d17a6c3a550bf3.png)
+
+```text
+Ferr.:, [2026.12.28 10:51]
+[ Foto ]
+
+Custódio, [2026.12.28 10:52]
+[ Vídeo ]
+
+Custódio, [2026.12.28 10:52]
+Sou o Custódio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Carlos H Seixas, [2026.12.28 11:02]
+Bom Dia
+
+Carol rocha, [2026.12.28 11:03]
+bom dia
+
+Sousa, [2026.12.28 11:06]
+Bom dia
+
+Arruda, [2026.12.28 11:07]
+bom dia
+
+Tiago, [2026.12.28 11:07]
+bom dia
+
+Duarte, [2026.12.28 11:07]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d6526cf3cc951ab21ed501bcd635432430ab9f86ea33b48c72795d8b9c2e49c.png)
+[Contexto 2](../../assets/originals/9abb5185c29a41f688f076d3142c5383f3018a011a31b5caa8161d43cdd27acc.png)
+[Contexto 3](../../assets/originals/fee9651a1ab1df67054d1cb6e15c391780d5dbfaf4e09ec1e62a409838e5519d.png)
+[Contexto 4](../../assets/originals/9ffcc2ded4b04096334a849f3501d823df7e806bd7f738e41d7719add1f12156.png)
+[Contexto 5](../../assets/originals/87d97fa6b2ae780539be133e96d85f1656fac611dfac3160320af28871f45d3a.png)
+[Contexto 6](../../assets/originals/a4a69dd2e79b8bcd8e3f75e8f14756997a4846da243a4fab78bbf839b94b2269.png)
+[Contexto 7](../../assets/originals/dfaf27fd6be7ff15421df20b9b2bd45b688daa50527e0300d59d1caa0546fe32.png)
+[Contexto 8](../../assets/originals/598d00651e87158309deb797b2fba19846adbb6aea048950a4d17a6c3a550bf3.png)
+
