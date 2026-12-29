@@ -6201,3 +6201,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d7a891a5d6f294e81c31890de12b671e3c9c580ff37b9ef0514608953177255.png)
 [Contexto 8](../../assets/originals/6ff62c2e32aece0fe629040321c52c4974887e8e9901231662ebfbeeefd06419.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/ab595c0bd2d27f49f14fc40ac6f126bffccfe41099fd044669d2a97779ab996c.png)
+
+```text
+Mikail, [2026.12.28 20:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.28 20:43]
+boa noite
+
+Valentyna, [2026.12.28 20:44]
+[ Foto ]
+
+Hugo, [2026.12.28 20:44]
+presente
+
+Sónia Santos, [2026.12.28 20:44]
+presente
+
+Elena Marjineanu, [2026.12.28 20:44]
+[ Foto ]
+
+Luís, [2026.12.28 20:44]
+Boa noite presente
+
+Daniela, [2026.12.28 20:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ff62c2e32aece0fe629040321c52c4974887e8e9901231662ebfbeeefd06419.png)
+[Contexto 2](../../assets/originals/ba4170df9909c467afd2a1a4c8a0417c4d904e0cdb0df6161f2f3d71135a07ed.png)
+[Contexto 3](../../assets/originals/204faef591f7db8cc4e77271be28d3bb07d442ac826cc71ac4d3a4adbefe83be.png)
+[Contexto 4](../../assets/originals/ab0e797230e3702535f4121ef37449ee21d9c94bb1eb3472d85ef704c657d3e4.png)
+[Contexto 5](../../assets/originals/fd1d9f11ba3ade4c371e9e0386eae528fafdf6ecc2e0a623b3a561de13d2d30f.png)
+[Contexto 6](../../assets/originals/cf4bbcc6153b5cb1bb786bd10c341352f31d0931cff4c69373c55e41dd9eb874.png)
+[Contexto 7](../../assets/originals/78088c770b5110fae585c809b941c0c93e0525cca2d3753bde4c2d0023733f06.png)
+[Contexto 8](../../assets/originals/ab595c0bd2d27f49f14fc40ac6f126bffccfe41099fd044669d2a97779ab996c.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/79fd57c2e366585b991586813f5c2240281e06b281b80ca9d34dd1b37c5fa1fd.png)
+
+```text
+Gicu, [2026.12.28 20:43]
+[ Foto ]
+
+Martfil, [2026.12.28 20:43]
+Boa noite pessoal da TIMI😃✅
+
+Svitlana, [2026.12.28 20:43]
+[ Foto ]
+
+Diego, [2026.12.28 20:43]
+Boa noite presente
+
+Mikail, [2026.12.28 20:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.28 20:43]
+boa noite
+
+Valentyna, [2026.12.28 20:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab595c0bd2d27f49f14fc40ac6f126bffccfe41099fd044669d2a97779ab996c.png)
+[Contexto 2](../../assets/originals/45f126a49531150078d08bbca6e8a96ca392c4fbcb0e81e5555f432cb522c18c.png)
+[Contexto 3](../../assets/originals/b1e54861a17d1a1ec04ea40c69c67bb43c1c81b05dddb11f7d932f0f2142cf76.png)
+[Contexto 4](../../assets/originals/72a3dfd2788af1f04f817e152f5e1a09148053d86cd204d130cf5bfc766f5fbc.png)
+[Contexto 5](../../assets/originals/045abdbec0d650604cf3def90b9497d52a3729ff12a35578d912fb9e24ce4a50.png)
+[Contexto 6](../../assets/originals/7204c8d68c20f579b579f6a8e00b3b67db079a474f0fecd96e5b9d1928c4351d.png)
+[Contexto 7](../../assets/originals/f6064b3416ac04d0ec7a4ab19fa63393de88328ef549de897e7f35bad10195c1.png)
+[Contexto 8](../../assets/originals/79fd57c2e366585b991586813f5c2240281e06b281b80ca9d34dd1b37c5fa1fd.png)
+
