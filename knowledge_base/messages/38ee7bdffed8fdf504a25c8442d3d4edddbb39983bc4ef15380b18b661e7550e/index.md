@@ -21916,3 +21916,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2bc3e25cb5599596fed0574196f7fbd02a128657cafed2ae209ef56291cdfa79.png)
 [Contexto 8](../../assets/originals/853d2a0e8f427509cd100cef7943e8e0c4daffeb650e725827bed1e3d59ca672.png)
 
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/4c3c22edbfecde3748af3d4f0c97bb16a3b0b21d75aed07b3eff585563eb96e9.png)
+
+```text
+Rodi, [2026.12.28 11:29]
+Bom dia
+
+Alexandre, [2026.12.28 11:30]
+Boas Malta
+
+beto, [2026.12.28 11:30]
+Bom dia
+
+Muniz, [2026.12.28 11:30]
+bom dia malta!
+
+Julia Fernandes, [2026.12.28 11:31]
+Bom dia ☀️
+
+Rodi, [2026.12.28 11:31]
+Bom dia
+
+Jessica, [2026.12.28 11:31]
+[ Foto ]
+
+Pedro Soares, [2026.12.28 11:31]
+Bom dia. Hoje as bicicletas não rodam?
+
+Silva, [2026.12.28 11:32]
+bom dia todos
+
+Pedro Tomas, [2026.12.28 11:32]
+tem momentos dele que é proibido, espero que entenda
+
+Elaine, [2026.12.28 11:32]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+Pedro Tomas, [2026.12.28 11:32]
+certo
+
+Andrezza Hastenreiter, [2026.12.28 11:33]
+Bom dia Sr Pedro, de acordo com o plano de certas empresa TIMI, estarão de férias até o dia 28/12 inclusive, somente amanhã teremos código.
+
+GONCALO, [2026.12.28 11:33]
+Isso reflete-se nos levantamentos também?
+
+Fátima Pires, [2026.12.28 11:33]
+Agradeço a notificação do administrador vou notificar a minha equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/853d2a0e8f427509cd100cef7943e8e0c4daffeb650e725827bed1e3d59ca672.png)
+[Contexto 2](../../assets/originals/a2c29167f541d6f4c2f507f73f9f135c254decdffc427a643542599cc91efdde.png)
+[Contexto 3](../../assets/originals/e354de2dd4d74215a602d16d9fc92249ed8a8f5bbc6144d3e0fccf7e41d81841.png)
+[Contexto 4](../../assets/originals/d250c0082c2e4b146bcfa71d5c699d5056b48ab9f9263ec093990f6e1c7d4b98.png)
+[Contexto 5](../../assets/originals/0a9d2ae9bc163b1f1ed78269f82285e1586f8648b715101c67b5d05e61d94924.png)
+[Contexto 6](../../assets/originals/4799cbd89cfb19ae88ddaa044a1fbb9cd711501878770600926de4668e2ecf2f.png)
+[Contexto 7](../../assets/originals/c3a657b9ff323e3f76a70589140553a4513eb8e7c2a9d642fc9f9d02b91e3780.png)
+[Contexto 8](../../assets/originals/4c3c22edbfecde3748af3d4f0c97bb16a3b0b21d75aed07b3eff585563eb96e9.png)
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/94aa52cccfd45b998b0a79cc5147c1e17337013bfb3b7f837f96b28480a9e9c8.png)
+
+```text
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Debora, [2026.12.28 11:29]
+Bom día
+
+Rodi, [2026.12.28 11:29]
+Bom dia
+
+Alexandre, [2026.12.28 11:30]
+Boas Malta
+
+beto, [2026.12.28 11:30]
+Bom dia
+
+Muniz, [2026.12.28 11:30]
+bom dia malta!
+
+Julia Fernandes, [2026.12.28 11:31]
+Bom dia ☀️
+
+Rodi, [2026.12.28 11:31]
+Bom dia
+
+Jessica, [2026.12.28 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c3c22edbfecde3748af3d4f0c97bb16a3b0b21d75aed07b3eff585563eb96e9.png)
+[Contexto 2](../../assets/originals/42c2d7f907b063723d030d13e660c212bd8ff368bf8caae694679d429406f405.png)
+[Contexto 3](../../assets/originals/21ac4a14b7825afc89248d5a98063354c19f2dcc4bcabe8d4389f400126b3ef9.png)
+[Contexto 4](../../assets/originals/1552620530e94d8e090d35c1c9b384e4bb679b470121dc2b0023c8826c03c92d.png)
+[Contexto 5](../../assets/originals/d44dca0a019bc75f2a9bc967c6818241e926c6d5a8a25be141fb6d85f69ccc5a.png)
+[Contexto 6](../../assets/originals/9cde80755de20cda35053be9cf002b313297174795a2f4ec613a35feba2c7029.png)
+[Contexto 7](../../assets/originals/ca8552e4d16f96b6d24d35fbf625559922e7230795300ad6d64d5e7201b79257.png)
+[Contexto 8](../../assets/originals/94aa52cccfd45b998b0a79cc5147c1e17337013bfb3b7f837f96b28480a9e9c8.png)
+
