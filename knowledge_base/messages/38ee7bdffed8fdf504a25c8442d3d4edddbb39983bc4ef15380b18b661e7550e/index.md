@@ -20789,3 +20789,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/60687ba328772baddb861c06a5002678e909d46f25b47b8aac91477d3aada585.png)
 [Contexto 8](../../assets/originals/edda4795311394f851aac126d11128b68ab539b7a50d647a723709b3a372df37.png)
 
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/0d527567031f1a1c7cce91c08b5f7b6246a02c89ca11428f6b8e999466450be9.png)
+
+```text
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+
+Sheila, [2026.12.28 12:06]
+Bom dia!
+
+felipe santos, [2026.12.28 12:07]
+Bom dia timi
+
+Sonia, [2026.12.28 12:07]
+hoje não tem
+
+Wilson, [2026.12.28 12:10]
+Tem sim
+
+Wilson, [2026.12.28 12:12]
+Eu acho que sim
+
+Jess, [2026.12.28 12:12]
+bom dia, hoje nao tem
+
+Jess, [2026.12.28 12:13]
+inclui o dia 28 também
+
+TIMI, [2026.12.28 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.28 12:13]
+🎉 Muitos parabéns a Valtemi, líder da equipa do Alexey, por ter ajudado um membro da sua equipa a alcançar o nível Elite S, recebendo uma recompensa de 200 USDT!
+
+Um excelente exemplo de liderança, dedicação e espírito de equipa. 👏🏆
+
+teixeira, [2026.12.28 12:14]
+bom dia,  o código de hoje.
+
+Fátima Pires, [2026.12.28 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edda4795311394f851aac126d11128b68ab539b7a50d647a723709b3a372df37.png)
+[Contexto 2](../../assets/originals/c183e94a01553860ef9f4880bbfdbae190f5a228e44632339b041bbecefcb31d.png)
+[Contexto 3](../../assets/originals/f4e071e4c83ac688b17512cea04c08274737f811c987d70eb1d963547d1dddaa.png)
+[Contexto 4](../../assets/originals/80c230229307f7d1d04a639ae971fa88cedb38fcc0615029e7001b4ac4b7b3ae.png)
+[Contexto 5](../../assets/originals/7716d4eb79efaf7bc0a5136a500c8ec2fa8a469e3b9d1068e2430be5b601b034.png)
+[Contexto 6](../../assets/originals/11348c8195c0afa8b38b93681507719e52c6f849589601eb502b3582a4a1b7ad.png)
+[Contexto 7](../../assets/originals/c83c2194ed96296430dda22afe4b374e849e29778e9a3347ef97f6eca736e78a.png)
+[Contexto 8](../../assets/originals/0d527567031f1a1c7cce91c08b5f7b6246a02c89ca11428f6b8e999466450be9.png)
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/ab4d64fc078db29373afa46a1ad328c8a1072ec2dd5fec7853e1478dfea06a7a.png)
+
+```text
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+
+Sheila, [2026.12.28 12:06]
+Bom dia!
+
+felipe santos, [2026.12.28 12:07]
+Bom dia timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d527567031f1a1c7cce91c08b5f7b6246a02c89ca11428f6b8e999466450be9.png)
+[Contexto 2](../../assets/originals/ab2285f7c4ac0d0c780d122785e8070af6cfa154a81a46209bbd1b0ee268f770.png)
+[Contexto 3](../../assets/originals/ad350f49f2f1520b5cc7f8e5ecae231ca6d4c2a1a7cd5a35601ff2cf7cbba9b9.png)
+[Contexto 4](../../assets/originals/a199b2d84fd36780919103146cd37ef45b96c6cf5a289c7d2884de33cdfe95f0.png)
+[Contexto 5](../../assets/originals/c927db3f9efe287e71e6c87941fa0b0d2f9ee465936c247b7114286cba0c26ab.png)
+[Contexto 6](../../assets/originals/fb66d0d2e8a93262d3a0ee98b9438de61d15219c2b3afa033f46494659891653.png)
+[Contexto 7](../../assets/originals/e65aca2e4dfc852481912b3bffef09e896af8b5e76e560b1f1ce4b91f7a39bee.png)
+[Contexto 8](../../assets/originals/ab4d64fc078db29373afa46a1ad328c8a1072ec2dd5fec7853e1478dfea06a7a.png)
+
