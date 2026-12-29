@@ -2063,3 +2063,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/79eea06cc4573aba2f18cc2b3368f8cf2d2882065d0c2955a391eca40c1a5e34.png)
 [Contexto 8](../../assets/originals/8d0d2f7ee53b82afa03a21362efb68d1f626f6678425e2626410673873126938.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e89acdfba71ed086f45fb627775c32f8720f7c832d347ab71e4b8fcb3f73acdc.png)
+
+```text
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+
+Amadeu, [2026.12.28 21:25]
+Boa noite a todos hoje a minha equipa recebeu o primeiro membro
+
+nanda, [2026.12.28 21:25]
+Rápido demais
+
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:26]
+não devias fazer isto dito: pelo próprio gestor
+
+Amadeu, [2026.12.28 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d0d2f7ee53b82afa03a21362efb68d1f626f6678425e2626410673873126938.png)
+[Contexto 2](../../assets/originals/ba9d3b495eae5b6809c13c0155f89bb98f7cc0f62389bc121578848a5108f835.png)
+[Contexto 3](../../assets/originals/f5455cae7eb922a2378cd776c45af93c48975059ba94ebedc1356aa8c0f5e0a8.png)
+[Contexto 4](../../assets/originals/db6d60e1f30ab837d96c25d20669faeda199bec87ea3f4fc58b30191e60d69e0.png)
+[Contexto 5](../../assets/originals/b83712c63d190a3078aaf21b85306fdeb7d4c76d5512a4f96051a64f9fad2a19.png)
+[Contexto 6](../../assets/originals/7429830d4cf44c8eab1700634ef3932ac9031c4279c7a85cd780bc8e6923ff76.png)
+[Contexto 7](../../assets/originals/2e22c0180549ab06c825a3df07e5f37a471c7d471481b08cae6237fe173b302b.png)
+[Contexto 8](../../assets/originals/74cd45201280c0cfa19d2e30e1f74c97dc619ac136a3e545f1974c763975bca4.png)
+[Contexto 9](../../assets/originals/e89acdfba71ed086f45fb627775c32f8720f7c832d347ab71e4b8fcb3f73acdc.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/d6071402ff461e9b54b6d7eb8f2596b5d4343b67b377f083a1edb552d146731e.png)
+
+```text
+Victor De Avila, [2026.12.28 21:23]
+Muito obrigado! Não sei de onde você tirou esse código, mas consegui resgatar!!!
+
+Tiago, [2026.12.28 21:23]
+esgotou
+
+flavia, [2026.12.28 21:23]
+Theodore mandou
+
+edmar, [2026.12.28 21:23]
+Teodoro postou no G35 agora gostei pq ele travou tds pegaram
+
+Micaela Meireles, [2026.12.28 21:24]
+@flavia mas não era pra colocar aqui
+
+flavia, [2026.12.28 21:24]
+da reunião arca de Noé NO 35
+
+cheila, [2026.12.28 21:24]
+O meu não dá ? Como faço ?
+
+Gouveia, [2026.12.28 21:24]
+esgotou
+
+Lisa, [2026.12.28 21:24]
+Esgotou
+
+Victor De Avila, [2026.12.28 21:24]
+Aguarda o próximo
+
+flavia, [2026.12.28 21:24]
+ta sendo rápido
+
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e89acdfba71ed086f45fb627775c32f8720f7c832d347ab71e4b8fcb3f73acdc.png)
+[Contexto 2](../../assets/originals/90df36e95a9735954da30aef3d20eb97bf9b4b4cc84e7ce7c0524dd9155001f1.png)
+[Contexto 3](../../assets/originals/667ec5c7f691703bd19c750f4a3b4466c673e45ab258495829aeb5caa3ec39b4.png)
+[Contexto 4](../../assets/originals/ef88a32565e9eb2191830a11818d41dc451efd536216c0bf713c5e317e526375.png)
+[Contexto 5](../../assets/originals/e59edaa8e6a1dd770bdaaa49a7e01cc6fd4459f69ba23277d693812714523719.png)
+[Contexto 6](../../assets/originals/971a9c3aeda58b23b739b4451a4f902c8111f3d36d54d74b42a0969c74ce7287.png)
+[Contexto 7](../../assets/originals/688832933cb50f5ebb705aca9e4e451de3b8cb060613e032f6081af4b63321f0.png)
+[Contexto 8](../../assets/originals/d6071402ff461e9b54b6d7eb8f2596b5d4343b67b377f083a1edb552d146731e.png)
+
