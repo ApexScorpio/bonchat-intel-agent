@@ -13677,3 +13677,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd02ecba9ef28dc5fd7b27df864c4317f0b761d7475c4cd20d81c2ee55e0c85d.png)
 [Contexto 8](../../assets/originals/0640925fa652cd1c5245234e5ff52f810bfa09be4394ae178140ac8cd83cc180.png)
 
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/7739cfa43e16ceddaac308ee271e167d9b88b207ded82cf69c996290d5edc057.png)
+
+```text
+Balde, [2026.12.28 15:14]
+[ Foto ]
+
+Balde, [2026.12.28 15:15]
+Obrigado TIMI e obrigado pelo meu Jestor James
+
+Fortunato, [2026.12.28 15:15]
+Boas
+
+Aldegunda, [2026.12.28 15:16]
+[ Foto ]
+
+Aldegunda, [2026.12.28 15:17]
+Está tudo pronto! Os 100 USDT já estão disponíveis e a experiência de 3 dias do equipamento T4 já está oficialmente organizada para o meu amigo!
+
+Adrielle, [2026.12.28 15:18]
+Boa tarde
+
+Marite, [2026.12.28 15:18]
+boa tarde
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0640925fa652cd1c5245234e5ff52f810bfa09be4394ae178140ac8cd83cc180.png)
+[Contexto 2](../../assets/originals/4d99e3f66de041946ccc7572cd7d559c2056df844e2f88a9022cccec89b70854.png)
+[Contexto 3](../../assets/originals/c9bf1b3b891e06d59b87157625a51f138fcedebe3022cae9c5579b12c1283558.png)
+[Contexto 4](../../assets/originals/ac1af49bf62fd09424b7f5c108fa946bb4fee7f1a7c330c7ff5aed590b778467.png)
+[Contexto 5](../../assets/originals/c3cffee477fc410c71c9d42e1483fe1731eaeaefbe46703338c405e84d4b93ad.png)
+[Contexto 6](../../assets/originals/215fd93d2656dd5ed26a555955132fc6b0f53262a141457c59ca946b71a5d36c.png)
+[Contexto 7](../../assets/originals/8fb62f9770ed1b1bc50569b60763dae8cd1a3d647ab3a839e08ece56437d788a.png)
+[Contexto 8](../../assets/originals/7739cfa43e16ceddaac308ee271e167d9b88b207ded82cf69c996290d5edc057.png)
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/f6c61e3ed3c242b1390180ee13a76fd1376b2bdb287e66ea9763bac3183172c2.png)
+
+```text
+miss, [2026.12.28 15:10]
+[ Foto ]
+
+Bacari, [2026.12.28 15:11]
+Mais uma recompensa eu ajudei um amigo comprar T3 muito obrigado James
+
+Bacari, [2026.12.28 15:11]
+[ Foto ]
+
+Bruna, [2026.12.28 15:12]
+boa tarde
+
+Balde, [2026.12.28 15:14]
+[ Foto ]
+
+Balde, [2026.12.28 15:15]
+Obrigado TIMI e obrigado pelo meu Jestor James
+
+Fortunato, [2026.12.28 15:15]
+Boas
+
+Aldegunda, [2026.12.28 15:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2640e47d25bb3212fb19b6405d4a974d90c68aa20a254a5630bda017ed596bf0.png)
+[Contexto 2](../../assets/originals/0129c2973f6c9d41cc5e8753531afe9aae694a236d5a2ef35c3e995235b07f38.png)
+[Contexto 3](../../assets/originals/996df5069bfd51b2962a81ac605ebf5715dbc65c4b3d42fc074867000c5a4579.png)
+[Contexto 4](../../assets/originals/72df3d73bea79c75272b7142e636d88b0fa66811f87f095cb6de715e04630ce7.png)
+[Contexto 5](../../assets/originals/48b30d21f913808d63f938a8891d62b7408cf4d8671b5c006b6947e8e9d98943.png)
+[Contexto 6](../../assets/originals/49f278b47dc9d57d59116aa8f19b080bfded9495cfadced8f0b540f7ec04de52.png)
+[Contexto 7](../../assets/originals/b99c0c0d8b9db7b272ea883d656b0108a0046b6af2af85e29c2e102475df6acb.png)
+[Contexto 8](../../assets/originals/f6c61e3ed3c242b1390180ee13a76fd1376b2bdb287e66ea9763bac3183172c2.png)
+
