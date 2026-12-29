@@ -9448,3 +9448,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f545337812e4a576a3bb151306ef062ae18ff732d89016dd5ab35b9495dfadd2.png)
 [Contexto 8](../../assets/originals/112d7fbbe99a636e993ae749fb5153278c5917316fdf85e641fea47ddb63088a.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/05eff7c4f6b52f598369de436536cfab616af7fbbac01170ab78f46dce364581.png)
+
+```text
+Silva, [2026.12.28 16:16]
+0.02
+
+Luis, [2026.12.28 16:16]
+codigo flash este
+
+Jéssica Ramos, [2026.12.28 16:16]
+0.07
+
+Manoel, [2026.12.28 16:16]
+0,86
+
+larissa, [2026.12.28 16:16]
+obg
+
+Pedro Tiago, [2026.12.28 16:16]
+agradeço 0.37
+
+vanessalop, [2026.12.28 16:16]
+Hahahahhahahhaah
+
+Gonçalo, [2026.12.28 16:16]
+esgotou..mais vale nem haver mais números da sorte..
+
+Neusa, [2026.12.28 16:16]
+esgotado ja
+
+Alicia, [2026.12.28 16:16]
+Libera mais
+
+Cintia, [2026.12.28 16:16]
+esse esgotou rápido kkk
+
+vanessalop, [2026.12.28 16:16]
+Não deu dessa vez
+
+MORETTO, [2026.12.28 16:16]
+Como assim?
+
+Patrícia, [2026.12.28 16:16]
+C
+
+Ticiane, [2026.12.28 16:16]
+[ Foto ]
+
+Ivoneide, [2026.12.28 16:16]
+esgotou rápido  kkk
+
+Josimar Barreto, [2026.12.28 16:16]
+0,74
+
+Dhyne, [2026.12.28 16:16]
+muito rápido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/112d7fbbe99a636e993ae749fb5153278c5917316fdf85e641fea47ddb63088a.png)
+[Contexto 2](../../assets/originals/3e6c817e0fb4deecc34b886d63a7d03aa0259cfa16ce31562857ac5c4d1d81db.png)
+[Contexto 3](../../assets/originals/2226d34b8b64fe792724f9c39f09887e2e54c14418d6f42c9ed582c3c307f857.png)
+[Contexto 4](../../assets/originals/415188645339cf4079ac8e51def790c5a81912ecf129ef1da16c6dfc06a5b0d6.png)
+[Contexto 5](../../assets/originals/8ffd20fdbe1fc9abab16c3a81b9d7846a45b8a15e6f9fe9608cbaedb97c6e7e7.png)
+[Contexto 6](../../assets/originals/83c1b8962665a917cbdb708821e5dfdfcec20d79c877164a09c6f14653759a77.png)
+[Contexto 7](../../assets/originals/371157dfd22f444ec8250cf47e195dc7ee02491758d44f53183490e25a4b5824.png)
+[Contexto 8](../../assets/originals/05eff7c4f6b52f598369de436536cfab616af7fbbac01170ab78f46dce364581.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/7d02e8ca17833fd8c6187947550996fe3edf044466f8beed7746cb1af734cfb2.png)
+
+```text
+Ale, [2026.12.28 16:16]
+Caramba muito rápido cara
+
+melo, [2026.12.28 16:16]
+0,42
+
+vitinho, [2026.12.28 16:16]
+Obrigado
+
+vitinho, [2026.12.28 16:16]
+Pela reunião
+
+Ale, [2026.12.28 16:16]
+Não vale a pena não
+
+Tiago, [2026.12.28 16:16]
+obrigado
+
+MORETTO, [2026.12.28 16:16]
+Valeu Timiii
+
+Edgar Afonso, [2026.12.28 16:16]
+esgotado
+
+maria neves, [2026.12.28 16:16]
+0,82 obrigada
+
+liz, [2026.12.28 16:16]
+0,92
+
+ilailson, [2026.12.28 16:16]
+0.63
+
+Marcia Ferreira, [2026.12.28 16:16]
+😂😂😂
+
+Lisa, [2026.12.28 16:16]
+🫢
+
+Silva, [2026.12.28 16:16]
+0.02
+
+Luis, [2026.12.28 16:16]
+codigo flash este
+
+Jéssica Ramos, [2026.12.28 16:16]
+0.07
+
+Manoel, [2026.12.28 16:16]
+0,86
+
+larissa, [2026.12.28 16:16]
+obg
+
+Pedro Tiago, [2026.12.28 16:16]
+agradeço 0.37
+
+vanessalop, [2026.12.28 16:16]
+Hahahahhahahhaah
+
+Gonçalo, [2026.12.28 16:16]
+esgotou..mais vale nem haver mais números da sorte..
+
+Neusa, [2026.12.28 16:16]
+esgotado ja
+
+Alicia, [2026.12.28 16:16]
+Libera mais
+
+Cintia, [2026.12.28 16:16]
+esse esgotou rápido kkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05eff7c4f6b52f598369de436536cfab616af7fbbac01170ab78f46dce364581.png)
+[Contexto 2](../../assets/originals/87aaf0cce9d782cc14aff0e1d670c3d5610b304808eb8e7b779a77a021169b1e.png)
+[Contexto 3](../../assets/originals/0a6c5c3602c03e9b571c58a098dd45e2f9913fd5f0b03d3efbbecb431a17cf38.png)
+[Contexto 4](../../assets/originals/df3122fb8aeb87013b20b62dad08de096dd3792b0aba2b82822ff9b4603c547a.png)
+[Contexto 5](../../assets/originals/79ca59fb66ea4f0561e4bfca2f8619b578993f1d1dcef5fad0e7d5433e273349.png)
+[Contexto 6](../../assets/originals/3753f5b6a9199b0edc00257f01e4b7c4c3787a69c6c0ff8f242ee8e0fee0a83b.png)
+[Contexto 7](../../assets/originals/eedcec52f4e51a26a296a3a604a7ec3bc690ff15a23704bd61c4db26de4a2c0f.png)
+[Contexto 8](../../assets/originals/7d02e8ca17833fd8c6187947550996fe3edf044466f8beed7746cb1af734cfb2.png)
+
