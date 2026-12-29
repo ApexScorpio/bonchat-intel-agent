@@ -5158,3 +5158,135 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/77796b22f9f6b64106f7aed673636b11ca8b54dcd4902b5f3b80319ae57aad01.png)
 [Contexto 9](../../assets/originals/e07adedd0461e562c398b0c3d4b7d633326db2e7a4dbde0d64eda4436ffaf69c.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/1d195328707586900a65c5831746e493e299fc7d9842e1623a7a77479c4ea920.png)
+
+```text
+Polly, [2026.12.28 20:07]
+[ Foto ]
+
+igor nascimento, [2026.12.28 20:07]
+Presente
+
+Paulo Jorge, [2026.12.28 20:07]
+Boa noite presente
+
+VivianaSilva, [2026.12.28 20:07]
+boa noite
+
+Dida, [2026.12.28 20:07]
+Presente
+
+Nazária, [2026.12.28 20:08]
+presente
+
+Ncono, [2026.12.28 20:08]
+presente
+
+luis dias, [2026.12.28 20:09]
+presente
+
+Suellen, [2026.12.28 20:09]
+Presente
+
+mariocosta, [2026.12.28 20:09]
+[ Foto ]
+
+MSFlavio, [2026.12.28 20:09]
+Presente
+
+Raquel Ribeiro, [2026.12.28 20:09]
+Boa noite
+
+Galyna, [2026.12.28 20:10]
+boa noite
+
+beto, [2026.12.28 20:10]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e07adedd0461e562c398b0c3d4b7d633326db2e7a4dbde0d64eda4436ffaf69c.png)
+[Contexto 2](../../assets/originals/02b1b1d1b8b18361cb015583f5577a23b00ac086f2b6f7e1e612b9c27f129a13.png)
+[Contexto 3](../../assets/originals/6c05c6534820d844fd5fc9be6e47902e098eed979f2d403fd106df09311afaaa.png)
+[Contexto 4](../../assets/originals/e12ff3309be43f40a153b22a93d0701e5416326d231f4862bdd7b7ee54b2723b.png)
+[Contexto 5](../../assets/originals/e23ae81f58c749ad6e616e5c043d687a7ac80a4424ed415249440046797101e1.png)
+[Contexto 6](../../assets/originals/bf0edfde53aef9a3a333a520dfaf39e7b33dc504282869ea37e39dbe837bd584.png)
+[Contexto 7](../../assets/originals/934808935100f08cfa5c8a1ee5656d03cbbc77ef644a9f431100a357cbd5bf57.png)
+[Contexto 8](../../assets/originals/d0ab2830bf2101761bd519a6d25be206cec0bf79ae9bcaf1bed6cbe4d785d913.png)
+[Contexto 9](../../assets/originals/1d195328707586900a65c5831746e493e299fc7d9842e1623a7a77479c4ea920.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/362488867228c2bae16152dad68310f461d674e9b24fd104dea4553ae4790d3e.png)
+
+```text
+Jeferson, [2026.12.28 20:05]
+Boa noite
+
+igor nascimento, [2026.12.28 20:05]
+Boa noite
+
+Manuela, [2026.12.28 20:05]
+timi
+
+Isabel FN😍, [2026.12.28 20:06]
+Presente 🎁
+
+Eduardo, [2026.12.28 20:06]
+presente
+
+António, [2026.12.28 20:06]
+✌
+
+Mãdah, [2026.12.28 20:06]
+...e como não se sabe. ao certo como e quando marcar presença... aí vêm os cumprimentos...boas saídas, melhores entradas.
+
+igor nascimento, [2026.12.28 20:06]
+Oii
+
+Maria, [2026.12.28 20:06]
+Boa noite
+
+Hele, [2026.12.28 20:06]
+Olá
+
+Polly, [2026.12.28 20:07]
+boa noite
+
+Cristina, [2026.12.28 20:07]
+presente
+
+Polly, [2026.12.28 20:07]
+[ Foto ]
+
+igor nascimento, [2026.12.28 20:07]
+Presente
+
+Paulo Jorge, [2026.12.28 20:07]
+Boa noite presente
+
+VivianaSilva, [2026.12.28 20:07]
+boa noite
+
+Dida, [2026.12.28 20:07]
+Presente
+
+Nazária, [2026.12.28 20:08]
+presente
+
+Ncono, [2026.12.28 20:08]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f55a82597bd3423f468d0710270d82579e6889457e1c137d2fd3677598b76f4.png)
+[Contexto 2](../../assets/originals/b5a121e45d6ac09444992863e0826b869fdb1ebeb0a6d36055d34f52eda70135.png)
+[Contexto 3](../../assets/originals/9b38f9bf327eba8bffe400917728d568c1a18df34161c6d8084b2608b0d00d4d.png)
+[Contexto 4](../../assets/originals/a976b63c8e031d90b5ba34be8f8a39dbf9265b549585f079e006df7a71c8b975.png)
+[Contexto 5](../../assets/originals/1e307fe0528341531a08aa190f60bcf23a0d862e7ebf2a03bc6d4dac63010a55.png)
+[Contexto 6](../../assets/originals/1828826df8d39197a72003b6c875bef0253b4f882fa0c794459b8ef5e1c9756e.png)
+[Contexto 7](../../assets/originals/2e199a712e95873301947dff672d29b023936a872f06e7f8f1eb36804630041f.png)
+[Contexto 8](../../assets/originals/362488867228c2bae16152dad68310f461d674e9b24fd104dea4553ae4790d3e.png)
+
