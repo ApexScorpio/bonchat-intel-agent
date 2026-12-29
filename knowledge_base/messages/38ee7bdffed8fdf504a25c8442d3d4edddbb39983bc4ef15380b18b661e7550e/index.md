@@ -22132,3 +22132,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0c785382dcc13cd2ce0a995b77c4f415310e0897f41504fa57771193870e2ccb.png)
 [Contexto 8](../../assets/originals/b3f4f12a1a40ce44672c5c24bb643aa29bdc4e7c6731bf58db4f79dfaf257018.png)
 
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/07a108c290570ac0de1ea7bf2f6e14b0ea62227b88740fa00bf7c3a3094a064b.png)
+
+```text
+Floarea Argane, [2026.12.28 11:24]
+Boa dia!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:24]
+[ Foto ]
+
+Floarea Argane, [2026.12.28 11:24]
+Bom dia!!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:24]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 11:25]
+[ Foto ]
+
+elizangela luz, [2026.12.28 11:25]
+Sim 😉
+
+santo, [2026.12.28 11:26]
+Código por favor
+
+Dalva stehlgens, [2026.12.28 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85444a180bfeba571ff9c75046d502c6a79f41117a28d9c60851f4ccfe147209.png)
+[Contexto 2](../../assets/originals/16bc5782b2792946515ce030b5a95ab66ce08e5f58476e1868485b2b60259d06.png)
+[Contexto 3](../../assets/originals/53f4d2f868c49197ffc39b3032a70c4a832f6f8c1369368bf19776292b99222a.png)
+[Contexto 4](../../assets/originals/b8d651731f66d26f619379c3daba700b8ea139daa42376ec5736a6d96fe8f5b2.png)
+[Contexto 5](../../assets/originals/8ef3ab4e094dd330cebbd8ad3c99b0f9963331c9379698e04afd893da4ea1d01.png)
+[Contexto 6](../../assets/originals/83b0da681d36f519434b5ce741a6979ee9aa8c01fc2cbb2d2c7182b5bb74ddf7.png)
+[Contexto 7](../../assets/originals/53de639032f7cf36804b1a7ce75dc9992fa90a61f8e6bce41a80359641832443.png)
+[Contexto 8](../../assets/originals/07a108c290570ac0de1ea7bf2f6e14b0ea62227b88740fa00bf7c3a3094a064b.png)
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/0147269580f55d205b6ab9c0fafaebda28578a8abbca5066db17bb68b55af4a3.png)
+
+```text
+LEOSIILVALS, [2026.12.28 11:23]
+[ Foto ]
+
+ane, [2026.12.28 11:23]
+[ Foto ]
+
+Nuno Figueiredo, [2026.12.28 11:23]
+Já vi sim, obrigado, estamos todos de férias 😅
+
+Floarea Argane, [2026.12.28 11:24]
+Boa dia!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:24]
+[ Foto ]
+
+Floarea Argane, [2026.12.28 11:24]
+Bom dia!!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:24]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 11:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07a108c290570ac0de1ea7bf2f6e14b0ea62227b88740fa00bf7c3a3094a064b.png)
+[Contexto 2](../../assets/originals/138ab49b5857cedd0281e50811dfe772ea74ca15c328c0a5b0ca9b3e4fbca181.png)
+[Contexto 3](../../assets/originals/da028033d269a18a6cbc95457479cc0309cbbdd4f5021f9fb63e541bfd69d672.png)
+[Contexto 4](../../assets/originals/61e310cc7b1c1841d38df1f9e30ece34b021028f7b287a1b4611aa1ece6e67dd.png)
+[Contexto 5](../../assets/originals/b669f8ca7c92fc5ccc74cea02ed598c2fd48419d3ad6172e17a6e5e094c2aa7c.png)
+[Contexto 6](../../assets/originals/ee55bc18aae9487d56effddbb6af205144add6e788799ace392b85fbe47c5352.png)
+[Contexto 7](../../assets/originals/28a86871848a8bba75f19da1ab00d7a8e1282d46f2e26bd7786e7804cc0ddfb9.png)
+[Contexto 8](../../assets/originals/0147269580f55d205b6ab9c0fafaebda28578a8abbca5066db17bb68b55af4a3.png)
+
