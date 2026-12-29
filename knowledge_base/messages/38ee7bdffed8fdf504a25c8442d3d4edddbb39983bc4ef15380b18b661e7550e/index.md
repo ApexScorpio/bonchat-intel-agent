@@ -16272,3 +16272,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8bbe15362c948de0060e698ae6666c1c4f2bb94bc70b5fc8a03dd9f4eae18772.png)
 [Contexto 8](../../assets/originals/0ae64dc7c13e515764aa29bcf92ffc01ed513a97b4acb9f688772cb85b819cc3.png)
 
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/000a4528ba9e28182203d5508c59a4027ab48f84c61e3273d5124ed1d9f53151.png)
+
+```text
+nuñez, [2026.12.28 13:14]
+[ Foto ]
+
+Débora, [2026.12.28 13:14]
+15.56
+
+Mateus, [2026.12.28 13:14]
+🚴
+
+juh, [2026.12.28 13:14]
+[ Foto ]
+
+wesley, [2026.12.28 13:14]
+Bom dia  a todos
+
+godoi, [2026.12.28 13:14]
+Esgotou antes do tempo?
+
+vitinho, [2026.12.28 13:14]
+0.88
+
+Rafaela Gonçalves, [2026.12.28 13:14]
+[ Foto ]
+
+Godinho, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ae64dc7c13e515764aa29bcf92ffc01ed513a97b4acb9f688772cb85b819cc3.png)
+[Contexto 2](../../assets/originals/71a0c6c4d1fca52c6b1d231baf9322a0600da86cfbb1d0e7ebf1d2e642bbc851.png)
+[Contexto 3](../../assets/originals/31b6d1bf41281324de61e861c099224637c799a5a370a90c5a0943c81ed8e335.png)
+[Contexto 4](../../assets/originals/a4880df74037b19b3e9ccb02424b89891647429a57bc1119f1d5086bfd4a94f0.png)
+[Contexto 5](../../assets/originals/38e23eeaa8183e0120939e2d8a11d727c2f3bfb87456409ed1044eda6154c179.png)
+[Contexto 6](../../assets/originals/971deaac6cfdcf6175ffb743065a40d50cefd6a1440c59389b60af6ce270922f.png)
+[Contexto 7](../../assets/originals/0c519bb13abd1422c0cf5c84d9ca2f18a43bcfbb68b7ef9becc7cbdbff5e78c2.png)
+[Contexto 8](../../assets/originals/000a4528ba9e28182203d5508c59a4027ab48f84c61e3273d5124ed1d9f53151.png)
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/d893230dbb898c384672ef4054b6da62aa264712502e42de74d986983fa7a1e2.png)
+
+```text
+Camila, [2026.12.28 13:14]
+[ Foto ]
+
+juh, [2026.12.28 13:14]
+0.14 obrigada
+
+Miguel, [2026.12.28 13:14]
+Muito obrigado TIMI pelo sorteio que ofereceu ganhei uma boa recompensa
+
+Mara, [2026.12.28 13:14]
+obrigada 😉
+
+Geovanna, [2026.12.28 13:14]
+Consegui pegar ainda
+
+Natalya 🌺, [2026.12.28 13:14]
+1.13
+
+Davi_MK, [2026.12.28 13:14]
+1.16
+
+paka, [2026.12.28 13:14]
+Resgatei 0,08 sim ganhei número do sorteio?
+
+nuñez, [2026.12.28 13:14]
+[ Foto ]
+
+Débora, [2026.12.28 13:14]
+15.56
+
+Mateus, [2026.12.28 13:14]
+🚴
+
+juh, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ab5970a7ea477a0a279b4dfaec277dc92010cf1cb0e8111b0da83d3fb0b975b.png)
+[Contexto 2](../../assets/originals/5a5136c097481d638deb6bc99226136ab1717f78aeb226f4f8590ebb729be2b7.png)
+[Contexto 3](../../assets/originals/c5b71c2ab3831c495e970d104d5921ad06a65a28b19abfe21cbf467fa05472af.png)
+[Contexto 4](../../assets/originals/7729d42b92c9fa807d6a0897e0fac56d3d30217b65428ff112eafe16439324d8.png)
+[Contexto 5](../../assets/originals/b2e243d6816c9f1d35e4b96f136ce15d6ccca2b629c120e4ee750ba37654ed73.png)
+[Contexto 6](../../assets/originals/137fe50a7c8bfb8ef31f56f82e0a1a459f14c4560baf02ee0528ad5525672cc0.png)
+[Contexto 7](../../assets/originals/409fe7471a8da7a9aa586dc8cad26dfd0483c2cc86d445cc483db67e78e7c778.png)
+[Contexto 8](../../assets/originals/d893230dbb898c384672ef4054b6da62aa264712502e42de74d986983fa7a1e2.png)
+
