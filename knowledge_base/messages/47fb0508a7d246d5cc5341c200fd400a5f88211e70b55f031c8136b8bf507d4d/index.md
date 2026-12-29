@@ -5246,3 +5246,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8093b53fcb79f533aab4f9db6dabff19d90b0b0e8a652f93ca53f3b89e15bb7f.png)
 [Contexto 8](../../assets/originals/7644545a7a952599c582d8c28be253f621b7d42ed6d8219ab607fc53ae732727.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/054e8ae1e5226dc3ffb99b78e40d934b6f3841dc62b99bd34db51df24b2dd993.png)
+
+```text
+Victor, [2026.12.28 20:55]
+[ Foto ]
+
+Célia, [2026.12.28 20:55]
+Boa noite presente
+
+Joana, [2026.12.28 20:55]
+boa noite e presente
+
+Emerson, [2026.12.28 20:55]
+Boa noite pessoal
+
+Luana Delgado, [2026.12.28 20:55]
+boa noite
+
+pereiraI, [2026.12.28 20:55]
+boa noite...
+
+Fatima Carvalho, [2026.12.28 20:55]
+[ Foto ]
+
+Aliona Frunza, [2026.12.28 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/550b51a83b0c0a2b22a382342c1e4fbd2c3efb37dc71df2c21a4d433b9ddba6e.png)
+[Contexto 2](../../assets/originals/be216169dd2c6023c08e91dcc5ec1943a1da736277546c264cb28898c8925769.png)
+[Contexto 3](../../assets/originals/6be6c315eb3c67a791ec852bb299044f260d032effbb679e72753cec805bb1eb.png)
+[Contexto 4](../../assets/originals/26db3056b6f4a6d67142660c6434fd76873b9809ff967d6bb3a268632f3f0549.png)
+[Contexto 5](../../assets/originals/18ebbbfd3f91457f6a8194e185581154e2b5defc13b588b49d70fd19f19e54fc.png)
+[Contexto 6](../../assets/originals/39bf1a35b0034605c7647d55ac9c9774ca38d07da27f3bb3c073ae55857d3d73.png)
+[Contexto 7](../../assets/originals/4134b5d166ff20996171888be5fae5f84c759239ef0388d734cd1b4a828566f5.png)
+[Contexto 8](../../assets/originals/054e8ae1e5226dc3ffb99b78e40d934b6f3841dc62b99bd34db51df24b2dd993.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/bb4eaad0a573b19f124ceae70d838e1bef9159060b8a07c21b6c84fbf8431ffd.png)
+
+```text
+Francisco, [2026.12.28 20:55]
+boa noite
+
+Adelino Sousa, [2026.12.28 20:55]
+Boa noite a todos
+
+Pedro Tomas, [2026.12.28 20:55]
+[ Foto ]
+
+luiza, [2026.12.28 20:55]
+boa noite
+
+Joana, [2026.12.28 20:55]
+nao apareci por motivos familiares. avisei o theodore depois da reubiao
+
+Isabelly, [2026.12.28 20:55]
+Boa noite
+
+Leandro, [2026.12.28 20:55]
+Boa noite
+
+Victor, [2026.12.28 20:55]
+[ Foto ]
+
+Célia, [2026.12.28 20:55]
+Boa noite presente
+
+Joana, [2026.12.28 20:55]
+boa noite e presente
+
+Emerson, [2026.12.28 20:55]
+Boa noite pessoal
+
+Luana Delgado, [2026.12.28 20:55]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/633808b44598576bae20fae5962846e0e65e547641d87db93b00a4c3984d14e6.png)
+[Contexto 2](../../assets/originals/803a717fa9632af90a6bd5c0d307472302979c0abc3dc26c5749547239d8cd50.png)
+[Contexto 3](../../assets/originals/70729473d3214c9d5b1f78e14818c70db8e8085251fb56f840ad12db7e83f304.png)
+[Contexto 4](../../assets/originals/135ed9108d9c0f89495a0327615e89c77bdd88420bc66d3ea18d9a7559d28312.png)
+[Contexto 5](../../assets/originals/4108c4bf47031b40e5c794932813f53dfaca11d6a2b3a34f9d81e0563068ecda.png)
+[Contexto 6](../../assets/originals/230379a757edef95bc23f1389c97ea93645d20f728575bfc6e636c6ad99c1f76.png)
+[Contexto 7](../../assets/originals/c5ba1d83d2e5a579dcbf9c86305f6073a2f70806c7f4490964b53a21610486d6.png)
+[Contexto 8](../../assets/originals/bb4eaad0a573b19f124ceae70d838e1bef9159060b8a07c21b6c84fbf8431ffd.png)
+
