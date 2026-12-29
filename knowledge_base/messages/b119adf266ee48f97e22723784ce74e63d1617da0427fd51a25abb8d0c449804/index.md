@@ -6841,3 +6841,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a7ad1d0f7c362346453dac435141f31c90f52146a421042a1dcaadeb0d15fe4d.png)
 [Contexto 8](../../assets/originals/811c850a5c52588317eb52a64de21855f4a325b529dbd2acfe7a1ebf307b8b88.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/a1ad0103ec4b9242be3967ab96f0abc109a27bfda1cef278f4aa7c83782feb8c.png)
+
+```text
+Júlia, [2026.12.28 18:24]
+Mas, pelo conteúdo deste vídeo, é evidente que esta rua comercial não atingiu as 50 lojas, portanto ele não pode receber a recompensa do diretor-geral.
+
+Soares, [2026.12.28 18:24]
+boa
+
+André, [2026.12.28 18:26]
+Ontem só encontrei 1 loja para cooperar connosco, a TIMI; amanhã o meu amigo já poderá ativar o dispositivo.
+
+Hugo, [2026.12.28 18:26]
+Gostava mesmo que houvesse também uma rua comercial assim perto de nós.
+
+BB, [2026.12.28 18:27]
+[ Foto ]
+
+Monteiro, [2026.12.28 18:27]
+[ Foto ]
+
+BB, [2026.12.28 18:28]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4.
+
+kelsonn, [2026.12.28 18:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9c40686a2e566e08f7a8a3e6d6de6ccbc664d70a31906430bdddf4c2063acdc.png)
+[Contexto 2](../../assets/originals/8bcafb052f96c03ed3413e5c8ebe2695b1caba3210f563885a4fa5011fc2b8b4.png)
+[Contexto 3](../../assets/originals/68b1092619f08101347fe6f5a48458642de0951e186bb1c6c68b3309ebfba6ae.png)
+[Contexto 4](../../assets/originals/c2f837f9e88abb472193526cb85234c60384674015f383998f7a505ca529ae52.png)
+[Contexto 5](../../assets/originals/167d1e46806f20879bd546b20be8997e99cf48152777e0a86bdf577eca6af3a3.png)
+[Contexto 6](../../assets/originals/b59e08db6532b4162b1685aba5dd6739c27f2a174e61981244fb4ee215d4f586.png)
+[Contexto 7](../../assets/originals/ff66d6380d1e4a73080c8f4e5d146b7ec4a5e937edff619ff4f655b249eaf9b0.png)
+[Contexto 8](../../assets/originals/a1ad0103ec4b9242be3967ab96f0abc109a27bfda1cef278f4aa7c83782feb8c.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/311c4e3f97235286de5b02e782061d1a086aa75cc47d725edf4a1c1bc8bf18cb.png)
+
+```text
+Francisco, [2026.12.28 18:19]
+Acho que podes perguntar ao teu gestor
+
+Antonieta, [2026.12.28 18:19]
+[ Foto ]
+
+aninha, [2026.12.28 18:20]
+👏👏👏👏👏👏👏
+
+Júlia, [2026.12.28 18:20]
+A compreensão correta deve ser: quando conseguires recrutar 50 lojas para cooperar com a TIMI e formar uma rua comercial, o diretor-geral Jonathan recompensará essa pessoa com 6000 dólares.
+
+Júlia, [2026.12.28 18:24]
+[ Vídeo ]
+
+Júlia, [2026.12.28 18:24]
+Mas, pelo conteúdo deste vídeo, é evidente que esta rua comercial não atingiu as 50 lojas, portanto ele não pode receber a recompensa do diretor-geral.
+
+Soares, [2026.12.28 18:24]
+boa
+
+André, [2026.12.28 18:26]
+Ontem só encontrei 1 loja para cooperar connosco, a TIMI; amanhã o meu amigo já poderá ativar o dispositivo.
+
+Hugo, [2026.12.28 18:26]
+Gostava mesmo que houvesse também uma rua comercial assim perto de nós.
+
+BB, [2026.12.28 18:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1ad0103ec4b9242be3967ab96f0abc109a27bfda1cef278f4aa7c83782feb8c.png)
+[Contexto 2](../../assets/originals/5fedc69927dc38efdb07ed9fe1872d83c9a5479f5152b5841429d2075a7c0341.png)
+[Contexto 3](../../assets/originals/9682c2d0593596ff2f155007541f6a5001e311d5c6c9ab2c898185d67710c8f4.png)
+[Contexto 4](../../assets/originals/37f8e79583731483e8b42e763262fc647e8e8e9faf648cf3756933a47f831fa5.png)
+[Contexto 5](../../assets/originals/527511d03b977039d5e0f8213188f5b1c705ec6eb2d03d33bf02b7f729ab0e30.png)
+[Contexto 6](../../assets/originals/087b5d07b6b51c239c08fac42c21abdccf11f44b8b260aebb6f1575639d49e2e.png)
+[Contexto 7](../../assets/originals/b9fd4fbf081e1569ce45fd640a29cdf8e17a9b2a68c52d2cc410add02d61582b.png)
+[Contexto 8](../../assets/originals/311c4e3f97235286de5b02e782061d1a086aa75cc47d725edf4a1c1bc8bf18cb.png)
+
