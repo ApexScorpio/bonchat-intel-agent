@@ -13381,3 +13381,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c54b47b5f7c5ef59d057409ed0c2482386caae0d69cef4bd4941d8cc66819836.png)
 [Contexto 8](../../assets/originals/36a7d584650b69c1e24f6acd49c0406081300bbf6c2c521b4f94588a5380dbbd.png)
 
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/c19ec02a922b278099dd0930e90d6099948936598991c83a5dd0623a9558cef7.png)
+
+```text
+Alex Novais, [2026.12.28 15:34]
+Como está o clima?
+
+Alex Novais, [2026.12.28 15:34]
+Aqui em Portugal está frio 🥹
+
+Amandinha, [2026.12.28 15:34]
+caloooooor
+
+Alex Novais, [2026.12.28 15:34]
+Depois falamos mais. Beijinhos. Não pode conversar paralelas.
+
+Custódio, [2026.12.28 15:35]
+[ Foto ]
+
+Alex Novais, [2026.12.28 15:35]
+😍😍😍😍
+
+Custódio, [2026.12.28 15:35]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias e ele ficou mesmo contente com os 90 USDT de rendimento ao fim dos 3 dias e para se juntar à TIMI como parceiro TIMI só precisa de completar a diferença
+
+Alex Novais, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36a7d584650b69c1e24f6acd49c0406081300bbf6c2c521b4f94588a5380dbbd.png)
+[Contexto 2](../../assets/originals/b679415371e73decd6c8477aa6a383be4c32ec9ed1d1514063f49d2804e62f61.png)
+[Contexto 3](../../assets/originals/526b4e368d0cbe5469efdc2cfe9059c0909e7157abe59e775fdb48beaf22a7eb.png)
+[Contexto 4](../../assets/originals/93883a7235bd5c4817c4421c985fdeaa8ae157941975099ab008cddb3677ae38.png)
+[Contexto 5](../../assets/originals/cc76cc0c60d24ea73211ff97e9108d87fe6731e13f967c90bfac0dadf98752c9.png)
+[Contexto 6](../../assets/originals/58c83a2c75a804bf2cd12894dbcc34b8e98ebbefa575cf13d75f476c7615dc94.png)
+[Contexto 7](../../assets/originals/30bc4316fa8223eb9ec14d9ca900f17e14053f2a41659ba697defc9ec8296114.png)
+[Contexto 8](../../assets/originals/c19ec02a922b278099dd0930e90d6099948936598991c83a5dd0623a9558cef7.png)
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/a2db3f2101ba00e6438b3c297d9fd22a57a678b11102bd88c7b9c7751208dbb7.png)
+
+```text
+Alex Novais, [2026.12.28 15:28]
+[ Foto ]
+
+Amandinha, [2026.12.28 15:30]
+qual endereço?
+
+Alex Novais, [2026.12.28 15:30]
+Irei enviar a morada em breve , porque o espaço está no momento de finalização até dia 20 ❤️
+
+Alex Novais, [2026.12.28 15:31]
+A zona fica em Monte Sinai- Contagem. A Rua eu envio em breve.
+
+Alex Novais, [2026.12.28 15:32]
+Se tiverem pessoas interessadas avisem com antecedência e será um evento de sucesso ❤️
+
+Amandinha, [2026.12.28 15:33]
+tenho interesse sim, sou da região.
+
+Alex Novais, [2026.12.28 15:33]
+Que ótimo. Será um prazer ter um apoio nessa região.
+
+Alex Novais, [2026.12.28 15:34]
+Como está o clima?
+
+Alex Novais, [2026.12.28 15:34]
+Aqui em Portugal está frio 🥹
+
+Amandinha, [2026.12.28 15:34]
+caloooooor
+
+Alex Novais, [2026.12.28 15:34]
+Depois falamos mais. Beijinhos. Não pode conversar paralelas.
+
+Custódio, [2026.12.28 15:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c19ec02a922b278099dd0930e90d6099948936598991c83a5dd0623a9558cef7.png)
+[Contexto 2](../../assets/originals/1bc9ff64d9417ce5232869b057834c5d65ca66e62e2da66a25142ccfd12df3d9.png)
+[Contexto 3](../../assets/originals/5ee7467792c22c2bf433b86f61c44db8fc8b652b41f32aba8f6c81447e69fc57.png)
+[Contexto 4](../../assets/originals/6a58aa552a497e16716b4450707cae24757bcdf8fcd45d217e320b4d6b32a63e.png)
+[Contexto 5](../../assets/originals/d0908c61352994bcfe82532669d06dd7c2481bdcab8ee042f05a29af360025cb.png)
+[Contexto 6](../../assets/originals/777b72e1513f1a38e1178b6231573f39b205c989dc753ba2e564f1f3a532c45a.png)
+[Contexto 7](../../assets/originals/dff4c5c41b54a01196aa76797d268350d558e3f37fd349073bf86f4591b2f3ed.png)
+[Contexto 8](../../assets/originals/a2db3f2101ba00e6438b3c297d9fd22a57a678b11102bd88c7b9c7751208dbb7.png)
+
