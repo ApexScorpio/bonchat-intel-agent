@@ -19537,3 +19537,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/09f4baf4947e83a939c303d90d4f0b273e2302c4b60f38acbc34982ef48fdb57.png)
 [Contexto 8](../../assets/originals/534771a012cba353bb6b35335a7dbe977e150d4868ee486f5af4903b60a6de73.png)
 
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/d2ef02d16f3c896ecb53744f204961703a9c9de8908767a9043c1799c8113f2d.png)
+
+```text
+TIMI, [2026.12.28 13:02]
+Se o nosso gestor ganhar o prémio de Melhor Gestor do Ano, quantos USDT de recompensa pode receber?
+
+Wellington, [2026.12.28 13:02]
+400 mil
+
+Ana Silva, [2026.12.28 13:02]
+400 mil
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 13:02]
+400.000
+
+iris, [2026.12.28 13:02]
+400 mil
+
+Yolanda, [2026.12.28 13:02]
+400.000
+
+João Batista, [2026.12.28 13:02]
+400mil
+
+valerio Rosario Vaz, [2026.12.28 13:02]
+400000
+
+Neusa, [2026.12.28 13:02]
+400 000
+
+marcia, [2026.12.28 13:02]
+400mil
+
+Tortosa, [2026.12.28 13:02]
+400.000
+
+mariocosta, [2026.12.28 13:03]
+400 000
+
+marinho, [2026.12.28 13:03]
+400000
+
+Rodrigues, [2026.12.28 13:03]
+400000
+
+Karollayne, [2026.12.28 13:03]
+400000
+
+Elisabete Fernanda, [2026.12.28 13:03]
+400 mil
+
+Selma Paz, [2026.12.28 13:03]
+400 mil
+
+Iolanda Gomes, [2026.12.28 13:03]
+400
+
+Luciane, [2026.12.28 13:03]
+400 mil
+
+Micaela Meireles, [2026.12.28 13:03]
+400.000
+
+almada, [2026.12.28 13:03]
+400 mil
+
+MORETTO, [2026.12.28 13:03]
+400.000 USDT
+
+Karyn, [2026.12.28 13:03]
+400
+
+Arego, [2026.12.28 13:03]
+400 mil
+
+Edu, [2026.12.28 13:03]
+400.000usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/534771a012cba353bb6b35335a7dbe977e150d4868ee486f5af4903b60a6de73.png)
+[Contexto 2](../../assets/originals/acbe2916da801397257aacf4d1aef9fb41d2a1b2797c6b9a92e515ac37c434ce.png)
+[Contexto 3](../../assets/originals/05f1ace2760aa5a32b0ae5b4614b14a6c5e2f83c7583a83985205b5f0f0d3564.png)
+[Contexto 4](../../assets/originals/33651d3bd86abfbb7d0ba079be9b0c87fe0779d34171267e330a551861d2c6d0.png)
+[Contexto 5](../../assets/originals/f498875f16f373a1d0870e18b81b4d009aff4bed0cddb3f4a9bf73eb9faa5db7.png)
+[Contexto 6](../../assets/originals/5b2caf3656718fc2d88b9d3afaf6e72c4f8bd0b6cfa052d3cb48754402cb4958.png)
+[Contexto 7](../../assets/originals/93820bc50e76d857e07c34e6cccbe546c0cd1a69dc641b8cc45aea7c9290d6e5.png)
+[Contexto 8](../../assets/originals/d2ef02d16f3c896ecb53744f204961703a9c9de8908767a9043c1799c8113f2d.png)
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/9357d424e2edcc5878861cdf364ca108429767338bd8b19d280f5ac288f70a99.png)
+
+```text
+Pedro, [2026.12.28 13:01]
+feliz
+
+Jessica, [2026.12.28 13:01]
+Feliz
+
+Luciana, [2026.12.28 13:01]
+Feliz
+
+Daniele, [2026.12.28 13:01]
+😍
+
+Lavres, [2026.12.28 13:01]
+feliz
+
+Rodrigues, [2026.12.28 13:01]
+maravilhada
+
+Marcelino, [2026.12.28 13:01]
+olá
+
+Dias, [2026.12.28 13:01]
+muito bom
+
+João Batista, [2026.12.28 13:01]
+feliz
+
+Angela Sousa, [2026.12.28 13:02]
+Feliz
+
+simone, [2026.12.28 13:02]
+Feliz
+
+Ferr.:, [2026.12.28 13:02]
+Feliz
+
+camelia, [2026.12.28 13:02]
+feliz
+
+TIMI, [2026.12.28 13:02]
+Parece que todos estão muito ansiosos pelos prémios de fim de ano deste ano! Então, vou pôr-vos à prova para ver quantos parceiros ainda se lembram do plano de prémios anuais que o diretor-geral Jonathan anunciou anteriormente.
+
+TIMI, [2026.12.28 13:02]
+Se o nosso gestor ganhar o prémio de Melhor Gestor do Ano, quantos USDT de recompensa pode receber?
+
+Wellington, [2026.12.28 13:02]
+400 mil
+
+Ana Silva, [2026.12.28 13:02]
+400 mil
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 13:02]
+400.000
+
+iris, [2026.12.28 13:02]
+400 mil
+
+Yolanda, [2026.12.28 13:02]
+400.000
+
+João Batista, [2026.12.28 13:02]
+400mil
+
+valerio Rosario Vaz, [2026.12.28 13:02]
+400000
+
+Neusa, [2026.12.28 13:02]
+400 000
+
+marcia, [2026.12.28 13:02]
+400mil
+
+Tortosa, [2026.12.28 13:02]
+400.000
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2ef02d16f3c896ecb53744f204961703a9c9de8908767a9043c1799c8113f2d.png)
+[Contexto 2](../../assets/originals/c31c17c48948b017b9166f2c595a1e7c53e07d564969a0454ccb0f409af1e073.png)
+[Contexto 3](../../assets/originals/708daca6d231e9c47c1db6d967f42cfa451a62ece383e8ca99472dae18889321.png)
+[Contexto 4](../../assets/originals/abe1f48d18d969611d30cc674e54a05eefb07085f513d267dbaa6fb0cc2d1bd3.png)
+[Contexto 5](../../assets/originals/615af41de98399b65168022ce3613ece4c3c5a5085de5515d1ebdbbc97ffda50.png)
+[Contexto 6](../../assets/originals/9ae5bbf7fcc28dc5e8a8270a9218a1c0b47e47db39112a4948a0f4493857229d.png)
+[Contexto 7](../../assets/originals/87569d79af2206d9435bd4600b14633f418204be6ad97477cfa9e2f0a52f3905.png)
+[Contexto 8](../../assets/originals/9357d424e2edcc5878861cdf364ca108429767338bd8b19d280f5ac288f70a99.png)
+
