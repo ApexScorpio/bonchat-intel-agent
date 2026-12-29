@@ -2626,3 +2626,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/522cb6afe7160ada4fb96352dde80cc066f6f58b9eb96466970fbc84dc3dd414.png)
 [Contexto 8](../../assets/originals/b2606222b925820e81dc013417263450aed599aa41578db173256ecb19dc384e.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/3fc5444621321be7d6b8c8e9eaa1fb29144ae4073dd085abd4a8d4187f7df668.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.27 23:07]
+Quais são as vantagens da TIMI MALL?
+
+1.Os rendimentos são calculados também aos fins de semana e feriados.
+
+2.Taxa de levantamento: 5%.
+
+3.Não é necessário realizar qualquer operação; não é preciso introduzir o código de verificação todos os dias nem ativar o dispositivo diariamente.
+
+4.O acerto é feito no final do período do projeto, e o utilizador pode levantar o capital e os rendimentos obtidos.
+
+5.Cada compra na TIMI MALL dá oportunidade de obter recompensas de compra e recompensas de recomendação.
+
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra, e ao mesmo tempo A também pode receber 5 recompensas de recomendação.
+
+6.É possível comprar simultaneamente vários produtos diferentes e obter separadamente os dividendos de lucro correspondentes a cada produto.
+
+TIMI Mall — Administrador, [2026.12.27 23:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.27 23:12]
+🌟Boa notícia! 🌟Boa notícia! 🌟Boa notícia!
+
+TIMI MALL — Pacote de boas-vindas para novos membros por tempo limitado | Quem chega primeiro, leva; até acabar!
+
+Este pacote de boas-vindas para novos membros: investimento de 100 dólares, pode levantar 140 dólares em 5 dias. Os parceiros que ainda não receberam o pacote de boas-vindas para novos membros devem apressar-se!
+
+TIMI Mall — Administrador, [2026.12.27 23:12]
+⚠️ Aviso especial: ao receber prioritariamente o pacote de boas-vindas para novos membros, pode obter um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 cartões)!
+
+Privilégio 1 do cartão VIP: 2 anos de pedalada gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: ao comprar equipamento de ciclismo em todas as lojas físicas parceiras da TIMI, desfruta diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: este cartão em si vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas, quem chega primeiro leva. Apressem-se e garantam o pacote de boas-vindas para novos membros e o cartão VIP exclusivo de edição limitada!
+
+TIMI Mall — Administrador, [2026.12.28 10:02]
+[ Foto ]
+
+Marie, [2026.12.28 10:04]
+👍
+
+TIMI Mall — Administrador, [2026.12.28 10:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 10:06]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Edu, [2026.12.28 10:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2606222b925820e81dc013417263450aed599aa41578db173256ecb19dc384e.png)
+[Contexto 2](../../assets/originals/79b06498dee537ffc60c316358699dc5c8a6ac09a35ce37461d5fcdcc78656c7.png)
+[Contexto 3](../../assets/originals/7c4d86031470ef9217ea284905ef0913b8499ed42a7ba529a7ff097658c87a05.png)
+[Contexto 4](../../assets/originals/5b91426599d4bd358c9a33a1857f090a91c03edae3bffda88e26aca7021a83da.png)
+[Contexto 5](../../assets/originals/bbd671a6067cdeb763d6d4c41002125283e979cae9d932de27d7daf02900b070.png)
+[Contexto 6](../../assets/originals/b6b45ecf110d7432259370f27fdb6fafd1613af626a898a92ea2f03213b0ada2.png)
+[Contexto 7](../../assets/originals/9a8174c58e844aeb62372b69ede71cd666522a30448aa41bb33a3f87efb7f673.png)
+[Contexto 8](../../assets/originals/3fc5444621321be7d6b8c8e9eaa1fb29144ae4073dd085abd4a8d4187f7df668.png)
+
