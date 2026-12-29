@@ -8396,3 +8396,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/431c8fd50c8bdeb4a60bafbaec97eaf7bffccb2cdd88f4e359975f011fedc9fa.png)
 [Contexto 8](../../assets/originals/446f1318f6aaf9cb8ce8e44017045d3d00226b9b714f82ea70c4d4ac64845923.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/4dba1b6e1c8464250286ae9b034e0bf2358d330e3a869ade10b587035f7457f7.png)
+
+```text
+rodrigues, [2026.12.28 16:24]
+E mesmo falta de educação e civismo
+
+Ale, [2026.12.28 16:24]
+Eu acho que antes os códigos duravam mais tempo, hj se esgotam muito rápido, entendo que é um código da sorte, mas parece que com o tempo, os códigos vão se esgotando mais rápido
+
+Neydynha, [2026.12.28 16:25]
+Muito chato e desnecessário tá passando vários ok, bom dia, boa tarde...até pq exite o fusirario
+
+Mateus, [2026.12.28 16:25]
+concordo
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:25]
+quanto mais pessoas, mais rápido. os códigos tem um limite de 10 mil USDT.
+
+Gleicy mello, [2026.12.28 16:25]
+Boa tarde
+
+rosangela, [2026.12.28 16:26]
+Olá boa tarde a todos
+
+Jéssica, [2026.12.28 16:26]
+[ Foto ]
+
+Suelen, [2026.12.28 16:26]
+qual grupo? não é nesse aqui não onde é feito a reunião
+
+edu, [2026.12.28 16:26]
+Hoje não peguei o código das 13h e das 16h , lamentável as pessoas que mandam mensagens aleatórias e temos que ficar rolando as mensagens para com e trava o chat
+
+Suelen, [2026.12.28 16:26]
+verdade
+
+Neydynha, [2026.12.28 16:26]
+Tem que ter ordem e decência, se é pra falar o necessário dispensa comentários desnecessário
+
+Suelen, [2026.12.28 16:27]
+e o tempo tá pouco
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a3f08c8c5d2a77e853bd0db93dd374ffee8d1b3c4db66ca48bfd09fd3ed8142.png)
+[Contexto 2](../../assets/originals/40eb1a33ceb26a3c2d587c2146ab2b6a31a52447798a59bb27be9ea925d3f18c.png)
+[Contexto 3](../../assets/originals/0612a09228e5816c0aee967dece5659858924a7c5fb0128b404dfbc1aebc2b37.png)
+[Contexto 4](../../assets/originals/2032a6156228096d669cb359ace6272febe9a87a59434ef9ab924212e4d54200.png)
+[Contexto 5](../../assets/originals/5f88445fd136832bea9c2e3b641a7189ad0994fc90922129fff8838afc199c41.png)
+[Contexto 6](../../assets/originals/209dadf41a25c7e6925e25382aaec796b61622f43c7bfcd12bbc7d2add253d46.png)
+[Contexto 7](../../assets/originals/b2af2b57f3b3a394b2ce699332ed48c3bb0049c6dc2fa35450a69222dca1c182.png)
+[Contexto 8](../../assets/originals/4dba1b6e1c8464250286ae9b034e0bf2358d330e3a869ade10b587035f7457f7.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/e1fe0608ce79ddea4eecb50d4dd562bfe3e5ab5c7232d9da6faa6a81ecf909ae.png)
+
+```text
+Diego, [2026.12.28 16:23]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:23]
+hoje não tem
+
+edu, [2026.12.28 16:23]
+Talvez é mais por falta do que fazer ou estão carente de atenção e ficam colocando ok, sendo que o ADM já pediu para parar de dar ok, bom dia , boa tarde ou boa noite.. daí o chat pesa e não conseguem colocar o código
+
+jeff, [2026.12.28 16:23]
+Boa tarde
+
+Neydynha, [2026.12.28 16:24]
+Sei que devemos observar se estarmos atentos aos grupos, mas temos outros afazeres.
+Meu mesmo Neto está bem doente.
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:24]
+infelizmente. parece que estamos lidando com crianças birrentas
+
+rodrigues, [2026.12.28 16:24]
+E mesmo falta de educação e civismo
+
+Ale, [2026.12.28 16:24]
+Eu acho que antes os códigos duravam mais tempo, hj se esgotam muito rápido, entendo que é um código da sorte, mas parece que com o tempo, os códigos vão se esgotando mais rápido
+
+Neydynha, [2026.12.28 16:25]
+Muito chato e desnecessário tá passando vários ok, bom dia, boa tarde...até pq exite o fusirario
+
+Mateus, [2026.12.28 16:25]
+concordo
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:25]
+quanto mais pessoas, mais rápido. os códigos tem um limite de 10 mil USDT.
+
+Gleicy mello, [2026.12.28 16:25]
+Boa tarde
+
+rosangela, [2026.12.28 16:26]
+Olá boa tarde a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4dba1b6e1c8464250286ae9b034e0bf2358d330e3a869ade10b587035f7457f7.png)
+[Contexto 2](../../assets/originals/59a4cc4a944531d52700854272082d2c7cde29543519769a288c21a5d60bb736.png)
+[Contexto 3](../../assets/originals/35750cc75a43b6f8249baa3b2092ae72b655e353fa11c7071edda6c5c94e0f32.png)
+[Contexto 4](../../assets/originals/9857cacf7e5420787d9f738bedfd838374b3c7726acdaa1dd952408259632c0d.png)
+[Contexto 5](../../assets/originals/424b756e96a1752c15894ce5db17ae3d759ce10f55446226a1d751eb5e34daf9.png)
+[Contexto 6](../../assets/originals/f5235cc29b5f707a518495c49833be67d3f6fb885266e00b80c10ac9ba9d6c3b.png)
+[Contexto 7](../../assets/originals/875c74cad958b6059ac0446b5d72b4b1395ae995de756d62e305d7e033f97bf6.png)
+[Contexto 8](../../assets/originals/e1fe0608ce79ddea4eecb50d4dd562bfe3e5ab5c7232d9da6faa6a81ecf909ae.png)
+
