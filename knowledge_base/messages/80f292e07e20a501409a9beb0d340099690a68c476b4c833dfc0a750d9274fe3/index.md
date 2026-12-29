@@ -470,3 +470,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7bbdc998996767356cbb6940eb40ca3a1e7ec8e85154dfe2d52d03a11148cbe5.png)
 [Contexto 8](../../assets/originals/3a2fe3ccad70517f9b7ddf06d6c2c4c59231dd4267ef2c4e698d7a40631d3027.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/ff910d34ea412de60cabf875973a9353281688131cf6cdc7e208eb1c85744c49.png)
+
+```text
+Elisa Galvan, [2026.12.28 16:56]
+[ Arquivo : VID-20261227-WA0078(1).mp4 ]
+
+RICKI PIRI, [2026.12.28 16:57]
+[ Foto ]
+
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+TIMI, [2026.12.28 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:09]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Ana Carolina, [2026.12.28 17:14]
+[ Arquivo : VID-20261228-WA0065.mp4 ]
+
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🎊 Parabéns à Anaisa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.28 17:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:30]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a2fe3ccad70517f9b7ddf06d6c2c4c59231dd4267ef2c4e698d7a40631d3027.png)
+[Contexto 2](../../assets/originals/e073efc107890bd47933481ee8272c5bab07485142c2691a2a341b16bc540f99.png)
+[Contexto 3](../../assets/originals/39584250e1222ff987515643696891a6a6e91f2a95571a445e7c6b8eebf62fc4.png)
+[Contexto 4](../../assets/originals/15af206a2dd9e91552024be3636d535a6b4aad70383a08c0f30e939f67d7c4d2.png)
+[Contexto 5](../../assets/originals/f70792682eac9d7db49a721855df2c596c7e9f39440506bc6149a2e461ce651c.png)
+[Contexto 6](../../assets/originals/27e2db22125ea315688311ade8ef9424493b7ea87b4a11a46776abc89947111a.png)
+[Contexto 7](../../assets/originals/41f602a54eb122800c77b5c238c80898744cc146b1081efef50230f0490c1853.png)
+[Contexto 8](../../assets/originals/ff910d34ea412de60cabf875973a9353281688131cf6cdc7e208eb1c85744c49.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6556e7ab3437a79997d54e333106a0615e3270d61dec9b7af264853bc64bff29.png)
+
+```text
+Douglas Camilo, [2026.12.28 16:30]
+[ Foto ]
+
+svitlana, [2026.12.28 16:31]
+[ Foto ]
+
+Daniele, [2026.12.28 16:37]
+[ Foto ]
+
+Amandinha, [2026.12.28 16:52]
+[ Foto ]
+
+Eliana, [2026.12.28 16:52]
+olá boa tarde gestor Alexey
+por favor vai no meu privado
+
+Elisa Galvan, [2026.12.28 16:56]
+[ Arquivo : VID-20261227-WA0078(1).mp4 ]
+
+RICKI PIRI, [2026.12.28 16:57]
+[ Foto ]
+
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff910d34ea412de60cabf875973a9353281688131cf6cdc7e208eb1c85744c49.png)
+[Contexto 2](../../assets/originals/091ee96a078e6d96db287b5a1bc4387879e356af33d446b4e0bf80fc9f89e566.png)
+[Contexto 3](../../assets/originals/5d7f6b5ca760ad3c24015c7e7357beea66a1f6881e0c1f89df53e84d014ad20f.png)
+[Contexto 4](../../assets/originals/cfdcc9a91759289649f9cff019cd86aac6299070aa7a6151d82484afd81aedbd.png)
+[Contexto 5](../../assets/originals/65880df66a331fbc5614b5ae40178ec1c618b0c6807cb28b4b3eb5fe5cc03196.png)
+[Contexto 6](../../assets/originals/f20a7bb0fc8c8c1cbce9b64035c03a1b2c6133f7caa379c44a139b9d8c32de98.png)
+[Contexto 7](../../assets/originals/811cdb5b0638a44addbb8eb9fa9e8e2f601acc49ac8582795edea1b3991ab2e6.png)
+[Contexto 8](../../assets/originals/6556e7ab3437a79997d54e333106a0615e3270d61dec9b7af264853bc64bff29.png)
+
