@@ -540,3 +540,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/364172f8bc67600d5ae1b819ca08d06c3c15aad829b42ad4aca5d721ae99dddb.png)
 [Contexto 8](../../assets/originals/421139778952a75239476a923fb3041212177ceacf32cad22f89ad4b29562fb3.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7052a4dba74229cc3314ccbfd3488a520f887e5006d7c99242331612c346d4f6.png)
+
+```text
+costa, [2026.12.28 21:58]
+Obrigada pela reunião , pelo apoio e incentivo em fazer parte  na TIMI👏👏
+
+Odália, [2026.12.28 21:58]
+[ Foto ]
+
+Odália, [2026.12.28 21:58]
+Foi muito bom o nosso jantar
+
+Santos, [2026.12.28 21:59]
+Boa reunião
+
+Fernandes, [2026.12.28 21:59]
+👏👏👏
+
+Perpétua, [2026.12.28 21:59]
+[ Vídeo ]
+
+barata, [2026.12.28 21:59]
+Reunião motivadora e esclarecedora! Obrigada Theodore 🙏
+
+Perpétua, [2026.12.28 21:59]
+Sou a Perpétua e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Dora, [2026.12.28 21:59]
+Olá boas festa
+
+Adry, [2026.12.28 22:00]
+boa noite.
+boa festas.
+
+Odália, [2026.12.28 22:02]
+Boa festa e um feliz ano novo a todos
+
+Ana Goreti, [2026.12.28 22:02]
+boas festas e um excelente 2027
+
+Regivaldo, [2026.12.28 22:03]
+ótima Reunião obg Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/421139778952a75239476a923fb3041212177ceacf32cad22f89ad4b29562fb3.png)
+[Contexto 2](../../assets/originals/1a6d835c01978b8f572652ef385f2e8fab37d2ffd9825870e98bfd620cd2e659.png)
+[Contexto 3](../../assets/originals/2b97540aa8d833d6d56ea8c71d79f47a90ada83e24f90f64cc1f9d54b76af1eb.png)
+[Contexto 4](../../assets/originals/da11a2f9cc2d023885592fe5942fe594b4cb5871b07a75ac44d1fca613756c17.png)
+[Contexto 5](../../assets/originals/07b8b0a384544c6fe29ec1b563cb0574f587e41c95133583a80d88f14b2ba3a3.png)
+[Contexto 6](../../assets/originals/660bb0baf61a399fa3d585524d222d44bc95c7faa357d3a62c2ee32eb15fe89c.png)
+[Contexto 7](../../assets/originals/30970c0235cd0910b5cb759da73899a177dbaf1ae7117f2ab848a70f1b71b195.png)
+[Contexto 8](../../assets/originals/7052a4dba74229cc3314ccbfd3488a520f887e5006d7c99242331612c346d4f6.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/91786b14e5b416dc0ef8670d9e1aace7cb217971f237386e6de99789ceff94c0.png)
+
+```text
+Domingos Sardinha, [2026.12.28 21:55]
+boa.noite obrigado pela reuniao
+
+costa, [2026.12.28 21:55]
+Quero agradecer ao gestor Theodore e ao agente Ferr.: por ter ajudado a recrutar meu 2 direto.
+
+nuñez, [2026.12.28 21:55]
+Obrigada
+
+Junior Almeida, [2026.12.28 21:55]
+Parabéns a todos
+
+Santana Raposo, [2026.12.28 21:55]
+obrigada pela reunião
+
+Fernanda, [2026.12.28 21:55]
+Obrigada pela reunião. Boa noite
+
+Carlos Brandão, [2026.12.28 21:56]
+Obrigado pela reunião, pela reflexão. Serve tanto para nós refletirmos nos passos que queremos dar e orientar os nossos membros ou agentes a seguir os passos certos , de acordo com as suas motivações!
+
+Cremilde, [2026.12.28 21:56]
+obrigado pela informação desta noite
+
+Perpétua, [2026.12.28 21:56]
+[ Foto ]
+
+Aline, [2026.12.28 21:58]
+🙏🙌🤝
+
+costa, [2026.12.28 21:58]
+Obrigada pela reunião , pelo apoio e incentivo em fazer parte  na TIMI👏👏
+
+Odália, [2026.12.28 21:58]
+[ Foto ]
+
+Odália, [2026.12.28 21:58]
+Foi muito bom o nosso jantar
+
+Santos, [2026.12.28 21:59]
+Boa reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14982eb86c1a594867449a11e65e1ad3b8f6be3c2df7d9c90e169e11d1870cb6.png)
+[Contexto 2](../../assets/originals/e6924dd44b8825061fc841e7578618ad889c12c209bb6cf4e6bc0a210c5525ef.png)
+[Contexto 3](../../assets/originals/f8f747f78e5303056f9b1677f717349b0c0b95b69d090fae1fb2ec1c34e5b257.png)
+[Contexto 4](../../assets/originals/836dfbe3a86aa0e8a68f01779b0cd61856eb50a4979c5df4207ddccc20ea4860.png)
+[Contexto 5](../../assets/originals/e73cbdd6e2f6c47001b90b70b09014c76f6561cc3db68bb13a4e3d3a317d9f17.png)
+[Contexto 6](../../assets/originals/2a56651c6943f637fb1667a70f5802b118646f2381cd2461e81deb26f9974fd2.png)
+[Contexto 7](../../assets/originals/f573da9842a7f3ad3befa8eb37b97b9f94c1265cecda95b764c80661c3d36129.png)
+[Contexto 8](../../assets/originals/91786b14e5b416dc0ef8670d9e1aace7cb217971f237386e6de99789ceff94c0.png)
+
