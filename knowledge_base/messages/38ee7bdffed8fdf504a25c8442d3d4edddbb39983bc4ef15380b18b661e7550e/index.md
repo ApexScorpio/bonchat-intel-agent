@@ -22212,3 +22212,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/28a86871848a8bba75f19da1ab00d7a8e1282d46f2e26bd7786e7804cc0ddfb9.png)
 [Contexto 8](../../assets/originals/0147269580f55d205b6ab9c0fafaebda28578a8abbca5066db17bb68b55af4a3.png)
 
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/50e91f4bbc2abe27bde93c566c95ed55bf4fdbde031a0876f6c5d05df51d0ad1.png)
+
+```text
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 11:20]
+hj não roda. também não roda 31 e 01, voltando somente dia 04
+
+Mário Santos, [2026.12.28 11:21]
+Bom dia
+
+marcia, [2026.12.28 11:21]
+meu Deus 😭😭😭
+
+marcia, [2026.12.28 11:21]
+mto tempo parado
+
+Tuany, [2026.12.28 11:21]
+bom dia
+
+Albano, [2026.12.28 11:21]
+bom dia
+
+Vieira, [2026.12.28 11:21]
+bom dia
+
+Tuany, [2026.12.28 11:21]
+só amanhã é que há código
+
+marie pierre, [2026.12.28 11:22]
+Bonjour 👋
+
+Manuel 👑, [2026.12.28 11:22]
+bom dia
+
+gabi, [2026.12.28 11:23]
+Bom día
+
+LEOSIILVALS, [2026.12.28 11:23]
+[ Foto ]
+
+ane, [2026.12.28 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07ce1c1f70610831d4ad087e296ca97ba36f4dd7b81a268f21c583b129a9260c.png)
+[Contexto 2](../../assets/originals/e71af4629ba1bd0b0a37b60634428c2efc0690c940f0f437c30e81ee6cfcb154.png)
+[Contexto 3](../../assets/originals/2541e391a9245c8fe19fde9f1d0dca57b809e728123b76090474b7d44df5803e.png)
+[Contexto 4](../../assets/originals/db28868ec0bab9f884c0aa5278e314ed434f9888be3a6d623024356f3161b986.png)
+[Contexto 5](../../assets/originals/508271f4b0b7d0f50f1fcfcaee9dcec2f1e6f6baf58690de655ccfb667a81405.png)
+[Contexto 6](../../assets/originals/ace4ffd271504723f30741eb52e18ca58ca6fedc6bde9d1f5c9be3bd912e336e.png)
+[Contexto 7](../../assets/originals/b346e1a206bfbe9fcdf236a3ddf21dfdf2ccc7990602eff9eb535e8875a808bd.png)
+[Contexto 8](../../assets/originals/50e91f4bbc2abe27bde93c566c95ed55bf4fdbde031a0876f6c5d05df51d0ad1.png)
+
+## Bloco 426
+
+[Imagem de contexto](../../assets/originals/ec44f9d4d9e042d3408e17f4b2f4d522965cef5bd493962e107eedd74111ad58.png)
+
+```text
+andreia, [2026.12.28 11:16]
+Bom dia
+
+Nuno Figueiredo, [2026.12.28 11:17]
+Ele não é o único sem saber, e não é por não se estar atento ao grupo, existe muita informação no grupo para não falar nas centenas de mensagens que nada têm a ver com o grupo que depois faz com que a informação não chegue a todos da mesma forma.
+
+elizangela luz, [2026.12.28 11:18]
+Concordo, vamos ter atenção e cautela ao falar no grupo!
+
+Elsa, [2026.12.28 11:18]
+quando li "O período de férias definido pela empresa decorre de 24 a 28 de dezembro" também não estava certa se hoje ja haveria código.
+
+samir, [2026.12.28 11:18]
+bom dia, hoje ainda não vai ter codigo?
+são muitos dias mesmo.
+amanhã vai ter ?
+e depoia volta a parar no fim de ano?
+
+elizangela luz, [2026.12.28 11:19]
+Aqui está!
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 11:20]
+hj não roda. também não roda 31 e 01, voltando somente dia 04
+
+Mário Santos, [2026.12.28 11:21]
+Bom dia
+
+marcia, [2026.12.28 11:21]
+meu Deus 😭😭😭
+
+marcia, [2026.12.28 11:21]
+mto tempo parado
+
+Tuany, [2026.12.28 11:21]
+bom dia
+
+Albano, [2026.12.28 11:21]
+bom dia
+
+Vieira, [2026.12.28 11:21]
+bom dia
+
+Tuany, [2026.12.28 11:21]
+só amanhã é que há código
+
+marie pierre, [2026.12.28 11:22]
+Bonjour 👋
+
+Manuel 👑, [2026.12.28 11:22]
+bom dia
+
+gabi, [2026.12.28 11:23]
+Bom día
+
+LEOSIILVALS, [2026.12.28 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50e91f4bbc2abe27bde93c566c95ed55bf4fdbde031a0876f6c5d05df51d0ad1.png)
+[Contexto 2](../../assets/originals/29a8a7edfe08ecde16e533195a94efa3a7a74f0525d1e5d47105853c24b7ffef.png)
+[Contexto 3](../../assets/originals/113448faf251a08070e7e367594b7021fb45919f1d4496bc81907c9d1c48a025.png)
+[Contexto 4](../../assets/originals/44a351373b0e898b203888d1976951a575c305238d098a072e340a1a836d0914.png)
+[Contexto 5](../../assets/originals/8e57d5ae7f42cff30b4082f63dc8f36077f90747d640108cafa5829be114ef72.png)
+[Contexto 6](../../assets/originals/18542526124ee539f6b560282b980ebe3343d75beb7548bbaf8d838df98f11fd.png)
+[Contexto 7](../../assets/originals/b5fe846241cfb2cf363ba2f19cec1f912f34ddf1cc923968205024193f89437e.png)
+[Contexto 8](../../assets/originals/ec44f9d4d9e042d3408e17f4b2f4d522965cef5bd493962e107eedd74111ad58.png)
+
