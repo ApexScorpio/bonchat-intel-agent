@@ -7808,3 +7808,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa3137269261fdf9c2902ed9c9b4d66c3978d582cc017d2d91faf68f7c2d637a.png)
 [Contexto 8](../../assets/originals/693494ac3cf4e2f81b2a755a296d0374d6da1a16c3c380b4fb523a1dbeef2af7.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/bf1233c0bd3f114a3f227264620a336002415f9bf59596a10b76a610d5b5aabe.png)
+
+```text
+Lopez, [2026.12.28 16:51]
+[ Foto ]
+
+TIMI, [2026.12.28 16:51]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:51]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Ana Carolina, [2026.12.28 16:52]
+[ Arquivo : VID-20261228-WA0065.mp4 ]
+
+ingred, [2026.12.28 16:52]
+Boa tarde
+
+Selma Paz, [2026.12.28 16:53]
+Fácil resolver… colocar nos grupos somente o que manda o gestor… sabemos que temos coisas a partilhar nos grupos que são pedidas pelo gestor… e pronto.. povo carente, fica partilhando tudo , procurem um terapeuta 🤷🏻‍♀️
+
+Mirian, [2026.12.28 16:56]
+[ Foto ]
+
+Mirian, [2026.12.28 16:56]
+Investimento para o Jantar e presentes de Natal pagos.
+Gratidão ao melhor gestor TIMI.
+James Vick
+
+Mirian, [2026.12.28 16:56]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/693494ac3cf4e2f81b2a755a296d0374d6da1a16c3c380b4fb523a1dbeef2af7.png)
+[Contexto 2](../../assets/originals/0611cb9b8873990f5631b9bf5a23f8d9ab8701250feacc3b9f50bf864775ffc3.png)
+[Contexto 3](../../assets/originals/44c42feee91f0e664dfb461ac7fe2821d6390a8c02ea7a998b16b21a5b328838.png)
+[Contexto 4](../../assets/originals/1e80851b23da7d374dc5fefe4faed18f75f66d88794ab4ce2d7e02de26de56d2.png)
+[Contexto 5](../../assets/originals/ca9b0e12a6fc30221a29c31b375ed9a887530d03311ec140599480eba1a6beb6.png)
+[Contexto 6](../../assets/originals/af096b85eab856df6db6501b097b4630ebf1a081986efbc81e711f25d910cf30.png)
+[Contexto 7](../../assets/originals/2f6a0784ea9f2238c236b5b2215621ccd96624495a6d2790f4f897092774f5bd.png)
+[Contexto 8](../../assets/originals/bf1233c0bd3f114a3f227264620a336002415f9bf59596a10b76a610d5b5aabe.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/0d8b1e49f0990adabbc644ba2cddab13e8f3f9d13a8c892a851543d892befe16.png)
+
+```text
+Nathan, [2026.12.28 16:44]
+[ Foto ]
+
+Nathan, [2026.12.28 16:45]
+Recebi a recompensa dos 10USDT por conta do código da sorte😃
+
+Danila, [2026.12.28 16:45]
+Boa tarde timi
+
+Evy, [2026.12.28 16:45]
+Boa tarde
+
+Francisca, [2026.12.28 16:49]
+boa tarde
+
+Lopez, [2026.12.28 16:51]
+[ Foto ]
+
+TIMI, [2026.12.28 16:51]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:51]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0111effe7aa0b11c7070ebc9f4514e8355e086197f9ae75e79b5a979b34d14ef.png)
+[Contexto 2](../../assets/originals/5169e0c86b02cf30b6c30649e1f7ccef288f9f5cc823253f247fad8e92eb3110.png)
+[Contexto 3](../../assets/originals/e8abbfbeaa2008b1c45bc533bdceb448c3523a1e0fa774ad6ed5b8138a1132ec.png)
+[Contexto 4](../../assets/originals/4afcb8a5d1b8121154a33be5df7c145aaa3777ccfc41726539e7e2d4ac97657d.png)
+[Contexto 5](../../assets/originals/0258d8d14764837592dee1cb204aeb7b5f938ea1b3490aa04a70db48a381458a.png)
+[Contexto 6](../../assets/originals/62c6cb80bf9ff116eb9f5f970bd6462ed4cc734cbb2d2dd3a93ea4ad99d56405.png)
+[Contexto 7](../../assets/originals/9bc8747794acefd4b57188250462f5b54ae7daddc41226df7c844ed3854fa090.png)
+[Contexto 8](../../assets/originals/0d8b1e49f0990adabbc644ba2cddab13e8f3f9d13a8c892a851543d892befe16.png)
+
