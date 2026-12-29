@@ -8978,3 +8978,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e167d5bfb612107e8abff9eb6b595e5af881528c1409a05e3ab26de121c35500.png)
 [Contexto 8](../../assets/originals/963b9902a65286b88cd92e728a3207dc8b652f60818c1b011424a20201c0148e.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/f84be1030b65220c892a420b5b5229dc482c828981cd4e49d214f693f83726e0.png)
+
+```text
+Dhyne, [2026.12.28 16:18]
+desse jeito
+
+Osvaldina, [2026.12.28 16:18]
+0,16
+
+Filipe, [2026.12.28 16:18]
+o mais importante é o conteúdo da interação.
+
+Neydynha, [2026.12.28 16:18]
+ui! que ódio
+
+Pedro Tiago, [2026.12.28 16:18]
+[ Foto ]
+
+santos, [2026.12.28 16:18]
+0.56
+
+Neydynha, [2026.12.28 16:18]
+Nunca consigo pegar!!
+
+Andreia B., [2026.12.28 16:18]
+[ Foto ]
+
+Carol, [2026.12.28 16:18]
+não consegui também
+
+Cardoso, [2026.12.28 16:19]
+brem os olhos
+
+rodrigues, [2026.12.28 16:19]
+Esgotado possas parem com os ok para depois tiram tela na mesma
+
+monica, [2026.12.28 16:19]
+que raiva
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40a3270105cd81bdbea22f4e09d1dea5d00dfb7a331aebd56334ca13b2fb83fd.png)
+[Contexto 2](../../assets/originals/573cfdb35ebef183aed31053cef7db852bf0497110dbf439957605156f7d897f.png)
+[Contexto 3](../../assets/originals/bb7f90d313897fbb109cd233d025ef47e01cfd316ab0fc5715f0ee3ed29ff8f8.png)
+[Contexto 4](../../assets/originals/d61a39dd95f06c9c40bc06302e5ff9216c8ff4d4b1749dc83f18897a46b6d4cb.png)
+[Contexto 5](../../assets/originals/2a73c6c9206a436da954a3eb9c11b161522e9adec39d691931dfb3c0f51e31c5.png)
+[Contexto 6](../../assets/originals/8a7774df777d856b502a9915e76bbf1cdac1d0cce8a6741dd7a02687b5eb923a.png)
+[Contexto 7](../../assets/originals/f34bc7d71c8e4361c4bb87be13d6f7adc75a17795c0db100ef5ff25cca689177.png)
+[Contexto 8](../../assets/originals/f84be1030b65220c892a420b5b5229dc482c828981cd4e49d214f693f83726e0.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/1031edc487c8e4382d8c742adb2a4c034f6e9245d8eaa989e78a9902062feca5.png)
+
+```text
+keliane, [2026.12.28 16:18]
+[ Foto ]
+
+Selma Paz, [2026.12.28 16:18]
+Porque o povo fica colocando ok ou outras conversas depois do número… atrapalha as pessoas aff
+
+Meire, [2026.12.28 16:18]
+ou se fazem de idiotas
+
+Pedro Tiago, [2026.12.28 16:18]
+[ Foto ]
+
+Dhyne, [2026.12.28 16:18]
+desse jeito
+
+Osvaldina, [2026.12.28 16:18]
+0,16
+
+Filipe, [2026.12.28 16:18]
+o mais importante é o conteúdo da interação.
+
+Neydynha, [2026.12.28 16:18]
+ui! que ódio
+
+Pedro Tiago, [2026.12.28 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f84be1030b65220c892a420b5b5229dc482c828981cd4e49d214f693f83726e0.png)
+[Contexto 2](../../assets/originals/11dc47aaa2948e597ea260d4acddcfa6739c09c7b7cded447b7ed0206e2fc80e.png)
+[Contexto 3](../../assets/originals/679b09c093c577203307bd81f3e2a290f5158cd63f3203b7f7117217458e10ec.png)
+[Contexto 4](../../assets/originals/4b6de35019a896f3a96bdf1f42a84363331ca8b6daa3913dea34b18ef158d15c.png)
+[Contexto 5](../../assets/originals/bb4d46a0889ad773a902563bd25fa3b2860d715c81658400b217c7e3dd1f179c.png)
+[Contexto 6](../../assets/originals/ac844c5582c74a35ea55b502218b4904e7832534c83f6ca13b1612c7c1e109e8.png)
+[Contexto 7](../../assets/originals/040ab11f1e1cd21512af0c370401cf72fb1581e22bdfb5d43b5099ee954f1dd7.png)
+[Contexto 8](../../assets/originals/e8c4c63206a3f897ebabdc5ae66d768ac980d2c4f6beaa9119ff9f4e2e612c46.png)
+[Contexto 9](../../assets/originals/eea32b0b983dc8c638574f0a5e611a2ffbd74c30f08f619189874b6003c5d71d.png)
+[Contexto 10](../../assets/originals/b0aa33a85be6594f8dab9f2b4ce7e13ac812b16980e676337e73e99e36601755.png)
+[Contexto 11](../../assets/originals/1031edc487c8e4382d8c742adb2a4c034f6e9245d8eaa989e78a9902062feca5.png)
+
