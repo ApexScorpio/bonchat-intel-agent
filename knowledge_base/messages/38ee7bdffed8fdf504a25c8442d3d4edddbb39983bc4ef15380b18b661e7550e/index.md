@@ -23365,3 +23365,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/32cf347f43008b4483935272b2863412dec40e856a351c2086e172716a300372.png)
 [Contexto 8](../../assets/originals/18d71c0cb0ffd501a718ced4d1f17dea4b3f789d83438dfd2e5fd0c644e6e114.png)
 
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/ec7e599bc1a3d93b32942ae13371462004dc305faa4bd84b27ee73d02f93224b.png)
+
+```text
+Jessica, [2026.12.28 10:35]
+[ Foto ]
+
+Jacinto, [2026.12.28 10:39]
+[ Foto ]
+
+Jacinto, [2026.12.28 10:40]
+Agradeço ao parceiro da equipa por me ter ajudado a carregar 100 USDT na minha conta TIMI MALL, que vou usar para comprar o pacote de boas-vindas para novos membros.
+
+taisa, [2026.12.28 10:40]
+[ Arquivo : vft826880061396969657.jpg ]
+
+jessica, [2026.12.28 10:40]
+Bom diaaaa
+
+Neydynha, [2026.12.28 10:41]
+Olá! família Timi
+
+Eunice, [2026.12.28 10:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18d71c0cb0ffd501a718ced4d1f17dea4b3f789d83438dfd2e5fd0c644e6e114.png)
+[Contexto 2](../../assets/originals/28ad83e4d3cacb4b28cb3762021f3e33b0b66179f598a692d959703a42919512.png)
+[Contexto 3](../../assets/originals/790c32be77609633176ba5f8e3ebe529ba438650e193e8e847d3479b7a988640.png)
+[Contexto 4](../../assets/originals/86219649de36e47156218b3944bb1fa8585be4312645376e132911376da24464.png)
+[Contexto 5](../../assets/originals/5e6920cb4133039c7f110399eb269303244bb333d43db8f4704bc2ab2b45446d.png)
+[Contexto 6](../../assets/originals/0c05e0babc6a45d5235f4a57a0d65d028de9fdc70ea75bc28f9016930053120d.png)
+[Contexto 7](../../assets/originals/873bde93632fbed19e7ffb3621a3d0f207bd10eb223a77b4ec154739c51007f9.png)
+[Contexto 8](../../assets/originals/ec7e599bc1a3d93b32942ae13371462004dc305faa4bd84b27ee73d02f93224b.png)
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/2de6e5371fada0d057d57666b7d8fb4a2213838c0d4eeb63bbec5f94db1ddf4e.png)
+
+```text
+TIMI, [2026.12.28 10:34]
+[ Foto ]
+
+TIMI, [2026.12.28 10:34]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+Jessica, [2026.12.28 10:35]
+[ Foto ]
+
+Jacinto, [2026.12.28 10:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec7e599bc1a3d93b32942ae13371462004dc305faa4bd84b27ee73d02f93224b.png)
+[Contexto 2](../../assets/originals/2a6a44ad73c4af1c64609bb2c589421d3630f97c2af062e1534df158d038c746.png)
+[Contexto 3](../../assets/originals/db843d2d49aadc751d0a6dccaa786be8f121d24300f631ef75e72a130683f668.png)
+[Contexto 4](../../assets/originals/b51531c0c3a28a041bbb366e1823484e2befc4896677b0fd3a84dccb21267ade.png)
+[Contexto 5](../../assets/originals/83b682f931365a71c2d373a43efd5f6e7d0970f8de796472730475a3becde59e.png)
+[Contexto 6](../../assets/originals/765de1200cf2afd7be03ca7db3d50505e947521ff878f447228210276d934c0d.png)
+[Contexto 7](../../assets/originals/afa6c5866c132e838ab6b874767226ef0568526f3b19af5d2c872f282566c3fc.png)
+[Contexto 8](../../assets/originals/2de6e5371fada0d057d57666b7d8fb4a2213838c0d4eeb63bbec5f94db1ddf4e.png)
+
