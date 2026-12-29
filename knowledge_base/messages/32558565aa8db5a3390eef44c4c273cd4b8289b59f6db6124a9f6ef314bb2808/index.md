@@ -185,3 +185,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/28f48cc75c86b0d687846c0818226318b8252111cddc53ca908f0b9720b2e819.png)
 [Contexto 8](../../assets/originals/1b72a3f2db584386ecdb3fb511a56fa2baad33f4ce949e87ebbe29a023095c11.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/197406f3062c734f62910a651b27ba7bc9aebe8508fc876bac70ffbc9dea9b60.png)
+
+```text
+PLK2, [2026.12.28 22:45]
+[ Foto ]
+
+Andrea Bispo, [2026.12.28 22:51]
+👏👏👏👏🙏
+
+Andrea Bispo, [2026.12.28 22:52]
+👏👏👏🙏
+
+bruno silva, [2026.12.28 22:55]
+Olá
+
+Theodore, [2026.12.28 22:58]
+[ Vídeo ]
+
+Theodore, [2026.12.28 22:58]
+🎉 Boas notícias sobre o Prémio Elite TIMI e o Prémio de Apoio à Equipa!
+
+Parabéns calorosos aos parceiros excelentes que hoje receberam o Prémio Elite e o Prémio de Apoio à Equipa! 👏 Vocês agiram ativamente no desenvolvimento da equipa, tiveram resultados excelentes, cumpriram as condições de promoção e conquistaram o vosso próprio reconhecimento e recompensa!
+
+🏆 Prémio Elite Elite SS
+Hoje, 21 parceiros receberam o Prémio Elite Elite SS, cada um recebeu 1000 USDT!
+
+🎁 Prémio de Apoio Elite SS
+21 parceiros receberam o Prémio de Apoio à Equipa, cada um pode receber 500 USDT, acumulando até um máximo de 2500 USDT!
+
+🌟 Prémio Elite Elite S
+Hoje, 9 parceiros receberam o Prémio Elite Elite S, cada um recebeu 200 USDT!
+
+🎁 Prémio de Apoio à Equipa Elite S
+Por cada ajuda no desenvolvimento de uma equipa L1 direta até 5 pessoas, pode receber 200 USDT de prémio de apoio, acumulando até um máximo de 1000 USDT!
+
+👏 Mais uma vez, parabéns a todos os parceiros premiados! Cada prémio é o testemunho do esforço e dos resultados da equipa. Espero que continuem a agir ativamente, a liderar a equipa no crescimento conjunto, a formar mais novos talentos excelentes e, no desenvolvimento seguinte, a lutar por melhores resultados, mais honras e recompensas! 🚀
+
+Theodore, [2026.12.28 22:58]
+João
+Miguel
+Pedro
+Tiago
+André
+Rafael
+Duarte
+Gonçalo
+Francisco
+Martim
+Afonso
+Diogo
+Henrique
+Vasco
+Salvador
+Tomás
+Maria
+Ana
+Beatriz
+Inês
+Matilde
+Leonor
+Carolina
+Mariana
+Sofia
+Rita
+Joana
+Francisca
+Margarida
+Teresa
+Constança
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b72a3f2db584386ecdb3fb511a56fa2baad33f4ce949e87ebbe29a023095c11.png)
+[Contexto 2](../../assets/originals/65898531bbbb4c1e778b398cff90df4d1cda130acdfa49e48eff97c6f51023be.png)
+[Contexto 3](../../assets/originals/eb7ccffcc54a7dcc35bd7e0d6956976cc692edf91422cc8e41a5cf680819a0b4.png)
+[Contexto 4](../../assets/originals/2e16e1fcfd19bd2060a523e5e63260947064d3386515e6f07bccbd1816db2651.png)
+[Contexto 5](../../assets/originals/cb97987e8614fdff3b43cab03d9e14bfb50c04382ea23ab2fb00e0e614b9db40.png)
+[Contexto 6](../../assets/originals/4c62144bf48ef8fafaa3199d620180e28b0024ad6dc17daca06050313d34c084.png)
+[Contexto 7](../../assets/originals/d18d840dabb86824c945eb555b0857e4b75273bee00a40c8411e464d21c009c4.png)
+[Contexto 8](../../assets/originals/7bb1fb94ecd4501b7387eedf2e1cea020731aabfac055182cc8ab407a3fa6308.png)
+[Contexto 9](../../assets/originals/197406f3062c734f62910a651b27ba7bc9aebe8508fc876bac70ffbc9dea9b60.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/9da1dfae410e87ad9cc01e1540088c154e2a70c2aa1b63449600386dd61ca3ac.png)
+
+```text
+Gray Mercer, [2026.12.28 22:28]
+Sou o Gray Mercer e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 905 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Dora, [2026.12.28 22:31]
+boa parabéns parceiro
+
+PLK2, [2026.12.28 22:44]
+[ Foto ]
+
+PLK2, [2026.12.28 22:44]
+boa noite recrutei mais 1 lojista para fazer o teste com a timi e fui recompensado pelo Theodore com 100 dólares mais o reembolso dos banners
+
+PLK2, [2026.12.28 22:45]
+[ Foto ]
+
+Andrea Bispo, [2026.12.28 22:51]
+👏👏👏👏🙏
+
+Andrea Bispo, [2026.12.28 22:52]
+👏👏👏🙏
+
+bruno silva, [2026.12.28 22:55]
+Olá
+
+Theodore, [2026.12.28 22:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/197406f3062c734f62910a651b27ba7bc9aebe8508fc876bac70ffbc9dea9b60.png)
+[Contexto 2](../../assets/originals/87f7354495ab21d0573d71f290b6dabd5c529716c6e491674e773139c2be65a3.png)
+[Contexto 3](../../assets/originals/7c5070247700453999bb34d768d6bac315e45c970e0762b9152a426197baa99f.png)
+[Contexto 4](../../assets/originals/0d2b9bfa1ba7a4195572061632a0bc03fdb906d06e81cb607f0fdeecfe65c4b8.png)
+[Contexto 5](../../assets/originals/4fecc899cc315503a1bfad2edc940243c26096cfbc90c75dd56422de4b59ab77.png)
+[Contexto 6](../../assets/originals/54a178830e8b05ab76ddf8ce9cb1925994be0c7a21752d7e69618e44e2198a09.png)
+[Contexto 7](../../assets/originals/fa40710cfb8a948dc244873665501f89bf045d3656859d036e9a406cf110da2c.png)
+[Contexto 8](../../assets/originals/9da1dfae410e87ad9cc01e1540088c154e2a70c2aa1b63449600386dd61ca3ac.png)
+
