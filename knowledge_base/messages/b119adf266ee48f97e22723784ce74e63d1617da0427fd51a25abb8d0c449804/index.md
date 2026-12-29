@@ -6459,3 +6459,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f48293fd037225b66ac1c1af5ce0e4f0fa795501f5519fa63ac45f827b4b168.png)
 [Contexto 8](../../assets/originals/4f34b8be8d9becb8e9d2cdd9af483f2c34888101f679d74a156dbdeafb75f11d.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/4351339b2ae0d375c1210bf50cd0c0fd685f65e1a05fda099e7ad8c241e183aa.png)
+
+```text
+Salvador, [2026.12.28 18:47]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+Obrigado TIMI obrigado ao meu gestor
+
+Hugo, [2026.12.28 18:49]
+É pena que esta rua comercial seja no Brasil. Se fosse em Lisboa, também poderia levar os meus amigos a tirar fotografias e partilhar esta alegria.
+
+Júlia, [2026.12.28 18:50]
+[ Vídeo ]
+
+Júlia, [2026.12.28 18:50]
+Loja de retalho
+
+Nome: ISABELE QUINTAO (TIMI-NO.1242)
+
+Endereço Google: https://maps.app.goo.gl/wtpJZJZVax8hAQVXA
+
+Região: Brasil
+
+Tiago, [2026.12.28 18:51]
+A este ritmo é realmente muito rápido. Há poucos dias ainda vi menos de 1200 lojas parceiras.
+
+Denis Cabral, [2026.12.28 18:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f34b8be8d9becb8e9d2cdd9af483f2c34888101f679d74a156dbdeafb75f11d.png)
+[Contexto 2](../../assets/originals/2f76459218a25ee2c6df30340abe9c5c56985ac0f5f857abfddc8349a6419568.png)
+[Contexto 3](../../assets/originals/3d71dd847aed9ac08cbfca01e95d437989b46e43f93297eadc624de73ef215da.png)
+[Contexto 4](../../assets/originals/19b074cd6b20a7d37a7a030a210fd26085859e9fdcac3b6b8382beeeb16e22c4.png)
+[Contexto 5](../../assets/originals/d8ecea5368e3b3f4ab4d39ccc00889b7e0a3661f9dbcb23f913366e6fe63ef9d.png)
+[Contexto 6](../../assets/originals/67fd8d8bf62daa392e8ad81cf8522aae87ea56dcc4d07177e958dd4204d53095.png)
+[Contexto 7](../../assets/originals/3d79235ddb6b54bda540988ba6d2709d81115423711c9715a509d9f9fde7e9af.png)
+[Contexto 8](../../assets/originals/4351339b2ae0d375c1210bf50cd0c0fd685f65e1a05fda099e7ad8c241e183aa.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/04025eab60990fd274664b693630e6977b431d857ffc5184d5a951776635ed11.png)
+
+```text
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Salvador, [2026.12.28 18:46]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+Obrigado TIMI obrigado ao meu gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1eb5ba8bd80af481642e2fd84c41729624cdf95ec8b62a0ac158846732feaeb.png)
+[Contexto 2](../../assets/originals/f9cfeb0933c1dc381572b9147a2383936bc983abc725a948e9441471d8c9f506.png)
+[Contexto 3](../../assets/originals/c1dc7e03b16b3322e1d8195fba42ee92dd4c61c064082cc56b3c0e06131396f3.png)
+[Contexto 4](../../assets/originals/38f4559c4cae59caaa17fc3e26294c39c1412d9d84baac6d45d5c08d9898e27f.png)
+[Contexto 5](../../assets/originals/9e07501557b33c2fd488d4841fcbf6a0b03dcd254244396f907dfe1dedd30632.png)
+[Contexto 6](../../assets/originals/7cddecf50693ec4bde8ceb59be15c38d2a118026050631de6f188903e1fdfc95.png)
+[Contexto 7](../../assets/originals/378b91951ed8d32038868009fbf3f8b91d6914c051ef4bef8f578eec36a4df49.png)
+[Contexto 8](../../assets/originals/04025eab60990fd274664b693630e6977b431d857ffc5184d5a951776635ed11.png)
+
