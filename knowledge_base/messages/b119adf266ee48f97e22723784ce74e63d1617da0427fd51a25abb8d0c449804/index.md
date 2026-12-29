@@ -1977,3 +1977,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa3f6003616d14033c09ba8d3e65c3881548474d9a1b4d4c20f5dd25ca9553cf.png)
 [Contexto 8](../../assets/originals/c0e83fed21a2f910412153130c792d4a5dd9da05dbd587a497d9651f018e0e93.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/121bde3b4a999fef279235e101e774d9f011b0bb7876e916739d8d9d65f19292.png)
+
+```text
+Amadeu, [2026.12.28 21:27]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:27]
+não mandou
+
+Amadeu, [2026.12.28 21:27]
+[ Foto ]
+
+iris, [2026.12.28 21:27]
+o código é pra equipa do theodore, somente quem esta ver a reunião, que pode utilizar. e é desnecessário mostrar valor.
+
+Amadeu, [2026.12.28 21:27]
+Obrigado TIMI obrigado ao gestor 😁😁
+
+Yolanda, [2026.12.28 21:28]
+aqueles que partilhar o código da reunião irá ter penalização
+
+Victor De Avila, [2026.12.28 21:28]
+Que exagero
+
+Afonso Manuel, [2026.12.28 21:28]
+Boa noite a todos
+
+Martins, [2026.12.28 21:28]
+Não e exagero. o código era só para o grupo arca de noe n35
+
+Douglas Camilo, [2026.12.28 21:29]
+acredito que ela não sabia, já cometi esse erro antes por não saber que era exclusivo da reunião
+
+Valquria, [2026.12.28 21:29]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0e83fed21a2f910412153130c792d4a5dd9da05dbd587a497d9651f018e0e93.png)
+[Contexto 2](../../assets/originals/9ff42d843a613cf2c591796c7fed4e15c1650f4a4bb48061e4bdd416531a9537.png)
+[Contexto 3](../../assets/originals/108aa8680fd0277e30ca90971cc9692e510d728d75e99b6530406a103376d5ee.png)
+[Contexto 4](../../assets/originals/d942647ca7ffce162ee15f0890276446e8f266e0e62ba5e36e2f76a2cd57251a.png)
+[Contexto 5](../../assets/originals/c343c55387fc939fa2892dddaf47b19d3b14a3cd08d70c0f6d9bb82eb56cee32.png)
+[Contexto 6](../../assets/originals/ef629394ccc9b873eb33e2de0849a2a10bff5c1f414dffb7e2e77f022ef6f892.png)
+[Contexto 7](../../assets/originals/7fd74d1fee10602237b7207cf368111f5da8ccfcc63f9553c2b0c8cf3ad51263.png)
+[Contexto 8](../../assets/originals/121bde3b4a999fef279235e101e774d9f011b0bb7876e916739d8d9d65f19292.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/8d0d2f7ee53b82afa03a21362efb68d1f626f6678425e2626410673873126938.png)
+
+```text
+nanda, [2026.12.28 21:25]
+Rápido demais
+
+Amadeu, [2026.12.28 21:25]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:26]
+não devias fazer isto dito: pelo próprio gestor
+
+Amadeu, [2026.12.28 21:26]
+[ Foto ]
+
+Amadeu, [2026.12.28 21:27]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:27]
+não mandou
+
+Amadeu, [2026.12.28 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92108573d169b1e71ae3e5c8caf66481eeec97bad46c48d6aa1bdead0c67ed21.png)
+[Contexto 2](../../assets/originals/4918deba48754cd1a092043b36ccb4ad996c7b9bf96a4bac45f58bd73c1e3f2c.png)
+[Contexto 3](../../assets/originals/428d080a2a84f521059383b8ce6f788b1578d9cb9bd60a2ab1e3e3e1c6a5b602.png)
+[Contexto 4](../../assets/originals/a9e52c9eb5121e35ac66b3c9787ad9ef6555e8168e12a22e777bff14fda4878b.png)
+[Contexto 5](../../assets/originals/cf615aae065810261d06de886563f11003975a6aab54735a92a13edac0b25c6f.png)
+[Contexto 6](../../assets/originals/b37276a8832526c2d6d7ca53b4052a15c1261af44f55ceab8f62d8a8cfbeb0e9.png)
+[Contexto 7](../../assets/originals/79eea06cc4573aba2f18cc2b3368f8cf2d2882065d0c2955a391eca40c1a5e34.png)
+[Contexto 8](../../assets/originals/8d0d2f7ee53b82afa03a21362efb68d1f626f6678425e2626410673873126938.png)
+
