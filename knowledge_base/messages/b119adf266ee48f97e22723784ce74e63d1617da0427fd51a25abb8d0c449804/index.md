@@ -5620,3 +5620,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07cb81a0e7c3b901c4b6d314523bd0bfbcbaf04aeccc35edab87043f64284b62.png)
 [Contexto 8](../../assets/originals/d9415489ffa3d7ef62274386fff329408d26b99d546d2a7c5e938ec8f0670d27.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/d21fed9cf41ad45aad8616cc8d7676d423d6714e6bdcf1544430043296393526.png)
+
+```text
+TIMI, [2026.12.28 19:46]
+🎁 Um presente transmite uma boa ação, uma partilha traz uma alegria!
+
+🎊Vamos participar ativamente na campanha de oferta de presentes de Natal e aquecer os amigos à nossa volta!
+
+❤️ Que a equipa TIMI seja uma grande família cheia de amor e boa vontade!
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+Amélia, [2026.12.28 19:47]
+Bemvindo novo membro 👍🏻👍🏻
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+mirella Pollyane, [2026.12.28 19:47]
+Boa noite
+
+Mota, [2026.12.28 19:51]
+hoje não há código pessoal?
+
+Bandeira, [2026.12.28 19:52]
+Não, a empresa deve está ainda de ferias
+
+Cátia, [2026.12.28 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9415489ffa3d7ef62274386fff329408d26b99d546d2a7c5e938ec8f0670d27.png)
+[Contexto 2](../../assets/originals/5e46ac7b6fbd813dc6447ae3c56045fcfaab8edda437cbba713b1dc280eab2a1.png)
+[Contexto 3](../../assets/originals/3e44c13e83a4ab567be9962f04e082e30f16d2ad5c6d3972d6627c2ed4f07bb4.png)
+[Contexto 4](../../assets/originals/ac27e6c4293aaa2948f613b4812d04a715c608e5743d6ab5757786882d8c73bc.png)
+[Contexto 5](../../assets/originals/c85ef10ff880585ccf9560645a73fdc1d11a61e75dc2d5222e5df327a365405b.png)
+[Contexto 6](../../assets/originals/f2e27c2a799fce2f66413db0c1afc2516b328e4192dfdfbd85f2890995f2516d.png)
+[Contexto 7](../../assets/originals/3fb55f0cfb21a540eb640289632a61db1269e2fe109f54330d3825cf54208771.png)
+[Contexto 8](../../assets/originals/d21fed9cf41ad45aad8616cc8d7676d423d6714e6bdcf1544430043296393526.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d277d6f1b9b22359160c9dc60b9c1388bfbc651587d40a9a2b5c15a0811c0a29.png)
+
+```text
+Ana Carolina, [2026.12.28 19:46]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:46]
+Quero agradecer a Timi e ao meu gestor James por mais um reembolso, muito obrigado 💚
+
+TIMI, [2026.12.28 19:46]
+[ Foto ]
+
+TIMI, [2026.12.28 19:46]
+🎁 Um presente transmite uma boa ação, uma partilha traz uma alegria!
+
+🎊Vamos participar ativamente na campanha de oferta de presentes de Natal e aquecer os amigos à nossa volta!
+
+❤️ Que a equipa TIMI seja uma grande família cheia de amor e boa vontade!
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d21fed9cf41ad45aad8616cc8d7676d423d6714e6bdcf1544430043296393526.png)
+[Contexto 2](../../assets/originals/67f9bf71e683ef7931469b5ad19ee30985ef4a0a36cd5253ab9fe68a3ef86e5c.png)
+[Contexto 3](../../assets/originals/5a821689ad16d2394390d0c53a97490d1643b54c9ce7efc0b1e2d787768a8ea7.png)
+[Contexto 4](../../assets/originals/15d00bff1a04975bc88b42812fc6968e7847bc8af5b169379c36e6d7005440d6.png)
+[Contexto 5](../../assets/originals/0633ac01fd6beb2b1716b61cb7fab203c050e0177e9d9daddc77628898aac485.png)
+[Contexto 6](../../assets/originals/8efd3f6fb3636dd7c1754b6f27e5624a8b5005c8b79ef066d18dd9a5443f9203.png)
+[Contexto 7](../../assets/originals/56358548bc493b6ee551a5fac3398e57807a7d992cd3cbbf5443bb88a7df29f9.png)
+[Contexto 8](../../assets/originals/d277d6f1b9b22359160c9dc60b9c1388bfbc651587d40a9a2b5c15a0811c0a29.png)
+
