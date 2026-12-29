@@ -16093,3 +16093,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae39fdb7b8893023781ac112634a5f2e96214164c7c5b99a10514c922f1a7721.png)
 [Contexto 8](../../assets/originals/5cfe45da3416c9c06c76f4f9544767dd9599ff1ccf2c3219934969922e2bed83.png)
 
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/a409103c44f6408dc82e5f753f154675d9aa257bbe2f58f838407129a00de599.png)
+
+```text
+Laura, [2026.12.28 13:14]
+[ Foto ]
+
+Laura, [2026.12.28 13:15]
+obrigada Timi
+
+Isabel, [2026.12.28 13:15]
+[ Foto ]
+
+tinoco, [2026.12.28 13:15]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.28 13:15]
+esgotado
+
+godoi, [2026.12.28 13:15]
+O povo não para de mandar mensagem
+
+Jessé, [2026.12.28 13:15]
+menos de 1 minuto,  esgotado
+
+godoi, [2026.12.28 13:15]
+Credo
+
+Rozelia, [2026.12.28 13:15]
+ganhei os 10 USDT
+
+tinoco, [2026.12.28 13:15]
+Obrigado Timi👍💪
+
+Renata, [2026.12.28 13:15]
+obrigada Theodore
+
+Camila, [2026.12.28 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa4c9caff1eda6d9f45da8e730b2e3f6e6e49d23fa5acc2ec61012144c4e186d.png)
+[Contexto 2](../../assets/originals/1c2ffaebea21e0dd4e341cf03c417c158b6771b71cfb6e74ada6de0820d7b223.png)
+[Contexto 3](../../assets/originals/003c369fd66e99d0a85bbbfe67c8888342d95158c5afe02abe87c70044cfe194.png)
+[Contexto 4](../../assets/originals/e0a6baa999f6588704614d4bbe60902478682772af7578331e0f5c51d57dd72b.png)
+[Contexto 5](../../assets/originals/0b31ff15d4c4ab2f76207c77a055b695f81389467a8bde1bbc3448be49c9dd48.png)
+[Contexto 6](../../assets/originals/abf51099e273043a8c2ff9abf798d43f9d7b5cc0035f2302765f6051c0275b6b.png)
+[Contexto 7](../../assets/originals/8667d317b030e309ab8ceb0f36e8b807e52c28355f609e67577def0380925790.png)
+[Contexto 8](../../assets/originals/a409103c44f6408dc82e5f753f154675d9aa257bbe2f58f838407129a00de599.png)
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/fb5c994eed48b62d644e88b11937400f19158e9108afb84a95b089d86b555b94.png)
+
+```text
+Galyna, [2026.12.28 13:14]
+[ Foto ]
+
+Creuza Batista, [2026.12.28 13:14]
+0.35
+
+godoi, [2026.12.28 13:14]
+Assim não vale
+
+Karollayne, [2026.12.28 13:14]
+oloko
+
+Laura, [2026.12.28 13:14]
+[ Foto ]
+
+Laura, [2026.12.28 13:15]
+obrigada Timi
+
+Isabel, [2026.12.28 13:15]
+[ Foto ]
+
+tinoco, [2026.12.28 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a409103c44f6408dc82e5f753f154675d9aa257bbe2f58f838407129a00de599.png)
+[Contexto 2](../../assets/originals/af4a3548645440c4d2e20890c813c102c995897319754f403f2f3f8cab908692.png)
+[Contexto 3](../../assets/originals/eeadf5fd734b3c86aa7939d9142c5802099bb155914f490fa6ccc4c49d57ed64.png)
+[Contexto 4](../../assets/originals/057f4d446a881925e0e95a3483de203ba7b4c33d2623fc9976ebbf8d4226dcb3.png)
+[Contexto 5](../../assets/originals/bc1716f684482a9c6559c7041ce641d1cc695731404f39a91d5a6491ff957b6d.png)
+[Contexto 6](../../assets/originals/850ddb79608a765271d824f3a5e577420125c5d837268c28d54cdf0999fd4a21.png)
+[Contexto 7](../../assets/originals/126848249b209e32bec5ad67c3001c0ab44ef20d99ac79888ac36f49c4be4638.png)
+[Contexto 8](../../assets/originals/fb5c994eed48b62d644e88b11937400f19158e9108afb84a95b089d86b555b94.png)
+
