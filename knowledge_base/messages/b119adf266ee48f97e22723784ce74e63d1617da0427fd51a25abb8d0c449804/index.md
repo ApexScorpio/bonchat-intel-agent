@@ -351,3 +351,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f54081b836ac4e2d93c7d0ca672650cb0c7ae110b73ef063a0c0ba011baa1a89.png)
 [Contexto 8](../../assets/originals/33ef2abfe649803a8bcde53fc4362c017af751648b2dfa9ad2a5ffb645dc4bed.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/52f5177e50b1456ade3ff64e262c1a99b64fed4e839d3513383a6e9bae4fd34c.png)
+
+```text
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+bruno silva, [2026.12.28 22:25]
+Boa noite
+
+Eunice, [2026.12.28 22:26]
+[ Vídeo ]
+
+Eunice, [2026.12.28 22:26]
+[ Vídeo ]
+
+Gray Mercer, [2026.12.28 22:27]
+[ Vídeo ]
+
+Soares, [2026.12.28 22:27]
+boa
+
+Gray Mercer, [2026.12.28 22:27]
+Sou o Gray Mercer e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 905 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33ef2abfe649803a8bcde53fc4362c017af751648b2dfa9ad2a5ffb645dc4bed.png)
+[Contexto 2](../../assets/originals/f0ceb847651fbe56056371910a96f33a14fa7f5b54b1c260ae9efcc8809c9c2c.png)
+[Contexto 3](../../assets/originals/51a998db90a0a0c85f3472a606faf223432e18cc5396c4c298bb4b3d4ea36013.png)
+[Contexto 4](../../assets/originals/ad12bb7a808255efb9c6d94c980321ff007af27800dbb0c9ace8469c90271edc.png)
+[Contexto 5](../../assets/originals/d6f4a35e55167f7b9598ddba9c131b1631e1e5859e399730ef5eb811d407640d.png)
+[Contexto 6](../../assets/originals/25ec3b7682c5397528cf887f8c3e436663c71de8dd2dea0422ee3a92332c63c8.png)
+[Contexto 7](../../assets/originals/7a07dc5571fe68daba34f85d79797bc8a91639434082a74fb35bb0685dfac393.png)
+[Contexto 8](../../assets/originals/247acd4fb413370198d86c62e2ea1721069b35fd37fefbadb56fc55645dba5ae.png)
+[Contexto 9](../../assets/originals/b8a762558f81979a6569456ef1cc9f400db343300d42d1bd378585b1b96c3185.png)
+[Contexto 10](../../assets/originals/52f5177e50b1456ade3ff64e262c1a99b64fed4e839d3513383a6e9bae4fd34c.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/80c1bae2bd2d6ec6a9527b2e1707fc74a55f0c0af0d39f58963e450a14fdd973.png)
+
+```text
+Neves, [2026.12.28 22:14]
+[ Foto ]
+
+Maria, [2026.12.28 22:14]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias.
+
+Cátia, [2026.12.28 22:21]
+[ Vídeo ]
+
+Cátia, [2026.12.28 22:21]
+[ Vídeo ]
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+bruno silva, [2026.12.28 22:25]
+Boa noite
+
+Eunice, [2026.12.28 22:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52f5177e50b1456ade3ff64e262c1a99b64fed4e839d3513383a6e9bae4fd34c.png)
+[Contexto 2](../../assets/originals/e3ce67563c5fa4a403940192d142a78eecc63ac32809ffd082c600649ec37f26.png)
+[Contexto 3](../../assets/originals/36640ec65f067760155fa3fbd512a3ea2307eeabdcd64dc1bcb7c7d4bdcddbdf.png)
+[Contexto 4](../../assets/originals/91f5661013cbcfc126163115d1d95816d9864a65707076c91c0902d9e10591ad.png)
+[Contexto 5](../../assets/originals/a961daa67b30e67ec26ffdf8b557f16b8e44935eeab864ce111f90148f73deda.png)
+[Contexto 6](../../assets/originals/94f2d1b93f4597ab7f6b9c0a4496316fce18115d26af7c012d5f3290f3fe9bd7.png)
+[Contexto 7](../../assets/originals/b7816c8ca969c18378d0beda683a9fdb0496c438506a80899517bf6b67a0e075.png)
+[Contexto 8](../../assets/originals/80c1bae2bd2d6ec6a9527b2e1707fc74a55f0c0af0d39f58963e450a14fdd973.png)
+
