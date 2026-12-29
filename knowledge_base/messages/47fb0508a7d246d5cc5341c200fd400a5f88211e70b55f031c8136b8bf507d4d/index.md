@@ -6278,3 +6278,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f6064b3416ac04d0ec7a4ab19fa63393de88328ef549de897e7f35bad10195c1.png)
 [Contexto 8](../../assets/originals/79fd57c2e366585b991586813f5c2240281e06b281b80ca9d34dd1b37c5fa1fd.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/5333c584bc9002295275a810140526469e5d9c67f57cecfb33bf6dee457b7600.png)
+
+```text
+Cristina, [2026.12.28 20:42]
+[ Foto ]
+
+Elena, [2026.12.28 20:42]
+Boa noite presente para reunião
+
+Andrei Marjineanu, [2026.12.28 20:42]
+[ Foto ]
+
+Nataliya, [2026.12.28 20:43]
+Presente
+
+Gicu, [2026.12.28 20:43]
+[ Foto ]
+
+Martfil, [2026.12.28 20:43]
+Boa noite pessoal da TIMI😃✅
+
+Svitlana, [2026.12.28 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a764820b5cdcd265cce0652693805093f8c659f58668e6f2f3b1f5c0e004603.png)
+[Contexto 2](../../assets/originals/a4c647ae904f72e843ed665dde208e00eb2f19c6c3858f3857c09cde3012558c.png)
+[Contexto 3](../../assets/originals/851047b7a7c9ddf7fbe5533769a3c7432f252f5958c4fe1572ea3356697e9e88.png)
+[Contexto 4](../../assets/originals/a9f57bee0974946d11d28eea1ad5503f66d9ec1686cbde3f023505917d7e3d49.png)
+[Contexto 5](../../assets/originals/2125b936c6d708696e17f0cda4e71e5ae992326788328f185010fa00f36a1a4e.png)
+[Contexto 6](../../assets/originals/60372d6ae2c7c8197130368cf4fb12e1469c59fd47dd3e00ab7ff5704cba92be.png)
+[Contexto 7](../../assets/originals/c7247f46fa2dd485add0978cf6bc9211ca4e88a41cb5fed27dbdad5b50a6fd84.png)
+[Contexto 8](../../assets/originals/5333c584bc9002295275a810140526469e5d9c67f57cecfb33bf6dee457b7600.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/201bf05556403fadfee726ff7afc836121283757843436411797ab38a8746c3a.png)
+
+```text
+carla, [2026.12.28 20:42]
+[ Foto ]
+
+Prudêncio, [2026.12.28 20:42]
+boa noite
+
+Prudêncio, [2026.12.28 20:42]
+presente
+
+Cristina, [2026.12.28 20:42]
+[ Foto ]
+
+Elena, [2026.12.28 20:42]
+Boa noite presente para reunião
+
+Andrei Marjineanu, [2026.12.28 20:42]
+[ Foto ]
+
+Nataliya, [2026.12.28 20:43]
+Presente
+
+Gicu, [2026.12.28 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5333c584bc9002295275a810140526469e5d9c67f57cecfb33bf6dee457b7600.png)
+[Contexto 2](../../assets/originals/972b87c7f46b2ea03f86ae4ab8a3d055fdafba08bc1a21623771117a79d9c4b5.png)
+[Contexto 3](../../assets/originals/a4f7ed1ee7426ac004830fa1854546a80c79ae8f56c402d27ab1dc5c943e60c1.png)
+[Contexto 4](../../assets/originals/f6d40ac1ab778ecdee1eb7bc90ebc81483ef6027dd6523f2883cdb6c96e2d2df.png)
+[Contexto 5](../../assets/originals/286af8b3e9a2fa5329213fcacded5ab53289bbdf139ec2b0e7e2859eb432e810.png)
+[Contexto 6](../../assets/originals/34ffe9058c8940ccd2cdaa865439327f98c3f0824a11c145efe87cb78df8f5a4.png)
+[Contexto 7](../../assets/originals/3791b4ae40c649c08f0c983fe6e9642f4ac861d460b25a9e68cd9c1a65c6217c.png)
+[Contexto 8](../../assets/originals/201bf05556403fadfee726ff7afc836121283757843436411797ab38a8746c3a.png)
+
