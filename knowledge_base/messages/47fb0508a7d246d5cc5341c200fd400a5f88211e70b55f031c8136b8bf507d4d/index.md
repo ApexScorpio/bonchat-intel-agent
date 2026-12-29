@@ -4588,3 +4588,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/002505914c507963f46ba3ab851aee8fbe355d40ef72d66d8ff6c1bae39f9c8e.png)
 [Contexto 8](../../assets/originals/34db9dbd1f665cb3d1a211300459ba9cde527520bec3b23f6994fff4813372f8.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/6c8023655bc6007fbfa5c0e03c8ec0e4a1880f0eeb17dcf47ab7fd87accf8906.png)
+
+```text
+Carlos, [2026.12.28 20:58]
+Hooooolllllaaaaa!!!!!
+
+Lucília, [2026.12.28 20:58]
+[ Foto ]
+
+silva, [2026.12.28 20:58]
+Boa noite
+
+Marlon BRASIL, [2026.12.28 20:59]
+Boa noite a todos parceiros Timi
+
+Helenice, [2026.12.28 20:59]
+[ Foto ]
+
+Lenia, [2026.12.28 20:59]
+Olá
+
+Samara 🦋, [2026.12.28 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb2e0ced67a6ae07153a6c0708f395e10132f1118c1054a187e77b4314fa0859.png)
+[Contexto 2](../../assets/originals/71b5582a7d9f525941de9a35a2c865f38ab30006554cea89350b5d0d03334bd5.png)
+[Contexto 3](../../assets/originals/c7401634ce2d77377cdc12c425420f897b96033553561278a942d5e5a3bab077.png)
+[Contexto 4](../../assets/originals/51c6af844464e21784f068f67df79f502b37bb45af6a5efd18947b57c99051a2.png)
+[Contexto 5](../../assets/originals/422d5fff30f6bb6ccac0c30f91bd9667a72fafd2416f388d48b7ddf4a954a837.png)
+[Contexto 6](../../assets/originals/635653a5542946a6ecf00fc19b85385d21fa36e4320e1ea44c9779a59a6a04c8.png)
+[Contexto 7](../../assets/originals/521f2678e69e6ed5182b8cdb52d017fc7c77061db36c3deed3a6f52a75900ad2.png)
+[Contexto 8](../../assets/originals/6c8023655bc6007fbfa5c0e03c8ec0e4a1880f0eeb17dcf47ab7fd87accf8906.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/defa288f54bf89abbdda947faad8a267c816649f9b0fbbb23d364f882b04851b.png)
+
+```text
+Ivonice, [2026.12.28 20:58]
+Boa noite!
+
+Moura, [2026.12.28 20:58]
+👍
+
+Aliona, [2026.12.28 20:58]
+Estamos presentes Boa noite á todos
+
+Rosário Matoso, [2026.12.28 20:58]
+boa noite
+
+Stefan, [2026.12.28 20:58]
+boa noite
+
+Carlos Sousa, [2026.12.28 20:58]
+Boa noite
+
+silva, [2026.12.28 20:58]
+[ Foto ]
+
+Carlos, [2026.12.28 20:58]
+Hooooolllllaaaaa!!!!!
+
+Lucília, [2026.12.28 20:58]
+[ Foto ]
+
+silva, [2026.12.28 20:58]
+Boa noite
+
+Marlon BRASIL, [2026.12.28 20:59]
+Boa noite a todos parceiros Timi
+
+Helenice, [2026.12.28 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c8023655bc6007fbfa5c0e03c8ec0e4a1880f0eeb17dcf47ab7fd87accf8906.png)
+[Contexto 2](../../assets/originals/03a618ec50b99c83ac9330b283acbf1f7df968d87ebea7c4b4cb85749da990fc.png)
+[Contexto 3](../../assets/originals/073fb29eb4f1a615ca2047e917784ddc82a13ac7488e0a163ae46fb3c2ddf376.png)
+[Contexto 4](../../assets/originals/cebbd36cc4c5d10c7711f32d91ad5f7c3e79f8b14a72a6bcb6003f614bf18146.png)
+[Contexto 5](../../assets/originals/7cb4b260d0160c7b92e11c7e80bfec55a312d80b8ecbc2202a2ebd690811c422.png)
+[Contexto 6](../../assets/originals/da7c7ac2238f58a3a6265db68a198115a20848386f879fedac632d0e748da528.png)
+[Contexto 7](../../assets/originals/33dcaf5d5fd31baf7d175389dc401ebff830201b6f57e7991c9ae9afc5cc04aa.png)
+[Contexto 8](../../assets/originals/defa288f54bf89abbdda947faad8a267c816649f9b0fbbb23d364f882b04851b.png)
+
