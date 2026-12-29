@@ -1172,3 +1172,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/922b2cef055beeafa0d01b3256409cbb6f05231f1135040c175504ad986f430f.png)
 [Contexto 8](../../assets/originals/fbcd87fc94f02327b71828cd2ac4d945ca60117796d75409b7f85016f3b67b0a.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ef4ba23c568bdd68052513c800bd897ed85ba23e29e673b61e56feb82dee1779.png)
+
+```text
+alexandra, [2026.12.28 14:18]
+[ Foto ]
+
+iris, [2026.12.28 14:25]
+horario do brasil certo?
+
+Cristina, [2026.12.28 14:26]
+o nosso Gertor alexey é charmoso 🙏💪🥳🚀🫂💰🫶
+
+iris, [2026.12.28 14:27]
+o que recebemos não é pontos e sim usdt.o tempo para resgatar são apenas alguns segundos.
+
+Paula Ferreira, [2026.12.28 14:33]
+[ Foto ]
+
+Cristina, [2026.12.28 14:34]
+vai mandar código no horário de Portugal,?
+
+10494, [2026.12.28 14:34]
+[ Foto ]
+
+10494, [2026.12.28 14:35]
+código do amanhã às férias são até hoje.
+
+Madalena, [2026.12.28 14:40]
+[ Foto ]
+
+Madalena, [2026.12.28 14:40]
+Investimento realizado com sucesso novamente.
+
+miss, [2026.12.28 15:18]
+[ Foto ]
+
+Moon Anika, [2026.12.28 15:18]
+Ajudei o meu amigo a preparar os USDT. Às 20h desta noite preparamo-nos para comprar o pacote de boas-vindas para novos membros.
+
+Moon Anika, [2026.12.28 15:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbcd87fc94f02327b71828cd2ac4d945ca60117796d75409b7f85016f3b67b0a.png)
+[Contexto 2](../../assets/originals/5703f687961ad83b9327bb45cb4b55ad6f0010a906adcf852b21326f34872b8a.png)
+[Contexto 3](../../assets/originals/429d39f2f26c8e6e40a5dd09a80cc127049dde744208da81a3e5a7149c6a5519.png)
+[Contexto 4](../../assets/originals/875591f2e1389348a42782b79deea2546f9504ee420657b54878af30aed064e4.png)
+[Contexto 5](../../assets/originals/5fc8a6bfe2cc43af1cdc73dd559d2cd5801ad2307c5f2c27e1bfb430c3d41b39.png)
+[Contexto 6](../../assets/originals/8e0d7c255e205e87bb5eeba0e48646561c7441f198412cb1168225b0aac38519.png)
+[Contexto 7](../../assets/originals/789c9381d86b1b4f977200f9095a6d2349f4ccb6c3dacb1cbfe12142c1c736f2.png)
+[Contexto 8](../../assets/originals/ef4ba23c568bdd68052513c800bd897ed85ba23e29e673b61e56feb82dee1779.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/e924156b2d1c30ee5bf68199caa804602bc4b08ea20369cda1e954ab05bbee71.png)
+
+```text
+mazoni, [2026.12.28 14:03]
+Tranquilo!
+
+Cardoso, [2026.12.28 14:03]
+derramados? 😂🤣🤣
+
+Aldegunda, [2026.12.28 14:11]
+[ Foto ]
+
+PROSPERA, [2026.12.28 14:14]
+Ok desculpe 
+Pode nos dizer como é então?
+
+lelê, [2026.12.28 14:14]
+bom dia por favor alguém manda códico da bicicleta
+
+Ferr.:, [2026.12.28 14:14]
+[ Foto ]
+
+PROSPERA, [2026.12.28 14:14]
+Pode dizer amigo qual é o certo para nós ajudar?
+
+MartinhoVicente, [2026.12.28 14:14]
+[ Foto ]
+
+PROSPERA, [2026.12.28 14:15]
+Só amanhã amigo!
+Hj é férias
+
+alexandra, [2026.12.28 14:18]
+[ Foto ]
+
+iris, [2026.12.28 14:25]
+horario do brasil certo?
+
+Cristina, [2026.12.28 14:26]
+o nosso Gertor alexey é charmoso 🙏💪🥳🚀🫂💰🫶
+
+iris, [2026.12.28 14:27]
+o que recebemos não é pontos e sim usdt.o tempo para resgatar são apenas alguns segundos.
+
+Paula Ferreira, [2026.12.28 14:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef4ba23c568bdd68052513c800bd897ed85ba23e29e673b61e56feb82dee1779.png)
+[Contexto 2](../../assets/originals/01236be4d8b17a829184e5f1028da2a5ffc1862f5e2bc44e5e5ed16311d2ed20.png)
+[Contexto 3](../../assets/originals/7b17fe996c16d418d08406c01fb4b409d2a5e9a6a5ae4cf03cfff493db649e13.png)
+[Contexto 4](../../assets/originals/3c27a24855e68807d5e0c3ed6520f0d2d4dfd225b2b3d8930bfb9a9834448cb4.png)
+[Contexto 5](../../assets/originals/101edd3a856c6176829e611c7cd6fcc719868b6ec9f0122a42c73b557f76a5f5.png)
+[Contexto 6](../../assets/originals/46a420352e0d6b259dcff4fa685e9531e5696fa27e92c6ed241dadaab0fd2f29.png)
+[Contexto 7](../../assets/originals/47ad0bb3829b29f955c55db29e0788c93888c701581c583a1665a10316ce3cab.png)
+[Contexto 8](../../assets/originals/e924156b2d1c30ee5bf68199caa804602bc4b08ea20369cda1e954ab05bbee71.png)
+
