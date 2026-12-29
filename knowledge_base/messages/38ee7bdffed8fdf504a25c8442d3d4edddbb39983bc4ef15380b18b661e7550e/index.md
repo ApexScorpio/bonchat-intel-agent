@@ -21836,3 +21836,83 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/8c099fe776aeaf7f87dccd176b6185a115fade0c064c8da6ebb7f90583bb43d0.png)
 [Contexto 9](../../assets/originals/cc2c3410b080c51cbca6bdd398a322f7a75f2dcc65e3640797153651ef6e75c4.png)
 
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/3aa772aa5c7831ee0a8d4a60e597be66aed591a4c0b8e37aacf66de765b3210c.png)
+
+```text
+Tiago Araujo, [2026.12.28 11:33]
+[ Foto ]
+
+FerMatos, [2026.12.28 11:34]
+[ Foto ]
+
+Duarte, [2026.12.28 11:34]
+[ Foto ]
+
+Cátia, [2026.12.28 11:35]
+bom dia
+
+Duarte, [2026.12.28 11:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc2c3410b080c51cbca6bdd398a322f7a75f2dcc65e3640797153651ef6e75c4.png)
+[Contexto 2](../../assets/originals/4706e81fbc13926fdc4b1a7dcc422edcbd449c8a651e2a9f9bf62604a1da8341.png)
+[Contexto 3](../../assets/originals/1dbafd110ffadde5fd962300500b85739499f42fbdb606ad20ce4bab123863d7.png)
+[Contexto 4](../../assets/originals/58b7c375cfde4818daed84f76c61846f0428f7440e372e52e4ed0012f0078a11.png)
+[Contexto 5](../../assets/originals/1a073b262c4c657694de402b636178706827e557eb457006258cfdfa20b26322.png)
+[Contexto 6](../../assets/originals/1b37ed0e719e190babe53e776afd85d2b68a240781ef3999e150781cf85ecd76.png)
+[Contexto 7](../../assets/originals/73c5821e3b1757ae6ab515cfe6e30527da705aa112ba91060b165ed1f47750c0.png)
+[Contexto 8](../../assets/originals/cc859b8234e115715f62e03f8bfb97acadc76892a1bd8864be3b4cfcaf9201f4.png)
+[Contexto 9](../../assets/originals/6889fad8ade0007e17f83f3d640d4a1e4308024a80dda705d41f825f7d8c3b87.png)
+[Contexto 10](../../assets/originals/f51b5bb6893b84d4d9481c2b4527cdec5dd32494ba649db6e8971ba723a32507.png)
+[Contexto 11](../../assets/originals/3aa772aa5c7831ee0a8d4a60e597be66aed591a4c0b8e37aacf66de765b3210c.png)
+
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/853d2a0e8f427509cd100cef7943e8e0c4daffeb650e725827bed1e3d59ca672.png)
+
+```text
+Silva, [2026.12.28 11:32]
+bom dia todos
+
+Pedro Tomas, [2026.12.28 11:32]
+tem momentos dele que é proibido, espero que entenda
+
+Elaine, [2026.12.28 11:32]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+Pedro Tomas, [2026.12.28 11:32]
+certo
+
+Andrezza Hastenreiter, [2026.12.28 11:33]
+Bom dia Sr Pedro, de acordo com o plano de certas empresa TIMI, estarão de férias até o dia 28/12 inclusive, somente amanhã teremos código.
+
+GONCALO, [2026.12.28 11:33]
+Isso reflete-se nos levantamentos também?
+
+Fátima Pires, [2026.12.28 11:33]
+Agradeço a notificação do administrador vou notificar a minha equipa
+
+Seven, [2026.12.28 11:33]
+Creio que sim
+
+Tiago Araujo, [2026.12.28 11:33]
+[ Foto ]
+
+FerMatos, [2026.12.28 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3aa772aa5c7831ee0a8d4a60e597be66aed591a4c0b8e37aacf66de765b3210c.png)
+[Contexto 2](../../assets/originals/3788d83febde25ab3d2ea4f8a6e35616074838ddcc8c45cc69a8ec16c5f88594.png)
+[Contexto 3](../../assets/originals/36aa6e301a8925275d061176f8fa104fff749c47b1a90ce4f8346ed11a4da936.png)
+[Contexto 4](../../assets/originals/129d9eea02909d41f0f0dc95b2cf90c580730abb0e6f3a509ccc8d8c2f905fc7.png)
+[Contexto 5](../../assets/originals/a36681a8466131a13b9f19ddb6cdaab618d8909c6df9f373bd013109b6a4ff00.png)
+[Contexto 6](../../assets/originals/0383daf501162e5c40c7d799f86f242562dfc753f95438a5c36ea38bded2b5cc.png)
+[Contexto 7](../../assets/originals/2bc3e25cb5599596fed0574196f7fbd02a128657cafed2ae209ef56291cdfa79.png)
+[Contexto 8](../../assets/originals/853d2a0e8f427509cd100cef7943e8e0c4daffeb650e725827bed1e3d59ca672.png)
+
