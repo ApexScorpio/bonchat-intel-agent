@@ -7137,3 +7137,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/28e3ae2b260a430f978f803198047ad6d47c9baea058180fcd6d3f5bbf0a5e45.png)
 [Contexto 8](../../assets/originals/06dfedffc9dadfdc32dd16e6b2f449b067d4a9ed59a0177ac4c9a030f1de0b46.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/aa9ac941a34fe97443a977a9bef8b266291664d475df83cb86dde56bb62caa55.png)
+
+```text
+Maria, [2026.12.28 19:42]
+[ Foto ]
+
+Maria, [2026.12.28 19:46]
+[ Foto ]
+
+TIMI, [2026.12.28 19:46]
+[ Foto ]
+
+TIMI, [2026.12.28 19:46]
+🎁 Um presente transmite uma boa ação, uma partilha traz uma alegria!
+
+🎊Vamos participar ativamente na campanha de oferta de presentes de Natal e aquecer os amigos à nossa volta!
+
+❤️ Que a equipa TIMI seja uma grande família cheia de amor e boa vontade!
+
+Sílvia Diogo, [2026.12.28 19:46]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Sílvia Diogo, [2026.12.28 19:46]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Dora, [2026.12.28 19:47]
+ola boa noite
+
+William, [2026.12.28 19:47]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06dfedffc9dadfdc32dd16e6b2f449b067d4a9ed59a0177ac4c9a030f1de0b46.png)
+[Contexto 2](../../assets/originals/2a31c06732b3d05da0232c9d2be46fb59382e95d81e6520ec6880062e312a617.png)
+[Contexto 3](../../assets/originals/d31f9ccd9238649f519f2e4df118d19fd4e45fce01ec1cb8655ac6a4c118c0a9.png)
+[Contexto 4](../../assets/originals/820b07bba302e2aa21fe00dddb53bd6d0234429a5bbceec8b4bcb34963c20dfc.png)
+[Contexto 5](../../assets/originals/32cce4283efafade3126c875760bb98a11bdc14d2770025421b459720e9e760b.png)
+[Contexto 6](../../assets/originals/78401ea1d952676bfceb948dcb4f8549b1bc319f158028bb4f6f819f8cab68a5.png)
+[Contexto 7](../../assets/originals/8f0a81cc4b55ae4e9e5aa1e2ec8d35d4e500c445348d021b140a99511ec073c2.png)
+[Contexto 8](../../assets/originals/aa9ac941a34fe97443a977a9bef8b266291664d475df83cb86dde56bb62caa55.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/7f4dc3b17995938e9354b33d4c31c0e95b4567ba865e14fc8e93bc06d28d4fe1.png)
+
+```text
+TIMI, [2026.12.28 19:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:40]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Theodore, [2026.12.28 19:41]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Maria, [2026.12.28 19:42]
+[ Foto ]
+
+Maria, [2026.12.28 19:46]
+[ Foto ]
+
+TIMI, [2026.12.28 19:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/829f8fc88f6fe79a45f9d79db5864597126cd2b1e9c8a04311d6029e7f24e664.png)
+[Contexto 2](../../assets/originals/70371ed1d7f69e87825c279e4b17da3254b872ec8cdd8821f4e30e6a106c84b7.png)
+[Contexto 3](../../assets/originals/878f653e953847b9875d9b77c676c85a915317c6ed0d89df1fbc9bd4ff7929a1.png)
+[Contexto 4](../../assets/originals/dc5a74853edf2c415e2d49cd37e2efb243479eb9f4dc85603724dd9751173b8e.png)
+[Contexto 5](../../assets/originals/9d2ac100ebd7dcca101ac4504d98115de12f8da9bbed772451d660376d7ad1ae.png)
+[Contexto 6](../../assets/originals/7c5819d331a2cb164f2d4840641141909e55b750a6aa6b59799abc6b60196d49.png)
+[Contexto 7](../../assets/originals/fde03761e09bc98c41b3a106b7069168a2d77b79dad63bc9ee8ba52a16c1f70e.png)
+[Contexto 8](../../assets/originals/7f4dc3b17995938e9354b33d4c31c0e95b4567ba865e14fc8e93bc06d28d4fe1.png)
+
