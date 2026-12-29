@@ -6735,3 +6735,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5fa23e54615639fd2e261e876999b4986c009bfeaad9ae21be2c754bdd3c82a.png)
 [Contexto 8](../../assets/originals/fed0d2f3eb03b26f9d89979cf7b1bc8f092966350a1c6ac3da948da2654d074b.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/af38542b440087106e9b62ca04a1cbeeda74328349f2702ebfde16bf028de67d.png)
+
+```text
+Nádia, [2026.12.28 18:31]
+Agora que dizes isso, compreendo, porque lembro-me muito bem: é preciso encontrar 50 lojas para formar uma rua comercial, e então pode receber uma recompensa de 6000 dólares.
+
+Conceicao, [2026.12.28 18:31]
+boa tarde
+
+Mickaella, [2026.12.28 18:31]
+Olá a todos! Sou a Mickaella.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Elite S de Nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente de Nível 1: 120 USDT
+Prémio de Agente de Elite S de Nível 1: 150 USDT
+
+ Total de prémios recebidos: 326 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa!
+
+Aldo1x2, [2026.12.28 18:32]
+boa tarde
+
+Aldo1x2, [2026.12.28 18:32]
+hoje há código
+
+Hugo, [2026.12.28 18:33]
+6000 dólares, meu Deus, preciso de trabalhar 4 a 5 meses para ganhar este rendimento.
+
+Eduardo, [2026.12.28 18:34]
+[ Foto ]
+
+Eduardo, [2026.12.28 18:34]
+[ Foto ]
+
+André, [2026.12.28 18:35]
+Mas acho que também é bom conseguir encontrar 50 lojas para cooperar com a TIMI. Se encontrarmos 1 loja, podemos receber uma recompensa de 100 USDT; se encontrarmos 50 lojas, podemos receber 5000 USDT.
+
+SiriusBar, [2026.12.28 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/728dd9582909f211016280cacb50f3ab6c164b81ae5b293e0dc724d98643f70c.png)
+[Contexto 2](../../assets/originals/fb7be1500b0504d532eaec1ef676b472f8b44e33f31ae9d65225134c4347f6e7.png)
+[Contexto 3](../../assets/originals/58183c1c31197e6b5f41ed8dd873057ccc5b87ea16835d5718530b3f7a42c2eb.png)
+[Contexto 4](../../assets/originals/63fa9b64157ef6e50f42675522c66d42e2e1a9b067ddd8956419505014bec29d.png)
+[Contexto 5](../../assets/originals/85dab78a5f26e95f5a99300f45d9041192c3dd65f2002f971e198ffb87ce860d.png)
+[Contexto 6](../../assets/originals/288d51e24d598d2bdd8e8abdd6db6c2700d5cfc19d2b9745744905536b5a96cf.png)
+[Contexto 7](../../assets/originals/548d0a658f431cf375c41959aa17f16adab0b8001f2f716e22c87745dd986610.png)
+[Contexto 8](../../assets/originals/af38542b440087106e9b62ca04a1cbeeda74328349f2702ebfde16bf028de67d.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/811c850a5c52588317eb52a64de21855f4a325b529dbd2acfe7a1ebf307b8b88.png)
+
+```text
+Monteiro, [2026.12.28 18:27]
+[ Foto ]
+
+BB, [2026.12.28 18:28]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4.
+
+kelsonn, [2026.12.28 18:31]
+[ Foto ]
+
+Nádia, [2026.12.28 18:31]
+Agora que dizes isso, compreendo, porque lembro-me muito bem: é preciso encontrar 50 lojas para formar uma rua comercial, e então pode receber uma recompensa de 6000 dólares.
+
+Conceicao, [2026.12.28 18:31]
+boa tarde
+
+Mickaella, [2026.12.28 18:31]
+Olá a todos! Sou a Mickaella.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Elite S de Nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente de Nível 1: 120 USDT
+Prémio de Agente de Elite S de Nível 1: 150 USDT
+
+ Total de prémios recebidos: 326 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa!
+
+Aldo1x2, [2026.12.28 18:32]
+boa tarde
+
+Aldo1x2, [2026.12.28 18:32]
+hoje há código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f46533ca78700630461a08ebe4737f3f414cc44f70a8b29060e3e7b0375b446.png)
+[Contexto 2](../../assets/originals/de8d3098cff69b525304d3b90c736910b28434ba3f08c194a0e8b20d9916e08c.png)
+[Contexto 3](../../assets/originals/497fb683b0faa6adaef95935354695f6b8b40a50a72f805427a41233e5be8dab.png)
+[Contexto 4](../../assets/originals/46f58e9416750a8060db9a307667a433d87a195fb75d458d0afefb1d05192c7e.png)
+[Contexto 5](../../assets/originals/d6d15671bef4d7c013305045e62b97e42e9d6ea16531a3836bfe37197170b65d.png)
+[Contexto 6](../../assets/originals/fd6efedc56c50ed5b711aca281f25e1679eb646ff85632c7cbaf8b3aecbb161c.png)
+[Contexto 7](../../assets/originals/a7ad1d0f7c362346453dac435141f31c90f52146a421042a1dcaadeb0d15fe4d.png)
+[Contexto 8](../../assets/originals/811c850a5c52588317eb52a64de21855f4a325b529dbd2acfe7a1ebf307b8b88.png)
+
