@@ -20880,3 +20880,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e65aca2e4dfc852481912b3bffef09e896af8b5e76e560b1f1ce4b91f7a39bee.png)
 [Contexto 8](../../assets/originals/ab4d64fc078db29373afa46a1ad328c8a1072ec2dd5fec7853e1478dfea06a7a.png)
 
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/5bc15ff08ced5351188f6fa712ed1e7d092ef717921e0498e44453e44e7d78df.png)
+
+```text
+Madre deus, [2026.12.28 11:59]
+Bom dia
+
+pedro henrique, [2026.12.28 11:59]
+Tbm to esperando o código
+
+Elaine, [2026.12.28 11:59]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+ionica, [2026.12.28 12:00]
+🫡
+
+Rui, [2026.12.28 12:00]
+Bom dia Timi
+
+jonhyzao, [2026.12.28 12:00]
+obrigado 🫡
+
+Celsa Aragão, [2026.12.28 12:01]
+Bom dia
+
+Madre deus, [2026.12.28 12:01]
+Bom dia
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab4d64fc078db29373afa46a1ad328c8a1072ec2dd5fec7853e1478dfea06a7a.png)
+[Contexto 2](../../assets/originals/09ccfef718688a81c2ae291085c80789d9b447e6937d06aef1df159841cfbad1.png)
+[Contexto 3](../../assets/originals/116a5a8845d1cb29ad544f2899d099f0584a00e043093ed51b1b511a7e4bbcc7.png)
+[Contexto 4](../../assets/originals/39747d049bf778fd3869ce5963b2b567c2a27839f2ef0fd39fa1612819c73650.png)
+[Contexto 5](../../assets/originals/85490778c2f076e9411e70aa301e8e51457d3e652ed8c6374a01d47c929a2949.png)
+[Contexto 6](../../assets/originals/5674ffab37d349d853354ebf3fb2b0515d2423bbac3e6b0129d0178a4c95a123.png)
+[Contexto 7](../../assets/originals/5e92d2d40f8646d749a7398db87dbb953089fd3705061ff6a80fd6b7b6ffa172.png)
+[Contexto 8](../../assets/originals/5bc15ff08ced5351188f6fa712ed1e7d092ef717921e0498e44453e44e7d78df.png)
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/d83395d09e1ca76b18eca48582c28574b54228490201ee678e0a5cc943698a77.png)
+
+```text
+conceição Portugal, [2026.12.28 11:59]
+[ Foto ]
+
+ionica, [2026.12.28 11:59]
+Porque não tem código hoje
+
+Elaine, [2026.12.28 11:59]
+[ Foto ]
+
+Madre deus, [2026.12.28 11:59]
+Bom dia
+
+pedro henrique, [2026.12.28 11:59]
+Tbm to esperando o código
+
+Elaine, [2026.12.28 11:59]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+ionica, [2026.12.28 12:00]
+🫡
+
+Rui, [2026.12.28 12:00]
+Bom dia Timi
+
+jonhyzao, [2026.12.28 12:00]
+obrigado 🫡
+
+Celsa Aragão, [2026.12.28 12:01]
+Bom dia
+
+Madre deus, [2026.12.28 12:01]
+Bom dia
+
+Marcos, [2026.12.28 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5bc15ff08ced5351188f6fa712ed1e7d092ef717921e0498e44453e44e7d78df.png)
+[Contexto 2](../../assets/originals/c73239b807f50937756b59d298e61be23b3c51c56ef5e1e7c5c3222b1ae456a8.png)
+[Contexto 3](../../assets/originals/133bd685347d6a9f4f525cb6263882f55e1ea4bc460477b6d54077a7a2f4dfdc.png)
+[Contexto 4](../../assets/originals/2557942c223ae8ba090fb5848b8b1c976111ed80efbe733cfc13d2c272b54c69.png)
+[Contexto 5](../../assets/originals/b31ab057ba858764ecf90b29aa7529cd49b3a7ed2ff5cc8b470075ed65a2fe37.png)
+[Contexto 6](../../assets/originals/fb48275ee56eba3bbf560dcbc68fd8004f54c20a04c37740ffc773832dcf838b.png)
+[Contexto 7](../../assets/originals/ef34e38e43ce45cfde3bc287e9f814048ce1af8b590644cd5a916c1ae5e2df32.png)
+[Contexto 8](../../assets/originals/d83395d09e1ca76b18eca48582c28574b54228490201ee678e0a5cc943698a77.png)
+
