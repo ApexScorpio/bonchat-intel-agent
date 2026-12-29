@@ -16185,3 +16185,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/126848249b209e32bec5ad67c3001c0ab44ef20d99ac79888ac36f49c4be4638.png)
 [Contexto 8](../../assets/originals/fb5c994eed48b62d644e88b11937400f19158e9108afb84a95b089d86b555b94.png)
 
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/640593085008a8ea62b84b41141eee69ef1223030aafb0e32157faecfd67a922.png)
+
+```text
+Azorianguy, [2026.12.28 13:14]
+esgotado otra ves
+you suck admin
+
+MBarber, [2026.12.28 13:14]
+Alexey
+
+Yolanda, [2026.12.28 13:14]
+menos de 1 minuto e já esgotou 
+isso e realmente impressionante
+
+vitinho, [2026.12.28 13:14]
+Obrigado Timi 🎉🎉
+
+Eduardo, [2026.12.28 13:14]
+[ Foto ]
+
+Galyna, [2026.12.28 13:14]
+[ Foto ]
+
+Creuza Batista, [2026.12.28 13:14]
+0.35
+
+godoi, [2026.12.28 13:14]
+Assim não vale
+
+Karollayne, [2026.12.28 13:14]
+oloko
+
+Laura, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b93772f1cc8838d8aef8545b24a3b724773ebe12357abbbc34362d986d02ff73.png)
+[Contexto 2](../../assets/originals/0233ae24cb1883e3e64cd8d361162a6cc6b6339f08d9fb6488f14fba61c81809.png)
+[Contexto 3](../../assets/originals/d476ffb013223dee8da5a384f875d38a746b7620e313467f01dff1125a4dee11.png)
+[Contexto 4](../../assets/originals/01385441ebc117d905a0b22c8609414e85357e8e6736a35e4e05538a351f2a1e.png)
+[Contexto 5](../../assets/originals/b616782e718acc998f84ba15a0fa515684996eb01a76f08dd1edb40a17bb19d9.png)
+[Contexto 6](../../assets/originals/df58f72d4e4ebd493be5a160ab7563955ddb3152a2d5912b216f69edb6e81e41.png)
+[Contexto 7](../../assets/originals/aeb30cb582d6e79f75d07ebe9d8ea25918a7f6c0d13b1b89018a61e841329cd9.png)
+[Contexto 8](../../assets/originals/640593085008a8ea62b84b41141eee69ef1223030aafb0e32157faecfd67a922.png)
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/0ae64dc7c13e515764aa29bcf92ffc01ed513a97b4acb9f688772cb85b819cc3.png)
+
+```text
+Rafaela Gonçalves, [2026.12.28 13:14]
+[ Foto ]
+
+Godinho, [2026.12.28 13:14]
+[ Foto ]
+
+Azorianguy, [2026.12.28 13:14]
+esgotado otra ves
+you suck admin
+
+MBarber, [2026.12.28 13:14]
+Alexey
+
+Yolanda, [2026.12.28 13:14]
+menos de 1 minuto e já esgotou 
+isso e realmente impressionante
+
+vitinho, [2026.12.28 13:14]
+Obrigado Timi 🎉🎉
+
+Eduardo, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/640593085008a8ea62b84b41141eee69ef1223030aafb0e32157faecfd67a922.png)
+[Contexto 2](../../assets/originals/545516b55023f1ec852a02be10a0831ede42b533135af39f6b87e286ae679432.png)
+[Contexto 3](../../assets/originals/a8ae68c975824d9b65fb2ac159e904c278157734fdcd21287b80d18e4001ab16.png)
+[Contexto 4](../../assets/originals/95b76708422c122eece86b90d350e65d077dbab4cb7ab0f9edab3ab2e7ca4593.png)
+[Contexto 5](../../assets/originals/fc8ceecbc2e0ddee45c2537067f60722144f90dfe457b5c6abfdf0fffe5afa7c.png)
+[Contexto 6](../../assets/originals/3dfcbb8a657615325e25acde4f0dbd722aa7cedac1199500f55c92e776b85639.png)
+[Contexto 7](../../assets/originals/8bbe15362c948de0060e698ae6666c1c4f2bb94bc70b5fc8a03dd9f4eae18772.png)
+[Contexto 8](../../assets/originals/0ae64dc7c13e515764aa29bcf92ffc01ed513a97b4acb9f688772cb85b819cc3.png)
+
