@@ -7278,3 +7278,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c05b51ffdd0114c8a806650a71a22f6712f2af642f9d7b947bb917ee2a119960.png)
 [Contexto 8](../../assets/originals/3202742d916670510be89e3fc0b114e116434655cfbb02f31bdb898f27fa656d.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/86594864b8350b43034a0f4a1c4d03cea01a07bda76b86e229c99cd516be477a.png)
+
+```text
+Aguilar, [2026.12.28 17:42]
+[ Foto ]
+
+PROSPERA, [2026.12.28 17:43]
+Ficou lindo Carvalho, parabéns
+
+sirlene, [2026.12.28 17:45]
+[ Arquivo : VID_20261227_142945_217.mp4 ]
+
+Matsuo, [2026.12.28 17:46]
+Boa tarde
+
+Helena, [2026.12.28 17:47]
+[ Foto ]
+
+Helena, [2026.12.28 17:47]
+[ Foto ]
+
+Monteiro, [2026.12.28 17:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3202742d916670510be89e3fc0b114e116434655cfbb02f31bdb898f27fa656d.png)
+[Contexto 2](../../assets/originals/c36a96b01abe3bc4c5430759d2158d2a6be2055e5fc0aa18ec9c7269edc3e489.png)
+[Contexto 3](../../assets/originals/50b1083c44f47d030eaa572cac87b39cc932c372fb422859cab98a87307d47ff.png)
+[Contexto 4](../../assets/originals/f0c7b877ac7a22d076707974916604d5c42ccb02bb7ee3e8c1fb9356bcdba1ad.png)
+[Contexto 5](../../assets/originals/235a3ce64191dab83bd1664ba4f543571e553c5a0c2d1f3b7913b74328703498.png)
+[Contexto 6](../../assets/originals/b671a15ea210cb4d07c85a5975d89fa778814b7a5dcd34f41094d7af63c8cbbc.png)
+[Contexto 7](../../assets/originals/1930493f0f037c0b9f75c39184b95cbfb31f4566cfa493dd812915ed0687dff4.png)
+[Contexto 8](../../assets/originals/86594864b8350b43034a0f4a1c4d03cea01a07bda76b86e229c99cd516be477a.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/ca1e0e58327781dcff28523ba9e3488db217fe22abaf536c720894d627581571.png)
+
+```text
+TIMI, [2026.12.28 17:30]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+Carvalho, [2026.12.28 17:40]
+[ Foto ]
+
+Carvalho, [2026.12.28 17:41]
+loja de animais em Massamá
+
+Carvalho, [2026.12.28 17:41]
+acabei de ver
+
+Aguilar, [2026.12.28 17:42]
+[ Foto ]
+
+PROSPERA, [2026.12.28 17:43]
+Ficou lindo Carvalho, parabéns
+
+sirlene, [2026.12.28 17:45]
+[ Arquivo : VID_20261227_142945_217.mp4 ]
+
+Matsuo, [2026.12.28 17:46]
+Boa tarde
+
+Helena, [2026.12.28 17:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a10535e1f54b5e1d05ad932fe0848e00bb13ff6007d2ce68c17a9d754d4e983d.png)
+[Contexto 2](../../assets/originals/cfa38236021147eec5494428a8ce72d39cfdfc0aba0f534c73485a7a6cb69f88.png)
+[Contexto 3](../../assets/originals/f76ba9c8a0ec7ae679034966a3aa320a93f1634234232805f8abbf3a8d161f56.png)
+[Contexto 4](../../assets/originals/874cd5724bd57eb173e3a7b7ee3495f542b8e9e955043e55c78a60e171102954.png)
+[Contexto 5](../../assets/originals/ff576e3aa7b8873595d4c884ed861041770e9ad5ea964c5eb1f091ef481d1fe5.png)
+[Contexto 6](../../assets/originals/ca90549cae6d22a9e28b7ebc768c6590062d1a32a506e53dd666473cd073712b.png)
+[Contexto 7](../../assets/originals/9bd228b23852438dee5a4aae36a36f34bb180546fb22a062cf4ce40c9f3c93bf.png)
+[Contexto 8](../../assets/originals/ca1e0e58327781dcff28523ba9e3488db217fe22abaf536c720894d627581571.png)
+
