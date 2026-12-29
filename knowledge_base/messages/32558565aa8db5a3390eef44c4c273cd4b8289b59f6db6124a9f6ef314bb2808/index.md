@@ -1145,3 +1145,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ff302c2669d8bd4ed2f4638213e550b1c90d059ab17640974644b1491008339c.png)
 [Contexto 8](../../assets/originals/b5d8966ef40bcb7556640540c55787ec84b65d5a9c5f4a748372a1f119835fec.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/0060db95c276fc5b5cfd431bd19e294e7d925a41d3999108e2b7a6afc54f4146.png)
+
+```text
+Agnalda, [2026.12.28 21:48]
+Obrigada pela reunião, chefe
+
+Lindsay Oliveira, [2026.12.28 21:48]
+Obrigado
+
+Marina, [2026.12.28 21:48]
+[ Foto ]
+
+Marina, [2026.12.28 21:48]
+obrigada pela reunião Theodore
+
+LenaMoreira, [2026.12.28 21:48]
+Obrigada chefe pela reunião 🥂💪🏾
+
+pedrini, [2026.12.28 21:48]
+rápido demais
+
+Neusa, [2026.12.28 21:48]
+boa noite  todos obrigada pela reuniao
+
+Avelina Cobn8, [2026.12.28 21:49]
+meu deus é muito triste
+
+bruno silva, [2026.12.28 21:49]
+Boa noite
+
+Daisy, [2026.12.28 21:49]
+Parabéns 🎉🎊
+
+Adalberto, [2026.12.28 21:49]
+Obrigado Theodore..
+
+Andrea, [2026.12.28 21:49]
+Obrigada Theodore
+
+Cardoso, [2026.12.28 21:49]
+reunião excelente Theodore .👏👏
+
+Ferreira, [2026.12.28 21:49]
+[ Vídeo ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5d8966ef40bcb7556640540c55787ec84b65d5a9c5f4a748372a1f119835fec.png)
+[Contexto 2](../../assets/originals/157d92371f4101c7223e17f9f97bbf064ea63ab1242c7ae7565e0a8779c474c1.png)
+[Contexto 3](../../assets/originals/94f82320b3630476dee7742e6ed6a11b01a043068e0b233b61f6c33c8441c9f5.png)
+[Contexto 4](../../assets/originals/242bcac381bc7d0c23e20c75b49709d20dfbb4b03c4cd1cdb95f660aaa5d1648.png)
+[Contexto 5](../../assets/originals/e5f7314cd7c565ece0a35c0602c30670217efbca3f5c03af2c48dc1d9e4b740d.png)
+[Contexto 6](../../assets/originals/ec7e1d6fd09e156b770ad997b68217478eb8041208a1f4014305c492dc0b15d2.png)
+[Contexto 7](../../assets/originals/d49ec9143a8831bf72e0e7418d5bdefd519c02e889615e475601076fdac064c0.png)
+[Contexto 8](../../assets/originals/0060db95c276fc5b5cfd431bd19e294e7d925a41d3999108e2b7a6afc54f4146.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/1eef1f1f4a1502c3d5805c17c9153471e6c33b34b936823b8a549b69327a8fb2.png)
+
+```text
+nuñez, [2026.12.28 21:48]
+[ Foto ]
+
+Cardoso, [2026.12.28 21:48]
+Hoje tavam todos atentos o codigo esgotou muito rapido 😂
+
+Sílvia Diogo, [2026.12.28 21:48]
+Obrigada Theodore pela reunião, foi excelente e muitos pontos fulcrais ditos 👏👏👏
+
+Gabriel, [2026.12.28 21:48]
+Muito obrigado!! ótima reunião!!!
+
+Maria Anjos, [2026.12.28 21:48]
+obrigada pela reunião
+
+Fernanda, [2026.12.28 21:48]
+[ Foto ]
+
+Adriana Pereira, [2026.12.28 21:48]
+👏👏👏👏👏👏
+
+Elizângela 0linda, [2026.12.28 21:48]
+ogd foi ótimo a reunião
+
+Agnalda, [2026.12.28 21:48]
+Obrigada pela reunião, chefe
+
+Lindsay Oliveira, [2026.12.28 21:48]
+Obrigado
+
+Marina, [2026.12.28 21:48]
+[ Foto ]
+
+Marina, [2026.12.28 21:48]
+obrigada pela reunião Theodore
+
+LenaMoreira, [2026.12.28 21:48]
+Obrigada chefe pela reunião 🥂💪🏾
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0060db95c276fc5b5cfd431bd19e294e7d925a41d3999108e2b7a6afc54f4146.png)
+[Contexto 2](../../assets/originals/595a7389c41d2e68491643511233582ff05e1e7257d59ae12befe584429e2b73.png)
+[Contexto 3](../../assets/originals/e90bf8eb2349e526da87729f0fbf974f71f59c356bfb60667ed87212f3a0ea5d.png)
+[Contexto 4](../../assets/originals/b439cab238781465d445c825a432ef218c5b1675104047b32e73ad029873ccd9.png)
+[Contexto 5](../../assets/originals/2a9390d3008dec8b9c317c6bdea095eb93f20fb821c1ba54eb41d70949f0855d.png)
+[Contexto 6](../../assets/originals/12f4758390e4f7c58fd3897e8520c4e4c6c3570001a54073308b87c73e3511ce.png)
+[Contexto 7](../../assets/originals/ebc7efd88b9130864a768af7e8325a1531fd671f621f710a277d0524e5600aa6.png)
+[Contexto 8](../../assets/originals/1eef1f1f4a1502c3d5805c17c9153471e6c33b34b936823b8a549b69327a8fb2.png)
+
