@@ -20373,3 +20373,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/565be966a1c950f7d77b474668ffbc454c264a4b9d3f24471d63826412818d91.png)
 [Contexto 8](../../assets/originals/0e8457e7ffa4b3d3d9ef30e953bba26d64cb29808de71f89d27d325d00a7b382.png)
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/5b140541ddcd1ebeb107a4db42f801fa82b99c5e74edf88140932624b10ad81a.png)
+
+```text
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+vania reis, [2026.12.28 12:39]
+Bom dia família temos bicicleta 🚴 hoje? Ou é só amanhã?
+
+Silva, [2026.12.28 12:39]
+[ Foto ]
+
+anny gabrielly, [2026.12.28 12:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1be1ff71fa5ea62e07738420e869d82dcf2ec40393e5328e9fed22ced9ecefe.png)
+[Contexto 2](../../assets/originals/013b005bbc92190e1486c1e2b8e6c51106a23794008dde2fd06125485971ee5e.png)
+[Contexto 3](../../assets/originals/c68038b2b4ed34656ee20e878f72a9b413e7f850960d162eb6b8616d21134ad5.png)
+[Contexto 4](../../assets/originals/00d123751a609aa18da90c507bb199438a8243142c11fa6afa25cbe08ec15cef.png)
+[Contexto 5](../../assets/originals/152ebd9634126b2eba602751e0ff4eb914aa72cfc75d9238231f13e5c320fd3b.png)
+[Contexto 6](../../assets/originals/d46e148f9bf07f9775811c750aab1b93d7d3e3d843d0e8ba23c18ca3bb6ae6fa.png)
+[Contexto 7](../../assets/originals/2b74ffa58be5fb38680f030e9a2c9f7c543ddad59b8a8b8784f3bbd138b40ac1.png)
+[Contexto 8](../../assets/originals/5b140541ddcd1ebeb107a4db42f801fa82b99c5e74edf88140932624b10ad81a.png)
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/df12f11dae02933644385fdd73ddf723e2ece3f24548bdee7ebe1f90b3f7608d.png)
+
+```text
+António Gomes, [2026.12.28 12:31]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 12:31]
+👍🏻
+
+Custódio, [2026.12.28 12:34]
+[ Foto ]
+
+Custódio, [2026.12.28 12:35]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar, o meu amigo completa a diferença e torna-se parceiro TIMI.
+
+Nayra Andrade, [2026.12.28 12:38]
+Bom dia timi
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f222eb92f7754d04e875f2220b4920fc8e9c7236230ac52b295f6473bafed3c.png)
+[Contexto 2](../../assets/originals/3adbaf88ca792412ad39e2caa4be2bed944d389e791dfae5c30b717ff6475afe.png)
+[Contexto 3](../../assets/originals/c7a434f7180a64c054219c2dd9da6790d4a4eeb759d7757207b42bd8d690f8d7.png)
+[Contexto 4](../../assets/originals/09e3d66e019c189bb3ea39e16585322339e5f5d935ab295a1d415d16e36f74f1.png)
+[Contexto 5](../../assets/originals/1933e08a3065cf3512a2a00bbf7aac99f0eaf62da662ccbdd6be229b480c72f9.png)
+[Contexto 6](../../assets/originals/331014b11f923e818e11629e54fbca172b736dfeb3ad41e8a75bc418b89147ed.png)
+[Contexto 7](../../assets/originals/2a30c0f0c4d90bdee3fa8294d96fea3c1a17ac61d07bd4ab122b4e1d7ce971db.png)
+[Contexto 8](../../assets/originals/df12f11dae02933644385fdd73ddf723e2ece3f24548bdee7ebe1f90b3f7608d.png)
+
