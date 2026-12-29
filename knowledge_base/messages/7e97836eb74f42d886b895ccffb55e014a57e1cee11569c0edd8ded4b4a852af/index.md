@@ -266,3 +266,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cb3b9c2158ec842357f75b9c5af43c11b85a80981de9356eff2fc191654fe1fa.png)
 [Contexto 8](../../assets/originals/71e549433045e674b14bceb0e469fa0c1485a5647724b7d029c469b3740ec2bb.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/603c77b67af8f65d7152f745bd4ab50adab3fd5502e7803433eba43968dc73c2.png)
+
+```text
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+
+D. Reis, [2026.12.28 18:09]
+Vamos lá
+
+Theodore, [2026.12.28 18:16]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Gicu, [2026.12.28 18:17]
+ok
+
+Gouveia, [2026.12.28 18:23]
+ok
+
+lauri, [2026.12.28 18:55]
+ok
+
+Solange, [2026.12.28 18:56]
+👍
+
+Fernandes, [2026.12.28 19:22]
+Obrigada por relembrar
+
+Alis, [2026.12.28 19:25]
+ok
+
+Aliona, [2026.12.28 19:41]
+OK
+
+Daisy, [2026.12.28 19:46]
+Boa noite
+
+Daisy, [2026.12.28 19:47]
+Sim chefe
+
+Rosamila, [2026.12.28 20:04]
+🫱🏽‍🫲🏾
+
+Ana Silva, [2026.12.28 20:07]
+tudo avisado!
+
+Fatima Carvalho, [2026.12.28 20:11]
+Tudo avisado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71e549433045e674b14bceb0e469fa0c1485a5647724b7d029c469b3740ec2bb.png)
+[Contexto 2](../../assets/originals/f77178376ef97f57fae25d76be134b21d51c126e12ac81eaef6a1c5f34264b28.png)
+[Contexto 3](../../assets/originals/dd86fd74d744b5212f1ce68f8cd2bd771d2b524c00f5f2b5081887cdfaf72ec6.png)
+[Contexto 4](../../assets/originals/f22ed11b70764211e2e7b0232d840ecfaea7d25b5d28178fd1c1a55067251d80.png)
+[Contexto 5](../../assets/originals/7e4a4789421a69e9aaa8f53ac4c6c2208bf2337d7b2842ae30fe8d992b922ecb.png)
+[Contexto 6](../../assets/originals/380aef5c8db0c06b49b7c896de97489fca55713a2ed1a82fd01bc9373ee6508b.png)
+[Contexto 7](../../assets/originals/6c1155f13336fdcb3a973ea429b7dfc9104b981b406d371b91b0448a04ff772d.png)
+[Contexto 8](../../assets/originals/603c77b67af8f65d7152f745bd4ab50adab3fd5502e7803433eba43968dc73c2.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f1e5cbaf0cccf03c0d51755fb2bac33bbd1a564c4f06fe135572c8d2bdf30d42.png)
+
+```text
+Theodore, [2026.12.27 23:26]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Ferr.:, [2026.12.28 10:51]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:51]
+Obrigado meu gestor Theodore
+
+AntonioBarreto, [2026.12.28 11:49]
+Bom dia
+
+Marco Cattoi, [2026.12.28 11:50]
+bom dia
+
+Theodore, [2026.12.28 16:49]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Nuno Ferreira TIMI, [2026.12.28 17:04]
+Boa tarde ok obrigado
+
+Tania Martins, [2026.12.28 17:13]
+todos informados
+
+Nuno Rebelo, [2026.12.28 17:50]
+👏
+
+Marcia, [2026.12.28 17:54]
+informados
+
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 18:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bab5bdae0c02fc8da67f3caeee65ee0f289c41c876fa9e6aef29d5620754712b.png)
+[Contexto 2](../../assets/originals/977263c86458b452ae73f3da37d75ecbe49596da4d3f3c382f21bba0b23ab700.png)
+[Contexto 3](../../assets/originals/f34ad63e1a4b73357b9fcf8d3be333e36df6b38b856b3da60448fd1597d96f9c.png)
+[Contexto 4](../../assets/originals/5c2c9b4ce98a3d5ed9cc020ecb9e4e70629059c6b3987478a0d0d3fe8eff027f.png)
+[Contexto 5](../../assets/originals/d04b2947a9f39c4c2d832e911d837fbb877bff2b479506adf870bb463bfbacd5.png)
+[Contexto 6](../../assets/originals/978911e116b3ffbfecf3c94877d2c2bee9d2e449430ba89e32b1d967f1d8a19d.png)
+[Contexto 7](../../assets/originals/fa055114f534f5cdae4dbe85d8134563f47ab1171d49514001c9c680b391e29a.png)
+[Contexto 8](../../assets/originals/f1e5cbaf0cccf03c0d51755fb2bac33bbd1a564c4f06fe135572c8d2bdf30d42.png)
+
