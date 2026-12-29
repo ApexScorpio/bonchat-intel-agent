@@ -150,3 +150,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b83f77c5e596cdc865f4528a628e36cc4c84dfe4ae74c63611537bba61715def.png)
 [Contexto 8](../../assets/originals/78cd3ea1b4c61925bf9d13691de06d46ce85e77df081995c64c703011631e801.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/718b50d995d8f3d2ec2fdf3b04cd55652bc27733a0164b4b7e24cb4cb54c8ec7.png)
+
+```text
+Francisco, [2026.12.28 22:47]
+[ Foto ]
+
+Andrea Bispo, [2026.12.28 22:54]
+[ Foto ]
+
+RICKI PIRI, [2026.12.28 22:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.28 22:58]
+[ Foto ]
+
+Neves, [2026.12.28 22:59]
+[ Foto ]
+
+Neves, [2026.12.28 22:59]
+[ Foto ]
+
+Neves, [2026.12.28 22:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4453f57c45c8f81df3d677378c1f8cb489373e0e217a89a80fb2bbf2c09a2259.png)
+[Contexto 2](../../assets/originals/60acecdd46bebc42904197510c8ca58ac4d9a92d9c6f9afc4bce4721324c469a.png)
+[Contexto 3](../../assets/originals/2a37f6f7fa634dfc0b2e67be3c11dc2c1af9864eb1eaf0f3aa01ff69bae2f40c.png)
+[Contexto 4](../../assets/originals/eeaf887ce9956b5909ab156eb0eb704aae9c6cbbaf674e3259020b8512f7f30a.png)
+[Contexto 5](../../assets/originals/e6101b27c4caa5205f981a47a37e61e4425489ca9d4b4b94f22d66dd002c6c1f.png)
+[Contexto 6](../../assets/originals/06ae4eb4f699ef05620ef3f835372a3d5469911f6163ddc7bd57bc263ae4486a.png)
+[Contexto 7](../../assets/originals/4170e61e27c0d52ebe6829de5f94f58a75bfbb743f4dcee673d53b92273c4ae2.png)
+[Contexto 8](../../assets/originals/718b50d995d8f3d2ec2fdf3b04cd55652bc27733a0164b4b7e24cb4cb54c8ec7.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/eeb7f8d40b53c9cbc352057f7f8fcfeb1f867f76d014b8104c4c1c730cf3d8d1.png)
+
+```text
+Neves, [2026.12.28 22:19]
+[ Foto ]
+
+Neves, [2026.12.28 22:19]
+amanhã já volta a normalidade hoje não há saques, faz parte das férias
+
+diogo.31, [2026.12.28 22:20]
+Ok agradeço amigo
+
+bruno silva, [2026.12.28 22:25]
+Olá
+
+Manuel, [2026.12.28 22:31]
+[ Foto ]
+
+Olga Dias, [2026.12.28 22:39]
+[ Foto ]
+
+Francisca, [2026.12.28 22:46]
+[ Foto ]
+
+Francisco, [2026.12.28 22:47]
+[ Foto ]
+
+Andrea Bispo, [2026.12.28 22:54]
+[ Foto ]
+
+RICKI PIRI, [2026.12.28 22:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/718b50d995d8f3d2ec2fdf3b04cd55652bc27733a0164b4b7e24cb4cb54c8ec7.png)
+[Contexto 2](../../assets/originals/2e95accfc7b993b4999f71080a2693b61d5ecb5149cb0edf2f4e464a0386d6ad.png)
+[Contexto 3](../../assets/originals/24511bf5e24af307841b3894f7418ee308fbccfc0669c8798df765c7256c7f33.png)
+[Contexto 4](../../assets/originals/ad232c4557aa2468f334445909097f75d6cde2306deddabf28d55b2446f83741.png)
+[Contexto 5](../../assets/originals/110dc0ed5009cdad0b10f2f767ad2f601330e5d7412eacc56ba6a4ce7bd332a1.png)
+[Contexto 6](../../assets/originals/4da0ba0e5e6acf7757da33a356caed3b40c6aafc274769f6b08e6f3f94b5af19.png)
+[Contexto 7](../../assets/originals/0e6cf6cc8311790a98f57ba259a51bc54e7faa8b67bdf3dcb854896fbe982016.png)
+[Contexto 8](../../assets/originals/eeb7f8d40b53c9cbc352057f7f8fcfeb1f867f76d014b8104c4c1c730cf3d8d1.png)
+
