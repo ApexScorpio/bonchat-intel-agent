@@ -5985,3 +5985,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c819cf7eff7109ded94382a5f82965dabfa76046bda7fb40d6f3a0fe8338d659.png)
 [Contexto 8](../../assets/originals/7fd125bf885c0e9ab4c6ce509aee2640984c3ef9f6d5efec0165f445d872e2ee.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/624efd6254c14b6cf616738097f12f77950a57c7359d9d40a69f7e1cd203ceb4.png)
+
+```text
+carla, [2026.12.28 20:47]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 20:47]
+feito
+
+Josiana, [2026.12.28 20:47]
+boa noite presente
+
+Patrícia, [2026.12.28 20:48]
+presente
+
+Esteves, [2026.12.28 20:48]
+espero que sim, apoio
+
+Nuno Rebelo, [2026.12.28 20:48]
+😍 1000%
+
+jorge ssntos, [2026.12.28 20:49]
+[ Foto ]
+
+Rogéria mendes, [2026.12.28 20:49]
+Olá 
+boa noite
+
+João Carvalho, [2026.12.28 20:49]
+Boa noite, presente.
+
+Said Ali, [2026.12.28 20:49]
+Boa noite 🙋😊🚴 Presente
+
+Rutinha, [2026.12.28 20:49]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e2f346d4cbcd7cc34bcfb983905a0a9a20cd024dc19dcd6ff9cb3bf1dce8692.png)
+[Contexto 2](../../assets/originals/a71c318a9cf7218836c699f58235ea9238b9029799ad3b298382b31f6aa71333.png)
+[Contexto 3](../../assets/originals/e71acd6024ccb5d7e295c00b4441f6cb260340b974979bd1a52901329f73e459.png)
+[Contexto 4](../../assets/originals/b95ed6c4a7d380e186f901232efca2616d7efe4ebb1b513e86c17ee565a8dbfd.png)
+[Contexto 5](../../assets/originals/d1a1a88ef5bc471ef204b9201c72097e1d57bf6b39922ff7bd08f0cf18b6ee4c.png)
+[Contexto 6](../../assets/originals/c56be51a66da2cf163a56c39c4dcef582b035993e11f977c85fe2599dded2bad.png)
+[Contexto 7](../../assets/originals/86959c28fb719c9984016878eee3f8853de5c1b9fdcfa45116fc3ed9b4143705.png)
+[Contexto 8](../../assets/originals/624efd6254c14b6cf616738097f12f77950a57c7359d9d40a69f7e1cd203ceb4.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/bf66a6a061e509cd87326901dceb8b7dad19f4a7d1bf4778944b03f6bf6c4d56.png)
+
+```text
+Nabiça, [2026.12.28 20:45]
+presente 😄
+
+João Olívio, [2026.12.28 20:46]
+presente
+
+Nataliya Voroshylova, [2026.12.28 20:46]
+Espero reunião
+
+TIMI, [2026.12.28 20:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:46]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Faria, [2026.12.28 20:46]
+boa noite.
+
+Santos, [2026.12.28 20:46]
+boa noite
+
+Aliona, [2026.12.28 20:46]
+Boa noite presente
+
+Sandra Pires, [2026.12.28 20:46]
+Boa noite Presente
+
+Theodore, [2026.12.28 20:46]
+📢 Aviso especial de reunião!
+
+Na reunião de hoje às 21h00 no grupo 68, vou dar mais 2 prémios de sorte USDT de valor elevado! 🎁
+
+Compareçam a horas e lembrem-se de avisar os membros da equipa, não percam os prémios surpresa desta noite! 🎉
+
+carla, [2026.12.28 20:47]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.28 20:47]
+feito
+
+Josiana, [2026.12.28 20:47]
+boa noite presente
+
+Patrícia, [2026.12.28 20:48]
+presente
+
+Esteves, [2026.12.28 20:48]
+espero que sim, apoio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20626a5da825a6ad01ca3a9daf9dcb5de0d3653ae6240a9413bc06ba33989612.png)
+[Contexto 2](../../assets/originals/7695e1344c21ba9d5ed1938a12483d526c710a31d1b0ab9c94b808909e11044c.png)
+[Contexto 3](../../assets/originals/2c184b57afb5f441e978faacf5cb0271ffc0e2edc677864d0472724d2132fd21.png)
+[Contexto 4](../../assets/originals/383488a20ea062bd8f535b3e0e9ec9702ba781d1dc2632c8c8a43d1e04020d24.png)
+[Contexto 5](../../assets/originals/48b91d96076e8684e5d7787bd17577c8d78ce3457b7bb647e2eaaea54cba162f.png)
+[Contexto 6](../../assets/originals/efb37fadcfff9b02da83571a3d5180a6a11ae202af20402d7ba078a4bc156cf6.png)
+[Contexto 7](../../assets/originals/3c99703ba3f8e3b94310ac762fa1dfae2c658e03652b7a95e13f4e17153f3ff1.png)
+[Contexto 8](../../assets/originals/c0185aa7467270f9e6d949de0f218af614366ce22fd7f7f945afbc945b525f6c.png)
+[Contexto 9](../../assets/originals/bf66a6a061e509cd87326901dceb8b7dad19f4a7d1bf4778944b03f6bf6c4d56.png)
+
