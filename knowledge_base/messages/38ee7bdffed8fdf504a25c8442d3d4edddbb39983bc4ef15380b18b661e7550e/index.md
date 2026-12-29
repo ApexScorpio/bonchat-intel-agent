@@ -11043,3 +11043,129 @@ ok
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6.png)
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/38e16f7d773e0400b06f99f8af52a363428538214d40ff4176c4ef77c8f0ced4.png)
+
+```text
+TIMI, [2026.12.28 16:11]
+[ Foto ]
+
+TIMI, [2026.12.28 16:12]
+Agora, peço a todos os parceiros que cliquem na ligação para entrar na sala de transmissão ao vivo e enviem: "Mobilidade verde — escolha a TIMI". Vou aguardar 2 minutos para enviar a todos o número da sorte.
+
+TIMI, [2026.12.28 16:12]
+————————————
+
+TIMI, [2026.12.28 16:13]
+Por favor, não partilhem capturas de ecrã do número da sorte com parceiros que não participaram na interação. Isto também é para garantir a justiça. Podem também avisá-los para iniciarem sessão no BonChat a horas e participarem na interação. Agradecemos a compreensão de todos.
+
+Ferr.:, [2026.12.28 16:14]
+Ok
+
+Nuno Rebelo, [2026.12.28 16:14]
+ok
+
+Sandra de Sá Pereira, [2026.12.28 16:14]
+Ok
+
+Jesus, [2026.12.28 16:14]
+ok
+
+Nascimento, [2026.12.28 16:14]
+Ok
+
+Victória Alves ✨, [2026.12.28 16:14]
+ok
+
+Nuno Vilela, [2026.12.28 16:14]
+ok
+
+Tamang, [2026.12.28 16:14]
+Ok
+
+edivana, [2026.12.28 16:14]
+ok
+
+Davi_MK, [2026.12.28 16:14]
+ok
+
+Danillo117, [2026.12.28 16:14]
+Certo
+
+YARA VARELA, [2026.12.28 16:14]
+ok
+
+Lilian, [2026.12.28 16:14]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6.png)
+[Contexto 2](../../assets/originals/e0a59598d347f041ffeecbe57e402fcbabb3e3cdcd3116bb05bfbd7e646c0890.png)
+[Contexto 3](../../assets/originals/1a92ce26c8fe5a22138c32cae41dee99cac306f5f10f286ce77005a278b5384e.png)
+[Contexto 4](../../assets/originals/76b607f7cc612d656bf4feddf7903b159a79edd6c0f8e90d79ec88345fbbd0e7.png)
+[Contexto 5](../../assets/originals/330b456acb77762cb4d467edce1a0d2b4f4ab73db85661dc70a30fb46d4dc877.png)
+[Contexto 6](../../assets/originals/33ee5da3f52eed709880dbca3da3aea1d41c10769b4539a14560bd6446af727a.png)
+[Contexto 7](../../assets/originals/c488aaec9b59fe6d2dd53a1f3290d169929e397f8a8e5c99849a18d42f41abbe.png)
+[Contexto 8](../../assets/originals/0e0c61de65ac336aeddf7f1a7364e7583e78da0b137d9891d325e04b15acba14.png)
+[Contexto 9](../../assets/originals/38e16f7d773e0400b06f99f8af52a363428538214d40ff4176c4ef77c8f0ced4.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/f939e1ff088c89175bf3a0fbd5a2d9d3b5adae76b42bc61d1e3a158d448d1828.png)
+
+```text
+TIMI, [2026.12.28 16:09]
+4.Os diferentes produtos têm ciclos correspondentes e, após o fim do ciclo, a liquidação é feita de acordo com as regras.
+
+TIMI, [2026.12.28 16:09]
+5.Cada compra na TIMI MALL dá oportunidade de receber recompensas de compra e recompensas de recomendação.
+
+TIMI, [2026.12.28 16:10]
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra e, ao mesmo tempo, A também pode receber 5 recompensas de recomendação.
+
+TIMI, [2026.12.28 16:10]
+6.É possível comprar simultaneamente vários produtos diferentes e receber separadamente os dividendos de lucro correspondentes a cada produto.
+
+TIMI, [2026.12.28 16:10]
+Por exemplo: se hoje comprar um capacete no valor de 500 USDT, pode continuar a comprar um suporte de telemóvel no valor de 1000 USDT e usufruir ao mesmo tempo dos benefícios que os produtos lhe trazem.
+
+TIMI, [2026.12.28 16:11]
+Depois da interação de hoje, esperamos também que os líderes de cada equipa se preocupem ativamente com os membros da sua equipa e partilhem com eles os produtos de benefício da TIMI Mall, a obtenção do cartão VIP e as vantagens da TIMI Mall, ajudando todos a usufruir dos benefícios em conjunto.
+
+TIMI, [2026.12.28 16:11]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+TIMI, [2026.12.28 16:11]
+[ Foto ]
+
+TIMI, [2026.12.28 16:12]
+Agora, peço a todos os parceiros que cliquem na ligação para entrar na sala de transmissão ao vivo e enviem: "Mobilidade verde — escolha a TIMI". Vou aguardar 2 minutos para enviar a todos o número da sorte.
+
+TIMI, [2026.12.28 16:12]
+————————————
+
+TIMI, [2026.12.28 16:13]
+Por favor, não partilhem capturas de ecrã do número da sorte com parceiros que não participaram na interação. Isto também é para garantir a justiça. Podem também avisá-los para iniciarem sessão no BonChat a horas e participarem na interação. Agradecemos a compreensão de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38e16f7d773e0400b06f99f8af52a363428538214d40ff4176c4ef77c8f0ced4.png)
+[Contexto 2](../../assets/originals/d057404f1c75ab01e74d95751f42c036dce08ef2dcbf4bb9c0be247406776930.png)
+[Contexto 3](../../assets/originals/27cd3ba06d02a42835b860e07fcbcb649b103229d68c9c00fca6249caffd693a.png)
+[Contexto 4](../../assets/originals/e43b38ffc0ab0c5bb2c016c462674aa76b20b0d2b53e23cae0ff3a9502f1155c.png)
+[Contexto 5](../../assets/originals/4d278f0c572ffb588b4a83e5c72180ca8b5f89bf2126e808cc4d3c8061173e13.png)
+[Contexto 6](../../assets/originals/d500ac3862e9ecfba6aefff08033a8c51e414daa0ca167e94e9ef913bdb54335.png)
+[Contexto 7](../../assets/originals/304186b0b1d13a89b9e827d5b5ae1147ebf5349f317307773898f9c60d176ed9.png)
+[Contexto 8](../../assets/originals/f939e1ff088c89175bf3a0fbd5a2d9d3b5adae76b42bc61d1e3a158d448d1828.png)
+
