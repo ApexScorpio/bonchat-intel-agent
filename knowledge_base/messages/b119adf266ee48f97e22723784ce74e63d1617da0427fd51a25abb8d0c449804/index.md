@@ -1355,3 +1355,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9be54e279fc21067fec8ce5f80b20678949e33050b63d2f487b633a54d3eb206.png)
 [Contexto 8](../../assets/originals/03fb9a9703e012173e1d846a404b8c4e51b0fa8d63961b99e32e39ead75aace7.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/77078ec91213f81ea9bd6b6855d63b85bb250541f246c65384a130f2cc4a9e82.png)
+
+```text
+vic, [2026.12.28 21:43]
+Aqui
+
+Marinalva, [2026.12.28 21:43]
+Ótima reunião, pena que os códigos acabaram rápido demais
+
+Anita Lavres, [2026.12.28 21:43]
+boa noite parceiros
+
+Gilm12ferreira, [2026.12.28 21:43]
+Boa noite.
+
+iris, [2026.12.28 21:43]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:43]
+👏
+
+Alex Novais, [2026.12.28 21:44]
+[ Foto ]
+
+Yolanda, [2026.12.28 21:44]
+gestores diferentes
+
+Haroldo, [2026.12.28 21:44]
+Não consegui pegar nenhum código 😢
+
+AzevedoGNV, [2026.12.28 21:44]
+Eu também não...
+
+Mylla, [2026.12.28 21:44]
+🤣
+
+Cristian, [2026.12.28 21:44]
+Gestor James Vick fazendo uma reunião maravilhosa no Arca dos sonhos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b074d4fdb5eeb8b7da776b30dae43cf32b9ba2aa9b3637df9e0cfbc6f4287e3a.png)
+[Contexto 2](../../assets/originals/ca2524b7abee4792026f9e3a9da6149ded6ef914f6db7ac1f6d5e83838782255.png)
+[Contexto 3](../../assets/originals/2ad49884f16f7e4fd759faf41aa4a806a650bf5f0bbb7592252fbabe328df682.png)
+[Contexto 4](../../assets/originals/876652fe4be717e4d566feea3489b76e9fd7495d65399571c95603e62a43d2f7.png)
+[Contexto 5](../../assets/originals/bc2e850acf00599f2cdbb1717d37aaa654088489a33adadb9fd2135bff451b0b.png)
+[Contexto 6](../../assets/originals/61c6d6da0315c81cc18cd1fc3bc6c9bf7cdb51f13a84b18989283e479be6c8b4.png)
+[Contexto 7](../../assets/originals/42da7b6a2b17ff78ea8133ad0b849a9757df6841d5eb0de84d406f1840a29cfc.png)
+[Contexto 8](../../assets/originals/77078ec91213f81ea9bd6b6855d63b85bb250541f246c65384a130f2cc4a9e82.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/32eae6ec3b4e8f95f2b69500b0123c2bfa890dca92f62badd8b3475a11da9ca3.png)
+
+```text
+Vieira, [2026.12.28 21:41]
+😉
+
+Carla Ferreira, [2026.12.28 21:41]
+Tive presente na reunião que terminou agora no 108.
+
+João lima, [2026.12.28 21:41]
+boa noite
+
+Manuela, [2026.12.28 21:42]
+Tive presente na reunião no grupo 68 🫶🏻
+
+MORETTO, [2026.12.28 21:42]
+Ta aqui no Bon Chat mano....fale com seu gestor pra te por nele
+
+Luciane, [2026.12.28 21:42]
+Duas reuniões ao mesmo tempo
+
+Maria Esteves, [2026.12.28 21:42]
+Presente
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:43]
+[ Foto ]
+
+Pedro Tomas, [2026.12.28 21:43]
+obrigado melhor gestor pela reunião
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:43]
+Bem diro Theodore!
+
+vic, [2026.12.28 21:43]
+Aqui
+
+Marinalva, [2026.12.28 21:43]
+Ótima reunião, pena que os códigos acabaram rápido demais
+
+Anita Lavres, [2026.12.28 21:43]
+boa noite parceiros
+
+Gilm12ferreira, [2026.12.28 21:43]
+Boa noite.
+
+iris, [2026.12.28 21:43]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:43]
+👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77078ec91213f81ea9bd6b6855d63b85bb250541f246c65384a130f2cc4a9e82.png)
+[Contexto 2](../../assets/originals/c8608b031ad16e93d002d8aed6d1f3e4482fc8ed60affaf8d9102ac3eb33daeb.png)
+[Contexto 3](../../assets/originals/fc26080a348b99808463f3b6d818f39d43eb425185db7fbcb13f0a7caa27d0af.png)
+[Contexto 4](../../assets/originals/af9f2b0f3fe2da8f4adfd941a52b6498d1e4d30b53134460edcac8de6323cf99.png)
+[Contexto 5](../../assets/originals/f55362432d6d86e426ec5229146bae0812ce7420fedcc91a1233fcea9307168e.png)
+[Contexto 6](../../assets/originals/467d4b87f933453948260ce930b90cbc8f2ec25db00d0fab732d08731fc74185.png)
+[Contexto 7](../../assets/originals/be6169a8e64cc78a2d5710fc5fba67f065eca3232a83401d9d17e89d6044a5cf.png)
+[Contexto 8](../../assets/originals/32eae6ec3b4e8f95f2b69500b0123c2bfa890dca92f62badd8b3475a11da9ca3.png)
+
