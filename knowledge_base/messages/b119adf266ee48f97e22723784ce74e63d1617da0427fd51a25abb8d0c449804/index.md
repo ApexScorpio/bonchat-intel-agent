@@ -880,3 +880,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21690c064a3818061b5eeef4b8dbb33e2e1eb04d7b67fb1bc4a2921922d43624.png)
 [Contexto 8](../../assets/originals/92b1294269e4d88eb2f7918b8c63334c8c75f8d509f2b64729e0573a3bab58f2.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/284cd02593e5fe73c4004d1bbfc43eac44423890bb8afb18efcb5827fe083346.png)
+
+```text
+Carolina, [2026.12.28 21:59]
+obrou
+
+Carolina, [2026.12.28 21:59]
+obrigada*
+
+Perpétua, [2026.12.28 21:59]
+[ Vídeo ]
+
+Perpétua, [2026.12.28 21:59]
+Sou a Perpétua e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Soares, [2026.12.28 22:00]
+boa
+
+MORETTO, [2026.12.28 22:00]
+vc ve qual o código nas interações daqui no BON Chat e nas Lives do youtube , daí vc vai no seu app da Timi na aba Omeu, e clica em Código de resgate, aí vc cola o código e clica em resgatar
+
+valerio Rosario Vaz, [2026.12.28 22:01]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+Carolina, [2026.12.28 22:01]
+ainda dá para meter esses códigos?
+
+Filipe, [2026.12.28 22:01]
+nao, ja esgotou.
+
+MORETTO, [2026.12.28 22:01]
+hoje ja acabaram
+
+JSFMY2020, [2026.12.28 22:01]
+678618
+assisti, fiz @ esgotado
+
+Carolina, [2026.12.28 22:01]
+okk obrigadaa
+
+Filipe, [2026.12.28 22:02]
+tem que ser rápido, que acaba rapido em 30 segundos.
+
+MORETTO, [2026.12.28 22:02]
+Quando cv visualiza o código vc deve ser bem ráoida pra realizar o resgate pois eles esgotam logo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25236d12d5e459c729c57b26bfef7b29026c3e060e35976a46dcbc39e5f6b9df.png)
+[Contexto 2](../../assets/originals/5b9e0658d5f83c83d24362c72418603dab8fbd9f0ea9749127cbd28a4aab90bf.png)
+[Contexto 3](../../assets/originals/031911224163a4390fb88a6867d326bb69bed19e234f70b4180ddbded98b9f1b.png)
+[Contexto 4](../../assets/originals/ebf6d8ac172b91753dbb0ac1cc8ca28a500bfac3a26ae413cf6714bbdf78ffe6.png)
+[Contexto 5](../../assets/originals/8b1b594c9e31fafaa82ed2dda0436b5fa3e45391ab83e77e70318535776d4373.png)
+[Contexto 6](../../assets/originals/1203d563058e672faeb3521a014dc66dc1fa0a3c54e4e51995bfef0662ec0e4d.png)
+[Contexto 7](../../assets/originals/a1cedffbb09013054ffdaa67cb262438a061f03d5b650d0a791e042c1279fd88.png)
+[Contexto 8](../../assets/originals/284cd02593e5fe73c4004d1bbfc43eac44423890bb8afb18efcb5827fe083346.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ac3858437e8b2b50ec48d4b2fd76c3bf007b34f3b501d206f4453cae376b5c90.png)
+
+```text
+António Gomes, [2026.12.28 21:57]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:57]
+Juntando com as reuniões daqui do Bon Chat mais as Lives do Gustavo e do Davison o youtube
+
+Esteves, [2026.12.28 21:57]
+Ok
+
+MariaCeleste, [2026.12.28 21:57]
+hoje n houve  bicicleta
+
+Esteves, [2026.12.28 21:57]
+Obrigada
+
+Carolina, [2026.12.28 21:58]
+Muito obrigada
+
+Carolina, [2026.12.28 21:58]
+e consegue meter esses códigos onde?
+
+Carolina, [2026.12.28 21:58]
+esses 7 que conseguiu
+
+MORETTO, [2026.12.28 21:58]
+No app da TIMI
+
+Fernando, [2026.12.28 21:58]
+a partir de amanhã já há!!
+
+Carolina, [2026.12.28 21:59]
+obrou
+
+Carolina, [2026.12.28 21:59]
+obrigada*
+
+Perpétua, [2026.12.28 21:59]
+[ Vídeo ]
+
+Perpétua, [2026.12.28 21:59]
+Sou a Perpétua e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Soares, [2026.12.28 22:00]
+boa
+
+MORETTO, [2026.12.28 22:00]
+vc ve qual o código nas interações daqui no BON Chat e nas Lives do youtube , daí vc vai no seu app da Timi na aba Omeu, e clica em Código de resgate, aí vc cola o código e clica em resgatar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/284cd02593e5fe73c4004d1bbfc43eac44423890bb8afb18efcb5827fe083346.png)
+[Contexto 2](../../assets/originals/e06b7d1f456ccf9f4f71db4f8f677a0d41dee1450446d2fc020f0cb44ec112eb.png)
+[Contexto 3](../../assets/originals/1fe86918531324a4f4a9ad7cf6a2085d1848b777d3fb6b3b5e36718099e2f2f1.png)
+[Contexto 4](../../assets/originals/5f1e7a1d9af41b37ff1a6f64baf436b1199031a5dc34a5ed0cef2c7414d2dc9a.png)
+[Contexto 5](../../assets/originals/b9f8bf75f417bd9068756bfc769b528ffb8fe4c11b6716b65600e92e0cc463bd.png)
+[Contexto 6](../../assets/originals/6b4a413359e1ee786a4f53bba1e5f30844c2b0c49c814d530caa263b41f9b3a7.png)
+[Contexto 7](../../assets/originals/3694411a1b326f60e885754a89285fe1de340623b8f24358e944d794d2f2c690.png)
+[Contexto 8](../../assets/originals/ac3858437e8b2b50ec48d4b2fd76c3bf007b34f3b501d206f4453cae376b5c90.png)
+
