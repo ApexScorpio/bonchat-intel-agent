@@ -12727,3 +12727,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57635c4294264f0de8dc2b7299bf2540789664c3fee99371ccf651d4cfa28f00.png)
 [Contexto 8](../../assets/originals/35164ff7d91c8beb62d6ac720b834af6b767cea8e26f546727c13847f91d1ab8.png)
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/0bed09478f33f143f169543d35429dad6deaf956ee25514167fedc03ac029932.png)
+
+```text
+laura, [2026.12.28 16:00]
+[ Foto ]
+
+TIMI, [2026.12.28 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.28 16:01]
+Muitos novos parceiros perguntam por que razão veem, no grupo da TIMI Mall, muitos parceiros a receber mais de 2400 USDT entre capital e rendimentos dos ténis de fibra de carbono. Hoje vou explicar-vos em detalhe.
+
+TIMI, [2026.12.28 16:01]
+Pergunto aos parceiros que participaram anteriormente no produto de benefício dos ténis de fibra de carbono: agora que o ciclo da vossa encomenda terminou, receberam o capital mais os rendimentos?
+
+TIMI, [2026.12.28 16:01]
+Envie o número de compras e os rendimentos;
+Por exemplo: comprei 2 vezes, gastei 1200 USDT e agora recebi um total acumulado de 1616 USDT.
+
+Bruno, [2026.12.28 16:02]
+[ Foto ]
+
+Misael Machado, [2026.12.28 16:02]
+Uau
+
+Natalia, [2026.12.28 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbd4c9039529a9c442540dfb224f52f316d45f26ab4df67f04e32c69656c4810.png)
+[Contexto 2](../../assets/originals/afb5107decf3f3f236f8f2ee0dd70da2aa154d0256f6fb65cd11e9016a0956d5.png)
+[Contexto 3](../../assets/originals/4e2669189d3353f0de8ebec1f5cca7d861566d7c932c76addf8243cfac573017.png)
+[Contexto 4](../../assets/originals/a6b7f0f1af1d999516e8dca13e0d75e5bf42244e21ee9350e411c3e652b9e5aa.png)
+[Contexto 5](../../assets/originals/dc002f3b2ad12fb8b065c5b3089ffefd29a684ef707587dc6c3995c31fb09450.png)
+[Contexto 6](../../assets/originals/1ca320dcd4d58868c853c9a91b3ee0c9b950846d51c8d35492d3deb810225662.png)
+[Contexto 7](../../assets/originals/32ae517ce9ac96082071e0bd0f7842f96b94abad7a59594ea9a30afb22ce0fef.png)
+[Contexto 8](../../assets/originals/93de16c28a918b40fcb6a71e00fbb35b522676c5aa43e07de162033dfe076399.png)
+[Contexto 9](../../assets/originals/0bed09478f33f143f169543d35429dad6deaf956ee25514167fedc03ac029932.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/666c49233c1ecb952619337533c4e12c4638fcbe164eaaade85cf02d56cd282f.png)
+
+```text
+edivana, [2026.12.28 16:00]
+[ Foto ]
+
+TIMI, [2026.12.28 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+paka, [2026.12.28 16:00]
+[ Foto ]
+
+Michele, [2026.12.28 16:00]
+boa tarde
+
+laura, [2026.12.28 16:00]
+[ Foto ]
+
+TIMI, [2026.12.28 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.28 16:01]
+Muitos novos parceiros perguntam por que razão veem, no grupo da TIMI Mall, muitos parceiros a receber mais de 2400 USDT entre capital e rendimentos dos ténis de fibra de carbono. Hoje vou explicar-vos em detalhe.
+
+TIMI, [2026.12.28 16:01]
+Pergunto aos parceiros que participaram anteriormente no produto de benefício dos ténis de fibra de carbono: agora que o ciclo da vossa encomenda terminou, receberam o capital mais os rendimentos?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da1c9240ba64a8e1b879880ad18f0f092427b6e7ba74c13e616a96170d59e3e6.png)
+[Contexto 2](../../assets/originals/9eddd6ec2dc6dc59f665e2cfedd058d8e525367f216902df724a76f7da275cda.png)
+[Contexto 3](../../assets/originals/f9bfbb1d21d99a64dfa424d6b3e8317cbb1b3700ab347d5c1a7b4410a799a982.png)
+[Contexto 4](../../assets/originals/1405b1b8f7be39f7f343483d02285b63badc2dbf156d012d6c37926f4cabf67a.png)
+[Contexto 5](../../assets/originals/452e4ed1d33dc5f32b97599374e5f6c03b30d22bd48b504a7b203a9eb51f6c71.png)
+[Contexto 6](../../assets/originals/13d6fa57b192876e2d326a51c3445604e0b5b4d6247431e42b791edd01b5e1f7.png)
+[Contexto 7](../../assets/originals/204dce0eb09eb3b1ed80a32ca3b83225c47da6b59b76c171bd7a19f3c41a1af3.png)
+[Contexto 8](../../assets/originals/666c49233c1ecb952619337533c4e12c4638fcbe164eaaade85cf02d56cd282f.png)
+
