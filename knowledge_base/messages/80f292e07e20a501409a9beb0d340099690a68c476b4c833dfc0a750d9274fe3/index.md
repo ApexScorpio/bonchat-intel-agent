@@ -1020,3 +1020,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c1edb2c0ebc63476c0abbabb381193dde75a1f977bf256906c5d6894de4b404.png)
 [Contexto 8](../../assets/originals/bc509afc8d8d250fae621bf3b88ee852b64392af7139243f3b329c5083e100bf.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/e790123b38fc4c9d3bc7f81c6b0b39e1cdb3bfcd3d9ca3a276941dc65d351fba.png)
+
+```text
+Junior Almeida, [2026.12.28 03:11]
+Sucesso total Nicoly! Tudo de bom pra você nessa empreitada! Já postei no meu Canal alguma coisa! E no Instagram também! Vamos divulgar 💪☺️
+
+Emanoelle, [2026.12.28 07:22]
+🎉🎉🎉
+
+Santiago, [2026.12.28 09:27]
+Bom dia família TIMI
+
+Carlos, [2026.12.28 09:29]
+bom dia tds 
+Deus Abençoe grandemente vocês
+
+Márcio, [2026.12.28 09:30]
+um ótimo dia para todos nós🙏🙏
+
+FialhoHellen, [2026.12.28 09:35]
+Bom dia
+
+iris, [2026.12.28 09:41]
+os grupos até agora fechados?
+
+Carlos, [2026.12.28 09:45]
+tá cedo ainda
+
+Yolanda, [2026.12.28 09:47]
+bom dia 
+alguém sabe dizer se hoje recebemos os levantamentos da semana passada?
+
+Jean Farias, [2026.12.28 09:51]
+Bom dia, acredito que receberemos amanhã
+
+Andrade, [2026.12.28 09:51]
+bom dia...
+
+Yolanda, [2026.12.28 09:52]
+era para receber na quinta feira....
+obrigado
+
+Epinto, [2026.12.28 10:04]
+Bom
+Dia
+Família 
+TIMI
+
+Elaine cristina, [2026.12.28 10:18]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc509afc8d8d250fae621bf3b88ee852b64392af7139243f3b329c5083e100bf.png)
+[Contexto 2](../../assets/originals/617f5ff57ed825d72cd1b6cff1c46f950ed90cb3f5f3f69e375c97219b92a6b6.png)
+[Contexto 3](../../assets/originals/ab838dc7cf16bc7418a86b1a51ac089656e6a8e1ae62b080d3c1a786bb08d635.png)
+[Contexto 4](../../assets/originals/6f69ecea28a363f04aa5d3c6e3af3f830c830240c082ed690be059474bfc6951.png)
+[Contexto 5](../../assets/originals/c57625a2cf97419a589c5f0decdc5e426caf80bbe47b2cff87a4d9dc31839432.png)
+[Contexto 6](../../assets/originals/be506b9c2fa626a8f884e352b60424050e880a88e2f204bc49f42ce41b4d1551.png)
+[Contexto 7](../../assets/originals/7433aafd3c125543755d8e1d9f02c083d09924de9d0a49a311806688bd1c482d.png)
+[Contexto 8](../../assets/originals/e790123b38fc4c9d3bc7f81c6b0b39e1cdb3bfcd3d9ca3a276941dc65d351fba.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/9029f00e7f21347aa95206c36076121e1d7e361735e3871269d77f7f78c0d957.png)
+
+```text
+FialhoHellen, [2026.12.28 00:32]
+[ Foto ]
+
+matpuodzius, [2026.12.28 01:29]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 02:01]
+é tua 😜
+
+Cintia, [2026.12.28 02:17]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.28 03:03]
+[ Foto ]
+
+Junior Almeida, [2026.12.28 03:11]
+Sucesso total Nicoly! Tudo de bom pra você nessa empreitada! Já postei no meu Canal alguma coisa! E no Instagram também! Vamos divulgar 💪☺️
+
+Emanoelle, [2026.12.28 07:22]
+🎉🎉🎉
+
+Santiago, [2026.12.28 09:27]
+Bom dia família TIMI
+
+Carlos, [2026.12.28 09:29]
+bom dia tds 
+Deus Abençoe grandemente vocês
+
+Márcio, [2026.12.28 09:30]
+um ótimo dia para todos nós🙏🙏
+
+FialhoHellen, [2026.12.28 09:35]
+Bom dia
+
+iris, [2026.12.28 09:41]
+os grupos até agora fechados?
+
+Carlos, [2026.12.28 09:45]
+tá cedo ainda
+
+Yolanda, [2026.12.28 09:47]
+bom dia 
+alguém sabe dizer se hoje recebemos os levantamentos da semana passada?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e790123b38fc4c9d3bc7f81c6b0b39e1cdb3bfcd3d9ca3a276941dc65d351fba.png)
+[Contexto 2](../../assets/originals/df422a286adfc07cdbb131af2b5acb04090ddbd9812511c1b1a3891d19e8b561.png)
+[Contexto 3](../../assets/originals/b853648130f618b337c9516c24424c73c0a40b40542ba7ee9e1b9218e11a2a72.png)
+[Contexto 4](../../assets/originals/d0369a7bec3dd5bc315b7f6614e6a4229a6c83e05e7698c28febe59f662f0140.png)
+[Contexto 5](../../assets/originals/03675cdd9be66645497d80d61cc20b493029ed5072db58952c10e86816221e37.png)
+[Contexto 6](../../assets/originals/0752345caa3fcb3fd99363025320789fe0cbea7b9a96640c207277480c756e95.png)
+[Contexto 7](../../assets/originals/d78896f3c622a48a1c371f74f1f285156a161bf7dbec8cf7a4392f371f056f6d.png)
+[Contexto 8](../../assets/originals/9029f00e7f21347aa95206c36076121e1d7e361735e3871269d77f7f78c0d957.png)
+
