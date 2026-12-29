@@ -18218,3 +18218,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/700d14d75a71f8c8f60d6c0d542972028348f0058c7d1a07053a55b89f1bf4aa.png)
 [Contexto 8](../../assets/originals/4cf223277ae2cd6da2b91c84417ca1b3084a5f4f7ba6cb47fabf7b829f481933.png)
 
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/d4b8e03576224ee4482ddade7515aa4eb8a8cc19fe997baa20306d64a31c5dd7.png)
+
+```text
+Agnalda, [2026.12.28 13:09]
+Theodore
+
+Richar, [2026.12.28 13:09]
+Theodore
+
+JÚLIO TIMI, [2026.12.28 13:09]
+Alexey
+
+castanheira, [2026.12.28 13:09]
+ALEXEY
+
+Mel07, [2026.12.28 13:09]
+alexey
+
+Issac Velozo, [2026.12.28 13:09]
+gestor
+
+Pedro, [2026.12.28 13:09]
+theodore
+
+Paula Ferreira, [2026.12.28 13:09]
+O gestor Theodore
+
+valdeck, [2026.12.28 13:09]
+o gestor
+
+Jadhy, [2026.12.28 13:09]
+alexey
+
+Jessica, [2026.12.28 13:09]
+Alexey
+
+fonseca, [2026.12.28 13:09]
+Alexey
+
+Simoes1974, [2026.12.28 13:09]
+Alexey
+
+Yolanda, [2026.12.28 13:09]
+o meu gestor Theodore passage todas as informações
+
+nikolly, [2026.12.28 13:09]
+James
+
+Marcia, [2026.12.28 13:09]
+Gestor Theodore
+
+Sacramento Afonso, [2026.12.28 13:09]
+nosso gestor
+
+Cinthia, [2026.12.28 13:09]
+[ Foto ]
+
+Joaquim, [2026.12.28 13:09]
+apoio gestor Alexey como melhor gestor do ano
+
+MONICA, [2026.12.28 13:09]
+Alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4cf223277ae2cd6da2b91c84417ca1b3084a5f4f7ba6cb47fabf7b829f481933.png)
+[Contexto 2](../../assets/originals/48e4969495e224ab7813629ea69e82864ce725a1cf5fcfec7a22c4e3f9031bd0.png)
+[Contexto 3](../../assets/originals/a143c8f628509b13d57d783fa325e6a862ba8fcb86aeaef41acd7b0a5946cc06.png)
+[Contexto 4](../../assets/originals/d9020f7b61379566693533a6c3c94aa722a28455c728e880de815f7932ffe0c9.png)
+[Contexto 5](../../assets/originals/f0164edd989a7ec023396bfd5579e3eab1902a6e2eaf78eb18497697b975c579.png)
+[Contexto 6](../../assets/originals/87472b67201a917fe8bd2d1b05aa05f81e967772008e1672c9cddeca536ffbd5.png)
+[Contexto 7](../../assets/originals/84dc3396f88ceeb5153e3e468e4a6287392bb598c9b17d7c216cef4a4ddcc152.png)
+[Contexto 8](../../assets/originals/d4b8e03576224ee4482ddade7515aa4eb8a8cc19fe997baa20306d64a31c5dd7.png)
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/9bac18d3c70efcc977ef68023a04fb655b634a07f47b0449b2dd45ad5909d5f3.png)
+
+```text
+Manuel Amândio, [2026.12.28 13:08]
+[ Foto ]
+
+Neusa, [2026.12.28 13:08]
+Alexey
+
+Rogerio, [2026.12.28 13:08]
+sistema
+
+jhenifer, [2026.12.28 13:08]
+JAMES
+
+mimi, [2026.12.28 13:08]
+O gestor Theodore
+
+LL, [2026.12.28 13:08]
+[ Foto ]
+
+ROBERTA BALESTRA, [2026.12.28 13:08]
+Alexey
+
+Daniel, [2026.12.28 13:09]
+Alexey
+
+Agnalda, [2026.12.28 13:09]
+Theodore
+
+Richar, [2026.12.28 13:09]
+Theodore
+
+JÚLIO TIMI, [2026.12.28 13:09]
+Alexey
+
+castanheira, [2026.12.28 13:09]
+ALEXEY
+
+Mel07, [2026.12.28 13:09]
+alexey
+
+Issac Velozo, [2026.12.28 13:09]
+gestor
+
+Pedro, [2026.12.28 13:09]
+theodore
+
+Paula Ferreira, [2026.12.28 13:09]
+O gestor Theodore
+
+valdeck, [2026.12.28 13:09]
+o gestor
+
+Jadhy, [2026.12.28 13:09]
+alexey
+
+Jessica, [2026.12.28 13:09]
+Alexey
+
+fonseca, [2026.12.28 13:09]
+Alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4b8e03576224ee4482ddade7515aa4eb8a8cc19fe997baa20306d64a31c5dd7.png)
+[Contexto 2](../../assets/originals/4c4016f81391e91cca2254f0df03562a55a9d2dd80a296febcf9f1909df511d5.png)
+[Contexto 3](../../assets/originals/9328c7911db39aa2b28b098769e281df2d6685a9448b836105611f9b7fe73bc6.png)
+[Contexto 4](../../assets/originals/7f5863afebe555f19dcabc59d6ab40ca40beb0935dc8d8090a316a8d5167e9df.png)
+[Contexto 5](../../assets/originals/981e47d781f3c253807e4e33d757c8fc18c5714e27ead46ce0ad0e14f11f924d.png)
+[Contexto 6](../../assets/originals/7ebc294e059a4b3b18faf4209fb3b3e011c59c2a21aa57e72bfda5999be20cd8.png)
+[Contexto 7](../../assets/originals/1a468eb833473471edce195487acfd62f543352a67982b7b1876c79f976eeae8.png)
+[Contexto 8](../../assets/originals/9bac18d3c70efcc977ef68023a04fb655b634a07f47b0449b2dd45ad5909d5f3.png)
+
