@@ -7360,3 +7360,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9bd228b23852438dee5a4aae36a36f34bb180546fb22a062cf4ce40c9f3c93bf.png)
 [Contexto 8](../../assets/originals/ca1e0e58327781dcff28523ba9e3488db217fe22abaf536c720894d627581571.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/0fb26457098323fb68e20d3c3aeda3c0e5faa57bd68973e16652a73f94263549.png)
+
+```text
+TIMI, [2026.12.28 17:27]
+🎊 Parabéns à Anaisa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Severina, [2026.12.28 17:28]
+[ Foto ]
+
+Severina, [2026.12.28 17:29]
+Já preparei os 100 USDT para o meu amigo e também lhe apresentei o processo de experiência do equipamento T4. Espero que tudo corra bem e que, depois de terminar a experiência, ele complete a diferença e compre o equipamento T4 para se tornar parceiro TIMI. 😊
+
+TIMI, [2026.12.28 17:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:30]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+Carvalho, [2026.12.28 17:40]
+[ Foto ]
+
+Carvalho, [2026.12.28 17:41]
+loja de animais em Massamá
+
+Carvalho, [2026.12.28 17:41]
+acabei de ver
+
+Aguilar, [2026.12.28 17:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca1e0e58327781dcff28523ba9e3488db217fe22abaf536c720894d627581571.png)
+[Contexto 2](../../assets/originals/fa6b877b23cef9170283074254890863b0ae895ccb6f2b401b47b8981cd2426b.png)
+[Contexto 3](../../assets/originals/384c8d2726fef3948f3caa2dc0a822cf8a9fbecbc1994e5cde573b8a3ad795c9.png)
+[Contexto 4](../../assets/originals/7e3cc1edd37471fb218493c4e094b8034a48b88524398f49c5532604d0d21a3f.png)
+[Contexto 5](../../assets/originals/aabdf1a1f706d1b2f328017d160b0bc0a4dfc1c4ee903b14238692420ffd55da.png)
+[Contexto 6](../../assets/originals/db7f8c890847586a8bf65b6af7eef6958f928e07720dae4295ab4cdce1a52b72.png)
+[Contexto 7](../../assets/originals/b3b9239e6ce4876d8216c3f2e6c8389e735693c449294842457e5260c9164ae5.png)
+[Contexto 8](../../assets/originals/0fb26457098323fb68e20d3c3aeda3c0e5faa57bd68973e16652a73f94263549.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/2999de065d6b9eb60b48b28a5b615a008d2972bb32291a220dc6e97675f8d1bd.png)
+
+```text
+Moon Anika, [2026.12.28 17:20]
+[ Foto ]
+
+Moon Anika, [2026.12.28 17:21]
+Ajudei outra vez o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias, e ele também está entusiasmado.
+
+Sandra, [2026.12.28 17:25]
+D
+
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+TIMI, [2026.12.28 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:27]
+🎊 Parabéns à Anaisa pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Severina, [2026.12.28 17:28]
+[ Foto ]
+
+Severina, [2026.12.28 17:29]
+Já preparei os 100 USDT para o meu amigo e também lhe apresentei o processo de experiência do equipamento T4. Espero que tudo corra bem e que, depois de terminar a experiência, ele complete a diferença e compre o equipamento T4 para se tornar parceiro TIMI. 😊
+
+TIMI, [2026.12.28 17:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fb26457098323fb68e20d3c3aeda3c0e5faa57bd68973e16652a73f94263549.png)
+[Contexto 2](../../assets/originals/bdd9d929688a652bd1da44b5b98c706e3b7afef29223a073b7eeacc948f627c9.png)
+[Contexto 3](../../assets/originals/7e6f357806fe93340ffb658f9540a0bdf7ff519fde0beedd8690d6a7652bc838.png)
+[Contexto 4](../../assets/originals/0793933b7684133dcab97a3326295151faeb05779559990d20ff5ade5eb8a98f.png)
+[Contexto 5](../../assets/originals/960b028e31f808f9e02d366d043378da2904c0f9a0f57bb300cc439afc3bd7c4.png)
+[Contexto 6](../../assets/originals/4b8003b7edbbd15373e36e2eb8abec5b591bdeee641cd712a987fe0a420d211d.png)
+[Contexto 7](../../assets/originals/c081d6ab6737cf6f987fcefb31ee9f7fb3f8dd61f4654a0225e47ab65dbd83fa.png)
+[Contexto 8](../../assets/originals/2999de065d6b9eb60b48b28a5b615a008d2972bb32291a220dc6e97675f8d1bd.png)
+
