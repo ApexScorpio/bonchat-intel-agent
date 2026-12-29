@@ -618,3 +618,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7e754cda303675fc72a7f11fccc69b457a20ef1934a16180f4a6c775dc860035.png)
 [Contexto 8](../../assets/originals/ca1ea1c10249e70cc3b5cc84f5cf136a80c32216a6158835e687584caea111ab.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/2831f3191dd47eeacdbb1b7d6bb43695f44f9a3ca22f4a820add56f9a2c4af0f.png)
+
+```text
+Bermudo, [2026.12.28 20:17]
+[ Foto ]
+
+Tiago, [2026.12.28 20:18]
+[ Foto ]
+
+Tiago, [2026.12.28 20:18]
+[ Foto ]
+
+Telmó, [2026.12.28 20:20]
+[ Foto ]
+
+Gervásio, [2026.12.28 20:21]
+[ Foto ]
+
+Gervásio, [2026.12.28 20:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca1ea1c10249e70cc3b5cc84f5cf136a80c32216a6158835e687584caea111ab.png)
+[Contexto 2](../../assets/originals/87c89e68c5d4a1553d8425e5f02b21e2cd670d6cc6ebd50a3a0d08e98da04224.png)
+[Contexto 3](../../assets/originals/985179814f21c3dadb8e75d4d6b4e254d2e7cec4867f6a5b564058ea3ed047df.png)
+[Contexto 4](../../assets/originals/77f857f87dccd24b01a75f1ef8f2bc83cf46d7d436b7371d8bbda67ab9af57be.png)
+[Contexto 5](../../assets/originals/924b1ae39f8b7791686a7d147b7c9dd347b5bfb7ed8de9e465bad9299dd09736.png)
+[Contexto 6](../../assets/originals/16a01297a97730de5b238147afe7ab672d71cd7f5deb9b9e4957e804e7930557.png)
+[Contexto 7](../../assets/originals/2edcdea7bb6e9e514c93763805a355fc172284808da2541a1382bd5fc96653cb.png)
+[Contexto 8](../../assets/originals/2831f3191dd47eeacdbb1b7d6bb43695f44f9a3ca22f4a820add56f9a2c4af0f.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/401b7c5abb85f32834a52680921b7003ceb09d95ae412e033af5b798243400bb.png)
+
+```text
+Helena, [2026.12.28 20:14]
+[ Foto ]
+
+Helena, [2026.12.28 20:14]
+[ Foto ]
+
+Vieira, [2026.12.28 20:14]
+boa noite
+
+Callifo, [2026.12.28 20:15]
+[ Foto ]
+
+Bermudo, [2026.12.28 20:17]
+[ Foto ]
+
+Bermudo, [2026.12.28 20:17]
+[ Foto ]
+
+Tiago, [2026.12.28 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2831f3191dd47eeacdbb1b7d6bb43695f44f9a3ca22f4a820add56f9a2c4af0f.png)
+[Contexto 2](../../assets/originals/111208ad988da1aac738debba3e9ccbc69333284e45b97783e2a6074805963f3.png)
+[Contexto 3](../../assets/originals/902e6fcebe7108b70ad5dbf70863f7a604c44d799b357066b0be47dd185a6f24.png)
+[Contexto 4](../../assets/originals/29732ef224ddd8292da23c63e88a96f0e060320a72398e4ef15bfa3344b63b32.png)
+[Contexto 5](../../assets/originals/d3b9017ea449bd1e6921c8c5f903fbe2066187a2c3e6f2eccd9e715057f19bcc.png)
+[Contexto 6](../../assets/originals/1b6cc9fed1a129660f9f192af41c40a1531af49b2937e0dd08e630b658666016.png)
+[Contexto 7](../../assets/originals/a84fcf314871759c681a96af77554df7ac2b21c8a785cf0ca3b8e57eb1491132.png)
+[Contexto 8](../../assets/originals/401b7c5abb85f32834a52680921b7003ceb09d95ae412e033af5b798243400bb.png)
+
