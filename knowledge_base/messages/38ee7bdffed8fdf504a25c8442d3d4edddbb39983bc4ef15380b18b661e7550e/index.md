@@ -18072,3 +18072,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16e3c05c56ca752ad74052d156600bf4168eff46071376dc2594d715b1a49ea2.png)
 [Contexto 8](../../assets/originals/9f0b4a93068176e7a656333bf3813eaf7241df6c6c13d1f62bcb5242f2155228.png)
 
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/b6e5ad6c801296d07050802bf1490eed889c2ee8ba8483f467bf7fc717f06613.png)
+
+```text
+iris, [2026.12.28 13:09]
+theodore
+
+Cortez, [2026.12.28 13:09]
+Gestor
+
+Iwurgue, [2026.12.28 13:09]
+Theodore
+
+Ana Cunha, [2026.12.28 13:09]
+James
+
+Levi, [2026.12.28 13:09]
+pelos históricos
+
+Mungongo, [2026.12.28 13:09]
+Alexey
+
+mimi, [2026.12.28 13:09]
+Theodore 🥷🏽
+
+Mily, [2026.12.28 13:09]
+Theodore O melhor
+
+Luiza, [2026.12.28 13:09]
+Alexey
+
+Neusa, [2026.12.28 13:09]
+[ Foto ]
+
+Carlos Fonseca, [2026.12.28 13:09]
+sim , Alexey
+
+Angela Sousa, [2026.12.28 13:09]
+Theodore
+
+Santos, [2026.12.28 13:09]
+James
+
+nuñez, [2026.12.28 13:09]
+Theodore
+
+MBarber, [2026.12.28 13:09]
+Alexey
+
+Gilberto, [2026.12.28 13:09]
+O gestor
+
+Arego, [2026.12.28 13:09]
+James
+
+ROBERTA BALESTRA, [2026.12.28 13:09]
+ALEXEY THE BEST
+
+santos, [2026.12.28 13:09]
+James VICk
+
+Richar, [2026.12.28 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f0b4a93068176e7a656333bf3813eaf7241df6c6c13d1f62bcb5242f2155228.png)
+[Contexto 2](../../assets/originals/d74625ea775f7a8136b4da37fe3bd915f08794ef6bb9d63613f2c8b72673523c.png)
+[Contexto 3](../../assets/originals/aba3b2385eacda4869f97f0a47e0596fa22a5958e03bb84003a88c47ac80332d.png)
+[Contexto 4](../../assets/originals/49ab9024d0f0b4e0d733831519ac86fe23fc52d56e60e3fd45033f25b1fd9efc.png)
+[Contexto 5](../../assets/originals/4e76be00b24e13965f19a103b2321bf4f8a0e85d35b048ae8841bb3d3ad98433.png)
+[Contexto 6](../../assets/originals/46c7b8f23ae4f9261348decf24ea8aee7d4788d310752f87e37d55fc400ecd43.png)
+[Contexto 7](../../assets/originals/d9223cee80246bb8aff3ac737c86881ad26480e3a2d66e6e215d4e888a1e210f.png)
+[Contexto 8](../../assets/originals/b6e5ad6c801296d07050802bf1490eed889c2ee8ba8483f467bf7fc717f06613.png)
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/4cf223277ae2cd6da2b91c84417ca1b3084a5f4f7ba6cb47fabf7b829f481933.png)
+
+```text
+nikolly, [2026.12.28 13:09]
+James
+
+Marcia, [2026.12.28 13:09]
+Gestor Theodore
+
+Sacramento Afonso, [2026.12.28 13:09]
+nosso gestor
+
+Cinthia, [2026.12.28 13:09]
+[ Foto ]
+
+Joaquim, [2026.12.28 13:09]
+apoio gestor Alexey como melhor gestor do ano
+
+MONICA, [2026.12.28 13:09]
+Alexey
+
+Erig Salomao, [2026.12.28 13:09]
+Alexey
+
+Fevia, [2026.12.28 13:09]
+Gestor
+
+iris, [2026.12.28 13:09]
+theodore
+
+Cortez, [2026.12.28 13:09]
+Gestor
+
+Iwurgue, [2026.12.28 13:09]
+Theodore
+
+Ana Cunha, [2026.12.28 13:09]
+James
+
+Levi, [2026.12.28 13:09]
+pelos históricos
+
+Mungongo, [2026.12.28 13:09]
+Alexey
+
+mimi, [2026.12.28 13:09]
+Theodore 🥷🏽
+
+Mily, [2026.12.28 13:09]
+Theodore O melhor
+
+Luiza, [2026.12.28 13:09]
+Alexey
+
+Neusa, [2026.12.28 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6e5ad6c801296d07050802bf1490eed889c2ee8ba8483f467bf7fc717f06613.png)
+[Contexto 2](../../assets/originals/0f1c835497fed351c0513f301ea8f22fcd4a6057b00392a8c590012a81431697.png)
+[Contexto 3](../../assets/originals/aee0afc08ca0d433e5235ec93659dc46710acdf87c4e27e51df8ad3182e420df.png)
+[Contexto 4](../../assets/originals/74930709df8ba5ca5bc88626652f5ea77ec7d4897f92301b538a020b45760e81.png)
+[Contexto 5](../../assets/originals/5007e2224cd67e88644355f7628bf7b84fb131837e8f55b5ea61818017953891.png)
+[Contexto 6](../../assets/originals/4e70e33da8cfbcab13d907b72d93cc64e5fc861e33bc2158425d7d24d0f60cb9.png)
+[Contexto 7](../../assets/originals/700d14d75a71f8c8f60d6c0d542972028348f0058c7d1a07053a55b89f1bf4aa.png)
+[Contexto 8](../../assets/originals/4cf223277ae2cd6da2b91c84417ca1b3084a5f4f7ba6cb47fabf7b829f481933.png)
+
