@@ -444,3 +444,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2994f60fbd334d7c3a836869663cbb40945681a992e4396c69ffdb9cc36ac19a.png)
 [Contexto 8](../../assets/originals/475aadd7f7cc55d5268f8c472ecc782ccd5d9c460678b7c3151c4a12fada3f1f.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/414530e4a918d75a332b1249cfb16699e8f1d99d37d64a6d58e6e48ead053ea1.png)
+
+```text
+Lucilia, [2026.12.28 20:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:31]
+🔥 Caros parceiros, atenção por favor: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12:00, para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+José, [2026.12.28 20:32]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+
+Justino, [2026.12.28 20:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50075757023b7a0b13f025ebbe5efe6e3b7ac630f95f78a190cb5a36193153cf.png)
+[Contexto 2](../../assets/originals/600f8c46861ded39c0a47c45f306386fb4b76fb3073fe3bccac231cbd7934d2c.png)
+[Contexto 3](../../assets/originals/4a59bb38f74b22e934aa7c060cfccfad3ffcc9e0ca7547fbdb9dcb501c108324.png)
+[Contexto 4](../../assets/originals/a4115c6db7c10a0851496d3b6c95833df8544a0827725bad34663fac49185253.png)
+[Contexto 5](../../assets/originals/72a86ef049325df25c3317faaf7388e57c26e12cdf69827bf51f5b452aba0d0d.png)
+[Contexto 6](../../assets/originals/fdd3d22d52011e081ca7c2294765ada80b6f6ad9cb8a6c74b02f1cc3196272e3.png)
+[Contexto 7](../../assets/originals/af42f2232ba86bd8bdb4fee14fdbbdc7af0353f33823b1977090323a03a85494.png)
+[Contexto 8](../../assets/originals/414530e4a918d75a332b1249cfb16699e8f1d99d37d64a6d58e6e48ead053ea1.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/decb21e220c8148912f7a869d37dbce767cd9e903b7e64a12b6c4ac25e6bdee5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:28]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Rodrigo, [2026.12.28 20:28]
+[ Foto ]
+
+Rodrigo, [2026.12.28 20:29]
+[ Foto ]
+
+José, [2026.12.28 20:30]
+[ Foto ]
+
+Lucilia, [2026.12.28 20:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:31]
+🔥 Caros parceiros, atenção por favor: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12:00, para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/414530e4a918d75a332b1249cfb16699e8f1d99d37d64a6d58e6e48ead053ea1.png)
+[Contexto 2](../../assets/originals/d08c771d00572f801244a4a3052a30a0d5bf7834bd68a5dcb197053fdb566a8b.png)
+[Contexto 3](../../assets/originals/cdcb691587f70e64a8288b246bab254843e03128f49e8b506c857b301b27c4d6.png)
+[Contexto 4](../../assets/originals/55fb122dbe96cebb713535c10bf26d20c5970b74dedd74817d78fe859c6de479.png)
+[Contexto 5](../../assets/originals/e22881da127153e4d7a41d625bcf6ada619730bac1bc97a264ea7231bd35e9f5.png)
+[Contexto 6](../../assets/originals/5a9a5a7a9a52e61eeef85acf0fcada38f001524b5c327740172e517d7cdec7c9.png)
+[Contexto 7](../../assets/originals/010fa8a6014193edf335c7da94ca750980643633ed004bd04600423b367e5d87.png)
+[Contexto 8](../../assets/originals/decb21e220c8148912f7a869d37dbce767cd9e903b7e64a12b6c4ac25e6bdee5.png)
+
