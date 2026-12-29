@@ -2929,3 +2929,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c4666512eccf3afe90e25b8c5ef1c86315ed64aa04e48f6893792515dba5d66.png)
 [Contexto 8](../../assets/originals/8962353b85d0e85d9f9f2eafeac78e06c6ee9a56f04d86ae6110084856d07ebd.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/463f8639cd23520df39acf7e6118939c3e0437d34de9966d9e01e94d87ced0da.png)
+
+```text
+flavia, [2026.12.28 21:03]
+volta a amanhã pedalar bicicleta
+
+Ketiene, [2026.12.28 21:03]
+boa noite
+
+Elsa, [2026.12.28 21:03]
+boa noite
+
+igor nascimento, [2026.12.28 21:03]
+Nao vai ter hoje ?
+
+Alexbs, [2026.12.28 21:04]
+pronto.
+
+TIMI, [2026.12.28 21:04]
+[ Foto ]
+
+TIMI, [2026.12.28 21:04]
+🎄 Vamos receber este maravilhoso Natal com gratidão e amor!
+
+🎉Ofereçam aos amigos à nossa volta um presente natalício cheio de bênçãos!
+
+❤️ Que o calor da TIMI seja a mais bela paisagem nas festas de todos!
+
+Ely, [2026.12.28 21:04]
+boas noite
+
+kawã, [2026.12.28 21:04]
+presente
+
+JB, [2026.12.28 21:04]
+presente
+
+Joao Pereira, [2026.12.28 21:05]
+Presente
+
+David, [2026.12.28 21:05]
+presente
+
+10494, [2026.12.28 21:05]
+presente
+
+Rita, [2026.12.28 21:05]
+Presente
+
+divina silva, [2026.12.28 21:05]
+Boa tarde
+
+CB, [2026.12.28 21:05]
+Boa noite
+
+Evaldo, [2026.12.28 21:05]
+boa noite
+
+Dalinger Matos, [2026.12.28 21:05]
+boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8962353b85d0e85d9f9f2eafeac78e06c6ee9a56f04d86ae6110084856d07ebd.png)
+[Contexto 2](../../assets/originals/4c9f984313e2c950758082dc0259d6f049bc8de04b50baec956d54fb206ade59.png)
+[Contexto 3](../../assets/originals/abcd1db3d2c6009b51f408867c385de5c07f33f9b6f06128d991268ab66577da.png)
+[Contexto 4](../../assets/originals/196f12da97040786c4ef20fb0b98384abe8ee062bd9d66cfed4952f4501bb12e.png)
+[Contexto 5](../../assets/originals/c1cf20185d51ff08f49add1797ecd97ee59e1a04c88b1d050c40ee5a8a744ebe.png)
+[Contexto 6](../../assets/originals/441134d62fb0a6dcd6eeeb4557eea8c8f7409de9ead778328cb7358f70600c8f.png)
+[Contexto 7](../../assets/originals/9b9fc5e26d06922b496c658ce47541a7bc3b2e9d103ad892f3c908c08fde7c9a.png)
+[Contexto 8](../../assets/originals/463f8639cd23520df39acf7e6118939c3e0437d34de9966d9e01e94d87ced0da.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/493493d64189355674ff2120fb227da54265ff2d25519ee3fa9ce9d92e7a0de0.png)
+
+```text
+guida, [2026.12.28 21:03]
+Boa noite
+
+jociano lopes, [2026.12.28 21:03]
+ola
+
+Escolástica, [2026.12.28 21:03]
+Sou a Escolástica e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+miguel silva, [2026.12.28 21:03]
+boa noite
+
+Carneiro, [2026.12.28 21:03]
+presente
+
+oliveira, [2026.12.28 21:03]
+Presente
+
+igor nascimento, [2026.12.28 21:03]
+Tambem queria saber
+
+Cunha, [2026.12.28 21:03]
+Presente
+
+Inês, [2026.12.28 21:03]
+Theodore é o melhor
+
+flavia, [2026.12.28 21:03]
+nao
+
+Erica e Ralf, [2026.12.28 21:03]
+oi
+
+flavia, [2026.12.28 21:03]
+volta a amanhã pedalar bicicleta
+
+Ketiene, [2026.12.28 21:03]
+boa noite
+
+Elsa, [2026.12.28 21:03]
+boa noite
+
+igor nascimento, [2026.12.28 21:03]
+Nao vai ter hoje ?
+
+Alexbs, [2026.12.28 21:04]
+pronto.
+
+TIMI, [2026.12.28 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/463f8639cd23520df39acf7e6118939c3e0437d34de9966d9e01e94d87ced0da.png)
+[Contexto 2](../../assets/originals/30228ec6034cf402857bc7358af7728e0aa15bf56ee3313a051737bbeba573c4.png)
+[Contexto 3](../../assets/originals/8c8e492b058c62ba803d8fb6d47b32ae3358908df36cb9585e3c7e6b52360d5f.png)
+[Contexto 4](../../assets/originals/fb0782349c0d2769286240c2befc6eee68636d87fce8898ab127742b77ca525d.png)
+[Contexto 5](../../assets/originals/fc40399e5108e2f30607c464c54399dd911ed7c356e3570b2e13291121819336.png)
+[Contexto 6](../../assets/originals/c7dd3e064e74384f42917eda83a8664c528a3e3dec719b63012ad546df870999.png)
+[Contexto 7](../../assets/originals/00be9cd950a0da2e0f0a9df60cc5ce02efd20baf50b6097381661e87d03ab260.png)
+[Contexto 8](../../assets/originals/493493d64189355674ff2120fb227da54265ff2d25519ee3fa9ce9d92e7a0de0.png)
+
