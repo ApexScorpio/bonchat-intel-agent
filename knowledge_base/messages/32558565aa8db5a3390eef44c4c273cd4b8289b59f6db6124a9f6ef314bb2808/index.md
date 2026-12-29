@@ -2145,3 +2145,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baaba6417a8af7b477af4ca09de5aff5b424968050918ef88b188a07497cebda.png)
 [Contexto 8](../../assets/originals/8a59c24e723709ffa991f856c5d4958de48f8d11b904c5a81e9bd4325bd62d7a.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/60ffbb12d70466e6a83129072ceeba918bff825affb7b1afd6f5fcb72037ac71.png)
+
+```text
+Fernanda, [2026.12.28 21:46]
+Yuppi. Ganhei um perfume!
+
+Sara, [2026.12.28 21:46]
+volecidade da Luz
+
+ligiapaulo, [2026.12.28 21:46]
+esgotado
+
+Teixeira, [2026.12.28 21:46]
+Obrigada pela reunião Theodoro 🙏
+
+Said Ali, [2026.12.28 21:46]
+0.22😊👏 Obrigada Theodore excelente reunião 👌🙋
+
+Alexandre, [2026.12.28 21:46]
+Esgotado.
+
+Mily, [2026.12.28 21:46]
+Obrigada Theodore
+
+joao pedro, [2026.12.28 21:46]
+Boa noite a todos
+
+Suely Domingues, [2026.12.28 21:46]
+0,85
+
+Nuno Soares, [2026.12.28 21:46]
+obrigado pela reunião
+
+Olga, [2026.12.28 21:46]
+Obrigada boa noite
+
+carlos bastos, [2026.12.28 21:46]
+0.59
+
+lucio, [2026.12.28 21:46]
+o código é um flash
+
+Paula Morais, [2026.12.28 21:46]
+obrigada
+
+Mendes, [2026.12.28 21:46]
+muito obrigado pela reunião 
+foi muito bom 
+prêmio 
+esgotado
+
+Iwurgue, [2026.12.28 21:46]
+obrigado
+
+jonatas, [2026.12.28 21:46]
+Esgotado
+
+Rosangela, [2026.12.28 21:46]
+obrigada
+
+Ligia, [2026.12.28 21:46]
+esgotado
+
+Neves, [2026.12.28 21:46]
+Obrigada pela reunião Theodore
+
+Freire, [2026.12.28 21:46]
+obrigado
+
+Ludmila, [2026.12.28 21:46]
+1.0
+
+MORETTO, [2026.12.28 21:46]
+Valeu Theodore pela reunião e por nos situar como a  TIMI esta
+
+Gustavo Gomes, [2026.12.28 21:46]
+obrigado theodore
+
+Ketiene, [2026.12.28 21:46]
+0.62
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a59c24e723709ffa991f856c5d4958de48f8d11b904c5a81e9bd4325bd62d7a.png)
+[Contexto 2](../../assets/originals/23e2b3cd88c5c89c827c7c8d5ed070e3b2be1a92d2ddb59797d6e5b219fba056.png)
+[Contexto 3](../../assets/originals/113c5ee4432e5bd0aa98529eeda3980a21b6b84a4d9a295d4d8dd78f17df0e7b.png)
+[Contexto 4](../../assets/originals/b5eb60939108bc4baba200445fa27644cfeeb6139ea10a4885a274be442c9845.png)
+[Contexto 5](../../assets/originals/153ac0fd28a0617c489d62f589c188f80d384d09af70cafa0a8a0308948e368d.png)
+[Contexto 6](../../assets/originals/0ca382040dae938f5aaa8d9d5db6373d16ea74f505e77a2eeb1ceb1261644050.png)
+[Contexto 7](../../assets/originals/4896bf78bff326141000a490169c7a506c0215e2e33ce9df57f202633301bf1c.png)
+[Contexto 8](../../assets/originals/60ffbb12d70466e6a83129072ceeba918bff825affb7b1afd6f5fcb72037ac71.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/e13beecb4f9636befa15a2c98e8ed290f53bf882c56488fac63d5c5026f6120e.png)
+
+```text
+Carlos Brandão, [2026.12.28 21:46]
+quase
+
+Paula Silva, [2026.12.28 21:46]
+esgotado
+
+Sirlei Aparecida Silva, [2026.12.28 21:46]
+hoje não consegui nenhum toda vez esgotado
+
+Iuliana Sacara, [2026.12.28 21:46]
+obrigada
+
+Célia, [2026.12.28 21:46]
+esgotado
+
+Maria Soares, [2026.12.28 21:46]
+esgotado 😠
+
+Jessica, [2026.12.28 21:46]
+Tudo
+
+Rodrigo M, [2026.12.28 21:46]
+esgutado
+
+Mariana Paladii, [2026.12.28 21:46]
+0.26
+
+Andrea Bispo, [2026.12.28 21:46]
+Esgotado. 🤣
+
+jociel soares, [2026.12.28 21:46]
+obrigado  Theodore  pela reunião, muito produtiva  mesmo.
+
+Aliona, [2026.12.28 21:46]
+Obrigada pela reunião Theodore
+
+Carlos Brandão, [2026.12.28 21:46]
+0,24
+
+Papi, [2026.12.28 21:46]
+esgotado
+
+Fernanda, [2026.12.28 21:46]
+Yuppi. Ganhei um perfume!
+
+Sara, [2026.12.28 21:46]
+volecidade da Luz
+
+ligiapaulo, [2026.12.28 21:46]
+esgotado
+
+Teixeira, [2026.12.28 21:46]
+Obrigada pela reunião Theodoro 🙏
+
+Said Ali, [2026.12.28 21:46]
+0.22😊👏 Obrigada Theodore excelente reunião 👌🙋
+
+Alexandre, [2026.12.28 21:46]
+Esgotado.
+
+Mily, [2026.12.28 21:46]
+Obrigada Theodore
+
+joao pedro, [2026.12.28 21:46]
+Boa noite a todos
+
+Suely Domingues, [2026.12.28 21:46]
+0,85
+
+Nuno Soares, [2026.12.28 21:46]
+obrigado pela reunião
+
+Olga, [2026.12.28 21:46]
+Obrigada boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01eff7aea4256ec10f6db2d7cc4f6d42600136918917603d19c65499cdbecb09.png)
+[Contexto 2](../../assets/originals/fba308aeed51d4f15ca47971399706a86cd74ab9133adad3c3b474cff612c41a.png)
+[Contexto 3](../../assets/originals/9fb2d208d20691ef4bcb9d8e9e69b9d57e6e1a1c93c229caee84d2840cdc121f.png)
+[Contexto 4](../../assets/originals/35f539f6505fa9ff5f4e2cb26e9317acc936abe4ce4d699515ef5b74ce08cb45.png)
+[Contexto 5](../../assets/originals/5dffd17d6dcadfa402e0389edd19af693577e82d04cf12403bd7d06ef9b57bb4.png)
+[Contexto 6](../../assets/originals/7bf73eb410532393d4ef58ad13a3bd77c398fd62ca242c76f830f397bd37a97c.png)
+[Contexto 7](../../assets/originals/3cca7b8ef4647146d6073e71e25d8a1b89a22835a475001830282c0050184f80.png)
+[Contexto 8](../../assets/originals/e13beecb4f9636befa15a2c98e8ed290f53bf882c56488fac63d5c5026f6120e.png)
+
