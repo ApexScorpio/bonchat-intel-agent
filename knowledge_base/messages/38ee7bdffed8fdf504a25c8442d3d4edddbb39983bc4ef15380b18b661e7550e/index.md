@@ -22687,3 +22687,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/19abd540a5d5819f5c28860bbf6bbb18617fe7ec4504ff8f47c429a7205caf18.png)
 [Contexto 8](../../assets/originals/637b1462ae38a77fb49ec55693952f57354c8fe04b96794c824287378ed81a97.png)
 
+## Bloco 433
+
+[Imagem de contexto](../../assets/originals/77c2695f76e9f6d3271c4b5b886b0c71095e6baf4e0597a2a243eda5a217ef48.png)
+
+```text
+António, [2026.12.28 11:09]
+[ Foto ]
+
+António, [2026.12.28 11:09]
+[ Foto ]
+
+Barbosa, [2026.12.28 11:09]
+Bom dia
+
+Fernandes, [2026.12.28 11:10]
+bom dia
+
+Valvira, [2026.12.28 11:10]
+Bom dia
+
+Aguiar, [2026.12.28 11:10]
+Bom dia equipa
+
+António, [2026.12.28 11:10]
+Excelente além dos 250 USDT também ganhei um cupão de 10% de desconto em equipamentos 😍😍
+
+silva, [2026.12.28 11:10]
+parabéns
+
+Cátia Barradas, [2026.12.28 11:11]
+😍
+
+Fernandes, [2026.12.28 11:11]
+parabéns
+
+conceição Portugal, [2026.12.28 11:11]
+parabéns
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/637b1462ae38a77fb49ec55693952f57354c8fe04b96794c824287378ed81a97.png)
+[Contexto 2](../../assets/originals/5c29a0179a024cd56e2a1c48a063006bb25617048331b8025035d2bb2231c762.png)
+[Contexto 3](../../assets/originals/18b40a876493e457ca6fd66f4c25be8969084d0b61cf9ca9084719aff58eae97.png)
+[Contexto 4](../../assets/originals/a21bee7e0fd58c1e60f4c53a31e6816699574cbe54efeb03991fda397c1ee645.png)
+[Contexto 5](../../assets/originals/a38089b5ad4929bc8363a99a4eea41152d8d961db9dbc64c93c022d0d64c4dd7.png)
+[Contexto 6](../../assets/originals/01d66796c59aff0531fa22687a6b4a294b76a2ecd8d52bac8d197cc755a05ffc.png)
+[Contexto 7](../../assets/originals/c22d00a5c0fa0dd763cf6576d3745c4dcaa2e9ac37de16b33c95bb3d6abc8b15.png)
+[Contexto 8](../../assets/originals/77c2695f76e9f6d3271c4b5b886b0c71095e6baf4e0597a2a243eda5a217ef48.png)
+
+## Bloco 434
+
+[Imagem de contexto](../../assets/originals/697f3f7a887cdd0fd2cf5e4888fe42a1090a2f1fc4ffa796c5d87572a0519ac3.png)
+
+```text
+António, [2026.12.28 11:09]
+[ Foto ]
+
+silva, [2026.12.28 11:09]
+verdade dia 29 hoje tem código de resgate
+
+António, [2026.12.28 11:09]
+[ Foto ]
+
+António, [2026.12.28 11:09]
+[ Foto ]
+
+Barbosa, [2026.12.28 11:09]
+Bom dia
+
+Fernandes, [2026.12.28 11:10]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c8e0f41168f5cf66f6c4d9fd92072d8f4bc69ee714d00e3cca27cb0010aa1c9.png)
+[Contexto 2](../../assets/originals/df32000f79b2480ee99d34ca66bede5eee5d40da4a7166a80d7814fc9f6ae666.png)
+[Contexto 3](../../assets/originals/b23c0d1643a6c991a7affb8037837d7476284f9bfc2348265ae691f05e67f78a.png)
+[Contexto 4](../../assets/originals/431c5aca91c762e22af6c0d35ce55db592af5f13cd190cf636118012a36d369d.png)
+[Contexto 5](../../assets/originals/16c53a02c9eafaf2b2ea4802145af70eb5529067fd54f19b307f19beb326a470.png)
+[Contexto 6](../../assets/originals/59332e0e1aada75e1142f239528d9044aa7b9b2a434e001ebd379de02d185111.png)
+[Contexto 7](../../assets/originals/4de51938dcf75847e6702dc07877995d38ba086fdda31d135a0ae5dcea4c240b.png)
+[Contexto 8](../../assets/originals/697f3f7a887cdd0fd2cf5e4888fe42a1090a2f1fc4ffa796c5d87572a0519ac3.png)
+
