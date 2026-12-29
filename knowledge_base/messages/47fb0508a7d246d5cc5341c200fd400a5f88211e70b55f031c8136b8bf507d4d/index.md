@@ -7338,3 +7338,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/736a0268253fbefb63cbe7a543d38e85c694cfe1891a508d148321e2e5146059.png)
 [Contexto 8](../../assets/originals/6fc95137f59f265fa9c59a1433641583d8750809dea857fe1c3bb59a8f1ce3bc.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/0a78e54ce415c61be56202f379d81957de36e8b95241a5299bc983322119ac4b.png)
+
+```text
+TIMI, [2026.12.28 19:17]
+🎁 A felicidade de uma pessoa é alegria; a alegria de um grupo é calor!
+
+💐Convide os amigos à sua volta para partilhar os presentes de Natal e a alegria!
+
+❤️ Que a ternura da TIMI ilumine esta época festiva tão especial!
+
+Aline, [2026.12.28 19:20]
+Desde o dia 23, que quem acompanha o Bonchat, sabe que a empresa está de férias e volta a ativa amanhã 😳
+
+Gênero da Cruz, [2026.12.28 19:22]
+boa noite pessoal Timi
+
+Joana, [2026.12.28 19:30]
+eu sabia que iria ficar de ferias nos dias festivos. mas nao sabia que hoje iria ficar. nao estive no grupo este fim de semana. obrigada
+
+TIMI Mall — Administrador, [2026.12.28 19:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 19:31]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 30 minutos!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Denis Cabral, [2026.12.28 19:33]
+Boa noite família TIMI!
+Isto mesmo, a Empresa, sim.
+Amanhã as nossa bikes voltarão a ser ativadas.
+Mas o Theodore está a todo vapor conosco, firme e forte no que precisarmos.
+Estou no trabalho e há pouco pude ver vi que hoje mesmo ele me reembolsou as despesas com as prendas do Natal! Fica difícil imaginar que ele não ganhe o prêmio de Melhor Gestor da TIMI/2026! 🙏 🥳 🎉 🤑
+
+Denis Cabral, [2026.12.28 19:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fc95137f59f265fa9c59a1433641583d8750809dea857fe1c3bb59a8f1ce3bc.png)
+[Contexto 2](../../assets/originals/0180ff467393ce6718b95326e9c05475b60915998215fd7d8a0d2351600e4a88.png)
+[Contexto 3](../../assets/originals/5f3781f66e797e2dcdb0ad37361f5dd484752b85d162a10b6d789c41084406cb.png)
+[Contexto 4](../../assets/originals/04debc0983faa45d0ce704c056e16ccdd13e719ddd5646a5ae66e441184edb3c.png)
+[Contexto 5](../../assets/originals/68dbfb688d61333d38e9650e2a97654c2e278bfbf445aa9fe66f8b80eb8feebe.png)
+[Contexto 6](../../assets/originals/0523c354263be9bff00f301dadaebdbd5a066cc2bd9d774ac0c21363a755992a.png)
+[Contexto 7](../../assets/originals/bbfd096d102297a1da5ab5d869c008f7111618919a79e85e9d9b9fdaea228f6e.png)
+[Contexto 8](../../assets/originals/0a78e54ce415c61be56202f379d81957de36e8b95241a5299bc983322119ac4b.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/b1a303418ca02241d1523672c9d78e6cad460620a9a576a260a190b7e927b658.png)
+
+```text
+Joana, [2026.12.28 19:11]
+alguem pode enviar o codigo por favor?
+
+Daniel Maia, [2026.12.28 19:14]
+também gostaria que alguém faça esse favor
+
+Rute Chaves, [2026.12.28 19:15]
+boa noite.
+código somente amanhã, pois ADM está de ferias do dia 24 a 28
+
+TIMI, [2026.12.28 19:16]
+[ Foto ]
+
+TIMI, [2026.12.28 19:17]
+🎁 A felicidade de uma pessoa é alegria; a alegria de um grupo é calor!
+
+💐Convide os amigos à sua volta para partilhar os presentes de Natal e a alegria!
+
+❤️ Que a ternura da TIMI ilumine esta época festiva tão especial!
+
+Aline, [2026.12.28 19:20]
+Desde o dia 23, que quem acompanha o Bonchat, sabe que a empresa está de férias e volta a ativa amanhã 😳
+
+Gênero da Cruz, [2026.12.28 19:22]
+boa noite pessoal Timi
+
+Joana, [2026.12.28 19:30]
+eu sabia que iria ficar de ferias nos dias festivos. mas nao sabia que hoje iria ficar. nao estive no grupo este fim de semana. obrigada
+
+TIMI Mall — Administrador, [2026.12.28 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a78e54ce415c61be56202f379d81957de36e8b95241a5299bc983322119ac4b.png)
+[Contexto 2](../../assets/originals/66d2bc98e0a2cdfe3083425a3998832f10053d87fba8d35814212ccbeb4c8817.png)
+[Contexto 3](../../assets/originals/7a7da1d87a3472302709a7cb0018589f20cc8f8884c9fc1af01c7396172469aa.png)
+[Contexto 4](../../assets/originals/a4840ffcb2a75406b91079c6f6c48b52c4ecc88e2b32f12e3a4da63d2b8d6097.png)
+[Contexto 5](../../assets/originals/96484e953a27abf088aadddc925d1b535f924b54a3f3a2d3f24522dd7f2f8ff4.png)
+[Contexto 6](../../assets/originals/a2ac6b717920b7986f362c1a232fec352df8f92ea1b6a592f559eb8ad1e261b9.png)
+[Contexto 7](../../assets/originals/7f23c5b35bb8992401ba79f6bf54384a28e5dbd4a415671ad2e76fc02e1755e5.png)
+[Contexto 8](../../assets/originals/b1a303418ca02241d1523672c9d78e6cad460620a9a576a260a190b7e927b658.png)
+
