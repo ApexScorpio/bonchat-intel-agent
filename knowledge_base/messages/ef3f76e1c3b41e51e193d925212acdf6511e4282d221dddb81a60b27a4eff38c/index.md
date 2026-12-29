@@ -785,3 +785,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/606686f0cb7ff900646ad73f4a5e29fd616ddc75bb59ad3f0c231753dd268c5e.png)
 [Contexto 8](../../assets/originals/8e96fcece9aadd3f15eaad57896b4cbbf01838b451312d84ef03bb258d51244f.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b47d7817ca8a43384e07bf6c6e4617513fe8ca773839b1d3c4260e7167d7ea37.png)
+
+```text
+Francisco, [2026.12.28 20:03]
+[ Foto ]
+
+bruno silva, [2026.12.28 20:04]
+Boa noite
+
+Manuel, [2026.12.28 20:04]
+[ Foto ]
+
+Manuel, [2026.12.28 20:06]
+[ Foto ]
+
+Josi, [2026.12.28 20:06]
+alguém pode me tirar uma dúvida por favor?
+
+Manuel, [2026.12.28 20:06]
+[ Foto ]
+
+Júlia, [2026.12.28 20:06]
+[ Foto ]
+
+Júlia, [2026.12.28 20:06]
+Utilizei o capital e os rendimentos recebidos dos ténis desportivos para continuar a investir em novos produtos.
+
+Marquinhos95, [2026.12.28 20:07]
+Como assim?
+
+TIMI Mall — Administrador, [2026.12.28 20:09]
+Pode dizer-me qual é a sua dúvida.
+
+TIMI Mall — Administrador, [2026.12.28 20:10]
+Acho que ele deve ter recebido o capital dos ténis desportivos de 1800 USDT mais os rendimentos de 624 USDT e, por isso, continuou a investir 2200 USDT num novo produto.
+
+Cátia, [2026.12.28 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e96fcece9aadd3f15eaad57896b4cbbf01838b451312d84ef03bb258d51244f.png)
+[Contexto 2](../../assets/originals/e34243ca7b6ae99c74f99f1c8978bd0a6e8249f8840d83e591d03308a238eb7e.png)
+[Contexto 3](../../assets/originals/03e067a64eaec27139830300a7eb0bf18c78e52873e1ce2eb3a8e407776c1212.png)
+[Contexto 4](../../assets/originals/c9c1e07d845d38197f2791e671f546a69e20055e2365074c3968c43562c302c0.png)
+[Contexto 5](../../assets/originals/7ae0e41da306aa4038cc12bf236dea76e0c0e5e7656c91b36f592a8dc720c20a.png)
+[Contexto 6](../../assets/originals/1144430cd3fb9e123b94d4c3c83946248d80bc17af3c7d3651629075f796c8f8.png)
+[Contexto 7](../../assets/originals/90dcc1081ca47bfd8c6e662decae5b7577d21ff29453355ab387c99df767d00b.png)
+[Contexto 8](../../assets/originals/b47d7817ca8a43384e07bf6c6e4617513fe8ca773839b1d3c4260e7167d7ea37.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/1d2797c0cc659754608a64d0b831afbfa4677530d1b17082fdf06aacab2ac856.png)
+
+```text
+André, [2026.12.28 20:02]
+[ Foto ]
+
+Francisco, [2026.12.28 20:02]
+[ Foto ]
+
+Francisco, [2026.12.28 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 20:03]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 39 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Francisco, [2026.12.28 20:03]
+[ Foto ]
+
+bruno silva, [2026.12.28 20:04]
+Boa noite
+
+Manuel, [2026.12.28 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b47d7817ca8a43384e07bf6c6e4617513fe8ca773839b1d3c4260e7167d7ea37.png)
+[Contexto 2](../../assets/originals/8dd9de2235295f47529915ee31482f2fbc3626c6637f5bee5ba22d1f6dcc879a.png)
+[Contexto 3](../../assets/originals/a7ac89310514968ea7796487e8b05d7aa354d4815d4b33ae5c56e879e791ee30.png)
+[Contexto 4](../../assets/originals/0634024e63e6c865eff6289593620d2b0ba82b2a7c0c461b59edbf4109db436f.png)
+[Contexto 5](../../assets/originals/2fdbd217e2800b9b13201d95c9698a48582d143f9339cf7f93861c39b39c90ab.png)
+[Contexto 6](../../assets/originals/acdd4e5fee3da28aeb743c7b636b14b403758552465e4a34c6ffd549632a1a2b.png)
+[Contexto 7](../../assets/originals/55733a9b80d30fe6838601ab9541bc34bae302bb6a9030e9532d366c0e4e9291.png)
+[Contexto 8](../../assets/originals/1d2797c0cc659754608a64d0b831afbfa4677530d1b17082fdf06aacab2ac856.png)
+
