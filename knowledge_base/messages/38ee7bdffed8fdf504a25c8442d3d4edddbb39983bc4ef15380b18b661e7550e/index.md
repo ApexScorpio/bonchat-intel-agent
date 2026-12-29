@@ -13032,3 +13032,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d23084960950c7aa22c7032f7939665c5827eb4d470a9210a22b4d2829066603.png)
 [Contexto 8](../../assets/originals/cc3f22c7ed5471e61383ce11b46838aac1eb334d78c5914f672b19e62a5c8766.png)
 
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/09e9caf652a7f46af6960657ad528af30652cb45f9914766e20c4f3b74246614.png)
+
+```text
+Kamila, [2026.12.28 15:56]
+Boa tarde
+
+Mayeuris, [2026.12.28 15:56]
+Boa tarde 🌷
+
+liz, [2026.12.28 15:57]
+boa tarde
+
+Laura, [2026.12.28 15:57]
+boa tarde
+
+Diego Lopes, [2026.12.28 15:58]
+boa tarde
+
+Luís Palmilha, [2026.12.28 15:58]
+Ola
+
+Fénix Infinity, [2026.12.28 15:58]
+[ Foto ]
+
+Gonçalves, [2026.12.28 15:58]
+[ Foto ]
+
+Josi, [2026.12.28 15:59]
+timi Alexey
+
+mariocosta, [2026.12.28 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d0fd26dc781b6cccc65e66ad52caf58de9ac5653291133c98b3923e5cb69cd2.png)
+[Contexto 2](../../assets/originals/5c19a2231414aa52de4072fc5ebe7f4a07f5c65ba0e229f2ecf4036354bdaba2.png)
+[Contexto 3](../../assets/originals/a75a787d3a0ccd2ac8d2773c124050f45c2e42afd6aa6a6621435ce39c738ad8.png)
+[Contexto 4](../../assets/originals/7026db192bd958bee4ff919944bf492d068f65a8f2a76aa6882175daab6a3f79.png)
+[Contexto 5](../../assets/originals/a9773e176051851e7609e01847f17ad94e41db354663d531e72223c1ad314cce.png)
+[Contexto 6](../../assets/originals/e01b1ef3a06dcf06f2b1add52738bb2490f5e19746b6d6f5545df1395b45a4a7.png)
+[Contexto 7](../../assets/originals/2cf11ac7cd158c8368c62caf2da02729de94fed4e3670f6af8fe78ee90da23be.png)
+[Contexto 8](../../assets/originals/09e9caf652a7f46af6960657ad528af30652cb45f9914766e20c4f3b74246614.png)
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/506129e2119398d44b8ba2379d4c7f90dd2bc5076ef2da7529808352f7303a6b.png)
+
+```text
+Pandora, [2026.12.28 15:53]
+boa tarde!
+
+miss, [2026.12.28 15:53]
+[ Foto ]
+
+marisa, [2026.12.28 15:54]
+boa tar de
+
+miss, [2026.12.28 15:54]
+Bemvindo novo membro à minha equipa
+
+miss, [2026.12.28 15:55]
+[ Foto ]
+
+Kamila, [2026.12.28 15:56]
+Boa tarde
+
+Mayeuris, [2026.12.28 15:56]
+Boa tarde 🌷
+
+liz, [2026.12.28 15:57]
+boa tarde
+
+Laura, [2026.12.28 15:57]
+boa tarde
+
+Diego Lopes, [2026.12.28 15:58]
+boa tarde
+
+Luís Palmilha, [2026.12.28 15:58]
+Ola
+
+Fénix Infinity, [2026.12.28 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09e9caf652a7f46af6960657ad528af30652cb45f9914766e20c4f3b74246614.png)
+[Contexto 2](../../assets/originals/74a0892574e677d44633014150d41bd1ada213b16c81bd23dc3797ca04cb4d36.png)
+[Contexto 3](../../assets/originals/1f302d77539f637b3a4058eabe1ba5d43480ae2c2bd8ca2e1a4a15bcbadd4014.png)
+[Contexto 4](../../assets/originals/3d274530defba2812e10756bbf6b764f1618bc2cbe2419c7581bb84baa78f532.png)
+[Contexto 5](../../assets/originals/e306e4193e049081318656e7b45f2160f38756f69063c890484807135cc76566.png)
+[Contexto 6](../../assets/originals/142f317c86f2af66d4cc638940bfc832a1d3e5a9e6ee65aa0bfa0dcada46d6d6.png)
+[Contexto 7](../../assets/originals/4fde62355f5ef6b90e2bf6f58076687c721a568bb96c3421a2904d55a1d13a52.png)
+[Contexto 8](../../assets/originals/506129e2119398d44b8ba2379d4c7f90dd2bc5076ef2da7529808352f7303a6b.png)
+
