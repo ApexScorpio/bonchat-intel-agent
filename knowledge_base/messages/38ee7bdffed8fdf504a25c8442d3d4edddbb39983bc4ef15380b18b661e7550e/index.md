@@ -16367,3 +16367,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/409fe7471a8da7a9aa586dc8cad26dfd0483c2cc86d445cc483db67e78e7c778.png)
 [Contexto 8](../../assets/originals/d893230dbb898c384672ef4054b6da62aa264712502e42de74d986983fa7a1e2.png)
 
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/80258c43c556d5e23ac6acda5d82e6934a7c4be3fd5419770bddba1cedb1e59f.png)
+
+```text
+Geovanna, [2026.12.28 13:14]
+Obrigado 0.68
+
+Pedro Tiago, [2026.12.28 13:14]
+[ Foto ]
+
+Camila, [2026.12.28 13:14]
+[ Foto ]
+
+juh, [2026.12.28 13:14]
+0.14 obrigada
+
+Miguel, [2026.12.28 13:14]
+Muito obrigado TIMI pelo sorteio que ofereceu ganhei uma boa recompensa
+
+Mara, [2026.12.28 13:14]
+obrigada 😉
+
+Geovanna, [2026.12.28 13:14]
+Consegui pegar ainda
+
+Natalya 🌺, [2026.12.28 13:14]
+1.13
+
+Davi_MK, [2026.12.28 13:14]
+1.16
+
+paka, [2026.12.28 13:14]
+Resgatei 0,08 sim ganhei número do sorteio?
+
+nuñez, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d893230dbb898c384672ef4054b6da62aa264712502e42de74d986983fa7a1e2.png)
+[Contexto 2](../../assets/originals/ca85f66aa8dd0273d40dc22f97879b8c09f9704d7900c0a267429236668a13be.png)
+[Contexto 3](../../assets/originals/c7a545b8e8cd7485bc9a879adc11cfdd65a0013fb4cb48aaea3aa6d2dc09f8c0.png)
+[Contexto 4](../../assets/originals/9b1a9be90ae81d7d0b4de43a2173f26f3b28357c2c8ce04919e31e387a558663.png)
+[Contexto 5](../../assets/originals/72478c00240519a200a3e4be7ae6d0b999bba0ddc9bb0d8a8abd710c90407c7e.png)
+[Contexto 6](../../assets/originals/361ef59ac6eaf32a79031277708d991d6ec2fe5a7a15aaed3afae47a8687aaff.png)
+[Contexto 7](../../assets/originals/f24afed2597159bb9109fef19e9e0a492c98870942d72aeb74f1eade0ca9df94.png)
+[Contexto 8](../../assets/originals/80258c43c556d5e23ac6acda5d82e6934a7c4be3fd5419770bddba1cedb1e59f.png)
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/438229f3da0af1dc7255e1d32ddf0fe5a29c27020a76d7b1a841c3932d392d48.png)
+
+```text
+Miguel, [2026.12.28 13:14]
+[ Foto ]
+
+Cardoso, [2026.12.28 13:14]
+esgotado
+
+Azorianguy, [2026.12.28 13:14]
+[ Foto ]
+
+Geovanna, [2026.12.28 13:14]
+Obrigado 0.68
+
+Pedro Tiago, [2026.12.28 13:14]
+[ Foto ]
+
+Camila, [2026.12.28 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80258c43c556d5e23ac6acda5d82e6934a7c4be3fd5419770bddba1cedb1e59f.png)
+[Contexto 2](../../assets/originals/7b2b5dca5a24f84774d79ca7e79e7475ce28ab0ae7d9384df59400d81a389af1.png)
+[Contexto 3](../../assets/originals/26c913aff1cd324ae21754d202c0b1b47a7a9c46615b5ed9f4d7bc28620dfd21.png)
+[Contexto 4](../../assets/originals/1897407c0c793b381a4bffde84e553e3828dc9f1663ddab81a785b5c106ab90e.png)
+[Contexto 5](../../assets/originals/07f7a0431eacad5650259f8e965b08ba43aa48347f8e580a99a340a57d777c65.png)
+[Contexto 6](../../assets/originals/4c6f76699f1861992882658c4e877b8b4d30c5fbe769de42961ac9e6256a01a0.png)
+[Contexto 7](../../assets/originals/24803d2e5f1611b32236f8d638080f2a649b817f8c659d712a3c2a4fc23bc2bb.png)
+[Contexto 8](../../assets/originals/438229f3da0af1dc7255e1d32ddf0fe5a29c27020a76d7b1a841c3932d392d48.png)
+
