@@ -3499,3 +3499,92 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/62c80e6ff655e98e18f88ec8c80587f02e853c08b9ef81b7677400c70c150461.png)
 [Contexto 9](../../assets/originals/7b6e66e7cff12e0f15951bbae98608a6cfb002227265910df067b7fc8d860006.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/a899cea5370e89c24309dd7fc8f34bcbfa23668e9641f0cf554f0decebc0641e.png)
+
+```text
+Theodore, [2026.12.28 21:15]
+Além disso, todas as informações e regras das atividades devem basear-se nos anúncios oficiais da empresa no BonChat; aplicações de redes sociais de terceiros, como WhatsApp, Telegram, etc., não podem ser usadas como canais de publicação oficial de atividades da empresa.
+
+Theodore, [2026.12.28 21:16]
+Ultimamente voltei a ouvir pessoas a questionar que a empresa se mantém em funcionamento à custa de desenvolver constantemente novos membros. Já ouvi este tipo de afirmação muitas vezes e, no passado, costumava optar por não discutir. Mas espero que todos aprendam a pensar de forma independente, sem ouvir apenas o que os outros dizem, mas sim prestar atenção à situação real.
+
+Theodore, [2026.12.28 21:16]
+Todos podem olhar para a vossa própria equipa: quantos membros tem? Quantas pessoas entram todos os dias? E quantas pessoas submetem pedidos de levantamento e quantas efetivamente conseguem receber o dinheiro na conta?
+
+Theodore, [2026.12.28 21:17]
+Na verdade, muitas equipas têm dezenas de pessoas a fazer levantamentos todos os dias, mas querer desenvolver de forma estável um novo membro por dia já não é fácil. Se a empresa dependesse totalmente de andar sempre a recrutar pessoas para se manter, como é que se explica uma situação destas? Espero que todos reflitam seriamente com base na situação real que veem, em vez de serem facilmente influenciados pelo que se diz lá fora.
+
+Theodore, [2026.12.28 21:18]
+O que a empresa sempre defendeu é a aposta no setor real. Todos podem analisar isto através das lojas de experiência que têm vindo a abrir sucessivamente ultimamente.
+
+Theodore, [2026.12.28 21:19]
+[ Foto ]
+
+Theodore, [2026.12.28 21:19]
+A reunião de hoje à noite foi um pouco longa. A seguir vou enviar primeiro uma recompensa de sorte; todos podem recebê-la. O número terminado em 68 pode receber um perfume no valor de 50 dólares. Lembrem-se de tirar uma captura de ecrã e vir ter comigo para o receber.
+
+Theodore, [2026.12.28 21:20]
+Código da sorte: 014144
+
+Theodore, [2026.12.28 21:21]
+A seguir, vamos ver também as recompensas relacionadas com Elite SS e Elite S.
+
+Theodore, [2026.12.28 21:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b6e66e7cff12e0f15951bbae98608a6cfb002227265910df067b7fc8d860006.png)
+[Contexto 2](../../assets/originals/7b3c0387f41a813bcd01146a5096a719817420c6658ad60ae0adcb61d60fc683.png)
+[Contexto 3](../../assets/originals/d93a5c8c8390aee5a2ceeb792780e1f384685d8ebf0c54e4d733518cee7dded6.png)
+[Contexto 4](../../assets/originals/c9263d724640a8a9b238f87733a7de8b7ab2ee0f04678244215d76e6a5d86a04.png)
+[Contexto 5](../../assets/originals/15ecac9ebfc0fecdbff6f3c0bdfcefcaa1addb4a9ad7026a7d4ea34df6407820.png)
+[Contexto 6](../../assets/originals/6e3e8683f5f47140d17eea0ce2c7cc39ee12c397bf666bda9247b5671932ad76.png)
+[Contexto 7](../../assets/originals/a8a4549bcaebdadf712f7b487acac723685b38becb0358f5b26495bf291b8949.png)
+[Contexto 8](../../assets/originals/a899cea5370e89c24309dd7fc8f34bcbfa23668e9641f0cf554f0decebc0641e.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/0ae8a0e6d26a7a7ce1a0d55032f7929d2cb7da545c4f04891bb246730ed0edb9.png)
+
+```text
+Theodore, [2026.12.28 21:14]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+[ Foto ]
+
+Theodore, [2026.12.28 21:14]
+Se a outra pessoa concordar e estiver disposta a participar, podes fornecer a orientação necessária; se a outra pessoa tiver mais interesse na TIMI, também podes aproveitar para desenvolver a tua própria equipa e procurar parceiros com os mesmos objetivos.
+
+Theodore, [2026.12.28 21:14]
+Lembrem-se: a comunicação proativa é o primeiro passo; apresentar com paciência e explicar com verdade é o essencial. Não forcem ninguém a participar nem apresentem os rendimentos previstos como garantia. Deixem que cada amigo decida por si próprio depois de compreender plenamente.
+
+Theodore, [2026.12.28 21:15]
+Além disso, todas as informações e regras das atividades devem basear-se nos anúncios oficiais da empresa no BonChat; aplicações de redes sociais de terceiros, como WhatsApp, Telegram, etc., não podem ser usadas como canais de publicação oficial de atividades da empresa.
+
+Theodore, [2026.12.28 21:16]
+Ultimamente voltei a ouvir pessoas a questionar que a empresa se mantém em funcionamento à custa de desenvolver constantemente novos membros. Já ouvi este tipo de afirmação muitas vezes e, no passado, costumava optar por não discutir. Mas espero que todos aprendam a pensar de forma independente, sem ouvir apenas o que os outros dizem, mas sim prestar atenção à situação real.
+
+Theodore, [2026.12.28 21:16]
+Todos podem olhar para a vossa própria equipa: quantos membros tem? Quantas pessoas entram todos os dias? E quantas pessoas submetem pedidos de levantamento e quantas efetivamente conseguem receber o dinheiro na conta?
+
+Theodore, [2026.12.28 21:17]
+Na verdade, muitas equipas têm dezenas de pessoas a fazer levantamentos todos os dias, mas querer desenvolver de forma estável um novo membro por dia já não é fácil. Se a empresa dependesse totalmente de andar sempre a recrutar pessoas para se manter, como é que se explica uma situação destas? Espero que todos reflitam seriamente com base na situação real que veem, em vez de serem facilmente influenciados pelo que se diz lá fora.
+
+Theodore, [2026.12.28 21:18]
+O que a empresa sempre defendeu é a aposta no setor real. Todos podem analisar isto através das lojas de experiência que têm vindo a abrir sucessivamente ultimamente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a899cea5370e89c24309dd7fc8f34bcbfa23668e9641f0cf554f0decebc0641e.png)
+[Contexto 2](../../assets/originals/9966b90fcf7cbe722bf417b42a5e739bfd467dd11324a02eb0e6a4ec34b6ab11.png)
+[Contexto 3](../../assets/originals/72b292d1f860e2305ca1b31719ca0012e8ed0021be438e90a0f72fe60d83415b.png)
+[Contexto 4](../../assets/originals/bf1019a73e1b0bcadfa6974565b9cadf628ca9eb361b9dcb8c1c0263c250aa50.png)
+[Contexto 5](../../assets/originals/4f1475f9ffed131e3b6149d14177768cf2876e763e10afbdcfc5c6c2284e3a00.png)
+[Contexto 6](../../assets/originals/90b471cb98bf3043663f9ec5f6a50dd5ecbbde1e5bc87ab311b9d8340024d319.png)
+[Contexto 7](../../assets/originals/99088f67546cfdbfe7b2fea1a297e9d62a80aaf35e572acebe845c995d586fa3.png)
+[Contexto 8](../../assets/originals/0ae8a0e6d26a7a7ce1a0d55032f7929d2cb7da545c4f04891bb246730ed0edb9.png)
+
