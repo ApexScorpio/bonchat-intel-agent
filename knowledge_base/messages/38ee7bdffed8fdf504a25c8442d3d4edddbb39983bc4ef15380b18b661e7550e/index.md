@@ -12043,3 +12043,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e8518ddb3c3edd1679553197dea508df81844495ff7f6a8168283cdee6213ec.png)
 [Contexto 8](../../assets/originals/fe20765f07cd0c849682f584ac3b12bef4f4d4309d1e73be0183ec17273c61a1.png)
 
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/57dbafc30653ab9a8986cef6d80183677b6d28bcd390a37c2489efa0080e7893.png)
+
+```text
+iris, [2026.12.28 16:05]
+C
+
+Mayeuris, [2026.12.28 16:05]
+d
+
+Meire, [2026.12.28 16:05]
+A
+
+thays, [2026.12.28 16:05]
+D
+
+Selma Paz, [2026.12.28 16:05]
+C
+
+Tiago, [2026.12.28 16:05]
+D
+
+edivana, [2026.12.28 16:05]
+D
+
+luisa, [2026.12.28 16:05]
+D
+
+Erig Salomao, [2026.12.28 16:05]
+D
+
+Sónia Leal assistente, [2026.12.28 16:05]
+A
+
+Almeida, [2026.12.28 16:05]
+A
+
+Karla, [2026.12.28 16:05]
+D
+
+Cristiano Costa, [2026.12.28 16:05]
+A
+
+Ana, [2026.12.28 16:05]
+A
+
+Almeida, [2026.12.28 16:05]
+a
+
+Raphael Finotti, [2026.12.28 16:05]
+A e D
+
+Pedro, [2026.12.28 16:05]
+CD
+
+Wellington, [2026.12.28 16:05]
+a
+
+Carlos, [2026.12.28 16:05]
+A
+
+susana, [2026.12.28 16:05]
+d
+
+Leticia, [2026.12.28 16:05]
+A
+
+Diego Lopes, [2026.12.28 16:05]
+D
+
+Amanda, [2026.12.28 16:05]
+D
+
+Calebe, [2026.12.28 16:05]
+D
+
+Bruno, [2026.12.28 16:05]
+Abcd
+
+Célia, [2026.12.28 16:05]
+d
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe20765f07cd0c849682f584ac3b12bef4f4d4309d1e73be0183ec17273c61a1.png)
+[Contexto 2](../../assets/originals/036654cf0df1b25eee5e8da9e4fbafbf911997ea84ebd2b5a2afeaabfbf7a152.png)
+[Contexto 3](../../assets/originals/cfd831d81b0e89d0c3f7e9aa24ce4b120c3fee37e286e372fec89260f0cb0b2e.png)
+[Contexto 4](../../assets/originals/11f5f7bf6e52388f1d32096e1f2cc3554f0983993d687f71b73755b41c5827b2.png)
+[Contexto 5](../../assets/originals/28dcca1fd9a0319f706bd648f2d00e3f8641ecec765f2844cf8e9e1fea90583e.png)
+[Contexto 6](../../assets/originals/d5447017f6b03e820a56a9664b6b25f13ba442348b6a8ed37f761b6c09a3439b.png)
+[Contexto 7](../../assets/originals/320e9187e3cf2f625aaabf6906c390b1e395beefcee75c15f7d75159d38dd63a.png)
+[Contexto 8](../../assets/originals/57dbafc30653ab9a8986cef6d80183677b6d28bcd390a37c2489efa0080e7893.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/27bbaf971f58c84fb95269bcdef6c2bbc329b7189a732e15c9cb5696b4000923.png)
+
+```text
+Jéssica Ramos, [2026.12.28 16:05]
+excelente
+
+Le, [2026.12.28 16:05]
+Excelente oportunidade de ganhar dinheiro
+
+Manoel, [2026.12.28 16:05]
+bom investimento
+
+PADRINHO, [2026.12.28 16:05]
+Foi muito boa so que eu oico dizer que nao precisam de investidores
+
+TIMI, [2026.12.28 16:05]
+Muito obrigado pela interação de todos. Sabemos que todos entram na TIMI para ganhar um rendimento extra estável.
+
+TIMI, [2026.12.28 16:05]
+Se o seu salário mensal fosse de 1.000 euros e pudesse obter 624 USDT = 584 euros de rendimento disponível adicional, como iria organizar esse dinheiro?
+
+TIMI, [2026.12.28 16:05]
+A. Pagar as despesas diárias da família?
+B. Preparar um presente para a família?
+C. Organizar uma viagem em família?
+D. Guardar como garantia para o futuro?
+
+Ferr.:, [2026.12.28 16:05]
+D
+
+Neves, [2026.12.28 16:05]
+C
+
+pardal, [2026.12.28 16:05]
+A
+
+Estevam, [2026.12.28 16:05]
+A
+
+Alex, [2026.12.28 16:05]
+D
+
+iris, [2026.12.28 16:05]
+C
+
+Mayeuris, [2026.12.28 16:05]
+d
+
+Meire, [2026.12.28 16:05]
+A
+
+thays, [2026.12.28 16:05]
+D
+
+Selma Paz, [2026.12.28 16:05]
+C
+
+Tiago, [2026.12.28 16:05]
+D
+
+edivana, [2026.12.28 16:05]
+D
+
+luisa, [2026.12.28 16:05]
+D
+
+Erig Salomao, [2026.12.28 16:05]
+D
+
+Sónia Leal assistente, [2026.12.28 16:05]
+A
+
+Almeida, [2026.12.28 16:05]
+A
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6959a62172828cb20db7bb0eeb940384a038b00a7952c6b7b6161c469918d561.png)
+[Contexto 2](../../assets/originals/840067d0e74ebfb9076944b65902041cee3563b23f0f741f88637542fd9fda7c.png)
+[Contexto 3](../../assets/originals/76bfcb15beb9c2c020bf8ab596a46c7366014de5e34f28b0ecb9fda5c75d5ec0.png)
+[Contexto 4](../../assets/originals/6d3eae35177919e070597bcdba957c7bc8960945f6750de348f1375f607cd379.png)
+[Contexto 5](../../assets/originals/e93ffb290e918144a6abb8c42eff584eccdcf6311ad38a6b1f76bc7959a7be7e.png)
+[Contexto 6](../../assets/originals/1709d72c4ed34372ab7ea7aca274ed648170648f89583070ec8172179f075bc9.png)
+[Contexto 7](../../assets/originals/e3b12be33312deae3a14ca6d5fdf08899dfb09fe01f6c544ddcb5c8dddcf3a3b.png)
+[Contexto 8](../../assets/originals/27bbaf971f58c84fb95269bcdef6c2bbc329b7189a732e15c9cb5696b4000923.png)
+
