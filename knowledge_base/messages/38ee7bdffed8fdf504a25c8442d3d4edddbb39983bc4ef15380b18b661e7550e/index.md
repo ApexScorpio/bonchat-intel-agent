@@ -14245,3 +14245,77 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/7403b4d1dca9fb4844539fb415b2b738993be44c19cd017ffe06f36afa7b7c28.png)
 [Contexto 9](../../assets/originals/61760e3decfb9fa5d1ad2dfcfe1fb7934476013639e02a4d770696f2036e1a14.png)
 
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/cb827178f8d879deff82c672f753ba900542ab3dd5023ec893d8b9f03d930760.png)
+
+```text
+Dylan M70🇪🇬, [2026.12.28 14:33]
+[ Foto ]
+
+LOURDINHA, [2026.12.28 14:35]
+[ Foto ]
+
+marilene, [2026.12.28 14:36]
+[ Vídeo ]
+
+Cristina, [2026.12.28 14:37]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.28 14:39]
+Dia do Natal com muita paz no coração, muito amor e gratidão a Deus primeiramente.
+Realizamos mais um ano de Natal solidário em Moçambique 🇲🇿,
+Um das melhores coisas que faço na minha vida é quando cumprimos missões, esse Natal solidário teve a participação da empresa TIMI 💚
+Toda a minha gratidão ao meu marido Rui Raimundo ( Parceiro TIMI ) que como todos os anos, abraça essa causa comigo, esse ano foi com a ajuda da TIMI 🙌🏽.
+Com certeza fez toda a diferença  na vida de centenas de crianças.
+Que Deus em sua infinita misericórdia abençoe esse povo tão sofrido 🙏🏼
+
+
+
+#africa #mocambique #natalsolidario #timi #jesus
+
+Raquel Raimundo, [2026.12.28 14:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61760e3decfb9fa5d1ad2dfcfe1fb7934476013639e02a4d770696f2036e1a14.png)
+[Contexto 2](../../assets/originals/9710f1689855f591da21b87ceffc85502ff6aa0053bb7174b15202253279c2ef.png)
+[Contexto 3](../../assets/originals/b13fe6cc213928aa49db0d46e2cb5e9e30268b21b24bb3d0105358fb93d31811.png)
+[Contexto 4](../../assets/originals/707657ffc8e3c008c5069195719e1649f0f2c6bfa249cb995270bf1ab11f8776.png)
+[Contexto 5](../../assets/originals/529737ae99df3a3863b14c66a70f3a6f5c60abb0838d1930f1f9a63223d397b6.png)
+[Contexto 6](../../assets/originals/ce892ad7bab516b2c12dde154e105b3cd78a49a99b0d19a3d48143c939425ba6.png)
+[Contexto 7](../../assets/originals/5d7da48732443118ecc6f5dde4c88e82b6daf45f280dcc2de6857b64640d7a37.png)
+[Contexto 8](../../assets/originals/cb827178f8d879deff82c672f753ba900542ab3dd5023ec893d8b9f03d930760.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/9ef465a8e172e5d944b6b02344041da11ae9397d8b60548b1501bfd53d4b1214.png)
+
+```text
+Rafael Reis, [2026.12.28 14:32]
+[ Foto ]
+
+Paula Ferreira, [2026.12.28 14:33]
+[ Foto ]
+
+Dylan M70🇪🇬, [2026.12.28 14:33]
+[ Foto ]
+
+LOURDINHA, [2026.12.28 14:35]
+[ Foto ]
+
+marilene, [2026.12.28 14:36]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb827178f8d879deff82c672f753ba900542ab3dd5023ec893d8b9f03d930760.png)
+[Contexto 2](../../assets/originals/50d8c79d34e3caaaaec357982d129634cc2c4f3883728d94f4ed23c7cb8f0cd0.png)
+[Contexto 3](../../assets/originals/f064d3dbf6d56e14dcff461a68f04c8722c9fd1a80b01d6185e4f5cac8073c91.png)
+[Contexto 4](../../assets/originals/fee3b1779e2b89c13caab3c7da73e3840da213928e20b7f08f68b986e541a11b.png)
+[Contexto 5](../../assets/originals/bf611bfef08582006fbfefac475000a13abfc7b8a775d7ead2c6af74226bcfcf.png)
+[Contexto 6](../../assets/originals/fbb6baf4f91216e9385461d2c97b627c31e665049b4d499d269f4b3d9f51a723.png)
+[Contexto 7](../../assets/originals/ceac2ec7cd0f89daf799857225548136746924c54530d0fe63092d9716bbef11.png)
+[Contexto 8](../../assets/originals/9ef465a8e172e5d944b6b02344041da11ae9397d8b60548b1501bfd53d4b1214.png)
+
