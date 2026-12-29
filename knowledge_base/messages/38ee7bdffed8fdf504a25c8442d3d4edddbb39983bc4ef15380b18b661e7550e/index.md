@@ -18691,3 +18691,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c46eb8da0b316bf686522606a201f8bc41fb67fb7c1b108551d13260dab37115.png)
 [Contexto 8](../../assets/originals/822cf6de9f94c0f10f5f3acfe8b5e28a5fa9d93c8e9b59c11673d73ee0a41b67.png)
 
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/b260c335572c32fa9661d879b55bfd124d53fb8ca2f2114f971135cd5db2379b.png)
+
+```text
+sofia, [2026.12.28 13:06]
+[ Foto ]
+
+Neusa, [2026.12.28 13:06]
+Usdt
+
+OLIM, [2026.12.28 13:06]
+dinheiro
+
+camelia, [2026.12.28 13:06]
+muito bom
+
+Nuno Ferreira, [2026.12.28 13:06]
+[ Foto ]
+
+Azorianguy, [2026.12.28 13:06]
+gostavo de Voce parar de EU FICA esgotado today ves no dia
+
+Mary B., [2026.12.28 13:06]
+dinheiro
+
+Jessica, [2026.12.28 13:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/083304149ab1dab15ebe96b8e388b9902e610858499c88745ea62716dc4c63df.png)
+[Contexto 2](../../assets/originals/36626d9868b2d7b750f101719f3cadf41c8ca3e5b4178c45874254d3812a22f4.png)
+[Contexto 3](../../assets/originals/02fe6cb6dfb85d4c768f57ae3917b95c6f06b08ff7d4d1553269c4266c665a38.png)
+[Contexto 4](../../assets/originals/3815355eb68d73ae2f10dce1126007724dc2c1849ef32b3a5699255e9bda01df.png)
+[Contexto 5](../../assets/originals/559dfe135167aa168f5a82f0faf80896b06960615faae9dfaa20441cadbb53d7.png)
+[Contexto 6](../../assets/originals/a297485ab435cfe523382ef666c59f646fb9d4bbba43ad4f49f6269bb0d30a76.png)
+[Contexto 7](../../assets/originals/ad0f5f38d134cbb37471b47b9b909d51fb477227c7ac0ee0970bf7482138f521.png)
+[Contexto 8](../../assets/originals/b260c335572c32fa9661d879b55bfd124d53fb8ca2f2114f971135cd5db2379b.png)
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/a1fc27fd72df623e7ee7ab0389dde55b2730560fd53a6297bdeda2319966b68a.png)
+
+```text
+clara, [2026.12.28 13:05]
+[ Foto ]
+
+Karyn, [2026.12.28 13:06]
+USDT
+
+Yolanda, [2026.12.28 13:06]
+subir para agente 1
+
+António Gomes, [2026.12.28 13:06]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT
+
+Levi, [2026.12.28 13:06]
+a equipe em Belém tbm merece um prêmio
+
+MBarber, [2026.12.28 13:06]
+Alexey
+
+Madalena, [2026.12.28 13:06]
+20000USDT
+
+sofia, [2026.12.28 13:06]
+[ Foto ]
+
+Neusa, [2026.12.28 13:06]
+Usdt
+
+OLIM, [2026.12.28 13:06]
+dinheiro
+
+camelia, [2026.12.28 13:06]
+muito bom
+
+Nuno Ferreira, [2026.12.28 13:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e666e35f58d6a85252c8986ebc3f7605deaf4120840f53ffec8c0f27499e41c3.png)
+[Contexto 2](../../assets/originals/f37e9a24b78a70ac683c5219f50a772312d862ce21bb601eaa3cae3d53fc95ea.png)
+[Contexto 3](../../assets/originals/41020066117d6ef8b9dd1b238729c537ebb29d84ac00ca1563bafc6d2ff4b6cb.png)
+[Contexto 4](../../assets/originals/278fec6ef3cf6028676a8d66a68d1d47aab17368dc02414945c4d9c6e3e806ae.png)
+[Contexto 5](../../assets/originals/a52ceeaf5d2e7686ef246368267edb88db9e14be7b50d55fa8b7226dd526376d.png)
+[Contexto 6](../../assets/originals/53016547d142353965487500b9e7fd7d834dbb6631111a7cf0c7087005a15bde.png)
+[Contexto 7](../../assets/originals/69f08953525c1f9e59db4d7a80858ac54b78fbd385fb1b0e4a93e6dd8376eed3.png)
+[Contexto 8](../../assets/originals/a1fc27fd72df623e7ee7ab0389dde55b2730560fd53a6297bdeda2319966b68a.png)
+
