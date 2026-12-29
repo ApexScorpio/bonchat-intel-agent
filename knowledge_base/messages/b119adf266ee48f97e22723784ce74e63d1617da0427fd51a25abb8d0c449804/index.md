@@ -2156,3 +2156,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/688832933cb50f5ebb705aca9e4e451de3b8cb060613e032f6081af4b63321f0.png)
 [Contexto 8](../../assets/originals/d6071402ff461e9b54b6d7eb8f2596b5d4343b67b377f083a1edb552d146731e.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/e467ac98ab9863c6c5e22d3329653d62dfaef074941259253c5a36a91aa16600.png)
+
+```text
+Victor De Avila, [2026.12.28 21:21]
+[ Foto ]
+
+thay, [2026.12.28 21:21]
+[ Vídeo ]
+
+thay, [2026.12.28 21:21]
+Partilhem nos status
+
+flavia, [2026.12.28 21:22]
+956751
+
+Guilherme, [2026.12.28 21:22]
+Boa noite
+
+rute chagas, [2026.12.28 21:22]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 21:23]
+Muito obrigado! Não sei de onde você tirou esse código, mas consegui resgatar!!!
+
+Tiago, [2026.12.28 21:23]
+esgotou
+
+flavia, [2026.12.28 21:23]
+Theodore mandou
+
+edmar, [2026.12.28 21:23]
+Teodoro postou no G35 agora gostei pq ele travou tds pegaram
+
+Micaela Meireles, [2026.12.28 21:24]
+@flavia mas não era pra colocar aqui
+
+flavia, [2026.12.28 21:24]
+da reunião arca de Noé NO 35
+
+cheila, [2026.12.28 21:24]
+O meu não dá ? Como faço ?
+
+Gouveia, [2026.12.28 21:24]
+esgotou
+
+Lisa, [2026.12.28 21:24]
+Esgotou
+
+Victor De Avila, [2026.12.28 21:24]
+Aguarda o próximo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6071402ff461e9b54b6d7eb8f2596b5d4343b67b377f083a1edb552d146731e.png)
+[Contexto 2](../../assets/originals/d2a82cd44b9d133b4fc036984302f2dfdee8f4d79e43517aa3feeffface39464.png)
+[Contexto 3](../../assets/originals/2e253d8253d65505e284c020848275d739bfb37f4694b804ea1a390f7454a850.png)
+[Contexto 4](../../assets/originals/2bc8a3afad8e6fb164acbf6c1dbc26b0f9eec3f3fba878a0e47efdf994bf183a.png)
+[Contexto 5](../../assets/originals/288781ab3290fa31f20d1651be657f8a5e4664f37d6eeffc09f6fb104ecffef8.png)
+[Contexto 6](../../assets/originals/cb04814ec4b5c5a90e81da275a0fa96dabb368bea02955d6433f444773a314e4.png)
+[Contexto 7](../../assets/originals/7bbd7ca2684ea8f414b00878239e145be095bee2a4367b1c966894ee4c40a1f7.png)
+[Contexto 8](../../assets/originals/46d1e3d7557bb369bfc4108c89ba5a6d85d5b1bb18e8b4c8f4ff43e0e561208d.png)
+[Contexto 9](../../assets/originals/e467ac98ab9863c6c5e22d3329653d62dfaef074941259253c5a36a91aa16600.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/677e1a3ddeb2520f3477a73294c0942e001636a7077d3866653e6cf2624455a5.png)
+
+```text
+Francisco, [2026.12.28 21:18]
+onde está esse grupo 68?
+
+bruno silva, [2026.12.28 21:18]
+presente
+
+Eunice, [2026.12.28 21:18]
+É normal não estares porque gestores diferentes têm grupos diferentes
+
+edmar, [2026.12.28 21:19]
+estou aqui em
+
+Pedro Tomas, [2026.12.28 21:19]
+estamos na reunião do melhor gestor do ano
+
+Rita, [2026.12.28 21:19]
+Onde e o grupo
+
+kenia semedo, [2026.12.28 21:20]
+estou aqui boa noite
+
+thay, [2026.12.28 21:20]
+Grupo 13
+
+Victor De Avila, [2026.12.28 21:21]
+[ Foto ]
+
+thay, [2026.12.28 21:21]
+[ Vídeo ]
+
+thay, [2026.12.28 21:21]
+Partilhem nos status
+
+flavia, [2026.12.28 21:22]
+956751
+
+Guilherme, [2026.12.28 21:22]
+Boa noite
+
+rute chagas, [2026.12.28 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e467ac98ab9863c6c5e22d3329653d62dfaef074941259253c5a36a91aa16600.png)
+[Contexto 2](../../assets/originals/23dd8d831d3988b2019d8f2a0574c44027d6a1b0ca5f12b2c3134205fdd167c2.png)
+[Contexto 3](../../assets/originals/ed5971086a1cb034f27e8ee071b38d966014ecbf57d7c267180777a1f7c9a2cf.png)
+[Contexto 4](../../assets/originals/528051752de7a9bd3a0213189a71df8909f6db20890b0ffa84c971dc56449926.png)
+[Contexto 5](../../assets/originals/fc6101de1d2a3acc6e7e87ca1ce52e9f9d2ba231b2bb6b2300a1bff5efddc59c.png)
+[Contexto 6](../../assets/originals/b9e466b8417cabeb89df7bc50345243c87ac6e322d33fb0a35a69aaa436fbb90.png)
+[Contexto 7](../../assets/originals/e8c4a68d8fadc2df7de17860caaf9dae4d71cc42f9df18f1d7616445d226b52d.png)
+[Contexto 8](../../assets/originals/677e1a3ddeb2520f3477a73294c0942e001636a7077d3866653e6cf2624455a5.png)
+
