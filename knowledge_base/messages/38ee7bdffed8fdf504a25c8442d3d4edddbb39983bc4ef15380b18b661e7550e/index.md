@@ -12398,3 +12398,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbf841fa5fbd5ad2fe01cbc16d379f73feb1a2c300b1fac715e07557b87682b4.png)
 [Contexto 8](../../assets/originals/e89aa01e53d2cf8971dfb3ef11cd02eb6962270a80df65fb60938e6a93bc3d86.png)
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/227b21c587c336234506dc9aac71713724c71da0be0281ac3fcb58a79d37bd02.png)
+
+```text
+Neves, [2026.12.28 16:03]
+[ Foto ]
+
+TIMI, [2026.12.28 16:03]
+Acredito que todos ainda se lembram: quando o gestor vos apresentou a atividade dos ténis de fibra de carbono, a apresentação da atividade mencionava:
+
+TIMI, [2026.12.28 16:03]
+Valor de compra: 600 USDT
+Ciclo do produto: 15 dias
+Rendimento: 208 USDT
+Limite de compra: 3 vezes por pessoa.
+
+TIMI, [2026.12.28 16:04]
+Quando tomou conhecimento desta atividade pela primeira vez, qual foi a sua primeira reação?
+
+valerio Rosario Vaz, [2026.12.28 16:04]
+Alegria
+
+iris, [2026.12.28 16:04]
+comprei logo
+
+Dias, [2026.12.28 16:04]
+alegria
+
+susana, [2026.12.28 16:04]
+que pena não ter dinheiro
+
+Sofia Pinto, [2026.12.28 16:04]
+Alegria
+
+Nicoly, [2026.12.28 16:04]
+tenho pouco tempo de empresa.  nao me lembro
+
+Vanessa Cardoso, [2026.12.28 16:04]
+não ter dinheiro
+
+Manzoni, [2026.12.28 16:04]
+Ancioso
+
+Marcia, [2026.12.28 16:04]
+que o juros era muito bom
+
+Ana Silva, [2026.12.28 16:04]
+admiração surpresa alegria
+
+Edu, [2026.12.28 16:04]
+alegria
+
+Fénix Infinity, [2026.12.28 16:04]
+Achei uma excelente oportunidade para se ganhar um bom dinheiro.
+
+Neves, [2026.12.28 16:04]
+uma boa vamos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e89aa01e53d2cf8971dfb3ef11cd02eb6962270a80df65fb60938e6a93bc3d86.png)
+[Contexto 2](../../assets/originals/55dc3362773448d4bbc3e3b682431ab8d70d963ca295d2b96b3dab056e964e5a.png)
+[Contexto 3](../../assets/originals/55d385d6c7e8547828677199850e3943d9d9d0f6e3d74c2aecac54990c544f3d.png)
+[Contexto 4](../../assets/originals/6c32b07ccd1604719696496666c3fa7926e626780fb167d505dcd5b9884dc566.png)
+[Contexto 5](../../assets/originals/dae7aad680a9ed66936c27c9cddd2e56e0915f815149e0fa9ea12f50f261db4b.png)
+[Contexto 6](../../assets/originals/6283a636487a8e9954bde2257b32d14794814249bcde24455abf94f3ca0c428f.png)
+[Contexto 7](../../assets/originals/f967a2860f34b463b7d41446b27d62063cb8af24341cc4a3c15ededb2eba3bc6.png)
+[Contexto 8](../../assets/originals/227b21c587c336234506dc9aac71713724c71da0be0281ac3fcb58a79d37bd02.png)
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/5bfd270cf0e42e2d74825ba9a56287dbd334c412ec1f9e187decdc1f87c1efc0.png)
+
+```text
+paka, [2026.12.28 16:03]
+[ Foto ]
+
+Nini, [2026.12.28 16:03]
+investimento
+
+Daya, [2026.12.28 16:03]
+[ Foto ]
+
+Tiago, [2026.12.28 16:03]
+@Ferr.: o melhor gestor
+
+Daya, [2026.12.28 16:03]
+obrigada James 🙏
+
+Neves, [2026.12.28 16:03]
+[ Foto ]
+
+TIMI, [2026.12.28 16:03]
+Acredito que todos ainda se lembram: quando o gestor vos apresentou a atividade dos ténis de fibra de carbono, a apresentação da atividade mencionava:
+
+TIMI, [2026.12.28 16:03]
+Valor de compra: 600 USDT
+Ciclo do produto: 15 dias
+Rendimento: 208 USDT
+Limite de compra: 3 vezes por pessoa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95e4e4aba71aa0e9fc80b3617bec67678c3416415f0218a701f4ed5aec520c0a.png)
+[Contexto 2](../../assets/originals/de6913c368ea9b6005e6833cb216b2ac9424ac406c2ff82f69d2b09c26b7d1fd.png)
+[Contexto 3](../../assets/originals/000ceaee94be3ef060a47f63634cf67cf7513ae77e9d7879c893b0064a95d2d0.png)
+[Contexto 4](../../assets/originals/76d46c3e7d7d2696bcbcceeb45324c269a1e24a147019a318fdeaf53d0b787e6.png)
+[Contexto 5](../../assets/originals/3cb0f37d015e999c44bff1aedc52e284576816ac0a9db5fb96eeafbe7705800b.png)
+[Contexto 6](../../assets/originals/95ba4b7ba5d45cfecbdb4a8a37a6cd5d0aa24e789252828c962199b417e60619.png)
+[Contexto 7](../../assets/originals/98c7fb3e3499c20e93f5d6a573cec12156cc8037bcbe39f243413c1fc1e773e7.png)
+[Contexto 8](../../assets/originals/5bfd270cf0e42e2d74825ba9a56287dbd334c412ec1f9e187decdc1f87c1efc0.png)
+
