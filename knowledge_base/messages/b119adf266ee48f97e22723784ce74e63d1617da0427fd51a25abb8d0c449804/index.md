@@ -7907,3 +7907,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9bc8747794acefd4b57188250462f5b54ae7daddc41226df7c844ed3854fa090.png)
 [Contexto 8](../../assets/originals/0d8b1e49f0990adabbc644ba2cddab13e8f3f9d13a8c892a851543d892befe16.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/02ea6a4e365ba4b7f0530e2a2ee785f70583e7fb679cce1e0136f0bc0c8dbd95.png)
+
+```text
+juh, [2026.12.28 16:38]
+[ Foto ]
+
+PROSPERA, [2026.12.28 16:39]
+Fez dia 18 e caiu hj?
+
+Tiago, [2026.12.28 16:40]
+caiu na quarta-feira
+
+Edgar, [2026.12.28 16:43]
+devido a publicarem coisas que talvez não seja exencial no grupo tem pessoas que não consegues resgatar os códigos.
+
+Nathan, [2026.12.28 16:44]
+[ Foto ]
+
+Nathan, [2026.12.28 16:45]
+Recebi a recompensa dos 10USDT por conta do código da sorte😃
+
+Danila, [2026.12.28 16:45]
+Boa tarde timi
+
+Evy, [2026.12.28 16:45]
+Boa tarde
+
+Francisca, [2026.12.28 16:49]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2e421ece2261a59f8cf352a157a78058b271da57974cd82fe5218714b93cdbe.png)
+[Contexto 2](../../assets/originals/d90e5efe5060b4056d2bac79825d54e236a66c3e0c29d503df8c680bc90e4c5a.png)
+[Contexto 3](../../assets/originals/2996355ca0dcd7c47fc3a7b5a68d937b8452abc29022d3c278b0e8e87e41cc6d.png)
+[Contexto 4](../../assets/originals/1b5018327e8e7f29342467fc22f4514489fcdb9ce31a5a2994fe038ece0308aa.png)
+[Contexto 5](../../assets/originals/2808084e6b423947ff19dc79add2567ae7536e34a95145c728d26d6729777abb.png)
+[Contexto 6](../../assets/originals/28dfaca485f6c8b0cb035dcbd42a667c1495b91734685434db6a8815272ca8df.png)
+[Contexto 7](../../assets/originals/08aabaa5fabd02798a0a5b0fe6178df5e5a6ff3a1f558df94f8ab1b4ddc7ae58.png)
+[Contexto 8](../../assets/originals/02ea6a4e365ba4b7f0530e2a2ee785f70583e7fb679cce1e0136f0bc0c8dbd95.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/04969f4f4ecfe7b3e2beb0a09303af526520154faa34f67bdc6c1a26b6fdf4ad.png)
+
+```text
+Karyn, [2026.12.28 16:38]
+👏👏👏👏
+
+Tiago, [2026.12.28 16:38]
+[ Foto ]
+
+Susanna, [2026.12.28 16:38]
+Sou a Susanna e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, iPhone 18
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Tiago, [2026.12.28 16:38]
+mais saque realizado com sucesso, obrigado TIMI
+
+Azorianguy, [2026.12.28 16:38]
+[ Arquivo : VID_20261218_142451.mp4 ]
+
+Azorianguy, [2026.12.28 16:38]
+my finance office here in Sao Jorge island will soon open
+
+juh, [2026.12.28 16:38]
+[ Foto ]
+
+PROSPERA, [2026.12.28 16:39]
+Fez dia 18 e caiu hj?
+
+Tiago, [2026.12.28 16:40]
+caiu na quarta-feira
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02ea6a4e365ba4b7f0530e2a2ee785f70583e7fb679cce1e0136f0bc0c8dbd95.png)
+[Contexto 2](../../assets/originals/840caf05a6252455b1891cd400306d3ec2c7b61b81512c94bc25b64d84c5a469.png)
+[Contexto 3](../../assets/originals/f5608b1637f2b1fff892e0973cad1e103731f31a75cdbf295d34e8120d0a63db.png)
+[Contexto 4](../../assets/originals/aa71b53aed845e24f030082aed4773c96279ec9fbba091db8effe7113aa8d007.png)
+[Contexto 5](../../assets/originals/3676eb3c7a7564d70846841aaf2675ee2c03206875e42df79a718dbc8a4d69a5.png)
+[Contexto 6](../../assets/originals/168a29da2f45b388983c5311c0dcc29923342c5b16fc6e5778bcb132388b2b7d.png)
+[Contexto 7](../../assets/originals/cabc30b3761892b85cca75591e7e606c74f766c6fdfc2a9ffc13471fff554f7a.png)
+[Contexto 8](../../assets/originals/04969f4f4ecfe7b3e2beb0a09303af526520154faa34f67bdc6c1a26b6fdf4ad.png)
+
