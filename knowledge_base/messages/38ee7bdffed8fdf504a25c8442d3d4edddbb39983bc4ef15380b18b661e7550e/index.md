@@ -13577,3 +13577,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5f94ebc2e8ce64f40e15faef2a3c4b17d08f16898ba8b001245f20567b7f664.png)
 [Contexto 8](../../assets/originals/df345a9f8a52815a4c968db04abf4171e73c025bf010a643f2496c383a393f66.png)
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/2275b2b03a3dd74ee4dce5ae5b6f02027a8a3bc3d2faf993b92605dbfc9f96e3.png)
+
+```text
+TIMI, [2026.12.28 15:21]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+Junte-se a nós todas as noites às 19h30 para explorar mais conteúdos interessantes sobre a TIMI Na minha transmissão ao vivo podes aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI
+
+📌 Horário da transmissão 28 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da transmissão https://www.youtube.com/live/ZN6J6Oi68sE?is=Gt7JHueKwtb7yCeJ
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Djanane, [2026.12.28 15:23]
+[ Foto ]
+
+Djanane, [2026.12.28 15:23]
+Pessoal agora já tenho T4
+
+Thais, [2026.12.28 15:24]
+👏👏👏👏👏
+
+TIMI, [2026.12.28 15:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/014af2c95a382068d68c651c0c1fe3ccb23be4e3825dd8e5d5e3799a8089b9a1.png)
+[Contexto 2](../../assets/originals/75de2704e2a8b97e7b6ba34da0222938ae58ebc8271ee49e7079779e8d8293e9.png)
+[Contexto 3](../../assets/originals/29754fc5c4aca18be6b9e60768615d6ad8278f4af67af7de531712fdbeeec66b.png)
+[Contexto 4](../../assets/originals/f73929039346cb0b3b367dd2206126241128228acaa6fd5fcd29f8180d223026.png)
+[Contexto 5](../../assets/originals/32139fc58cc682c77e5099f477acdceae3389f35a8246f03400204c531b186fd.png)
+[Contexto 6](../../assets/originals/ccf1062ff14ccd2d4e2027fa6dfdf7d343abd2df9abc509d940b72308aa8f841.png)
+[Contexto 7](../../assets/originals/18d5b08a38cfee69a67b4dfffcfaae86b57cd7e6de58975b747a7e08a64c5f33.png)
+[Contexto 8](../../assets/originals/2275b2b03a3dd74ee4dce5ae5b6f02027a8a3bc3d2faf993b92605dbfc9f96e3.png)
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/0640925fa652cd1c5245234e5ff52f810bfa09be4394ae178140ac8cd83cc180.png)
+
+```text
+Aldegunda, [2026.12.28 15:17]
+Está tudo pronto! Os 100 USDT já estão disponíveis e a experiência de 3 dias do equipamento T4 já está oficialmente organizada para o meu amigo!
+
+Adrielle, [2026.12.28 15:18]
+Boa tarde
+
+Marite, [2026.12.28 15:18]
+boa tarde
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+TIMI, [2026.12.28 15:21]
+[ Foto ]
+
+TIMI, [2026.12.28 15:21]
+Junte-se a nós todas as noites às 19h30 para explorar mais conteúdos interessantes sobre a TIMI Na minha transmissão ao vivo podes aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI
+
+📌 Horário da transmissão 28 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da transmissão https://www.youtube.com/live/ZN6J6Oi68sE?is=Gt7JHueKwtb7yCeJ
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2275b2b03a3dd74ee4dce5ae5b6f02027a8a3bc3d2faf993b92605dbfc9f96e3.png)
+[Contexto 2](../../assets/originals/f29d735439fcb0524162623aa7e05655a664b782e85426f7795aa5f2eddb0fd6.png)
+[Contexto 3](../../assets/originals/c05f3d274c87b06fad6771a75cdd59e5525f66f6661d586bb92a5ed868cde1be.png)
+[Contexto 4](../../assets/originals/dd7187678da11e228aba60cec7933141d35f5fe627be7f1e2afb643bc235f6f5.png)
+[Contexto 5](../../assets/originals/3ec15f16d8d482df16b98b47449e449403eb6bfebfe628b302a42b791cada53c.png)
+[Contexto 6](../../assets/originals/22aec7e0fc8e57fb21442bb5a873aca30f451ad8dab1af9c94cb6fa05154aef5.png)
+[Contexto 7](../../assets/originals/cd02ecba9ef28dc5fd7b27df864c4317f0b761d7475c4cd20d81c2ee55e0c85d.png)
+[Contexto 8](../../assets/originals/0640925fa652cd1c5245234e5ff52f810bfa09be4394ae178140ac8cd83cc180.png)
+
