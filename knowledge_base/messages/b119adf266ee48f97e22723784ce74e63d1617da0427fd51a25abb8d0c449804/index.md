@@ -3567,3 +3567,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb484803e220e5199a5592bdc273a59d71e32a352da4d77a3ca040d5be69dce7.png)
 [Contexto 8](../../assets/originals/3b154801be699201be97a7af7b5c97ada43a4ada50ff7dd7d0a7ccb4defa130e.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/93c1e5c376d45cba631c6e7ce9eda21fd907f4a6dec61a59a68bf1fd66ec5faf.png)
+
+```text
+Rodrigo, [2026.12.28 21:01]
+presente
+
+edivana, [2026.12.28 21:01]
+presente
+
+Dani, [2026.12.28 21:01]
+Boa noite
+
+Escolástica, [2026.12.28 21:01]
+[ Foto ]
+
+Stela Machungo, [2026.12.28 21:01]
+oi
+
+Anubis, [2026.12.28 21:01]
+presente
+
+Jean Camilo, [2026.12.28 21:01]
+presente
+
+Amadeu, [2026.12.28 21:01]
+presente
+
+Iacuba, [2026.12.28 21:01]
+Presente
+
+Mr.Cavalcante, [2026.12.28 21:01]
+Boa noite
+
+Avelina Cobn8, [2026.12.28 21:01]
+tô cá
+
+Josi, [2026.12.28 21:01]
+presente
+
+Sonia, [2026.12.28 21:01]
+presente
+
+Misael Machado, [2026.12.28 21:01]
+Opa
+
+Fénix Infinity, [2026.12.28 21:01]
+[ Foto ]
+
+Francisco, [2026.12.28 21:01]
+Oiii
+
+Aldo silva, [2026.12.28 21:01]
+PRESENTE
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a985f47a97e963511753b78d7f7f872633935db5be9980b24c6846c460adf50.png)
+[Contexto 2](../../assets/originals/b8beb294a371f0b0e8584edd7aee9d6fecc543dde013bb7276fb383c2a9b09d2.png)
+[Contexto 3](../../assets/originals/fd41488145ded59041f2cd92d2047f8d23b89b5b3db5676e0a547f0c12f1e8a1.png)
+[Contexto 4](../../assets/originals/ff9cbbeb976110963c193524f3787c21d5eb975302c7073ec92996b270e6d7f0.png)
+[Contexto 5](../../assets/originals/d208fac2215f11b61c9d44bd2314ac6e9b9315d8ed6d2e040e427637ae97cda6.png)
+[Contexto 6](../../assets/originals/d665a54f49004603a38a1cdaac5b29dc666cf3ec42d49c95d0e1ece87892711d.png)
+[Contexto 7](../../assets/originals/abd9bb7cfa9269763e70658f9e0aa4792a7e1ab59888860fba63d18c24c533fe.png)
+[Contexto 8](../../assets/originals/93c1e5c376d45cba631c6e7ce9eda21fd907f4a6dec61a59a68bf1fd66ec5faf.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/b8a14481e3713bdfb7062a8287e5eb7b8e48940f00c9ec2785b7d172a56e1762.png)
+
+```text
+Freitas, [2026.12.28 21:00]
+,💪
+
+Douglas Camilo, [2026.12.28 21:00]
+presente
+
+nunes, [2026.12.28 21:00]
+presente
+
+Lurdes, [2026.12.28 21:00]
+boa noite
+
+Feliciano, [2026.12.28 21:00]
+presente
+
+Edy, [2026.12.28 21:00]
+presente
+
+Escolástica, [2026.12.28 21:00]
+[ Foto ]
+
+Marcio, [2026.12.28 21:01]
+presente
+
+Rodrigo, [2026.12.28 21:01]
+presente
+
+edivana, [2026.12.28 21:01]
+presente
+
+Dani, [2026.12.28 21:01]
+Boa noite
+
+Escolástica, [2026.12.28 21:01]
+[ Foto ]
+
+Stela Machungo, [2026.12.28 21:01]
+oi
+
+Anubis, [2026.12.28 21:01]
+presente
+
+Jean Camilo, [2026.12.28 21:01]
+presente
+
+Amadeu, [2026.12.28 21:01]
+presente
+
+Iacuba, [2026.12.28 21:01]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b27773edbe8ab29d903f05804eec12b5cdb0af4b06cd5f220aa9c4b6976d6cc5.png)
+[Contexto 2](../../assets/originals/7b0b433f2cce63f27533ac479764240383f130109b7806350ac3a7670f52b086.png)
+[Contexto 3](../../assets/originals/e47dc090d60dffca49965ea7f17d6097cae9b5ca1e0daa08fcbb590d770110b2.png)
+[Contexto 4](../../assets/originals/ba84bb06653627c7825b0fd3ae0fca718933d361640ba45619d9106656dff9d1.png)
+[Contexto 5](../../assets/originals/3afbd02e9d096657f6450fa6a22fbb88dc43d452f5a3c614761e93d72b0a16c5.png)
+[Contexto 6](../../assets/originals/81b11cd1f4d39ef7516c0bc91daa239906c515a6485a88fa90f667ac9740fd44.png)
+[Contexto 7](../../assets/originals/57f14ceeb547b8e8ebdc3be741beccbe7d7c15e840f57f1b2f652b2ab74e8cd1.png)
+[Contexto 8](../../assets/originals/b8a14481e3713bdfb7062a8287e5eb7b8e48940f00c9ec2785b7d172a56e1762.png)
+
