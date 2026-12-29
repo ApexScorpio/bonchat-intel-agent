@@ -23192,3 +23192,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/facaf207b88823c4f0bd52e0f10c104b12f62bc4abb32dce037699de11ad7d0f.png)
 [Contexto 8](../../assets/originals/ce4b72670e8dfb80f3a039d478b63eb25d2eb88e870196ea8bc72aae4494151c.png)
 
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/7e877966423871bc79f4be7d543e5664eaa1a53a40e7bcd7402c1c3b3c300bbc.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.28 10:47]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.28 10:47]
+um dia perfeito a todos
+
+Custódio, [2026.12.28 10:48]
+[ Foto ]
+
+Soares, [2026.12.28 10:48]
+obrigado. bom dia
+
+Custódio, [2026.12.28 10:50]
+[ Vídeo ]
+
+conceição Portugal, [2026.12.28 10:50]
+bom dia ótima semana abençoada
+
+Ferr.:, [2026.12.28 10:51]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:51]
+Obrigado meu gestor Theodore
+
+Gaspar, [2026.12.28 10:51]
+[ Arquivo : IMG_1926.jpeg ]
+
+marques, [2026.12.28 10:51]
+Bom dia
+
+Custódio, [2026.12.28 10:52]
+Sou o Custódio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09a564717294beffc61aa3ed7fa79174703f645dd6b964d9b6aedbe956b9a239.png)
+[Contexto 2](../../assets/originals/d8bd377c5e0d0bf0d19351b52b03c2a08d6ca156f3ddc50f4174a94aaaaa7626.png)
+[Contexto 3](../../assets/originals/3dbc541fe593586fd5daa87ca9758d3e40a857cd66bbe486de1a7813eedfda10.png)
+[Contexto 4](../../assets/originals/79d34bc6047f396c329c6b5d1af8cc50f03fdbd20f747ef36acc0db94903ffea.png)
+[Contexto 5](../../assets/originals/d40c2db5fb091422ad3ce345184ee4167c4995a378c0ecfde596acd7cff34485.png)
+[Contexto 6](../../assets/originals/89b968408575c695241c0009f7626caa0d630d26226a0393a8b79a2abb9b738d.png)
+[Contexto 7](../../assets/originals/bc2a18046750ce1165953a5caf0af86e3c35415db08e4142eb667f0f5116ce40.png)
+[Contexto 8](../../assets/originals/7e877966423871bc79f4be7d543e5664eaa1a53a40e7bcd7402c1c3b3c300bbc.png)
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/cf7e3e1faccef3caa194a9143f5a632ba18d82f5e813f03ea99cba72a95ade94.png)
+
+```text
+Gelson, [2026.12.28 10:42]
+[ Foto ]
+
+Custódio, [2026.12.28 10:45]
+[ Foto ]
+
+Custódio, [2026.12.28 10:46]
+Convidei o meu colega para se juntar à TIMI e ele comprou o equipamento T5 tornando-se parceiro TIMI e eu também já recebi a recompensa da comissão de convite obrigado TIMI e obrigado ao meu gestor
+
+MENTE MILIONÁRIA, [2026.12.28 10:47]
+[ Foto ]
+
+MENTE MILIONÁRIA, [2026.12.28 10:47]
+um dia perfeito a todos
+
+Custódio, [2026.12.28 10:48]
+[ Foto ]
+
+Soares, [2026.12.28 10:48]
+obrigado. bom dia
+
+Custódio, [2026.12.28 10:50]
+[ Vídeo ]
+
+conceição Portugal, [2026.12.28 10:50]
+bom dia ótima semana abençoada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be5f36d82c7634ff164ccf6eb9e4363b7aded8d41a4baf526c8f3324b28d13a8.png)
+[Contexto 2](../../assets/originals/ed8e14c2dee25345160ea77bc356444c495b8bac1370603ccd57123675ea8aa4.png)
+[Contexto 3](../../assets/originals/745f8d9ad1073b34da727354265180923e87bc4f17c75a12284a79d16a15256d.png)
+[Contexto 4](../../assets/originals/d66bd4d2539cccee083e19ddde67f79d68f975b1cad62464d58f4f86d1eaf29e.png)
+[Contexto 5](../../assets/originals/090a3babc1d7f340a32ab051ec3770a009674b3b5b8a177f45a4f9fcea511eb4.png)
+[Contexto 6](../../assets/originals/45d9da725e1e7a30c3337b8b69b8ed23410a74cc375c9b7895c0c09b68027b3a.png)
+[Contexto 7](../../assets/originals/cbe1f937c24f51bcf5fff15077b92b2a3a27edb6eab1e3428e45ad1fcc8a3adb.png)
+[Contexto 8](../../assets/originals/cf7e3e1faccef3caa194a9143f5a632ba18d82f5e813f03ea99cba72a95ade94.png)
+
