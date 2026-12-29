@@ -14904,3 +14904,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dda9220b97e4f741c592f8df34a8335f471b909f5f9870def534c8b60732df16.png)
 [Contexto 8](../../assets/originals/61d45c2666142f1420b43e669974253feacabab287e51a9cae7aa373d6634ce3.png)
 
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/4106200cd4da44d018f5bc4d1aaa9b2d6b1aa969645aa706b5393968a8a9fbd3.png)
+
+```text
+Duarte, [2026.12.28 13:53]
+[ Foto ]
+
+Bruna Matos, [2026.12.28 13:53]
+Bom dia!
+
+Duarte, [2026.12.28 13:53]
+Os meus amigos juntaram-se à minha equipa depois de receberem o presente de Natal oferecido pela TIMI
+
+Duarte, [2026.12.28 13:54]
+[ Foto ]
+
+TIMI, [2026.12.28 13:58]
+[ Foto ]
+
+TIMI, [2026.12.28 13:58]
+🎁 Um presente de Natal para dar mais calor à amizade!
+
+🎉Vamos enviar aos nossos amigos surpresas natalícias e saudações sinceras!
+
+❤️ Que a TIMI seja o elo que transmite amizade e calor!
+
+Fénix Infinity, [2026.12.28 13:58]
+[ Foto ]
+
+Bruna Marques, [2026.12.28 13:58]
+Hoje não ouve código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61d45c2666142f1420b43e669974253feacabab287e51a9cae7aa373d6634ce3.png)
+[Contexto 2](../../assets/originals/a2edbebdd23aa81771786058aa4bb84eb20bb160297ae5a7c01769c23d31bde5.png)
+[Contexto 3](../../assets/originals/f4fc40d4b9366560b5f54c0757e8ea0531e08dcd012af3722dbc0abaaa859976.png)
+[Contexto 4](../../assets/originals/965f9436bbd3b28783703f9d6afa84e1de75b016c118455d00a7a0c48c16d5fc.png)
+[Contexto 5](../../assets/originals/2d502775497064000c743cfc48ac976435fab25f42f97ca495f74cd095af624c.png)
+[Contexto 6](../../assets/originals/17ab3de1d13c0795dcf790fa7690e0e4ef97111324decbd4d385b53d28f50310.png)
+[Contexto 7](../../assets/originals/255123ba2653db4e85d5741930f934a41a32857940739c19988778f1167b4fd3.png)
+[Contexto 8](../../assets/originals/4106200cd4da44d018f5bc4d1aaa9b2d6b1aa969645aa706b5393968a8a9fbd3.png)
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/ae610df5f9a1259b7e7f1caacbf3d5c031478ce0f42aa306e7b648a2b9743d03.png)
+
+```text
+Duarte, [2026.12.28 13:52]
+[ Foto ]
+
+Rian, [2026.12.28 13:52]
+👏👏
+
+Duarte, [2026.12.28 13:53]
+[ Foto ]
+
+Bruna Matos, [2026.12.28 13:53]
+Bom dia!
+
+Duarte, [2026.12.28 13:53]
+Os meus amigos juntaram-se à minha equipa depois de receberem o presente de Natal oferecido pela TIMI
+
+Duarte, [2026.12.28 13:54]
+[ Foto ]
+
+TIMI, [2026.12.28 13:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4106200cd4da44d018f5bc4d1aaa9b2d6b1aa969645aa706b5393968a8a9fbd3.png)
+[Contexto 2](../../assets/originals/cb325aa1a48b0dc5d0a9e4ca169c2ddc3139133578d847d9992713fa4acd29cd.png)
+[Contexto 3](../../assets/originals/7fd53b42aab3569e22dd32e842f56f06e667c48c05310db2a04d647b35b732cf.png)
+[Contexto 4](../../assets/originals/b229c1c1d95c8ab206dbf47bd58e1a874ccd258ec56ba763b1ca24a26e451497.png)
+[Contexto 5](../../assets/originals/fad4e834d9491e9ec5eadd74504d78081b407980dd51adbd43003af8ba2889ce.png)
+[Contexto 6](../../assets/originals/a1788178b35cbcfa91cbd88b2b4938caac86ed1e0080aab77fe783700a9aa8ba.png)
+[Contexto 7](../../assets/originals/37ec87bfa535bf4412b2130b1199ee01f62198b66dc94d6b6ca15514cb188166.png)
+[Contexto 8](../../assets/originals/b67969542aa3f525777a36bc87ec85d4df6b6767c7246f88664fbd6fd62b45c0.png)
+[Contexto 9](../../assets/originals/ae610df5f9a1259b7e7f1caacbf3d5c031478ce0f42aa306e7b648a2b9743d03.png)
+
