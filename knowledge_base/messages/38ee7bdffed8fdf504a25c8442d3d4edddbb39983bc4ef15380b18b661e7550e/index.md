@@ -11312,3 +11312,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c360f146b8d95193a238f4270f603ca464a22aecc4d2634e4e99e826b904c9fd.png)
 [Contexto 8](../../assets/originals/588fbcacd6e85e8336d11f0ef689e242d16dab7406682af094b4368966665d18.png)
 
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/248c218a4523f5b93bcf7742ca44ffeab411546e835d1202b65391b3514dcba9.png)
+
+```text
+FSousa, [2026.12.28 16:06]
+A e D
+
+Laura, [2026.12.28 16:06]
+d
+
+Patrícia, [2026.12.28 16:06]
+A e D
+
+eduardo, [2026.12.28 16:06]
+d
+
+Ion Ursu, [2026.12.28 16:06]
+D
+
+Omar, [2026.12.28 16:06]
+As
+
+Ivoneide, [2026.12.28 16:06]
+C
+
+Jefferson Neto, [2026.12.28 16:06]
+c
+
+Anna, [2026.12.28 16:06]
+D
+
+Fénix Infinity, [2026.12.28 16:06]
+A B C e D
+
+Douglas, [2026.12.28 16:06]
+D
+
+rodrigues, [2026.12.28 16:06]
+Abcd
+
+Flora, [2026.12.28 16:06]
+d
+
+tom, [2026.12.28 16:06]
+D
+
+marcia, [2026.12.28 16:06]
+A tbm
+
+Joao Ursu, [2026.12.28 16:06]
+D
+
+Natalia, [2026.12.28 16:06]
+d
+
+Tiago, [2026.12.28 16:06]
+D
+
+Hugo, [2026.12.28 16:06]
+a
+
+TIMI, [2026.12.28 16:06]
+A seguir, vamos falar de outro produto de atividade da TIMI MALL — o pacote de boas-vindas de rebuçados de leite para novos membros.
+
+TIMI, [2026.12.28 16:06]
+O preço do produto é 100 USDT.
+O ciclo do produto é de 5 dias.
+O rendimento é de 40 USDT.
+Ao comprar os rebuçados de leite, pode ainda receber um cartão VIP global de edição limitada no valor de 2888 USDT.
+
+TIMI, [2026.12.28 16:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/588fbcacd6e85e8336d11f0ef689e242d16dab7406682af094b4368966665d18.png)
+[Contexto 2](../../assets/originals/68afc17634108f053618df672af6acf1043a300b0938e2f8eb7bc9d5c59a9ebb.png)
+[Contexto 3](../../assets/originals/b0905d72b97869a2d673dc1210e75f6dfa1239f70f20544b072aa01fdac315d8.png)
+[Contexto 4](../../assets/originals/1f04f8126aa8073c3263c679a48dbc80d66d0f2d47261057ead1ed365cddbe86.png)
+[Contexto 5](../../assets/originals/f59e1052903f668d67307b0b0582b7c076bfff588abf08512a596393bf17fc09.png)
+[Contexto 6](../../assets/originals/98c1b3e37779aeddc9e63ced908c242a945e3d866ea82352dcf000089ca1338a.png)
+[Contexto 7](../../assets/originals/bb69ce06f7712b80481ba3c9377eac240e7659b61d0704101dd48b9232436d98.png)
+[Contexto 8](../../assets/originals/248c218a4523f5b93bcf7742ca44ffeab411546e835d1202b65391b3514dcba9.png)
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/c6403be345e952a9392815a00d2cde899c8c475751000b33bcf47107b9e3f10c.png)
+
+```text
+Snejana, [2026.12.28 16:06]
+A
+
+Mariana, [2026.12.28 16:06]
+A
+
+Elizabete, [2026.12.28 16:06]
+B
+
+John ferreira, [2026.12.28 16:06]
+A
+
+Bel Picoli, [2026.12.28 16:06]
+c
+
+Ana Silva, [2026.12.28 16:06]
+a b c d
+
+Joana, [2026.12.28 16:06]
+Todas
+
+Nicoly, [2026.12.28 16:06]
+todas
+
+Anabela Pires, [2026.12.28 16:06]
+D
+
+Luh Ramirez, [2026.12.28 16:06]
+c
+
+Erica e Ralf, [2026.12.28 16:06]
+todas
+
+Laiz, [2026.12.28 16:06]
+D
+
+zuleica, [2026.12.28 16:06]
+d
+
+Novo, [2026.12.28 16:06]
+A
+
+FSousa, [2026.12.28 16:06]
+A e D
+
+Laura, [2026.12.28 16:06]
+d
+
+Patrícia, [2026.12.28 16:06]
+A e D
+
+eduardo, [2026.12.28 16:06]
+d
+
+Ion Ursu, [2026.12.28 16:06]
+D
+
+Omar, [2026.12.28 16:06]
+As
+
+Ivoneide, [2026.12.28 16:06]
+C
+
+Jefferson Neto, [2026.12.28 16:06]
+c
+
+Anna, [2026.12.28 16:06]
+D
+
+Fénix Infinity, [2026.12.28 16:06]
+A B C e D
+
+Douglas, [2026.12.28 16:06]
+D
+
+rodrigues, [2026.12.28 16:06]
+Abcd
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/248c218a4523f5b93bcf7742ca44ffeab411546e835d1202b65391b3514dcba9.png)
+[Contexto 2](../../assets/originals/bd1ff090e3cc0a980d4f6b6289ba219cdb7f817a9598a530bf325e9ffc4a9597.png)
+[Contexto 3](../../assets/originals/538c2be4218aad90edd3dc060b3128c649b354d4fcd0c70388169069a24a00da.png)
+[Contexto 4](../../assets/originals/6cc2bdac85b8a9a2b12bb4753ef31ebce12cd03dd347a6a77ba35334c3a6747d.png)
+[Contexto 5](../../assets/originals/2a53082b99e2781b7dcd10366279dd0bbea4ef280925f9dc4b3dfcf8eb89a595.png)
+[Contexto 6](../../assets/originals/41a4cbabba8d77115902e6e87deef6ee78cc6808a34adf3374d4154aec462e30.png)
+[Contexto 7](../../assets/originals/a3afdc26a529c57afb55ea347e9af4e517b4c6085d6ed9e0733e4780fcfa3737.png)
+[Contexto 8](../../assets/originals/c6403be345e952a9392815a00d2cde899c8c475751000b33bcf47107b9e3f10c.png)
+
