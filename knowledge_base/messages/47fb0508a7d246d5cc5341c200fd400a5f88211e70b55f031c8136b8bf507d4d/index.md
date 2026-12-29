@@ -9678,3 +9678,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a756944f764ff31ba1eb3737f5fc2780324f15a288a16d153df531fb8443286c.png)
 [Contexto 8](../../assets/originals/f6b62c5c66342edc64b333a951be97a3383e9e52bb2b843988c08e2afde27995.png)
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/0767a312d840998695c497b8e567417a4a1e8cd4b6e2cd3e50d6e792029cd307.png)
+
+```text
+Escolástica, [2026.12.28 11:48]
+[ Foto ]
+
+Nataliya, [2026.12.28 11:49]
+Bom dia!
+
+Escolástica, [2026.12.28 11:56]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:56]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:57]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:57]
+Sou a Escolástica e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2846340e86ba4739154b95ceaacbac074847ea930c2234ee260074d90737d58.png)
+[Contexto 2](../../assets/originals/f9ccf5539c4b5cd1cbe694f3f26fdeb68501c3a22590443ef2476b2248cb48b3.png)
+[Contexto 3](../../assets/originals/b8c9b9086bc29f792dea698972b691192a2b515f570ecf041ec0172204ddf8b6.png)
+[Contexto 4](../../assets/originals/aeb9c6dafa3058b64edbb894c420f3d6d59b7d548277ac5822be5effb435a2c4.png)
+[Contexto 5](../../assets/originals/5cfbc0ecce53fe85ba09d188beb8e801bee2f9a5bfeb812b4ece42855f9e7717.png)
+[Contexto 6](../../assets/originals/e4fb42bb14f2cd0421e67f1bd394bfe171b252a58a478d1c0355b5dfd52bdf94.png)
+[Contexto 7](../../assets/originals/00bafc445036004468d7099d1a57188f40cff6bb9acd0db1bf688d1ec61082b8.png)
+[Contexto 8](../../assets/originals/0767a312d840998695c497b8e567417a4a1e8cd4b6e2cd3e50d6e792029cd307.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/ecc4e1f36d8d5c7c0322f78eb5570d398aad9c27169453c194c6710087c822d3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 11:45]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 15 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Mariana Paladii, [2026.12.28 11:45]
+bom timi
+
+Mariana Paladii, [2026.12.28 11:45]
+bom dia timi
+
+Escolástica, [2026.12.28 11:47]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:48]
+Obrigado ao meu gestor. A comissão de convite já está na minha conta TIMI. O meu amigo juntou-se com sucesso à equipa e tornou-se parceiro TIMI.
+
+Escolástica, [2026.12.28 11:48]
+[ Foto ]
+
+Nataliya, [2026.12.28 11:49]
+Bom dia!
+
+Escolástica, [2026.12.28 11:56]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0767a312d840998695c497b8e567417a4a1e8cd4b6e2cd3e50d6e792029cd307.png)
+[Contexto 2](../../assets/originals/122c1fe8a06951d6c4b60ea4073550bedb186a3f5c4535eaf67a4905c0a4963e.png)
+[Contexto 3](../../assets/originals/3181e096533a23810a1fcb87a60ea67c3ef17c50a26d04c83955256992e2e40d.png)
+[Contexto 4](../../assets/originals/bb3743c8bd35e3d70641d50352532ed3c6bd810258a42a16ef4f4ce7a59149a6.png)
+[Contexto 5](../../assets/originals/05077c6ad6e713f0584eafe0dfbae558e075be578ca73882cfb22bb982390ca3.png)
+[Contexto 6](../../assets/originals/0fbfa721468ca53a0cf038dfaace842c7cd94961f8a3c5c8fcfbed2da3371c63.png)
+[Contexto 7](../../assets/originals/758492548050ee7e1de68f7782f561501575989fd9f36cca2ce0238459416f2f.png)
+[Contexto 8](../../assets/originals/ecc4e1f36d8d5c7c0322f78eb5570d398aad9c27169453c194c6710087c822d3.png)
+
