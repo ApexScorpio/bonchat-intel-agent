@@ -18507,3 +18507,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a106a21c287fde93131a52d9451a9ad03c9ea04f28f70a82bd0332e5b478fe11.png)
 [Contexto 8](../../assets/originals/e11665913b16436f2ec9b0eb1e8b031cbbc878e70e2ae71aee3e418c1d234504.png)
 
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/a5ff5341958df63d36be2264cb3b7326bdd6390a65a6e8c21ce16a5593e7dbf3.png)
+
+```text
+leandro, [2026.12.28 13:06]
+usdt
+
+Mily, [2026.12.28 13:06]
+Sim
+
+TIMI, [2026.12.28 13:06]
+Então, já pensaram seriamente sobre como o nosso gestor pode destacar-se face à concorrência de outros gestores excelentes?
+
+TIMI, [2026.12.28 13:06]
+Será que apenas com o esforço do gestor, sozinho, é possível alcançar excelentes resultados de mercado?
+
+TIMI, [2026.12.28 13:06]
+Por trás de um bom gestor há sempre uma equipa disposta a apoiar-se mutuamente e a trabalhar em conjunto.
+
+TIMI, [2026.12.28 13:07]
+Normalmente, quando encontramos dificuldades, o gestor ajuda-nos a resolver problemas, partilha experiências e orienta-nos no desenvolvimento da equipa.
+
+TIMI, [2026.12.28 13:07]
+Agora que o gestor precisa que todos expandam em conjunto o mercado local, aumentem a notoriedade da TIMI e conquistem mais quota de mercado, também podemos dar apoio através de ações concretas.
+
+TIMI, [2026.12.28 13:07]
+O gestor ajuda-nos a crescer e nós ajudamos o gestor a alcançar melhores resultados — é este o sentido do trabalho em equipa!
+
+TIMI, [2026.12.28 13:07]
+Se o gestor tem a oportunidade de receber uma recompensa de 400 mil USDT, então nós, como parceiros comuns, temos ou não a oportunidade de receber o nosso próprio prémio de fim de ano?
+
+TIMI, [2026.12.28 13:08]
+Não se esqueçam de que há também o Prémio de Melhor Proatividade do Ano, no valor de 20.000 USDT, bem como o Prémio de Melhor Equipa, o Prémio de Melhor Agente e o Prémio de Melhor Liderança da MALL.
+
+TIMI, [2026.12.28 13:08]
+Como é que o diretor-geral Jonathan sabe quais foram as suas contribuições para a TIMI ao longo deste ano? E quem melhor conhece o seu desempenho habitual no trabalho?
+
+Teixeira, [2026.12.28 13:08]
+Sim. Alexey
+
+mariocosta, [2026.12.28 13:08]
+O meu gestor
+
+Pedro Tiago, [2026.12.28 13:08]
+o gestor
+
+Selma Paz, [2026.12.28 13:08]
+Crescimento na empresa
+
+Madalena, [2026.12.28 13:08]
+Através do nosso gestor, que recomenda o nosso nome ao diretor-geral Jonathan.
+
+Vjevo, [2026.12.28 13:08]
+James
+
+Marco, [2026.12.28 13:08]
+pelo gestor Theodore
+
+Arminda, [2026.12.28 13:08]
+Alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e11665913b16436f2ec9b0eb1e8b031cbbc878e70e2ae71aee3e418c1d234504.png)
+[Contexto 2](../../assets/originals/9b94e53a58afc91f3775c2f7e3d649cbe1292712ade199be0f830eebb4994e90.png)
+[Contexto 3](../../assets/originals/3a23539109c7c2c318e55685dcada43eac977eb37f7abc1eafaad46be70c9491.png)
+[Contexto 4](../../assets/originals/0d2f483ad4d684cff52af7f031b9ddc785c443c674660bc59c7db9e2063a7f5f.png)
+[Contexto 5](../../assets/originals/16d8b11a5946b69bcf69c8c688700315f81cdde7f56864ae012c770403152c01.png)
+[Contexto 6](../../assets/originals/92f1ecc3546ff8f30d36e66f2709175dc9ffea3210cad343b4bf45991794a7b3.png)
+[Contexto 7](../../assets/originals/b7abc83440bf4560285ef6d71a8b82e4c32bde34417d1a22b2679c94ce81fcd9.png)
+[Contexto 8](../../assets/originals/a5ff5341958df63d36be2264cb3b7326bdd6390a65a6e8c21ce16a5593e7dbf3.png)
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/6af05ab48b955f19c7355d889629e1f28842ebee90bba35318ea21ad82cfcaa1.png)
+
+```text
+Simone Duarte, [2026.12.28 13:06]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 13:06]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 13:06]
+Gostava muito de o meu gestor, James. Recebesse os 400000 dólares
+
+leandro, [2026.12.28 13:06]
+usdt
+
+Mily, [2026.12.28 13:06]
+Sim
+
+TIMI, [2026.12.28 13:06]
+Então, já pensaram seriamente sobre como o nosso gestor pode destacar-se face à concorrência de outros gestores excelentes?
+
+TIMI, [2026.12.28 13:06]
+Será que apenas com o esforço do gestor, sozinho, é possível alcançar excelentes resultados de mercado?
+
+TIMI, [2026.12.28 13:06]
+Por trás de um bom gestor há sempre uma equipa disposta a apoiar-se mutuamente e a trabalhar em conjunto.
+
+TIMI, [2026.12.28 13:07]
+Normalmente, quando encontramos dificuldades, o gestor ajuda-nos a resolver problemas, partilha experiências e orienta-nos no desenvolvimento da equipa.
+
+TIMI, [2026.12.28 13:07]
+Agora que o gestor precisa que todos expandam em conjunto o mercado local, aumentem a notoriedade da TIMI e conquistem mais quota de mercado, também podemos dar apoio através de ações concretas.
+
+TIMI, [2026.12.28 13:07]
+O gestor ajuda-nos a crescer e nós ajudamos o gestor a alcançar melhores resultados — é este o sentido do trabalho em equipa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5ff5341958df63d36be2264cb3b7326bdd6390a65a6e8c21ce16a5593e7dbf3.png)
+[Contexto 2](../../assets/originals/5758c74e3c7e5f5f7034039e4c57fd63e6530a239bea4d0a38e141f6f8dc24c0.png)
+[Contexto 3](../../assets/originals/856e355da7aee3e8dab28be7194a5d58977b1b0d4fde4a8bf73b0a69dd059099.png)
+[Contexto 4](../../assets/originals/16e4660b10842478f050e5c8ad4179d7d1ce91a6e64c87bb0733c1c40833d76f.png)
+[Contexto 5](../../assets/originals/223b78d8ee542edd4c6149d6b79f1cb4cf271fed91110299a9b66b1bb22bff84.png)
+[Contexto 6](../../assets/originals/7aa856696e582b3f62ca79ac05da875a6880bb7dddabc9c6729c44c2e6d95d71.png)
+[Contexto 7](../../assets/originals/3dbc2c1fb75e7f5ac8ee3a87add51a20a4c84ab850b7d701f28b512b1a6689e8.png)
+[Contexto 8](../../assets/originals/6af05ab48b955f19c7355d889629e1f28842ebee90bba35318ea21ad82cfcaa1.png)
+
