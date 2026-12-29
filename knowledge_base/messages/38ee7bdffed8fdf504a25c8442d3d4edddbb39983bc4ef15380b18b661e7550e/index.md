@@ -13290,3 +13290,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/607524168dcf3c77933f70447f81da81c2a15ad5b1b1b5fe2aaab14e20dd07b5.png)
 [Contexto 8](../../assets/originals/17a68dc59825501633764008ad35959043fecab198eb6ddea1bc82459e7cec81.png)
 
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/dc8e637705bab14bcd9491813c8317176960a43722d4ae48d0b57e95ba174cd7.png)
+
+```text
+Eunice, [2026.12.28 15:41]
+Parece mesmo muito bom
+
+Perpétua, [2026.12.28 15:43]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:44]
+Consegui ajudar o meu amigo a comprar o equipamento T5 e a juntar-se à TIMI como parceiro, e ele ainda pode participar no sorteio.
+
+Perpétua, [2026.12.28 15:45]
+[ Foto ]
+
+gigante, [2026.12.28 15:47]
+alguém sabe se as bicicletas vão funcionar até o final da semana,ou dia 1 não vai contar?
+
+Perpétua, [2026.12.28 15:48]
+[ Vídeo ]
+
+Lisley Silva, [2026.12.28 15:48]
+Pelo que entendi na última reunião, amanhã voltamos a rodar as bicicletas. 
+Mas eles não informaram se terá uma pausa no final do ano.
+
+sirlene, [2026.12.28 15:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17a68dc59825501633764008ad35959043fecab198eb6ddea1bc82459e7cec81.png)
+[Contexto 2](../../assets/originals/487b840b4284d6ee250af877b80c39fcc0a2424a42bd6a527f53dd5b39a67a40.png)
+[Contexto 3](../../assets/originals/265165b573aad94a9142cf1aa9489c6110d891a5c3074cf0d94ec7cad69bb3d2.png)
+[Contexto 4](../../assets/originals/36ead8ffbf63736a44e5a9efc2c04b358dfe4cf73e9baa845a276ba8a9c609db.png)
+[Contexto 5](../../assets/originals/8a02a223b5f24ed3ab192514d18b8918a2164eb2f63a48b2d51bb57028e302d1.png)
+[Contexto 6](../../assets/originals/0afbb854a05fded091b3804c52ff1a38e5c0ac8138444aadc29a544a79ccf354.png)
+[Contexto 7](../../assets/originals/4ebc43db31f387ebc0b47decf9934589e9ec14e0ef11aac4810ed190ba5666e8.png)
+[Contexto 8](../../assets/originals/dc8e637705bab14bcd9491813c8317176960a43722d4ae48d0b57e95ba174cd7.png)
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/36a7d584650b69c1e24f6acd49c0406081300bbf6c2c521b4f94588a5380dbbd.png)
+
+```text
+Custódio, [2026.12.28 15:35]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias e ele ficou mesmo contente com os 90 USDT de rendimento ao fim dos 3 dias e para se juntar à TIMI como parceiro TIMI só precisa de completar a diferença
+
+Alex Novais, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Alex Novais, [2026.12.28 15:35]
+Já coloquei água na piscina 🤣❤️
+
+Eunice, [2026.12.28 15:41]
+Parece mesmo muito bom
+
+Perpétua, [2026.12.28 15:43]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:44]
+Consegui ajudar o meu amigo a comprar o equipamento T5 e a juntar-se à TIMI como parceiro, e ele ainda pode participar no sorteio.
+
+Perpétua, [2026.12.28 15:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc8e637705bab14bcd9491813c8317176960a43722d4ae48d0b57e95ba174cd7.png)
+[Contexto 2](../../assets/originals/70a64cb0022a9d0223a2a0b4977ebf4aa42bed76ac4dea0f5033f0cf650fbd0c.png)
+[Contexto 3](../../assets/originals/e408bb1b061c06996b8390a975ff4d6e540c7239a31d6e569698ec17b765aebf.png)
+[Contexto 4](../../assets/originals/f61f1b13b7f273a6cf631d9ecd0e76938c764a18d5cb63503f0b22a99239c307.png)
+[Contexto 5](../../assets/originals/6965a404d218334298a37561d1913735f17eb531cf36fd5872651e7624b55c24.png)
+[Contexto 6](../../assets/originals/8af0eaf1a8c0c69d84b7e7c360db58b56585528bb5836411825f8f158df792fa.png)
+[Contexto 7](../../assets/originals/c54b47b5f7c5ef59d057409ed0c2482386caae0d69cef4bd4941d8cc66819836.png)
+[Contexto 8](../../assets/originals/36a7d584650b69c1e24f6acd49c0406081300bbf6c2c521b4f94588a5380dbbd.png)
+
