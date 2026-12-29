@@ -3876,3 +3876,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/695173344dd71b44a5e848099ff5953a633aa1119e1113a55251ca7ca348eac9.png)
 [Contexto 8](../../assets/originals/5e6460354c5bbecb6646b56a0b4176e197050f94c245138b0acc29082e2996b1.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/19af9e777294667577b32e7bc08ccc828c70c40a4e875d829cee1d6997c11b00.png)
+
+```text
+Carlos, [2026.12.28 21:00]
+👍
+
+Sandro, [2026.12.28 21:00]
+Boa noite
+
+Hugo, [2026.12.28 21:00]
+presente
+
+ISAArtes, [2026.12.28 21:00]
+presente
+
+Lopes, [2026.12.28 21:00]
+Boa noite
+
+Teixeira, [2026.12.28 21:00]
+Presente 💪
+
+Coelho, [2026.12.28 21:00]
+presente
+
+Marques, [2026.12.28 21:00]
+Boa noite
+
+LenaMoreira, [2026.12.28 21:00]
+presente
+
+João silva, [2026.12.28 21:00]
+boa noite
+
+YARA VARELA, [2026.12.28 21:00]
+Presente
+
+maria quintinhas, [2026.12.28 21:00]
+boa noite
+
+silva, [2026.12.28 21:00]
+presente
+
+Theodore, [2026.12.28 21:00]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.28 21:01]
+Espero que todos tenham passado um Natal agradável e caloroso, partilhando bons momentos com a família e os amigos.
+
+Theodore, [2026.12.28 21:01]
+Esta noite não houve muitos parceiros a participar na reunião. Avisem-se uns aos outros. Vou enviar duas recompensas de sorte e sortear o melhor sortudo para oferecer um prémio especial.
+
+Theodore, [2026.12.28 21:02]
+
+
+Theodore, [2026.12.28 21:03]
+Ultimamente têm entrado muitos novos membros para a empresa. Todos precisam de partilhar o fluxograma das reuniões do grupo com os membros do vosso L1.
+
+Theodore, [2026.12.28 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e6460354c5bbecb6646b56a0b4176e197050f94c245138b0acc29082e2996b1.png)
+[Contexto 2](../../assets/originals/2539d9d0680a7638e9a59eb3518fcbb8257cc9e00bdda87c6e5978014e92a26e.png)
+[Contexto 3](../../assets/originals/cb29e7c6fec70c7b7607221e95e9dad0c6eeac3f45f8339a898b2a644f70f0bd.png)
+[Contexto 4](../../assets/originals/64a29947a7cd0654db767bcdc9930346837a4af234f573f0458aaeaf82879caf.png)
+[Contexto 5](../../assets/originals/8e9176fcfe13e2fad239451528a20e5f83ebd12fec568dde2f791cfef910a6a1.png)
+[Contexto 6](../../assets/originals/edc16bc581c0a955b6146de23fdd40bd0312e267b6615f1eb29930db6b604817.png)
+[Contexto 7](../../assets/originals/bd5469284a0743916edf3980d1288f9351094c6936fa29c13f2ed93d0f3f2af9.png)
+[Contexto 8](../../assets/originals/19af9e777294667577b32e7bc08ccc828c70c40a4e875d829cee1d6997c11b00.png)
+
