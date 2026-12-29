@@ -3729,3 +3729,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/22c7031483a22f10385757c07226145c5107b516a656123bbd9ec19551b3e9aa.png)
 [Contexto 8](../../assets/originals/569c0aad4b4c9df80b6bbff1e389c2b41f53f28185c0ffb0e9324135236bcf4c.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/8f08f7f96465540130e810d8163ec41146cad95c887ecd3f71ee0835b02851ef.png)
+
+```text
+Theodore, [2026.12.28 21:05]
+[ Foto ]
+
+Theodore, [2026.12.28 21:06]
+Estas recompensas não representam apenas honra, mas também refletem os resultados alcançados pela equipa ao longo do ano passado em termos de gestão, colaboração e desenvolvimento.
+
+Theodore, [2026.12.28 21:06]
+Pessoalmente, também espero poder lutar pelo prémio de Melhor Gestor do Ano. Para mim, isto não é apenas um objetivo pessoal, mas sim a esperança de, através do esforço conjunto da equipa, conquistar um resultado de que todos possam orgulhar-se.
+
+Theodore, [2026.12.28 21:07]
+Se no final conseguirmos obter esta recompensa, também estou disposto a usar o prémio para retribuir à equipa, destinando-o a formação posterior, construção de equipa e desenvolvimento prático, para que mais parceiros possam beneficiar do crescimento da equipa.
+
+Theodore, [2026.12.28 21:07]
+Contudo, a honra nunca se conquista à espera; conquista-se com a ação prática de cada dia.
+
+Theodore, [2026.12.28 21:07]
+Por isso, espero que cada agente verifique agora a situação da sua equipa: que objetivos ainda não foram concluídos? Que membros precisam de ajuda? Que trabalhos precisam de maior acompanhamento?
+
+Theodore, [2026.12.28 21:08]
+Não esperem até ao fim do mês para descobrir os problemas, nem esperem até ao fim da seleção para lamentar não terem agido com seriedade.
+
+Theodore, [2026.12.28 21:09]
+No tempo que se segue, temos de transformar os objetivos em trabalho concreto, comunicar a tempo, resolver problemas e fazer bem, uma a uma, as coisas que conseguimos fazer bem.
+
+Theodore, [2026.12.28 21:09]
+Além das recompensas anuais, a empresa lançou também atualmente a atividade de experiência de três dias com o equipamento T4 por 100 USDT e a atividade de sorteio por tempo limitado.
+
+Theodore, [2026.12.28 21:09]
+[ Foto ]
+
+Theodore, [2026.12.28 21:11]
+De acordo com as regras atualmente divulgadas, os novos membros podem usar 100 USDT para participar na experiência de três dias com o equipamento T4. A página da atividade mostra que, após a experiência, o saldo da conta fica em 190 USDT; o equipamento também pode ser ligado ao fim de semana e pode ser submetido o pedido de levantamento, com um tempo de processamento de chegada à conta de 30 minutos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/569c0aad4b4c9df80b6bbff1e389c2b41f53f28185c0ffb0e9324135236bcf4c.png)
+[Contexto 2](../../assets/originals/32d769a13207f3451dcb076b89879d36ebfd0cefc57b5fc6c0a981aa3e71aafc.png)
+[Contexto 3](../../assets/originals/2b50ae9200ab19bdb3110978320c755d4a8c6b7583396b2ce449d7ec490aa7a8.png)
+[Contexto 4](../../assets/originals/28498abbe8844e0840637402fa80a9a5ef5657fc6ba50a3ddaf3e54c1adecbed.png)
+[Contexto 5](../../assets/originals/84b132701d9a5dc29791926c2bd0dfef7b6d7b6e7425e940443f570f66185005.png)
+[Contexto 6](../../assets/originals/6512ed707b6c76ba4fac2036f668d21206d32b0e7bf4f1ec81c800d8476adba9.png)
+[Contexto 7](../../assets/originals/8c87345110bdb7fe0da7afe88f0aa9fad0a5171305479ef4b4130e0671bcbed2.png)
+[Contexto 8](../../assets/originals/8f08f7f96465540130e810d8163ec41146cad95c887ecd3f71ee0835b02851ef.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/160aa869bf050e33a80766203a7a2f87d351294dbc87242dcde18f5120bf0360.png)
+
+```text
+Theodore, [2026.12.28 21:03]
+[ Foto ]
+
+Theodore, [2026.12.28 21:04]
+As festas já passaram e 2026 está prestes a entrar nos seus últimos dias. Antes de mais, agradeço a todos pelo esforço e persistência ao longo deste ano. Independentemente dos resultados que tenham alcançado até agora, espero que todos encarem com seriedade o tempo que falta.
+
+Theodore, [2026.12.28 21:04]
+Esta reunião de hoje centra-se em três aspetos: primeiro, fazer um sprint final para os objetivos de fim de ano e lutar pelas honras anuais; segundo, clarificar as responsabilidades dos responsáveis de equipa, para que a equipa forme realmente uma força conjunta; terceiro, planear a direção de desenvolvimento para 2027, preparando-nos para o crescimento do novo ano.
+
+Theodore, [2026.12.28 21:05]
+Espero que a reunião de hoje não seja apenas uma transmissão de informação, mas sim uma unificação de objetivos e uma clarificação de responsabilidades. Porque a distância que uma equipa consegue percorrer depende não só dos objetivos definidos pelo responsável, mas também de cada membro estar disposto a agir e ser capaz de assumir responsabilidades.
+
+Theodore, [2026.12.28 21:05]
+Primeiro, vamos ver o plano de recompensas da empresa para o ano de 2026.
+
+Theodore, [2026.12.28 21:05]
+[ Foto ]
+
+Theodore, [2026.12.28 21:06]
+Estas recompensas não representam apenas honra, mas também refletem os resultados alcançados pela equipa ao longo do ano passado em termos de gestão, colaboração e desenvolvimento.
+
+Theodore, [2026.12.28 21:06]
+Pessoalmente, também espero poder lutar pelo prémio de Melhor Gestor do Ano. Para mim, isto não é apenas um objetivo pessoal, mas sim a esperança de, através do esforço conjunto da equipa, conquistar um resultado de que todos possam orgulhar-se.
+
+Theodore, [2026.12.28 21:07]
+Se no final conseguirmos obter esta recompensa, também estou disposto a usar o prémio para retribuir à equipa, destinando-o a formação posterior, construção de equipa e desenvolvimento prático, para que mais parceiros possam beneficiar do crescimento da equipa.
+
+Theodore, [2026.12.28 21:07]
+Contudo, a honra nunca se conquista à espera; conquista-se com a ação prática de cada dia.
+
+Theodore, [2026.12.28 21:07]
+Por isso, espero que cada agente verifique agora a situação da sua equipa: que objetivos ainda não foram concluídos? Que membros precisam de ajuda? Que trabalhos precisam de maior acompanhamento?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/286bdcbd1f06630feb1804bb538daeb13361c49f263b060578c3b1e88d3b8a61.png)
+[Contexto 2](../../assets/originals/431ec1597b98b7feb71b11cfae4596d518b45466ac893b98078722000e4d109b.png)
+[Contexto 3](../../assets/originals/410d065e9a5692064511ae505f794461289bf9ebdce521b9b3e0be420ff03e5c.png)
+[Contexto 4](../../assets/originals/74d1917c09f4a327224560070f209bcd3a835a5a87f7f09ceaab6cff96e44931.png)
+[Contexto 5](../../assets/originals/f9a5fe83eb249585cf04076a0997f17ca59b2bf735a60201954c56ae8119e105.png)
+[Contexto 6](../../assets/originals/f49dba20e4aed0a6c1aeefb28dd3ccf9b8ee1b157ab40e6dfc4910f617b22b3f.png)
+[Contexto 7](../../assets/originals/5a2c29146089b5a2defbcfa3376e752cd38a98f9db8df8b9cb7365050b815560.png)
+[Contexto 8](../../assets/originals/160aa869bf050e33a80766203a7a2f87d351294dbc87242dcde18f5120bf0360.png)
+
