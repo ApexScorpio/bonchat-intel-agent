@@ -319,3 +319,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa40710cfb8a948dc244873665501f89bf045d3656859d036e9a406cf110da2c.png)
 [Contexto 8](../../assets/originals/9da1dfae410e87ad9cc01e1540088c154e2a70c2aa1b63449600386dd61ca3ac.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/b32f3f90920b0777c7495ca5038aeb415017b365b892cab34e2c611068d1171d.png)
+
+```text
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+bruno silva, [2026.12.28 22:25]
+Boa noite
+
+Gray Mercer, [2026.12.28 22:27]
+[ Vídeo ]
+
+Gray Mercer, [2026.12.28 22:28]
+Sou o Gray Mercer e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 905 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Dora, [2026.12.28 22:31]
+boa parabéns parceiro
+
+PLK2, [2026.12.28 22:44]
+[ Foto ]
+
+PLK2, [2026.12.28 22:44]
+boa noite recrutei mais 1 lojista para fazer o teste com a timi e fui recompensado pelo Theodore com 100 dólares mais o reembolso dos banners
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9da1dfae410e87ad9cc01e1540088c154e2a70c2aa1b63449600386dd61ca3ac.png)
+[Contexto 2](../../assets/originals/0dfdd468bb465dc1f7eff2aed8d136132ca9b86fe8c97b2155fa8c50d9343bad.png)
+[Contexto 3](../../assets/originals/6a0309af00d62cd81e60b38165a9d4200cd2f325a246bc7ebfb5994b1b87161b.png)
+[Contexto 4](../../assets/originals/c5c127155f4558558abda36ff6fb16671d8b3ca33e02ff4d6cf56725c06800f7.png)
+[Contexto 5](../../assets/originals/ce3b1781153ca65e8698298e5b24b7eef4dee575eb407c43299c7d1d380c71bd.png)
+[Contexto 6](../../assets/originals/55c426a32c10db30e452b0075008778f20c263b232440ab713b238452f673d02.png)
+[Contexto 7](../../assets/originals/6e0182abc158db3bd7c9f0993fb0753e9135d4d26c6fdc85ca1d4b36713a1843.png)
+[Contexto 8](../../assets/originals/d4d77358255de3e1f9c5201a3b1ff599023a6bc6595bb399e992a3f31bc03cd1.png)
+[Contexto 9](../../assets/originals/198f421cf5190ec24a0a23ab7bc6caeb7b2e6787320ba0130e95f72fff467151.png)
+[Contexto 10](../../assets/originals/b32f3f90920b0777c7495ca5038aeb415017b365b892cab34e2c611068d1171d.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/cb97b4f6e218a5f7c2a250ad0ccd57bfc50106c351db8184f8999892a53c5d1d.png)
+
+```text
+Maria, [2026.12.28 22:13]
+[ Foto ]
+
+Maria, [2026.12.28 22:14]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias.
+
+Geovanna Vitoria, [2026.12.28 22:16]
+Boa noite 🙏🏻
+
+Andrea Bispo, [2026.12.28 22:16]
+👏👏👏👍
+
+Joel ferros, [2026.12.28 22:20]
+excelente reunião
+
+João Olívio, [2026.12.28 22:21]
+boa noite
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+Gray Mercer, [2026.12.28 22:23]
+[ Foto ]
+
+bruno silva, [2026.12.28 22:25]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b32f3f90920b0777c7495ca5038aeb415017b365b892cab34e2c611068d1171d.png)
+[Contexto 2](../../assets/originals/8dc4ef81e51a3dc6fbecbddc29a5f6d05ecf9a6209b6679087f0e75979e22c97.png)
+[Contexto 3](../../assets/originals/ae3c93d09f0df0900cccc52e764d8226fd1a8a65114138e93ddaaa9e774fbd9e.png)
+[Contexto 4](../../assets/originals/dd67572af16f1129e36e5c97b76e02946089e3daac736fe1ee7866fda80df8b8.png)
+[Contexto 5](../../assets/originals/c33049cfe5f69f950491b085078897c8acb18876ae22bdb256cf11f2069c1b5e.png)
+[Contexto 6](../../assets/originals/86f6afb23d5ef8455e1d80823768d1ec0f52e8efb46b04a26b5b175b89937d65.png)
+[Contexto 7](../../assets/originals/508e46c8e744dca1745bc576005ea3493ab3c3aa18d39a65c175490ce399fb5b.png)
+[Contexto 8](../../assets/originals/cb97b4f6e218a5f7c2a250ad0ccd57bfc50106c351db8184f8999892a53c5d1d.png)
+
