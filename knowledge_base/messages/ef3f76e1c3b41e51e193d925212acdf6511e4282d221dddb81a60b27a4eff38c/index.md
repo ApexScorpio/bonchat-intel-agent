@@ -1683,3 +1683,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6c7dd4d060590968ad66d8b060aee498f115fb51672162203e90e08ac063ab8a.png)
 [Contexto 8](../../assets/originals/451a43aaa6f3f3481b002f903a59b017581c9b7a2508f2270c4ab358778c1f74.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/4da8f53bdffd2fe48bdfcb7e61707440a6ab733af238052e9442d1e56d889267.png)
+
+```text
+Simoes1974, [2026.12.28 12:21]
+[ Foto ]
+
+Belmira, [2026.12.28 12:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:24]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:24]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  93.28 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Infinity, [2026.12.28 12:25]
+[ Foto ]
+
+Infinity, [2026.12.28 12:25]
+Gente linda e Abençoada 🙏🏻
+O memorando ou programa que tenho enviado e partilhado cedido pela TIMI 
+Anuncia que a empresa vai estar de férias de 24 a 28 de Dezembro.
+Portanto nesse período não vai haver código para activação das bicicletas.
+
+Também diz que:
+As operações de marketing e de negócio continuarão a funcionar normalmente.
+Ou seja também as reuniões e interacções.
+👍🏻😉😘
+
+Aldegunda, [2026.12.28 12:26]
+[ Foto ]
+
+Artur Semedo, [2026.12.28 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/451a43aaa6f3f3481b002f903a59b017581c9b7a2508f2270c4ab358778c1f74.png)
+[Contexto 2](../../assets/originals/94e70f7fa13414255cb671cb3a7b4a3077d0538480bc6a741057b4b5093dc437.png)
+[Contexto 3](../../assets/originals/e2d7e003a45645b7c2e55db2f5c100d1be706e9c7551d95886050d718ab43e64.png)
+[Contexto 4](../../assets/originals/f7e6059453395a2bfc47f5b09e2b99096c8c1f4111084e4cedcb611c498c228f.png)
+[Contexto 5](../../assets/originals/9c95a81185bc4e8eca984a2b6ecfcdf439afd9901bd7aa733cae795fc9efb3ae.png)
+[Contexto 6](../../assets/originals/a35d4ca00760f6f2a00d2f7470c070adef1c5f36ef18090a69b54b8f09499356.png)
+[Contexto 7](../../assets/originals/a46dbec6eb17832abdd746cbd6db3997c70514ca07cd7f5fd4dfbe66f84c105a.png)
+[Contexto 8](../../assets/originals/4da8f53bdffd2fe48bdfcb7e61707440a6ab733af238052e9442d1e56d889267.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/66ee442453f7552a554363c5023764d74dd627614734baed7a65c3a2bec33fca.png)
+
+```text
+Marcos, [2026.12.28 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:19]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  80.65 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Marcos, [2026.12.28 12:20]
+[ Foto ]
+
+Inácio, [2026.12.28 12:20]
+[ Foto ]
+
+Simoes1974, [2026.12.28 12:21]
+[ Foto ]
+
+Belmira, [2026.12.28 12:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4da8f53bdffd2fe48bdfcb7e61707440a6ab733af238052e9442d1e56d889267.png)
+[Contexto 2](../../assets/originals/c53e7f7b620db85a6bc8c8d9b46c0d4beaa46df3083d1726cc835f3c36ce209d.png)
+[Contexto 3](../../assets/originals/b1a11ba71539d80c1c2c0000b79cffbdd547996d09fb1ec3fd0c521690f3855a.png)
+[Contexto 4](../../assets/originals/14113524f50efb316c05a390cfc1d1dcd826f9a161eaa7dac758688131099c74.png)
+[Contexto 5](../../assets/originals/c570b6bf03ff46d8523a0668eb2e764997e07b1f798e8ff9cb97360bf2092c28.png)
+[Contexto 6](../../assets/originals/a876e540a7e7be5894adc148def211bac7e6ebc0d01e74651ef575606a3d520c.png)
+[Contexto 7](../../assets/originals/6272813ad6e0442d68e9109b8691eec0a55a18452b7b280cfa925537d0d6bde6.png)
+[Contexto 8](../../assets/originals/66ee442453f7552a554363c5023764d74dd627614734baed7a65c3a2bec33fca.png)
+
