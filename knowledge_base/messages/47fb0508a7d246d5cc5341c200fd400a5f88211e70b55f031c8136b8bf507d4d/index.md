@@ -8737,3 +8737,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90087699eef5aa7f07e9270333a73a43877e1f9dfed4617bde19b1024310c95d.png)
 [Contexto 8](../../assets/originals/5066b3cd2bd81a260d453846067e324573bbbfe40d32237d40d5a4032a3aaa1e.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/e959308f174a6f170e4e49002f8d858aae518fb0f748c6f98863d51b5aa2df18.png)
+
+```text
+Paula Ferreira, [2026.12.28 14:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 14:42]
+certo
+
+Sílvia Diogo, [2026.12.28 14:43]
+Hoje ainda estão de férias, amanhã já há código.
+
+Sílvia Diogo, [2026.12.28 14:44]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 14:44]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Sílvia Diogo, [2026.12.28 14:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5066b3cd2bd81a260d453846067e324573bbbfe40d32237d40d5a4032a3aaa1e.png)
+[Contexto 2](../../assets/originals/d6076a904bc133a54a17d1e3402482be41541e547d90985bc9cadb747cd12734.png)
+[Contexto 3](../../assets/originals/2120deb9b6da79dbcb069b17624d51cd7143db120b899999142d9fa7386b329d.png)
+[Contexto 4](../../assets/originals/56860759f5dca8bcbb893a34f6a152a5f25d71e59ec70f1e06525e0af8f36817.png)
+[Contexto 5](../../assets/originals/699dfff2fadaa5b859d4c46688e68bca7a2166977c7a47139e525807bd14ba60.png)
+[Contexto 6](../../assets/originals/359b28507ea7c0246d543e0befb0f01b27bb4bcc4e50a17b3e8d8ed34193b880.png)
+[Contexto 7](../../assets/originals/df50a9a37ae1c60ce88ef120d7ba1ee67352232dc7a2d78ddca178bf3f77c57d.png)
+[Contexto 8](../../assets/originals/e959308f174a6f170e4e49002f8d858aae518fb0f748c6f98863d51b5aa2df18.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/bf186363f2ac52e6ea25d7f075321dd7ba206d385b776b34feafd56099528864.png)
+
+```text
+Escolástica, [2026.12.28 14:22]
+[ Foto ]
+
+Escolástica, [2026.12.28 14:22]
+O meu amigo está interessado em conhecer o equipamento T4, por isso ajudei-o a preparar 100 USDT para primeiro experimentar durante 3 dias.
+
+Paula Ferreira, [2026.12.28 14:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 14:42]
+certo
+
+Sílvia Diogo, [2026.12.28 14:43]
+Hoje ainda estão de férias, amanhã já há código.
+
+Sílvia Diogo, [2026.12.28 14:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e959308f174a6f170e4e49002f8d858aae518fb0f748c6f98863d51b5aa2df18.png)
+[Contexto 2](../../assets/originals/dd2d7b512e128851bc424239e97369d75d583e2ab1d701611d1a0c6a2debaba4.png)
+[Contexto 3](../../assets/originals/f8ef02bad275418cf543ea11a8a3af15a9380318d942a63235514a98118e4d4d.png)
+[Contexto 4](../../assets/originals/540f6209f07c9e8a1f64aedc67e1d6b1abe7951fed95fe74a2dbae0b484209a7.png)
+[Contexto 5](../../assets/originals/257f519ac8a909e00530d3f599f1c56529b648474c8d1b3d62e31c1220e64580.png)
+[Contexto 6](../../assets/originals/8e3c7a50192dc18fae551592324c9b09f8266427e1a5a4c7b3ccfa14efb8d63b.png)
+[Contexto 7](../../assets/originals/702a592879fe7935ccbea3388e909940fe1485828bed3cd87dd798a171c39c3a.png)
+[Contexto 8](../../assets/originals/bf186363f2ac52e6ea25d7f075321dd7ba206d385b776b34feafd56099528864.png)
+
