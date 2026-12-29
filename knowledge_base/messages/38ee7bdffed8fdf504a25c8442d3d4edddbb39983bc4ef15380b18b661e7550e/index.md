@@ -22885,3 +22885,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fdcbff1ff05276e4dacd95da600bfadf77d279cea02eb831c36ac0684f6ee746.png)
 [Contexto 8](../../assets/originals/2e6f08ac3d77db67a21be89000e64a40c89c28c467a4d163b34dcc1695089a69.png)
 
+## Bloco 437
+
+[Imagem de contexto](../../assets/originals/20bf25d8c6a57047b42a0c6f2b24e6f6b73124e17407f65fc792b4378dc75f14.png)
+
+```text
+Simoes1974, [2026.12.28 11:02]
+Boom dia a todos!!!
+
+Giulia, [2026.12.28 11:02]
+bom dia a todos
+
+Neydynha, [2026.12.28 11:02]
+Eu nunca pego esse código
+
+Neydynha, [2026.12.28 11:02]
+Vou tentar pegar hj
+
+taisa, [2026.12.28 11:03]
+como posso pegar esse codigo
+
+Alessandra, [2026.12.28 11:03]
+bom dia
+
+vitorino, [2026.12.28 11:03]
+[ Arquivo : Screenshot_2026-12-28-11-02-15-252_com.whatsapp.jpg ]
+
+Carlos H Seixas, [2026.12.28 11:03]
+Bom Dia
+
+noelia, [2026.12.28 11:04]
+bons dias
+
+vitorino, [2026.12.28 11:04]
+bom dia
+
+António, [2026.12.28 11:04]
+[ Foto ]
+
+António, [2026.12.28 11:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d17cf2a80e9fe3baa1787c9e08b44f736d3bbfb7d90ff162dcf37a335bdb86d.png)
+[Contexto 2](../../assets/originals/a3e190f5106d17310646a8ee9a0a90a691e8606fad25d3dd55f5b3ff2a830859.png)
+[Contexto 3](../../assets/originals/e82774a71823fc55e106b033470c54ca6d31fb65a76ab5031710db68fc154e94.png)
+[Contexto 4](../../assets/originals/25aae7e65bd16a2b8e96ca81c1c8ea0e8782318fcdc8f5986b5bbe2b3df0ffa6.png)
+[Contexto 5](../../assets/originals/12c2316837be909eb7194d44dc750b1403834c5fa435846941b37655d9ff968e.png)
+[Contexto 6](../../assets/originals/f26e78ab2bef3da1612d086dc36095264f5257d43dfc04a533f7944c03710d01.png)
+[Contexto 7](../../assets/originals/25e26356def4f5568d921d12402b883925a4382aa1a38c1e428da58fbd46d2ac.png)
+[Contexto 8](../../assets/originals/20bf25d8c6a57047b42a0c6f2b24e6f6b73124e17407f65fc792b4378dc75f14.png)
+
+## Bloco 438
+
+[Imagem de contexto](../../assets/originals/3fa5c410d36689d3692f6ddd39b912387d27ce7003e44858c44bf27662677125.png)
+
+```text
+sirlene, [2026.12.28 10:58]
+[ Foto ]
+
+Emerenciana, [2026.12.28 10:59]
+Obrigado ao meu convidante por me ter ajudado a carregar 100 USDT na conta TIMI MALL. Assim que chegar a hora, faço logo a compra.
+
+simone, [2026.12.28 11:00]
+Bom dia
+
+Mateus Moreira, [2026.12.28 11:00]
+Bom dia
+
+Carol, [2026.12.28 11:01]
+bom dia
+
+Joaodelrei, [2026.12.28 11:01]
+bom dia
+
+Carol rocha, [2026.12.28 11:01]
+bom dia
+
+Serra, [2026.12.28 11:01]
+Bom dia pessoal
+
+Simoes1974, [2026.12.28 11:02]
+Boom dia a todos!!!
+
+Giulia, [2026.12.28 11:02]
+bom dia a todos
+
+Neydynha, [2026.12.28 11:02]
+Eu nunca pego esse código
+
+Neydynha, [2026.12.28 11:02]
+Vou tentar pegar hj
+
+taisa, [2026.12.28 11:03]
+como posso pegar esse codigo
+
+Alessandra, [2026.12.28 11:03]
+bom dia
+
+vitorino, [2026.12.28 11:03]
+[ Arquivo : Screenshot_2026-12-28-11-02-15-252_com.whatsapp.jpg ]
+
+Carlos H Seixas, [2026.12.28 11:03]
+Bom Dia
+
+noelia, [2026.12.28 11:04]
+bons dias
+
+vitorino, [2026.12.28 11:04]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20bf25d8c6a57047b42a0c6f2b24e6f6b73124e17407f65fc792b4378dc75f14.png)
+[Contexto 2](../../assets/originals/fa1a4ba415aeb564997905a9aa764f48a79e1a2eead35013597b9bf3ccaaaf8c.png)
+[Contexto 3](../../assets/originals/91701bcff887e6b89fcf74ccf96bde6f68bacfa7f40edf1f50d69a8030bd65c2.png)
+[Contexto 4](../../assets/originals/afef13541f8a8b536be1fb13f138a209241a3cf6cdabaf05799499f4f4ecf121.png)
+[Contexto 5](../../assets/originals/4e7b138c8f16477970dd934da98dfafcc45276fb5b19c03be575692a300a8aee.png)
+[Contexto 6](../../assets/originals/fad75ca93cc8243397c0762e1f0750ddb8bfdad52ee4cbed51962e64bf81c78b.png)
+[Contexto 7](../../assets/originals/69d09b32bd53d77575cfffec4061e0b2ba8436bfac6f0b10714f40927ec68768.png)
+[Contexto 8](../../assets/originals/3fa5c410d36689d3692f6ddd39b912387d27ce7003e44858c44bf27662677125.png)
+
