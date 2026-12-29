@@ -1729,3 +1729,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0487443d0d8e493ca0ed96aa0e28a4db9c6ecdf617758ec0af4780876c2e52b4.png)
 [Contexto 8](../../assets/originals/02e36186d11b1c1d86c1aba6361e5c070bb17cd94fb18522095fbc2fc6c09b7e.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/19640b51da49ac7d02ea07d91d768844fcb283e1881d22b0a82f89c795ba4132.png)
+
+```text
+flavia, [2026.12.28 21:32]
+eu não sabia não faço mais
+
+viviane, [2026.12.28 21:32]
+Presente
+
+MariaCeleste, [2026.12.28 21:32]
+presente
+
+Pedro, [2026.12.28 21:32]
+[ Foto ]
+
+Papi, [2026.12.28 21:32]
+presente
+
+Divina, [2026.12.28 21:33]
+presente
+
+flavia, [2026.12.28 21:33]
+verdade entrei hoje no grupo
+
+Carlos Leituga, [2026.12.28 21:33]
+Sem problema todos aprendemos rumo ao sucesso de todos mesmo n sendo da mesma equipa
+
+Neves, [2026.12.28 21:33]
+não tem problema, não sabias.
+mas é uma regra da TIMI.
+boa sorte 🍀🤞 
+e muito sucesso
+
+Vitalii, [2026.12.28 21:33]
+presente
+
+flavia, [2026.12.28 21:33]
+👍
+
+molina, [2026.12.28 21:33]
+boa noite
+
+Pedro, [2026.12.28 21:34]
+Convidei outra vez um amigo para experimentar o equipamento T4 durante 3 dias. O meu amigo está muito entusiasmado. 😊👍
+
+gabiakerman, [2026.12.28 21:34]
+Boa noite
+
+TIMI, [2026.12.28 21:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02e36186d11b1c1d86c1aba6361e5c070bb17cd94fb18522095fbc2fc6c09b7e.png)
+[Contexto 2](../../assets/originals/4c040468cf023a53b6fd335d92e6cb4031681b6d3c675b61774601a982c62ebc.png)
+[Contexto 3](../../assets/originals/7824cd86d7de1f2fdebe71135387eb3df0dbec01612e6eade5c8fc4abc74cfab.png)
+[Contexto 4](../../assets/originals/9a390d108abf2a7528ade4dfff12f90a18ed0c0427cfa3bf05935fb334203cc2.png)
+[Contexto 5](../../assets/originals/c363bbe189eb70dee6a79867fb86e05689891110e8f8bb0ef310abbd901f7b5f.png)
+[Contexto 6](../../assets/originals/de434935ce9d8ddfc16c69ffb731ec7c44538a5b1e47f10d9b90196e269461f4.png)
+[Contexto 7](../../assets/originals/ba3c12978e193c50d93d7039312018b044ea2b9e66a51b08f744ea80c662670c.png)
+[Contexto 8](../../assets/originals/19640b51da49ac7d02ea07d91d768844fcb283e1881d22b0a82f89c795ba4132.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/617a5e5b278809c06d6cc110dba094b657d857a08f082bf5c0d116806ad404ea.png)
+
+```text
+TIMI, [2026.12.28 21:30]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+Iacuba, [2026.12.28 21:31]
+Obrigado
+
+layse Amanda, [2026.12.28 21:31]
+presente
+
+flavia, [2026.12.28 21:31]
+eu não sabia só queria ajudar vcs
+
+Jordana, [2026.12.28 21:31]
+Boa noite
+
+Neves, [2026.12.28 21:32]
+não coloques aqui os códigos que são fornecidos nas reuniões, qualquer dúvida que tenhas pergunta .
+estamos aqui para ajudar
+
+flavia, [2026.12.28 21:32]
+eu não sabia não faço mais
+
+viviane, [2026.12.28 21:32]
+Presente
+
+MariaCeleste, [2026.12.28 21:32]
+presente
+
+Pedro, [2026.12.28 21:32]
+[ Foto ]
+
+Papi, [2026.12.28 21:32]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f45d8278e6420fd542b0480b7541e28f18366d7b94066b4496df085deb8ddcbd.png)
+[Contexto 2](../../assets/originals/d018f1e624dbc51480bfa53f854b57369686d40c6b4a740f3c2a14310d692f1b.png)
+[Contexto 3](../../assets/originals/7df4beb0eff920c65f3509b9671387ccfbc972e831071124667035920a1c1da3.png)
+[Contexto 4](../../assets/originals/3f656b2ee0cb364f74dff2bd17484c36b0707814b4015d1162cc0012ad684140.png)
+[Contexto 5](../../assets/originals/5f6b00485498475ed9e7184dfd524a0290d2133eaab0170bf625b26658155bbf.png)
+[Contexto 6](../../assets/originals/531d1d9bf915e55a4685cd8d09be4ef07f29037206cb01f7149b5cee3b71fd7a.png)
+[Contexto 7](../../assets/originals/f09359413ac0ec8660c8518b3af9a38abbfea8c051b067640835ca21a13b9a4d.png)
+[Contexto 8](../../assets/originals/617a5e5b278809c06d6cc110dba094b657d857a08f082bf5c0d116806ad404ea.png)
+
