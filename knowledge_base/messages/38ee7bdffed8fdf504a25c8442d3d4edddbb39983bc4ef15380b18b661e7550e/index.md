@@ -17917,3 +17917,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3774097189c805bdd819e957209a444e7d2dfaa5db4d4616cebd168626229cb.png)
 [Contexto 8](../../assets/originals/ca94ff705581e7f4180428bc8f087e48d3ae7fef108f8bfb910ef06ccc055a27.png)
 
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/913a66746934ce532e280a6e160768d1e9703dcb70e9418b685a0eb90ceecc1c.png)
+
+```text
+Richar, [2026.12.28 13:09]
+[ Foto ]
+
+Olinda, [2026.12.28 13:09]
+pelo Theodore
+
+Hermes, [2026.12.28 13:09]
+O Gestor Alexey
+
+Edu, [2026.12.28 13:09]
+gestor
+
+marinho, [2026.12.28 13:09]
+theodore
+
+Marcia Ferreira, [2026.12.28 13:09]
+alexey
+
+Alessandra Pereira, [2026.12.28 13:09]
+Theodore
+
+Sergio Santos, [2026.12.28 13:09]
+James
+
+Alessandra, [2026.12.28 13:09]
+Theodore com certeza
+
+figueira, [2026.12.28 13:09]
+gestor  Theodore
+
+Michele, [2026.12.28 13:09]
+gestor
+
+Josi, [2026.12.28 13:09]
+gestor
+
+Mary B., [2026.12.28 13:09]
+Theodore
+
+Greice, [2026.12.28 13:09]
+Alexey
+
+Sirius, [2026.12.28 13:09]
+Theodore
+
+Fernandes, [2026.12.28 13:09]
+Theodore
+
+Dália Da Silva, [2026.12.28 13:09]
+Theodore,  melhor.
+
+Juvenil, [2026.12.28 13:09]
+theorore
+
+iris, [2026.12.28 13:09]
+theodore
+
+Gênero da Cruz, [2026.12.28 13:09]
+alexey
+
+Luciene Cardoso, [2026.12.28 13:09]
+Theodore
+
+Meire, [2026.12.28 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca94ff705581e7f4180428bc8f087e48d3ae7fef108f8bfb910ef06ccc055a27.png)
+[Contexto 2](../../assets/originals/5a3a231ff8b3ca8dff8999421a36edbd92b6f7be2b29099aaa0ad6104664c947.png)
+[Contexto 3](../../assets/originals/e8526cc3c19839309f8d3106a86f7bbe723e70bff3343a360ff24cf7099fae72.png)
+[Contexto 4](../../assets/originals/625ad66c57a55ba87423a6048931797ef090e883a9f3772e9c7ea16aae916e4f.png)
+[Contexto 5](../../assets/originals/fd047ad18cd272ff058ebf8103594cfdb869a7b7e4aeb062251c15f158114cf7.png)
+[Contexto 6](../../assets/originals/3c177c8b152170f236edc651c9592c378d7bf1b518536a4f18a4aede87a490ef.png)
+[Contexto 7](../../assets/originals/f8fb0ff97c52f558dadc4262e29d5ae0e149ecbc9dca758ff7bb819608219494.png)
+[Contexto 8](../../assets/originals/913a66746934ce532e280a6e160768d1e9703dcb70e9418b685a0eb90ceecc1c.png)
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/9f0b4a93068176e7a656333bf3813eaf7241df6c6c13d1f62bcb5242f2155228.png)
+
+```text
+Neusa, [2026.12.28 13:09]
+[ Foto ]
+
+Carlos Fonseca, [2026.12.28 13:09]
+sim , Alexey
+
+Angela Sousa, [2026.12.28 13:09]
+Theodore
+
+Santos, [2026.12.28 13:09]
+James
+
+nuñez, [2026.12.28 13:09]
+Theodore
+
+MBarber, [2026.12.28 13:09]
+Alexey
+
+Gilberto, [2026.12.28 13:09]
+O gestor
+
+Arego, [2026.12.28 13:09]
+James
+
+ROBERTA BALESTRA, [2026.12.28 13:09]
+ALEXEY THE BEST
+
+santos, [2026.12.28 13:09]
+James VICk
+
+Richar, [2026.12.28 13:09]
+[ Foto ]
+
+Olinda, [2026.12.28 13:09]
+pelo Theodore
+
+Hermes, [2026.12.28 13:09]
+O Gestor Alexey
+
+Edu, [2026.12.28 13:09]
+gestor
+
+marinho, [2026.12.28 13:09]
+theodore
+
+Marcia Ferreira, [2026.12.28 13:09]
+alexey
+
+Alessandra Pereira, [2026.12.28 13:09]
+Theodore
+
+Sergio Santos, [2026.12.28 13:09]
+James
+
+Alessandra, [2026.12.28 13:09]
+Theodore com certeza
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dc2e0983257e2a535d1fd73ccff19fed0b808bacea945be2686ac57ace4bbb8.png)
+[Contexto 2](../../assets/originals/070a15488f4aa5b8a30538c16d27f16355ddf7fbcc310e0c9c5be56723423879.png)
+[Contexto 3](../../assets/originals/d14a5746ced4ef90f8d448e68f35882667e24c8fa636f6e5e014ad99ab73015e.png)
+[Contexto 4](../../assets/originals/b73d79f7164dc0c2063f4d6af8f23e72a7a52969cbbb4245d8d7ad5c277c2591.png)
+[Contexto 5](../../assets/originals/2fbfff178cc40caaae4d1b8e57e64165e0008e3cb22507cbd7e78989cfde3ce3.png)
+[Contexto 6](../../assets/originals/9a06ae7f46f09400a2d2335bd2d874241bd38c94aa259d21bc31f38adf34a0ca.png)
+[Contexto 7](../../assets/originals/16e3c05c56ca752ad74052d156600bf4168eff46071376dc2594d715b1a49ea2.png)
+[Contexto 8](../../assets/originals/9f0b4a93068176e7a656333bf3813eaf7241df6c6c13d1f62bcb5242f2155228.png)
+
