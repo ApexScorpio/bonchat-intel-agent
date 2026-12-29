@@ -6449,3 +6449,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/823cbc5cb31e9f7c04375e1a764a381604cb3ac7d985d66f3d7ab6c0bc0404cd.png)
 [Contexto 8](../../assets/originals/f10fe41c94031371d5738d0c90cfbcc4d68636640bfe4fef2d0f8af7b088055c.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/b6858db274f114b73b6f37f0aefefd314150b536d40bde6aa21f55a8b1980514.png)
+
+```text
+Ivonice, [2026.12.28 20:39]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, 18h00, hora do Brasil, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+LenaMoreira, [2026.12.28 20:40]
+boa noite
+
+Ciso, [2026.12.28 20:40]
+Boa noite
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:40]
+Olá, sou o Dias, e estou aqui para compartilhar com todos, sobre a actividade que realizei no dia 23.
+Convidei 5 amigos para almoçarmos e falarmos da TIMI; correu muito bem, todos foram registrados, 1 aderiu a promoção e os outros estão se preparando para aderir a TIMI.
+Grato pelo apoio do Gestor Theodore e a TIMI pelo apoio.
+Partilho convosco algumas imagens e vídeo da atividade.
+Obrigado. "TIMI, Aqui vamos nós!"
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:41]
+[ Foto ]
+
+Gicu, [2026.12.28 20:41]
+[ Foto ]
+
+Costa, [2026.12.28 20:41]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f10fe41c94031371d5738d0c90cfbcc4d68636640bfe4fef2d0f8af7b088055c.png)
+[Contexto 2](../../assets/originals/5316b7e8f29e4974d3d55db012796b76a367899df427188e4ed0e561500c262a.png)
+[Contexto 3](../../assets/originals/436c4b18f5f0b649780415d564fa2b0c5d22a100f1b11ba81481ba444641db73.png)
+[Contexto 4](../../assets/originals/fe2399ee7939331c3008226b4c933c7ccab1b2a73d31657a6229da95ea9d7bc9.png)
+[Contexto 5](../../assets/originals/cdccf96ede5c3cd5446e7786b6414b29247201426bddb737968c1ec1aaf63cc7.png)
+[Contexto 6](../../assets/originals/35911ea56815616a5a1ea9a9bd2733993df08df8d8131eebc2aab733b70da229.png)
+[Contexto 7](../../assets/originals/9281a47c6d04bf2a8a09bbb0ecc718c907be8de640b4d5f85813394043dac042.png)
+[Contexto 8](../../assets/originals/b6858db274f114b73b6f37f0aefefd314150b536d40bde6aa21f55a8b1980514.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/a7b42c6891e9b535bf13900d63fe3bb6654054eca5dfda745b1c9e152ec5bc41.png)
+
+```text
+Silvia Marjineanu, [2026.12.28 20:39]
+[ Foto ]
+
+Paula Ferreira, [2026.12.28 20:39]
+[ Foto ]
+
+Luisa, [2026.12.28 20:39]
+Boa noite
+
+Ivonice, [2026.12.28 20:39]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, 18h00, hora do Brasil, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+LenaMoreira, [2026.12.28 20:40]
+boa noite
+
+Ciso, [2026.12.28 20:40]
+Boa noite
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:40]
+Olá, sou o Dias, e estou aqui para compartilhar com todos, sobre a actividade que realizei no dia 23.
+Convidei 5 amigos para almoçarmos e falarmos da TIMI; correu muito bem, todos foram registrados, 1 aderiu a promoção e os outros estão se preparando para aderir a TIMI.
+Grato pelo apoio do Gestor Theodore e a TIMI pelo apoio.
+Partilho convosco algumas imagens e vídeo da atividade.
+Obrigado. "TIMI, Aqui vamos nós!"
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6858db274f114b73b6f37f0aefefd314150b536d40bde6aa21f55a8b1980514.png)
+[Contexto 2](../../assets/originals/0d0df6cdebea5e3b8c22e81e3abb37c34a376136cce66a8ebcc14d68cf63d705.png)
+[Contexto 3](../../assets/originals/e118a30fd1bacd6e6492f078982b4274cd6fe0ee8bb74b65488db3c4defe4e8d.png)
+[Contexto 4](../../assets/originals/13727ea6bc2df321f921225a6f2258fa700fb4c3428f88ea30a17cbb6ad26cde.png)
+[Contexto 5](../../assets/originals/709402fa9d3c51e81a8c4e66559c5bc6816527f4c458206c87a4607f541cca7c.png)
+[Contexto 6](../../assets/originals/77297e4673f5fd088eb8c6ff98eb0bc22658bf74124645129d8d5e8a7c1ac0ab.png)
+[Contexto 7](../../assets/originals/07066078fba7f7a6ac42a92ff9d95790a65786d993e82b95a4677614a065051e.png)
+[Contexto 8](../../assets/originals/a7b42c6891e9b535bf13900d63fe3bb6654054eca5dfda745b1c9e152ec5bc41.png)
+
