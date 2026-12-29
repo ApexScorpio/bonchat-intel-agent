@@ -11673,3 +11673,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eba97f98e0f82a9d3bf9d23d48e627c1a7e5f6257ebdd89323086b45292cc6ee.png)
 [Contexto 8](../../assets/originals/8e5f5011bcbaee173ff3fc5f313c1ec24fc9f82f5c4f88b25d9e9078afcf22cb.png)
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/5381fff8972f79acf2b73d642d8fdf0e5384303b61f4afe9d3823e7cdbf6f376.png)
+
+```text
+marinho, [2026.12.28 16:06]
+d
+
+Junior, [2026.12.28 16:06]
+CD
+
+Scila, [2026.12.28 16:06]
+Todas
+
+Josi, [2026.12.28 16:06]
+d
+
+Vady, [2026.12.28 16:06]
+D
+
+rhuan, [2026.12.28 16:06]
+a
+
+Genuino, [2026.12.28 16:06]
+D
+
+Angela Sousa, [2026.12.28 16:06]
+D
+
+Lana, [2026.12.28 16:06]
+D
+
+Gilberto, [2026.12.28 16:06]
+C
+
+Ka, [2026.12.28 16:06]
+E
+
+Nicoly, [2026.12.28 16:06]
+d
+
+Carlos, [2026.12.28 16:06]
+D
+
+Carol, [2026.12.28 16:06]
+a
+
+Geovanna, [2026.12.28 16:06]
+A
+
+Ana Cunha, [2026.12.28 16:06]
+d
+
+barata, [2026.12.28 16:06]
+D
+
+ramonsampaio, [2026.12.28 16:06]
+d
+
+odete fugareu, [2026.12.28 16:06]
+D
+
+Lu, [2026.12.28 16:06]
+D
+
+Lopez, [2026.12.28 16:06]
+D
+
+Rogério, [2026.12.28 16:06]
+c
+
+Almeida, [2026.12.28 16:06]
+D
+
+PADRINHO, [2026.12.28 16:06]
+Todas
+
+melo, [2026.12.28 16:06]
+D
+
+Nicoly, [2026.12.28 16:06]
+a
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e5f5011bcbaee173ff3fc5f313c1ec24fc9f82f5c4f88b25d9e9078afcf22cb.png)
+[Contexto 2](../../assets/originals/e5fe07d19786de80c1f3ac344db4da9284a1142ba9815606e8ca27f0cafee20b.png)
+[Contexto 3](../../assets/originals/e7c07a36388b961b32d1a7dd3b10ae01298904b4df1ca112529ebe65bdb4d2fb.png)
+[Contexto 4](../../assets/originals/48dc3432e1ba34d64dae3c1c28dc4dbff7db4e42f9b229d487ab0070e4941dec.png)
+[Contexto 5](../../assets/originals/ea7469268d5715f207eb791c25ed725675cb165112626c6061def1bc4e03d52a.png)
+[Contexto 6](../../assets/originals/cf929535b2b4fd0fe43b6ba1e30773bff60c3df59708419141cfa0838385261e.png)
+[Contexto 7](../../assets/originals/257beaff00428a5e7159a1a202839997122d15da7538a143b812bf7c5f382fd4.png)
+[Contexto 8](../../assets/originals/5381fff8972f79acf2b73d642d8fdf0e5384303b61f4afe9d3823e7cdbf6f376.png)
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/d1966f817f22758697316c2974204356985d76a07a170e019380c339937e5e8d.png)
+
+```text
+marcia, [2026.12.28 16:06]
+D
+
+Amadeu, [2026.12.28 16:06]
+D
+
+Luiz Zeidan, [2026.12.28 16:06]
+C
+
+Karollayne, [2026.12.28 16:06]
+d
+
+Lucília, [2026.12.28 16:06]
+D
+
+lorena, [2026.12.28 16:06]
+D
+
+Jaqueline, [2026.12.28 16:06]
+A
+
+castanheira, [2026.12.28 16:06]
+D
+
+Edu, [2026.12.28 16:06]
+D
+
+ismael, [2026.12.28 16:06]
+c
+
+Mily, [2026.12.28 16:06]
+C
+
+Sofia Pinto, [2026.12.28 16:06]
+D
+
+Ana Ferreira, [2026.12.28 16:06]
+d
+
+marinho, [2026.12.28 16:06]
+d
+
+Junior, [2026.12.28 16:06]
+CD
+
+Scila, [2026.12.28 16:06]
+Todas
+
+Josi, [2026.12.28 16:06]
+d
+
+Vady, [2026.12.28 16:06]
+D
+
+rhuan, [2026.12.28 16:06]
+a
+
+Genuino, [2026.12.28 16:06]
+D
+
+Angela Sousa, [2026.12.28 16:06]
+D
+
+Lana, [2026.12.28 16:06]
+D
+
+Gilberto, [2026.12.28 16:06]
+C
+
+Ka, [2026.12.28 16:06]
+E
+
+Nicoly, [2026.12.28 16:06]
+d
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5381fff8972f79acf2b73d642d8fdf0e5384303b61f4afe9d3823e7cdbf6f376.png)
+[Contexto 2](../../assets/originals/8070dc1c95bd379603db6053e815ff4e46ab25a1e6add5a430eefc2a71f842fa.png)
+[Contexto 3](../../assets/originals/16eed62f7eb7c296b4cc9dc62a1cd2a6002237b9500cc9a13b2b762b8a7e7ed9.png)
+[Contexto 4](../../assets/originals/6cece9ba227537c10b7afb3b638f72ace4442520b696d163e5a44ef7427ced3f.png)
+[Contexto 5](../../assets/originals/5dbf23cfef2cbff0aa8ec62e3c7bb6721ab20cd10d44485aacf1e81702cec80f.png)
+[Contexto 6](../../assets/originals/4b7277b2c730eeace8e04cd79a424589867b26b7a2107e0d610ba4ea29b013a3.png)
+[Contexto 7](../../assets/originals/9562da474cc599c4e3b3ad3259fe8a4ff7e95982d8c935652125224c8e9c67ce.png)
+[Contexto 8](../../assets/originals/d1966f817f22758697316c2974204356985d76a07a170e019380c339937e5e8d.png)
+
