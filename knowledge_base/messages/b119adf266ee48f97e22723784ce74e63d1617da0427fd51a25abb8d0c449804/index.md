@@ -7551,3 +7551,69 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/15f985ba512bcaeb7716c6922891611232f27f909df4537d4d2b5f41060eef9b.png)
 [Contexto 10](../../assets/originals/37ad7f55408e3cc70adac3f56c182056ce24e3ba007a2b1bef0769fbe9261a96.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a9bbdae51df2b3b4a8574a3bfb2572b33d7b1dc829f12cf73c80eca9ab8bdcb2.png)
+
+```text
+Maurícia, [2026.12.28 17:14]
+[ Foto ]
+
+mariocosta, [2026.12.28 17:15]
+[ Foto ]
+
+Maurícia, [2026.12.28 17:15]
+[ Foto ]
+
+Maurícia, [2026.12.28 17:15]
+[ Foto ]
+
+Maurícia, [2026.12.28 17:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37ad7f55408e3cc70adac3f56c182056ce24e3ba007a2b1bef0769fbe9261a96.png)
+[Contexto 2](../../assets/originals/435447d752eefb57e1894075aa61bc5f8c9d886cdf6bda9881e89202a064a190.png)
+[Contexto 3](../../assets/originals/3951cad56059afac6087bc733043fef82671802388ae636d2bca9c74b698cb56.png)
+[Contexto 4](../../assets/originals/c9893b7884572ee0345d44c130d9122902848ca8ebc5712f92d8f2970be9900f.png)
+[Contexto 5](../../assets/originals/b2176ef7d6a6d3793f9c664a01ff48eaee527dfb32efab1663f87940b7d056e9.png)
+[Contexto 6](../../assets/originals/0cd227dc982bc6e08d374c2cf882950ddccaddf417088ee0311da031f43bfaf2.png)
+[Contexto 7](../../assets/originals/717b0b9710f185057204b5354872826aadb5b0dcff9f79c33935fa582f7e89d9.png)
+[Contexto 8](../../assets/originals/a9bbdae51df2b3b4a8574a3bfb2572b33d7b1dc829f12cf73c80eca9ab8bdcb2.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/38210a19c42ffc959625990bbf85be807bd7968ac97039b15bd4026cc8dcbb73.png)
+
+```text
+Maria, [2026.12.28 17:12]
+No código de resgate acertei no algarismo das centésimas. 🎉
+Obrigada, Theodore, pela recompensa. 🙏
+
+santos, [2026.12.28 17:12]
+[ Foto ]
+
+Infante, [2026.12.28 17:12]
+correto, até parece que é feito de propósito, boa tarde, boa noite, ok, certo, palavras que não adiantam nada, depois as cenas essenciais passam ao lado.
+
+Maurícia, [2026.12.28 17:14]
+[ Foto ]
+
+mariocosta, [2026.12.28 17:15]
+[ Foto ]
+
+Maurícia, [2026.12.28 17:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9bbdae51df2b3b4a8574a3bfb2572b33d7b1dc829f12cf73c80eca9ab8bdcb2.png)
+[Contexto 2](../../assets/originals/f1c5da54d52faa466eb183efc8eed9f4b6bb5a18e6bb73cf8dc3ee17ad5e6be6.png)
+[Contexto 3](../../assets/originals/553c57d25ca93cb4ea286822c593878b011514ec72b3184d38f3b4bd2e76bf94.png)
+[Contexto 4](../../assets/originals/df51e156d0b03b71956033b3f8f990292128e25a83c5e2f19b3b913102665d48.png)
+[Contexto 5](../../assets/originals/19471c56a8b79910b529814c5977101f1d91f074e08339b171d2f7c2281e3d17.png)
+[Contexto 6](../../assets/originals/c534561228c36aa4f77b5fa6a691afd8c0f192edbd8a9c5c6b90891890af093d.png)
+[Contexto 7](../../assets/originals/21b5d3385e85e262b7006d9183ecfca312fb2e86099620f37331faf5788d1404.png)
+[Contexto 8](../../assets/originals/38210a19c42ffc959625990bbf85be807bd7968ac97039b15bd4026cc8dcbb73.png)
+
