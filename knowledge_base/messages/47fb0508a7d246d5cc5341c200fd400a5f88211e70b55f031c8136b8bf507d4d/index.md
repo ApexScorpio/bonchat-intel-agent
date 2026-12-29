@@ -9393,3 +9393,69 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/244eaf68c5b22f87d277ad99e11f03e7ce1079afc875e6f099cf44f8e489ff0c.png)
 [Contexto 8](../../assets/originals/a57faa8d6c2332482196764e33a53202942c4f8dca5ddbaffcb6be88a6d64979.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/c1409e1d1d1e08b77bbaeef6d743c50696157f38af411ea54c9c317b75189287.png)
+
+```text
+Delfina, [2026.12.28 12:45]
+[ Foto ]
+
+Delfina, [2026.12.28 12:46]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Paulo Ramalho, [2026.12.28 12:47]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.28 12:47]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.28 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b41b6683ebea4aac29cf8e3dddb00198b47481f9d9fec231e86e68f16999b0f4.png)
+[Contexto 2](../../assets/originals/06fc5db0638f758ab3f9f5200a5c05079e895dfbef041984e5666b78399cdb9a.png)
+[Contexto 3](../../assets/originals/56c54da17c9b528018ed1fa6000fbd16908e461e16f227d9065dca73c7cffe47.png)
+[Contexto 4](../../assets/originals/88b24e8d054f243b4e0e56a4578d948ce585f9f70744151d7921f4feba45ee2c.png)
+[Contexto 5](../../assets/originals/534b4f9dbe1246ade7e0e632cf90d5db959991a1e07d6e1e5deebfcba6ba46d1.png)
+[Contexto 6](../../assets/originals/848ab44c717e6608d0d63292f2bf3692bf87f3fa62a331918586d37f92f01143.png)
+[Contexto 7](../../assets/originals/c0a85718b6da1b1995829f3491fe4ad0e76f507050417a39c5fec0c9843e281f.png)
+[Contexto 8](../../assets/originals/c1409e1d1d1e08b77bbaeef6d743c50696157f38af411ea54c9c317b75189287.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/56d92b939a5dee5f1e1855d81ef5ca4dcc15fa0e270ebfa9b7f8118020a660ba.png)
+
+```text
+Escolástica, [2026.12.28 12:28]
+[ Foto ]
+
+Moon Anika, [2026.12.28 12:33]
+[ Foto ]
+
+Aline, [2026.12.28 12:45]
+Parece que você não entra no Bonchat há alguns dias...
+Desde a semana passada que sabemos que a empresa está de férias do dia 24 a 28.
+
+Delfina, [2026.12.28 12:45]
+[ Foto ]
+
+Delfina, [2026.12.28 12:46]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+
+Paulo Ramalho, [2026.12.28 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d8aa64492467a28b8e4b2a3e86e8d0e4a6f15606bc08990f64fc84abe998f9b.png)
+[Contexto 2](../../assets/originals/4077aae3e4da0328e663f53db7305851029f28144e5b83f4aebd8b9cc50b6785.png)
+[Contexto 3](../../assets/originals/e4b2ff7adc168b7bf7e442f84105086f3806db15094937693c3f15eb59c93891.png)
+[Contexto 4](../../assets/originals/fb21c14770fa5a296a5d2c40ff89377bf645534e96adda358c5964c15c09f400.png)
+[Contexto 5](../../assets/originals/09d5a13537f603cf357361b5b02370131241f04cff296c2fa67fcc992827acda.png)
+[Contexto 6](../../assets/originals/1354edaf4ff71877dc4b2ff28fbfceb14bec6b58d2c1e8e2ced2de45e88e56fa.png)
+[Contexto 7](../../assets/originals/77e4819fc22b7bad6111473e08c76b8ef187983bd64508d6ef48a17ac7267d3c.png)
+[Contexto 8](../../assets/originals/56d92b939a5dee5f1e1855d81ef5ca4dcc15fa0e270ebfa9b7f8118020a660ba.png)
+
