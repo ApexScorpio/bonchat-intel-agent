@@ -21491,3 +21491,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9752a7bae924cf256a83be176aa6eea7931f9bd3cf78f4d61fb0bf4fa794761d.png)
 [Contexto 8](../../assets/originals/546d04864dc1d81607a063a80fa7d4561c074a2faa7d3c5ba1eed97bbe66cd19.png)
 
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/b067cd62f4e1ad80d42eb4551abee106ec87aa3a49ceedd424a8d92884d15cad.png)
+
+```text
+10494, [2026.12.28 11:42]
+[ Foto ]
+
+Elaine, [2026.12.28 11:42]
+Apenas amanhã
+
+MAURICIO PANTOJA, [2026.12.28 11:42]
+Certo
+
+Fátima Pires, [2026.12.28 11:43]
+Hoje ainda é feriado só amanhã é que podes fazer a solicitação
+
+Mara, [2026.12.28 11:43]
+[ Foto ]
+
+Bravo, [2026.12.28 11:43]
+Da Bicicleta
+
+MAURICIO PANTOJA, [2026.12.28 11:43]
+Certo, agradecido
+
+Lisa, [2026.12.28 11:44]
+Bom dia
+
+Robin, [2026.12.28 11:44]
+bom dia
+
+Bruno, [2026.12.28 11:44]
+Alguém sabe o código de hoje ?
+
+TIMI Mall — Administrador, [2026.12.28 11:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/546d04864dc1d81607a063a80fa7d4561c074a2faa7d3c5ba1eed97bbe66cd19.png)
+[Contexto 2](../../assets/originals/b7c51918c195c091a4fd1ecede9fd4d202e5d5a7dfdbb4571e145a221f1e91ac.png)
+[Contexto 3](../../assets/originals/9edc45c3bfefbaef406afee5d8d65337d7518913dd6df5a82e9900bb4acf4926.png)
+[Contexto 4](../../assets/originals/3664222554ddd62a2a943908b651448b52ee8ecd370f7353e191b48a832b8a2d.png)
+[Contexto 5](../../assets/originals/50b607e9ddb70d45092610195bd55227e1d06acc6b50bb8cb3390ddff66c3242.png)
+[Contexto 6](../../assets/originals/ba25402fd00549b42a3ee9c4cbc9f072d4172467f53f7e457277e7ce48731193.png)
+[Contexto 7](../../assets/originals/673e932c803e07a7ab75e8d5639683eec39d7cbc1b336f7936fca601e85c1ccf.png)
+[Contexto 8](../../assets/originals/b067cd62f4e1ad80d42eb4551abee106ec87aa3a49ceedd424a8d92884d15cad.png)
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/f65e23bc669a134ca420c386e8cc060d8b7fcf59cb52bf207310d818f4fee0f8.png)
+
+```text
+LOURDINHA, [2026.12.28 11:40]
+[ Foto ]
+
+Bravo, [2026.12.28 11:41]
+Bom dia alguém pode colocar o código
+
+rosi, [2026.12.28 11:42]
+só amanhã
+
+Marquinhos95, [2026.12.28 11:42]
+Qual código
+
+rosi, [2026.12.28 11:42]
+só amanhã tem código
+
+Marquinhos95, [2026.12.28 11:42]
+Vamos participar das reuniões
+
+Elaine, [2026.12.28 11:42]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+MAURICIO PANTOJA, [2026.12.28 11:42]
+Pode fazer solicitação dos valores hoje ou apenas amanhã ?
+
+10494, [2026.12.28 11:42]
+[ Foto ]
+
+Elaine, [2026.12.28 11:42]
+Apenas amanhã
+
+MAURICIO PANTOJA, [2026.12.28 11:42]
+Certo
+
+Fátima Pires, [2026.12.28 11:43]
+Hoje ainda é feriado só amanhã é que podes fazer a solicitação
+
+Mara, [2026.12.28 11:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2da3b732b13ea21dfb8a2059d79e558c92bc44edc7b84c60e1822b2410580e02.png)
+[Contexto 2](../../assets/originals/9636d66bac6fb9d802e4a59953b85ffa405c24f785400229a77d2d1452f21ce6.png)
+[Contexto 3](../../assets/originals/5586e23f95e9bdb7695cfe7ac5d168b5593c91179edfea6d58517ed51249d01d.png)
+[Contexto 4](../../assets/originals/a618fbb9072b9ba44ec76a6e983c36bc6a41e67cfd883bbf0485f127939f19a5.png)
+[Contexto 5](../../assets/originals/5baab8c00bf6e6f7c49c182581bff3eb71b2631dca0a3f2fdc607bac9e162b30.png)
+[Contexto 6](../../assets/originals/95c78920842b9cf411054f985fd4bda0c0d97a954df22bd471c03da76b6f96c5.png)
+[Contexto 7](../../assets/originals/39999da19962511786a19e1c022de8bae34d530c6fbab335ff3811fae739b705.png)
+[Contexto 8](../../assets/originals/f65e23bc669a134ca420c386e8cc060d8b7fcf59cb52bf207310d818f4fee0f8.png)
+
