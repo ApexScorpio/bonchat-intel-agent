@@ -589,3 +589,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/811cdb5b0638a44addbb8eb9fa9e8e2f601acc49ac8582795edea1b3991ab2e6.png)
 [Contexto 8](../../assets/originals/6556e7ab3437a79997d54e333106a0615e3270d61dec9b7af264853bc64bff29.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/ec4b0b2c0a06ced8c151413f5b5d7db20d976db2494a177be0e1ba39cd5eff5b.png)
+
+```text
+António Vicente, [2026.12.28 16:13]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 16:20]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 16:20]
+[ Foto ]
+
+Daniele, [2026.12.28 16:22]
+[ Foto ]
+
+jeff, [2026.12.28 16:23]
+Boa tarde
+
+Douglas Camilo, [2026.12.28 16:30]
+[ Foto ]
+
+svitlana, [2026.12.28 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b2f282ea9fb6cb4ec71a4e0ea696d62046038bfae74756905d0db5f81a9ab27.png)
+[Contexto 2](../../assets/originals/05e664f6ceb071e11b99e6c83e61c439e3f2d6e7462cce178ebcfddbc030bfb9.png)
+[Contexto 3](../../assets/originals/1ec330602065b68daf788f87adcda52807d8b5f5910e188227ff11524b3debff.png)
+[Contexto 4](../../assets/originals/27f44b452fe77571d0e340ffdce57b02ee3f1df85cf9bccf2e57e4437b44101e.png)
+[Contexto 5](../../assets/originals/2e5f77a535ea8aa8fc1a6279a8e764889732508919c4fbac879d8024ce59fa7d.png)
+[Contexto 6](../../assets/originals/9087e9ee68932fdf067eec17d26023d0dc9857c3ce26f809f74fe33e1e7ab867.png)
+[Contexto 7](../../assets/originals/de9290fa717a4ced5551729cf210254636adf91078fab80bf0d8f37a71be82a4.png)
+[Contexto 8](../../assets/originals/ec4b0b2c0a06ced8c151413f5b5d7db20d976db2494a177be0e1ba39cd5eff5b.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/64f220d8ceae27353ee66b92919bccce273449791b2d2b942a6dade90081b027.png)
+
+```text
+sirlene, [2026.12.28 15:47]
+[ Foto ]
+
+sirlene, [2026.12.28 15:47]
+[ Foto ]
+
+Vitor, [2026.12.28 16:12]
+[ Foto ]
+
+Daniele, [2026.12.28 16:12]
+Olá a todos! Sou a Daniele.
+
+Consegui recrutar 3 membros para a minha equipa e fui promovida a Agente de Elite S Júnior.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente Júnior: 80 USDT
+Prémio de Agente de Elite S Júnior: 150 USDT
+
+💰 Total de prémios recebidos: 286 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa! 👏
+
+António Vicente, [2026.12.28 16:13]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 16:20]
+[ Foto ]
+
+Pedro Tiago, [2026.12.28 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec4b0b2c0a06ced8c151413f5b5d7db20d976db2494a177be0e1ba39cd5eff5b.png)
+[Contexto 2](../../assets/originals/99d1da13da6aa86ecefd8dfb41af01cee0d50ea8c04cd95906eba27bebd9a702.png)
+[Contexto 3](../../assets/originals/a757235babac01552aa99bf495fdb09e0de7998a1530ff1c713cd6fa9fc05d47.png)
+[Contexto 4](../../assets/originals/d6838b9beb5ccf2d39c9b4c50307c52897abc5b692f71f71e91bdcffc65e61ce.png)
+[Contexto 5](../../assets/originals/0dfc6634178058c9a9dbeb169572255b73460b0a88b2599f986383aba99e7e89.png)
+[Contexto 6](../../assets/originals/ce1ff4e12c5d3cf959216d1d8e293b8cdcd8ed011126e529017706bfad916880.png)
+[Contexto 7](../../assets/originals/fd41dce380a9074069c58e0c6db5f0d2acf47997d34508b204141440b6f427d6.png)
+[Contexto 8](../../assets/originals/64f220d8ceae27353ee66b92919bccce273449791b2d2b942a6dade90081b027.png)
+
