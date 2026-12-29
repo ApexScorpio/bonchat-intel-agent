@@ -23090,3 +23090,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f87245305b373715ae5131de2a98247085ba874926d4df8f14ce3db3cec09c2.png)
 [Contexto 8](../../assets/originals/c90bbcaf0d5dfdf4e9f16fa84c344e442ada973f8e25d2cd16e2abb012f65178.png)
 
+## Bloco 441
+
+[Imagem de contexto](../../assets/originals/df62cc6e20dbf3968c77371031b3670b5ac56d4beeb0f86f89dea52465f9ff5b.png)
+
+```text
+Jessica, [2026.12.28 10:52]
+[ Foto ]
+
+oliveira, [2026.12.28 10:52]
+Bon dia
+
+Simoes1974, [2026.12.28 10:53]
+Booom dia a todos!!!
+
+Braz, [2026.12.28 10:54]
+😉
+
+Raisley, [2026.12.28 10:55]
+bom dia
+
+marilia, [2026.12.28 10:55]
+Bom dia
+
+Fátima Pires, [2026.12.28 10:55]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 10:55]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 10:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/676ba054bf06a3d36eb36be68a6582f3eacd989bf6fbe326b458150cbc939628.png)
+[Contexto 2](../../assets/originals/e0459a6fd0a91a0259384d3f9db8e73ae9c144557a10fd3b8e742f8cc72c6b5c.png)
+[Contexto 3](../../assets/originals/e0bc07543c0ffc0bef5461c90b81126de5ecc8afd644a0b605b5726ed955645f.png)
+[Contexto 4](../../assets/originals/625025b28383d4262be9bebe05d354f4c1a8e6d2583d59ad0c9cb02d003c92fe.png)
+[Contexto 5](../../assets/originals/d71d1a2783829be8a60188474a72e4003173da41345d6575a13df8a8bf0374c5.png)
+[Contexto 6](../../assets/originals/1031a1b480de7b4f3959c9cd0f6aa153e21f867f9c5ba1a618b9508e2ac5671f.png)
+[Contexto 7](../../assets/originals/01c9afc41b534ec333cec9590f111bce7bf7b5b296681fd257c3a6dd0c8a7d07.png)
+[Contexto 8](../../assets/originals/df62cc6e20dbf3968c77371031b3670b5ac56d4beeb0f86f89dea52465f9ff5b.png)
+
+## Bloco 442
+
+[Imagem de contexto](../../assets/originals/ce4b72670e8dfb80f3a039d478b63eb25d2eb88e870196ea8bc72aae4494151c.png)
+
+```text
+Ferr.:, [2026.12.28 10:51]
+[ Foto ]
+
+Ferr.:, [2026.12.28 10:51]
+Obrigado meu gestor Theodore
+
+Gaspar, [2026.12.28 10:51]
+[ Arquivo : IMG_1926.jpeg ]
+
+marques, [2026.12.28 10:51]
+Bom dia
+
+Custódio, [2026.12.28 10:52]
+Sou o Custódio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Jessica, [2026.12.28 10:52]
+[ Foto ]
+
+oliveira, [2026.12.28 10:52]
+Bon dia
+
+Simoes1974, [2026.12.28 10:53]
+Booom dia a todos!!!
+
+Braz, [2026.12.28 10:54]
+😉
+
+Raisley, [2026.12.28 10:55]
+bom dia
+
+marilia, [2026.12.28 10:55]
+Bom dia
+
+Fátima Pires, [2026.12.28 10:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c178a694de5429184ab9243106d6af3b57b5d101c518785b76952c6954d0842d.png)
+[Contexto 2](../../assets/originals/09bd3827bdc7f416fd3eacf32de785243f29ed58f9a7c18270fb62d23b600bda.png)
+[Contexto 3](../../assets/originals/3c8281f2205d35da5fac4e8ab439c6715040d8dd021bc65c430c36f056084a15.png)
+[Contexto 4](../../assets/originals/9c9e20525daa4004d9f7ddb2b033f51635aefed7f46315260769d81770b4a674.png)
+[Contexto 5](../../assets/originals/c5aed8ce872d0318abdc1102d36263bc86f60adc70c2185b3fcbd46d03a9ca19.png)
+[Contexto 6](../../assets/originals/0f22b8b42194e172bb0ba69722db46ccff4b82dcb9f5ba30ae4bc9de347fb14a.png)
+[Contexto 7](../../assets/originals/facaf207b88823c4f0bd52e0f10c104b12f62bc4abb32dce037699de11ad7d0f.png)
+[Contexto 8](../../assets/originals/ce4b72670e8dfb80f3a039d478b63eb25d2eb88e870196ea8bc72aae4494151c.png)
+
