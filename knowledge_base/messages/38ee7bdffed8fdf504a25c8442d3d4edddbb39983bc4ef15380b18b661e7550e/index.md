@@ -18783,3 +18783,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/69f08953525c1f9e59db4d7a80858ac54b78fbd385fb1b0e4a93e6dd8376eed3.png)
 [Contexto 8](../../assets/originals/a1fc27fd72df623e7ee7ab0389dde55b2730560fd53a6297bdeda2319966b68a.png)
 
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/ce7f170d1433a15153c5844d430cd8e27bda2e6283f65765df44c30f9558816c.png)
+
+```text
+Paula Ferreira, [2026.12.28 13:05]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.28 13:05]
+sim, gostava
+
+Nadisonc7, [2026.12.28 13:05]
+400 mil usdt
+
+Jessica, [2026.12.28 13:05]
+pra meu gestor ganhar melhor gestor do ano força
+
+Bruno, [2026.12.28 13:05]
+muuto bom
+
+Dália Da Silva, [2026.12.28 13:05]
+Theodore, 400 mil usdt
+
+Angela Sousa, [2026.12.28 13:05]
+Dinheiro
+
+Loff Barbosa, [2026.12.28 13:05]
+sim
+
+sofia, [2026.12.28 13:05]
+400
+
+Lavres, [2026.12.28 13:05]
+400
+
+Wellington, [2026.12.28 13:05]
+kkkkk
+
+mariocosta, [2026.12.28 13:05]
+Que o gestor James Vick receba o prémio!
+
+Iolanda Gomes, [2026.12.28 13:05]
+gostaria de receber os 400
+
+clara, [2026.12.28 13:05]
+[ Foto ]
+
+Karyn, [2026.12.28 13:06]
+USDT
+
+Yolanda, [2026.12.28 13:06]
+subir para agente 1
+
+António Gomes, [2026.12.28 13:06]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT
+
+Levi, [2026.12.28 13:06]
+a equipe em Belém tbm merece um prêmio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1fc27fd72df623e7ee7ab0389dde55b2730560fd53a6297bdeda2319966b68a.png)
+[Contexto 2](../../assets/originals/fe80b6081e7d99b342be719320512ee6977d49cbd6d0ffe69822a89470f8b2cc.png)
+[Contexto 3](../../assets/originals/9dcf32aeaed794dce90dd047ddc20e0d4a706dd5b741f39ba75382b1a349667d.png)
+[Contexto 4](../../assets/originals/022f86534d54f9a69fb98d5745275a30f86b1a76e2aa56c20ab37afd92f93ab2.png)
+[Contexto 5](../../assets/originals/1501c8134330d4436ecf86f106e8473dd618cb12756c84130f54e67b7660b9cc.png)
+[Contexto 6](../../assets/originals/1cd7bd3b69ac544d3c5daf9bac1f60ff3434eac96b5f49dc0a95fd226f969109.png)
+[Contexto 7](../../assets/originals/5bc50f1cbbe1f7aa6dc512ff2612163129433011874913e0d3d0ccc3c579594b.png)
+[Contexto 8](../../assets/originals/ce7f170d1433a15153c5844d430cd8e27bda2e6283f65765df44c30f9558816c.png)
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/1d9ba4cc19802acebcd2cd89cb39b4db4594c2ffcd929d60e992a94d664e19b0.png)
+
+```text
+Nuno Ferreira, [2026.12.28 13:05]
+[ Foto ]
+
+Tiago Mariano, [2026.12.28 13:05]
+claro, alguns usdts seria ótimo!!!
+
+Paula Ferreira, [2026.12.28 13:05]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.28 13:05]
+sim, gostava
+
+Nadisonc7, [2026.12.28 13:05]
+400 mil usdt
+
+Jessica, [2026.12.28 13:05]
+pra meu gestor ganhar melhor gestor do ano força
+
+Bruno, [2026.12.28 13:05]
+muuto bom
+
+Dália Da Silva, [2026.12.28 13:05]
+Theodore, 400 mil usdt
+
+Angela Sousa, [2026.12.28 13:05]
+Dinheiro
+
+Loff Barbosa, [2026.12.28 13:05]
+sim
+
+sofia, [2026.12.28 13:05]
+400
+
+Lavres, [2026.12.28 13:05]
+400
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce7f170d1433a15153c5844d430cd8e27bda2e6283f65765df44c30f9558816c.png)
+[Contexto 2](../../assets/originals/fce29e3f14da0955d57f77de321c65a4bede149ac98aed537e5b80fa9a19b96a.png)
+[Contexto 3](../../assets/originals/b26212d469a87fa46df14618d306207aee5016b673e6537eabf1fd3e62c71c9a.png)
+[Contexto 4](../../assets/originals/21b1ef9caf0698a5b1e5ce3885832773e702674af9b81aae6d19943094f3abae.png)
+[Contexto 5](../../assets/originals/43637147693812444eb13a7e6dba96140163afd780e87b395f2d43aca8b70c40.png)
+[Contexto 6](../../assets/originals/0fdef34ec60780b38f814d4c8b20cc2231ddfacd6be0ace4d054f50e299217c3.png)
+[Contexto 7](../../assets/originals/826ae36546778c9253a8fac00e81595f44e770d6788e28510cb75129ab721ce3.png)
+[Contexto 8](../../assets/originals/1d9ba4cc19802acebcd2cd89cb39b4db4594c2ffcd929d60e992a94d664e19b0.png)
+
