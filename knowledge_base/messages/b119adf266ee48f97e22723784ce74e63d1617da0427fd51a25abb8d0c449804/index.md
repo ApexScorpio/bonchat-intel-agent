@@ -3963,3 +3963,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cdf37db4a03d4054ccd5283f58c4cbd60f80a969d6d0d916d253e320d2271784.png)
 [Contexto 8](../../assets/originals/a7e0f068c1c0d9d69661ce46bcc792f793091107549a6aeec45cdf5c97969a57.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d2ed00c32c7e0c5056600aeb6c0a687f2a40bdf9b360268937b36857d791ee12.png)
+
+```text
+Magalhães, [2026.12.28 20:55]
+Boa noite a todos
+
+Eduardo, [2026.12.28 20:55]
+[ Foto ]
+
+edivana, [2026.12.28 20:56]
+[ Foto ]
+
+Bernardes, [2026.12.28 20:57]
+boa noite
+
+Fernandes, [2026.12.28 20:57]
+Boa noite
+
+Luis F., [2026.12.28 20:57]
+[ Foto ]
+
+vitorino, [2026.12.28 20:58]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7e0f068c1c0d9d69661ce46bcc792f793091107549a6aeec45cdf5c97969a57.png)
+[Contexto 2](../../assets/originals/646af5d399f51c3a42a2f8db37300500914607fcfa29818bcbe39121384c8f4d.png)
+[Contexto 3](../../assets/originals/3049cb2b553483efcc986ed4140b4a4fcc49157f60ef03a53de1922045a9917c.png)
+[Contexto 4](../../assets/originals/64ff6a3d2c4f01d949088c902c75fc4f4fa00eed0c5267e25a53d75c73192cbb.png)
+[Contexto 5](../../assets/originals/c9a7caba900a2a4967b13a438011c4ffc0042487acade1d0c3b1b802677e5428.png)
+[Contexto 6](../../assets/originals/de56d9a4b7b423a44d148ec4d7176d5438ba94e51442835f2f0e67c61f877d4d.png)
+[Contexto 7](../../assets/originals/a76eded1f7f9788c6bbcddd65c57e6fc660a8773d81316e1f551166dda0bd370.png)
+[Contexto 8](../../assets/originals/d2ed00c32c7e0c5056600aeb6c0a687f2a40bdf9b360268937b36857d791ee12.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/01848f51408760cf631e994797741c0548789ea4fc62a63dcac8995cb19b7ef2.png)
+
+```text
+BB, [2026.12.28 20:53]
+[ Foto ]
+
+Leo, [2026.12.28 20:54]
+Boa tarde!
+
+Vítor, [2026.12.28 20:54]
+Boa noite rapaziada
+
+BB, [2026.12.28 20:54]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar a experiência, completam a diferença e compram o equipamento T4, tornando-se parceiros TIMI.
+
+Nini, [2026.12.28 20:54]
+oola
+
+Leandro, [2026.12.28 20:55]
+[ Foto ]
+
+Magalhães, [2026.12.28 20:55]
+Boa noite a todos
+
+Eduardo, [2026.12.28 20:55]
+[ Foto ]
+
+edivana, [2026.12.28 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2ed00c32c7e0c5056600aeb6c0a687f2a40bdf9b360268937b36857d791ee12.png)
+[Contexto 2](../../assets/originals/08dbfe458aba80f1b4e185f54cac81a962b690bf74a98d210d8ec1d0673b1566.png)
+[Contexto 3](../../assets/originals/a130bb87ac0bcc0fc641cd56300d5315e8375fab79be5c60f11042ebff155a14.png)
+[Contexto 4](../../assets/originals/365a02f86bd2d2dd4dd458e2f5c064c5df6f74390e1001ca891895eec21708b5.png)
+[Contexto 5](../../assets/originals/748fdc16c31217b5db29a76596b3e435924475afe7f2e9090097e08705a887d0.png)
+[Contexto 6](../../assets/originals/f138390793e1725c9956c454fb35af93641dc07d8eb45ca126f5bc8dffcefe35.png)
+[Contexto 7](../../assets/originals/1057d9e4a5b676b3bb2698ec678a5fd29f28c84e0b24ce1658c236e9e98d619e.png)
+[Contexto 8](../../assets/originals/01848f51408760cf631e994797741c0548789ea4fc62a63dcac8995cb19b7ef2.png)
+
