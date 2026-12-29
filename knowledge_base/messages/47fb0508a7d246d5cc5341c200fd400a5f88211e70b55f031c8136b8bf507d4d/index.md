@@ -5071,3 +5071,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/442368a11e2296a8076fa1e0eab0c4755925ff282ef1adb2b43a0e6bfeeb1688.png)
 [Contexto 8](../../assets/originals/d826e80ac8c01a574a4ca8cf2234bb3096611d344eacc335d003fb169fa5765a.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/8aff5bb173ffadbf7a4382af32a580b867ba4e0f308f152102d11676f0ca7b28.png)
+
+```text
+Jorge Santos, [2026.12.28 20:56]
+Boas
+
+correia, [2026.12.28 20:56]
+[ Foto ]
+
+Nadia Silva, [2026.12.28 20:56]
+presente
+
+Bernardo Pescada, [2026.12.28 20:56]
+Bom dia
+
+Albertino Costa, [2026.12.28 20:56]
+Boa noite
+
+serhii, [2026.12.28 20:56]
+boas
+
+Almas, [2026.12.28 20:56]
+[ Foto ]
+
+Ivonice, [2026.12.28 20:56]
+presente
+
+Ligia, [2026.12.28 20:56]
+boa noite pessoal
+
+Vera, [2026.12.28 20:56]
+Boa noite
+
+Lucinda, [2026.12.28 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d90329ce4141932c572559526bb0b13bf9625e5398feb0853ec1af7ca0b7597.png)
+[Contexto 2](../../assets/originals/ccd023e5cb7bdcb9d13bda1bd9e2a697c7d2ab2b072ea58fc9b8f71e783c30d6.png)
+[Contexto 3](../../assets/originals/94ece29df30c32fbcb43e2273cb58afe93a3724a1c8fe476c8fd5f24f6c17947.png)
+[Contexto 4](../../assets/originals/2204d246879316d670edf78fc02ddd70bb8d5eb5e9203946f6ba3bc30650b19f.png)
+[Contexto 5](../../assets/originals/6d04fb03e08e78bd8e5131e31dcbde4609d46fe371e5b5970fbd5ab657be832e.png)
+[Contexto 6](../../assets/originals/7f1f2d37027d41702f270e3790016d27e0b73ef746d44fa1ec8ceda52d5bf9f6.png)
+[Contexto 7](../../assets/originals/3455fa099a76e0b0e75da4616bb98fe9e5457c3a8bacb8ec752339597a352b77.png)
+[Contexto 8](../../assets/originals/8aff5bb173ffadbf7a4382af32a580b867ba4e0f308f152102d11676f0ca7b28.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/83d15861358338d0c590334fad2c2f33e134927c504287de68d4795934e813d4.png)
+
+```text
+Aliona, [2026.12.28 20:56]
+[ Foto ]
+
+oliveira, [2026.12.28 20:56]
+boa
+
+Paula Morais, [2026.12.28 20:56]
+[ Foto ]
+
+Jorge Santos, [2026.12.28 20:56]
+Boas
+
+correia, [2026.12.28 20:56]
+[ Foto ]
+
+Nadia Silva, [2026.12.28 20:56]
+presente
+
+Bernardo Pescada, [2026.12.28 20:56]
+Bom dia
+
+Albertino Costa, [2026.12.28 20:56]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7443d30c8b753c81e22fd8216719842d5b004e81c4e3803656a29b7fd9f7ecb5.png)
+[Contexto 2](../../assets/originals/b2be90a2d4d32673e25ca84c1963ce7b5a363aad60281cf87bb2d45ceb624270.png)
+[Contexto 3](../../assets/originals/d3fc7f7a2da0f67f3c0fb7bb8e8a757971e84a9c50d2e4628a49868bc13d0468.png)
+[Contexto 4](../../assets/originals/fa3d216d7ae02a83f69c165fa3214b49914d5d328d2888a188ab67e1ebd0ccca.png)
+[Contexto 5](../../assets/originals/e92f9f8a6f8e32c78b3122ad5ad93ba683f1896d500e7b1a0234ee30c055ae96.png)
+[Contexto 6](../../assets/originals/0c0cbf37418112ffc20e5e9e38ea5b6c251a03106db6711a972894ee95e0c5f5.png)
+[Contexto 7](../../assets/originals/d4e14cab46065736a7aea76bb24ca02f646b1ee9872e0963289bb62b01dee368.png)
+[Contexto 8](../../assets/originals/83d15861358338d0c590334fad2c2f33e134927c504287de68d4795934e813d4.png)
+
