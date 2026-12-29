@@ -7101,3 +7101,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/571c29c09765035ff8d097c090b81b7613bb7c2039c058222fd0c70b4ba8ad22.png)
 [Contexto 8](../../assets/originals/3bae1911388dca3a79f82fb662d56c4bc43a3dc735d614e930d80406eb3990cb.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/1673331b049eb6ddaacf699d7d081427bc97a607ecae706c909183b009cd29ce.png)
+
+```text
+Helena, [2026.12.28 17:54]
+[ Foto ]
+
+Helena, [2026.12.28 17:54]
+Ganhei novamente 350 USDT através do sorteio da TIMI 👍🏻😁
+
+Cátia, [2026.12.28 17:55]
+Muito bem parabéns 👏🏻👏🏻
+
+luis Vicente, [2026.12.28 17:55]
+Parabéns
+
+Fénix Infinity, [2026.12.28 17:57]
+Que bom Helena.
+Isso é excelente.
+👍🏻😉😘
+
+Helena, [2026.12.28 17:59]
+Obrigado a todos obrigado ❤️
+
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+luis Vicente, [2026.12.28 18:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bae1911388dca3a79f82fb662d56c4bc43a3dc735d614e930d80406eb3990cb.png)
+[Contexto 2](../../assets/originals/83ad5f9fbabe31d4990a00363951b2ddc5e69e76206c5037fd4fc49104b702cd.png)
+[Contexto 3](../../assets/originals/c967d6389ab358995263b4225a45d7362faa644bc4b56a3eb3abacc4f10ea373.png)
+[Contexto 4](../../assets/originals/f73bbed4fcbdef9200667fc4b658fd6b1bb736411d73c433287fb68069b7637d.png)
+[Contexto 5](../../assets/originals/48eceb3bf131aebce977681e295b61886cef852edaa7b810bf7884da08cdb29c.png)
+[Contexto 6](../../assets/originals/0fc4c76732e22cca5a1a91bfd72eca4ebb940d33573cb9dba7b701eb812493a4.png)
+[Contexto 7](../../assets/originals/122af4f7a1be95a99514da69c21f3f42099b2ea0aa732e1eff7f50b6833bdca9.png)
+[Contexto 8](../../assets/originals/1673331b049eb6ddaacf699d7d081427bc97a607ecae706c909183b009cd29ce.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/569fc82c1d3967e7c957467360b752a1989a1c822d6b535ec13b9e30db81cdc4.png)
+
+```text
+Helena, [2026.12.28 17:53]
+[ Foto ]
+
+Helena, [2026.12.28 17:54]
+[ Foto ]
+
+Helena, [2026.12.28 17:54]
+[ Foto ]
+
+Helena, [2026.12.28 17:54]
+Ganhei novamente 350 USDT através do sorteio da TIMI 👍🏻😁
+
+Cátia, [2026.12.28 17:55]
+Muito bem parabéns 👏🏻👏🏻
+
+luis Vicente, [2026.12.28 17:55]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d65d0f5ee1856c78b2fa53818a3b379c99691d5c4254891046dc87a1afdddcf.png)
+[Contexto 2](../../assets/originals/27f7d936bd4c992b1c5cedf1184b80de854963dd675f92725daf26e6589ba005.png)
+[Contexto 3](../../assets/originals/094eb1493e5579565fccc6af7f3b75049849c08d32c12fc27e86dc14f63465bd.png)
+[Contexto 4](../../assets/originals/ed8a96b1f0dd038cefad9b00c28f035189579e037e79782a61790969868658c9.png)
+[Contexto 5](../../assets/originals/4c632da84fcb2391ee773b48d5ec44c6e24a1d145f0f05c073f92caa39305879.png)
+[Contexto 6](../../assets/originals/801937a9fe50a9fbd3d5c20f0292a9438aae8a76acc739ddc0ff60f323210ddc.png)
+[Contexto 7](../../assets/originals/bb321ad1b675a5f5877efe692dfeb876c368013ea94cdc13581315772767cc8f.png)
+[Contexto 8](../../assets/originals/569fc82c1d3967e7c957467360b752a1989a1c822d6b535ec13b9e30db81cdc4.png)
+
