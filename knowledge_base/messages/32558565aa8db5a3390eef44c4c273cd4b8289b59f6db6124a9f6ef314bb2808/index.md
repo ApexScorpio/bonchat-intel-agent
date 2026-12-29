@@ -1068,3 +1068,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5fef475d32c1072e1126f4ff270f9e94f211cd2e41fea5d1a3af91038f521f11.png)
 [Contexto 8](../../assets/originals/d95a2ac7dcb7ee8c174f9c7175fe487ca8f3dbefd3cdd748972186ff2479a7e0.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/dfcba3671681669dc2b4f24b31e63e383853ed1d8a524a15fe3bbd5a7f07db32.png)
+
+```text
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Margarida, [2026.12.28 21:49]
+desta vez esgotou muitooo rapido 😒
+
+Rogéria mendes, [2026.12.28 21:49]
+boa noite a todos
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d95a2ac7dcb7ee8c174f9c7175fe487ca8f3dbefd3cdd748972186ff2479a7e0.png)
+[Contexto 2](../../assets/originals/50090e33a64c31e7c8d92e12472de50df95a2becbee34c9673e14495ffca6bf8.png)
+[Contexto 3](../../assets/originals/d74868acc05b6549d8008e511733697d6f666be06ebadae43dc6d9320d50476e.png)
+[Contexto 4](../../assets/originals/d321a869538d0bf4ade7520ecc7f4d03e77727515151232bee420fdcea85a57a.png)
+[Contexto 5](../../assets/originals/6ffe4ad715b9f379ff695044135c0b22f9892d8ce05707c52af8362bb93e852f.png)
+[Contexto 6](../../assets/originals/7f9468cadeae1def1fd2559bd3443a20c5b0231b066773ffde8f89738a94681f.png)
+[Contexto 7](../../assets/originals/daa9dbdf6d827bce002d3cf913e42d7f5aff8678252bde0b5941d39edb373f79.png)
+[Contexto 8](../../assets/originals/dfcba3671681669dc2b4f24b31e63e383853ed1d8a524a15fe3bbd5a7f07db32.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b5d8966ef40bcb7556640540c55787ec84b65d5a9c5f4a748372a1f119835fec.png)
+
+```text
+bruno silva, [2026.12.28 21:49]
+Boa noite
+
+Daisy, [2026.12.28 21:49]
+Parabéns 🎉🎊
+
+Adalberto, [2026.12.28 21:49]
+Obrigado Theodore..
+
+Andrea, [2026.12.28 21:49]
+Obrigada Theodore
+
+Cardoso, [2026.12.28 21:49]
+reunião excelente Theodore .👏👏
+
+Ferreira, [2026.12.28 21:49]
+[ Vídeo ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfcba3671681669dc2b4f24b31e63e383853ed1d8a524a15fe3bbd5a7f07db32.png)
+[Contexto 2](../../assets/originals/7ad77df29acce501b1fd840ff7977580472ec0abcc98e05b4e43eb73e5a6ec16.png)
+[Contexto 3](../../assets/originals/a8b7056b98483116b0d6f96517ccb33bb1ab709f2c9bbc35e3763b29ce6e29bf.png)
+[Contexto 4](../../assets/originals/b3df5885d0c33a4982844b1298476365254e8ce36eb11cc4e26dfcc0a1d5672f.png)
+[Contexto 5](../../assets/originals/d95fc3c8ccce46f7cae63541b1d06b89ebac930ff69b29f6e4fc737b3fcca1b7.png)
+[Contexto 6](../../assets/originals/287e6c673c87257ea7bba3362c1d25fbae465a6f34e8348569b5a86df879345c.png)
+[Contexto 7](../../assets/originals/ff302c2669d8bd4ed2f4638213e550b1c90d059ab17640974644b1491008339c.png)
+[Contexto 8](../../assets/originals/b5d8966ef40bcb7556640540c55787ec84b65d5a9c5f4a748372a1f119835fec.png)
+
