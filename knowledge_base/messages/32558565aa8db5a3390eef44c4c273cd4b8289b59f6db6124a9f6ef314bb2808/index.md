@@ -1877,3 +1877,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/80fa8cd8d42729aad59134ac51ca10860158bcb325f0124036c8b9e89bd0802a.png)
 [Contexto 8](../../assets/originals/5b6c22087ba4cc5f0945f4d4590aa046ff871a34a988134e200cbae5361626e7.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/f23767cb6ccc511ff5760c6cb8862e46ed50aea2890fd41c00cfa510e4485c33.png)
+
+```text
+Ketiene, [2026.12.28 21:46]
+obrigado
+
+Ligia, [2026.12.28 21:46]
+Obrigado Theodore pela reunião
+
+Francisco, [2026.12.28 21:46]
+[ Foto ]
+
+Fernando, [2026.12.28 21:46]
+No segundo que sai o código já dá ESGOTADO?
+
+Sílvia Diogo, [2026.12.28 21:46]
+não consegui o segundo pois a APP emburricou 😂😂😂
+
+OTEIMOSO, [2026.12.28 21:46]
+obrigado
+
+Ramos, [2026.12.28 21:46]
+0,68
+
+Célia, [2026.12.28 21:46]
+Obrigado Theodore
+
+Martins, [2026.12.28 21:46]
+esgotado
+
+Rodrigo Carvalho, [2026.12.28 21:47]
+[ Foto ]
+
+Duarte, [2026.12.28 21:47]
+[ Vídeo ]
+
+Carlos, [2026.12.28 21:47]
+obrigado
+
+Joaquim Pita, [2026.12.28 21:47]
+obrigado por esta noite
+
+Rodrigo Carvalho, [2026.12.28 21:47]
+[ Foto ]
+
+bruno silva, [2026.12.28 21:47]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/160efaab27afd3ff8a6b6a5708f86cac9fde0a5539dbc6b09c7df6c130d6fabb.png)
+[Contexto 2](../../assets/originals/f53cb06465347aae10c46ef1159d52c9b81f34aa1e32cf2817adf8aeceaf4cff.png)
+[Contexto 3](../../assets/originals/da5b0397a3c6cc6c38f4c96080a063b7cff33cb04c8645c61b22b1fcab531143.png)
+[Contexto 4](../../assets/originals/3dc365c55f8bb047291d6c8f7d58b1f792dd05ac960eac762a48b40a3eabd225.png)
+[Contexto 5](../../assets/originals/ddb5a3e7c02ea27c4db416f5cd89845841e57d0c8bf9623cb3689b97b586f5a7.png)
+[Contexto 6](../../assets/originals/880005c416de8a3157f97dff4816232b44761d33fcb9524820c9b077a8439137.png)
+[Contexto 7](../../assets/originals/b6ad7c7a27dce6ed7058a62f55028ff13e25dc2a16628f27add26f7c2be3a4fa.png)
+[Contexto 8](../../assets/originals/f23767cb6ccc511ff5760c6cb8862e46ed50aea2890fd41c00cfa510e4485c33.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/1b82ed806bec5656fc20785eb36d41eccb7e0cd14f60cd948f82f9d8090197b6.png)
+
+```text
+Pedro Tomas, [2026.12.28 21:46]
+obrigado pela reunião
+
+Francisco, [2026.12.28 21:46]
+[ Foto ]
+
+Andreia B., [2026.12.28 21:46]
+0.33 obrigada 😊.
+
+Olinda, [2026.12.28 21:46]
+obrigada Sr Theodore
+
+Carlos, [2026.12.28 21:46]
+esgotado
+
+Liliana, [2026.12.28 21:46]
+obrigada Theodore 👌🏻
+
+MGouveia, [2026.12.28 21:46]
+Obrigado
+
+Mary Souza, [2026.12.28 21:46]
+esgoto
+
+Ketiene, [2026.12.28 21:46]
+obrigado
+
+Ligia, [2026.12.28 21:46]
+Obrigado Theodore pela reunião
+
+Francisco, [2026.12.28 21:46]
+[ Foto ]
+
+Fernando, [2026.12.28 21:46]
+No segundo que sai o código já dá ESGOTADO?
+
+Sílvia Diogo, [2026.12.28 21:46]
+não consegui o segundo pois a APP emburricou 😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f23767cb6ccc511ff5760c6cb8862e46ed50aea2890fd41c00cfa510e4485c33.png)
+[Contexto 2](../../assets/originals/c3e36e11129bcdefc6d62e369d44a16dee54aaedf46c9cee30bc5e48c38f96d2.png)
+[Contexto 3](../../assets/originals/620ea53df8f56898630da5eb3ab064d8fd50fa1c8fa29d2dec36495f606ca511.png)
+[Contexto 4](../../assets/originals/72d801529c9709987b867b36db282f063344d464edde42dae99ca08f09453f3c.png)
+[Contexto 5](../../assets/originals/00c63696e37f408841d9eac10a0e3a72a5e9e6bf37b7b8f1e180187371e0d8d1.png)
+[Contexto 6](../../assets/originals/446f05f79a894b217fa50e33e03e8ac8e6e2b668ea0d9e62fd4f2bc47048ff64.png)
+[Contexto 7](../../assets/originals/73f8350739d10505a449f428302b817c3af1deb525a5cf2093e1e8804557689f.png)
+[Contexto 8](../../assets/originals/1b82ed806bec5656fc20785eb36d41eccb7e0cd14f60cd948f82f9d8090197b6.png)
+
