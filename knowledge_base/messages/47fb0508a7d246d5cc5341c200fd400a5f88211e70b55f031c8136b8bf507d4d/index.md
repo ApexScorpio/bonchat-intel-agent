@@ -5560,3 +5560,138 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/fae14b3b3078d13013f88466e5ce14007c3dab9659b85fbff4f4a0d6bd057106.png)
 [Contexto 10](../../assets/originals/a66e5891432a2cdd8218722b42e656ab92ddaf410018d62d021a2e98e6c1df06.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/ff8e4af677dd4435b74b1ddefd8c5cf62fb05b2e5ef051a9bcb0eea0a626b785.png)
+
+```text
+Elsa, [2026.12.28 20:53]
+[ Foto ]
+
+jorge ssntos, [2026.12.28 20:53]
+boas
+
+vamos a isto
+
+Valentim, [2026.12.28 20:53]
+Boa noite
+
+Samuel jr, [2026.12.28 20:53]
+Presente
+
+Rick, [2026.12.28 20:53]
+boa noite
+
+AMuller, [2026.12.28 20:53]
+Boas pessoal
+
+Rick, [2026.12.28 20:53]
+estou presente para reunião
+
+Ramos, [2026.12.28 20:53]
+boa noite maltinha
+
+AntonioBarreto, [2026.12.28 20:53]
+Boa noite
+
+bruxinha, [2026.12.28 20:53]
+boa noite
+
+Hugo Daniel, [2026.12.28 20:53]
+Estou pronto para a reunião
+
+Jorgedias, [2026.12.28 20:53]
+boa noite
+
+Sophie, [2026.12.28 20:53]
+boa noite
+
+BB, [2026.12.28 20:54]
+[ Foto ]
+
+Paulo, [2026.12.28 20:54]
+boa noite
+
+carlos bastos, [2026.12.28 20:54]
+boa noite pessoal
+
+Jessica, [2026.12.28 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a66e5891432a2cdd8218722b42e656ab92ddaf410018d62d021a2e98e6c1df06.png)
+[Contexto 2](../../assets/originals/04800fc6bd756eb5e0a81081ce7f4f2c295a8661d37b5b0f07ce227718569322.png)
+[Contexto 3](../../assets/originals/eccb7314d97134fd4ecbf433aac74168af9eed5db027fd0c2367dcf811902af0.png)
+[Contexto 4](../../assets/originals/b8f060be2af86346eee44eb191a4b9d60a9888f1612c0a15f866a98116431931.png)
+[Contexto 5](../../assets/originals/0a7d74d4021c202ff362a01f8edec322e2dcfa2e91f3a7b7fe149aa43d3ea830.png)
+[Contexto 6](../../assets/originals/fbe4948e3e175d0ad7ce8c1752e6d27fc081967dc78136ef9d52d1772bbc7719.png)
+[Contexto 7](../../assets/originals/851f1f337857f53cdcb391d9399e7eb2b75b4797e0bcd610234952e557ac8725.png)
+[Contexto 8](../../assets/originals/ff8e4af677dd4435b74b1ddefd8c5cf62fb05b2e5ef051a9bcb0eea0a626b785.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/0207affab5e9f97148bd0e61829db97adb5086cae538f11674289d97d7269d7b.png)
+
+```text
+valentina, [2026.12.28 20:52]
+[ Foto ]
+
+Kees, [2026.12.28 20:52]
+Presente
+
+julio fonseca, [2026.12.28 20:52]
+boa noite
+
+Adaisa, [2026.12.28 20:52]
+boa noite
+
+fabio, [2026.12.28 20:52]
+boas malta
+
+isaque fernandes, [2026.12.28 20:52]
+boa noite
+
+julio fonseca, [2026.12.28 20:52]
+🙂
+
+Elsa, [2026.12.28 20:53]
+[ Foto ]
+
+jorge ssntos, [2026.12.28 20:53]
+boas
+
+vamos a isto
+
+Valentim, [2026.12.28 20:53]
+Boa noite
+
+Samuel jr, [2026.12.28 20:53]
+Presente
+
+Rick, [2026.12.28 20:53]
+boa noite
+
+AMuller, [2026.12.28 20:53]
+Boas pessoal
+
+Rick, [2026.12.28 20:53]
+estou presente para reunião
+
+Ramos, [2026.12.28 20:53]
+boa noite maltinha
+
+AntonioBarreto, [2026.12.28 20:53]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff8e4af677dd4435b74b1ddefd8c5cf62fb05b2e5ef051a9bcb0eea0a626b785.png)
+[Contexto 2](../../assets/originals/28cecfc907524748f6c6c3521d8b6d3aec7959c0d0077574bca17cdf3dcea844.png)
+[Contexto 3](../../assets/originals/a6eac2932a4a12f3a97b4faddc3b871af16dca63f677a7b2f52458ba69ab4893.png)
+[Contexto 4](../../assets/originals/9152ebb057e8711e8cdec460595b2f76fe6e69b5d9594df869a665b0811cedee.png)
+[Contexto 5](../../assets/originals/9c6f72644c55e664bead6ac40749b87d563394c929fb83054a3d6e7875716b21.png)
+[Contexto 6](../../assets/originals/d53582eedd7f7aa0969a719012ea9f60b3321b9e4c3f3b49cabc7c6743bcf327.png)
+[Contexto 7](../../assets/originals/eb6197960aed1ce1c478438e74ff4afb2609ef799f686806f9a59e217e5a96ff.png)
+[Contexto 8](../../assets/originals/0207affab5e9f97148bd0e61829db97adb5086cae538f11674289d97d7269d7b.png)
+
