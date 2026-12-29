@@ -18905,3 +18905,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/826ae36546778c9253a8fac00e81595f44e770d6788e28510cb75129ab721ce3.png)
 [Contexto 8](../../assets/originals/1d9ba4cc19802acebcd2cd89cb39b4db4594c2ffcd929d60e992a94d664e19b0.png)
 
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/8e67aeb446c8812a543bef2eb22924285b41ef2b3241881b2d6e036cb09a7433.png)
+
+```text
+Pedro Tiago, [2026.12.28 13:05]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 13:05]
+[ Foto ]
+
+Gilberto, [2026.12.28 13:05]
+Com certeza
+
+Marcelino, [2026.12.28 13:05]
+james ao pódio
+
+Nuno Ferreira, [2026.12.28 13:05]
+[ Foto ]
+
+Tiago Mariano, [2026.12.28 13:05]
+claro, alguns usdts seria ótimo!!!
+
+Paula Ferreira, [2026.12.28 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abbcdd2a8c12256bd41de35de979fdd53a5bf15d67c238582b5eb76cb9f1c9be.png)
+[Contexto 2](../../assets/originals/60ade86c4723602d16717634dec44a564e36652c263ebc87c1d183e778e26598.png)
+[Contexto 3](../../assets/originals/22412651dec3129f68392e79ad9caecdc39b6a38db00d85b0a68da34d27599f4.png)
+[Contexto 4](../../assets/originals/ff5fb978c45007d041d042ed817c6fb879347010e8730ec2c740003a8a5dfb36.png)
+[Contexto 5](../../assets/originals/ee4158dea6ad8f87ba082094775a5db1eba3f58435363ba2e99d6cb7c24d5baf.png)
+[Contexto 6](../../assets/originals/0b594ed0026e02670c5c4f6e545bf9d617b5bd6940ca29828be66cbac29ce553.png)
+[Contexto 7](../../assets/originals/b1d2f05dab1afb48e996b32d56e1d703c10a1c921671c2b10500e0def152a284.png)
+[Contexto 8](../../assets/originals/8e67aeb446c8812a543bef2eb22924285b41ef2b3241881b2d6e036cb09a7433.png)
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/27e346281e0177e5a181f42c3fa6026199efe94b0693bb0e05b377c8f1636fd8.png)
+
+```text
+Ana Petrucci, [2026.12.28 13:05]
+[ Foto ]
+
+juliana, [2026.12.28 13:05]
+sim
+
+Rita, [2026.12.28 13:05]
+sim
+
+Davi, [2026.12.28 13:05]
+um equipamento T6
+
+Gênero da Cruz, [2026.12.28 13:05]
+sim
+
+Leticia, [2026.12.28 13:05]
+Sim
+
+Max, [2026.12.28 13:05]
+400.000
+
+MONICA, [2026.12.28 13:05]
+Sim os 400 mil usdt
+
+Rick, [2026.12.28 13:05]
+sim
+
+MAURICIO PANTOJA, [2026.12.28 13:05]
+10% dos 400mil
+
+Pedro Tiago, [2026.12.28 13:05]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef107b497cbfe2dc70a0ebd0fd5efd0767295dadaec932780bc6a29e0ef5fea7.png)
+[Contexto 2](../../assets/originals/fc679d6b0047705b6e7011134ee9385caf214c8194c469ce839bcfe2eb61e5f5.png)
+[Contexto 3](../../assets/originals/41d618ec5478b0dd385ae11a24c9d5759dc163897dff9b9631185d554981d452.png)
+[Contexto 4](../../assets/originals/70fd5216ef8c28063983b2c81128390d4a4f739358a5ec353e99ed3f3598e0ef.png)
+[Contexto 5](../../assets/originals/a6962cee5b5eef0f4eee89b2c8b58fa0af8c457103a9507460bc8b3a6dfc3ee6.png)
+[Contexto 6](../../assets/originals/b7b9480a99ab7b41d2ed68fc4a6912f6f3ffe446318d1371e768cbfbd164868c.png)
+[Contexto 7](../../assets/originals/94411eff39fcb94810aeee858a2f5fbe4f93766078fbf59741b31bd5460018eb.png)
+[Contexto 8](../../assets/originals/27e346281e0177e5a181f42c3fa6026199efe94b0693bb0e05b377c8f1636fd8.png)
+
