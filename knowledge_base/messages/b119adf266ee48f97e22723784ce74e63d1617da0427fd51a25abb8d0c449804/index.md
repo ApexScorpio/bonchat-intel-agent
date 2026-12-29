@@ -10709,3 +10709,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/24beb2b93ee6310035bdb409e0271bf058a3c1127c315c6cd90fb3c12b858e70.png)
 [Contexto 8](../../assets/originals/56fe247483448349ec00eca7c1865514d03d13aa1601292c77a13bbb0dc56ab9.png)
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/d694252ff78fb5dc39a79d4411dbcf36f02cc4d783a65b4c0a5bb39c58ea2875.png)
+
+```text
+Fénix Infinity, [2026.12.28 16:14]
+[ Foto ]
+
+Adaisa, [2026.12.28 16:14]
+ok
+
+Leituga, [2026.12.28 16:14]
+Ok
+
+Maria, [2026.12.28 16:14]
+[ Foto ]
+
+Mateus, [2026.12.28 16:14]
+ok
+
+Edu, [2026.12.28 16:14]
+[ Foto ]
+
+Dias, [2026.12.28 16:14]
+feito
+
+Scila, [2026.12.28 16:14]
+Ok
+
+Telma, [2026.12.28 16:14]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c103469464ab39f23b6fc0b2026cf3db27fd625a1c1de9ac5b5d25f342d0c21b.png)
+[Contexto 2](../../assets/originals/25664217be82147b7b254df5ac2a545d19ade72f612d5962d06018f99ef2a717.png)
+[Contexto 3](../../assets/originals/3cd6085a367ca27fe525ce2d49e8089e2aea5573b92565164384cc6eb0559016.png)
+[Contexto 4](../../assets/originals/10c1c36bfffbda480f9cdf25be2ba467ec245c646807a2f1cdd5470d46240e33.png)
+[Contexto 5](../../assets/originals/0e1d5e2b59b4418c5b5a49d9730e8d26b67569c2febe4e42048d1206cfe4d26d.png)
+[Contexto 6](../../assets/originals/6ca7c86069dffb14b0338f0798b0632f808406702e4540150afe4454a4753f05.png)
+[Contexto 7](../../assets/originals/ccfede46de735f63cd485b73b057a48717e01312b036367485b029f4718b554a.png)
+[Contexto 8](../../assets/originals/d694252ff78fb5dc39a79d4411dbcf36f02cc4d783a65b4c0a5bb39c58ea2875.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/e296a27431f924eae488ae7fba576658e54127666bc631fb04f7e9e33bff2d82.png)
+
+```text
+Edgar, [2026.12.28 16:14]
+tudo bem
+
+Manzoni, [2026.12.28 16:14]
+Sim
+
+Ana Ferreira, [2026.12.28 16:14]
+ok
+
+Bruno Cardoso, [2026.12.28 16:14]
+OK
+
+Lavres, [2026.12.28 16:14]
+ol
+
+clara, [2026.12.28 16:14]
+ok
+
+Anna, [2026.12.28 16:14]
+ok
+
+Mily, [2026.12.28 16:14]
+Justo
+
+pardal, [2026.12.28 16:14]
+ok
+
+Max, [2026.12.28 16:14]
+ok
+
+Adan Ferreira, [2026.12.28 16:14]
+ok
+
+Olga, [2026.12.28 16:14]
+ok
+
+Fénix Infinity, [2026.12.28 16:14]
+[ Foto ]
+
+Adaisa, [2026.12.28 16:14]
+ok
+
+Leituga, [2026.12.28 16:14]
+Ok
+
+Maria, [2026.12.28 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffe962080ef982f2612a4939eadfd599936f914d8f76acca21fe23cf7fbc582d.png)
+[Contexto 2](../../assets/originals/6fc7d0beab74ff0005a8c8c455e2df19a53cb18a1292968c5d3442c33c9198af.png)
+[Contexto 3](../../assets/originals/efba1ba34dc38bd69e10351146ca5cda4ea7773a9a7c4d518dfbb6e37ac6f6d0.png)
+[Contexto 4](../../assets/originals/6f81ee5933284abfc0e580e2d850101c8fc97f2628e9e965bca87d020e1b1609.png)
+[Contexto 5](../../assets/originals/a91394fb57a609e0dab0843832f82fe88d43155a29c442a19bb31d1a86fc88fa.png)
+[Contexto 6](../../assets/originals/8263d27a618a6fe2b4ccbc17c46af5ca254c423611d35f632050bbeeed009ac7.png)
+[Contexto 7](../../assets/originals/8906a9685dca3d630c729f3e5b5305f61a645195dd937562387d418f621c89ac.png)
+[Contexto 8](../../assets/originals/e296a27431f924eae488ae7fba576658e54127666bc631fb04f7e9e33bff2d82.png)
+
