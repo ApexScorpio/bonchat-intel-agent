@@ -15232,3 +15232,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90a6d266b58afe5f8b8f676c8ab5ddd62215747bb9f857872b3a5c37daf9bccb.png)
 [Contexto 8](../../assets/originals/5f716011b20ecaaefaac3c5ecb25eba8311b3a7737019058d7823e584a072b10.png)
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/98e8b51b8b193a3011220152a174a86f31bbcda4389cba189b8d4a893eb6e6e0.png)
+
+```text
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+Dino Silva, [2026.12.28 13:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f3591a4768ea7b806e659a0153b39ef864f2b0a36dbbc4f58d3449087f907c4.png)
+[Contexto 2](../../assets/originals/6da843d9b99aa339d0c48958d8831e61d0a96d9bb5ddd5db02cb2232f5a7b5c7.png)
+[Contexto 3](../../assets/originals/dce5621dc02ebd29f3f2ec0c5ba60c6ebd6751794d13a011762e56a128ddc756.png)
+[Contexto 4](../../assets/originals/d89e94b3b58e57f467743a452e6e02d8c3b71947e5336d0fe341b0b1c783d8e4.png)
+[Contexto 5](../../assets/originals/ece6ba1fa08e09475841e5db39d94016bef57cd4c52a006acbe8202567e1893e.png)
+[Contexto 6](../../assets/originals/9200d8a4a09cb5823e86e632d4f674de3bde8ed13dd45f09c06c54fc82ab6529.png)
+[Contexto 7](../../assets/originals/a4d9de2fe4882eecafd9eeb12c9e5450d2323e0b0859ee3d05418cbfccde6651.png)
+[Contexto 8](../../assets/originals/98e8b51b8b193a3011220152a174a86f31bbcda4389cba189b8d4a893eb6e6e0.png)
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/14a8911e06ce3b6e1e53bf9602a8b3275cbf843c87df6645eeb46daf20bc35c3.png)
+
+```text
+Thais, [2026.12.28 13:33]
+Não se preocupe, a Timi é muita correta com seus parceiros, as vezes uns demoram um pouco mais que os outros pela alta demanda de pessoas e afazeres, mais pode ter certeza que será reembolsado corretamente, meu gestor James sempre nos passa essa certeza e confiança.
+
+Fénix Infinity, [2026.12.28 13:33]
+Relativamente á sua questão:
+Se falou com o seu gestor antecipadamente e ele aceitou o orçamento.
+Se você depois mostrou a factura recibo.
+Se tirou fotos e fez vídeos das compras e nomeadamente das entregas às pessoas.
+Sim, você tem o direito a receber o combinado com o seu gestor.
+Caso contrário é compreensível que não.
+As regras foram colocadas em todos os grupos enumeras vezes.
+O mesmo se aplica aos Jantares.
+👍🏻😉
+
+Anderson Felipe, [2026.12.28 13:33]
+Teve código da bike?
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+
+alves, [2026.12.28 13:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb66c09250f09b7a1c26267d945afc65f45e303623520fe99b80066a214e7133.png)
+[Contexto 2](../../assets/originals/c5cbb5789f93bb4a611c2541b65e6ac07887a4577cf14f17e1b6c4675364ef10.png)
+[Contexto 3](../../assets/originals/512b07151f79a71ad95347b7d8c6460a822f4efbc28ecd0ef88d49ee8d74c31d.png)
+[Contexto 4](../../assets/originals/d7cff48ce3a3a4f5fd61d4e5ded5aa95b694db92a830b0419e1552b65a740570.png)
+[Contexto 5](../../assets/originals/ff3a5eb806d6cf3dcb9a7fa77352a7be3642192ed3de0699336231c43ea38e2a.png)
+[Contexto 6](../../assets/originals/133c521efe500e8b52ff3ad79f55540dad39540ebf6dcc3fee7cbb22e79873fd.png)
+[Contexto 7](../../assets/originals/b13d4d3b231ab3f0af209c4591116539a56efd1fecd1fa4ae39a137502620d48.png)
+[Contexto 8](../../assets/originals/14a8911e06ce3b6e1e53bf9602a8b3275cbf843c87df6645eeb46daf20bc35c3.png)
+
