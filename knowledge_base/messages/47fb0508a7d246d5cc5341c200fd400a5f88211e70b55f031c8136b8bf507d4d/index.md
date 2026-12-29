@@ -7679,3 +7679,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e55f7a16e95342ff55c18b5511189a0660d5228d6005d4b33a16413a6aa59e48.png)
 [Contexto 8](../../assets/originals/0b97a7dc03e5969109fc98ea8b30e46711dc419d654e7e6428557e779518c5b2.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/2e850317febefdfd7b17d1c5b49807a393e8ac1a33cb12aa3a15c895344b3235.png)
+
+```text
+BB, [2026.12.28 18:27]
+[ Foto ]
+
+BB, [2026.12.28 18:28]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4.
+
+TIMI, [2026.12.28 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+SiriusBar, [2026.12.28 18:40]
+[ Foto ]
+
+SiriusBar, [2026.12.28 18:40]
+Mais um investimento concluído..
+
+renato, [2026.12.28 18:42]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4 🙏
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b97a7dc03e5969109fc98ea8b30e46711dc419d654e7e6428557e779518c5b2.png)
+[Contexto 2](../../assets/originals/5da95bc6d0826e03c88f1ba4b582f4c41a06f8d82395ac207e5038b563da05ac.png)
+[Contexto 3](../../assets/originals/d1d9d79b17c6d7c0384d7df0a0e9081d603228184b7f9d717251c685ba90248e.png)
+[Contexto 4](../../assets/originals/e8ee5f181d4d4d329c1cad7539fd52a25e958dd5605507d955b9ddffb9be9444.png)
+[Contexto 5](../../assets/originals/0eb7da7e0206e852d93be4ab04acd3227ef3bf014aceed7940770b9d78308111.png)
+[Contexto 6](../../assets/originals/29d516779b2dc85c9cddbdcdce9f59a43d79899be865a4e03e07a7c748cfcd7f.png)
+[Contexto 7](../../assets/originals/9debef8f92374fcfe300b2a17cb7c73b676a81dddee3e849b3b451f24a49028e.png)
+[Contexto 8](../../assets/originals/2e850317febefdfd7b17d1c5b49807a393e8ac1a33cb12aa3a15c895344b3235.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/f33486c56d7c561de9acf90aeb3666506c0851803a1bd0587ef14d9fd5cfcbe7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 18:00]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Theodore, [2026.12.28 18:16]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Gicu, [2026.12.28 18:17]
+OK
+
+Anna Patterson, [2026.12.28 18:24]
+[ Vídeo ]
+
+BB, [2026.12.28 18:27]
+[ Foto ]
+
+BB, [2026.12.28 18:28]
+Hoje ajudei o meu amigo a preparar a experiência de 3 dias do equipamento T4.
+
+TIMI, [2026.12.28 18:40]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f557638b62176b3c7a53b24ad60efd2c14beb7b2ee318f43f17c868b028c0b7.png)
+[Contexto 2](../../assets/originals/12b53a032d07c66587159e38ed217801ccdd305709d4a3d81a20da351d8e4418.png)
+[Contexto 3](../../assets/originals/ad77bb46ade8bef03476ad25d2c53a653bf5393428d69868ee49ef8427173bc2.png)
+[Contexto 4](../../assets/originals/ee74feb51e75ed21048c501d41ec56d3f4729823b06fe3a6a1db8f320ef3ee41.png)
+[Contexto 5](../../assets/originals/48290b95b97e1d56fb7c04120bb267b559a82d49158e7808b12be14b736898ea.png)
+[Contexto 6](../../assets/originals/ec470df0d1421e8177ee3a07b52e1841bf081d8ed6da445a1b8977f2e246c01f.png)
+[Contexto 7](../../assets/originals/b6c2c9032be8a82df224f41b41cf869525fac981d95256aade9e0c80b20d24ad.png)
+[Contexto 8](../../assets/originals/f33486c56d7c561de9acf90aeb3666506c0851803a1bd0587ef14d9fd5cfcbe7.png)
+
