@@ -1,0 +1,133 @@
+{
+  "raw_text": "Nuno Rebelo, [2026.12.28 16:14]\r\nok\r\n\r\nSandra de Sá Pereira, [2026.12.28 16:14]\r\nOk\r\n\r\nJesus, [2026.12.28 16:14]\r\nok\r\n\r\nNascimento, [2026.12.28 16:14]\r\nOk\r\n\r\nVictória Alves ✨, [2026.12.28 16:14]\r\nok\r\n\r\nNuno Vilela, [2026.12.28 16:14]\r\nok\r\n\r\nTamang, [2026.12.28 16:14]\r\nOk\r\n\r\nedivana, [2026.12.28 16:14]\r\nok\r\n\r\nDavi_MK, [2026.12.28 16:14]\r\nok\r\n\r\nDanillo117, [2026.12.28 16:14]\r\nCerto\r\n\r\nYARA VARELA, [2026.12.28 16:14]\r\nok\r\n\r\nLilian, [2026.12.28 16:14]\r\nok",
+  "raw_sha256": "553472b20437b1b4262308967d1d42fe2edf01cfef8a4aacc2eeb0421d854f5f",
+  "native_headers": [
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 0
+    },
+    {
+      "author": "Sandra de Sá Pereira",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 39
+    },
+    {
+      "author": "Jesus",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 87
+    },
+    {
+      "author": "Nascimento",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 120
+    },
+    {
+      "author": "Victória Alves ✨",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 158
+    },
+    {
+      "author": "Nuno Vilela",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 202
+    },
+    {
+      "author": "Tamang",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 241
+    },
+    {
+      "author": "edivana",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 275
+    },
+    {
+      "author": "Davi_MK",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 310
+    },
+    {
+      "author": "Danillo117",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 345
+    },
+    {
+      "author": "YARA VARELA",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 386
+    },
+    {
+      "author": "Lilian",
+      "date": "2026-12-28",
+      "time": "16:14",
+      "offset": 425
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    214
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-29T04:35:46.634244",
+  "clipboard_owner_pid": 30348,
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 12,
+      "visible_controls": 11,
+      "begin_elapsed_seconds": 1.3531558999966364,
+      "frame_hash": "aa948453758909e06537370571ecfc0a384b56dddd5031c228aaa520d6a635a4"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.229378699994413,
+  "elapsed_seconds": 4.888179600005969,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "57d8ee1fd14bc7101e949ab42858f7998303837043e00dc844f725bafce8212a",
+    "after_sha256": "57d8ee1fd14bc7101e949ab42858f7998303837043e00dc844f725bafce8212a"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "aa948453758909e06537370571ecfc0a384b56dddd5031c228aaa520d6a635a4",
+      "original_sha256": "f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6"
+    }
+  ],
+  "frame_hash": "aa948453758909e06537370571ecfc0a384b56dddd5031c228aaa520d6a635a4",
+  "original_sha256": "f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6",
+  "scan_key": "38ee7bdffed8fdf504a25c8442d3d4edddbb39983bc4ef15380b18b661e7550e",
+  "block_id": "c6ce7d638e4ea16679584fb4f14f5519629d35ed35e45aa3c73700b6c7c61b06",
+  "context_images": [
+    {
+      "frame_hash": "aa948453758909e06537370571ecfc0a384b56dddd5031c228aaa520d6a635a4",
+      "original_sha256": "f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6",
+      "image": "knowledge_base/assets/originals/f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f5ebe77aafa6a8b0ef675edd4cf0a7c2ab444778662f042e84aa1e781b7bf5d6.png",
+  "context_image_kind": "conversation_screenshot"
+}
