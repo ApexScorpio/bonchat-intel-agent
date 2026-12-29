@@ -21295,3 +21295,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bbf8e5a46d194439ab91139828bbfa5199eb79efa8bf821f21a00763d722da6e.png)
 [Contexto 8](../../assets/originals/93fc7e60ead1e85ed71637bbf5ad8589f8083918b06a67e663834b046b20f959.png)
 
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/3a28a76ad346e864daecc3967fe18c0597d1231ee4034fce3ef0321e445786a8.png)
+
+```text
+Escolástica, [2026.12.28 11:48]
+[ Foto ]
+
+Sousa, [2026.12.28 11:49]
+[ Foto ]
+
+MrFrias, [2026.12.28 11:50]
+[ Foto ]
+
+Duarte, [2026.12.28 11:51]
+Sou o Duarte e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+Obteve 3 sorteios 30 USDT 200 USDT 100 USDT
+
+Recompensa acumulada de hoje 735 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+kelsonn, [2026.12.28 11:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52da3aa0b5ef1fd446861f9963bfa19dc4b21a0fb3bcb0495bea97292b203d12.png)
+[Contexto 2](../../assets/originals/d603fa6c2802d8b36f8887fcbbf0930b2d4b6e2969286558ec883dcbc6bb4945.png)
+[Contexto 3](../../assets/originals/4a5f179471d740fad391fc7d6db4ff10ded5e564bcee335156587789f9b22886.png)
+[Contexto 4](../../assets/originals/861d9731d1c9640e6106a93a6a6f51be47f917cf019f1df9a58d889844e19fdf.png)
+[Contexto 5](../../assets/originals/56df34b9d9140151fee3f8ceaade95c0f6a820d4b8d5890561e8627adb1be880.png)
+[Contexto 6](../../assets/originals/ef97a9b1a9c6f6ac2b3615edefbc9aadf0f8cddc1c2a6bfa5c852c5b0f1b67fd.png)
+[Contexto 7](../../assets/originals/9dba212aa175357b58b9aabeee1442368340706f9c40914f1c5b159dd6ee8029.png)
+[Contexto 8](../../assets/originals/3a28a76ad346e864daecc3967fe18c0597d1231ee4034fce3ef0321e445786a8.png)
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/57da1a847cfb2c9c98c6749510166fa5c050cbd3911b0335552c57a7ac6486a1.png)
+
+```text
+Escolástica, [2026.12.28 11:46]
+[ Foto ]
+
+Vitória Rodrigues, [2026.12.28 11:46]
+[ Foto ]
+
+rayane, [2026.12.28 11:47]
+bom dia
+
+Escolástica, [2026.12.28 11:48]
+Obrigado ao meu gestor. A comissão de convite já está na minha conta TIMI. O meu amigo juntou-se com sucesso à equipa e tornou-se parceiro TIMI.
+
+nikolly, [2026.12.28 11:48]
+um bom dia pra todos
+
+Nataliya, [2026.12.28 11:48]
+Bom dia!
+
+Escolástica, [2026.12.28 11:48]
+[ Foto ]
+
+Sousa, [2026.12.28 11:49]
+[ Foto ]
+
+MrFrias, [2026.12.28 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b08fcedf3123e27cc2ca50d55d0e95d4cbbd9172aa32c5e7390cca26f7706d6d.png)
+[Contexto 2](../../assets/originals/818263ed1d5e972a7e77f8bc3435a7663683dd007c2472bf075ac932a63a3d1c.png)
+[Contexto 3](../../assets/originals/cb24e49e287466e6b6149807fc58b1321d004eb21198a0ec0b5e1f35b35b7230.png)
+[Contexto 4](../../assets/originals/84dcfce49a772fbd29104029f004456e021544dc9a758bcd37868446b87114f7.png)
+[Contexto 5](../../assets/originals/9b8f920da040b4c97bbc77c82d2354beb53fba31f50313aabdcef562b11e7f8a.png)
+[Contexto 6](../../assets/originals/19b1405a31885cc7c5d4e78b155ce0d202e938938f08540afe2c65cf4c98c0fb.png)
+[Contexto 7](../../assets/originals/d793219a08118405dc89ac85d90acfe841d4b42d165b1329830fc55b7526a8b9.png)
+[Contexto 8](../../assets/originals/57da1a847cfb2c9c98c6749510166fa5c050cbd3911b0335552c57a7ac6486a1.png)
+
