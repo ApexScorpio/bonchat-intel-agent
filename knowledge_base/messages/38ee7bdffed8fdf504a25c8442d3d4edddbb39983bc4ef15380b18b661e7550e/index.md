@@ -20441,3 +20441,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a30c0f0c4d90bdee3fa8294d96fea3c1a17ac61d07bd4ab122b4e1d7ce971db.png)
 [Contexto 8](../../assets/originals/df12f11dae02933644385fdd73ddf723e2ece3f24548bdee7ebe1f90b3f7608d.png)
 
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/5875ca330fd1cb423246322865ccc3d05415a0428dbaec061519cfa2a521f54b.png)
+
+```text
+Fénix Infinity, [2026.12.28 12:24]
+Gente linda e Abençoada 🙏🏻
+O memorando ou programa que tenho enviado e partilhado cedido pela TIMI 
+Anuncia que a empresa vai estar de férias de 24 a 28 de Dezembro.
+Portanto nesse período não vai haver código para activação das bicicletas.
+
+Também diz que:
+As operações de marketing e de negócio continuarão a funcionar normalmente.
+Ou seja também as reuniões e interacções.
+👍🏻😉😘
+
+Gomes, [2026.12.28 12:28]
+não há código hoje
+
+MORETTO, [2026.12.28 12:28]
+👍
+
+Fénix Infinity, [2026.12.28 12:31]
+Gomes leia a mensagem logo acima da sua p.f.
+
+António Gomes, [2026.12.28 12:31]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 12:31]
+👍🏻
+
+Custódio, [2026.12.28 12:34]
+[ Foto ]
+
+Custódio, [2026.12.28 12:35]
+Convidei um amigo para experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT. Depois de terminar, o meu amigo completa a diferença e torna-se parceiro TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df12f11dae02933644385fdd73ddf723e2ece3f24548bdee7ebe1f90b3f7608d.png)
+[Contexto 2](../../assets/originals/2ebc0d59fb0c1727e3aea51432a3a32db228fae1458845e3086eb95638625f4c.png)
+[Contexto 3](../../assets/originals/c75cc250388d29f71444c1c0e967f892090bc48705741890f52ff16933e9f46a.png)
+[Contexto 4](../../assets/originals/6a2663fdcb411c6eb867310b1013709c368c154a2cf21c933d43db571ae16001.png)
+[Contexto 5](../../assets/originals/31bdde3eb9505943e8716c807c7b9c23b610cf3fd988c2caacc0685dd18e57e9.png)
+[Contexto 6](../../assets/originals/7ba90b1877aaeecb0b7a592546de8488b0d37691f24a655599bc1ab825f20c9e.png)
+[Contexto 7](../../assets/originals/58ebea8b7f0fe51046627b4e55af225e244203be4d36a391aad021dccb6dc7cc.png)
+[Contexto 8](../../assets/originals/5875ca330fd1cb423246322865ccc3d05415a0428dbaec061519cfa2a521f54b.png)
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/d3bb252cf1d492222361a52c693a6bb934d68e7eb03fe768ecbb082c5211d173.png)
+
+```text
+Diana, [2026.12.28 12:23]
+[ Foto ]
+
+MrFrias, [2026.12.28 12:24]
+Bom dia! 
+Estamos em Período de Férias. Encerra hoje. Amanhã os Equipamentos voltam a circular.
+
+MrFrias, [2026.12.28 12:24]
+De nada! igualmente
+
+Fénix Infinity, [2026.12.28 12:24]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 12:24]
+Gente linda e Abençoada 🙏🏻
+O memorando ou programa que tenho enviado e partilhado cedido pela TIMI 
+Anuncia que a empresa vai estar de férias de 24 a 28 de Dezembro.
+Portanto nesse período não vai haver código para activação das bicicletas.
+
+Também diz que:
+As operações de marketing e de negócio continuarão a funcionar normalmente.
+Ou seja também as reuniões e interacções.
+👍🏻😉😘
+
+Gomes, [2026.12.28 12:28]
+não há código hoje
+
+MORETTO, [2026.12.28 12:28]
+👍
+
+Fénix Infinity, [2026.12.28 12:31]
+Gomes leia a mensagem logo acima da sua p.f.
+
+António Gomes, [2026.12.28 12:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5875ca330fd1cb423246322865ccc3d05415a0428dbaec061519cfa2a521f54b.png)
+[Contexto 2](../../assets/originals/8668b926189a57b116b94ee05ea432e80fd3478972473bb28d11d066da33e4a2.png)
+[Contexto 3](../../assets/originals/f99a8770936c59e3e30f9cb8b0d08e2671d3ef8c9237d146b5ede1b4042f4757.png)
+[Contexto 4](../../assets/originals/ebbd5e6aefc33fc4cc07ed6e40208b356b980e6539ada74c85921fc5592fc298.png)
+[Contexto 5](../../assets/originals/b4a539db58c9914c24714064aef5c156d775a79a5efb6ad8ee98f69b8097052d.png)
+[Contexto 6](../../assets/originals/b55aabf6045ced2f011beecf8efc44b9371b4cee21dfb2db426059c8fb5625f4.png)
+[Contexto 7](../../assets/originals/cc468084e6bf3484f444380669f43ae47908ab5bd9c650bb25d40b3100910860.png)
+[Contexto 8](../../assets/originals/d3bb252cf1d492222361a52c693a6bb934d68e7eb03fe768ecbb082c5211d173.png)
+
