@@ -22576,3 +22576,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9d946e8a62b322fb02d75d94a9e3cb9d063099852301cd994bc817c3c56db673.png)
 [Contexto 8](../../assets/originals/6015e24b4ca9a01edcdb21e40d6798db0e1f17f4a0b2233d0bd41e4b19c8bbb0.png)
 
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/43b867bf536e5658a6fdd82da02d388398e21055110b033828ab5ac2c7675937.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 11:11]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 50 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+taisa, [2026.12.28 11:11]
+onde posso pegar codigo de resgate
+
+silva, [2026.12.28 11:11]
+aqui
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 11:11]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.28 11:11]
+bom dia
+
+Dudinha, [2026.12.28 11:13]
+Bom dia 🌼@Parabéns
+
+Gênero da Cruz, [2026.12.28 11:13]
+[ Foto ]
+
+Nini, [2026.12.28 11:13]
+ola
+
+Ildefonso, [2026.12.28 11:13]
+ola
+
+celia, [2026.12.28 11:13]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6015e24b4ca9a01edcdb21e40d6798db0e1f17f4a0b2233d0bd41e4b19c8bbb0.png)
+[Contexto 2](../../assets/originals/e7b48cec388a7831423779d102dd447976d504eac78b2942c6c3d00f763aa6f9.png)
+[Contexto 3](../../assets/originals/a192382f2d775695695c4b6815cfba31f12e1d7aae72d8b88f4bd927b6626fc4.png)
+[Contexto 4](../../assets/originals/a961f9a90891c6184ccc97e6c9496a6cc43d3f363ab230fbcd0bdd4fb4ac59cb.png)
+[Contexto 5](../../assets/originals/da3218446dbf0fbe56e9ba10c17b037f977d25ed54ef45b03ddc776ec9188110.png)
+[Contexto 6](../../assets/originals/b66daae239fcaa6bf94078bcb57188b9666acee91836629e72cfa43d09a3e5e0.png)
+[Contexto 7](../../assets/originals/7017e8f1eed3fcff5d296fb191c7f1a2b40d693715877ddca726e5a49add1496.png)
+[Contexto 8](../../assets/originals/43b867bf536e5658a6fdd82da02d388398e21055110b033828ab5ac2c7675937.png)
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/637b1462ae38a77fb49ec55693952f57354c8fe04b96794c824287378ed81a97.png)
+
+```text
+silva, [2026.12.28 11:10]
+parabéns
+
+Cátia Barradas, [2026.12.28 11:11]
+😍
+
+Fernandes, [2026.12.28 11:11]
+parabéns
+
+conceição Portugal, [2026.12.28 11:11]
+parabéns
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 11:11]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 50 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+taisa, [2026.12.28 11:11]
+onde posso pegar codigo de resgate
+
+silva, [2026.12.28 11:11]
+aqui
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43b867bf536e5658a6fdd82da02d388398e21055110b033828ab5ac2c7675937.png)
+[Contexto 2](../../assets/originals/776370a2aecbaf5c2bf2f8e870b265cab21026b2294d17473bd32412caccd6d3.png)
+[Contexto 3](../../assets/originals/6ad09338184da0e181636cf5f69550833c12bdf31c82127dbf9bde3efcceef0d.png)
+[Contexto 4](../../assets/originals/cc8a359d3eec93d0d54d6b7b849c2baa260de554157747c637a19dec8df24618.png)
+[Contexto 5](../../assets/originals/43ee0bc504bc95d7782e03b97014b68014114b2026d355b1e1db218423e19693.png)
+[Contexto 6](../../assets/originals/3e1ece51b431bdb4af771f25b038e6d0d18f4768e3a88504e3b35b940970604b.png)
+[Contexto 7](../../assets/originals/19abd540a5d5819f5c28860bbf6bbb18617fe7ec4504ff8f47c429a7205caf18.png)
+[Contexto 8](../../assets/originals/637b1462ae38a77fb49ec55693952f57354c8fe04b96794c824287378ed81a97.png)
+
