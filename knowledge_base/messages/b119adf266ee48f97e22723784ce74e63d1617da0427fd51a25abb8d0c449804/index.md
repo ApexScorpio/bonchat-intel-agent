@@ -5506,3 +5506,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e63194e86ab68abba750750c0e83c9f911d88340c63cad002f85a4083bb10c3.png)
 [Contexto 8](../../assets/originals/9664dd94aa2eab033cdbf2691669e1725d195ba03b46d009e9e01d1290cf02aa.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/a82db1bb89b6415c45099364f175d30a5af50dfe9e6d89e870d6f60bd32fdc57.png)
+
+```text
+Cátia, [2026.12.28 19:52]
+[ Foto ]
+
+TIMI, [2026.12.28 19:54]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:54]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Andrezza Hastenreiter, [2026.12.28 19:55]
+👏👏👏👏👏
+
+Maria, [2026.12.28 19:55]
+[ Vídeo ]
+
+Eduardo, [2026.12.28 19:57]
+[ Foto ]
+
+Pandora, [2026.12.28 19:57]
+eu não consegui entrar na live. Só apareceu as livres antigas.
+
+Maria, [2026.12.28 19:58]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 500 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 935 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+maria Lourenço, [2026.12.28 19:59]
+Boa noite
+
+Lisa, [2026.12.28 19:59]
+Boa noite
+
+jhoncunha, [2026.12.28 19:59]
+Boa noite pessoal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f297660ca0a368ebd34094cd8a425903e2e693278bdab40e588125fbb9eb4e64.png)
+[Contexto 2](../../assets/originals/4eb3365e05f996604037c4d597fba6c6c64263e1619d85810ecb45fec0b8e5cb.png)
+[Contexto 3](../../assets/originals/91672248635dd8f31a72b0a6a4f286b3954747cd957b77fee39e76c3fc2164fc.png)
+[Contexto 4](../../assets/originals/1862b3c7894ac4fd0956a7fdc44065a5e1364682ac9335f781bbd0dec44fa614.png)
+[Contexto 5](../../assets/originals/760ba17a101e505e0eed4de9719f67a68615d60b8073276c9447d20b2b18826e.png)
+[Contexto 6](../../assets/originals/e1c5a20fb7ac87b9eeb90646db7f1127d89ab5ff2156b2bc69a5f95f645cd8b0.png)
+[Contexto 7](../../assets/originals/82f48cad88ee11abb815d01b7c302fd7fa2c420114037ede115f824ca7efe397.png)
+[Contexto 8](../../assets/originals/37806dc01e0e4c8215e266a549802ef51dff743b63fc61cd8489dda6eb09961e.png)
+[Contexto 9](../../assets/originals/a82db1bb89b6415c45099364f175d30a5af50dfe9e6d89e870d6f60bd32fdc57.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/d9415489ffa3d7ef62274386fff329408d26b99d546d2a7c5e938ec8f0670d27.png)
+
+```text
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+Amélia, [2026.12.28 19:47]
+Bemvindo novo membro 👍🏻👍🏻
+
+Amélia, [2026.12.28 19:47]
+[ Foto ]
+
+mirella Pollyane, [2026.12.28 19:47]
+Boa noite
+
+Mota, [2026.12.28 19:51]
+hoje não há código pessoal?
+
+Bandeira, [2026.12.28 19:52]
+Não, a empresa deve está ainda de ferias
+
+Cátia, [2026.12.28 19:52]
+[ Foto ]
+
+TIMI, [2026.12.28 19:54]
+[ Vídeo ]
+
+TIMI, [2026.12.28 19:54]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Andrezza Hastenreiter, [2026.12.28 19:55]
+👏👏👏👏👏
+
+Maria, [2026.12.28 19:55]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a82db1bb89b6415c45099364f175d30a5af50dfe9e6d89e870d6f60bd32fdc57.png)
+[Contexto 2](../../assets/originals/0d335abbcb5fd40c9e82a238a5365675c6d8b1a14cafedd0cad1e2d3e5782661.png)
+[Contexto 3](../../assets/originals/5d956fd3d60095e365ac05703b50b575b062e2a8583058d784b21de649174b70.png)
+[Contexto 4](../../assets/originals/3927c13b0bd72375e7dc9d93adb2322c045f946eb72fcfaba4e623d587e6dc2f.png)
+[Contexto 5](../../assets/originals/96e72d5368fc279a305ec518813b2b7959972a9debf0c2190163d1f3b8fedb52.png)
+[Contexto 6](../../assets/originals/1fef80adf445fe9adbe77554fea84ff321139e0a310d987ea9254a035aa7e0b7.png)
+[Contexto 7](../../assets/originals/07cb81a0e7c3b901c4b6d314523bd0bfbcbaf04aeccc35edab87043f64284b62.png)
+[Contexto 8](../../assets/originals/d9415489ffa3d7ef62274386fff329408d26b99d546d2a7c5e938ec8f0670d27.png)
+
