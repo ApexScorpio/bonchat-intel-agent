@@ -5338,3 +5338,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5ba1d83d2e5a579dcbf9c86305f6073a2f70806c7f4490964b53a21610486d6.png)
 [Contexto 8](../../assets/originals/bb4eaad0a573b19f124ceae70d838e1bef9159060b8a07c21b6c84fbf8431ffd.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/a4168951c8394bcc310b5687674d72066f06f3c3bbde8b6e68fd46a5c3bfadbf.png)
+
+```text
+Diogo, [2026.12.28 20:54]
+boa noite
+
+sandro, [2026.12.28 20:54]
+ok obrigado
+
+santos, [2026.12.28 20:54]
+boa noite a todos
+
+marinho, [2026.12.28 20:54]
+[ Foto ]
+
+Alexandra, [2026.12.28 20:55]
+sandro 21 hora de Portugal
+
+silvia marcelino, [2026.12.28 20:55]
+Boa noite
+
+Laura, [2026.12.28 20:55]
+boa noite
+
+cruz, [2026.12.28 20:55]
+presente
+
+Francisco, [2026.12.28 20:55]
+boa noite
+
+Adelino Sousa, [2026.12.28 20:55]
+Boa noite a todos
+
+Pedro Tomas, [2026.12.28 20:55]
+[ Foto ]
+
+luiza, [2026.12.28 20:55]
+boa noite
+
+Joana, [2026.12.28 20:55]
+nao apareci por motivos familiares. avisei o theodore depois da reubiao
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb4eaad0a573b19f124ceae70d838e1bef9159060b8a07c21b6c84fbf8431ffd.png)
+[Contexto 2](../../assets/originals/5641af3b43849f86f2bd789f32fc36fbdc138cffe1bd39576f506ee0d6094d52.png)
+[Contexto 3](../../assets/originals/2f205ccbd4553ab7ce0b27ed866244517d8973ae60aac905ef69b70259a6cc6c.png)
+[Contexto 4](../../assets/originals/197337af41221ea603b4c50051ebece9dfd0f628fd16113274e360621ba95121.png)
+[Contexto 5](../../assets/originals/4d3cda2b1b763895c0c3f02909555d64df1b78b514cddb676ebe4ffa71ec2172.png)
+[Contexto 6](../../assets/originals/b2d725dc450a65c19d2e87275c94cb01bb3d11d74ea258edb3a198684faece90.png)
+[Contexto 7](../../assets/originals/ad44ca42449a9fc2a879e1aa1a02abe40d0378d9c054ff4135ebc270fdf983d8.png)
+[Contexto 8](../../assets/originals/a4168951c8394bcc310b5687674d72066f06f3c3bbde8b6e68fd46a5c3bfadbf.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/014be12d98e5a9406d0321eab540eb2fcdd1f284f58b5ea8dbd0f49111257531.png)
+
+```text
+Neuza Alexandra, [2026.12.28 20:54]
+[ Foto ]
+
+santos, [2026.12.28 20:54]
+Olá boa noite
+
+Andriy Atamanyuk, [2026.12.28 20:54]
+Presente
+
+Rita Mendonca, [2026.12.28 20:54]
+boa noite
+
+Rosamila, [2026.12.28 20:54]
+Boa noite
+
+cheila, [2026.12.28 20:54]
+21:00h
+
+nuñez, [2026.12.28 20:54]
+boa noite
+
+BB, [2026.12.28 20:54]
+Convidei a minha família para experimentar o equipamento T4. Depois de terminar a experiência, completam a diferença e compram o equipamento T4, tornando-se parceiros TIMI.
+
+Sandra sousa, [2026.12.28 20:54]
+Olá
+
+Brandao, [2026.12.28 20:54]
+Muito boa noite
+
+voroshylova lyubov, [2026.12.28 20:54]
+😃
+
+Moura, [2026.12.28 20:54]
+Boa noite a todos!
+
+Diogo, [2026.12.28 20:54]
+boa noite
+
+sandro, [2026.12.28 20:54]
+ok obrigado
+
+santos, [2026.12.28 20:54]
+boa noite a todos
+
+marinho, [2026.12.28 20:54]
+[ Foto ]
+
+Alexandra, [2026.12.28 20:55]
+sandro 21 hora de Portugal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4168951c8394bcc310b5687674d72066f06f3c3bbde8b6e68fd46a5c3bfadbf.png)
+[Contexto 2](../../assets/originals/b34b38cb8512bbb19b042f8d3d7a8efac5251d317b850968c2bd5dde4ebf1bb0.png)
+[Contexto 3](../../assets/originals/c58afb962d504350c3a6573a8d2d238f5650ea3cd81f3c210db1ea54c52af85c.png)
+[Contexto 4](../../assets/originals/89ea11a79a5dd4086ae8ed960dd31ca96e651c0f6a656fa01cea9e644a8cdbe1.png)
+[Contexto 5](../../assets/originals/859cbfefa2c8f2266f669799a6b4f7ebdb87925c23ab7651ec138a4ff36f7416.png)
+[Contexto 6](../../assets/originals/37ac00b268535a0c90f1f175cd63bf3f2056feb9e67d4bf2714c00d5f54f962a.png)
+[Contexto 7](../../assets/originals/48d5268d841bb334e38a3ff147f56e144eb18f6a04cc2e6844bc728f888c0451.png)
+[Contexto 8](../../assets/originals/014be12d98e5a9406d0321eab540eb2fcdd1f284f58b5ea8dbd0f49111257531.png)
+
