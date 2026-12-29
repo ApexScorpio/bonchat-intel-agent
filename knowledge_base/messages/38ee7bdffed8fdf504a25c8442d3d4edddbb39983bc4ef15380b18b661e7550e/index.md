@@ -19719,3 +19719,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/87569d79af2206d9435bd4600b14633f418204be6ad97477cfa9e2f0a52f3905.png)
 [Contexto 8](../../assets/originals/9357d424e2edcc5878861cdf364ca108429767338bd8b19d280f5ac288f70a99.png)
 
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/8342d4b9e65e400553f2fd30d5b2bd8b7965819ad2569d96458e4ba67e6602d2.png)
+
+```text
+TIMI, [2026.12.28 13:01]
+Se na gala de prémios de fim de ano deste ano o diretor-geral Jonathan anunciasse pessoalmente o seu nome, como se sentiria?
+
+MBarber, [2026.12.28 13:01]
+Feliz
+
+iris, [2026.12.28 13:01]
+maluca
+
+Iolanda Gomes, [2026.12.28 13:01]
+Feliz
+
+mariocosta, [2026.12.28 13:01]
+Lisonjeado
+
+Tortosa, [2026.12.28 13:01]
+feliz💚🇪🇸💚
+
+iris, [2026.12.28 13:01]
+feliz
+
+Karyn, [2026.12.28 13:01]
+😃
+
+Alessandra, [2026.12.28 13:01]
+maravilhada
+
+Selma Paz, [2026.12.28 13:01]
+Orgulhosa de mim
+
+Juvenil, [2026.12.28 13:01]
+muito feliz kkkk
+
+valerio Rosario Vaz, [2026.12.28 13:01]
+Contente
+
+Jacyra Sebastião, [2026.12.28 13:01]
+Muito feliz
+
+Pedro, [2026.12.28 13:01]
+feliz
+
+Jessica, [2026.12.28 13:01]
+Feliz
+
+Luciana, [2026.12.28 13:01]
+Feliz
+
+Daniele, [2026.12.28 13:01]
+😍
+
+Lavres, [2026.12.28 13:01]
+feliz
+
+Rodrigues, [2026.12.28 13:01]
+maravilhada
+
+Marcelino, [2026.12.28 13:01]
+olá
+
+Dias, [2026.12.28 13:01]
+muito bom
+
+João Batista, [2026.12.28 13:01]
+feliz
+
+Angela Sousa, [2026.12.28 13:02]
+Feliz
+
+simone, [2026.12.28 13:02]
+Feliz
+
+Ferr.:, [2026.12.28 13:02]
+Feliz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9357d424e2edcc5878861cdf364ca108429767338bd8b19d280f5ac288f70a99.png)
+[Contexto 2](../../assets/originals/b3248d09f4762a11c721e24236636f65ffe2cafc22c28be82945e04f0d739c3c.png)
+[Contexto 3](../../assets/originals/de84206de1ccda7cbae8ad490c897cdd7f091de4adcedc118c73edfae96b1e5b.png)
+[Contexto 4](../../assets/originals/6d01be7c64adc87f543b6a48d94e6db6aba6bd8c490fa0dd6c2f52fce9fb0a73.png)
+[Contexto 5](../../assets/originals/1c5fc61ccfd34e86a4c1cd5509fe085843268d6b1052de04301c3ba7a21aed7e.png)
+[Contexto 6](../../assets/originals/795e8fba96aa2ae18842e3666b6bc524b7ee12ab6b5bd169ad37c22bcaf31620.png)
+[Contexto 7](../../assets/originals/31cece6ee4153e61de8ad0168b3d508ad8143887cfa0111a356b86fc3cd727f8.png)
+[Contexto 8](../../assets/originals/8342d4b9e65e400553f2fd30d5b2bd8b7965819ad2569d96458e4ba67e6602d2.png)
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/54917117f40064f41c4d98f85e977e53b8d30cfcc983b4f9edad27b18a587320.png)
+
+```text
+TIMI, [2026.12.28 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+Rodrigo, [2026.12.28 13:00]
+[ Foto ]
+
+santos, [2026.12.28 13:00]
+[ Foto ]
+
+TIMI, [2026.12.28 13:00]
+Hoje vamos falar de um tema que interessa muito a todos!
+
+TIMI, [2026.12.28 13:01]
+Se na gala de prémios de fim de ano deste ano o diretor-geral Jonathan anunciasse pessoalmente o seu nome, como se sentiria?
+
+MBarber, [2026.12.28 13:01]
+Feliz
+
+iris, [2026.12.28 13:01]
+maluca
+
+Iolanda Gomes, [2026.12.28 13:01]
+Feliz
+
+mariocosta, [2026.12.28 13:01]
+Lisonjeado
+
+Tortosa, [2026.12.28 13:01]
+feliz💚🇪🇸💚
+
+iris, [2026.12.28 13:01]
+feliz
+
+Karyn, [2026.12.28 13:01]
+😃
+
+Alessandra, [2026.12.28 13:01]
+maravilhada
+
+Selma Paz, [2026.12.28 13:01]
+Orgulhosa de mim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/304312d690853a455a8a164d553e552ca1cddaaf562489ad13421fa118dcc0a7.png)
+[Contexto 2](../../assets/originals/bc4f02bcffd77c1d311a4a031fced4cdb8e3d68c341d16d153758bc0c4e8d31d.png)
+[Contexto 3](../../assets/originals/726828deb8c745b8237a032ea8200f6760823894e99df885e9da4fce65a37e0f.png)
+[Contexto 4](../../assets/originals/3b0a45f25ee16a9c28692206948b60d325b76d3ca82ec270224437fc6b46aa5b.png)
+[Contexto 5](../../assets/originals/8845a22168b5aebfd755f072118b66d4c79696159fdf0322e0dcade3b3daf88d.png)
+[Contexto 6](../../assets/originals/22afe63bb62360d9120d95053dfa50ffee8e7292d5c3683b0ab7f3a6e18127da.png)
+[Contexto 7](../../assets/originals/ef5803c6f8a100934becdb0d6734dfa07656da77de47d3a2ab6a13a912c47618.png)
+[Contexto 8](../../assets/originals/54917117f40064f41c4d98f85e977e53b8d30cfcc983b4f9edad27b18a587320.png)
+
