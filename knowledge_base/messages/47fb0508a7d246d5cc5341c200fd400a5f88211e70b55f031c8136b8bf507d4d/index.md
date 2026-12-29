@@ -8254,3 +8254,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b8473f995329c5ffd5294dd48edd2282452d85d991c4d70e77b819305f85cb79.png)
 [Contexto 8](../../assets/originals/70ab7e431d3f5884318ded4eb6dc0e01e07fbb47c168a258503fe862baf2e68e.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/1b112cba40f470e156753d661c3748340167a703e9d9e36134c8c9dd27e6bdcc.png)
+
+```text
+Custódio, [2026.12.28 15:35]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias e ele ficou mesmo contente com os 90 USDT de rendimento ao fim dos 3 dias e para se juntar à TIMI como parceiro TIMI só precisa de completar a diferença
+
+Perpétua, [2026.12.28 15:44]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:44]
+Consegui ajudar o meu amigo a comprar o equipamento T5 e a juntar-se à TIMI como parceiro, e ele ainda pode participar no sorteio.
+
+Perpétua, [2026.12.28 15:46]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:49]
+[ Vídeo ]
+
+Perpétua, [2026.12.28 15:49]
+Sou a Perpétua e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 835 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+YARA VARELA, [2026.12.28 16:09]
+bravo 👏👏👏👏
+
+nuñez, [2026.12.28 16:10]
+boa tarde
+
+Ilto, [2026.12.28 16:12]
+Parabéns  e que muitos outros sigam o teu exemplo
+
+Costa, [2026.12.28 16:37]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70ab7e431d3f5884318ded4eb6dc0e01e07fbb47c168a258503fe862baf2e68e.png)
+[Contexto 2](../../assets/originals/153ba0474d88a1747ea11b866d781fdef974785bcbece200059335ec7fbf37eb.png)
+[Contexto 3](../../assets/originals/bae8480ff8de0b671519293d1ef6378a286fff933ba061821a8cab72d064b0e9.png)
+[Contexto 4](../../assets/originals/bfa2d1490b797c085147c074d8b1eaf4b856e186938b0445b5bbbd846835f169.png)
+[Contexto 5](../../assets/originals/9c2a5555b5b36a4906ea01ee3cf06b641fced2c1515ac177c1fec1f6848523a4.png)
+[Contexto 6](../../assets/originals/ff18c8b32066d33a405587875fba98c9f1621e4306b4b404e21f400e2da42137.png)
+[Contexto 7](../../assets/originals/51fb73385445096d3292b3ce0c5b9c5d0848bcc46afa144644df8bfa6e1c5dce.png)
+[Contexto 8](../../assets/originals/1b112cba40f470e156753d661c3748340167a703e9d9e36134c8c9dd27e6bdcc.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/3c5bd4545403e44c004e36bfbe83a60f2ba23373e7a1c73faf3b398e8a62319b.png)
+
+```text
+Custódio, [2026.12.28 15:35]
+[ Foto ]
+
+TIMI, [2026.12.28 15:35]
+[ Vídeo ]
+
+TIMI, [2026.12.28 15:35]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Custódio, [2026.12.28 15:35]
+Ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias e ele ficou mesmo contente com os 90 USDT de rendimento ao fim dos 3 dias e para se juntar à TIMI como parceiro TIMI só precisa de completar a diferença
+
+Perpétua, [2026.12.28 15:44]
+[ Foto ]
+
+Perpétua, [2026.12.28 15:44]
+Consegui ajudar o meu amigo a comprar o equipamento T5 e a juntar-se à TIMI como parceiro, e ele ainda pode participar no sorteio.
+
+Perpétua, [2026.12.28 15:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b112cba40f470e156753d661c3748340167a703e9d9e36134c8c9dd27e6bdcc.png)
+[Contexto 2](../../assets/originals/5fbd801eb5486a9d4c8c9904cd1da63e7e0af52ae8131043eecb1f82d343123c.png)
+[Contexto 3](../../assets/originals/49807cf867ffef362c042065b52dd0b8ef21c0fc005a2e29d3c731feffc46645.png)
+[Contexto 4](../../assets/originals/386e5e7300b519181871f75ce7c487d31c38d74624c69fd9f787bcc6b220a5a1.png)
+[Contexto 5](../../assets/originals/090c6b6a1414a5dab7f9bb43a60c549d144ce55996e29ec2b80da9ff56cfbaad.png)
+[Contexto 6](../../assets/originals/00feb5401b7fc2fa479bec783d483e6d37b7386dabc8cf39118b890a61e09087.png)
+[Contexto 7](../../assets/originals/c833c10f226ef5676301b056d19c351966fe0b23e256ea57fe721ce4e83ac7e1.png)
+[Contexto 8](../../assets/originals/3c5bd4545403e44c004e36bfbe83a60f2ba23373e7a1c73faf3b398e8a62319b.png)
+
