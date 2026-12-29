@@ -976,3 +976,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c16c37dbc5ab2cef51c168f3044686d067927d35a79c4f1ced24fc41248dfb22.png)
 [Contexto 8](../../assets/originals/1d6a30cec814e2b70630eb7cf01d2ece13c9805e80a9935369b2252ebaca6f1a.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/eb40f45199fe33fe8691238205935e1d5a7eab75db5f7f0d3dc5b62e369e583c.png)
+
+```text
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Duarte, [2026.12.28 21:49]
+[ Vídeo ]
+
+seven, [2026.12.28 21:49]
+até amanhã langores
+
+Nataliya Voroshylova, [2026.12.28 21:49]
+Exatamente
+
+Sílvia Diogo, [2026.12.28 21:49]
+muito bom Aline concordo plenamente contigo 👏👏👏👏
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Ferreira, [2026.12.28 21:49]
+[ Vídeo ]
+
+heliodoro, [2026.12.28 21:49]
+Obrigado pela reunião
+
+Fraldas, [2026.12.28 21:49]
+Obrigado
+
+Maceio, [2026.12.28 21:49]
+Excelente reunião, boa noite .
+
+Gusttavo, [2026.12.28 21:50]
+Reunião excelente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76cfcbee823adaecc81dbeae8d0d9d45b34dbe71a97a726bf2700f6172adc154.png)
+[Contexto 2](../../assets/originals/390eaa51601931aeb676de21bc1b36aea8e171811feedb01cf303b174452db1d.png)
+[Contexto 3](../../assets/originals/78d26a448c57cb75ae9b1542584cb1af4c40d5e6a0252dbd387718b122a838e3.png)
+[Contexto 4](../../assets/originals/f6bdb406fa40567cc83826520a76a938d68b61ff69ed0e10e7d442d77b44ba0f.png)
+[Contexto 5](../../assets/originals/d86b6ce7e31b5ae784529aca550218acedf9e2c815b05264fdaeb0843f6f967f.png)
+[Contexto 6](../../assets/originals/e824662e4b39cba0b7bc6003d1cbeb112ce428f77b612691001027b9aca3f427.png)
+[Contexto 7](../../assets/originals/bb4f92ec0bd0053e5aac6cceb77e46bbfcae586c6a35afe453b0252d7653e9b3.png)
+[Contexto 8](../../assets/originals/eb40f45199fe33fe8691238205935e1d5a7eab75db5f7f0d3dc5b62e369e583c.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d95a2ac7dcb7ee8c174f9c7175fe487ca8f3dbefd3cdd748972186ff2479a7e0.png)
+
+```text
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Margarida, [2026.12.28 21:49]
+desta vez esgotou muitooo rapido 😒
+
+Rogéria mendes, [2026.12.28 21:49]
+boa noite a todos
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Helenice, [2026.12.28 21:49]
+[ Foto ]
+
+Duarte, [2026.12.28 21:49]
+[ Vídeo ]
+
+seven, [2026.12.28 21:49]
+até amanhã langores
+
+Nataliya Voroshylova, [2026.12.28 21:49]
+Exatamente
+
+Sílvia Diogo, [2026.12.28 21:49]
+muito bom Aline concordo plenamente contigo 👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b2b9c83d14804aaf19197c049947437d1697ad742bee29defec8849b955da0c.png)
+[Contexto 2](../../assets/originals/44f1f2877851c03ec4842d92263d4be9577dc4b09e016d5c5a7cdbb4600b926e.png)
+[Contexto 3](../../assets/originals/641b385ab79cd87c9f082bdf1728585bea06d739fa39a029cac4f44ee3653b63.png)
+[Contexto 4](../../assets/originals/001c95c3bdd82dd9cb18cccf1343b4e93a14a5363298c5a6ba0da3200fd52f2c.png)
+[Contexto 5](../../assets/originals/71c76bac3b40b01431ea93037f51d119ab323aa665b72e0e6bcba12548b4dc3d.png)
+[Contexto 6](../../assets/originals/97d86c82f3c746937b4bddfbb9b30d8344d1cba8fc79a03d010fb949cc67c6ba.png)
+[Contexto 7](../../assets/originals/5fef475d32c1072e1126f4ff270f9e94f211cd2e41fea5d1a3af91038f521f11.png)
+[Contexto 8](../../assets/originals/d95a2ac7dcb7ee8c174f9c7175fe487ca8f3dbefd3cdd748972186ff2479a7e0.png)
+
