@@ -19868,3 +19868,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef5803c6f8a100934becdb0d6734dfa07656da77de47d3a2ab6a13a912c47618.png)
 [Contexto 8](../../assets/originals/54917117f40064f41c4d98f85e977e53b8d30cfcc983b4f9edad27b18a587320.png)
 
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/18c00bb7b70569e0eef32876b0714eca1a9efee31523f5dcb511486abd2d5ac0.png)
+
+```text
+Inácio, [2026.12.28 12:59]
+[ Foto ]
+
+Selma Paz, [2026.12.28 13:00]
+Interação aqui??
+
+marcus, [2026.12.28 13:00]
+Bom dia a todos
+
+Amadeu, [2026.12.28 13:00]
+Boa tarde
+
+figueira, [2026.12.28 13:00]
+[ Foto ]
+
+TIMI, [2026.12.28 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.28 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+Rodrigo, [2026.12.28 13:00]
+[ Foto ]
+
+santos, [2026.12.28 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54917117f40064f41c4d98f85e977e53b8d30cfcc983b4f9edad27b18a587320.png)
+[Contexto 2](../../assets/originals/df3327264ca2f3a82e2473f0f3fc2676ed05ecacfee1b3b7d834b9ecf4dd4926.png)
+[Contexto 3](../../assets/originals/6d598b01106334578a7638e3e3fb1d9c51f76dde0fa6d72eb38aa4879e854c9e.png)
+[Contexto 4](../../assets/originals/e70fb062b48c2aea1f9228be98c5b28f3aab85d67b92110cf990870ff4ec1239.png)
+[Contexto 5](../../assets/originals/c9f22cb3de7eee802684062870ba39bb3fb042d9b1ef97d339d50610afce1c30.png)
+[Contexto 6](../../assets/originals/2af19d9ae9e34ac0f2c56cf0f7a933112d40a3bbd4c897ea510131b546329be4.png)
+[Contexto 7](../../assets/originals/f44722ddb2c68f2a8897ab279892b6712a9d708da09a04e2dce548e5188f6b83.png)
+[Contexto 8](../../assets/originals/18c00bb7b70569e0eef32876b0714eca1a9efee31523f5dcb511486abd2d5ac0.png)
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/179a4e778f4adc628e596089aa59e9afbaa48d604543f3d374662b5f6c83340f.png)
+
+```text
+Inácio, [2026.12.28 12:59]
+[ Foto ]
+
+Inácio, [2026.12.28 12:59]
+[ Foto ]
+
+Inácio, [2026.12.28 12:59]
+[ Foto ]
+
+Selma Paz, [2026.12.28 13:00]
+Interação aqui??
+
+marcus, [2026.12.28 13:00]
+Bom dia a todos
+
+Amadeu, [2026.12.28 13:00]
+Boa tarde
+
+figueira, [2026.12.28 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18c00bb7b70569e0eef32876b0714eca1a9efee31523f5dcb511486abd2d5ac0.png)
+[Contexto 2](../../assets/originals/511bf12689c64d4d5b246c70e24a666732695c5827b7a87311d7b98543eced71.png)
+[Contexto 3](../../assets/originals/b9d66efa075d81eefad8742fcad06d5925003b4c53137b196093effe2682b759.png)
+[Contexto 4](../../assets/originals/aa469ae055e2fbea0ddac527f4251d02e32de5575249c517fc6cec8b017b8d6a.png)
+[Contexto 5](../../assets/originals/f451162349e396c7804155712127de05d8e8eca7cc259f351d8d32ff2fc1ca1b.png)
+[Contexto 6](../../assets/originals/4649004d364956239a6f6bd6155dd75e2505b5f4b398e7d35f4a0ea185279ecb.png)
+[Contexto 7](../../assets/originals/b5e2d320a38a10db23992c8417ce74a3c909b3c0d712d8b29e6c3d0ed638ff54.png)
+[Contexto 8](../../assets/originals/179a4e778f4adc628e596089aa59e9afbaa48d604543f3d374662b5f6c83340f.png)
+
