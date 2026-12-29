@@ -2305,3 +2305,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84e5319a56acd2ccc5b8bb865fb87110d3f6b5775cfd837b493e376fcf34119b.png)
 [Contexto 8](../../assets/originals/2d5a666c0f6eb548ae41056873e8e56924b70730f1631851c840e861e96252c3.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/995ce7a3f3679e45323e21836c9befd7068e77ce678248e9e925c73678ad4716.png)
+
+```text
+LLIMA, [2026.12.28 11:19]
+grato pela resposta
+
+António Costa, [2026.12.28 11:19]
+obrigado pela atenção
+
+Tomás, [2026.12.28 11:20]
+[ Foto ]
+
+Tomás, [2026.12.28 11:20]
+[ Foto ]
+
+Tomás, [2026.12.28 11:20]
+[ Foto ]
+
+Pedro, [2026.12.28 11:20]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.28 11:21]
+Os levantamentos/saques só são possíveis nos dias úteis.
+
+António Costa, [2026.12.28 11:27]
+obrigado pela atenção mas hoje normalmente é um dia útil por isso achei estranho...
+
+Albertino Costa, [2026.12.28 11:28]
+Bom dia
+
+Tavares, [2026.12.28 11:28]
+A empresa está de férias
+
+Duarte, [2026.12.28 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d5a666c0f6eb548ae41056873e8e56924b70730f1631851c840e861e96252c3.png)
+[Contexto 2](../../assets/originals/e17f8438fb1e0e78a83e6486f4d9968ee4c278e091db7693064737bfe38ac393.png)
+[Contexto 3](../../assets/originals/359a71e40f766cd19f217d715b7665d905c61b9adbd892c625a0891b4bc9f6ed.png)
+[Contexto 4](../../assets/originals/c9adafa431ebd245c4483e393f41aad885b4dcd252117bbc465a0e738c84474d.png)
+[Contexto 5](../../assets/originals/70cd12809f73a2602d366d554c2fc545a7b3f9597d2ea4b3daaa04860ba3fa5c.png)
+[Contexto 6](../../assets/originals/3ba598dc69b2153ade02446dccdcde2ef750b75bfc0550ecc061b13a6300228d.png)
+[Contexto 7](../../assets/originals/c1e0fa298cc7d06b7a419a02c790ec53ea8c090d4c9afb670c79b526dd928291.png)
+[Contexto 8](../../assets/originals/995ce7a3f3679e45323e21836c9befd7068e77ce678248e9e925c73678ad4716.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/02d2a73d4fabcd07145e05e4225ce668699afd1a2a74d478d7c0e4e962809452.png)
+
+```text
+Jvieira Assistente, [2026.12.28 11:12]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.28 11:12]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.28 11:12]
+[ Foto ]
+
+Marcos, [2026.12.28 11:13]
+[ Foto ]
+
+António Costa, [2026.12.28 11:17]
+podem me dizer não dá para levantar da TIMI MALL  hoje?
+porque eu tentei e diz que não dentro do prazo de retirada 
+mas ja dá concluído desde o dia 25
+
+mariocosta, [2026.12.28 11:18]
+Só amanhã
+
+LLIMA, [2026.12.28 11:19]
+grato pela resposta
+
+António Costa, [2026.12.28 11:19]
+obrigado pela atenção
+
+Tomás, [2026.12.28 11:20]
+[ Foto ]
+
+Tomás, [2026.12.28 11:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/995ce7a3f3679e45323e21836c9befd7068e77ce678248e9e925c73678ad4716.png)
+[Contexto 2](../../assets/originals/b4855d0a86908b90f2ff11c9161afb9cb3d003e885aa1cbbcc6f862303f24f4e.png)
+[Contexto 3](../../assets/originals/99a431361aa6ec71c2b2878d182a8d3f1ee9fd18c460a48404a432fa63fd5ff0.png)
+[Contexto 4](../../assets/originals/55753c31595ea0865d9970a5cf06a224cca16621b9b501ffc375523b2af61b70.png)
+[Contexto 5](../../assets/originals/4f7685c2a5f0deaf60f9f69b874f8d9d4f26bd3afaedb57a348e25e7c77b3228.png)
+[Contexto 6](../../assets/originals/28c0029392ea58a244c2e92bae00dfbc5c87d7b5be166b0273353ece0aec1321.png)
+[Contexto 7](../../assets/originals/f87c3e45deae78e74882bed57d6cca9b0da1691a76ca921c39c3e10db0fc4097.png)
+[Contexto 8](../../assets/originals/02d2a73d4fabcd07145e05e4225ce668699afd1a2a74d478d7c0e4e962809452.png)
+
