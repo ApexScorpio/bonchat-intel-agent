@@ -14986,3 +14986,97 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/b67969542aa3f525777a36bc87ec85d4df6b6767c7246f88664fbd6fd62b45c0.png)
 [Contexto 9](../../assets/originals/ae610df5f9a1259b7e7f1caacbf3d5c031478ce0f42aa306e7b648a2b9743d03.png)
 
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/d48bfb34e29cb27b6ba62962fa79b95143111df2eebf47db779c0016bfae30b0.png)
+
+```text
+TIMI, [2026.12.28 13:41]
+[ Foto ]
+
+TIMI, [2026.12.28 13:41]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Soares, [2026.12.28 13:42]
+obrigada pela informação
+
+Marlene_Teodoro, [2026.12.28 13:47]
+Boa tarde pessoal!!!! Hoje concluí a Formação e recebi 9usdt e 3 pontos . obrigado gestor Theodore...
+
+Marlene_Teodoro, [2026.12.28 13:47]
+[ Foto ]
+
+Jessica, [2026.12.28 13:52]
+está bem obrigada, pela informação
+
+Eunice, [2026.12.28 13:52]
+👏🏻👏🏻
+
+Duarte, [2026.12.28 13:52]
+[ Foto ]
+
+Rian, [2026.12.28 13:52]
+👏👏
+
+Duarte, [2026.12.28 13:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae610df5f9a1259b7e7f1caacbf3d5c031478ce0f42aa306e7b648a2b9743d03.png)
+[Contexto 2](../../assets/originals/eef84635bf94ab96572555a767d00dbdbcf4aa91042ad1ca43751b53e1ba8deb.png)
+[Contexto 3](../../assets/originals/cbd667355cd3d1d3d0e8aea1339b32d85d8d1e6953aaadb946738621aca8390b.png)
+[Contexto 4](../../assets/originals/cb5fe22b4944fb51089b689a20e4fa38cc2c7e715e9ff8665c38c9b24e948a22.png)
+[Contexto 5](../../assets/originals/2b411a635ce66593d99c9169879d49cb6af1d075dcd8217a2f7c2dc8d41e6a94.png)
+[Contexto 6](../../assets/originals/952a41bd295cc84f42e2962d9faa4ae34d5d40aea34e0a09c3197968e31a6c90.png)
+[Contexto 7](../../assets/originals/ba72005d9271b3d9e64187346431f2c7bcdda5c28519f1900c65f3797238bae0.png)
+[Contexto 8](../../assets/originals/d48bfb34e29cb27b6ba62962fa79b95143111df2eebf47db779c0016bfae30b0.png)
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/fbe64e499d7d83f63e2abf8cee53a582ede17f96c48cd31927d55dc62cde3a11.png)
+
+```text
+vasco alves, [2026.12.28 13:40]
+[ Foto ]
+
+vasco alves, [2026.12.28 13:41]
+Mais uma retirada com sucesso. 💪💪💪
+
+TIMI, [2026.12.28 13:41]
+[ Foto ]
+
+TIMI, [2026.12.28 13:41]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Soares, [2026.12.28 13:42]
+obrigada pela informação
+
+Marlene_Teodoro, [2026.12.28 13:47]
+Boa tarde pessoal!!!! Hoje concluí a Formação e recebi 9usdt e 3 pontos . obrigado gestor Theodore...
+
+Marlene_Teodoro, [2026.12.28 13:47]
+[ Foto ]
+
+Jessica, [2026.12.28 13:52]
+está bem obrigada, pela informação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d48bfb34e29cb27b6ba62962fa79b95143111df2eebf47db779c0016bfae30b0.png)
+[Contexto 2](../../assets/originals/d13a93e5faa6c90c5acacc7a751e77d9fb21e49cb961668269d68d00f935f47c.png)
+[Contexto 3](../../assets/originals/07d61d36f8fc696205cdeeed68e2bf013cedd3abdb368f1150b995f04f84409b.png)
+[Contexto 4](../../assets/originals/3d61283aff461269628cc58a8dd4f3e8735b7eba23207e0679c44a6b1ae3c085.png)
+[Contexto 5](../../assets/originals/6ab6eba5a65fd72eb3d93f4f6588056b91f1533e893d7e4612d2291f8027dc54.png)
+[Contexto 6](../../assets/originals/d19814c924bc3134d75eafde8cc851a8face44ee77909c265733b87eec29339b.png)
+[Contexto 7](../../assets/originals/df0b778c4f4b2be81cd70414717cfddaf479087bcd598302812cb704dce37088.png)
+[Contexto 8](../../assets/originals/fbe64e499d7d83f63e2abf8cee53a582ede17f96c48cd31927d55dc62cde3a11.png)
+
