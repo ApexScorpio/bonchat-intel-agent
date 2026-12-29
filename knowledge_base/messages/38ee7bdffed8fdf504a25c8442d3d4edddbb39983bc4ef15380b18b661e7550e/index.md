@@ -11169,3 +11169,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/304186b0b1d13a89b9e827d5b5ae1147ebf5349f317307773898f9c60d176ed9.png)
 [Contexto 8](../../assets/originals/f939e1ff088c89175bf3a0fbd5a2d9d3b5adae76b42bc61d1e3a158d448d1828.png)
 
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/19b3642cdb83cd2ad4c147cdc0daab015dc4345bfd0710deff391fde9cfdb7d6.png)
+
+```text
+TIMI, [2026.12.28 16:07]
+[ Foto ]
+
+TIMI, [2026.12.28 16:07]
+O cartão VIP inclui os três benefícios seguintes.
+
+TIMI, [2026.12.28 16:07]
+Privilégio 1 do cartão VIP: usufruir de dois anos de bicicleta gratuita, incluindo bicicletas normais e bicicletas elétricas.
+
+TIMI, [2026.12.28 16:07]
+Privilégio 2 do cartão VIP: ao comprar equipamento de ciclismo nas lojas físicas parceiras designadas, pode usufruir de 50% de desconto.
+
+TIMI, [2026.12.28 16:08]
+Privilégio 3 do cartão VIP: o cartão VIP tem o valor de 2.888 USDT e, após um ano completo de cooperação, pode ser trocado por 2.888 USDT em dinheiro.
+
+TIMI, [2026.12.28 16:08]
+Sabem quais são as vantagens da TIMI Mall?
+
+TIMI, [2026.12.28 16:08]
+A TIMI MALL tem principalmente as seis características seguintes.
+
+TIMI, [2026.12.28 16:08]
+1.Durante o ciclo do produto, os fins de semana e feriados também contam para o cálculo dos rendimentos.
+
+TIMI, [2026.12.28 16:09]
+2.A taxa de levantamento da Mall é de 5%.
+
+TIMI, [2026.12.28 16:09]
+3.Não é necessário introduzir o código de verificação todos os dias, nem ativar manualmente o dispositivo diariamente.
+
+TIMI, [2026.12.28 16:09]
+4.Os diferentes produtos têm ciclos correspondentes e, após o fim do ciclo, a liquidação é feita de acordo com as regras.
+
+TIMI, [2026.12.28 16:09]
+5.Cada compra na TIMI MALL dá oportunidade de receber recompensas de compra e recompensas de recomendação.
+
+TIMI, [2026.12.28 16:10]
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra e, ao mesmo tempo, A também pode receber 5 recompensas de recomendação.
+
+TIMI, [2026.12.28 16:10]
+6.É possível comprar simultaneamente vários produtos diferentes e receber separadamente os dividendos de lucro correspondentes a cada produto.
+
+TIMI, [2026.12.28 16:10]
+Por exemplo: se hoje comprar um capacete no valor de 500 USDT, pode continuar a comprar um suporte de telemóvel no valor de 1000 USDT e usufruir ao mesmo tempo dos benefícios que os produtos lhe trazem.
+
+TIMI, [2026.12.28 16:11]
+Depois da interação de hoje, esperamos também que os líderes de cada equipa se preocupem ativamente com os membros da sua equipa e partilhem com eles os produtos de benefício da TIMI Mall, a obtenção do cartão VIP e as vantagens da TIMI Mall, ajudando todos a usufruir dos benefícios em conjunto.
+
+TIMI, [2026.12.28 16:11]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f939e1ff088c89175bf3a0fbd5a2d9d3b5adae76b42bc61d1e3a158d448d1828.png)
+[Contexto 2](../../assets/originals/b1a3401ea1d9de8c1f006d213210983bd180aa5338cade85689c84a741108ca2.png)
+[Contexto 3](../../assets/originals/f30ed00f00797fb496b1c5082bd97656e4dc11afc6960b0249e76638bae91752.png)
+[Contexto 4](../../assets/originals/c5bb3846b5334ae83d0355212ad0204702890418cab4c53d05bbcb792fee0305.png)
+[Contexto 5](../../assets/originals/b60bab0e172970dd6541df84b9bd8689a909a5317d010c7f21ac736227c9abc1.png)
+[Contexto 6](../../assets/originals/8154fa3bf2bd920e50e46a1646905e1522e9a1242e6e46086212f94680bef78e.png)
+[Contexto 7](../../assets/originals/339485c40a2c45eecb4686c77d28ea4fabd6e35803d281b7ee78fb0e200ea2d1.png)
+[Contexto 8](../../assets/originals/19b3642cdb83cd2ad4c147cdc0daab015dc4345bfd0710deff391fde9cfdb7d6.png)
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/588fbcacd6e85e8336d11f0ef689e242d16dab7406682af094b4368966665d18.png)
+
+```text
+marcia, [2026.12.28 16:06]
+A tbm
+
+Joao Ursu, [2026.12.28 16:06]
+D
+
+Natalia, [2026.12.28 16:06]
+d
+
+Tiago, [2026.12.28 16:06]
+D
+
+Hugo, [2026.12.28 16:06]
+a
+
+TIMI, [2026.12.28 16:06]
+A seguir, vamos falar de outro produto de atividade da TIMI MALL — o pacote de boas-vindas de rebuçados de leite para novos membros.
+
+TIMI, [2026.12.28 16:06]
+O preço do produto é 100 USDT.
+O ciclo do produto é de 5 dias.
+O rendimento é de 40 USDT.
+Ao comprar os rebuçados de leite, pode ainda receber um cartão VIP global de edição limitada no valor de 2888 USDT.
+
+TIMI, [2026.12.28 16:07]
+[ Foto ]
+
+TIMI, [2026.12.28 16:07]
+O cartão VIP inclui os três benefícios seguintes.
+
+TIMI, [2026.12.28 16:07]
+Privilégio 1 do cartão VIP: usufruir de dois anos de bicicleta gratuita, incluindo bicicletas normais e bicicletas elétricas.
+
+TIMI, [2026.12.28 16:07]
+Privilégio 2 do cartão VIP: ao comprar equipamento de ciclismo nas lojas físicas parceiras designadas, pode usufruir de 50% de desconto.
+
+TIMI, [2026.12.28 16:08]
+Privilégio 3 do cartão VIP: o cartão VIP tem o valor de 2.888 USDT e, após um ano completo de cooperação, pode ser trocado por 2.888 USDT em dinheiro.
+
+TIMI, [2026.12.28 16:08]
+Sabem quais são as vantagens da TIMI Mall?
+
+TIMI, [2026.12.28 16:08]
+A TIMI MALL tem principalmente as seis características seguintes.
+
+TIMI, [2026.12.28 16:08]
+1.Durante o ciclo do produto, os fins de semana e feriados também contam para o cálculo dos rendimentos.
+
+TIMI, [2026.12.28 16:09]
+2.A taxa de levantamento da Mall é de 5%.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19b3642cdb83cd2ad4c147cdc0daab015dc4345bfd0710deff391fde9cfdb7d6.png)
+[Contexto 2](../../assets/originals/6587d1e9bc403f880fe5a6746bcc78b709295c6f2b017a2f93aa1338f7b75ce1.png)
+[Contexto 3](../../assets/originals/b0b42e7049f62a794c29a5e0f4849ef71eecc2b13acf1a988886140c4c1ed71c.png)
+[Contexto 4](../../assets/originals/92ccdd992670175439fa76f11acf7d88354b50c2f14f0667d1964a513280dcdc.png)
+[Contexto 5](../../assets/originals/e9ac47efd94af76937e82d146ff4b84884437dbbb031194c6753b47ed1c97c73.png)
+[Contexto 6](../../assets/originals/e8ccdcc18c6d1cbccd9f769a17890d13467ad07abc579502e701083b7e493543.png)
+[Contexto 7](../../assets/originals/c360f146b8d95193a238f4270f603ca464a22aecc4d2634e4e99e826b904c9fd.png)
+[Contexto 8](../../assets/originals/588fbcacd6e85e8336d11f0ef689e242d16dab7406682af094b4368966665d18.png)
+
