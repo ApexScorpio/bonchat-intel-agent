@@ -1,0 +1,79 @@
+{
+  "raw_text": "Theodore, [2026.12.26 22:15]\r\nRICARDO\r\n1\r\n2\r\n3\r\n4\r\n5\r\n6\r\n7\r\n8\r\n9\r\n10\r\n\r\nTodos podem fazer vocês próprios uma tabela assim, para facilitar o registo.\r\n\r\nTheodore, [2026.12.28 21:47]\r\n[ Vídeo ]\r\n\r\nTheodore, [2026.12.28 21:47]\r\n🎉🎉🎉Juntou-se à TIMI há apenas 6 meses, desenvolveu a equipa até 300 pessoas, concluiu com sucesso o desafio de equipa e recebeu uma recompensa de 8.000 USDT! 🏆\r\n\r\n👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!\r\n\r\n🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.",
+  "raw_sha256": "73a39c490abf13c7bc45f17bf6a2041de2f237479beaca9ce6bf6173b86c2070",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-26",
+      "time": "22:15",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-28",
+      "time": "21:47",
+      "offset": 152
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-28",
+      "time": "21:47",
+      "offset": 195
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    545,
+    113
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-29T00:44:00.141007",
+  "clipboard_owner_pid": 40372,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.3536398999858648,
+      "frame_hash": "8e53851feb490916a5284dcdd4761af2cabfd992d89405d7062122e5596747d9"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.008177200012142,
+  "elapsed_seconds": 7.4251369000121485,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "986d548ff21ce9295eb1ab2745879861bbe86156c6a677b6b7b66a703b1ddc46",
+    "after_sha256": "986d548ff21ce9295eb1ab2745879861bbe86156c6a677b6b7b66a703b1ddc46"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8e53851feb490916a5284dcdd4761af2cabfd992d89405d7062122e5596747d9",
+      "original_sha256": "05ba2e9df46c5d4a9f1d0b25841aa71a1ed0118f16238334ddfb20ab2db0d2e7"
+    }
+  ],
+  "frame_hash": "8e53851feb490916a5284dcdd4761af2cabfd992d89405d7062122e5596747d9",
+  "original_sha256": "05ba2e9df46c5d4a9f1d0b25841aa71a1ed0118f16238334ddfb20ab2db0d2e7",
+  "scan_key": "76bbd172cc7855049c25a4be55c26f907185dc5e87975a1c4d00ff6e8e5b0d1b",
+  "block_id": "f8f2b4710bffa3b347f0259d57d8ec53c7eb2c9567f449ffffe7f2b201073387",
+  "context_images": [
+    {
+      "frame_hash": "8e53851feb490916a5284dcdd4761af2cabfd992d89405d7062122e5596747d9",
+      "original_sha256": "05ba2e9df46c5d4a9f1d0b25841aa71a1ed0118f16238334ddfb20ab2db0d2e7",
+      "image": "knowledge_base/assets/originals/05ba2e9df46c5d4a9f1d0b25841aa71a1ed0118f16238334ddfb20ab2db0d2e7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/05ba2e9df46c5d4a9f1d0b25841aa71a1ed0118f16238334ddfb20ab2db0d2e7.png",
+  "context_image_kind": "conversation_screenshot"
+}
