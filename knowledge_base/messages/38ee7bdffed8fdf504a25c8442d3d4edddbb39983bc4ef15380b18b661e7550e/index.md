@@ -15531,3 +15531,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2114267e697f03d4b0cf6cd52eada8bdae11db0725ba9fc725ca5316d130d09.png)
 [Contexto 8](../../assets/originals/e3174b53d121ce6166cd88cdccfa1b20f994fe7864c948676a6721b3f449e8e0.png)
 
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/4753e0b2a7299df9cff4e199488cdd00a1a6ab008b73b0ebed42d9fac75e7829.png)
+
+```text
+Yolanda, [2026.12.28 13:20]
+em 1 mês né Moretto
+
+João silva, [2026.12.28 13:20]
+boa tarde
+
+ARL &ALA&JP, [2026.12.28 13:20]
+está esgotando muito risco
+
+Naysa, [2026.12.28 13:20]
+É muito rápido , menos de 30s aparece esgotado
+
+Eduardo, [2026.12.28 13:20]
+verdade
+
+Diego Peres, [2026.12.28 13:20]
+[ Foto ]
+
+LUZ, [2026.12.28 13:21]
+não foi dessa vez
+
+ARL &ALA&JP, [2026.12.28 13:21]
+creio que até mais rápido que isso
+
+Ricardo, [2026.12.28 13:21]
+[ Foto ]
+
+Galyna, [2026.12.28 13:22]
+Pessoal, quero partilhar o meu resultado convosco! 😊 Este é o meu ganho pessoal através dos códigos Sorte. Partilho este vídeo para que vejam que realmente funciona! ❤️⤵️⤵️
+
+Galyna, [2026.12.28 13:22]
+[ Vídeo ]
+
+Heron Fontes, [2026.12.28 13:23]
+Boa tarde..
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3174b53d121ce6166cd88cdccfa1b20f994fe7864c948676a6721b3f449e8e0.png)
+[Contexto 2](../../assets/originals/1afbe63fa52c13a917fec684f7d5cc5fea3750374696ecde5d78c7d43d117a9f.png)
+[Contexto 3](../../assets/originals/6a4e350e6ddd98dc5572725654aaa865e48f2584bc849c9b1029925377a2e66b.png)
+[Contexto 4](../../assets/originals/9f42bd56d246f81ca93efcf47ef425453be9b660321f4c7c874f00fd0c0002ab.png)
+[Contexto 5](../../assets/originals/f823245198b63ce52d1172cb099de9b2e4d77fe7769d847f781d948f2c4fd6f4.png)
+[Contexto 6](../../assets/originals/794d0f3a64b9bc184110d8404918d5e3c36a823bfa779a82be1b1719a1388693.png)
+[Contexto 7](../../assets/originals/a76b3fb9bdf1244df1abce34bed12bbbc8b3414f8779aae59a1bd53e5f971f2c.png)
+[Contexto 8](../../assets/originals/4753e0b2a7299df9cff4e199488cdd00a1a6ab008b73b0ebed42d9fac75e7829.png)
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/3a56a91aff056c9cca54f1e64332f8500df5d9224726d8186a8ad553a6494438.png)
+
+```text
+Maria, [2026.12.28 13:18]
+[ Foto ]
+
+Anabela Domingos, [2026.12.28 13:19]
+ficou logo esgotado
+
+10494, [2026.12.28 13:19]
+piscou acabou kkk
+
+Fénix Infinity, [2026.12.28 13:19]
+Errado
+Está a induzir em erro.
+o código era: 
+Número da sorte de hoje:  692656
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Simoes1974, [2026.12.28 13:19]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Simoes1974, [2026.12.28 13:19]
+Muito Obrigada á TIMI  em especial ao meu gestor Alexey.
+Consegui resgatar 0,66 $ !!!
+O importante é o conteúdo e aprendizagem da reunião.
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs e abraços 😘
+
+Yolanda, [2026.12.28 13:20]
+em 1 mês né Moretto
+
+João silva, [2026.12.28 13:20]
+boa tarde
+
+ARL &ALA&JP, [2026.12.28 13:20]
+está esgotando muito risco
+
+Naysa, [2026.12.28 13:20]
+É muito rápido , menos de 30s aparece esgotado
+
+Eduardo, [2026.12.28 13:20]
+verdade
+
+Diego Peres, [2026.12.28 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4753e0b2a7299df9cff4e199488cdd00a1a6ab008b73b0ebed42d9fac75e7829.png)
+[Contexto 2](../../assets/originals/1cd341d3509dc52398201b71a4b66053bfac1f9717da1acf8f17282b09710df8.png)
+[Contexto 3](../../assets/originals/5e7f27ba60fe25c5b6514ed2543bebd37ea5616c6b7f99c3eeebae7fe8824567.png)
+[Contexto 4](../../assets/originals/178c82de7a53e6e757cf2aac675c5a0d88f2c0ce711f3d55755db78b0d9d1a05.png)
+[Contexto 5](../../assets/originals/3d829b6b18512f8726b91ee9ec8aa976accd171ed892ee9f67d4fa5851954bce.png)
+[Contexto 6](../../assets/originals/bfa8035cc187b8ff13f491297c5ce65e2a57fb0a2b3db0028ef5ee21fa5d66b9.png)
+[Contexto 7](../../assets/originals/9ad107f73da2e966988e7fed2ce23867eeaddc6e5692dfc1f6cd3ba526da0df4.png)
+[Contexto 8](../../assets/originals/3a56a91aff056c9cca54f1e64332f8500df5d9224726d8186a8ad553a6494438.png)
+
