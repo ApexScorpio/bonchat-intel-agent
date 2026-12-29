@@ -1779,3 +1779,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6272813ad6e0442d68e9109b8691eec0a55a18452b7b280cfa925537d0d6bde6.png)
 [Contexto 8](../../assets/originals/66ee442453f7552a554363c5023764d74dd627614734baed7a65c3a2bec33fca.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/dbb3bddfe3869eb9913ec44a6b091b8be95bd77be16ca4c1bbf8ab1e679d252d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 12:12]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  64.18 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Duarte, [2026.12.28 12:12]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:13]
+Triste
+
+Victor De Avila, [2026.12.28 12:13]
+As informações não são passadas por completo
+
+TIMI Mall — Administrador, [2026.12.28 12:13]
+Não faz mal, o assistente do seu gestor também quer ajudá-lo a obter benefícios, porque ao comprar os rebuçados de leite pode receber um cartão VIP no valor de 2888 USDT.
+
+Custódio, [2026.12.28 12:13]
+[ Foto ]
+
+Norberto, [2026.12.28 12:15]
+[ Foto ]
+
+Marcos, [2026.12.28 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:19]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  80.65 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66ee442453f7552a554363c5023764d74dd627614734baed7a65c3a2bec33fca.png)
+[Contexto 2](../../assets/originals/3dba3c7d307ebdb4f166797a71fb858178f60948609f2b34b0f0ccbf722d8e35.png)
+[Contexto 3](../../assets/originals/e3870cdb22f48e136de3f998271947f8473626f558e746d9f9355196b75ef92a.png)
+[Contexto 4](../../assets/originals/bc9c6bfc9ee7c639b42b91b8b9b31aafcb8ca6c1a549041e7d7f235b9c861127.png)
+[Contexto 5](../../assets/originals/c906d71946841c6db1c522b33036206e810c4b259affe912586044b2499f3793.png)
+[Contexto 6](../../assets/originals/29fa13a6b4326d9e5e6df1897e13361f0aa4552e214caea86e1378cfd8347cf1.png)
+[Contexto 7](../../assets/originals/d1d75832ec11fc295dac2f03a8513ce106ee138e7c562203ce0a64e7b415c13d.png)
+[Contexto 8](../../assets/originals/dbb3bddfe3869eb9913ec44a6b091b8be95bd77be16ca4c1bbf8ab1e679d252d.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/f74a644b4b8ff0156e84b7e770d13b591fc5df8b74fae4517edb74f066308217.png)
+
+```text
+Nathan, [2026.12.28 12:07]
+eu comprei logo no início quando era o colete
+
+TIMI Mall — Administrador, [2026.12.28 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:08]
+Clique aqui e envie-me uma captura de ecrã.
+
+TIMI Mall — Administrador, [2026.12.28 12:09]
+Então, já comprou uma vez o produto de benefício de colete no valor de 100 USDT, certo?
+
+Nathan, [2026.12.28 12:09]
+sim, já tenho o entendimento de que só pode ser uma vez
+
+Delfina, [2026.12.28 12:10]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:10]
+Eu também comprei o colete, então é por isso que não consegui comprar
+
+Victor De Avila, [2026.12.28 12:11]
+Mas o Orion ficou insistindo e perguntando se eu iria comprar os rebuçados, mas em momento algum me avisou que não seria possível…
+
+TIMI Mall — Administrador, [2026.12.28 12:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:12]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  64.18 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Duarte, [2026.12.28 12:12]
+[ Foto ]
+
+Victor De Avila, [2026.12.28 12:13]
+Triste
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8bae7ff01ead6ba0aedc11e256b1ef1fcf0b8d4fbf57cb21b0e62a797ee8377c.png)
+[Contexto 2](../../assets/originals/25e45be5e8ea99f825c37208ca7aa4e4a7a46fb6c15af8b2f79cb9fbae252326.png)
+[Contexto 3](../../assets/originals/92d8533affe82c6dbb6d4b2e7332f993ebd2b551305880f35a5617704a50696d.png)
+[Contexto 4](../../assets/originals/6db12d4a44b60d8adc5eb3720e99bccf11f18266fb15fad34fe6ca6a2015a77c.png)
+[Contexto 5](../../assets/originals/5d66678c72f54cc90d83a53d828c03fd5aafdfe359073b1972916839b04c3c03.png)
+[Contexto 6](../../assets/originals/111a047c68ee2907e050f419183666c2e37483cb3d890448bb531b9c8ff7f634.png)
+[Contexto 7](../../assets/originals/0a09b2f0310dec6f04d07de39e8e0ee922d9e3142543320511efb0a1702df996.png)
+[Contexto 8](../../assets/originals/f74a644b4b8ff0156e84b7e770d13b591fc5df8b74fae4517edb74f066308217.png)
+
