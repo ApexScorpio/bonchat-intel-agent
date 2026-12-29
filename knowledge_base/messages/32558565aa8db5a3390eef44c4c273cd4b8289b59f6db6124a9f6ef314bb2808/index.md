@@ -1498,3 +1498,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5b69cd3ded8a7e82ee39c4ce4b5c8b341e3d7af8b3a841277d408a25d8119536.png)
 [Contexto 8](../../assets/originals/27d05433a0f6853aaffbc030aec17ef194a083713c499798801eeaedc8fc7ea8.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/350917aa0aea4774c1c325feae7ae7dfba2cc42c9b14ec2e21491e5f4278f8b2.png)
+
+```text
+Miguel, [2026.12.28 21:47]
+Obrigado
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.28 21:47]
+obrigao
+
+Nilza Batista, [2026.12.28 21:47]
+Esgotado
+
+Andreia B., [2026.12.28 21:47]
+[ Foto ]
+
+Mary Souza, [2026.12.28 21:47]
+muito rápido 😳
+
+isaque fernandes, [2026.12.28 21:47]
+muito obrigado Sr Theodore 
+excelente reunião 
+boa noite
+
+Ncono, [2026.12.28 21:47]
+obrigado
+
+laudylene, [2026.12.28 21:47]
+Boa noite
+
+Prudêncio, [2026.12.28 21:47]
+boa reunião
+
+Ludovino, [2026.12.28 21:47]
+Normal
+
+Helenice, [2026.12.28 21:47]
+😂
+
+Wagner, [2026.12.28 21:47]
+obrigado
+
+Alexandra Salvador, [2026.12.28 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27d05433a0f6853aaffbc030aec17ef194a083713c499798801eeaedc8fc7ea8.png)
+[Contexto 2](../../assets/originals/0591a7ac8940835cde9879b01537c17e3a32f11014a9954384df0c39fa9379f0.png)
+[Contexto 3](../../assets/originals/661913d38e20eb0ef82b83e855233049f9d73fbb85bb30eebb5259d173933194.png)
+[Contexto 4](../../assets/originals/a4d1e7686edec6a34693b36bddb9b6b73384438aedda01e216e73c025d555823.png)
+[Contexto 5](../../assets/originals/c4c89226582930a4cda45c6e92e7714ba8e721cd686fb9b3812f32d43950b445.png)
+[Contexto 6](../../assets/originals/76ef1c26aa469c7d4e4cca1b91cf846bb1d4a200128d57c58b30a713e5f37ec0.png)
+[Contexto 7](../../assets/originals/59939923dbad1eb9c98bc0d39c464b97ca412493486b497adb1c67f55505bc3f.png)
+[Contexto 8](../../assets/originals/350917aa0aea4774c1c325feae7ae7dfba2cc42c9b14ec2e21491e5f4278f8b2.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/0cd9828efeb23f76af248955cce148f41f687350d936610bc32196bc214989a0.png)
+
+```text
+renato, [2026.12.28 21:47]
+Obrigada pelo reunião 🙏🙏🙏
+
+Lisandrodasilva, [2026.12.28 21:47]
+obrigado por a reunião
+
+Paulo Ramalho, [2026.12.28 21:47]
+Boas noites. Obrigado Theodore
+
+Leandro, [2026.12.28 21:47]
+Obrigada Theodore excelente reunião,foi muito esclarecedora.
+Boa noite
+
+Ncono, [2026.12.28 21:47]
+[ Foto ]
+
+Daisy, [2026.12.28 21:47]
+Quase 😅
+
+Gezito Soares, [2026.12.28 21:47]
+Olá família Timi
+
+Miguel, [2026.12.28 21:47]
+Obrigado
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.28 21:47]
+obrigao
+
+Nilza Batista, [2026.12.28 21:47]
+Esgotado
+
+Andreia B., [2026.12.28 21:47]
+[ Foto ]
+
+Mary Souza, [2026.12.28 21:47]
+muito rápido 😳
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/350917aa0aea4774c1c325feae7ae7dfba2cc42c9b14ec2e21491e5f4278f8b2.png)
+[Contexto 2](../../assets/originals/e5ee489395dced5d3339bf6e582e2d522318436a9b3e61892c43fc092a7eca58.png)
+[Contexto 3](../../assets/originals/2f21b4682d0c1e7b707551188f1f18dd521bccad905d95bc42ea79fdf5352639.png)
+[Contexto 4](../../assets/originals/f37f10f024faedd68d379ff8f4bcb3891000ea7807cc4a1ec61f60e6ab31f0e3.png)
+[Contexto 5](../../assets/originals/f39247099ad484364d2ed868944fae923c481b8f60d0a745dd14f875cd375152.png)
+[Contexto 6](../../assets/originals/e99342312041ce49e9f7bbd13edda732cf40a67c19dea6dd68d5145cac41bb92.png)
+[Contexto 7](../../assets/originals/190aa3ef69cccf90f54d83e8442c523921be25596320388d7973d12c62214b46.png)
+[Contexto 8](../../assets/originals/0cd9828efeb23f76af248955cce148f41f687350d936610bc32196bc214989a0.png)
+
