@@ -3827,3 +3827,52 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5a2c29146089b5a2defbcfa3376e752cd38a98f9db8df8b9cb7365050b815560.png)
 [Contexto 8](../../assets/originals/160aa869bf050e33a80766203a7a2f87d351294dbc87242dcde18f5120bf0360.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/5e6460354c5bbecb6646b56a0b4176e197050f94c245138b0acc29082e2996b1.png)
+
+```text
+Theodore, [2026.12.28 21:00]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.28 21:01]
+Espero que todos tenham passado um Natal agradável e caloroso, partilhando bons momentos com a família e os amigos.
+
+Theodore, [2026.12.28 21:01]
+Esta noite não houve muitos parceiros a participar na reunião. Avisem-se uns aos outros. Vou enviar duas recompensas de sorte e sortear o melhor sortudo para oferecer um prémio especial.
+
+Theodore, [2026.12.28 21:02]
+
+
+Theodore, [2026.12.28 21:03]
+Ultimamente têm entrado muitos novos membros para a empresa. Todos precisam de partilhar o fluxograma das reuniões do grupo com os membros do vosso L1.
+
+Theodore, [2026.12.28 21:03]
+[ Foto ]
+
+Theodore, [2026.12.28 21:04]
+As festas já passaram e 2026 está prestes a entrar nos seus últimos dias. Antes de mais, agradeço a todos pelo esforço e persistência ao longo deste ano. Independentemente dos resultados que tenham alcançado até agora, espero que todos encarem com seriedade o tempo que falta.
+
+Theodore, [2026.12.28 21:04]
+Esta reunião de hoje centra-se em três aspetos: primeiro, fazer um sprint final para os objetivos de fim de ano e lutar pelas honras anuais; segundo, clarificar as responsabilidades dos responsáveis de equipa, para que a equipa forme realmente uma força conjunta; terceiro, planear a direção de desenvolvimento para 2027, preparando-nos para o crescimento do novo ano.
+
+Theodore, [2026.12.28 21:05]
+Espero que a reunião de hoje não seja apenas uma transmissão de informação, mas sim uma unificação de objetivos e uma clarificação de responsabilidades. Porque a distância que uma equipa consegue percorrer depende não só dos objetivos definidos pelo responsável, mas também de cada membro estar disposto a agir e ser capaz de assumir responsabilidades.
+
+Theodore, [2026.12.28 21:05]
+Primeiro, vamos ver o plano de recompensas da empresa para o ano de 2026.
+
+Theodore, [2026.12.28 21:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/160aa869bf050e33a80766203a7a2f87d351294dbc87242dcde18f5120bf0360.png)
+[Contexto 2](../../assets/originals/b974b79b2a6f2ea9d2ae1c8368d6fd036e9d30140620a1aeb542de2d08d107e3.png)
+[Contexto 3](../../assets/originals/d32ff202fb8a2b9a8da619cd08d96af7125e0860d320dcf69ac67af0cb282e01.png)
+[Contexto 4](../../assets/originals/ec9843c8b3f85f3338b4de2beab3a9de7fa628cd48c30fd5a65ed8514461f4b8.png)
+[Contexto 5](../../assets/originals/dd1531b35b24c90657bb06e0f7e182fefcfeb251a9afd43b382c73940073cbbd.png)
+[Contexto 6](../../assets/originals/a398ccb9c36d98cef10abc80b9fada639533c9d66cba6cda40773a846b745aed.png)
+[Contexto 7](../../assets/originals/695173344dd71b44a5e848099ff5953a633aa1119e1113a55251ca7ca348eac9.png)
+[Contexto 8](../../assets/originals/5e6460354c5bbecb6646b56a0b4176e197050f94c245138b0acc29082e2996b1.png)
+
