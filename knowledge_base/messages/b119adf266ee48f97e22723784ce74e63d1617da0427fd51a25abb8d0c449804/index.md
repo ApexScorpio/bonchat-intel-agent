@@ -8098,3 +8098,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a0da6330891f99f18fe2895784071eb4846dfd8e3c5601dd13e694ae61472500.png)
 [Contexto 8](../../assets/originals/0c99fcbca632e7d42809274414510b47dc3fb5ec99e98d65646714977af3e916.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/fff7e36336b49736f2d6e467336310a7ca07618de0ef1a09e5db0ff7774d8031.png)
+
+```text
+lidia, [2026.12.28 16:35]
+[ Foto ]
+
+lidia, [2026.12.28 16:35]
+[ Foto ]
+
+lidia, [2026.12.28 16:35]
+[ Vídeo ]
+
+sirlene, [2026.12.28 16:36]
+[ Foto ]
+
+Susanna, [2026.12.28 16:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c99fcbca632e7d42809274414510b47dc3fb5ec99e98d65646714977af3e916.png)
+[Contexto 2](../../assets/originals/57757b7cc1795658db84d95160ad81e7ba42c2642eba96743fd8e073bd21d9cf.png)
+[Contexto 3](../../assets/originals/c50f61cefabbc733b597acc254330ad62d8a0b6e33d7ec18e39200b5d71d02f9.png)
+[Contexto 4](../../assets/originals/549b68047356ad09f5a9f4d7d613647c00c15989e501fcd982f13ee6e9b2838d.png)
+[Contexto 5](../../assets/originals/0d059cc6e5e6c969dbbd73b5a317f58b6b113b5e27a8b174e0dd3a9ca46805bd.png)
+[Contexto 6](../../assets/originals/83e88416dfbf8c5a939113285560f19700e0b0501f56d28d83c09817f17aa56f.png)
+[Contexto 7](../../assets/originals/926783341ad8137b47d6fbec979326000263fbe139328abf6c3a5c7a3adf84de.png)
+[Contexto 8](../../assets/originals/fff7e36336b49736f2d6e467336310a7ca07618de0ef1a09e5db0ff7774d8031.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/ffd9a99ecccd6f72ea1b0b16f1c789522fbcd99fbe27743a02036599bba3799b.png)
+
+```text
+Ale, [2026.12.28 16:31]
+Isso é óbvio né, mas se o código sai 13:15 aí 13:15:05 já está esgotado não tem como ter atingido o limite de valor
+
+Neydynha, [2026.12.28 16:33]
+Pois é!!
+
+Ale, [2026.12.28 16:33]
+Ainda fica esse bando de gente sem noção dando ok, parece que fazem de propósito
+
+PROSPERA, [2026.12.28 16:33]
+Que lindo em
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.28 16:33]
+quantas pessoas achas que tem na TIMI pegando o código? Acho que realmente esse valor poderia ser maior, mas isso é um bônus. Realmente muitos ficarão sem.
+
+Azorianguy, [2026.12.28 16:33]
+EU estou chateado Como administrator do group para esgotado meo profil. 
+Tenho dependents e percizo todas Poco denheiros.
+Voo a proxima convention e achar Este omo par asmeos filhas apresente chapadas de regese.
+
+Eunice, [2026.12.28 16:34]
+Podes explicar com mais detalhe para que todos te possam ajudar
+
+lidia, [2026.12.28 16:35]
+[ Foto ]
+
+lidia, [2026.12.28 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fff7e36336b49736f2d6e467336310a7ca07618de0ef1a09e5db0ff7774d8031.png)
+[Contexto 2](../../assets/originals/cc0c62b9247dd043aef42876253ceab0e6afe1245f294e35de992c26445f84c7.png)
+[Contexto 3](../../assets/originals/1f3e2aa1a63c083b450b71f06c9738e609296df39fd727db8b2f850e490d5e10.png)
+[Contexto 4](../../assets/originals/0db0dc7d35436da0f4b39f012ea09102fb0c689c7404443af1a9e44ba8d71019.png)
+[Contexto 5](../../assets/originals/c6188d900b0ffc11b82c5301c8e147caabee808506d7671f9d47ba6561951d2c.png)
+[Contexto 6](../../assets/originals/118e9c3553b2ee520b1e0919da06a2e5ecf64eb9931ff496cedc9cdd6c5abcea.png)
+[Contexto 7](../../assets/originals/0848db08cad9e91c2d4a918fb71d64cefbffc4a23ea9cd526d35afa04d587620.png)
+[Contexto 8](../../assets/originals/ffd9a99ecccd6f72ea1b0b16f1c789522fbcd99fbe27743a02036599bba3799b.png)
+
