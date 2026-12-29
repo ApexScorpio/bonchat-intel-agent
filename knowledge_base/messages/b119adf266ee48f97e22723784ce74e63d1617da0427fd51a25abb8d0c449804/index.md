@@ -237,3 +237,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71a110a514013d40906c5bfbad4613db794b251b626258ff71f1211c2b3ac3e8.png)
 [Contexto 8](../../assets/originals/8c6b1bf3b67f3c6349350b7e2351e626fc4accc9f0cd63eb63b905c9b30fce36.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/fcc6d16ccb7ae236ad82358fd95f913e116d093affe115b98ce083d40c9e28f1.png)
+
+```text
+TIMI, [2026.12.28 22:57]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.28 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:58]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+TIMI, [2026.12.28 22:59]
+[ Foto ]
+
+TIMI, [2026.12.28 22:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c6b1bf3b67f3c6349350b7e2351e626fc4accc9f0cd63eb63b905c9b30fce36.png)
+[Contexto 2](../../assets/originals/565e304d4267de2eda6ab096108d120913fcede8e107dbf334d964e7e3f249b9.png)
+[Contexto 3](../../assets/originals/1a54d009c6ee34a0417567c26938984d83d52bf426b7f9a4f2ac7c0efd2c967f.png)
+[Contexto 4](../../assets/originals/40d0f0f9815cbf4a8a7a59b3a29ae1233b3fc51e0996da3789b90a8bb8643fc9.png)
+[Contexto 5](../../assets/originals/cfeca56c92ab2b4a1ab0ca850b53e80cba685db9530be89a5849f0c7ac22a00f.png)
+[Contexto 6](../../assets/originals/c6463223a90c73cda89dbd969be94049f6661457b8512e109f8f547308ee2369.png)
+[Contexto 7](../../assets/originals/a91b03f0b055bfa07ad83d70f9b8cb46b2c6935df730bfeed3c6f84edc1f1bba.png)
+[Contexto 8](../../assets/originals/fcc6d16ccb7ae236ad82358fd95f913e116d093affe115b98ce083d40c9e28f1.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/33ef2abfe649803a8bcde53fc4362c017af751648b2dfa9ad2a5ffb645dc4bed.png)
+
+```text
+Gray Mercer, [2026.12.28 22:27]
+[ Vídeo ]
+
+Soares, [2026.12.28 22:27]
+boa
+
+Gray Mercer, [2026.12.28 22:27]
+Sou o Gray Mercer e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 905 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.28 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 22:57]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.28 22:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fcc6d16ccb7ae236ad82358fd95f913e116d093affe115b98ce083d40c9e28f1.png)
+[Contexto 2](../../assets/originals/f7a34da12b8dfae3160162fbf063e7fb351cc569cb3e8e83d214cb1e34b5e368.png)
+[Contexto 3](../../assets/originals/0e2b612e5bca81ffc2d96fec90334e75eb12744a1edf379ad058371b3c910682.png)
+[Contexto 4](../../assets/originals/1c281c29abec8cdf5fc59fdfe34af2653322fcd504d85b4dea926f5f8dc80b33.png)
+[Contexto 5](../../assets/originals/059f42b93bba25227d21459a641063de16cf253df2bb7ab4c8a89eb91da3efe0.png)
+[Contexto 6](../../assets/originals/aed2e033f260b067dc8f2b02539205077b0adf148c660b86d5034794354dbaba.png)
+[Contexto 7](../../assets/originals/f54081b836ac4e2d93c7d0ca672650cb0c7ae110b73ef063a0c0ba011baa1a89.png)
+[Contexto 8](../../assets/originals/33ef2abfe649803a8bcde53fc4362c017af751648b2dfa9ad2a5ffb645dc4bed.png)
+
