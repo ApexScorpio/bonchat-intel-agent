@@ -8000,3 +8000,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cabc30b3761892b85cca75591e7e606c74f766c6fdfc2a9ffc13471fff554f7a.png)
 [Contexto 8](../../assets/originals/04969f4f4ecfe7b3e2beb0a09303af526520154faa34f67bdc6c1a26b6fdf4ad.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/6e74ccd89c6eac31e44e9d2b6c5fa1ad99e861f6672e21f4020b61b7c857de4f.png)
+
+```text
+Costa, [2026.12.28 16:37]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+wander paquete, [2026.12.28 16:37]
+Olá boa tarde
+
+Daniele, [2026.12.28 16:37]
+[ Foto ]
+
+Duda, [2026.12.28 16:38]
+boa tarde
+
+Tiago, [2026.12.28 16:38]
+[ Arquivo : Screenshot_2026-12-28-13-36-29-840_com.brave.browser-edit.jpg ]
+
+Karyn, [2026.12.28 16:38]
+👏👏👏👏
+
+Tiago, [2026.12.28 16:38]
+[ Foto ]
+
+Susanna, [2026.12.28 16:38]
+Sou a Susanna e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, iPhone 18
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Tiago, [2026.12.28 16:38]
+mais saque realizado com sucesso, obrigado TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04969f4f4ecfe7b3e2beb0a09303af526520154faa34f67bdc6c1a26b6fdf4ad.png)
+[Contexto 2](../../assets/originals/e29a046d4245c8901a2ec97e5eacc08e70a74ee1eee01bee877fe000b03eb524.png)
+[Contexto 3](../../assets/originals/7ee979b0d60109b1c5fffd9f1d1ebdfbde9fe4ba113fc1acc5e87699ad81ceef.png)
+[Contexto 4](../../assets/originals/353d4eb1b5cd906dee8a51ee881f83cf2409e37fb5c49dddd63f1cbce2ebc539.png)
+[Contexto 5](../../assets/originals/d5f06091c3b356a089cd2dd1cc152e68475e1fdf686e3bdf1ed4cf7fbe43c965.png)
+[Contexto 6](../../assets/originals/efa4fb69fd9ecc7abb6a91754e4f30965adbc6abebc45a5d0c141e943803cfda.png)
+[Contexto 7](../../assets/originals/30de22bfdb678cdc1f1259235e374a916125b5ee334dd9aeea02076d9f0ab4de.png)
+[Contexto 8](../../assets/originals/6e74ccd89c6eac31e44e9d2b6c5fa1ad99e861f6672e21f4020b61b7c857de4f.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/0c99fcbca632e7d42809274414510b47dc3fb5ec99e98d65646714977af3e916.png)
+
+```text
+lidia, [2026.12.28 16:35]
+[ Vídeo ]
+
+sirlene, [2026.12.28 16:36]
+[ Foto ]
+
+Susanna, [2026.12.28 16:37]
+[ Vídeo ]
+
+Costa, [2026.12.28 16:37]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+wander paquete, [2026.12.28 16:37]
+Olá boa tarde
+
+Daniele, [2026.12.28 16:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e74ccd89c6eac31e44e9d2b6c5fa1ad99e861f6672e21f4020b61b7c857de4f.png)
+[Contexto 2](../../assets/originals/fe6650fd22dcfaa429022b4fc42373c44a83f0f7b4581d5ce2b7fdbcf143caa1.png)
+[Contexto 3](../../assets/originals/77590f304e5021edc98e4ce5bc6716f60e9d4e94b0332365a57b882d27daabb6.png)
+[Contexto 4](../../assets/originals/d95c58982f4b21dc0cc49018d734e3534a65f92af521b6b04f68a7859d2ef286.png)
+[Contexto 5](../../assets/originals/dcd310aa8e5110ac21945c020ea77815d9f97affd0214108f67b6fa5e57ead87.png)
+[Contexto 6](../../assets/originals/bb79b7dd0c624168b932381476dadcffd108ca5a0a3761b66109a0ec7ac95725.png)
+[Contexto 7](../../assets/originals/a0da6330891f99f18fe2895784071eb4846dfd8e3c5601dd13e694ae61472500.png)
+[Contexto 8](../../assets/originals/0c99fcbca632e7d42809274414510b47dc3fb5ec99e98d65646714977af3e916.png)
+
