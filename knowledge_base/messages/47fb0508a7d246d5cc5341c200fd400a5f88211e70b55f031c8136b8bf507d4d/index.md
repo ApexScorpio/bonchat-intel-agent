@@ -10362,3 +10362,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ba31b31cd160ce8ed6f8ea1cf912ae6ac82097067743615164df13d8da167ca4.png)
 [Contexto 8](../../assets/originals/240a609d1bee8b419a936ba7b737ba833eb61f60a19268ce9ad339b4a0c0655c.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/f95e1dd50c12198188b28e64a6522ce3d11f85093c7123601194564bf26f4229.png)
+
+```text
+TIMI, [2026.12.28 10:29]
+[ Vídeo ]
+
+TIMI, [2026.12.28 10:30]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+renato, [2026.12.28 10:33]
+Bons dias e uma ótima semana para todos
+
+Jacinto, [2026.12.28 10:39]
+[ Foto ]
+
+Alex Arrais, [2026.12.28 10:39]
+Bom dia a todos
+
+Jacinto, [2026.12.28 10:40]
+Agradeço ao parceiro da equipa por me ter ajudado a carregar 100 USDT na minha conta TIMI MALL, que vou usar para comprar o pacote de boas-vindas para novos membros.
+
+Carlos, [2026.12.28 10:42]
+bom dia
+
+Custódio, [2026.12.28 10:45]
+[ Foto ]
+
+Custódio, [2026.12.28 10:47]
+Convidei o meu colega para se juntar à TIMI e ele comprou o equipamento T5 tornando-se parceiro TIMI e eu também já recebi a recompensa da comissão de convite obrigado TIMI e obrigado ao meu gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/240a609d1bee8b419a936ba7b737ba833eb61f60a19268ce9ad339b4a0c0655c.png)
+[Contexto 2](../../assets/originals/e496a581021e4481c27ad0e54f222025c591d6ae7d076002b7a6ff3fa8e1c8a4.png)
+[Contexto 3](../../assets/originals/a95b35b5848d4808c0fd4419ca0abfe8260eec1c2c317417a17d9eeb1f4ab2f5.png)
+[Contexto 4](../../assets/originals/0c3e38a5dfe721f3ee32453310e236afda8e10eaf7c5252690f7acd263cfa557.png)
+[Contexto 5](../../assets/originals/1217002890c07bc4da029cf54ac79ae0d517d8bb741fb99d49687dba9212cd52.png)
+[Contexto 6](../../assets/originals/87e952b2818351e6435b98b940cfb4038141b18518436e38c800cb23f33e65b9.png)
+[Contexto 7](../../assets/originals/5281b3fa5b2ba66b9f6c8b0d1e6a7fa0eefb5090f23b83a91d638e1cdafdc23f.png)
+[Contexto 8](../../assets/originals/f95e1dd50c12198188b28e64a6522ce3d11f85093c7123601194564bf26f4229.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/ff038cda9227fcda5b6e45fc9ce81324b2f937bb797011a9ab6dc54c5f47b9a3.png)
+
+```text
+Susanna, [2026.12.28 10:24]
+[ Foto ]
+
+Moon Anika, [2026.12.28 10:24]
+Sou a Moon Anika e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+rosa, [2026.12.28 10:25]
+bom dia
+
+Susanna, [2026.12.28 10:27]
+Também já preparei 100 USDT na conta TIMI MALL da minha família. Às 12h compra-se o pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.28 10:29]
+[ Vídeo ]
+
+TIMI, [2026.12.28 10:30]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+renato, [2026.12.28 10:33]
+Bons dias e uma ótima semana para todos
+
+Jacinto, [2026.12.28 10:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f95e1dd50c12198188b28e64a6522ce3d11f85093c7123601194564bf26f4229.png)
+[Contexto 2](../../assets/originals/8e8a01f342495a1dde52b02f1ce5ddce7310772f93cd9bb2186d7a90c340aea0.png)
+[Contexto 3](../../assets/originals/d09425b481f613b82f9ef46b28ffd6c1e79ba535dc9fb61596e2018fb82566d1.png)
+[Contexto 4](../../assets/originals/e1f25c87e87a8bc1a86210a09e89d1915067a91589981df64525f7d7c591713d.png)
+[Contexto 5](../../assets/originals/c8b2ff9e8b14571368a89f7b18e2313fb7c53b5b7314cbc2ba363051dff501eb.png)
+[Contexto 6](../../assets/originals/b3f89c1a89f804ad91e8c94e1478c12cb65e08395703acee2dc42f623aca2368.png)
+[Contexto 7](../../assets/originals/b4d2a8fcd724930506dbf3861cbf35309da7e9b108518f2327fd682e91b5c679.png)
+[Contexto 8](../../assets/originals/ff038cda9227fcda5b6e45fc9ce81324b2f937bb797011a9ab6dc54c5f47b9a3.png)
+
