@@ -6927,3 +6927,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b9fd4fbf081e1569ce45fd640a29cdf8e17a9b2a68c52d2cc410add02d61582b.png)
 [Contexto 8](../../assets/originals/311c4e3f97235286de5b02e782061d1a086aa75cc47d725edf4a1c1bc8bf18cb.png)
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/dbd76241ad12652351c583d3a33900b8d96c44c0c90bd898b8fee58288a14350.png)
+
+```text
+Cátia, [2026.12.28 18:14]
+[ Foto ]
+
+Cátia, [2026.12.28 18:14]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+André, [2026.12.28 18:16]
+Lembro-me de que, numa reunião, o diretor-geral Jonathan disse que, se algum parceiro conseguisse encontrar uma rua com mais de 50 lojas dispostas a cooperar com a TIMI, o diretor-geral Jonathan recompensaria essa pessoa com 6000 dólares.
+
+André, [2026.12.28 18:16]
+[ Vídeo ]
+
+Hugo, [2026.12.28 18:17]
+6000 dólares, isso é verdade?
+
+Nádia, [2026.12.28 18:19]
+Também tenho curiosidade, porque tenho alguns amigos que também têm lojas. Estou a falar com eles e espero que todos possam juntar-se à TIMI e tornar-se lojas parceiras.
+
+Francisco, [2026.12.28 18:19]
+Acho que podes perguntar ao teu gestor
+
+Antonieta, [2026.12.28 18:19]
+[ Foto ]
+
+aninha, [2026.12.28 18:20]
+👏👏👏👏👏👏👏
+
+Júlia, [2026.12.28 18:20]
+A compreensão correta deve ser: quando conseguires recrutar 50 lojas para cooperar com a TIMI e formar uma rua comercial, o diretor-geral Jonathan recompensará essa pessoa com 6000 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/311c4e3f97235286de5b02e782061d1a086aa75cc47d725edf4a1c1bc8bf18cb.png)
+[Contexto 2](../../assets/originals/c2009508a449e6634803775b2277600e8b954c5a3c53f6dc70ef317c15b4a5ab.png)
+[Contexto 3](../../assets/originals/6cdfc3e065c128442d7d6c78d2d51697b2d316641ff6c903f8d29a6b6bbc5948.png)
+[Contexto 4](../../assets/originals/d1926ba496f91297da81b646c82556326f1c9d9e90c03678a77946d66ade044d.png)
+[Contexto 5](../../assets/originals/dd18e77e76d84c433ca24dd99c594307b6248dea49d95be7db4562cad5eacb80.png)
+[Contexto 6](../../assets/originals/996a131f40c9c5a78359e293495dcd38d8a79cdf4ea5a0c1d358480c9768d59e.png)
+[Contexto 7](../../assets/originals/914232597339749fea1df1f489bfae135638d4c07aea179194f58a1777ddbd00.png)
+[Contexto 8](../../assets/originals/dbd76241ad12652351c583d3a33900b8d96c44c0c90bd898b8fee58288a14350.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/8cd1d8621e1da188862596d905c22790d2fc1f3d7c9bebffc60b77c7afcf748d.png)
+
+```text
+Etélio, [2026.12.28 18:06]
+[ Foto ]
+
+Etélio, [2026.12.28 18:07]
+Acabei de organizar a experiência do equipamento T4 para o meu amigo. Os 100 USDT já estão prontos! Espero que, depois destes 3 dias de experiência, ele se junte à TIMI como parceiro TIMI.
+
+Francisco, [2026.12.28 18:12]
+👏🏻👏🏻
+
+Nádia, [2026.12.28 18:14]
+Gostaria de perguntar: vi num vídeo uma TIMI — Rua Comercial. Será que esse colega pode receber uma recompensa pessoal de 6000 dólares do diretor-geral Jonathan?
+
+Cátia, [2026.12.28 18:14]
+[ Foto ]
+
+Cátia, [2026.12.28 18:14]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+André, [2026.12.28 18:16]
+Lembro-me de que, numa reunião, o diretor-geral Jonathan disse que, se algum parceiro conseguisse encontrar uma rua com mais de 50 lojas dispostas a cooperar com a TIMI, o diretor-geral Jonathan recompensaria essa pessoa com 6000 dólares.
+
+André, [2026.12.28 18:16]
+[ Vídeo ]
+
+Hugo, [2026.12.28 18:17]
+6000 dólares, isso é verdade?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c81f36dfcba4850f71a45e24ded30e34a2ac1ab3874740e52a0e8a6b387ab6f7.png)
+[Contexto 2](../../assets/originals/80a971805c93d3d44ebec458b5e54ec2cd8cbdbf7a6f78fef1c5b366f903a8c5.png)
+[Contexto 3](../../assets/originals/85e69f283c97ebf9a039aa9271dde3a9a086941b33c6f7db9af8c5a2bbb03682.png)
+[Contexto 4](../../assets/originals/1a185120aa0fc2c4933c87d2830b4479beb72e3ce785bb1c8da39a7191be7ba0.png)
+[Contexto 5](../../assets/originals/17a4556e0450abb0576cf7c12eb7559d63461f6d809d4c7fb62866a3251a5e31.png)
+[Contexto 6](../../assets/originals/ee5e880dcd698481561a62157a31cb3600665e465304906ddad2c8e0a137f664.png)
+[Contexto 7](../../assets/originals/4179966d8415e36f029770c096c1a00822c183bad6a32db9aa858beab1c50861.png)
+[Contexto 8](../../assets/originals/8cd1d8621e1da188862596d905c22790d2fc1f3d7c9bebffc60b77c7afcf748d.png)
+
