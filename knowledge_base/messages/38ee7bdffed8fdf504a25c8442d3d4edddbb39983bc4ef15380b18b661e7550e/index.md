@@ -23546,3 +23546,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/87495d580a6d241e54edba62df41b7ae7cb0d9aaddfc0079a0a230306162e278.png)
 [Contexto 8](../../assets/originals/9b03d4f8b0a2e76bf6e0600064fc0cf4196a5ca226357abbbdd20f8fe93dab9b.png)
 
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/321fb9590d54f086b9ac271b35be10752955ee8b0703d145affcc354fc8f1990.png)
+
+```text
+Lourenço, [2026.12.28 10:26]
+Mais alguém com dificuldade em tirar os fundos da aplicação ?
+
+Adilecio Pereira, [2026.12.28 10:27]
+[ Foto ]
+
+Katty, [2026.12.28 10:28]
+estan cerradas las operaciones hasta el dia de mañana
+
+Lourenço, [2026.12.28 10:28]
+Amanhã já posso levantar?
+
+jefferson, [2026.12.28 10:28]
+Sim
+
+António Gomes, [2026.12.28 10:28]
+🎯
+
+Eunice, [2026.12.28 10:29]
+Sim é verdade amanhã já é possível levantar
+
+Lourenço, [2026.12.28 10:29]
+Obrigado
+
+Jameson, [2026.12.28 10:29]
+Bom dia TIMI hoje não tem código né??
+
+TIMI, [2026.12.28 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 10:30]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Fátima Pires, [2026.12.28 10:30]
+Só amanhã é que haverá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b03d4f8b0a2e76bf6e0600064fc0cf4196a5ca226357abbbdd20f8fe93dab9b.png)
+[Contexto 2](../../assets/originals/7f4559a51840d084b7a2596856fcac8109414ee64b15480c97204e7db274fc76.png)
+[Contexto 3](../../assets/originals/2306950e37d2bab4d780812a6eef71da7fea97b26d11fea228a0b989b473011b.png)
+[Contexto 4](../../assets/originals/62a4393b4c0779b4b26511f93d4a79d94ace0ba143742bbd3e67bdc4e0ab01f6.png)
+[Contexto 5](../../assets/originals/06298a9f03f5805fad52d8fb8c7ee0cc3290e36f03a555c9aa3cb1eb011a1c33.png)
+[Contexto 6](../../assets/originals/90a6f6624855d6ce4838bc3ba6d592c3a3127cea0217b9a42952d08a59902211.png)
+[Contexto 7](../../assets/originals/cfb08baad5c0d2fb15239c04f1faf4f8ddc725c62a11c1fa6777fedaa8de828d.png)
+[Contexto 8](../../assets/originals/321fb9590d54f086b9ac271b35be10752955ee8b0703d145affcc354fc8f1990.png)
+
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/4afaea315c9038000028eed7ec5462db566f1dcd7f5f9e7d9ce97e4d57d3b2da.png)
+
+```text
+Abdulay90, [2026.12.28 10:26]
+[ Foto ]
+
+Monteiro, [2026.12.28 10:26]
+[ Foto ]
+
+Lourenço, [2026.12.28 10:26]
+Mais alguém com dificuldade em tirar os fundos da aplicação ?
+
+Adilecio Pereira, [2026.12.28 10:27]
+[ Foto ]
+
+Katty, [2026.12.28 10:28]
+estan cerradas las operaciones hasta el dia de mañana
+
+Lourenço, [2026.12.28 10:28]
+Amanhã já posso levantar?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/321fb9590d54f086b9ac271b35be10752955ee8b0703d145affcc354fc8f1990.png)
+[Contexto 2](../../assets/originals/5dfac115851dd28675016dcc6ec993e294bfeef6cdb7a02ca573f3a999e9f6d5.png)
+[Contexto 3](../../assets/originals/549d52f47505a0e8b282b8519fd4948f5fa50e09d764df30eb75a220e79f901b.png)
+[Contexto 4](../../assets/originals/dd445663f360ab01b48e1126da9ef7753e053fa6bf9eed6725011aeb09fa5014.png)
+[Contexto 5](../../assets/originals/69404557ad38e463940d5def0796fd745e741dbae21ac3662d2db9d76314832f.png)
+[Contexto 6](../../assets/originals/d7154e807d30fe4643acd5124fa0a3d9a0ca27d074a75fe7e305c1297d678220.png)
+[Contexto 7](../../assets/originals/3e2d92c04a56f45102a066c5054534a30c3754397fefefbd49dbf8ac57c003bf.png)
+[Contexto 8](../../assets/originals/4afaea315c9038000028eed7ec5462db566f1dcd7f5f9e7d9ce97e4d57d3b2da.png)
+
