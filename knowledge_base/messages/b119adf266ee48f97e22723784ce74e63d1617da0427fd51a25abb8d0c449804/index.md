@@ -5938,3 +5938,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d237ecadcfd13afd19bdef78272c20ab883825ad964b5f739f5d071a55d17efb.png)
 [Contexto 8](../../assets/originals/595ea6565516096e7dfd26fc50dee669357d67a6b7d1280345c0100e995e1267.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/633896744abc874ca7098475a3a6ca85f7f367f3f9a51f1ed4741afaa7c2e154.png)
+
+```text
+Vaneide, [2026.12.28 19:26]
+[ Foto ]
+
+Loff Barbosa, [2026.12.28 19:27]
+Sou a Kátia e hoje consegui recrutar com sucesso 2 novo membro para a equipa, depois de 3 dia de experiência com equipamento T4 eles se juntaram a Timi.
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão :112 USDT
+🎁 Recebi 3 sorteios: 30 USDT.
+Um agradecimento especial ao meu  gestor,a minha agente e pelo apoio e orientação 🙏
+
+Loff Barbosa, [2026.12.28 19:27]
+[ Foto ]
+
+Usman Baldé, [2026.12.28 19:29]
+Boa noite
+
+Usman Baldé, [2026.12.28 19:29]
+Hoje não há código
+
+Fonseca, [2026.12.28 19:30]
+Bom dia
+
+kelsonn, [2026.12.28 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bade3fd813c859298a4c9c02ba28bb9701bb09d80a3d4fde9a602c64dee12fd.png)
+[Contexto 2](../../assets/originals/252e03f2aed66024c77613576ee33c1343c13f7f0624afa28eaaad7c7ea850a9.png)
+[Contexto 3](../../assets/originals/d015c09e2e5428dd13d213c9ee6ed4b9532dc8402cf084824ec686ee5dc47321.png)
+[Contexto 4](../../assets/originals/a4434d8f721d0d4106458861d5fa435ac0ac889744e44dd3725e49f589bd9d2d.png)
+[Contexto 5](../../assets/originals/39cfa76c03bae2a7edaf27bb377cef351da8cc70bec697678ab87c03f42bc6c5.png)
+[Contexto 6](../../assets/originals/8b0d97751ae57d62af3a57f712662a7b6f37449e49448b5e56f107d041fefdc0.png)
+[Contexto 7](../../assets/originals/c2e3dacbaefcec34dfbb30cb1fdbd7d4861aefee1065ec42e70bf1562db2fedf.png)
+[Contexto 8](../../assets/originals/633896744abc874ca7098475a3a6ca85f7f367f3f9a51f1ed4741afaa7c2e154.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/8880f65046acc62a2ee14d2dc1812c13455f3b6b0631c3fb3a4c87220e0e7196.png)
+
+```text
+Neves, [2026.12.28 19:23]
+[ Foto ]
+
+Mily, [2026.12.28 19:23]
+[ Foto ]
+
+Emanuela Castilho, [2026.12.28 19:23]
+[ Foto ]
+
+Neves, [2026.12.28 19:24]
+parabéns 👏👏👏
+
+Vaneide, [2026.12.28 19:26]
+[ Foto ]
+
+Loff Barbosa, [2026.12.28 19:27]
+Sou a Kátia e hoje consegui recrutar com sucesso 2 novo membro para a equipa, depois de 3 dia de experiência com equipamento T4 eles se juntaram a Timi.
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão :112 USDT
+🎁 Recebi 3 sorteios: 30 USDT.
+Um agradecimento especial ao meu  gestor,a minha agente e pelo apoio e orientação 🙏
+
+Loff Barbosa, [2026.12.28 19:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ceb8a392d202a7e79644370ed067ccf82ca945010b95a1776369e33eac7855f.png)
+[Contexto 2](../../assets/originals/d2b40cc92ad2b9883b6358fe2d7099ece26fcb9b243435b739582be57fb894b6.png)
+[Contexto 3](../../assets/originals/08dd35c64719058f2ae2ecee6cc44b798e3d70bdaa560427a3ee9125e6e7c98a.png)
+[Contexto 4](../../assets/originals/c3f6fe17777504dd44f9b9c7c130db3ec55da47545d4e0b4457280d6370c1b0a.png)
+[Contexto 5](../../assets/originals/dc8dd6f236ba5bbbf02d2dd6674670c1a8246cf5340219664efe30d7f09fecf6.png)
+[Contexto 6](../../assets/originals/f3f47c62982631cae8b4aa71ee393c38283529eb4fd19d78a73f402e7d334638.png)
+[Contexto 7](../../assets/originals/3028f2f63d5e7f8774e0a23b59ce4d88af1054718ae51b4d1bcdd36ed0179b7a.png)
+[Contexto 8](../../assets/originals/8880f65046acc62a2ee14d2dc1812c13455f3b6b0631c3fb3a4c87220e0e7196.png)
+
