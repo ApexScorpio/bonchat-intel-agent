@@ -9076,3 +9076,107 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/b0aa33a85be6594f8dab9f2b4ce7e13ac812b16980e676337e73e99e36601755.png)
 [Contexto 11](../../assets/originals/1031edc487c8e4382d8c742adb2a4c034f6e9245d8eaa989e78a9902062feca5.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/dccaca6bd69328432c75831b799529c01ce2dd0ffe8b579a4b9ab6e9dab32c14.png)
+
+```text
+Marina, [2026.12.28 16:17]
+[ Foto ]
+
+Olinda, [2026.12.28 16:17]
+não coloquem ok porque atrapalha a pegar
+
+Santos, [2026.12.28 16:17]
+Parece que fazem de propósito
+
+Filipe, [2026.12.28 16:17]
+o intuito é a interação!
+
+PADRINHO, [2026.12.28 16:18]
+Se o comprar qualquer pacote nao será investimento é que eu ainda nao assimilei nem sei diferenciar o investir de comprar.Por exemplo: se hoje comprar um capacete no valor de 500 USDT, pode continuar a comprar um suporte de telemóvel no valor de 1000 USDT e usufruir ao mesmo tempo dos benefícios que os produtos lhe trazem.
+
+Jôsy, [2026.12.28 16:18]
+conseguiu o número da sorte
+
+canelas, [2026.12.28 16:18]
+Tentem escrever, digam todos ok ‚ assim pode ser que resulte e não escrevam😅😅😅
+
+keliane, [2026.12.28 16:18]
+[ Foto ]
+
+Selma Paz, [2026.12.28 16:18]
+Porque o povo fica colocando ok ou outras conversas depois do número… atrapalha as pessoas aff
+
+Meire, [2026.12.28 16:18]
+ou se fazem de idiotas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1031edc487c8e4382d8c742adb2a4c034f6e9245d8eaa989e78a9902062feca5.png)
+[Contexto 2](../../assets/originals/587910781c950c45bd5cfbde67188743f521d41d2587ba5b74afc6e699dd66fa.png)
+[Contexto 3](../../assets/originals/1db8087a4853f2108776b69fd87878b41a6ea4e5e2c063d4bc9cff9fa916232e.png)
+[Contexto 4](../../assets/originals/ae42de8203240aef98f314d9ea2fbf79e7bc01a4b7121ae5922aee5262abed22.png)
+[Contexto 5](../../assets/originals/0a74273adbea203a51727d273676e2c95bfbb19a8fc9e97331364ccf906f2bdb.png)
+[Contexto 6](../../assets/originals/07ae05f7c2fbdc33d032ed7ecac9adfa40c5df178317c1a1308ddf79493ff458.png)
+[Contexto 7](../../assets/originals/b387280be93a133b2349a02a08c8f1f60244254ccd754923cb3b05288e0525e0.png)
+[Contexto 8](../../assets/originals/dccaca6bd69328432c75831b799529c01ce2dd0ffe8b579a4b9ab6e9dab32c14.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/1549e71c1424076a06139477677907d570801c2cb3285a929dc92af95fea80e2.png)
+
+```text
+Fénix Infinity, [2026.12.28 16:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,80$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Alicia, [2026.12.28 16:17]
+Concordo
+
+Moraes, [2026.12.28 16:17]
+Rapaz, é a terceira reunião que eu participou e não dá tempo de resgatar, assim é complicado.
+
+Meire, [2026.12.28 16:17]
+concordo com vc
+
+MONICA, [2026.12.28 16:17]
+0,92
+
+edivana, [2026.12.28 16:17]
+concordo também
+
+valerio Rosario Vaz, [2026.12.28 16:17]
+Desculpa. Já mretirei
+
+Marina, [2026.12.28 16:17]
+[ Foto ]
+
+Olinda, [2026.12.28 16:17]
+não coloquem ok porque atrapalha a pegar
+
+Santos, [2026.12.28 16:17]
+Parece que fazem de propósito
+
+Filipe, [2026.12.28 16:17]
+o intuito é a interação!
+
+PADRINHO, [2026.12.28 16:18]
+Se o comprar qualquer pacote nao será investimento é que eu ainda nao assimilei nem sei diferenciar o investir de comprar.Por exemplo: se hoje comprar um capacete no valor de 500 USDT, pode continuar a comprar um suporte de telemóvel no valor de 1000 USDT e usufruir ao mesmo tempo dos benefícios que os produtos lhe trazem.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dccaca6bd69328432c75831b799529c01ce2dd0ffe8b579a4b9ab6e9dab32c14.png)
+[Contexto 2](../../assets/originals/90a4701c8c80fd1c8e11beb6cd4d22d4d5b1fd298f5a32a3af258f25b7022b3d.png)
+[Contexto 3](../../assets/originals/5d0f02cc1945b6b227eaf48e858e7d6c743e5661c1e05fec4d902a9e447456c4.png)
+[Contexto 4](../../assets/originals/3a4cdc87f18c9e89527ddbf40e684ef9a225262c8d0a808330267e427f32aa45.png)
+[Contexto 5](../../assets/originals/e8226ed9671937c8ae6ab081a1826856f486f7393560698eaf516f1be4dfe129.png)
+[Contexto 6](../../assets/originals/4ebc1a7cd3db182e8e23f80361aae5f5652d9d3b0da42186351169ea5b67e266.png)
+[Contexto 7](../../assets/originals/264fdc33941bc66939d8e7979d897cee5e9d95f099b72bbb0fbbd035798f8320.png)
+[Contexto 8](../../assets/originals/1549e71c1424076a06139477677907d570801c2cb3285a929dc92af95fea80e2.png)
+
