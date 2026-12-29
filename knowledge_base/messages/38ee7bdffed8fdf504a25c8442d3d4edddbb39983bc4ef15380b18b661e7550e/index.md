@@ -21595,3 +21595,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/39999da19962511786a19e1c022de8bae34d530c6fbab335ff3811fae739b705.png)
 [Contexto 8](../../assets/originals/f65e23bc669a134ca420c386e8cc060d8b7fcf59cb52bf207310d818f4fee0f8.png)
 
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/c95ad48162012993458b1917663a80d4446b25aff575a27de63689a13e22b057.png)
+
+```text
+GONCALO, [2026.12.28 11:40]
+Obrigado
+
+., [2026.12.28 11:40]
+[ Foto ]
+
+jociano lopes, [2026.12.28 11:40]
+ótima semana a todos
+
+LOURDINHA, [2026.12.28 11:40]
+[ Foto ]
+
+Bravo, [2026.12.28 11:41]
+Bom dia alguém pode colocar o código
+
+rosi, [2026.12.28 11:42]
+só amanhã
+
+Marquinhos95, [2026.12.28 11:42]
+Qual código
+
+rosi, [2026.12.28 11:42]
+só amanhã tem código
+
+Marquinhos95, [2026.12.28 11:42]
+Vamos participar das reuniões
+
+Elaine, [2026.12.28 11:42]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+MAURICIO PANTOJA, [2026.12.28 11:42]
+Pode fazer solicitação dos valores hoje ou apenas amanhã ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/570ecfdbcc5e1b26ddfbab0ee65475bb70580eb98db453c2344b1b4d46ecd0c9.png)
+[Contexto 2](../../assets/originals/050606c45439cdacc41349b82f4cef1f15557bb897eaeae56e8fdeb20a99d709.png)
+[Contexto 3](../../assets/originals/ac76115de222512801b23d5cbe97bb3fc2c8ef9d9ba28051e29b8692c30230de.png)
+[Contexto 4](../../assets/originals/3a2ce6a38203b641d40e48bd79e208ce9a4e6128f420d01fb60b1d0cc4eadcc4.png)
+[Contexto 5](../../assets/originals/0d7be352e4ba480b1c493638d5100aaca2b9424e738a826ad8809bf8ff0cab72.png)
+[Contexto 6](../../assets/originals/18f2aa460c8f5c02ac5f1dbbd534f93557f33094882db137cbfb5b89164e341c.png)
+[Contexto 7](../../assets/originals/4256ee9ca17a1569c6cfd74241f69c44ed80f355cb1967aaed5d1beb8414736c.png)
+[Contexto 8](../../assets/originals/c95ad48162012993458b1917663a80d4446b25aff575a27de63689a13e22b057.png)
+
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/19f81bed391b595c23cb407a07b1d3daaa7fa94ce3796e43edbe9fc7a4ddf524.png)
+
+```text
+sotte, [2026.12.28 11:37]
+ok
+
+Damasceno, [2026.12.28 11:38]
+bom dia
+
+Luzinete, [2026.12.28 11:38]
+Bom.dia
+
+juliocastro, [2026.12.28 11:39]
+Bom dia a todos
+
+Marcos, [2026.12.28 11:40]
+[ Foto ]
+
+Ramos, [2026.12.28 11:40]
+Bom dia
+
+Marcos, [2026.12.28 11:40]
+Não envies mais cumprimentos inúteis
+
+GONCALO, [2026.12.28 11:40]
+Obrigado
+
+., [2026.12.28 11:40]
+[ Foto ]
+
+jociano lopes, [2026.12.28 11:40]
+ótima semana a todos
+
+LOURDINHA, [2026.12.28 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c95ad48162012993458b1917663a80d4446b25aff575a27de63689a13e22b057.png)
+[Contexto 2](../../assets/originals/e76a5973c5b92d0f1e91af960af751b17e39a236f8d458deff9e23fa520062e5.png)
+[Contexto 3](../../assets/originals/cdbf15d78812125e32682adc965aff9f1aaf90c11cc7cb34f7c125a04b2190ea.png)
+[Contexto 4](../../assets/originals/92d97e960e3b53b4af4447d0cac36346ee797e9371afd1b7831af0ced38f2295.png)
+[Contexto 5](../../assets/originals/b17f47d3f16aa1da12abfe562f71cd141bef4662ced0ac3a895307086af8c59f.png)
+[Contexto 6](../../assets/originals/f4df6a7ad04cdcb20ca04f555b30790ca321643e1186fed15f42cb3427b6d1cc.png)
+[Contexto 7](../../assets/originals/17fd243848ef9cbb615ef77680306e6c57661a511ae659cbfa04d4e34b5f9653.png)
+[Contexto 8](../../assets/originals/19f81bed391b595c23cb407a07b1d3daaa7fa94ce3796e43edbe9fc7a4ddf524.png)
+
