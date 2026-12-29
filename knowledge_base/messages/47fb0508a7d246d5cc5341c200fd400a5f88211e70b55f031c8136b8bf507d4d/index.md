@@ -4493,3 +4493,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71d9701c1884fb1648ce3c3633db983d32d880bc244b07adf09699c0032559ab.png)
 [Contexto 8](../../assets/originals/d24446689ea85cb0182b381d4ad836ad9a85ced7497a9ca68116f4799b9ef4cd.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/96b0187764e2cae97a3bb002dca85ade5f7e73d49ebf63cd495560e0706a9880.png)
+
+```text
+Carlos, [2026.12.28 20:59]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.28 20:59]
+já presente para reunião
+
+Bob, [2026.12.28 20:59]
+presente
+
+Henrique Apparecido, [2026.12.28 20:59]
+Presente para reunião
+
+correia, [2026.12.28 20:59]
+[ Foto ]
+
+Ivonice, [2026.12.28 20:59]
+No norte do Brasil ainda é tarde!!!
+
+Boni, [2026.12.28 20:59]
+Boa noite
+
+Samuel P, [2026.12.28 20:59]
+boa noite
+
+Baio, [2026.12.28 20:59]
+💪
+
+Erick, [2026.12.28 20:59]
+Boa noite
+
+Rodrigo M, [2026.12.28 20:59]
+boa noite
+
+silva, [2026.12.28 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d24446689ea85cb0182b381d4ad836ad9a85ced7497a9ca68116f4799b9ef4cd.png)
+[Contexto 2](../../assets/originals/4557ec8232329a6ec01f60337c1002967195ab49d7bf0fb03f14da36d3838a79.png)
+[Contexto 3](../../assets/originals/8887fa88cd81e1402a3b32e486dac59fb1d9a8ce0517b8152ad831a4fcc4ec7d.png)
+[Contexto 4](../../assets/originals/2df793ddf0967e75acb638d7701ea935b42fc9ade830e811ba0c634d069fb77d.png)
+[Contexto 5](../../assets/originals/5af3d8c9d96bf8e3902ef25c31d919b466138c91ffea98085eaad0aa9a642ee5.png)
+[Contexto 6](../../assets/originals/c8c9b02e6fb92f5e2f41f749dcc8ec36e19ff57681687e6d7723740b7e5e2b93.png)
+[Contexto 7](../../assets/originals/4a90640ce76a9804eb8f9137f69d8ff7a42298d7bd369a242843753128dcc735.png)
+[Contexto 8](../../assets/originals/96b0187764e2cae97a3bb002dca85ade5f7e73d49ebf63cd495560e0706a9880.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/34db9dbd1f665cb3d1a211300459ba9cde527520bec3b23f6994fff4813372f8.png)
+
+```text
+Helenice, [2026.12.28 20:59]
+[ Foto ]
+
+Lenia, [2026.12.28 20:59]
+Olá
+
+Samara 🦋, [2026.12.28 20:59]
+[ Foto ]
+
+Bob, [2026.12.28 20:59]
+boa noite
+
+Carlos, [2026.12.28 20:59]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.28 20:59]
+já presente para reunião
+
+Bob, [2026.12.28 20:59]
+presente
+
+Henrique Apparecido, [2026.12.28 20:59]
+Presente para reunião
+
+correia, [2026.12.28 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4dc129b9215beda0d37873f3fc6cef092dad73308da541eab7b5b21d011e2bc6.png)
+[Contexto 2](../../assets/originals/8373b3ccef27fdbdd1cbb0d56f2422a9c4a4ed3258fac6015475eb5575899fe6.png)
+[Contexto 3](../../assets/originals/e7ef525e44f9785f4cfb257526f57ded5e2561c7f78b00983b34fcef7de07cfd.png)
+[Contexto 4](../../assets/originals/c97dd468d782d3c89dce597a93e7256739d74bb2e2fdeeb1a2371ad73653a52c.png)
+[Contexto 5](../../assets/originals/f2ef4796645f04094034fecab3cf2d6933c992a4cd345789ab9d88166d02f33a.png)
+[Contexto 6](../../assets/originals/b4418c40036a2d5f30aace8e7f0966c87b7fce445bf02fbf7248682a66cf7bd7.png)
+[Contexto 7](../../assets/originals/002505914c507963f46ba3ab851aee8fbe355d40ef72d66d8ff6c1bae39f9c8e.png)
+[Contexto 8](../../assets/originals/34db9dbd1f665cb3d1a211300459ba9cde527520bec3b23f6994fff4813372f8.png)
+
