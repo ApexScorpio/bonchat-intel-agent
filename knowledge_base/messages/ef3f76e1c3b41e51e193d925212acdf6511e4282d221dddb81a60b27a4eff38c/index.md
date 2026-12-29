@@ -1889,3 +1889,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a09b2f0310dec6f04d07de39e8e0ee922d9e3142543320511efb0a1702df996.png)
 [Contexto 8](../../assets/originals/f74a644b4b8ff0156e84b7e770d13b591fc5df8b74fae4517edb74f066308217.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/ea5f2ef8d9c220de82cf6e844384d6667c9ed4181cad47a823f30d63c094b3a8.png)
+
+```text
+Victor De Avila, [2026.12.28 12:05]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 12:06]
+[ Foto ]
+
+Nathan, [2026.12.28 12:06]
+eu também gostaria de obter os rebuçados, mas só pode obter pacote de boas vindas uma vez certo?
+
+Fátima Pires, [2026.12.28 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:06]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 100 vagas e  33.65 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Atenção, por favor: ao comprar o pacote de boas-vindas, pode obter o cartão VIP da TIMI Mall e usufruir de 3 privilégios.
+
+Victor De Avila, [2026.12.28 12:07]
+Pois é, eu nunca comprei o pacote e agora não consigo… Ele não aparece nas opções
+
+TIMI Mall — Administrador, [2026.12.28 12:07]
+Cada pessoa só pode comprar uma vez o produto de benefício no valor de 100 USDT.
+
+Nathan, [2026.12.28 12:07]
+eu comprei logo no início quando era o colete
+
+TIMI Mall — Administrador, [2026.12.28 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:08]
+Clique aqui e envie-me uma captura de ecrã.
+
+TIMI Mall — Administrador, [2026.12.28 12:09]
+Então, já comprou uma vez o produto de benefício de colete no valor de 100 USDT, certo?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f74a644b4b8ff0156e84b7e770d13b591fc5df8b74fae4517edb74f066308217.png)
+[Contexto 2](../../assets/originals/6428aad448991bdaa48b4df7029e99772a1ed546670e0484b6509eed185165e3.png)
+[Contexto 3](../../assets/originals/b4686f86658661cda3f32d7c9ca13e8fa6a33a4db857e9ccb8070b33ee298ec5.png)
+[Contexto 4](../../assets/originals/63bfc7aca276aac556b128abc015ee3ef3785e560f0db413c9f39e9883f8f03c.png)
+[Contexto 5](../../assets/originals/20ef2ab1def792d68305e81f31ba241f615fc4fd93174903f2ea749a5395f757.png)
+[Contexto 6](../../assets/originals/e2c81562611cd93b892c57ef24648d0d406e5005231b53c5d9898485c087c6cd.png)
+[Contexto 7](../../assets/originals/96bdcefd2c698477e0f0617e3d750044c080ad588737193e3cf0fb5c77c5ce3c.png)
+[Contexto 8](../../assets/originals/ea5f2ef8d9c220de82cf6e844384d6667c9ed4181cad47a823f30d63c094b3a8.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/ef677844b5661cc154480bb6dd12f000c8943f869a663f165ce23cf9463c6ba7.png)
+
+```text
+Custódio, [2026.12.28 12:04]
+[ Foto ]
+
+Custódio, [2026.12.28 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 12:05]
+Clique aqui e envie-me uma captura de ecrã.
+
+Victor De Avila, [2026.12.28 12:05]
+[ Foto ]
+
+Fátima Pires, [2026.12.28 12:06]
+[ Foto ]
+
+Nathan, [2026.12.28 12:06]
+eu também gostaria de obter os rebuçados, mas só pode obter pacote de boas vindas uma vez certo?
+
+Fátima Pires, [2026.12.28 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea5f2ef8d9c220de82cf6e844384d6667c9ed4181cad47a823f30d63c094b3a8.png)
+[Contexto 2](../../assets/originals/7c3865ef99cb35e82d546bfe0fd9d3973a88bb18f72f7bdd9697b4c43551fe98.png)
+[Contexto 3](../../assets/originals/bbf1d2435d8bca513c9ffbd307032a1cab0214bcfe37c9d9a265522d1c8f1e99.png)
+[Contexto 4](../../assets/originals/3f2b402f40dc430bd96105000e0c29c52892a8015b33c6fcfc7f75cee7b40d11.png)
+[Contexto 5](../../assets/originals/8ca6c4dac513b05d73c9c9a8d90a7bae3e9404af06af6b7e873e147a0fc7109b.png)
+[Contexto 6](../../assets/originals/89a40818d5eaa32c14cc30e850b425f7c1f8f96043ac39dd81081d8a5dfe0cc9.png)
+[Contexto 7](../../assets/originals/8eef9b2c5eb5627f430c6f1034e459721bbe9b8400b56d16bf8aef750b6b2718.png)
+[Contexto 8](../../assets/originals/e5bfa6f8e8d2db08b2b8b786e6feee3c140923df731ac2745afa987c2ff99c46.png)
+[Contexto 9](../../assets/originals/ef677844b5661cc154480bb6dd12f000c8943f869a663f165ce23cf9463c6ba7.png)
+
