@@ -14387,3 +14387,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7c7d36189bcc4f339b1d359d58631fcfa71ed96ce358bc59c22ebf36134fc77.png)
 [Contexto 8](../../assets/originals/a94dd63326d890ef19ecdc3b391b5c60497a01d5558fc4fef68398b724b8a737.png)
 
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/c9c1e85f4647ba47974af217f1e3a520744dde137344bbae49f656baccceba27.png)
+
+```text
+Cristina, [2026.12.28 14:28]
+isto é aonde santo deus.
+estamos a evoluir rápido 🙏
+
+Susanna, [2026.12.28 14:30]
+[ Foto ]
+
+Bruna Marques, [2026.12.28 14:30]
+Aonde ??? Podem me dar o código
+
+Susanna, [2026.12.28 14:31]
+Acabei de falar com o meu amigo sobre o equipamento T4 e ajudei-o a experimentar primeiro durante 3 dias. Os 100 USDT já estão prontos!
+
+Ferreira, [2026.12.28 14:31]
+[ Foto ]
+
+Bruna Marques, [2026.12.28 14:31]
+Podem me dar o código
+
+Bruna Marques, [2026.12.28 14:31]
+???
+
+Bruna Marques, [2026.12.28 14:32]
+Ouve mesmo ou não ???
+
+costa, [2026.12.28 14:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dca467d4f602ea170981b5f8dde2f589f584789be5276eb87991795536c5c102.png)
+[Contexto 2](../../assets/originals/a5908cd209ec17ba30304b36fc26fa9115171c9c1cadb60a2906c68a22a6a2ce.png)
+[Contexto 3](../../assets/originals/d1e2f2ae0ae61c29a0fc6fccf350ba294b0cdbb97198065ca0f01ed78436844d.png)
+[Contexto 4](../../assets/originals/381732bdab484afce231c379cf817866734d95e16629796e61a0913583a81e21.png)
+[Contexto 5](../../assets/originals/15e64d74a8dc9cd39daee526c4524c093691ad957af679698bf37832f20d4cf4.png)
+[Contexto 6](../../assets/originals/33f013cbabace3a02f84bae51abe9dfe370c9c6650506ccb766cc9a1bd90f47b.png)
+[Contexto 7](../../assets/originals/bfd17544171691ce831198202c70fb268cda1befa4c3a9d363bc9ff39d33b684.png)
+[Contexto 8](../../assets/originals/c9c1e85f4647ba47974af217f1e3a520744dde137344bbae49f656baccceba27.png)
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/005ec943aa63ab6e1047ee31360ae9a52394f8235051d86a815d12ee309797a5.png)
+
+```text
+Gabi, [2026.12.28 14:24]
+[ Foto ]
+
+Gabi, [2026.12.28 14:24]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.28 14:27]
+Excelente querida 👏🏻👏🏻
+
+Cristina, [2026.12.28 14:28]
+boa tarde
+
+Marcos, [2026.12.28 14:28]
+😍😍
+
+Cristina, [2026.12.28 14:28]
+isto é aonde santo deus.
+estamos a evoluir rápido 🙏
+
+Susanna, [2026.12.28 14:30]
+[ Foto ]
+
+Bruna Marques, [2026.12.28 14:30]
+Aonde ??? Podem me dar o código
+
+Susanna, [2026.12.28 14:31]
+Acabei de falar com o meu amigo sobre o equipamento T4 e ajudei-o a experimentar primeiro durante 3 dias. Os 100 USDT já estão prontos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9c1e85f4647ba47974af217f1e3a520744dde137344bbae49f656baccceba27.png)
+[Contexto 2](../../assets/originals/b385d56c9e087c6e35d92a79ef5d32aafa7b9aaff28251d61bdd2949c82b7cdc.png)
+[Contexto 3](../../assets/originals/5807ff135d1ddf20a3fb02f3c8b20a7654af58209225e30fc1d54c04cb3e8a50.png)
+[Contexto 4](../../assets/originals/06913c00f813952c2d33b0a4330be5b4a6f7b22d388aea08b502028360fe0064.png)
+[Contexto 5](../../assets/originals/292f3a3db5ce35bdaece669d93707b61ec3474db84f67e848d0ebfaa7209d3f5.png)
+[Contexto 6](../../assets/originals/baf93a33587c7c8e951d663b73f47d2c1a59dcfe2a808fb1c9093c0abf8ed5e6.png)
+[Contexto 7](../../assets/originals/23a07c273e4ace032f9f82cd9818213db8cc56518b23ef0250a10bfd9001de0e.png)
+[Contexto 8](../../assets/originals/005ec943aa63ab6e1047ee31360ae9a52394f8235051d86a815d12ee309797a5.png)
+
