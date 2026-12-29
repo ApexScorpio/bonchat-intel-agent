@@ -7020,3 +7020,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4179966d8415e36f029770c096c1a00822c183bad6a32db9aa858beab1c50861.png)
 [Contexto 8](../../assets/originals/8cd1d8621e1da188862596d905c22790d2fc1f3d7c9bebffc60b77c7afcf748d.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/abe5cc5efaf5cfb4ae65bc6525ad473c62b9ca2015fcc3d9ee860ba00f085b56.png)
+
+```text
+luis Vicente, [2026.12.28 18:05]
+[ Foto ]
+
+Francisco, [2026.12.28 18:05]
+@Helena Parabéns por teres obtido uma boa recompensa 👏🏻👏🏻
+
+Marcia, [2026.12.28 18:05]
+[ Foto ]
+
+Etélio, [2026.12.28 18:06]
+[ Foto ]
+
+Etélio, [2026.12.28 18:07]
+Acabei de organizar a experiência do equipamento T4 para o meu amigo. Os 100 USDT já estão prontos! Espero que, depois destes 3 dias de experiência, ele se junte à TIMI como parceiro TIMI.
+
+Francisco, [2026.12.28 18:12]
+👏🏻👏🏻
+
+Nádia, [2026.12.28 18:14]
+Gostaria de perguntar: vi num vídeo uma TIMI — Rua Comercial. Será que esse colega pode receber uma recompensa pessoal de 6000 dólares do diretor-geral Jonathan?
+
+Cátia, [2026.12.28 18:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5e6bcf273b0ee442f14a224ab1545ee2d6a22132a4f5a209a55d0f3461f18eb.png)
+[Contexto 2](../../assets/originals/a3aa38a6e33994e8067e1d5c23fe3438148a37acb36d82b03664702abce3e8bd.png)
+[Contexto 3](../../assets/originals/84663aa78916f226cdcc747482ab404fa00ec8c469c5ecaf8d02e5892c674448.png)
+[Contexto 4](../../assets/originals/69ff05ca5e778c15461b93cb4e07e1f3de123b237e94db33d4ce83697575e078.png)
+[Contexto 5](../../assets/originals/5d109dfa410d91dc9508ada3e9cb9f0a3f47e055f9e4c23f6c9b2077d9c467d3.png)
+[Contexto 6](../../assets/originals/9644d821c6f6d743aa3d6f90266fd72a18ba1d6916a26a3340d83ce47884674d.png)
+[Contexto 7](../../assets/originals/459d2a3d53ab459bc04dda322d61dcc9bd2f14284641ca155edcf30c9438b8fd.png)
+[Contexto 8](../../assets/originals/abe5cc5efaf5cfb4ae65bc6525ad473c62b9ca2015fcc3d9ee860ba00f085b56.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/3bae1911388dca3a79f82fb662d56c4bc43a3dc735d614e930d80406eb3990cb.png)
+
+```text
+Helena, [2026.12.28 17:59]
+Obrigado a todos obrigado ❤️
+
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+luis Vicente, [2026.12.28 18:05]
+[ Foto ]
+
+Francisco, [2026.12.28 18:05]
+@Helena Parabéns por teres obtido uma boa recompensa 👏🏻👏🏻
+
+Marcia, [2026.12.28 18:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abe5cc5efaf5cfb4ae65bc6525ad473c62b9ca2015fcc3d9ee860ba00f085b56.png)
+[Contexto 2](../../assets/originals/91b3f81414189574f1eda28718ae91979ef11bf23e94d1302c5e0e3fdbda04bf.png)
+[Contexto 3](../../assets/originals/2187f835d65680ebb153de9233c4a01ebd49a2f631659c0b782f2353e7e2d8b8.png)
+[Contexto 4](../../assets/originals/1a0b1996c3b19bcd01fe540f392e976c410757155b728348df8aefdf7045e545.png)
+[Contexto 5](../../assets/originals/931470fa30631495eadcb06cc509b19b0b9bb9759852c2814515c42f6decefb5.png)
+[Contexto 6](../../assets/originals/b46c9c4151308b2ec8c199ce944125b931308d26c993a4e81186fcc63b8b76d4.png)
+[Contexto 7](../../assets/originals/571c29c09765035ff8d097c090b81b7613bb7c2039c058222fd0c70b4ba8ad22.png)
+[Contexto 8](../../assets/originals/3bae1911388dca3a79f82fb662d56c4bc43a3dc735d614e930d80406eb3990cb.png)
+
