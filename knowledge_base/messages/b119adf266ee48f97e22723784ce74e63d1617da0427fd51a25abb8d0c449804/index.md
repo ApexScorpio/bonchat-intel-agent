@@ -6162,3 +6162,113 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/8d28aff4a6f56aede4cc037880e6b7ba1138d7208213d4e22d874e8a71c78d6e.png)
 [Contexto 11](../../assets/originals/7d7bbb022acc6c8c793d01870eaff154bd797f6ba296cdacb371f671040057d0.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/23fee5ca4fea4a5b567808cf58f3f3039c0f5a9aff5ac8b4a411c44cdc65f7d3.png)
+
+```text
+TIMI, [2026.12.28 19:17]
+[ Foto ]
+
+TIMI, [2026.12.28 19:17]
+🎁 A felicidade de uma pessoa é alegria; a alegria de um grupo é calor!
+
+💐Convide os amigos à sua volta para partilhar os presentes de Natal e a alegria!
+
+❤️ Que a ternura da TIMI ilumine esta época festiva tão especial!
+
+Carla Ventura, [2026.12.28 19:20]
+Boa noite TIMIANOS
+
+Alex Fernandes, [2026.12.28 19:20]
+Boas
+
+Shirley, [2026.12.28 19:20]
+Boa Noite a todos
+
+Sandra, [2026.12.28 19:20]
+Boa noite
+
+Júlia, [2026.12.28 19:21]
+[ Vídeo ]
+
+Gênero da Cruz, [2026.12.28 19:22]
+boa noite pessoal Timi
+
+Pedro, [2026.12.28 19:22]
+[ Foto ]
+
+Mily, [2026.12.28 19:22]
+Parabéns
+
+Danila, [2026.12.28 19:22]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d7bbb022acc6c8c793d01870eaff154bd797f6ba296cdacb371f671040057d0.png)
+[Contexto 2](../../assets/originals/c90e091b3bde00908591a04001195a418c7154797f29f58ee6f417fd7354f214.png)
+[Contexto 3](../../assets/originals/8270a4ee1ddb67e30251dcb11d7d612c2dac06d59952c64c8adb3e19e985fb3c.png)
+[Contexto 4](../../assets/originals/79c2bc4252ba83bc068d869817b23399cc15e4fbbfb84c5f5d8095708a0ca1f6.png)
+[Contexto 5](../../assets/originals/e29a338c0423b75f528e9ea14d604476ef59ed365809b6656112433a62891e9b.png)
+[Contexto 6](../../assets/originals/ca28541e6d059c85e5b50c0bc432b03c05181a48a7fd0648f799e4ae150675fb.png)
+[Contexto 7](../../assets/originals/ef72e6a1690a209fbeb712cf20c2ea07eb5a2fcb5627dc7ce10d48e556926c23.png)
+[Contexto 8](../../assets/originals/23fee5ca4fea4a5b567808cf58f3f3039c0f5a9aff5ac8b4a411c44cdc65f7d3.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/afc01114c3f12f360619d89b7cbd82c505916fc7ff5862cedc6cf50dd6cec7c1.png)
+
+```text
+Miguel, [2026.12.28 19:11]
+Sou o Miguel e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 795 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Leopoldino Matranga, [2026.12.28 19:12]
+[ Foto ]
+
+Deia, [2026.12.28 19:15]
+parabéns!!!
+
+Georgina, [2026.12.28 19:16]
+Parabéns
+
+Luids, [2026.12.28 19:16]
+parabéns
+
+TIMI, [2026.12.28 19:17]
+[ Foto ]
+
+TIMI, [2026.12.28 19:17]
+🎁 A felicidade de uma pessoa é alegria; a alegria de um grupo é calor!
+
+💐Convide os amigos à sua volta para partilhar os presentes de Natal e a alegria!
+
+❤️ Que a ternura da TIMI ilumine esta época festiva tão especial!
+
+Carla Ventura, [2026.12.28 19:20]
+Boa noite TIMIANOS
+
+Alex Fernandes, [2026.12.28 19:20]
+Boas
+
+Shirley, [2026.12.28 19:20]
+Boa Noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb6c56f0959096d64605e42fc2df649e805e79cc332199f8e985d7afc85f4367.png)
+[Contexto 2](../../assets/originals/5b0c85badbd3769666dbac28c028344124d81170b61de15bb3acb77a8af4e1cc.png)
+[Contexto 3](../../assets/originals/4ceab7ee38ca7babbd58e12b3a19020609c19dd598a5e27dca0d3c05769ef45b.png)
+[Contexto 4](../../assets/originals/79d259c6371315ba071fde0c47543fbdb0babd91ea49fa55657f2c9e35ac2bf0.png)
+[Contexto 5](../../assets/originals/04578eb636158fbb46fcf0538dfac5e8beb64525578d05a0be886cbf533c6f8b.png)
+[Contexto 6](../../assets/originals/0fbcd5c0e57f7789bde4917d93f1a0e23220739566a8fa8676a31e9f143bcc55.png)
+[Contexto 7](../../assets/originals/8e4268e305080455efc80b45c5d1dae6bf4a9951fdd0f954bc8a28119263ce1b.png)
+[Contexto 8](../../assets/originals/afc01114c3f12f360619d89b7cbd82c505916fc7ff5862cedc6cf50dd6cec7c1.png)
+
