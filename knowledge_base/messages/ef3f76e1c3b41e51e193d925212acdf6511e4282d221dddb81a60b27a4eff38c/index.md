@@ -2191,3 +2191,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cb28e6242a332f4c0fb10e97d4df1dee4d8a8129a65308532a37cf6ed2c7f24a.png)
 [Contexto 8](../../assets/originals/e7bc17b250710296cd136675b8700486199fce770a4824b5cfe1c6c23abbd751.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/058e4d278060c7eb07fdb2fb1f02418ac99bab03320c3867666632d4f2143fc5.png)
+
+```text
+svitlana, [2026.12.28 11:35]
+[ Foto ]
+
+Elaine, [2026.12.28 11:36]
+[ Foto ]
+
+Damasceno, [2026.12.28 11:38]
+bom dia
+
+Nata, [2026.12.28 11:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 11:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.28 11:45]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 15 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI Mall — Administrador, [2026.12.28 11:51]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa oficialmente!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+jonhyzao, [2026.12.28 11:55]
+tem codigo hoje?
+
+Fátima Pires, [2026.12.28 11:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7bc17b250710296cd136675b8700486199fce770a4824b5cfe1c6c23abbd751.png)
+[Contexto 2](../../assets/originals/606a7ac26e12b8af05a421a95b200da15501e63972dc854a16a2ca59d6803d22.png)
+[Contexto 3](../../assets/originals/a7e2f58bb6adac53b247126c370d4fa9751a25409cce9c090dbab5e5d68ee07a.png)
+[Contexto 4](../../assets/originals/839ad3ef51c79486a6d9dad3c53193ec98dd0a1d8fbeec14ac7ce0129cf209c2.png)
+[Contexto 5](../../assets/originals/43e8a468247ed76526bf2d64673cc9e05dba257a955937c543f4596df399c260.png)
+[Contexto 6](../../assets/originals/f27ba59f76f251831370fed291d3d238173e51356e2069ce18fcc257f1f40e84.png)
+[Contexto 7](../../assets/originals/c55bfc69d0c56d63192b413b04fdaaf6f2bca2448dd88a63ad47724ce7de4834.png)
+[Contexto 8](../../assets/originals/058e4d278060c7eb07fdb2fb1f02418ac99bab03320c3867666632d4f2143fc5.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/2d5a666c0f6eb548ae41056873e8e56924b70730f1631851c840e861e96252c3.png)
+
+```text
+António Costa, [2026.12.28 11:27]
+obrigado pela atenção mas hoje normalmente é um dia útil por isso achei estranho...
+
+Albertino Costa, [2026.12.28 11:28]
+Bom dia
+
+Tavares, [2026.12.28 11:28]
+A empresa está de férias
+
+Duarte, [2026.12.28 11:30]
+[ Foto ]
+
+Camala Té, [2026.12.28 11:32]
+[ Foto ]
+
+Muniz, [2026.12.28 11:33]
+bom dia malta!
+
+FerMatos, [2026.12.28 11:34]
+[ Foto ]
+
+svitlana, [2026.12.28 11:35]
+[ Foto ]
+
+Elaine, [2026.12.28 11:36]
+[ Foto ]
+
+Damasceno, [2026.12.28 11:38]
+bom dia
+
+Nata, [2026.12.28 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/058e4d278060c7eb07fdb2fb1f02418ac99bab03320c3867666632d4f2143fc5.png)
+[Contexto 2](../../assets/originals/e4301d238caacfe128f0b431bc6da39631a85e2dff92ad1925b2bc228551228d.png)
+[Contexto 3](../../assets/originals/02a42d2478af6f175cbda5aecc8f706e49ac8a59e3340f8fe8ffda1c8c68dca2.png)
+[Contexto 4](../../assets/originals/1d4608a4984ee127a30e5ec1a8cecb92d8b405105c6b271641b0ae457c30c738.png)
+[Contexto 5](../../assets/originals/a9b7e23750f0ba61fe29c88741354ad5134219317cfaf0bdb2bb86fcacb2afc3.png)
+[Contexto 6](../../assets/originals/5310bd72138b359d15c40f3bc5dd4221e8ed0ed6c54e7e77069901e0ee643ee6.png)
+[Contexto 7](../../assets/originals/84e5319a56acd2ccc5b8bb865fb87110d3f6b5775cfd837b493e376fcf34119b.png)
+[Contexto 8](../../assets/originals/2d5a666c0f6eb548ae41056873e8e56924b70730f1631851c840e861e96252c3.png)
+
