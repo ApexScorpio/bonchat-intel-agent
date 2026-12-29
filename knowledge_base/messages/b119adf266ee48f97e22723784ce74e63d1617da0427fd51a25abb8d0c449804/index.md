@@ -1471,3 +1471,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/be6169a8e64cc78a2d5710fc5fba67f065eca3232a83401d9d17e89d6044a5cf.png)
 [Contexto 8](../../assets/originals/32eae6ec3b4e8f95f2b69500b0123c2bfa890dca92f62badd8b3475a11da9ca3.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/3fe28a108df0511e165510ae1a2cd5631d294dd7d80a8ae4efedab58f8155835.png)
+
+```text
+Daya, [2026.12.28 21:39]
+[ Foto ]
+
+mirianmac, [2026.12.28 21:39]
+🙏🏽🙏🏽
+
+Carina, [2026.12.28 21:39]
+[ Foto ]
+
+Iacuba, [2026.12.28 21:39]
+Isso
+
+Carina, [2026.12.28 21:40]
+bônus e pontos, após a formação de três dias!😍
+
+Jose Oliveira, [2026.12.28 21:40]
+Boa noite
+
+João Olívio, [2026.12.28 21:41]
+boa noite
+
+Adzicler, [2026.12.28 21:41]
+Boa noite
+
+Vieira, [2026.12.28 21:41]
+😉
+
+Carla Ferreira, [2026.12.28 21:41]
+Tive presente na reunião que terminou agora no 108.
+
+João lima, [2026.12.28 21:41]
+boa noite
+
+Manuela, [2026.12.28 21:42]
+Tive presente na reunião no grupo 68 🫶🏻
+
+MORETTO, [2026.12.28 21:42]
+Ta aqui no Bon Chat mano....fale com seu gestor pra te por nele
+
+Luciane, [2026.12.28 21:42]
+Duas reuniões ao mesmo tempo
+
+Maria Esteves, [2026.12.28 21:42]
+Presente
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32eae6ec3b4e8f95f2b69500b0123c2bfa890dca92f62badd8b3475a11da9ca3.png)
+[Contexto 2](../../assets/originals/0e6da28af7ab14c22d533679ebc3432d1e5305ec1750eda12ca1bd500bfdc5c5.png)
+[Contexto 3](../../assets/originals/7611d7898e6cb0f3fc9393c25db0529902da54cdeed97c923dbb1c2e5f080bf8.png)
+[Contexto 4](../../assets/originals/3cc83d17feec4bb5e91f9c4e20b138ec634701189984210e8922e0b57e5b7a73.png)
+[Contexto 5](../../assets/originals/bc398da7b270d60bdffa0a12ee6ce4d8bab7b4451809e6504fbbbb060bc073fa.png)
+[Contexto 6](../../assets/originals/0a2725270e117e95237e9a90c73a7d85ccc07989305ea506c1cc1d547966e9aa.png)
+[Contexto 7](../../assets/originals/01cb7fd0e426d5dff06633e969fde57200c27233d5f726d5f3e8b6bfce5546b2.png)
+[Contexto 8](../../assets/originals/3fe28a108df0511e165510ae1a2cd5631d294dd7d80a8ae4efedab58f8155835.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c3dea62fd89816fd9c4b34653b04bb7684fc8de9fd085b976ba734f582e90249.png)
+
+```text
+Anna fly, [2026.12.28 21:37]
+Olá.
+
+Odália, [2026.12.28 21:38]
+Eu to a convidar os meus amigos
+
+kenia semedo, [2026.12.28 21:38]
+olA
+
+Fernandes, [2026.12.28 21:39]
+Olá
+
+Silva, [2026.12.28 21:39]
+Boa noite
+
+rosi, [2026.12.28 21:39]
+reunião ótima e motivadora.
+
+Rosi Bolinos, [2026.12.28 21:39]
+Olá
+
+rosi, [2026.12.28 21:39]
+quero começar 2027 com o pé direito.
+
+Daya, [2026.12.28 21:39]
+[ Foto ]
+
+mirianmac, [2026.12.28 21:39]
+🙏🏽🙏🏽
+
+Carina, [2026.12.28 21:39]
+[ Foto ]
+
+Iacuba, [2026.12.28 21:39]
+Isso
+
+Carina, [2026.12.28 21:40]
+bônus e pontos, após a formação de três dias!😍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b59b5906c4bb854e99c7245b316b4f9446ff8df4827e2dc1e927082fc5f5f1f.png)
+[Contexto 2](../../assets/originals/86307230122943959996f4dee6ad22a1654a458eb25ed8d7e0e3cfd451edb61a.png)
+[Contexto 3](../../assets/originals/97b167584b6ad2f255925d14961d98c6bc3dfe4c18f726713d771afd954581a5.png)
+[Contexto 4](../../assets/originals/0a871c80f1b49cd8a1ab1f56eeab41486576899c4940e3b33e118f64cbf4862e.png)
+[Contexto 5](../../assets/originals/26a830c91b5141d94e4bd9b47eab11ad83a59e41154ca41f829208aabae903cf.png)
+[Contexto 6](../../assets/originals/b7d7d3dcc2607f5b4cf11d48f8dce5d9a8b670df4845c4153722189e5eca6840.png)
+[Contexto 7](../../assets/originals/4c7d859cc721b1fbcd22167f138bf25d7495dbd6d954df75db375256624d9f44.png)
+[Contexto 8](../../assets/originals/c3dea62fd89816fd9c4b34653b04bb7684fc8de9fd085b976ba734f582e90249.png)
+
