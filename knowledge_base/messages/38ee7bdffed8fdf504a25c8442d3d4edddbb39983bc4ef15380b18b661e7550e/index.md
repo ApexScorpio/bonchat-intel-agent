@@ -22030,3 +22030,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca8552e4d16f96b6d24d35fbf625559922e7230795300ad6d64d5e7201b79257.png)
 [Contexto 8](../../assets/originals/94aa52cccfd45b998b0a79cc5147c1e17337013bfb3b7f837f96b28480a9e9c8.png)
 
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/1c1d7af6798d408a215ff3cff2bb9f4359f614ddefb850a1e2bdb870ad7874d9.png)
+
+```text
+Elaine, [2026.12.28 11:27]
+Código somente amanhã. A empresa ainda está de férias na data de hoje
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:27]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+Mário costa, [2026.12.28 11:27]
+👍
+
+Olga, [2026.12.28 11:27]
+a reunião também?
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:27]
+Devemos aguardar até o dia de amanhã.
+
+TIMI, [2026.12.28 11:29]
+[ Vídeo ]
+
+TIMI, [2026.12.28 11:29]
+🎉 Muitos parabéns à excelente parceira Egidio, da equipa do Alexey, pela sua promoção a Elite SS e por ter alcançado o objetivo de um rendimento mensal de 2.000 euros! 👏🎊
+
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a550cd293dd8813736b1679c0657afcf136c5b1cfbe0ba1617f68a985a31f73.png)
+[Contexto 2](../../assets/originals/316b3a85279304ab93aafcceb0eb78e73805cfe2f084accee4e003231efb5e08.png)
+[Contexto 3](../../assets/originals/6ddc8116334c7826b23acf90714395da7995a7b81226607c6f5bc1141468aca3.png)
+[Contexto 4](../../assets/originals/8c9837d7f2358af3bbf7fdca2d73fe03d5d4076cb0dd12de898d2f9f9afdfe9b.png)
+[Contexto 5](../../assets/originals/ac8e89234357be9561a731905aacbc1f63e5b9ad9a4680d46ddd7cec04d1b88f.png)
+[Contexto 6](../../assets/originals/f3ad2be26bc3a8cb562779949e4c170be2ee805b3f338380838b0a60734b21c4.png)
+[Contexto 7](../../assets/originals/d3b617dd5a2bce084a909af217c51a1350bb68f17ef73a2914adf309d07f5797.png)
+[Contexto 8](../../assets/originals/1c1d7af6798d408a215ff3cff2bb9f4359f614ddefb850a1e2bdb870ad7874d9.png)
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/b3f4f12a1a40ce44672c5c24bb643aa29bdc4e7c6731bf58db4f79dfaf257018.png)
+
+```text
+Fátima Pires, [2026.12.28 11:25]
+[ Foto ]
+
+elizangela luz, [2026.12.28 11:25]
+Sim 😉
+
+santo, [2026.12.28 11:26]
+Código por favor
+
+Dalva stehlgens, [2026.12.28 11:26]
+[ Foto ]
+
+Flávio, [2026.12.28 11:27]
+Hoje não há código … a empresa está de férias … só recomeça amanhã
+
+Olinda, [2026.12.28 11:27]
+hoje  não tem
+
+Elaine, [2026.12.28 11:27]
+Código somente amanhã. A empresa ainda está de férias na data de hoje
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:27]
+Segundo o programa de férias da empresa, foi anunciado que vai de 24 - 28 de Dezembro, quer dizer que ainda estamos de férias, para ativação das bicicletas.
+
+Mário costa, [2026.12.28 11:27]
+👍
+
+Olga, [2026.12.28 11:27]
+a reunião também?
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:27]
+Devemos aguardar até o dia de amanhã.
+
+TIMI, [2026.12.28 11:29]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c1d7af6798d408a215ff3cff2bb9f4359f614ddefb850a1e2bdb870ad7874d9.png)
+[Contexto 2](../../assets/originals/61270f79959d943ff589276cf3ed0ae76a8876ad5ae2836763ba3913fa473a82.png)
+[Contexto 3](../../assets/originals/02da17adcdb04f7012fdca0f8d4583a8c851aa7679a6c8df4a24866e545adccd.png)
+[Contexto 4](../../assets/originals/a05c1490a269a96aad81e823ffc44f4f3bc714390eed98d288628290fbaadfef.png)
+[Contexto 5](../../assets/originals/b104fb300f76c412664fda30fb97fe198913c398e4d0cc7a4fcf98f8e2e1e820.png)
+[Contexto 6](../../assets/originals/e838525514b478b62535093bd348f6eaf40d50515e10869b765435a594944355.png)
+[Contexto 7](../../assets/originals/0c785382dcc13cd2ce0a995b77c4f415310e0897f41504fa57771193870e2ccb.png)
+[Contexto 8](../../assets/originals/b3f4f12a1a40ce44672c5c24bb643aa29bdc4e7c6731bf58db4f79dfaf257018.png)
+
