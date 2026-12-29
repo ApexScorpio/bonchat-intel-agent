@@ -17702,3 +17702,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fbcaf9ae8c4c5f5f2b553e52098f0a7bb6212bcc794d243f6cfa7dd169a48b9.png)
 [Contexto 8](../../assets/originals/c32f584ce8dc1a3ded7c4e0f5cf530d2fb70ded396a5a50464bf29564f9aa6f0.png)
 
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/66f68de03cf8129a131a49c05203e47cb64e618af96f4f612e552551bd35d632.png)
+
+```text
+TIMI, [2026.12.28 13:09]
+Quando o gestor precisar de recomendar talentos excelentes ao diretor-geral Jonathan, será que você será um dos parceiros em quem ele pensa primeiro?
+
+TIMI, [2026.12.28 13:09]
+Acredito que, através desta pergunta, todos já perceberam como fazer com que o seu esforço seja visto pelo gestor e reconhecido pela equipa.
+
+TIMI, [2026.12.28 13:09]
+Quer tenha acabado de entrar na TIMI, quer já tenha uma equipa de cem pessoas, pode começar pelas coisas que está ao seu alcance e acumular resultados de trabalho que mereçam ser recomendados.
+
+TIMI, [2026.12.28 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.28 13:10]
+O parceiro neste vídeo é da equipa do gestor Theodore. Concluiu o desafio da equipa e recebeu do gestor Theodore um iPhone 18 e um prémio de equipa de 1000 USDT.
+
+TIMI, [2026.12.28 13:11]
+Por isso, a interação de hoje termina aqui. Cada um pode contactar ativamente o seu gestor para definir um desafio de equipa para si e dizer qual é a recompensa que deseja.
+
+TIMI, [2026.12.28 13:11]
+Faltam 3 dias para a gala de prémios de fim de ano de 2026. Prove a sua capacidade com ações e esperamos ver mais nomes de parceiros na lista da gala de prémios de fim de ano.
+
+TIMI, [2026.12.28 13:12]
+——————————————
+Para maior justiça, chamamos a atenção de todos:
+
+Não partilhem capturas de ecrã dos números da sorte com parceiros que não participaram na interação. Agradecemos a compreensão de todos.
+
+MBarber, [2026.12.28 13:12]
+Sim
+
+Pedro Tiago, [2026.12.28 13:12]
+certo
+
+Eduardo, [2026.12.28 13:12]
+ok
+
+Mel07, [2026.12.28 13:12]
+ok
+
+Fénix Infinity, [2026.12.28 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c32f584ce8dc1a3ded7c4e0f5cf530d2fb70ded396a5a50464bf29564f9aa6f0.png)
+[Contexto 2](../../assets/originals/4ea4a69a02c7d4748ae923c62daaecbe0368ae4b4c3e9159c1cf3da2046f94cf.png)
+[Contexto 3](../../assets/originals/7a98f28ab2158d884fc481aa8a9946579a0695ab91fb52e5b647a04fa8155482.png)
+[Contexto 4](../../assets/originals/154da87774eda291e02e844578b953ddbc9b56b90ea0352bbcd299a9fc033c34.png)
+[Contexto 5](../../assets/originals/e78a2e848a3f273b70acb06196a46ad099ebcf81d279c934aa78ab3a842e7af9.png)
+[Contexto 6](../../assets/originals/19b24bfc77cab50aecc09b7f1e109b6d28c79f6e2177fe2bd52445c1d90971d0.png)
+[Contexto 7](../../assets/originals/26ad8c9a881d47349d121bb067e6a2916babf1541e787a09c65a2b8cc02533c9.png)
+[Contexto 8](../../assets/originals/66f68de03cf8129a131a49c05203e47cb64e618af96f4f612e552551bd35d632.png)
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/ee3dc0ed8da42c3c262143e4fcf084ae8c17b963f73828dd7555aaa212334392.png)
+
+```text
+Simoes1974, [2026.12.28 13:09]
+[ Foto ]
+
+Ruan, [2026.12.28 13:09]
+Theodore
+
+iris, [2026.12.28 13:09]
+theodore
+
+ritha, [2026.12.28 13:09]
+James vick
+
+Mily, [2026.12.28 13:09]
+[ Foto ]
+
+Moraes, [2026.12.28 13:09]
+Theodore The Best
+
+TIMI, [2026.12.28 13:09]
+Exatamente, é o vosso próprio gestor!
+O vosso gestor é quem melhor conhece o vosso percurso de crescimento, a vossa atitude no trabalho, a vossa capacidade de execução e as vossas contribuições concretas para a equipa.
+
+TIMI, [2026.12.28 13:09]
+Quando o gestor precisar de recomendar talentos excelentes ao diretor-geral Jonathan, será que você será um dos parceiros em quem ele pensa primeiro?
+
+TIMI, [2026.12.28 13:09]
+Acredito que, através desta pergunta, todos já perceberam como fazer com que o seu esforço seja visto pelo gestor e reconhecido pela equipa.
+
+TIMI, [2026.12.28 13:09]
+Quer tenha acabado de entrar na TIMI, quer já tenha uma equipa de cem pessoas, pode começar pelas coisas que está ao seu alcance e acumular resultados de trabalho que mereçam ser recomendados.
+
+TIMI, [2026.12.28 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.28 13:10]
+O parceiro neste vídeo é da equipa do gestor Theodore. Concluiu o desafio da equipa e recebeu do gestor Theodore um iPhone 18 e um prémio de equipa de 1000 USDT.
+
+TIMI, [2026.12.28 13:11]
+Por isso, a interação de hoje termina aqui. Cada um pode contactar ativamente o seu gestor para definir um desafio de equipa para si e dizer qual é a recompensa que deseja.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66f68de03cf8129a131a49c05203e47cb64e618af96f4f612e552551bd35d632.png)
+[Contexto 2](../../assets/originals/63c41eb145b74b68d8c3009a77bfb3dfeeaf65aa49c3b32bbfdf2b8439cdd644.png)
+[Contexto 3](../../assets/originals/9f88f7cf3b078cf07b805c01fd3e0dfdf1c2b71458b36608925693534e886e2d.png)
+[Contexto 4](../../assets/originals/062f5ddc699886bf26303a740ceb0565cbffef16099b67d00429a6662468529d.png)
+[Contexto 5](../../assets/originals/cdee76652d323b05ee062bbc214b56668228fc07f6834f7f52a87befcf79bdc5.png)
+[Contexto 6](../../assets/originals/c3b97b875ff7e64c8112a236a114100cc14f7ef2950db51156e3262f9cf47a70.png)
+[Contexto 7](../../assets/originals/ffcf8ce1ab61b9ddc1fbd3d14e14327f4ac54a9f91e7f221f6d064974b6d303e.png)
+[Contexto 8](../../assets/originals/ee3dc0ed8da42c3c262143e4fcf084ae8c17b963f73828dd7555aaa212334392.png)
+
