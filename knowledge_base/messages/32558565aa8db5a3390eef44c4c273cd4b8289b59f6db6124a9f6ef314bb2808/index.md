@@ -1608,3 +1608,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/190aa3ef69cccf90f54d83e8442c523921be25596320388d7973d12c62214b46.png)
 [Contexto 8](../../assets/originals/0cd9828efeb23f76af248955cce148f41f687350d936610bc32196bc214989a0.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2a5657ad07b2bd87a12ac179f4c4707f74246e4d398d584634c99ac0b4067792.png)
+
+```text
+Marco, [2026.12.28 21:47]
+Obrigado Theodore, boa noite
+
+Bob, [2026.12.28 21:47]
+Excelente reunião
+
+maria, [2026.12.28 21:47]
+obrigada pela reunião
+
+Lopes, [2026.12.28 21:47]
+Obrigada
+
+Papi, [2026.12.28 21:47]
+Obrigada Theodore
+
+Adelino Sousa, [2026.12.28 21:47]
+0,86 (número invertido não ganha nada ? 😂)
+
+Bob, [2026.12.28 21:47]
+obrigado theodoro
+
+Isabel FN😍, [2026.12.28 21:47]
+Obrigada pela reunião
+
+Maria Patrocinio, [2026.12.28 21:47]
+Obrigada boa noite
+
+valderci, [2026.12.28 21:47]
+Obrigada pela Reunião
+
+Santiago, [2026.12.28 21:47]
+0.06
+
+Joana, [2026.12.28 21:47]
+obrigada 0ela reuniao!
+
+Fátima, [2026.12.28 21:47]
+Olá a todos, foi uma excelente reunião
+
+Algarve, [2026.12.28 21:47]
+Muito rápidos 😂
+
+renato, [2026.12.28 21:47]
+Obrigada pelo reunião 🙏🙏🙏
+
+Lisandrodasilva, [2026.12.28 21:47]
+obrigado por a reunião
+
+Paulo Ramalho, [2026.12.28 21:47]
+Boas noites. Obrigado Theodore
+
+Leandro, [2026.12.28 21:47]
+Obrigada Theodore excelente reunião,foi muito esclarecedora.
+Boa noite
+
+Ncono, [2026.12.28 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cd9828efeb23f76af248955cce148f41f687350d936610bc32196bc214989a0.png)
+[Contexto 2](../../assets/originals/2231490d0fecb7c2b2365faaa2020269861f4a47b76383d1ab93e8bbdec5de12.png)
+[Contexto 3](../../assets/originals/4cfc0caf26d58259d2b6a6507cb0f955637c311a33bd8478829aac2a6d69066f.png)
+[Contexto 4](../../assets/originals/a13263e06a787455a483d2447bda685c743d8cac38c047257496fcc9857ef369.png)
+[Contexto 5](../../assets/originals/6713ff7bd118aead81da088bbced8afb569491ed877cb30b54d4ab864e11f731.png)
+[Contexto 6](../../assets/originals/c21c554fed444aaba2da70f65d9ca254150f42273b7076eb6ee4177d8b1bec7b.png)
+[Contexto 7](../../assets/originals/80d38cd4666373c6a5dba464efa35079d01cf1076d9b6df71e1e09e11250ce2a.png)
+[Contexto 8](../../assets/originals/2a5657ad07b2bd87a12ac179f4c4707f74246e4d398d584634c99ac0b4067792.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/55dc8341714193765e564c0ad67783f0f6412a420c723e49ab29b0f7519f2389.png)
+
+```text
+lucio, [2026.12.28 21:47]
+obrigado b noite
+
+Antonio Luis, [2026.12.28 21:47]
+0brigado pela reunião
+
+Bob, [2026.12.28 21:47]
+boa reunião
+
+Sara, [2026.12.28 21:47]
+já dá esgoto o seguro código
+
+Neusa, [2026.12.28 21:47]
+obrigado theodor boa noifs
+
+Samuel jr, [2026.12.28 21:47]
+valeu
+
+isaias, [2026.12.28 21:47]
+foi menos que segundos
+
+renato, [2026.12.28 21:47]
+[ Foto ]
+
+Marco, [2026.12.28 21:47]
+Obrigado Theodore, boa noite
+
+Bob, [2026.12.28 21:47]
+Excelente reunião
+
+maria, [2026.12.28 21:47]
+obrigada pela reunião
+
+Lopes, [2026.12.28 21:47]
+Obrigada
+
+Papi, [2026.12.28 21:47]
+Obrigada Theodore
+
+Adelino Sousa, [2026.12.28 21:47]
+0,86 (número invertido não ganha nada ? 😂)
+
+Bob, [2026.12.28 21:47]
+obrigado theodoro
+
+Isabel FN😍, [2026.12.28 21:47]
+Obrigada pela reunião
+
+Maria Patrocinio, [2026.12.28 21:47]
+Obrigada boa noite
+
+valderci, [2026.12.28 21:47]
+Obrigada pela Reunião
+
+Santiago, [2026.12.28 21:47]
+0.06
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a5657ad07b2bd87a12ac179f4c4707f74246e4d398d584634c99ac0b4067792.png)
+[Contexto 2](../../assets/originals/9a9baf62da86f9ac8de5f014051795eee000578ac862ac20542a05007d23c507.png)
+[Contexto 3](../../assets/originals/2a229b09e698f8e0fbde60ddcb7287b70e6c03a15d9310b03369ca9cb32430c0.png)
+[Contexto 4](../../assets/originals/77ca27d9975a84dfc1079001ed221630e4299bdb517ce796a9907fcf58f0011e.png)
+[Contexto 5](../../assets/originals/91f950fe720d8c0927e12976d5fba86d48602926dff22cb682f294e62737a987.png)
+[Contexto 6](../../assets/originals/70b995ab7e66a6a4e7c2355e2e46dd10c8ad7b9372a2c86a9fba55cd93b105f4.png)
+[Contexto 7](../../assets/originals/ffd734d8733432bfd79647d62f325a2615fde3a0f4f1b7d4e7c15eea4efff59a.png)
+[Contexto 8](../../assets/originals/55dc8341714193765e564c0ad67783f0f6412a420c723e49ab29b0f7519f2389.png)
+
