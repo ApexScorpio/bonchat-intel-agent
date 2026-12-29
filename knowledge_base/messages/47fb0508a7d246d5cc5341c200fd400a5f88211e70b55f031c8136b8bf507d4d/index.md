@@ -8108,3 +8108,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6e08d943244479a47ea5dc7489162dd8f5d1597b338c315475100e979b870867.png)
 [Contexto 8](../../assets/originals/681007bb2d9658c67f1f679f86e0c382c86c0e76606971dbe8af24d2262b68c0.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/3f1346e39be91c0090d5cb6209546ba09d1393d99a86766fe19d7ee43fb28286.png)
+
+```text
+Costa, [2026.12.28 16:37]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Susanna, [2026.12.28 16:37]
+[ Vídeo ]
+
+Susanna, [2026.12.28 16:38]
+Sou a Susanna e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, iPhone 18
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Theodore, [2026.12.28 16:49]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+ana martins, [2026.12.28 16:52]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+TIMI, [2026.12.28 17:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/681007bb2d9658c67f1f679f86e0c382c86c0e76606971dbe8af24d2262b68c0.png)
+[Contexto 2](../../assets/originals/ebe8a69cb0083f31ef574714f172425c1c5e02fdd4a981d226a578951851761d.png)
+[Contexto 3](../../assets/originals/6f0bdb2f9bce9b2a1e422a7eac7fb0b4b82dc2aeab8ecd6e95404984ae15c57b.png)
+[Contexto 4](../../assets/originals/6a9d9b6cc925668cf366ce3982fdb71216e0ceef21449568b57c7e5bdbea3771.png)
+[Contexto 5](../../assets/originals/302055dff083daefc37f054728a1fe9431809859c8b7f5e1c3241b8a44fd9a4c.png)
+[Contexto 6](../../assets/originals/691a411db0f747fcd056b34508139a6c5a4488e7713cbd9ca3561f4493824495.png)
+[Contexto 7](../../assets/originals/d906b18494495454d47c3bec516f4dfbd0647344d8f586596ffa49a41cee1b90.png)
+[Contexto 8](../../assets/originals/3f1346e39be91c0090d5cb6209546ba09d1393d99a86766fe19d7ee43fb28286.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/70ab7e431d3f5884318ded4eb6dc0e01e07fbb47c168a258503fe862baf2e68e.png)
+
+```text
+Perpétua, [2026.12.28 15:49]
+[ Vídeo ]
+
+Perpétua, [2026.12.28 15:49]
+Sou a Perpétua e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 835 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+YARA VARELA, [2026.12.28 16:09]
+bravo 👏👏👏👏
+
+nuñez, [2026.12.28 16:10]
+boa tarde
+
+Ilto, [2026.12.28 16:12]
+Parabéns  e que muitos outros sigam o teu exemplo
+
+Costa, [2026.12.28 16:37]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Susanna, [2026.12.28 16:37]
+[ Vídeo ]
+
+Susanna, [2026.12.28 16:38]
+Sou a Susanna e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, iPhone 18
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Theodore, [2026.12.28 16:49]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f1346e39be91c0090d5cb6209546ba09d1393d99a86766fe19d7ee43fb28286.png)
+[Contexto 2](../../assets/originals/d1c1a45ec4bad2f2149fbbf235bc30de72810c3a2481edcfc320d073f87c0503.png)
+[Contexto 3](../../assets/originals/a71235a5631c7edde7c85456145a1dc881c3a57cb7ff0201df4321e7536fd57d.png)
+[Contexto 4](../../assets/originals/f734e49a912e8cf8c89c56518084196d479fa0b4010a2be2f27caad9c19b474b.png)
+[Contexto 5](../../assets/originals/9c52062dc4e0a9b1fd604ec4c6e3ee534218adcca07da3a90cdfde25a3061db2.png)
+[Contexto 6](../../assets/originals/0805463cee0ee65f59240053b95cdabc75cb28ee90aa7d65fe6e22a84bb64141.png)
+[Contexto 7](../../assets/originals/b8473f995329c5ffd5294dd48edd2282452d85d991c4d70e77b819305f85cb79.png)
+[Contexto 8](../../assets/originals/70ab7e431d3f5884318ded4eb6dc0e01e07fbb47c168a258503fe862baf2e68e.png)
+
