@@ -12653,3 +12653,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f34cf505ac01bcd0113c75a88281ae8647e2981878f96e726051c6571b8742f.png)
 [Contexto 8](../../assets/originals/3728e0d046be800a7b31e3808ef3425488881ea4445cc495ab889b3d1b82abb3.png)
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/2a99efb2a221eed0f9930a2cfa1c7d036b441ee6fcdd73484debe2d53c5b3093.png)
+
+```text
+valerio Rosario Vaz, [2026.12.28 16:02]
+comprei 2 vezes, gastei 1200 USDT e agora recebi um total acumulado de 808 USDT.
+
+Ivan, [2026.12.28 16:02]
+[ Foto ]
+
+Tiago, [2026.12.28 16:02]
+muito bom
+
+JÚLIO TIMI, [2026.12.28 16:02]
+[ Foto ]
+
+Marilda, [2026.12.28 16:02]
+o meu resgato dia 30
+
+pardal, [2026.12.28 16:02]
+[ Foto ]
+
+Esteves, [2026.12.28 16:02]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3728e0d046be800a7b31e3808ef3425488881ea4445cc495ab889b3d1b82abb3.png)
+[Contexto 2](../../assets/originals/2b6137dbb4ec85159d78ac9620c2617b6d0885955dee421f74e83b3a6c645833.png)
+[Contexto 3](../../assets/originals/eb3f9372197f55763c140af7bf9f07abe5d83303daebd94f6c93bceb1bf4de44.png)
+[Contexto 4](../../assets/originals/1a57a369401c5a6b60d783a292abdb29a300ccdfef1ddce3da919fc6c2e09020.png)
+[Contexto 5](../../assets/originals/6b5cc0c96989b09ccfd02590d61a23a45158cc1fde57968c582e7ace7138752e.png)
+[Contexto 6](../../assets/originals/9f8d2f6f0eb5c02b996c7612b5ccd123409fe3d3980e31ca8203b7e798d91350.png)
+[Contexto 7](../../assets/originals/1c27cb7b1bb7fd7188c1d0755ecbc10fa7c337712c5f8e55cdb2fd63aea41f8d.png)
+[Contexto 8](../../assets/originals/2a99efb2a221eed0f9930a2cfa1c7d036b441ee6fcdd73484debe2d53c5b3093.png)
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/35164ff7d91c8beb62d6ac720b834af6b767cea8e26f546727c13847f91d1ab8.png)
+
+```text
+Bruno, [2026.12.28 16:02]
+[ Foto ]
+
+Misael Machado, [2026.12.28 16:02]
+Uau
+
+Natalia, [2026.12.28 16:02]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.28 16:02]
+comprei 2 vezes, gastei 1200 USDT e agora recebi um total acumulado de 808 USDT.
+
+Ivan, [2026.12.28 16:02]
+[ Foto ]
+
+Tiago, [2026.12.28 16:02]
+muito bom
+
+JÚLIO TIMI, [2026.12.28 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a99efb2a221eed0f9930a2cfa1c7d036b441ee6fcdd73484debe2d53c5b3093.png)
+[Contexto 2](../../assets/originals/74dfd09a3aa3222fde8adfda258b7a40cd7315fca8fb3de193e182baa4e3eace.png)
+[Contexto 3](../../assets/originals/b170ce59a27d18c554a3d3d1559e7d4e06a670457ab43f8117d1a5f468175882.png)
+[Contexto 4](../../assets/originals/2e7ce6a0f0497db8f198f3514c696c5c19e97107b066d3a79b6a3a7bc1ebe1f4.png)
+[Contexto 5](../../assets/originals/5b5726b3df859540c930c61fe4c72d35de0a017d6b7d2992419ae9f5e7e7d711.png)
+[Contexto 6](../../assets/originals/8a5e32003bbaf8b22e264eb6050e55182a1bfad3f29bc5d8c797efa29ece8750.png)
+[Contexto 7](../../assets/originals/57635c4294264f0de8dc2b7299bf2540789664c3fee99371ccf651d4cfa28f00.png)
+[Contexto 8](../../assets/originals/35164ff7d91c8beb62d6ac720b834af6b767cea8e26f546727c13847f91d1ab8.png)
+
