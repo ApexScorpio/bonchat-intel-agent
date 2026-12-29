@@ -329,3 +329,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd5809122ff32217b33f5357e85f62b252887694cd7b6efeaf8bcade0df6b131.png)
 [Contexto 8](../../assets/originals/5283bc23ae635d98fb7c2771ddeac5993afd06a5760b9d39705a287a8d86b424.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ad66edfe287a91886ddf0c91872c2d5a70e03fbe472e35835707b795bff48b2a.png)
+
+```text
+Antonieta, [2026.12.28 18:22]
+[ Foto ]
+
+Mickaella, [2026.12.28 18:32]
+Olá a todos! Sou a Mickaella.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Elite S de Nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente de Nível 1: 120 USDT
+Prémio de Agente de Elite S de Nível 1: 150 USDT
+
+ Total de prémios recebidos: 326 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa!
+
+Rodrigo, [2026.12.28 18:34]
+[ Foto ]
+
+TIMI, [2026.12.28 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+pauloeduardo, [2026.12.28 19:13]
+Qual o endereço da loja timi no Rio de Janeiro?
+
+Márcio Santos, [2026.12.28 19:24]
+rua Jaime Pantaleão de Morais número 53 loja  2  bairro aterrado volta redonda RJ.
+
+Ana Carolina, [2026.12.28 19:51]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:51]
+[ Foto ]
+
+Ana Carolina, [2026.12.28 19:51]
+Quero agradecer a Timi e ao meu gestor James por mais um reembolso, muito obrigado 💚
+
+Jeferson, [2026.12.28 19:52]
+Boa noite já presente por aqui !
+
+TIMI, [2026.12.28 19:54]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3518159f8f7070aaa46b2ed7919391956a11233df08719619739d1618ab12c0.png)
+[Contexto 2](../../assets/originals/e90be52002f21a83a11a7f069da121cfc6877c8a0c06ad72f367da9ea18cf27b.png)
+[Contexto 3](../../assets/originals/f20ea5a883c98344ef5d8ed267189e7661920db0b5cd69dfa0a387a502276572.png)
+[Contexto 4](../../assets/originals/a07669e4ceed3c6d40eadd71af2c24892ef94279316f6512d127fb4984eb2e57.png)
+[Contexto 5](../../assets/originals/a93291151d613f036a8a8b2e9367f2a74284e41bee11a13546863711ee7ac6d8.png)
+[Contexto 6](../../assets/originals/907c8ae0f267ead1eed9a2ca8948213bb56e93f42653f6397bb067b9be36f334.png)
+[Contexto 7](../../assets/originals/1377a30a2cf0e94f47e4f3b6d87e0cfa178a387037de37644089d4d5c54f56f2.png)
+[Contexto 8](../../assets/originals/ad66edfe287a91886ddf0c91872c2d5a70e03fbe472e35835707b795bff48b2a.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/3a2fe3ccad70517f9b7ddf06d6c2c4c59231dd4267ef2c4e698d7a40631d3027.png)
+
+```text
+TIMI, [2026.12.28 17:30]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:30]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Geny, [2026.12.28 18:04]
+[ Foto ]
+
+Marcia, [2026.12.28 18:09]
+[ Foto ]
+
+Antonieta, [2026.12.28 18:22]
+[ Foto ]
+
+Mickaella, [2026.12.28 18:32]
+Olá a todos! Sou a Mickaella.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Elite S de Nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a Agente de Nível 1: 120 USDT
+Prémio de Agente de Elite S de Nível 1: 150 USDT
+
+ Total de prémios recebidos: 326 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a trabalhar para crescer juntamente com a minha equipa!
+
+Rodrigo, [2026.12.28 18:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad66edfe287a91886ddf0c91872c2d5a70e03fbe472e35835707b795bff48b2a.png)
+[Contexto 2](../../assets/originals/7898871c36e517d58a196f714d514e17f75dd57f043bdfaef3754075f19cecf2.png)
+[Contexto 3](../../assets/originals/fb1d299dbee0eb4b73a0f0ed91b74c71616aece48a5fafef9b351b4e26a5e375.png)
+[Contexto 4](../../assets/originals/2efb26b77b719d57e3954981c85b7755d089e8933661ead63f9a2b20a06f0080.png)
+[Contexto 5](../../assets/originals/43281314c4c09da8416d9497d628615598d1183468908b82d092fa6b0e5c65cd.png)
+[Contexto 6](../../assets/originals/014f00f47b3ddf95ed22ae52f594786578f8f867341e0d6928892965f9a365d8.png)
+[Contexto 7](../../assets/originals/7bbdc998996767356cbb6940eb40ca3a1e7ec8e85154dfe2d52d03a11148cbe5.png)
+[Contexto 8](../../assets/originals/3a2fe3ccad70517f9b7ddf06d6c2c4c59231dd4267ef2c4e698d7a40631d3027.png)
+
