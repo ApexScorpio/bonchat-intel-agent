@@ -4139,3 +4139,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc9879d556590576fa924553f1c19e4e4f8b23757e280935d3dcdaaa4ad8ba7d.png)
 [Contexto 8](../../assets/originals/494a9eefcd7ba7a83006b5e6fcce0926bf418d3252404df7c53f2f80cfa5a1b1.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/d792e4a7aee6d5119de9721a45e072a7b2fb8a6c30a0686ca608a5ca0710107c.png)
+
+```text
+TIMI, [2026.12.28 20:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:46]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Stephanie, [2026.12.28 20:46]
+boa noite
+
+varela, [2026.12.28 20:47]
+Olá a todos! Sou a Varela 
+
+Consegui recrutar o meu 3.º membro e subi ao nível “Elite S”!
+
+Recebi os 150 USDT de recompensa do “Plano de Crescimento Elite S”.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa “Elite S”.
+
+💰 O total acumulado de recompensas é: 195+56+56+80+150=537 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+Yolanda, [2026.12.28 20:47]
+[ Foto ]
+
+Joel ferros, [2026.12.28 20:47]
+boa noite
+
+Haroldo, [2026.12.28 20:48]
+Olá a todos! Sou a Haroldo.
+
+Hoje, consegui ajudar o meu colega de equipa Gerson a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Esteves, [2026.12.28 20:49]
+sempre em frente
+
+Maria, [2026.12.28 20:50]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a50244e778d857299a09559237b8c772e40cc1fb6396ac69028f9333185ac7e8.png)
+[Contexto 2](../../assets/originals/5d416ded5eb3f4c532138ac8e472c6e00abf6e0fab03b6c73a75efff81ca90d0.png)
+[Contexto 3](../../assets/originals/6600850701d2619df8bb1b4ddfe81d51cf02c01d7423fa7afba18c40c1f2371d.png)
+[Contexto 4](../../assets/originals/9e47fd8acaa8f6959ebb72b9d498b579ab5784272c2d0083b96edcaf09c24844.png)
+[Contexto 5](../../assets/originals/709084f32601bea9a715c07249dc5828032e24c91e4429addba2b84b0ed31b2c.png)
+[Contexto 6](../../assets/originals/f0dbefd5f38365af8f802ff6f21b25b4e8ed60796f713af41744283d1f16c5f8.png)
+[Contexto 7](../../assets/originals/682c649cbddf82bb3dbf4c7fd4e99d32268abd1b2dcf6ac2919b46b4fd372264.png)
+[Contexto 8](../../assets/originals/d792e4a7aee6d5119de9721a45e072a7b2fb8a6c30a0686ca608a5ca0710107c.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/531a6261feee988d3aed3d19076c419c4bde2d3d664b82396ed5bdd8c77a8f4a.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 20:43]
+[ Vídeo ]
+
+Daya, [2026.12.28 20:45]
+[ Arquivo : VID-20261228-WA0063.mp4 ]
+
+Nataliya Voroshylova, [2026.12.28 20:45]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Aliona, [2026.12.28 20:46]
+Boa noite
+
+TIMI, [2026.12.28 20:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:46]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Stephanie, [2026.12.28 20:46]
+boa noite
+
+varela, [2026.12.28 20:47]
+Olá a todos! Sou a Varela 
+
+Consegui recrutar o meu 3.º membro e subi ao nível “Elite S”!
+
+Recebi os 150 USDT de recompensa do “Plano de Crescimento Elite S”.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa “Elite S”.
+
+💰 O total acumulado de recompensas é: 195+56+56+80+150=537 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d792e4a7aee6d5119de9721a45e072a7b2fb8a6c30a0686ca608a5ca0710107c.png)
+[Contexto 2](../../assets/originals/5c03369ec3685ea47a5fcb4d1786af7ead30852ebaed81cede2bea0a568a60ad.png)
+[Contexto 3](../../assets/originals/adcb1fd157b7144cea84eef8279e34fcb70beebd2f63df444017b85a3107aaf5.png)
+[Contexto 4](../../assets/originals/4db4c46ecf3bff4e6cda23d79d9da9e1598244271f2a626213dcbd2aba190d15.png)
+[Contexto 5](../../assets/originals/5141eb014ad1103769d8d9870001082352972d8e6bb0df1889e7edc6fcc38368.png)
+[Contexto 6](../../assets/originals/9e4c15ebf3889ef14573366168e69a1cd75b54ecfa840a98d11231a3b86ed252.png)
+[Contexto 7](../../assets/originals/334e5ab6007e2beaeb25e104503647a577bb057ea010912630bc326374801e27.png)
+[Contexto 8](../../assets/originals/531a6261feee988d3aed3d19076c419c4bde2d3d664b82396ed5bdd8c77a8f4a.png)
+
