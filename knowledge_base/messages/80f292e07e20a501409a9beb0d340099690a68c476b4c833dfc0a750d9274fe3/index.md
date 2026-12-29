@@ -855,3 +855,84 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/d032299e94e5ea7dea5afad1349dfd84f6a6b91733bb6ac1ad3be0fc448d2ad0.png)
 [Contexto 9](../../assets/originals/696d645b503bc3f11ca3aebc8f5fe557c5755606d19581264fcd28462fbbd568.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/5a8d58fac0edae846b105d09ec04af941bbda6a8c1ce650609557006a64bd6cd.png)
+
+```text
+svitlana, [2026.12.28 11:36]
+[ Foto ]
+
+Elaine, [2026.12.28 11:36]
+[ Foto ]
+
+AntonioBarreto, [2026.12.28 11:50]
+Bom dia
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+keliane, [2026.12.28 12:38]
+[ Foto ]
+
+isac dantas, [2026.12.28 12:47]
+[ Foto ]
+
+Ferr.:, [2026.12.28 12:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/696d645b503bc3f11ca3aebc8f5fe557c5755606d19581264fcd28462fbbd568.png)
+[Contexto 2](../../assets/originals/0796ad3f0b51148da3cab3e010d24aac04da72fe461b734cfe7f9a77c64e5977.png)
+[Contexto 3](../../assets/originals/da4785fb641f098c01b581cc388f3c80508aeb49c0bbb3c46defe95709884e39.png)
+[Contexto 4](../../assets/originals/5afd350e6918576753842f92929dfb2e72a18b9772cefaf51c810aa572ab7858.png)
+[Contexto 5](../../assets/originals/fb046d7ada22b78c87a2f272c5be3e01b37a24b228c15607facdf7beb0f5ff50.png)
+[Contexto 6](../../assets/originals/f2b54c91a0a5394a577db46b7cdb537afe694c407871dc76ee42e4b93f3716e5.png)
+[Contexto 7](../../assets/originals/88308588becc3dd7a274d0b32702a4df82f8666342e8f26da759ce93a0c49644.png)
+[Contexto 8](../../assets/originals/5a8d58fac0edae846b105d09ec04af941bbda6a8c1ce650609557006a64bd6cd.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/18656960b0444af3d14e56da4a31d6d3e3020763c26740057e8141a6f0d5e86f.png)
+
+```text
+TIMI, [2026.12.28 11:29]
+[ Foto ]
+
+TIMI, [2026.12.28 11:29]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Gelloliver, [2026.12.28 11:33]
+[ Foto ]
+
+sirlene, [2026.12.28 11:34]
+[ Foto ]
+
+sirlene, [2026.12.28 11:34]
+[ Foto ]
+
+svitlana, [2026.12.28 11:36]
+[ Foto ]
+
+Elaine, [2026.12.28 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a8d58fac0edae846b105d09ec04af941bbda6a8c1ce650609557006a64bd6cd.png)
+[Contexto 2](../../assets/originals/0003e9491ca11954902961972cc32252ce7f877944895d39a6f2c04dfc1b4e4d.png)
+[Contexto 3](../../assets/originals/cd5f6c2ea4c1082e29c1bec80a5dfa572a13d72c8ec57955fee05f3da373cb1d.png)
+[Contexto 4](../../assets/originals/225fe52b935b0a17ae0ad5f986262074ed2485b313d90fc07ec180bf66e29381.png)
+[Contexto 5](../../assets/originals/11ed05d3f5121790c81e75e3a552aabef847818f046ff73bc080d9ae0230b08c.png)
+[Contexto 6](../../assets/originals/7432e872e10230d7b467e8c027d7d82882ca55660797deb47233d8d09459b2e1.png)
+[Contexto 7](../../assets/originals/d9e3dae493c770a56fdf1c9f6188220bded76844b1b1da3140316244e1fe731c.png)
+[Contexto 8](../../assets/originals/18656960b0444af3d14e56da4a31d6d3e3020763c26740057e8141a6f0d5e86f.png)
+
