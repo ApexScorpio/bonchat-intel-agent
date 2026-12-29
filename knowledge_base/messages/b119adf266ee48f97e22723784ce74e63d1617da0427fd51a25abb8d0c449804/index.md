@@ -7703,3 +7703,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e18f409af14ea3d00213da7fb163c501f6f25cad0781ff5e35ba7c0d31dd78f5.png)
 [Contexto 8](../../assets/originals/2c54658797d39ce67b586ec782de619a3670f7ccfc4170a67739751f4ec18e9a.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/3af273421c1262ece2032925c919588c8172eb282f406fc01ef76c004f4e296c.png)
+
+```text
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Fátima Pires, [2026.12.28 16:58]
+Excelente parabéns a este colega 😍😍👏🏻
+
+bruno silva, [2026.12.28 16:58]
+Boa Tarde
+
+emli, [2026.12.28 17:01]
+[ Foto ]
+
+emli, [2026.12.28 17:01]
+Hoje partilhei com o meu amigo as informações sobre a experiência do equipamento T4. Ele também ficou muito interessado e os 100 USDT já estão prontos!
+
+Eunice, [2026.12.28 17:03]
+Parabéns Susanna 👏🏻👏🏻
+
+edu, [2026.12.28 17:03]
+Se já foi dito que não é preciso mandar ok, bom dia, boa tarde e boa noite. É por que a sua presença é feita pelo número de seu ID do BonChat.. e nao mandando presente como se fosse uma sala de aula .. então parem de mandar essas mensagens pessoal
+
+Ronaldo, [2026.12.28 17:05]
+Parabéns
+
+PROSPERA, [2026.12.28 17:06]
+Ai que lindo
+
+Ferr.:, [2026.12.28 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c54658797d39ce67b586ec782de619a3670f7ccfc4170a67739751f4ec18e9a.png)
+[Contexto 2](../../assets/originals/05a70d9cb0c99f162c084b6893184d5d22893abe20ecdda86bbefacf2b762e13.png)
+[Contexto 3](../../assets/originals/7716b7433edcb311c852bd9a63a88d144be455fb24a395f72552f75add007073.png)
+[Contexto 4](../../assets/originals/815538aa6033490c00f2504232ea6d962eebbfbbf2e889bbaf4f01ab8d3aac14.png)
+[Contexto 5](../../assets/originals/767053224420b584807b252de6f2fce9c83c22ee80d5670c4b1ee3ffc448cf89.png)
+[Contexto 6](../../assets/originals/02e6a4b3872a05eef01d4a12cc098897ab93786cd442a6e333ced141926ba9e6.png)
+[Contexto 7](../../assets/originals/fbab55b777aae4842cf68145090ae9fd804856bad80ed1524e308982d19c8582.png)
+[Contexto 8](../../assets/originals/3af273421c1262ece2032925c919588c8172eb282f406fc01ef76c004f4e296c.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/693494ac3cf4e2f81b2a755a296d0374d6da1a16c3c380b4fb523a1dbeef2af7.png)
+
+```text
+ingred, [2026.12.28 16:52]
+Boa tarde
+
+Selma Paz, [2026.12.28 16:53]
+Fácil resolver… colocar nos grupos somente o que manda o gestor… sabemos que temos coisas a partilhar nos grupos que são pedidas pelo gestor… e pronto.. povo carente, fica partilhando tudo , procurem um terapeuta 🤷🏻‍♀️
+
+Mirian, [2026.12.28 16:56]
+[ Foto ]
+
+Mirian, [2026.12.28 16:56]
+Investimento para o Jantar e presentes de Natal pagos.
+Gratidão ao melhor gestor TIMI.
+James Vick
+
+Mirian, [2026.12.28 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.28 16:57]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Fátima Pires, [2026.12.28 16:58]
+Excelente parabéns a este colega 😍😍👏🏻
+
+bruno silva, [2026.12.28 16:58]
+Boa Tarde
+
+emli, [2026.12.28 17:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3af273421c1262ece2032925c919588c8172eb282f406fc01ef76c004f4e296c.png)
+[Contexto 2](../../assets/originals/8fc4dc2e65c0bfac34084d63d3d8a36cbc7ae77b09065b17c6000036ebc14960.png)
+[Contexto 3](../../assets/originals/6d43561f6dd36374b04e55346c2f8001b0b37ee3c769ada18ce5c452e8447b90.png)
+[Contexto 4](../../assets/originals/8318060187d385aa6b188ccf12533528456e6bbc5af08d670ef6ba6ede49696a.png)
+[Contexto 5](../../assets/originals/f2b80b01c7a253de6320c0f93118a25fcb7949f3c614478c68b97fa79a3f0d04.png)
+[Contexto 6](../../assets/originals/a30ef0c5bc3f6de8e3a3e400ff8948f7b5225550d9e4bc1856875e398b3b90a2.png)
+[Contexto 7](../../assets/originals/fa3137269261fdf9c2902ed9c9b4d66c3978d582cc017d2d91faf68f7c2d637a.png)
+[Contexto 8](../../assets/originals/693494ac3cf4e2f81b2a755a296d0374d6da1a16c3c380b4fb523a1dbeef2af7.png)
+
