@@ -1017,3 +1017,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3694411a1b326f60e885754a89285fe1de340623b8f24358e944d794d2f2c690.png)
 [Contexto 8](../../assets/originals/ac3858437e8b2b50ec48d4b2fd76c3bf007b34f3b501d206f4453cae376b5c90.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/bdf44d43b3e3cb7f7b0ec1e63b9fc27e4528f73c7e9f8ae52e7806af60ebc3f9.png)
+
+```text
+Carolina, [2026.12.28 21:57]
+não houve?
+
+Marie, [2026.12.28 21:57]
+[ Foto ]
+
+Luciana, [2026.12.28 21:57]
+Valeu
+
+António Gomes, [2026.12.28 21:57]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:57]
+Juntando com as reuniões daqui do Bon Chat mais as Lives do Gustavo e do Davison o youtube
+
+Esteves, [2026.12.28 21:57]
+Ok
+
+MariaCeleste, [2026.12.28 21:57]
+hoje n houve  bicicleta
+
+Esteves, [2026.12.28 21:57]
+Obrigada
+
+Carolina, [2026.12.28 21:58]
+Muito obrigada
+
+Carolina, [2026.12.28 21:58]
+e consegue meter esses códigos onde?
+
+Carolina, [2026.12.28 21:58]
+esses 7 que conseguiu
+
+MORETTO, [2026.12.28 21:58]
+No app da TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac3858437e8b2b50ec48d4b2fd76c3bf007b34f3b501d206f4453cae376b5c90.png)
+[Contexto 2](../../assets/originals/3e822bef1eaf657df1985029ea9be7ebdc4756e476f5eb1519b52ad20a0f3660.png)
+[Contexto 3](../../assets/originals/2adbab5dd3ae3e0e7d7328659e6d17348652f4c066f7d6bc1c008b32a699d7e2.png)
+[Contexto 4](../../assets/originals/18ea2a2afbef5e86305f943ac26a452667e37030f5bdd68b6e6f8aaf65085fc9.png)
+[Contexto 5](../../assets/originals/81f29fb8e63effdce0cc42fc1f702a79b2a24d2360fb31b134bc13c98c372d30.png)
+[Contexto 6](../../assets/originals/8381f08b3d80e2ee09ecc0b32a481fe8b2a3bdd04e52e5c6c16690d49a83f1f9.png)
+[Contexto 7](../../assets/originals/aaec90b900a582d711ffbea0591cf3649f8274e7356a1918e25836c32d0274ce.png)
+[Contexto 8](../../assets/originals/bdf44d43b3e3cb7f7b0ec1e63b9fc27e4528f73c7e9f8ae52e7806af60ebc3f9.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/0154f7f3f6758c24d5849d136f88b9ffee949bda3c5980119825e99eca48e294.png)
+
+```text
+Lopez, [2026.12.28 21:55]
+Presente
+
+costa, [2026.12.28 21:55]
+Quero agradecer ao gestor Theodore e ao agente Ferr.: por ter ajudado a recrutar meu 2 direto.
+
+Carolina, [2026.12.28 21:56]
+hoje houve código?
+
+Carolina, [2026.12.28 21:56]
+se sim conseguem me dizer pff?
+
+Perpétua, [2026.12.28 21:56]
+[ Foto ]
+
+MORETTO, [2026.12.28 21:56]
+houve vários peguei 7 só hoje
+
+MORETTO, [2026.12.28 21:57]
+aqui e nas Lives
+
+Esteves, [2026.12.28 21:57]
+Onde ?
+
+Esteves, [2026.12.28 21:57]
+7? Como
+
+MORETTO, [2026.12.28 21:57]
+Isso
+
+Carolina, [2026.12.28 21:57]
+o da bicicleta que acaba agora às 22
+
+Carolina, [2026.12.28 21:57]
+não houve?
+
+Marie, [2026.12.28 21:57]
+[ Foto ]
+
+Luciana, [2026.12.28 21:57]
+Valeu
+
+António Gomes, [2026.12.28 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bdf44d43b3e3cb7f7b0ec1e63b9fc27e4528f73c7e9f8ae52e7806af60ebc3f9.png)
+[Contexto 2](../../assets/originals/33a4d77c6aefca21013987dd86e46467df8f172c8b2e25c7b1bdcc279f65786f.png)
+[Contexto 3](../../assets/originals/b60bbe0e9b29b4ee5784401d20564d94b1d09fad4174907cbed7a0d6c8e273fa.png)
+[Contexto 4](../../assets/originals/40afc0d7280992b3c26fd7d60c87ed9ec27a1d606bd257206f0fd8c66f05f3bc.png)
+[Contexto 5](../../assets/originals/e482e3ddea41a92f24c3781c08bf6eea551e2ebeed7146095053c7cbeeb3fb57.png)
+[Contexto 6](../../assets/originals/7bd37b8bebd21a06f41292158470b4e777d78860578c654ef45e5a04dc8de497.png)
+[Contexto 7](../../assets/originals/2f6ecb039c040cb3b1fcaf0ac523b8c2b91939d951e28739a8abe1b26e8fc520.png)
+[Contexto 8](../../assets/originals/0154f7f3f6758c24d5849d136f88b9ffee949bda3c5980119825e99eca48e294.png)
+
