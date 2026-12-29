@@ -8654,3 +8654,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e663f815a44fbee6f3a2767c750752656dd290f4391b36bbfde1802c3ad1625a.png)
 [Contexto 8](../../assets/originals/cec64c2e9c40dc38328254899ec799c1777d3d4427189bd7ae8781b2f89d8588.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/a5c4c06d4ef10779e503ae64364b31722092b9759bf3403f25099337e8e02767.png)
+
+```text
+Sílvia Diogo, [2026.12.28 14:44]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Norberto, [2026.12.28 15:01]
+[ Foto ]
+
+Norberto, [2026.12.28 15:01]
+Convidei um amigo para comprar o equipamento T5 e assim recebo 405 USDT de recompensa de convite e ainda posso participar no sorteio
+
+Norberto, [2026.12.28 15:03]
+[ Foto ]
+
+Norberto, [2026.12.28 15:07]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d6d8527f40151b032b1e658156d4260518b1716ad026f84dadcd2e440af17e5.png)
+[Contexto 2](../../assets/originals/8d8df237867dac71276f69057c56050544f074e91eb8ac7b006ddc78a49cf4ca.png)
+[Contexto 3](../../assets/originals/5a0a7b8a1e0c66b1e21db58f8c73f48024e4db2ecdf862fa143d9fdde96f2d64.png)
+[Contexto 4](../../assets/originals/5b13d95576b17a8023826836a167c2084f001a3e0831ac2c7def1d9cce028be1.png)
+[Contexto 5](../../assets/originals/2ab1b0cbfdcac6994e44c888a921bbd1728439fb2a3106dc413500a94bd5de22.png)
+[Contexto 6](../../assets/originals/6f07f920129ce533c8fe836c423fc27b2e92656ca228142c042bcc7f5bf02e50.png)
+[Contexto 7](../../assets/originals/748e7e5ffcfb52b86f46cee872b4b3547f929ddeabda24de595cedbf59a6244b.png)
+[Contexto 8](../../assets/originals/a5c4c06d4ef10779e503ae64364b31722092b9759bf3403f25099337e8e02767.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/5066b3cd2bd81a260d453846067e324573bbbfe40d32237d40d5a4032a3aaa1e.png)
+
+```text
+Sílvia Diogo, [2026.12.28 14:44]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Sílvia Diogo, [2026.12.28 14:44]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 14:44]
+🎄 O Natal é um momento de alegria para todos!
+
+🌟Vamos oferecer os presentes de Natal da TIMI aos nossos amigos e partilhar a felicidade juntos!
+
+❤️ Que a alegria não se fique por hoje e que o calor fique no coração de cada um!
+
+Norberto, [2026.12.28 15:01]
+[ Foto ]
+
+Norberto, [2026.12.28 15:01]
+Convidei um amigo para comprar o equipamento T5 e assim recebo 405 USDT de recompensa de convite e ainda posso participar no sorteio
+
+Norberto, [2026.12.28 15:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5c4c06d4ef10779e503ae64364b31722092b9759bf3403f25099337e8e02767.png)
+[Contexto 2](../../assets/originals/e18274889ea09bf2b4b1e55cba9f4d52121ceade47d7eb84d407ef95fdb9e62f.png)
+[Contexto 3](../../assets/originals/06b95bd26c5edfd97ffee60f607e9beb6a7ee6f88c0fb441991870e8749a50c1.png)
+[Contexto 4](../../assets/originals/0628894559f9d293d6c743929de57fc254712c6ca91697c5a30d401903da9c4a.png)
+[Contexto 5](../../assets/originals/40e4ae9b01cf4c5cf1ea4ac7990fe01068e1712669010a9d24f2f00fc890dc28.png)
+[Contexto 6](../../assets/originals/d97458583db30517155749fd54da57ec7b49e7dd5fa51490fc55d329687320f0.png)
+[Contexto 7](../../assets/originals/90087699eef5aa7f07e9270333a73a43877e1f9dfed4617bde19b1024310c95d.png)
+[Contexto 8](../../assets/originals/5066b3cd2bd81a260d453846067e324573bbbfe40d32237d40d5a4032a3aaa1e.png)
+
