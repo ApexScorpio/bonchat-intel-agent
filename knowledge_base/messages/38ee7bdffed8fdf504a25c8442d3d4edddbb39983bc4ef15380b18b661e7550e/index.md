@@ -20615,3 +20615,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4042b13b4bffff16711ed9ead627bef76d097028730c409ca2356bfebc514c3.png)
 [Contexto 8](../../assets/originals/cee64a8ec3fa2e9cc41855f135e160ee70774104245c466f163410a656025ec2.png)
 
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/982a0a7b430536ff3bddb1f5b5fab3ea320cc132c1a84be9b5b4eb83091ccbf9.png)
+
+```text
+Andressa, [2026.12.28 12:17]
+[ Foto ]
+
+MrFrias, [2026.12.28 12:18]
+Termina o Período de Férias hoje
+
+MrFrias, [2026.12.28 12:18]
+Os Equipamentos retornam a ser Ativados amanhã
+
+Diana, [2026.12.28 12:19]
+[ Foto ]
+
+Magalhães, [2026.12.28 12:19]
+Bom dia família TIMI 
+código por favor
+
+Celsa Aragão, [2026.12.28 12:19]
+Sou a Escolástica e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏 sem esquecer da minha orientadora Elsa que se tem desdobrado para me ajudar no assunto em causa.  Obrigada
+
+Natália, [2026.12.28 12:19]
+Bom dia
+
+teixeira, [2026.12.28 12:19]
+ok, muito obrigado pela informação. 
+continuação de boas festas!!!
+
+Marcos, [2026.12.28 12:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cee64a8ec3fa2e9cc41855f135e160ee70774104245c466f163410a656025ec2.png)
+[Contexto 2](../../assets/originals/fed7fd1dacfa9ae467c4cd02614bd7ba2af123d19ce2d3be8c3d833ae0260201.png)
+[Contexto 3](../../assets/originals/ebe7dac03e6b72486dc4cd24c805c04c16a6fdc3d2378a075a007bb65448b4c4.png)
+[Contexto 4](../../assets/originals/70d17348bbdd7f7caea24556b2ce7c82d286727f4725eba3fb37a16cc579bda3.png)
+[Contexto 5](../../assets/originals/80b6c3fe4a711309e3e7ade1877668d5bb1b3ef17c3ac54ae7453ca0b2fe2793.png)
+[Contexto 6](../../assets/originals/39d9832bde07dbe116cf2a725c75a974025ca16a6f0e40d96f9f359c19da61f3.png)
+[Contexto 7](../../assets/originals/d5bfabab8caead6deecee6648d77641d2ff0435788af0d4cd376265165eaf168.png)
+[Contexto 8](../../assets/originals/982a0a7b430536ff3bddb1f5b5fab3ea320cc132c1a84be9b5b4eb83091ccbf9.png)
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/1e80f58c7a01627848042f5f4a32ce2b8d57484a41f335a7bb11a38a75aa287e.png)
+
+```text
+MrFrias, [2026.12.28 12:16]
+Os Códigos Retornam Amanhã
+
+teixeira, [2026.12.28 12:17]
+Porquê hoje não?
+
+Quitéria, [2026.12.28 12:17]
+[ Foto ]
+
+Andressa, [2026.12.28 12:17]
+[ Foto ]
+
+MrFrias, [2026.12.28 12:18]
+Termina o Período de Férias hoje
+
+MrFrias, [2026.12.28 12:18]
+Os Equipamentos retornam a ser Ativados amanhã
+
+Diana, [2026.12.28 12:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/350b1cfe9fbc865eddf10144ba7a8266339e2171314eea73356031c672aab982.png)
+[Contexto 2](../../assets/originals/6d1322921a857d81cb072e645bdebb3f8ed63872581641c26e5d9b1a09f82164.png)
+[Contexto 3](../../assets/originals/3935692be4e634b3a3c73f6acd1b297892c74d3bc6b6fbdf696f72387474bc6d.png)
+[Contexto 4](../../assets/originals/05a3a2258d0940b8896071d49541393ed77c06e153e10f1d87ea89a946f0b255.png)
+[Contexto 5](../../assets/originals/aa93d0d4830da503ec5dcacbf447df8b54165902e0c1e2d100e3f0e5df954e67.png)
+[Contexto 6](../../assets/originals/cd96e3869443ebaf0b98c9d89c26efbefbac9cb987f8d6dc4328aee74965f123.png)
+[Contexto 7](../../assets/originals/4c6fa040abf66b66b08406cf25316ad43e647071ccc30fe53673004d70b91ad8.png)
+[Contexto 8](../../assets/originals/1e80f58c7a01627848042f5f4a32ce2b8d57484a41f335a7bb11a38a75aa287e.png)
+
