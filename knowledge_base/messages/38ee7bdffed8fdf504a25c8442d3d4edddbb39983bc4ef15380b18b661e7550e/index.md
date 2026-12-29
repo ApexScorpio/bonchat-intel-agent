@@ -13767,3 +13767,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b99c0c0d8b9db7b272ea883d656b0108a0046b6af2af85e29c2e102475df6acb.png)
 [Contexto 8](../../assets/originals/f6c61e3ed3c242b1390180ee13a76fd1376b2bdb287e66ea9763bac3183172c2.png)
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/e9e1813399fc3a031ee7c2a467da4d5d2f32a80570f9fd521af0d8460d77d6a2.png)
+
+```text
+miss, [2026.12.28 15:08]
+[ Foto ]
+
+miss, [2026.12.28 15:09]
+[ Foto ]
+
+Rivane, [2026.12.28 15:09]
+Parabéns a todos 👏🏼👏🏼👏🏼
+
+miss, [2026.12.28 15:10]
+[ Foto ]
+
+Bacari, [2026.12.28 15:11]
+Mais uma recompensa eu ajudei um amigo comprar T3 muito obrigado James
+
+Bacari, [2026.12.28 15:11]
+[ Foto ]
+
+Bruna, [2026.12.28 15:12]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6c61e3ed3c242b1390180ee13a76fd1376b2bdb287e66ea9763bac3183172c2.png)
+[Contexto 2](../../assets/originals/dbc1ee4f8bdb0e037727b1b955d550f90e0dccefd0f6d278566d587f7d61e09c.png)
+[Contexto 3](../../assets/originals/c3d172d0f18278c22eb3faf4ba5303707af9d1606f3cb6c68860c2c5a4779a0c.png)
+[Contexto 4](../../assets/originals/badf0827b04bfddc70212886c7a7b1acae97720ffd3e0513c615a93466b56917.png)
+[Contexto 5](../../assets/originals/271b65dbeb32b44d6b80ebfb72d63fae50e5a7edab3e53629964ce91ebb605b2.png)
+[Contexto 6](../../assets/originals/5cdc8d870e58c5475d70da07a9bd83374c3b62342e5a276225686e310845a42c.png)
+[Contexto 7](../../assets/originals/fa581207428c0c270613ce37049892368dcb0476af21212a6afd1bf127f8173c.png)
+[Contexto 8](../../assets/originals/e9e1813399fc3a031ee7c2a467da4d5d2f32a80570f9fd521af0d8460d77d6a2.png)
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/948f724dd0d61db5c76d2fcc5e98939186d66e03e61372597c0fa66ffcc9409d.png)
+
+```text
+Norberto, [2026.12.28 15:07]
+[ Foto ]
+
+Norberto, [2026.12.28 15:08]
+Sou o Norberto e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 500 USDT, 30 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 985 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+iris, [2026.12.28 15:08]
+penso que sim.pois tem parceiros que ja compram t5 ,e ainda so começou agora
+
+miss, [2026.12.28 15:08]
+[ Foto ]
+
+miss, [2026.12.28 15:09]
+[ Foto ]
+
+Rivane, [2026.12.28 15:09]
+Parabéns a todos 👏🏼👏🏼👏🏼
+
+miss, [2026.12.28 15:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9e1813399fc3a031ee7c2a467da4d5d2f32a80570f9fd521af0d8460d77d6a2.png)
+[Contexto 2](../../assets/originals/325ef49ab5004e206bc470ca2f175fd62727590b16300d4114006d4f37a0c25c.png)
+[Contexto 3](../../assets/originals/24ea28749d1a698295aa5362b7101da44620812044abf625fc3017d786a6b708.png)
+[Contexto 4](../../assets/originals/d964780d610d8f154354f53c4846343e63612e8b2de444e35864571a8fcf8545.png)
+[Contexto 5](../../assets/originals/28c9e3aeb3d2fc7a9a27b9a5193ff0eea1677baa490971f4d75fcf823277d562.png)
+[Contexto 6](../../assets/originals/a731cbc781bb4348400ea23ab1f4e99757d14cf6a2f230558d3d398b3dbba575.png)
+[Contexto 7](../../assets/originals/e3270011f789f88dc21c1420c41fc98164d24741aeea1e0c97685e22214ca7f9.png)
+[Contexto 8](../../assets/originals/948f724dd0d61db5c76d2fcc5e98939186d66e03e61372597c0fa66ffcc9409d.png)
+
