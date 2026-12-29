@@ -6739,3 +6739,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7fd1d6406539af8aa3807e40b4d9e2941c0874f196fbf1be5815dd907abeca1.png)
 [Contexto 8](../../assets/originals/93d48dff0c738405ee9e1bd5770913416a40fed8100088752fc71e4ca1982b01.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/44f4fcfbe1bb775b3cae2cc48eece4c037fdbb401b3bffbe89d54bfb93aebf4b.png)
+
+```text
+Ediney007, [2026.12.28 20:32]
+boa noite
+
+TIMI, [2026.12.28 20:32]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:32]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Bruna, [2026.12.28 20:32]
+Boa noite, presente para a reunião das 21h
+
+angelo, [2026.12.28 20:32]
+presente
+
+Liam, [2026.12.28 20:32]
+Presente
+
+Paula, [2026.12.28 20:33]
+olá boa noite, alguem sabe o código da noite?
+
+Liam, [2026.12.28 20:33]
+código só amanhã
+
+Leonor, [2026.12.28 20:34]
+presente  reunião
+
+Paula, [2026.12.28 20:34]
+hoje nào há?
+
+Paula, [2026.12.28 20:34]
+Boas festas
+
+Bica, [2026.12.28 20:34]
+Olá  Malta.
+
+Elena Sirbu, [2026.12.28 20:34]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.28 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93d48dff0c738405ee9e1bd5770913416a40fed8100088752fc71e4ca1982b01.png)
+[Contexto 2](../../assets/originals/098f651d85ca5cfd5b40706697835850528fab44b9c3d5644480a810930f13c6.png)
+[Contexto 3](../../assets/originals/ddbe739d0a0dc88de7c87dbe7cd9ba16537f1d03cf8af41122a5073f0a91ae40.png)
+[Contexto 4](../../assets/originals/d0af6106a37ad89d96c2546d8ef5a4c921257781ea782c6446d75c2334a5a732.png)
+[Contexto 5](../../assets/originals/7c90161bb2a1ef83bf85395ecb61290995b9b1f4234ac94aab861c79c8c6953a.png)
+[Contexto 6](../../assets/originals/475cd5864afabab5fb10546a40bdbf446a5fbef0a3ed227ff4e58c4dc4ba8b12.png)
+[Contexto 7](../../assets/originals/1927064c7a782d094c91b4661fb23be364401c7bb8fe7dd0f26bfc8238ef7723.png)
+[Contexto 8](../../assets/originals/44f4fcfbe1bb775b3cae2cc48eece4c037fdbb401b3bffbe89d54bfb93aebf4b.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/79798f444f4a942dbb52e0b652543a956005a0c3505004ffa9cdea082d7b5165.png)
+
+```text
+Sílvia Diogo, [2026.12.28 20:10]
+📢 Aviso importante de reunião TIMI
+
+Hoje às 21h00, hora de Portugal, vamos ter reunião no grupo TIMI-68.
+
+Conteúdo da reunião: prémios de 2026, atividades mais recentes, responsabilidades dos agentes e plano de desenvolvimento da equipa para 2027.
+
+🎁 A reunião tem prémios de sorte USDT de valor elevado e prémios físicos.
+
+Avisem os membros da equipa, compareçam a horas e não percam! 🎉
+
+Queieoz, [2026.12.28 20:21]
+Presente
+
+Queieoz, [2026.12.28 20:22]
+Upsss ainda está cedo aqui no Brasil
+
+Pedro Tomas, [2026.12.28 20:26]
+presente para a reunião das 21hrs
+
+Neusa Lucia, [2026.12.28 20:26]
+Gostei da dancinha deTheodoro.kkkl
+
+Afonso, [2026.12.28 20:27]
+presente 🎁
+
+silva, [2026.12.28 20:28]
+Boa noite e boas festas 🎄🎁
+
+Neuza Alexandra, [2026.12.28 20:28]
+boa noite
+
+Alexandra, [2026.12.28 20:31]
+Presente para a Reunião
+
+Andrea Bispo, [2026.12.28 20:31]
+👏👏👏🙏
+
+Ediney007, [2026.12.28 20:32]
+boa noite
+
+TIMI, [2026.12.28 20:32]
+[ Vídeo ]
+
+TIMI, [2026.12.28 20:32]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+Bruna, [2026.12.28 20:32]
+Boa noite, presente para a reunião das 21h
+
+angelo, [2026.12.28 20:32]
+presente
+
+Liam, [2026.12.28 20:32]
+Presente
+
+Paula, [2026.12.28 20:33]
+olá boa noite, alguem sabe o código da noite?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7320077e24525864945d8fe25bb7e4266a8df7dc932f161299ca9589c02aaf29.png)
+[Contexto 2](../../assets/originals/f014687388a27854c738e04f8156a42dff34a5feb0f9073525492d6f16d06354.png)
+[Contexto 3](../../assets/originals/a8adec115970c4d822a033cce548c986dbb70fc14117bcb1707e6227ad660434.png)
+[Contexto 4](../../assets/originals/ef9305f46fdf05d537a8acf87a35cbdba65af359a8d9b7f9476e19346e12b7f6.png)
+[Contexto 5](../../assets/originals/fa1d3f4c147abbe32f0daa1244878c4bcf2d0fc3027df027a5dc89c1b37b6753.png)
+[Contexto 6](../../assets/originals/84f2c38a687149281fd07a9e4f23c14e25099596174f0bb47f18804d322e912f.png)
+[Contexto 7](../../assets/originals/72d233d0e1cb60fb7223b2975f15a21c545455009ed70993c5b98e3a1e1112be.png)
+[Contexto 8](../../assets/originals/79798f444f4a942dbb52e0b652543a956005a0c3505004ffa9cdea082d7b5165.png)
+
