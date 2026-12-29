@@ -9996,3 +9996,157 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/a187d14480b99192957a93d8ca9eb5bf3c14ed4086b8f4c5aeea322614b032b5.png)
 [Contexto 9](../../assets/originals/85ed6ce75bb70acb6031d680ebc7913968525dfb88699a27d62ac25efdc9bc10.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/21ce230b99a72b4d8ef5bbd5fad3c75212b5e1699bd527b375c2d5472bdb292c.png)
+
+```text
+Sílvia Diogo, [2026.12.28 11:17]
+João
+Pedro
+Miguel
+Tiago
+André
+Rui
+Nuno
+Duarte
+Gonçalo
+Afonso
+Vasco
+Maria
+Ana
+Beatriz
+Catarina
+Santiago
+Inês
+Sofia
+Mariana
+Joana
+Teresa
+Matilde
+
+Sílvia Diogo, [2026.12.28 11:17]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Sílvia Diogo, [2026.12.28 11:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.28 11:17]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85ed6ce75bb70acb6031d680ebc7913968525dfb88699a27d62ac25efdc9bc10.png)
+[Contexto 2](../../assets/originals/a3aa91ed547e60acd3b020a699e387d5cc2dcd45e84ab47fcd1da70f7f5f3add.png)
+[Contexto 3](../../assets/originals/e32b0a0d1df1553b0379ca2bab2cbfc3218a9b7c47b31680301aa95fc7324c47.png)
+[Contexto 4](../../assets/originals/857a6a7439fac530c4b9b3e7844844ae3581c59a4840b86509197c7528ff3cc5.png)
+[Contexto 5](../../assets/originals/ac59e97f665ede612c37aabb49c9b656a8e25e0bb1522ceef052fb3cb94be896.png)
+[Contexto 6](../../assets/originals/41aad7d4a89109db9a5a9ac85bab211fc596e4a40a05b2bba0d751865bff9f3a.png)
+[Contexto 7](../../assets/originals/3b952b4af359945e64fbd7cfd8c91c78972860069c2ef9792043cefa2ef400d6.png)
+[Contexto 8](../../assets/originals/21ce230b99a72b4d8ef5bbd5fad3c75212b5e1699bd527b375c2d5472bdb292c.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/b501e682ca888e75aed9a4e9d43667913343c57f34fb62fab1728f0c037395bd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.28 11:11]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 50 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Gênero da Cruz, [2026.12.28 11:11]
+bom dia
+
+Lucaspedro, [2026.12.28 11:13]
+bom dia
+
+Guilherme, [2026.12.28 11:14]
+Bom dia família timi 🙌🏽
+
+João Olívio, [2026.12.28 11:14]
+bom dia
+
+Lim10H, [2026.12.28 11:15]
+Bom dia malta ☺️
+
+Oliveira, [2026.12.28 11:16]
+Bom dia
+
+Emanuel Q, [2026.12.28 11:17]
+Bom dia família TIMI... hoje descansamos as pernas... eh eh eh
+
+Sílvia Diogo, [2026.12.28 11:17]
+João
+Pedro
+Miguel
+Tiago
+André
+Rui
+Nuno
+Duarte
+Gonçalo
+Afonso
+Vasco
+Maria
+Ana
+Beatriz
+Catarina
+Santiago
+Inês
+Sofia
+Mariana
+Joana
+Teresa
+Matilde
+
+Sílvia Diogo, [2026.12.28 11:17]
+🎄 Parabéns aos membros premiados acima!
+
+Participaram ativamente na atividade de oferta de presentes de Natal, conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21ce230b99a72b4d8ef5bbd5fad3c75212b5e1699bd527b375c2d5472bdb292c.png)
+[Contexto 2](../../assets/originals/422046c068fc059dd2fbdda94145cc4f1a201fb78989b4cf11d2d73e4aba0191.png)
+[Contexto 3](../../assets/originals/5b69d2cc41985c97862e3a54fe426c162653270ee43aaab918be517a10ea1d57.png)
+[Contexto 4](../../assets/originals/515fa6598e525c96a2d75dd41714c87580632f0e8eaaf538a19a38055459d469.png)
+[Contexto 5](../../assets/originals/48b4e6f81b1853706bc07814b0625714ca6edb9a1631b4dce7fd8900170cbb8a.png)
+[Contexto 6](../../assets/originals/c364bc6bbfb9ea030884ab6b882df95358525f9f4ee81f0636e750ece5a5b7c8.png)
+[Contexto 7](../../assets/originals/baae6370929c3f5e9e3c825adfc1cb0aaea62ea74a8b0dac9f2f8c293ac85ef7.png)
+[Contexto 8](../../assets/originals/b501e682ca888e75aed9a4e9d43667913343c57f34fb62fab1728f0c037395bd.png)
+
