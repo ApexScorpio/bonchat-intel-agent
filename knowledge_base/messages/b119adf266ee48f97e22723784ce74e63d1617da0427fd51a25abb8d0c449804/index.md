@@ -4863,3 +4863,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/33951430d8506bb5a74321faafa19e8d544a322882d85a63a91131f2e59c267f.png)
 [Contexto 8](../../assets/originals/9942e9aa9299a34f034be967f2ff526114776060e8c230f2e598ccfec267c8ce.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/eb904f4a7cb1eb4791f6ae71a10893932db4511feb38cd667496be30d8337c6a.png)
+
+```text
+Cida, [2026.12.28 20:18]
+[ Foto ]
+
+Adjaksom, [2026.12.28 20:18]
+Boa noite famílias do  timi
+
+Aynara, [2026.12.28 20:18]
+Olá boa noite pessoal
+
+bruno Simeão, [2026.12.28 20:19]
+muito boa noite
+
+Humberto Apolinario, [2026.12.28 20:19]
+boa noite
+
+pedrini, [2026.12.28 20:19]
+boa noite
+
+Naysa, [2026.12.28 20:19]
+https://www.youtube.com/live/ZN6J6Oi68sE?is=lIVUztsAS71PYEwU
+
+Naysa, [2026.12.28 20:19]
+Tá tendo Live código na Live
+
+ARL &ALA&JP, [2026.12.28 20:19]
+está tendo reunião no timi No 19 com Alexey
+
+Naysa, [2026.12.28 20:19]
+230 pessoas e ele vai liberar outro código agora
+
+Avelina Cobn8, [2026.12.28 20:19]
+Boa noite família
+
+Sandra, [2026.12.28 20:20]
+Boa noite
+
+Vitalii, [2026.12.28 20:20]
+Boa noite Família
+
+Wlad Pires, [2026.12.28 20:20]
+Boa noite
+
+Jossh', [2026.12.28 20:21]
+épuisé le code en live
+
+Neves, [2026.12.28 20:21]
+opa
+
+Derick Mendes, [2026.12.28 20:22]
+Olá
+
+oliveira, [2026.12.28 20:22]
+Boa noite
+
+Vitalii, [2026.12.28 20:22]
+qual é código hoje?
+
+Pedro Tomas, [2026.12.28 20:23]
+já esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9942e9aa9299a34f034be967f2ff526114776060e8c230f2e598ccfec267c8ce.png)
+[Contexto 2](../../assets/originals/08c4624d207b7f944c6667824bdce741faa4ce263bfa1c86de7f46cb51c82154.png)
+[Contexto 3](../../assets/originals/44401e4700c94276e96e9cb82973d833ae6aa2315604526b7e096e19fb693e91.png)
+[Contexto 4](../../assets/originals/f75e00adfa3ea2ba50e4311f7e03aae95a106cba4d95c0ccb33f00e1bf161ea9.png)
+[Contexto 5](../../assets/originals/0f89ba1431ccdc5028cb3959afd36cbccbf0904b84e397eb68a5c1bd24a02050.png)
+[Contexto 6](../../assets/originals/0bb040ae4c6f3312b67451a6e6d211aac2fb46b20bf6bae65cab463fe50048dd.png)
+[Contexto 7](../../assets/originals/f6ac39ab1dabe2fa3095d200eb3a537b1b4eb302713303e80332248bfcf4f437.png)
+[Contexto 8](../../assets/originals/eb904f4a7cb1eb4791f6ae71a10893932db4511feb38cd667496be30d8337c6a.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/3b7ae2909cf57f2033160ec7082444da25258a8ce55ca9129453298c849b083f.png)
+
+```text
+Cida, [2026.12.28 20:14]
+É verdade! 👏👏👏👏👏
+
+João Victor, [2026.12.28 20:14]
+boa tarde a todos!!
+
+Vieira, [2026.12.28 20:14]
+boa noite
+
+Francisco, [2026.12.28 20:15]
+Boa noite malta
+
+Luis F., [2026.12.28 20:15]
+Boas
+
+Callifo, [2026.12.28 20:15]
+[ Foto ]
+
+Fevia, [2026.12.28 20:16]
+Boa-noite
+
+Cida, [2026.12.28 20:18]
+[ Foto ]
+
+Adjaksom, [2026.12.28 20:18]
+Boa noite famílias do  timi
+
+Aynara, [2026.12.28 20:18]
+Olá boa noite pessoal
+
+bruno Simeão, [2026.12.28 20:19]
+muito boa noite
+
+Humberto Apolinario, [2026.12.28 20:19]
+boa noite
+
+pedrini, [2026.12.28 20:19]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c746bc733e2cce162394e513005cc658731a4cfcccf176b68be0854b022fb99b.png)
+[Contexto 2](../../assets/originals/45a3054730879cffa28fbe05e4329e9a7abe053b8f466c4831efc06f91ad6f8d.png)
+[Contexto 3](../../assets/originals/1debfa958a5aa15b26bf506a0860f13dcb0b3ed362082ee0dae1fe5838a65125.png)
+[Contexto 4](../../assets/originals/acd5f66a03a8d874bedf432933ec7ba1d7a88be4df82aafc20d9d84b100ee7e1.png)
+[Contexto 5](../../assets/originals/67e07b592dcd629d2c80c963be3a1893be87a9529b0e1656d4220af8d76c6bf8.png)
+[Contexto 6](../../assets/originals/45dd98b83e0cc2c498b88d656c6b6719b719cdcaafbb388bbdec982fa9389caf.png)
+[Contexto 7](../../assets/originals/6ad04ab241ba9a22d0e29a6fd627b22cb075b17507c72b520b0a3841fd5d6cd9.png)
+[Contexto 8](../../assets/originals/3b7ae2909cf57f2033160ec7082444da25258a8ce55ca9129453298c849b083f.png)
+
