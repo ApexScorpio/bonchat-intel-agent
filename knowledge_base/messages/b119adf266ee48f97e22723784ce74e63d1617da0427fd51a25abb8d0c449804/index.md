@@ -553,3 +553,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fea7770254429dcd0d94c44161e7e5a536a9d9af8f2a90bd1553c64f413e84f8.png)
 [Contexto 8](../../assets/originals/ccfdd70080663f207748d854ca87a9267c0b374e19a0ffd65f64396c318010f9.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/716de0144605f0910da3377f47d2d73ac16b6bd5e496d138f8f65104dd883aa5.png)
+
+```text
+Monteiro, [2026.12.28 22:12]
+[ Foto ]
+
+Maria, [2026.12.28 22:13]
+[ Foto ]
+
+Andrea Bispo, [2026.12.28 22:13]
+[ Foto ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+
+Neves, [2026.12.28 22:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27d3223496f871bb5217bba01a7c8e1fe770f3cebefdc2d40e2390ab1bd0b5aa.png)
+[Contexto 2](../../assets/originals/323ab8667d4a2009bea3c99334f9d7baa04cecf505928c7d0b8087225c88e300.png)
+[Contexto 3](../../assets/originals/ecba0dd4c2b4a895ce53a0b17b2c6b67ed87ed0ac306717423b18538a8907660.png)
+[Contexto 4](../../assets/originals/a9d34cfc6b8bcf25ea8d997e12149c83e4029d9e4394fd8c137d6a4fbd1c2e41.png)
+[Contexto 5](../../assets/originals/9d144cb13239a8113246bcb559768db3d871a1c20668029bf07e45ac2156fac1.png)
+[Contexto 6](../../assets/originals/2df867b1ba85c234fb3eb4d3da5024dce193956e9dff1791815ba84c59bb46af.png)
+[Contexto 7](../../assets/originals/565c59b86aeb28713b1d9a98dc3d98a1d7948ab73f63a1a8f45fea3a092c4e37.png)
+[Contexto 8](../../assets/originals/a43c929fd1abe5382861622012804b6f340cee19a22fb44797f58b498f99c5fb.png)
+[Contexto 9](../../assets/originals/716de0144605f0910da3377f47d2d73ac16b6bd5e496d138f8f65104dd883aa5.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/2fa124a775b5145f0b9fc946dbc49252d2468ef597ef7ada52c60a88a4d87c90.png)
+
+```text
+Elaine, [2026.12.28 22:10]
+[ Foto ]
+
+Elaine, [2026.12.28 22:10]
+### 📈 Plano de Crescimento TIMI
+
+🥇 Elite S
+
+* 5 membros diretos L1 com equipamento T3 ou superior.
+
+* Recompensa: 780 USDT.
+
+* Bónus de apoio à equipa: até 1.000 USDT.
+
+👑 Elite SS
+
+* 5 membros diretos L1 com equipamento T4 ou superior.
+
+* Recompensa: 2.175 USDT.
+
+* Bónus de apoio à equipa: até 2.500 USDT.
+
+🎯 Objetivo: Crescer, desenvolver a equipa e ajudar os membros a criar as suas próprias equipas.
+
+Monteiro, [2026.12.28 22:12]
+[ Foto ]
+
+Maria, [2026.12.28 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/716de0144605f0910da3377f47d2d73ac16b6bd5e496d138f8f65104dd883aa5.png)
+[Contexto 2](../../assets/originals/ec3de619cc613ff497a7860a816abc62e99c4e0303544ae8068d7130eac587e7.png)
+[Contexto 3](../../assets/originals/f6210b28b8bcffe1b3a99f7f5be486076e27dca936925bde5fecdf0c12b20ba9.png)
+[Contexto 4](../../assets/originals/b96a4314ae8d19954c1c5c56fbe3116c589907ff1b33f80f63f4e0d57fadd13a.png)
+[Contexto 5](../../assets/originals/cc5202c8157fb9f53043ebeef110667a8788775c24feef1fa2d3b81afeaa0281.png)
+[Contexto 6](../../assets/originals/b9ad58e6e140c28863c6f3609ded00b2a1d4d0b624bed86057e51d7edabb933f.png)
+[Contexto 7](../../assets/originals/6c0c71a78c251d0b11544279aaa839903cf5ea890d8dac60405af3887f42dbab.png)
+[Contexto 8](../../assets/originals/3e7d72eb5dd49b71534f498ebb4332e5856266c45cc49c581301f7c20599378b.png)
+[Contexto 9](../../assets/originals/2fa124a775b5145f0b9fc946dbc49252d2468ef597ef7ada52c60a88a4d87c90.png)
+
