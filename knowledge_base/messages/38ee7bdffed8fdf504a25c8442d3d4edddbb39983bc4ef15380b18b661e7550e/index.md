@@ -21219,3 +21219,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/acb9b52c2ef349e4b3633a3bd6d1d3b7a1dd515f05f60c2980b42bd762e09a98.png)
 [Contexto 8](../../assets/originals/c1d073c49e9c72da8bd10a637520d8425717c114550c03b62a0a3317da1d4b28.png)
 
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/527d932ae7e65a5cc7c9da3fe4959fec336301454dd27ef400d8e7cb5549c341.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:51]
+Theodore, preciso de seu suporte.
+
+Duarte, [2026.12.28 11:51]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 11:51]
+[ Foto ]
+
+Duarte, [2026.12.28 11:51]
+[ Foto ]
+
+Carla Ventura, [2026.12.28 11:52]
+Bom dia TIMIANOS
+
+Duarte, [2026.12.28 11:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1d073c49e9c72da8bd10a637520d8425717c114550c03b62a0a3317da1d4b28.png)
+[Contexto 2](../../assets/originals/509841116cd15810ce6001256956721dada854d76cdc58db4656696823e51b92.png)
+[Contexto 3](../../assets/originals/88ee3ac840776daf10ca6cff84851930fd61cb843149e2c08ec163fbc0225980.png)
+[Contexto 4](../../assets/originals/76b6c155c931f300dc4a7be51c2d0688f0ce9b1d03e94c9f5143320a25e34213.png)
+[Contexto 5](../../assets/originals/ec02225926d68962c6c64ef1d2a9b3558bcf2b450b9cd184e87db82f1e73f859.png)
+[Contexto 6](../../assets/originals/1bcf7b209157c50efdc443d9dcd8e7ba41a4242d84fe2b428c1d4669d6463951.png)
+[Contexto 7](../../assets/originals/1bc2a759b67ffd9a1d9555f5a200c3243c23ef039a21414afd960dd83d97fcb9.png)
+[Contexto 8](../../assets/originals/527d932ae7e65a5cc7c9da3fe4959fec336301454dd27ef400d8e7cb5549c341.png)
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/93fc7e60ead1e85ed71637bbf5ad8589f8083918b06a67e663834b046b20f959.png)
+
+```text
+MrFrias, [2026.12.28 11:50]
+[ Foto ]
+
+Duarte, [2026.12.28 11:51]
+Sou o Duarte e hoje recrutei com sucesso 1 novo membro para a equipa
+
+💰 Nível de adesão do novo membro 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez 405 USDT
+Obteve 3 sorteios 30 USDT 200 USDT 100 USDT
+
+Recompensa acumulada de hoje 735 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+kelsonn, [2026.12.28 11:51]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.28 11:51]
+Theodore, preciso de seu suporte.
+
+Duarte, [2026.12.28 11:51]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 11:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/527d932ae7e65a5cc7c9da3fe4959fec336301454dd27ef400d8e7cb5549c341.png)
+[Contexto 2](../../assets/originals/448669bb116fb9e52d3afc97b7289acd726988fa933b178ba9f725a7f5c10576.png)
+[Contexto 3](../../assets/originals/eda66ae113ba790551c24272290b60438d274457812dfbe0e409cfd63464ce52.png)
+[Contexto 4](../../assets/originals/4500cbb42e5627847d0b1fce7cfd8e46e936e8bf7db753a832b2ddd3fc123147.png)
+[Contexto 5](../../assets/originals/af11c9b088db58ef4f4f9ee789fd4fee699ee6edebeaca9235468c01f8268a03.png)
+[Contexto 6](../../assets/originals/8663624910b0be5e3b0718df5b3390f229be74cdc274bdbf4000b46148602459.png)
+[Contexto 7](../../assets/originals/bbf8e5a46d194439ab91139828bbfa5199eb79efa8bf821f21a00763d722da6e.png)
+[Contexto 8](../../assets/originals/93fc7e60ead1e85ed71637bbf5ad8589f8083918b06a67e663834b046b20f959.png)
+
