@@ -21141,3 +21141,81 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/77cf1b48e3d054f6c21b10ac6b6e7c02a0f069056854eb025a9e1d0b683322d3.png)
 [Contexto 10](../../assets/originals/965ba336ac9b9e4fa56b275d1148a4a90d193d6c20c769c00b7078082a1dde96.png)
 
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/75f8d5d9f8296b5c95fbb9e391874a3cb8bb047cbe39a5d9e7f0478594ef77a0.png)
+
+```text
+Duarte, [2026.12.28 11:52]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 11:52]
+[ Foto ]
+
+Duarte, [2026.12.28 11:52]
+Gosto mesmo muito deste sorteio da TIMI 😀😀
+
+samir, [2026.12.28 11:54]
+obrigado
+
+Fénix Infinity, [2026.12.28 11:55]
+Bom dia.
+Claro que sim Iris.
+Já lhe enviei por WhatsApp.
+A quem precisar, disponha.
+👍🏻😉😘
+
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+
+Escolástica, [2026.12.28 11:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/965ba336ac9b9e4fa56b275d1148a4a90d193d6c20c769c00b7078082a1dde96.png)
+[Contexto 2](../../assets/originals/6e47de769493cff494676e6dac3bef90e1a8680c47efd2aaf16c09e94458e236.png)
+[Contexto 3](../../assets/originals/c9c6709867494ebc200775f02e0982f8b56041b8d3c89ca47394b878273b1dcc.png)
+[Contexto 4](../../assets/originals/5f9eba3d89174e9b1d63f0878486dbd1ed8341b25e3a4ef1f4b33c4d194b3ede.png)
+[Contexto 5](../../assets/originals/b21b8329b6742a97afb7101ab6e0234640b2c53596e71568ab43fb97e43658ae.png)
+[Contexto 6](../../assets/originals/a76c28de7dc9a15b06dbf1f92ae9a48d1cc7909cd6ca9539c072cf6c74855555.png)
+[Contexto 7](../../assets/originals/dd642102393002e336661b1bd3473477f404c1ca9db2169653d0cc4a3dc7aae6.png)
+[Contexto 8](../../assets/originals/75f8d5d9f8296b5c95fbb9e391874a3cb8bb047cbe39a5d9e7f0478594ef77a0.png)
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/c1d073c49e9c72da8bd10a637520d8425717c114550c03b62a0a3317da1d4b28.png)
+
+```text
+Fénix Infinity, [2026.12.28 11:51]
+[ Foto ]
+
+Duarte, [2026.12.28 11:51]
+[ Foto ]
+
+Carla Ventura, [2026.12.28 11:52]
+Bom dia TIMIANOS
+
+Duarte, [2026.12.28 11:52]
+[ Foto ]
+
+Fénix Infinity, [2026.12.28 11:52]
+[ Foto ]
+
+Duarte, [2026.12.28 11:52]
+Gosto mesmo muito deste sorteio da TIMI 😀😀
+
+samir, [2026.12.28 11:54]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75f8d5d9f8296b5c95fbb9e391874a3cb8bb047cbe39a5d9e7f0478594ef77a0.png)
+[Contexto 2](../../assets/originals/5f4e1e149c588601cd05075e4048a252b597eb4637c44b6130b67fd0882b131e.png)
+[Contexto 3](../../assets/originals/a1f7c7e18a2c1294fecee12298e38065a623b80c43eadae55d422753872885b7.png)
+[Contexto 4](../../assets/originals/5b5df653cf5f88a7b8c154634eaa79e7fa034778953ac1ad7d1a7e1ad08e4b53.png)
+[Contexto 5](../../assets/originals/9870c0ccde2ff345240bdb3e07fd391da91f0650f631a663b55a8ba28ca568b7.png)
+[Contexto 6](../../assets/originals/90c3011f77c7d226d826d98e240fbc59bbac9ff504d9d331f40d16c6a26f80f9.png)
+[Contexto 7](../../assets/originals/acb9b52c2ef349e4b3633a3bd6d1d3b7a1dd515f05f60c2980b42bd762e09a98.png)
+[Contexto 8](../../assets/originals/c1d073c49e9c72da8bd10a637520d8425717c114550c03b62a0a3317da1d4b28.png)
+
