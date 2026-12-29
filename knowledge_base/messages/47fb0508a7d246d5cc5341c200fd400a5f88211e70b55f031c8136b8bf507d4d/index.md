@@ -9014,3 +9014,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dccb49afb1f60f499b64d2f18794422cd28b44616f72989f72e164ff98c0ce4a.png)
 [Contexto 8](../../assets/originals/73d31d03ea2298091e69ee4f33b24cc13dde591b5c02d667bb020d69c19dd350.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/f44fc0357192796f4b835b4ac47fcdf7dba51068f2f87326773f10507052d05c.png)
+
+```text
+escobar, [2026.12.28 13:12]
+Mas o bonchat não permite mensagens privadas por iniciativa de utilizadores.
+
+Aldegunda, [2026.12.28 13:16]
+[ Foto ]
+
+MVale, [2026.12.28 13:16]
+[ Foto ]
+
+CarlosV, [2026.12.28 13:16]
+[ Foto ]
+
+Aldegunda, [2026.12.28 13:16]
+Carreguei 100 USDT para o meu amigo experimentar o equipamento T4 durante 3 dias.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ce417ddadf1caa4dda9d51f4b96f91c4e1c90e87a8f340730edf441deab949a.png)
+[Contexto 2](../../assets/originals/20b27d197f1700c22d60287596dbe818fdddd20d891d39dd57d785df6161be7b.png)
+[Contexto 3](../../assets/originals/3e57ee010c7ae9bd2a0895249c69d42efd0554c1702899e8c86ddb51e9fdf087.png)
+[Contexto 4](../../assets/originals/ab01e1f268da86287c245ef19e2d2c60bfbe34a93faa9fab4f0dd798c07d2292.png)
+[Contexto 5](../../assets/originals/890acd09e6e6badbc406b911e58b53578fce10738e41ec33af7599eba0c3a07f.png)
+[Contexto 6](../../assets/originals/2d63de048ca9e224a40e9e87f52ba72c87af1d45daf96db9295a21d5c596dd1c.png)
+[Contexto 7](../../assets/originals/663fffacc8e1824b4bae99eb0b22e277eb0fc43fdffdc3e644eab70f35683987.png)
+[Contexto 8](../../assets/originals/f44fc0357192796f4b835b4ac47fcdf7dba51068f2f87326773f10507052d05c.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/ea10a789f688dbedd68bbff0e6b6a6cd82715c6d841c9a5fae5f49f5d7e12d5b.png)
+
+```text
+Inácio, [2026.12.28 13:00]
+Sou o Inácio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Inácio, [2026.12.28 13:01]
+[ Foto ]
+
+Nadisonc7, [2026.12.28 13:01]
+bom dia
+
+bicicleta, [2026.12.28 13:05]
+Bonjour Çava? Gente olha na meus stores, o que tenho feito para nossa TIMI. @leonides_melo, professor Leonidesmelo YouTube. Obrigado 🙏 feliz natal
+
+Ediney007, [2026.12.28 13:05]
+boa tarde
+
+Licínio Carvalho, [2026.12.28 13:05]
+bom dia TIMI
+
+bicicleta, [2026.12.28 13:06]
+@prof.leonidesemelo5410 veja meus status e eventos TIMI Brasil
+
+escobar, [2026.12.28 13:12]
+Mas o bonchat não permite mensagens privadas por iniciativa de utilizadores.
+
+Aldegunda, [2026.12.28 13:16]
+[ Foto ]
+
+MVale, [2026.12.28 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f44fc0357192796f4b835b4ac47fcdf7dba51068f2f87326773f10507052d05c.png)
+[Contexto 2](../../assets/originals/d73c811e7fb7d8873f34f0e07be087e26da4982c6c38f074eaefc85870dd25ec.png)
+[Contexto 3](../../assets/originals/1353f28f83cde44810282cddc2e752f219adfa797764473713c1be590889b297.png)
+[Contexto 4](../../assets/originals/afd11375bcab193a2fb870acd382ba71f409fc09eb366747151d119c7351c40d.png)
+[Contexto 5](../../assets/originals/8acd69511cfd01d2d675f679d1f2c12ad0a02b6b62812692909f27f98f270b96.png)
+[Contexto 6](../../assets/originals/534a6bec9f96b6eece732c8063c89df261f53c7cf99884f1d4fc5be7caa5e204.png)
+[Contexto 7](../../assets/originals/43aa785b0884f96d391f26156784ad4244cc4c9848f25a70b79b4b22d9049bd6.png)
+[Contexto 8](../../assets/originals/ea10a789f688dbedd68bbff0e6b6a6cd82715c6d841c9a5fae5f49f5d7e12d5b.png)
+
