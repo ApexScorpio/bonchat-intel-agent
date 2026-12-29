@@ -6543,3 +6543,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/378b91951ed8d32038868009fbf3f8b91d6914c051ef4bef8f578eec36a4df49.png)
 [Contexto 8](../../assets/originals/04025eab60990fd274664b693630e6977b431d857ffc5184d5a951776635ed11.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/40a8653981a0db42d2ec56f69f00c754f5872557c8e4652616b6880e8e76f287.png)
+
+```text
+Tiago, [2026.12.28 18:43]
+[ Vídeo ]
+
+Tiago, [2026.12.28 18:43]
+Bar da Mara
+
+Nome: Bar da Mara/TIMI NO 1167
+
+Endereço Google: https://maps.app.goo.gl/WSxn5pDNhHWwabbT7
+
+Região: Brasil
+
+Júlia, [2026.12.28 18:45]
+O que disseste não está correto. As lojas parceiras da TIMI vão chegar em breve às 1300.
+
+Salvador, [2026.12.28 18:45]
+[ Foto ]
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Salvador, [2026.12.28 18:46]
+[ Foto ]
+
+Salvador, [2026.12.28 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04025eab60990fd274664b693630e6977b431d857ffc5184d5a951776635ed11.png)
+[Contexto 2](../../assets/originals/00a0ea5bd399d8de953648b1465d0218cb37eb3ea7ff2eeeb2d9d225975d592b.png)
+[Contexto 3](../../assets/originals/47b248acb0d59a57280a94c0cbbf2c43bc0966907aef57731172e37fa9fec0bf.png)
+[Contexto 4](../../assets/originals/5869f0006d73097a8c9015eec50ebd34fc1116462fd37ad3e9dc395b1308570b.png)
+[Contexto 5](../../assets/originals/04d1789db1a51d39f59cad7bb35e4c00230b36f0da59764f512e0950e81c48a5.png)
+[Contexto 6](../../assets/originals/750be460d5b91fa1904ae48f899053b6ed56d5d4c8bc5b2061d5781dd0217056.png)
+[Contexto 7](../../assets/originals/7e90e5646253afcb6194000c0beb3eed659c4d96a876765fdb4a964b387194c2.png)
+[Contexto 8](../../assets/originals/40a8653981a0db42d2ec56f69f00c754f5872557c8e4652616b6880e8e76f287.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/a2ea2c48c6f277a4e7539bae5396c924ae359b79857b2bccff8728ddc14c66f6.png)
+
+```text
+Tiago, [2026.12.28 18:41]
+Na verdade, todos têm oportunidade. A TIMI já tem atualmente mais de 1200 lojas parceiras, mas o objetivo da TIMI é chegar às 3000, por isso todos ainda têm oportunidade.
+
+Salvador, [2026.12.28 18:42]
+[ Foto ]
+
+Salvador, [2026.12.28 18:43]
+[ Foto ]
+
+Salvador, [2026.12.28 18:43]
+Agradeço a ajuda do gestor Alexey a minha equipa adicionou novamente um novo membro
+
+Tiago, [2026.12.28 18:43]
+[ Vídeo ]
+
+Tiago, [2026.12.28 18:43]
+Bar da Mara
+
+Nome: Bar da Mara/TIMI NO 1167
+
+Endereço Google: https://maps.app.goo.gl/WSxn5pDNhHWwabbT7
+
+Região: Brasil
+
+Júlia, [2026.12.28 18:45]
+O que disseste não está correto. As lojas parceiras da TIMI vão chegar em breve às 1300.
+
+Salvador, [2026.12.28 18:45]
+[ Foto ]
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40a8653981a0db42d2ec56f69f00c754f5872557c8e4652616b6880e8e76f287.png)
+[Contexto 2](../../assets/originals/502fab0ab6d01854ae3145e14d1dbc6c094ad129fc18e4ceddb09292be7be808.png)
+[Contexto 3](../../assets/originals/ebbc1a53be9c4f5b3d46ad6d1a19cc33d1a88f3b1ce8a09008e44804f35bfd58.png)
+[Contexto 4](../../assets/originals/b4b881035f0fcc97977ec6142dd2825ce62b58c7e86e0ef6c8f3030bd64e1c65.png)
+[Contexto 5](../../assets/originals/097dd4479bb3c6ae4d0774b9e471d60211d5576db50f5f671099aa974b6020bb.png)
+[Contexto 6](../../assets/originals/8ba5d63889b25fb80c5110cfaeeae054c6ed333a74430844094f49d42a91c01f.png)
+[Contexto 7](../../assets/originals/c3f81a02bd56792e8e7265b65006fdc33ff13f276553157eac3f97cfb5718d0d.png)
+[Contexto 8](../../assets/originals/508fe13d6d3c32620e58644e57a70340e15233c035d624597e7973606fa800b2.png)
+[Contexto 9](../../assets/originals/64f9e3e642470b2f316cef7ed9bcec795b67bde45a3abab80ff202194ad3ef59.png)
+[Contexto 10](../../assets/originals/a2ea2c48c6f277a4e7539bae5396c924ae359b79857b2bccff8728ddc14c66f6.png)
+
