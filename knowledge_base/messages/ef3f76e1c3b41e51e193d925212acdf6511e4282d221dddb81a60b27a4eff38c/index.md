@@ -1082,3 +1082,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d763eba049dc148d68747e454aba029c4436270fec900b10c125f69e718540f5.png)
 [Contexto 8](../../assets/originals/9efb583674d8f5b3b7ebcc8bf5112fb9890692e602a520eedcc0ee0f65d14f44.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/070a6566de7b2831faebd3ad3c2e794790e1ec4b02749b437f45317aa0eb2682.png)
+
+```text
+Marcos, [2026.12.28 15:50]
+[ Foto ]
+
+Otávio, [2026.12.28 15:59]
+[ Foto ]
+
+Eunice, [2026.12.28 16:45]
+[ Foto ]
+
+Cristina, [2026.12.28 16:51]
+código de resgate é em q número?
+
+Novo, [2026.12.28 16:54]
+123456 mas só podes fazer em dia útil
+
+Novo, [2026.12.28 16:54]
+Hoje a empresa está fechada só amanhã
+
+Cristina, [2026.12.28 16:59]
+ok
+
+Helena, [2026.12.28 17:02]
+[ Foto ]
+
+Nádia, [2026.12.28 17:17]
+[ Foto ]
+
+Nádia, [2026.12.28 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9efb583674d8f5b3b7ebcc8bf5112fb9890692e602a520eedcc0ee0f65d14f44.png)
+[Contexto 2](../../assets/originals/5b8fd13bb6eabea770c50653bb910a5520ffa36c90cd3cedd7ffe121b0e8adc8.png)
+[Contexto 3](../../assets/originals/589f032f678dcf20fca01dcf5655bcb68562250bf824abbab4762e9b470b89d4.png)
+[Contexto 4](../../assets/originals/69e2fec2a561d7372233cf6fbe05dc4086353f66df20c4b6f97104d03020eedf.png)
+[Contexto 5](../../assets/originals/0ec50f9b2656cd3aa66fa71b7bf12690b51ade08d4c2521ea22cec9c8eb34e41.png)
+[Contexto 6](../../assets/originals/57cddaf4e07d082db9381c097225cdae51e65012c8c1dfee2b562d65ec0efb1d.png)
+[Contexto 7](../../assets/originals/7bfb2c315f4a4dce915f835d88378a2ae74d3aa92daa8f8d2b00ffd3fcf99467.png)
+[Contexto 8](../../assets/originals/35434e4435460d5f5121149142590bd8fc657b29755ea8f4ee877efb57f5bd78.png)
+[Contexto 9](../../assets/originals/070a6566de7b2831faebd3ad3c2e794790e1ec4b02749b437f45317aa0eb2682.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/fbcd87fc94f02327b71828cd2ac4d945ca60117796d75409b7f85016f3b67b0a.png)
+
+```text
+Madalena, [2026.12.28 14:40]
+Investimento realizado com sucesso novamente.
+
+miss, [2026.12.28 15:18]
+[ Foto ]
+
+Moon Anika, [2026.12.28 15:18]
+Ajudei o meu amigo a preparar os USDT. Às 20h desta noite preparamo-nos para comprar o pacote de boas-vindas para novos membros.
+
+Moon Anika, [2026.12.28 15:19]
+[ Foto ]
+
+iris, [2026.12.28 15:22]
+codico de resgate sim apos breve reunião no grupo 8 ,as 16 horas.mas o código da bike so amanhã
+
+Francisco, [2026.12.28 15:32]
+[ Foto ]
+
+Francisco, [2026.12.28 15:32]
+Compra realizada com sucesso.
+
+Marcos, [2026.12.28 15:50]
+[ Foto ]
+
+Otávio, [2026.12.28 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/070a6566de7b2831faebd3ad3c2e794790e1ec4b02749b437f45317aa0eb2682.png)
+[Contexto 2](../../assets/originals/dd26a2ef9c47647bb4bc0e403ca1f6de71625d2dbb8e49e2c6491fe1acb290d3.png)
+[Contexto 3](../../assets/originals/d3dba17499b304e4f7004d6773df8e597302d7d2b7056145d6f98a08b084b9a5.png)
+[Contexto 4](../../assets/originals/eac8de17dbf61255c1c4c7efc13ee73fcf4cd918b559e132e588759592997e1b.png)
+[Contexto 5](../../assets/originals/b275de6d15602337ad2771449637d8307abb688779a125ee685a2affbecbbaf0.png)
+[Contexto 6](../../assets/originals/9f9ce0d8a24622a3a9b97c8d576437fe9baa26f290f72f3f016110f59cb97371.png)
+[Contexto 7](../../assets/originals/922b2cef055beeafa0d01b3256409cbb6f05231f1135040c175504ad986f430f.png)
+[Contexto 8](../../assets/originals/fbcd87fc94f02327b71828cd2ac4d945ca60117796d75409b7f85016f3b67b0a.png)
+
