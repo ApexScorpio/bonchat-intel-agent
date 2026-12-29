@@ -22773,3 +22773,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4de51938dcf75847e6702dc07877995d38ba086fdda31d135a0ae5dcea4c240b.png)
 [Contexto 8](../../assets/originals/697f3f7a887cdd0fd2cf5e4888fe42a1090a2f1fc4ffa796c5d87572a0519ac3.png)
 
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/baef53d476c674279d4174ce26769171354cb34176a6ecd613a0e5e9226fac95.png)
+
+```text
+António, [2026.12.28 11:05]
+Convidei com sucesso um segundo membro para a minha equipa
+
+António, [2026.12.28 11:05]
+[ Foto ]
+
+Sousa, [2026.12.28 11:06]
+Bom dia para toda a comunidade TIMI!
+
+Giovana, [2026.12.28 11:06]
+Bom dia!
+
+Tiago, [2026.12.28 11:07]
+Olá bom dia
+
+Lais Carvalho, [2026.12.28 11:07]
+Bom dia 
+Hoje tem código?
+
+Joel ferros, [2026.12.28 11:08]
+sim
+
+silva, [2026.12.28 11:08]
+sim
+
+Rafaela, [2026.12.28 11:08]
+Bom dia
+
+Pedro Santos, [2026.12.28 11:08]
+Acho que só Terça-feira, amanhã
+
+António, [2026.12.28 11:09]
+[ Foto ]
+
+silva, [2026.12.28 11:09]
+verdade dia 29 hoje tem código de resgate
+
+António, [2026.12.28 11:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/697f3f7a887cdd0fd2cf5e4888fe42a1090a2f1fc4ffa796c5d87572a0519ac3.png)
+[Contexto 2](../../assets/originals/a3cc9871e85a7e3bd7da4911ad4358fd99631223d24870a612160cc8993b98eb.png)
+[Contexto 3](../../assets/originals/4da8600a8f043152f791e31005e78718b0efbd86e09b659036a0c8bf29ba27bc.png)
+[Contexto 4](../../assets/originals/62fb012324faf6341cb987781db1f7b3b88a3fa1d01c6ab5d3e7220714e422f2.png)
+[Contexto 5](../../assets/originals/6adbc10c9d53072f0e6f080d4511cd15e5e69aee0dbf0f045998f144750c6a5f.png)
+[Contexto 6](../../assets/originals/88b079d709c591748a53830a499b557566de8a35c2d1a137b3038fcfa97b8352.png)
+[Contexto 7](../../assets/originals/acacc7bf65f985244028bc395b79e56bcb2fd0e7be6c81344e7a910e0d33faa4.png)
+[Contexto 8](../../assets/originals/baef53d476c674279d4174ce26769171354cb34176a6ecd613a0e5e9226fac95.png)
+
+## Bloco 436
+
+[Imagem de contexto](../../assets/originals/2e6f08ac3d77db67a21be89000e64a40c89c28c467a4d163b34dcc1695089a69.png)
+
+```text
+António, [2026.12.28 11:04]
+[ Foto ]
+
+António, [2026.12.28 11:04]
+[ Foto ]
+
+Joel ferros, [2026.12.28 11:04]
+bom dia
+
+Tiago, [2026.12.28 11:04]
+bom dia
+
+silva, [2026.12.28 11:05]
+bom dia
+
+António, [2026.12.28 11:05]
+Convidei com sucesso um segundo membro para a minha equipa
+
+António, [2026.12.28 11:05]
+[ Foto ]
+
+Sousa, [2026.12.28 11:06]
+Bom dia para toda a comunidade TIMI!
+
+Giovana, [2026.12.28 11:06]
+Bom dia!
+
+Tiago, [2026.12.28 11:07]
+Olá bom dia
+
+Lais Carvalho, [2026.12.28 11:07]
+Bom dia 
+Hoje tem código?
+
+Joel ferros, [2026.12.28 11:08]
+sim
+
+silva, [2026.12.28 11:08]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ca49fc94e22e8ed636a1987ba7f9851f6db531f76eb97cecac20be34e8952ff.png)
+[Contexto 2](../../assets/originals/b3b3ae13f5c5b480fc5fa177d97703d4b0d57a20f8c8ab0096b37bffd68caee5.png)
+[Contexto 3](../../assets/originals/62c2eb06777269f46d781a2d873a56585057a5d6d2ad1afc9b99008a3769e893.png)
+[Contexto 4](../../assets/originals/5731fb0b2982643af767321e5000c22ad69fb168ef7a064a844f619b577ec745.png)
+[Contexto 5](../../assets/originals/6ee45ae91bd4f7be5f655bce91182b8caf046bff67b8a940a4ced328efa08685.png)
+[Contexto 6](../../assets/originals/ef3e05a7fef28e58ed24dedc6169a51299738633badcd9f1860d7c3714bd12a2.png)
+[Contexto 7](../../assets/originals/fdcbff1ff05276e4dacd95da600bfadf77d279cea02eb831c36ac0684f6ee746.png)
+[Contexto 8](../../assets/originals/2e6f08ac3d77db67a21be89000e64a40c89c28c467a4d163b34dcc1695089a69.png)
+
