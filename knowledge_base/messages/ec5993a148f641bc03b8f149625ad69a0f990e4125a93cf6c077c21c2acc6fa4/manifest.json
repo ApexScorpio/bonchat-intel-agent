@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scan_key": "ec5993a148f641bc03b8f149625ad69a0f990e4125a93cf6c077c21c2acc6fa4",
+  "channel": "TIMI-NeWs",
+  "target_date": "2026-12-28",
+  "scan_since": "2026-12-28",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-29T01:27:50.842960",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-28"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "e6f466a1b635f4af487433d68ed810ce704e4d343d39eaf5361a0b2c9e3ec4f4",
+      "file": "blocks/e6f466a1b635f4af487433d68ed810ce704e4d343d39eaf5361a0b2c9e3ec4f4.json",
+      "raw_sha256": "a54501901cd3b660de7eb10bed673746dbf51dd6bb48ec447298ec2dc41ae8dd",
+      "frame_hash": "a14411c7679a3af35cf9cf040c28a880ccb8943a07d5fe82571e7870835568ff",
+      "context_frames": [
+        "a14411c7679a3af35cf9cf040c28a880ccb8943a07d5fe82571e7870835568ff"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "a14411c7679a3af35cf9cf040c28a880ccb8943a07d5fe82571e7870835568ff",
+      "original_sha256": "d659028fee13f21f2738482ce78e8c449e3ab525118c997a3263189834e99606",
+      "image": "knowledge_base/assets/originals/d659028fee13f21f2738482ce78e8c449e3ab525118c997a3263189834e99606.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
