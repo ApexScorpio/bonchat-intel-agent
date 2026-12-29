@@ -22340,3 +22340,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5fe846241cfb2cf363ba2f19cec1f912f34ddf1cc923968205024193f89437e.png)
 [Contexto 8](../../assets/originals/ec44f9d4d9e042d3408e17f4b2f4d522965cef5bd493962e107eedd74111ad58.png)
 
+## Bloco 427
+
+[Imagem de contexto](../../assets/originals/40a0a251d4f76d1771eaf6a745db0cfc7e99908db7f9346358c32a5851092346.png)
+
+```text
+TIMI, [2026.12.28 11:16]
+[ Foto ]
+
+TIMI, [2026.12.28 11:16]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+
+Emanuel Q, [2026.12.28 11:16]
+Bom dia família TIMI... hoje descansamos as pernas... eh eh eh
+
+andreia, [2026.12.28 11:16]
+Bom dia
+
+Nuno Figueiredo, [2026.12.28 11:17]
+Ele não é o único sem saber, e não é por não se estar atento ao grupo, existe muita informação no grupo para não falar nas centenas de mensagens que nada têm a ver com o grupo que depois faz com que a informação não chegue a todos da mesma forma.
+
+elizangela luz, [2026.12.28 11:18]
+Concordo, vamos ter atenção e cautela ao falar no grupo!
+
+Elsa, [2026.12.28 11:18]
+quando li "O período de férias definido pela empresa decorre de 24 a 28 de dezembro" também não estava certa se hoje ja haveria código.
+
+samir, [2026.12.28 11:18]
+bom dia, hoje ainda não vai ter codigo?
+são muitos dias mesmo.
+amanhã vai ter ?
+e depoia volta a parar no fim de ano?
+
+elizangela luz, [2026.12.28 11:19]
+Aqui está!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec44f9d4d9e042d3408e17f4b2f4d522965cef5bd493962e107eedd74111ad58.png)
+[Contexto 2](../../assets/originals/828505d28ceda8ba6ec9e462c76d985a390408aa445990b958ab7da9ccc0926d.png)
+[Contexto 3](../../assets/originals/bc1dac7f980e5da49461244088538e1007088e630b653768a917a106ef277ab5.png)
+[Contexto 4](../../assets/originals/0f8dee049eb28ce7d8ff0cc9066cd2617814e8d8412a0871e34be43c0c1d68f2.png)
+[Contexto 5](../../assets/originals/aded6f0ab82b15cd0451591f12c466402fd06d3d66378d7194ce8cc32d129cb3.png)
+[Contexto 6](../../assets/originals/df97ff37253c3bcdf70d89197f52da9b007bfed7d2f82e5fa67599f75b5fd22f.png)
+[Contexto 7](../../assets/originals/df247991a81dc84cbfa6aee9a6cc658bea5aedb5d7fea8536fef54034578fcf5.png)
+[Contexto 8](../../assets/originals/40a0a251d4f76d1771eaf6a745db0cfc7e99908db7f9346358c32a5851092346.png)
+
+## Bloco 428
+
+[Imagem de contexto](../../assets/originals/620a19f5463333fb752e2d6bbbf66bdab6a64b6c918d0aed5381812dd57a0b24.png)
+
+```text
+Lemis, [2026.12.28 11:16]
+Não tem só amanhã
+
+marcia, [2026.12.28 11:16]
+ou nao??
+
+Conceição, [2026.12.28 11:16]
+[ Foto ]
+
+Wilson junior, [2026.12.28 11:16]
+bom dia
+
+Elaine, [2026.12.28 11:16]
+Começa a pedalar no dispositivo a partir de amanhã, 29-12
+
+TIMI, [2026.12.28 11:16]
+[ Foto ]
+
+TIMI, [2026.12.28 11:16]
+🚨⚠️ TIMI a todos os parceiros: ⚠️🚨
+
+🚫 Não confiem em ninguém que, em nome da TIMI, vos peça dinheiro emprestado, especialmente aqueles que vos pedem dinheiro emprestado em nome da TIMI.
+
+🚫 Não confiem facilmente em ninguém que, em nome da TIMI, vos convide a investir ou vos peça para transferir fundos para outras plataformas.
+
+🚫 Tenham cuidado com quem recruta parceiros online. Não transfiram dinheiro nem façam remessas para estranhos, para evitar perdas desnecessárias.
+
+📸 Se alguém, em nome da TIMI ou dos seus gestores, vos pedir dinheiro emprestado, solicitar transferências ou tentar convencer-vos a investir noutro local, guardem as provas, façam capturas de ecrã e denunciem imediatamente ao vosso gestor.
+
+🛡 Esperamos que todos os parceiros deem grande importância à segurança, não só para protegerem os vossos fundos e dados pessoais, mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d10d57aa3e196d5ae91a4b9b13f1de9e2dfd6d5478e1297fd52963432aaf6634.png)
+[Contexto 2](../../assets/originals/ae45122aa7a5ec4e9cdaebe09f717e039550db35c8a39b638bc0a5ec8c8c1451.png)
+[Contexto 3](../../assets/originals/3e8efc71746a2da187a75f8bada484e1f7339c96d5c6f487a6eca9a576d60d23.png)
+[Contexto 4](../../assets/originals/864e1807f66d346ea2a902bfdfd23b22b39bc3e48bb37fcfa126f8bc83a57b55.png)
+[Contexto 5](../../assets/originals/1e6968ccb4286d7ea649bbaf829216b790f8a657d0d13af16633ee7e100e6690.png)
+[Contexto 6](../../assets/originals/949d2661e3b0fb9ad10d41d6535a4b854345575b45094acd17cb1b3b59641f02.png)
+[Contexto 7](../../assets/originals/1824d47f2b95e5eeabee2210c669652054e9d00a9971fd528d6f16c520d2be3f.png)
+[Contexto 8](../../assets/originals/620a19f5463333fb752e2d6bbbf66bdab6a64b6c918d0aed5381812dd57a0b24.png)
+
