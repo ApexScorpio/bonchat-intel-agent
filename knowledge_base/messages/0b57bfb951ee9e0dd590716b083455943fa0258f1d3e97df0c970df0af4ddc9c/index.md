@@ -1751,3 +1751,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/44c3d1c175d0ed0587e18edd04d86a6ce84d54524931debd929150b90ddf440e.png)
 [Contexto 8](../../assets/originals/b8dd65d7737ef8ef3d212ddd1f6f9b89a2ecf1a3565782d420c9cfae5a92e19a.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/2fe116f12376d4756b5162df7cbffd48d31c65d4971a8e62600f5f939ebe5d4d.png)
+
+```text
+Anna Sofia, [2026.12.29 21:28]
+você ganhou
+
+melo, [2026.12.29 21:28]
+0,7
+
+Neusa, [2026.12.29 21:28]
+0,42
+
+Aliona, [2026.12.29 21:28]
+obrigada Theodore
+
+Helenice, [2026.12.29 21:28]
+[ Foto ]
+
+Amaral, [2026.12.29 21:28]
+Obrigado
+
+Suely Domingues, [2026.12.29 21:28]
+Obrigado Theodore
+
+Elizângela 0linda, [2026.12.29 21:28]
+0.94
+
+Nunes, [2026.12.29 21:28]
+0.6
+
+Manoel, [2026.12.29 21:29]
+0,77
+
+Martina_Maia, [2026.12.29 21:29]
+0.3
+
+Sónia, [2026.12.29 21:29]
+Obrigada Theodore
+
+Sílvia Diogo, [2026.12.29 21:29]
+consegui 0,60 desta vez, da outra o telemóvel emburricou 🫣
+
+Machado, [2026.12.29 21:29]
+.84
+
+lauri, [2026.12.29 21:29]
+obrigada Theodore
+
+nunes, [2026.12.29 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8dd65d7737ef8ef3d212ddd1f6f9b89a2ecf1a3565782d420c9cfae5a92e19a.png)
+[Contexto 2](../../assets/originals/7f0e265328a165723fd80cca363329e7c21d0765a7df0754f40b95812d87143d.png)
+[Contexto 3](../../assets/originals/42701105a539bc56711e00b8ecd0204657bbd7f8ea3dd9e534f3a62f587dde76.png)
+[Contexto 4](../../assets/originals/869d8e6465b61b4b2a826349b5612ed3c2561fa461ac899d9ad4801f152901fd.png)
+[Contexto 5](../../assets/originals/9c752aa252ed3fb11e5c0bf6b102e5465e65bf2c2d9c2f403e0adfc85e30ff31.png)
+[Contexto 6](../../assets/originals/68ec830606e2208016446fe83cacd8151826689b4e7b3b1c428cf6b4ec8998b0.png)
+[Contexto 7](../../assets/originals/49534c5fc009902b90a51dce60d2f0fe94cd303c5930b5f92dcc7632abdfc889.png)
+[Contexto 8](../../assets/originals/2fe116f12376d4756b5162df7cbffd48d31c65d4971a8e62600f5f939ebe5d4d.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/b861454219976d1cd97b05b60c2de516658b4dd0f0478d8717990ba4b23ed5f7.png)
+
+```text
+iara isidro, [2026.12.29 21:28]
+tenho o 0.68
+
+Tatiane, [2026.12.29 21:28]
+esgotado
+
+Gilm12ferreira, [2026.12.29 21:28]
+0,69
+
+Pedro, [2026.12.29 21:28]
+printa e manda pra ele
+
+Issac Velozo, [2026.12.29 21:28]
+[ Foto ]
+
+fabiana, [2026.12.29 21:28]
+0.89
+
+Albertino Costa, [2026.12.29 21:28]
+0,86
+
+Dália Da Silva, [2026.12.29 21:28]
+0,09 😎
+
+Amaral, [2026.12.29 21:28]
+0.75
+
+Suely Domingues, [2026.12.29 21:28]
+0,89
+
+nunes, [2026.12.29 21:28]
+Obrigado Teodoro
+
+Andreia, [2026.12.29 21:28]
+0.45
+
+Anna Sofia, [2026.12.29 21:28]
+você ganhou
+
+melo, [2026.12.29 21:28]
+0,7
+
+Neusa, [2026.12.29 21:28]
+0,42
+
+Aliona, [2026.12.29 21:28]
+obrigada Theodore
+
+Helenice, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de7dc474b8739d58d5de0e50cea6e7df306f425034a78742d269f1ec7a0b1804.png)
+[Contexto 2](../../assets/originals/3ff66c75eadef6391ac0ff2479cd4699b933cc71f7d2b82b30f7674a29e97f0c.png)
+[Contexto 3](../../assets/originals/ec18de586d8b9625c2acb57127ec4d8dfef72f164447dbea94d394e4351c92c9.png)
+[Contexto 4](../../assets/originals/154b64e03c9386920a4dd154db12a626316add5079132cfe00e081c03047ab2b.png)
+[Contexto 5](../../assets/originals/b758532d8a7552aa997133bc17628786641f856c18cdade184593a68a8b12dd2.png)
+[Contexto 6](../../assets/originals/e4efc1f1ad1fa59ef3e3fbecae3efee81f9facee542f2aebbd00ca26ed3443fa.png)
+[Contexto 7](../../assets/originals/9aa0d3a4ffee94019265c23f69d6a14c8ee48fa91566dba81bd4623972fc04ca.png)
+[Contexto 8](../../assets/originals/b861454219976d1cd97b05b60c2de516658b4dd0f0478d8717990ba4b23ed5f7.png)
+
