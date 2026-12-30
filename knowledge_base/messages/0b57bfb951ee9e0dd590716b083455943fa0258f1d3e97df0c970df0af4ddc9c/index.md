@@ -2099,3 +2099,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b59d25af1534108a6cc00e21b10b70ac9b1e9a7117b5143882c387867eca2911.png)
 [Contexto 8](../../assets/originals/5a3b7888f227a4315cb7e7f7c274d5d24184a0989313e00592f44da5a2e3cfb6.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/740c46ada036a6869c2b2ec0af0f40b7c259f9411bad12744e5bf50d44d5eda6.png)
+
+```text
+iara isidro, [2026.12.29 21:27]
+[ Foto ]
+
+Lucas, [2026.12.29 21:28]
+0.39 obrigado
+
+Sandra de Sá Pereira, [2026.12.29 21:28]
+0,13
+
+iara isidro, [2026.12.29 21:28]
+0.68
+
+Pedro Azevedo, [2026.12.29 21:28]
+0.28
+
+carla, [2026.12.29 21:28]
+[ Foto ]
+
+lauri, [2026.12.29 21:28]
+0.32
+
+Priscila, [2026.12.29 21:28]
+0,6😔
+
+Marlon BRASIL, [2026.12.29 21:28]
+0,53
+
+António Matias, [2026.12.29 21:28]
+0.20
+
+jhordan, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a3b7888f227a4315cb7e7f7c274d5d24184a0989313e00592f44da5a2e3cfb6.png)
+[Contexto 2](../../assets/originals/6afc1d46eeb8a4ab11d157df0bf93a44004f66de8fafce8796378227dfa90af8.png)
+[Contexto 3](../../assets/originals/6257be61710cec7e47ef1b71df73a2f3440f31e0230a70f978e7f176e657242d.png)
+[Contexto 4](../../assets/originals/cdd03f7ea550fb3a1ba66b67d8ed6253f10fd865eddb23811a414206928e102e.png)
+[Contexto 5](../../assets/originals/88e64839ed90b00523acb7ef276aa9419570dd4973b3828091580e1bc0ed0574.png)
+[Contexto 6](../../assets/originals/b80338fc1df7c9d4afa6536d7659268d9d75719f153618414979f890e576b334.png)
+[Contexto 7](../../assets/originals/4426591ce0645bd8ffb39b362eda5ef16784943f1b5a7a4ee9e651b19d0a9b56.png)
+[Contexto 8](../../assets/originals/740c46ada036a6869c2b2ec0af0f40b7c259f9411bad12744e5bf50d44d5eda6.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/2a6a0b3fcd4b3d5cdc5559651dccd0f2c4392073e55aae8a1176be1b7186f86a.png)
+
+```text
+Gustavo henrique, [2026.12.29 21:27]
+[ Foto ]
+
+Anna Sofia, [2026.12.29 21:27]
+0.05
+
+Ediney007, [2026.12.29 21:27]
+69
+
+iara isidro, [2026.12.29 21:27]
+[ Foto ]
+
+Lucas, [2026.12.29 21:28]
+0.39 obrigado
+
+Sandra de Sá Pereira, [2026.12.29 21:28]
+0,13
+
+iara isidro, [2026.12.29 21:28]
+0.68
+
+Pedro Azevedo, [2026.12.29 21:28]
+0.28
+
+carla, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/740c46ada036a6869c2b2ec0af0f40b7c259f9411bad12744e5bf50d44d5eda6.png)
+[Contexto 2](../../assets/originals/1a90588c96959c7e98abcc2fc53157b7b0dae3e73dc01b48ab7eca10aadee092.png)
+[Contexto 3](../../assets/originals/5fdb4b022ba588cfbd64e748a6adc2f9db17f7439447db63334a176fc16afc80.png)
+[Contexto 4](../../assets/originals/db829975c5000d7c0507d585cdd35448a8905870126129d50604f39d4f626119.png)
+[Contexto 5](../../assets/originals/bf4e84adf093ea13009308931a356ff367a163c72146dc7fe9c43e1b363fb396.png)
+[Contexto 6](../../assets/originals/169af71e0d5c7a046303aacd3946331e2cddc1ce80480a524c7595bb6eb25af4.png)
+[Contexto 7](../../assets/originals/104e1b97a612f5fa678c9d4191126f317cc4655b38de4459dd4e4141cebed65e.png)
+[Contexto 8](../../assets/originals/2a6a0b3fcd4b3d5cdc5559651dccd0f2c4392073e55aae8a1176be1b7186f86a.png)
+
