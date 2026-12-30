@@ -1329,3 +1329,152 @@ precisas se inscrever em uma dessas: OKX, BINANCE, para transferir os seus rendi
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ab038b9151612ae475ab02c2b85d1dbb584cd008cb4b8dd28d292b93d562bdc8.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/8c3729b126a3164f2caaed8783c51e4769011a99cb1dd4e812005408eeffcb04.png)
+
+```text
+Francisco, [2026.12.29 21:50]
+👏🏻👏🏻
+
+Infante, [2026.12.29 21:54]
+[ Vídeo ]
+
+Aline, [2026.12.29 21:56]
+Olá, alguém sabe me informar o que é um endereço de carteira?
+
+António, [2026.12.29 21:56]
+boa noite
+
+Rivane, [2026.12.29 21:57]
+O endereço de carteira é uma identificação única da tua carteira digital, utilizada para receber e enviar criptomoedas, como USDT.
+
+Por exemplo:
+
+* É uma sequência de letras e números.
+
+* Funciona como um IBAN, mas para criptomoedas.
+
+* Cada carteira tem o seu próprio endereço.
+
+* Deve corresponder sempre à rede utilizada (por exemplo, BEP20 ou Polygon).
+
+Onde encontrar?
+
+Na Binance, KuCoin ou SafePal:
+
+* Entra na tua carteira.
+
+* Escolhe USDT.
+
+* Carrega em Receber (Deposit/Receive).
+
+* Seleciona a rede correta.
+
+* Copia o endereço apresentado.
+
+⚠️ Atenção: Nunca partilhes a tua palavra-passe ou frase de recuperação. E confirma sempre a rede antes de fazer uma transferência.
+
+Aline, [2026.12.29 21:58]
+Ok obrigada vou tentar encontrar
+
+Rivane, [2026.12.29 21:58]
+Precisa de ajuda é só pedir
+
+Rivane, [2026.12.29 21:59]
+É tal e qual fizeste na timi
+
+Rivane, [2026.12.29 21:59]
+Posso
+Enviar o passo a passo aqui
+
+Nana, [2026.12.29 21:59]
+precisas se inscrever em uma dessas: OKX, BINANCE, para transferir os seus rendimentos da Timi para uma dessas citadas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab038b9151612ae475ab02c2b85d1dbb584cd008cb4b8dd28d292b93d562bdc8.png)
+[Contexto 2](../../assets/originals/5059b44a2d77c86a23fd7afa384efcc9748d5f91b27f7107c597c11e873e1320.png)
+[Contexto 3](../../assets/originals/f1a8391ce4f78b4cf8972ac3465a352201b83fbda21231140783af033c710dd9.png)
+[Contexto 4](../../assets/originals/6938acecbaab708d867ae15197c74f1ff93c40798858f877b20a891c4d6fc6a2.png)
+[Contexto 5](../../assets/originals/63b185af053ee0bb551b7f566d8e86adb918b5a61dd4260f957e8ceab075629f.png)
+[Contexto 6](../../assets/originals/aa6634c40937caafbd4156f5774e02a5a6d61b9ff29f87acc5fa51f49d488198.png)
+[Contexto 7](../../assets/originals/45a0aa7d6c259d5b3164f1ef0f320c5b4a3ca088f5ca504031cdca5680d657d7.png)
+[Contexto 8](../../assets/originals/8c3729b126a3164f2caaed8783c51e4769011a99cb1dd4e812005408eeffcb04.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/a854ab0642562b7d936e17917c0bb084b4dd5cd7235d8598d77d31fb1f4fac4d.png)
+
+```text
+Vítor, [2026.12.29 21:47]
+Sou o Vítor e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4) e 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 195 USDT e 405 USDT
+
+Obtive 6 oportunidades de sorteio. Vou agora participar no sorteio; que Deus me ajude a ganhar o prémio máximo.
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alex Novais, [2026.12.29 21:47]
+Parabéns Vítor. Sucesso 🚀🚀❤️
+
+Joelma, [2026.12.29 21:48]
+[ Foto ]
+
+Alex Novais, [2026.12.29 21:49]
+Boa 🚀
+
+Francisco, [2026.12.29 21:50]
+👏🏻👏🏻
+
+Infante, [2026.12.29 21:54]
+[ Vídeo ]
+
+Aline, [2026.12.29 21:56]
+Olá, alguém sabe me informar o que é um endereço de carteira?
+
+António, [2026.12.29 21:56]
+boa noite
+
+Rivane, [2026.12.29 21:57]
+O endereço de carteira é uma identificação única da tua carteira digital, utilizada para receber e enviar criptomoedas, como USDT.
+
+Por exemplo:
+
+* É uma sequência de letras e números.
+
+* Funciona como um IBAN, mas para criptomoedas.
+
+* Cada carteira tem o seu próprio endereço.
+
+* Deve corresponder sempre à rede utilizada (por exemplo, BEP20 ou Polygon).
+
+Onde encontrar?
+
+Na Binance, KuCoin ou SafePal:
+
+* Entra na tua carteira.
+
+* Escolhe USDT.
+
+* Carrega em Receber (Deposit/Receive).
+
+* Seleciona a rede correta.
+
+* Copia o endereço apresentado.
+
+⚠️ Atenção: Nunca partilhes a tua palavra-passe ou frase de recuperação. E confirma sempre a rede antes de fazer uma transferência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c3729b126a3164f2caaed8783c51e4769011a99cb1dd4e812005408eeffcb04.png)
+[Contexto 2](../../assets/originals/b88046d9500c6b6b445fc8e86dda46d4a9befa72b701dd1528a1b656ffbdc747.png)
+[Contexto 3](../../assets/originals/745684c84d36dabbb8708309bcce20e96e2a8e6329475c72b452d4dd4c1958d3.png)
+[Contexto 4](../../assets/originals/df7f06a726ed21bb36ab5cdbf3f3bf693cf792aa312000ed87ba5e4e2e2128a6.png)
+[Contexto 5](../../assets/originals/09df11fb2cfa6f42e8e62a6f8bb96b42fc02093026aee6387588cfa020866f88.png)
+[Contexto 6](../../assets/originals/482b14612a0789d05574eb669d1fbf5a43e1e5718568dd53dbffd65bc8394278.png)
+[Contexto 7](../../assets/originals/bc05072ee19c3147e963a558044415bbf42955b80a73507c4cd89d873b2880b9.png)
+[Contexto 8](../../assets/originals/a854ab0642562b7d936e17917c0bb084b4dd5cd7235d8598d77d31fb1f4fac4d.png)
+
