@@ -1882,3 +1882,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9aa0d3a4ffee94019265c23f69d6a14c8ee48fa91566dba81bd4623972fc04ca.png)
 [Contexto 8](../../assets/originals/b861454219976d1cd97b05b60c2de516658b4dd0f0478d8717990ba4b23ed5f7.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/f658a8376f2eae1f3304669bb6e7935903b3c87052bc82902eb00ba1053d6d0d.png)
+
+```text
+Jacyra Sebastião, [2026.12.29 21:28]
+[ Foto ]
+
+renato, [2026.12.29 21:28]
+0.7
+
+…., [2026.12.29 21:28]
+👏🏻👏🏻👏🏻
+
+Joana, [2026.12.29 21:28]
+0.02
+
+Josiana, [2026.12.29 21:28]
+0.94
+
+Aliona, [2026.12.29 21:28]
+0.62
+
+Radu, [2026.12.29 21:28]
+41
+
+Lucília, [2026.12.29 21:28]
+0,5
+
+iara isidro, [2026.12.29 21:28]
+tenho o 0.68
+
+Tatiane, [2026.12.29 21:28]
+esgotado
+
+Gilm12ferreira, [2026.12.29 21:28]
+0,69
+
+Pedro, [2026.12.29 21:28]
+printa e manda pra ele
+
+Issac Velozo, [2026.12.29 21:28]
+[ Foto ]
+
+fabiana, [2026.12.29 21:28]
+0.89
+
+Albertino Costa, [2026.12.29 21:28]
+0,86
+
+Dália Da Silva, [2026.12.29 21:28]
+0,09 😎
+
+Amaral, [2026.12.29 21:28]
+0.75
+
+Suely Domingues, [2026.12.29 21:28]
+0,89
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b861454219976d1cd97b05b60c2de516658b4dd0f0478d8717990ba4b23ed5f7.png)
+[Contexto 2](../../assets/originals/8d30eae21bc235b6001d8d4a5d82c1bdf37aa714dad55c7af1a5fbb188caf6a0.png)
+[Contexto 3](../../assets/originals/c0a8b0f27708d26e3bd6164b8f1ad9b95c2c972292191b63bc92a67971f16016.png)
+[Contexto 4](../../assets/originals/8a01984302604b2aafeb08cb706548d987e0b9864e153d87f7c45f4d64ab6aaf.png)
+[Contexto 5](../../assets/originals/c4af56b5a13963285514bc59aba4650b9288f8e5c5260638a36abf6aa24a2548.png)
+[Contexto 6](../../assets/originals/88d89262b0d6a49a8cb854c5cd121155d8cca5bb94d5e99bff1f63ef90b6f598.png)
+[Contexto 7](../../assets/originals/081d4f7f8de6cdcd7118128eacfb6393f9b0554de4eabfec2c68011b6fde7979.png)
+[Contexto 8](../../assets/originals/f658a8376f2eae1f3304669bb6e7935903b3c87052bc82902eb00ba1053d6d0d.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/aba7f855328629b884bc54b75ee17a441186cf39130b328df99a973580a9f580.png)
+
+```text
+Sandy, [2026.12.29 21:28]
+carregue na imagem e tem uma seta em baixo. carregue nessa seta para guardar a imagem
+
+Natalya 🌺, [2026.12.29 21:28]
+1.0
+
+Irailde, [2026.12.29 21:28]
+0,84.
+
+Ivonice, [2026.12.29 21:28]
+0.49
+
+Elly, [2026.12.29 21:28]
+o.66
+
+Gustavo henrique, [2026.12.29 21:28]
+0.85
+
+YARA VARELA, [2026.12.29 21:28]
+0.22
+
+Dulce, [2026.12.29 21:28]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.29 21:28]
+[ Foto ]
+
+renato, [2026.12.29 21:28]
+0.7
+
+…., [2026.12.29 21:28]
+👏🏻👏🏻👏🏻
+
+Joana, [2026.12.29 21:28]
+0.02
+
+Josiana, [2026.12.29 21:28]
+0.94
+
+Aliona, [2026.12.29 21:28]
+0.62
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c565d996c5c0f046277cf9561f9d5151cb931fb4f051391dc01773d980355e2a.png)
+[Contexto 2](../../assets/originals/6283628e9efdfafb88099e60949e6b39b21100a7e38f97ee635d08b51c174640.png)
+[Contexto 3](../../assets/originals/777cc021aed9f86a87764b402979516bdf84da4760c8f1e10390d8c0c91eda11.png)
+[Contexto 4](../../assets/originals/d4480522edecfaab7efa2468f0e3ce9074910422c692018f355c833085ae26fd.png)
+[Contexto 5](../../assets/originals/a8af07ff3e4aac8eed442213a53094a6edb88b1f8974dfd6c155e8aa02c78208.png)
+[Contexto 6](../../assets/originals/4e465044901c9172e867622727a7c2721b5ddef0ab3d864972d8f326138ec249.png)
+[Contexto 7](../../assets/originals/d5fae3b7c6befcf687d34d45e85e8f4a89aa2bd787b677abfbf94dfec0e88fb7.png)
+[Contexto 8](../../assets/originals/aba7f855328629b884bc54b75ee17a441186cf39130b328df99a973580a9f580.png)
+
