@@ -49,6 +49,7 @@ def _hidden_subprocess_kwargs(*, with_input: bool = False) -> dict:
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 KEYSTREAM_CACHE_PATH = BASE_DIR / "data" / "leveldb_keystreams.json"
+GROUP_NAMES_CACHE_PATH = BASE_DIR / "data" / "leveldb_group_names.json"
 DEFAULT_OUT_ROOT = Path(r"D:\BonChatIntel\leveldb_exports")
 
 # Known BonChat Windows desktop profiles (paths are read-only)
@@ -74,6 +75,65 @@ KNOWN_PEER_IDS = [
     "u969319143149_1785856798989",  # Equipa de Agentes de Elite da TIMI
     "u921949228821_1794423945649",  # TIMI Mall
 ]
+
+KNOWN_GROUP_NAMES: dict[str, str] = {
+    "u952897361356_1767537397460": "TIMI-68",
+    "u969319143149_1767533208123": "TIMI--NO.08",
+    "u952897361356_1772902430621": "Theodore.Grupo de Agentes20",
+    "u969319143149_1785856798989": "Equipa de Agentes de Elite da TIMI",
+    "u952897361356_1795636445031": "Parceiro sénior.",
+    "u921949228821_1794423945649": "TIMI Mall",
+    "u969319143149_1767703044358": "TIMI-NeWs",
+}
+
+
+def _load_group_names_cache(cache_path: Path = GROUP_NAMES_CACHE_PATH) -> dict[str, str]:
+    if not cache_path.is_file():
+        return {}
+    try:
+        data = json.loads(cache_path.read_text(encoding="utf-8"))
+        return {str(k): str(v) for k, v in data.items() if isinstance(k, str) and isinstance(v, str) and v.strip()}
+    except Exception:
+        return {}
+
+
+def _save_group_names_cache(mapping: dict[str, str], cache_path: Path = GROUP_NAMES_CACHE_PATH) -> None:
+    try:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = cache_path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(mapping, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, cache_path)
+    except Exception:
+        pass
+
+
+def reconcile_record_names(
+    records: list[dict],
+    all_groups: dict[str, str],
+    all_users: dict[str, str],
+    all_remarks: dict[str, str],
+    cached_group_names: dict[str, str] | None = None,
+) -> None:
+    """Resolve group_name and author consistently across all merged profiles."""
+    cached = cached_group_names or {}
+    for rec in records:
+        pid = str(rec.get("peer_id") or "")
+        if pid in all_groups:
+            rec["group_name"] = all_groups[pid]
+        elif pid in KNOWN_GROUP_NAMES:
+            rec["group_name"] = KNOWN_GROUP_NAMES[pid]
+        elif pid in cached:
+            rec["group_name"] = cached[pid]
+        elif pid in all_remarks:
+            rec["group_name"] = all_remarks[pid]
+        elif pid in all_users:
+            rec["group_name"] = f"DM: {all_users[pid]}"
+        elif not rec.get("group_name"):
+            rec["group_name"] = pid
+
+        sid = str(rec.get("src_id") or "")
+        if sid:
+            rec["author"] = all_remarks.get(sid) or all_users.get(sid) or rec.get("author") or sid
 
 CANONICAL_GROUPS = [
     "TIMI-68",
@@ -1598,6 +1658,16 @@ def extract_day(
         })
 
     all_records = list(merged_records.values())
+    cached_group_names = _load_group_names_cache()
+    if all_groups:
+        merged_gcache = dict(cached_group_names)
+        for gid, gnm in all_groups.items():
+            if gnm and not str(gnm).startswith("u"):
+                merged_gcache[str(gid)] = str(gnm)
+        if merged_gcache != cached_group_names:
+            _save_group_names_cache(merged_gcache)
+            cached_group_names = merged_gcache
+    reconcile_record_names(all_records, all_groups, all_users, all_remarks, cached_group_names)
     out_dir = out_root / target_date_str
     out_dir.mkdir(parents=True, exist_ok=True)
     media_dir = out_dir / "media"

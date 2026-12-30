@@ -235,6 +235,26 @@ class LevelDBExtractorTests(unittest.TestCase):
             self.assertEqual(stats2["from_https"], 0)
             self.assertEqual(stats2["failed"], 0)
 
+    def test_reconcile_record_names_merges_known_canonical_groups(self):
+        records = [
+            {"peer_id": "u921949228821_1794423945649", "group_name": "u921949228821_1794423945649", "src_id": "u1", "author": "u1"},
+            {"peer_id": "u969319143149_1785856798989", "group_name": "u969319143149_1785856798989", "src_id": "u2", "author": "u2"},
+            {"peer_id": "u_custom_grp", "group_name": "u_custom_grp", "src_id": "u3", "author": "u3"},
+        ]
+        lx.reconcile_record_names(
+            records,
+            all_groups={},
+            all_users={"u1": "Alice"},
+            all_remarks={"u2": "Bob"},
+            cached_group_names={"u_custom_grp": "Grupo Cached"},
+        )
+        self.assertEqual(records[0]["group_name"], "TIMI Mall")
+        self.assertEqual(records[0]["author"], "Alice")
+        self.assertEqual(records[1]["group_name"], "Equipa de Agentes de Elite da TIMI")
+        self.assertEqual(records[1]["author"], "Bob")
+        self.assertEqual(records[2]["group_name"], "Grupo Cached")
+        self.assertEqual(records[2]["author"], "u3")
+
 
 if __name__ == "__main__":
     unittest.main()
