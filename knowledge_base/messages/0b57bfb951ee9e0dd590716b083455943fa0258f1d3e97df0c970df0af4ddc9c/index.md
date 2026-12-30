@@ -5849,3 +5849,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/179fd35c107405e021a146127fd01323f19d698096f19c19d59b6f37e9b3a21a.png)
 [Contexto 8](../../assets/originals/6de7fa99ffac0d828df231aa0a123dfddb1cea24a7b91156fb8bb38a3e79bb41.png)
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/304c0f371b8757466584d9ee392f4ccee4f5d4abc344745514327fb96669064c.png)
+
+```text
+Fernanda, [2026.12.29 21:15]
+sim
+
+Suely Domingues, [2026.12.29 21:15]
+sim
+
+mariana, [2026.12.29 21:15]
+sim
+
+lauri, [2026.12.29 21:15]
+mmm
+
+bi, [2026.12.29 21:15]
+Sim
+
+Natalya 🌺, [2026.12.29 21:15]
+Sim
+
+Denis Cabral, [2026.12.29 21:15]
+vacilei 🤦‍♂️ o leite ia virar 🤷‍♂️ 😞🤪
+
+Hélio, [2026.12.29 21:15]
+sim
+
+Josiana, [2026.12.29 21:15]
+qual subsídio não sei de nada ainda
+
+Albertino Costa, [2026.12.29 21:15]
+sim
+
+Said Ali, [2026.12.29 21:15]
+Sim
+
+Ketiene, [2026.12.29 21:15]
+Sim
+
+Adaisa, [2026.12.29 21:15]
+sim
+
+Elly, [2026.12.29 21:15]
+temos sim
+
+Ion Ursu, [2026.12.29 21:15]
+sim
+
+Maria Soares, [2026.12.29 21:15]
+sim
+
+Joao Ursu, [2026.12.29 21:15]
+ok
+
+roxana montes, [2026.12.29 21:15]
+Sim
+
+Arlinda, [2026.12.29 21:15]
+sim
+
+Ediney007, [2026.12.29 21:15]
+sim
+
+nuñez, [2026.12.29 21:15]
+sim
+
+Nini, [2026.12.29 21:15]
+sim
+
+Vânia, [2026.12.29 21:15]
+N sei sobre esse subsídio
+
+miguel silva, [2026.12.29 21:15]
+sim
+
+Andreia Baron, [2026.12.29 21:15]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6de7fa99ffac0d828df231aa0a123dfddb1cea24a7b91156fb8bb38a3e79bb41.png)
+[Contexto 2](../../assets/originals/b7a759fe0f6e04b2d49110063ab39edd73503311a88108e426874bafd3d4d590.png)
+[Contexto 3](../../assets/originals/04864e79fa13258c5da3449d13373fc0bee6b176c2b8036c327ba25d856beb79.png)
+[Contexto 4](../../assets/originals/bba78b026a1af75456eff72e86666d9df9ef1d4ede790e2cab5899785259c287.png)
+[Contexto 5](../../assets/originals/76b1385804714405ceeb2c712eb090572992050bc2be91e14fe7abfb74187061.png)
+[Contexto 6](../../assets/originals/afeb446a84a3e2ad3e89c4d10f4b67852667c77a929d66193c0488d841d4d4dc.png)
+[Contexto 7](../../assets/originals/49ecae18a1b06a89eeab1b3921621cedf41c2847017245de2bca6acbe009b579.png)
+[Contexto 8](../../assets/originals/304c0f371b8757466584d9ee392f4ccee4f5d4abc344745514327fb96669064c.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/a687336e167edcb18e59962bf4f7ce56321d9292a4be780db8fb929fdb502ea0.png)
+
+```text
+xenia, [2026.12.29 21:15]
+Sim
+
+Amaral, [2026.12.29 21:15]
+Sim
+
+Maria Soares, [2026.12.29 21:15]
+obrigada
+
+renato, [2026.12.29 21:15]
+Sim
+
+Sandra de Sá Pereira, [2026.12.29 21:15]
+Esgotado
+
+Max, [2026.12.29 21:15]
+nao
+
+Angela Sousa, [2026.12.29 21:15]
+Eu
+
+Daisy, [2026.12.29 21:15]
+Sim
+
+Abril, [2026.12.29 21:15]
+sim
+
+Priscila, [2026.12.29 21:15]
+sim
+
+Ligia, [2026.12.29 21:15]
+sim
+
+luiza, [2026.12.29 21:15]
+tenho
+
+armelys, [2026.12.29 21:15]
+Sim
+
+Fernanda, [2026.12.29 21:15]
+sim
+
+Suely Domingues, [2026.12.29 21:15]
+sim
+
+mariana, [2026.12.29 21:15]
+sim
+
+lauri, [2026.12.29 21:15]
+mmm
+
+bi, [2026.12.29 21:15]
+Sim
+
+Natalya 🌺, [2026.12.29 21:15]
+Sim
+
+Denis Cabral, [2026.12.29 21:15]
+vacilei 🤦‍♂️ o leite ia virar 🤷‍♂️ 😞🤪
+
+Hélio, [2026.12.29 21:15]
+sim
+
+Josiana, [2026.12.29 21:15]
+qual subsídio não sei de nada ainda
+
+Albertino Costa, [2026.12.29 21:15]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8118a4f099a7217b3ec5981b74ef0a8a2c1ee40644f78ffc3756b540079b97e8.png)
+[Contexto 2](../../assets/originals/088f63e640b1c06fc7a9fd1e5693a52402fabb624f80f477ffbbd1bfbc565890.png)
+[Contexto 3](../../assets/originals/a02d349e62bee71dcec86713148fcc00a6e2cf570f7a67abedd68881bc1650d4.png)
+[Contexto 4](../../assets/originals/5904b6651c1d77acb8103b97764ec090cc48d8cfd8b90344c61966d837f5de84.png)
+[Contexto 5](../../assets/originals/524b92e797f8ccc9f31cf418e0768b0bc32709a9d8815fc41fd6ade61277abf2.png)
+[Contexto 6](../../assets/originals/860618de74540ea700d77d09ddf41a4b620072c4b13c93767fffc80f78b44239.png)
+[Contexto 7](../../assets/originals/0d245f10495bf5c4dacab8c783b6fc17c30c2a09fcaf452946cccf52d32b7893.png)
+[Contexto 8](../../assets/originals/a687336e167edcb18e59962bf4f7ce56321d9292a4be780db8fb929fdb502ea0.png)
+
