@@ -5964,3 +5964,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fff9a652e8b5bbcaeca880b3039a84feb08bb9ebea2d3d4bc03d37ef2bc3f658.png)
 [Contexto 8](../../assets/originals/bd79a5c5f1208c009e0e404234e19e9f63e3fef4fd99b766dd31b305b904e666.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/8fbeea6bd39fa09732cf3dbdc411f3ec990f81314e10ee2299f5555b0f3d7be8.png)
+
+```text
+Marcelo C, [2026.12.29 20:17]
+[ Foto ]
+
+Marcelo C, [2026.12.29 20:17]
+boa noite hoje consegui meu 1 membro
+
+TIMI, [2026.12.29 20:17]
+[ Vídeo ]
+
+TIMI, [2026.12.29 20:17]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+Mauro Silva, [2026.12.29 20:17]
+[ Foto ]
+
+Mauro Silva, [2026.12.29 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e8849d31784f7f36989e3e4d00c39dd6fd56e7fa818c6072e9a3a33c27a6ab7.png)
+[Contexto 2](../../assets/originals/6e83421824ab5d6e38f786c2a4bd4fb5962e40326978cb1e90338dcd17eeaf42.png)
+[Contexto 3](../../assets/originals/6ad49fe5f591e316dfc6c968a53c4c7717520db9d27e5ae933a07bd6528fb328.png)
+[Contexto 4](../../assets/originals/fbf0d6de3a6ecc7f4787a55237d6a7eeb57e6a2d07b5e046c8e2e1a915cf8b8c.png)
+[Contexto 5](../../assets/originals/40aa379092d5605e9380ce65a7042be0312d705a8a8f523780e633179c8a5773.png)
+[Contexto 6](../../assets/originals/4678002661228823be23a833dfeda1f66684a063b263a068e4fab8d798d92f9b.png)
+[Contexto 7](../../assets/originals/cbe75ccdc3a230b8558d0284a7a7e7948f7040a77029525aea09e7dc58897f86.png)
+[Contexto 8](../../assets/originals/8fbeea6bd39fa09732cf3dbdc411f3ec990f81314e10ee2299f5555b0f3d7be8.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/83919b9b6c9656625f618c7aa612e92854a3139232f19579d25f997f125e0f65.png)
+
+```text
+barata, [2026.12.29 20:13]
+Não sabem ler ! Ou é cego😃😭😳😳🤣🤣
+
+Fabiano, [2026.12.29 20:13]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Lilly, [2026.12.29 20:13]
+Gente sem noção, é só lê as mensagens anteriores que vai ver que não é para dá boa noite ou saudações…..
+
+barata, [2026.12.29 20:13]
+🙏🙏🙏🙏
+
+Edgar, [2026.12.29 20:14]
+pois mas não adianta daqui a pouco e tudo a dizer isso novamente
+
+Irlla Magalhães, [2026.12.29 20:16]
+oh dona Barata, vai com calma aí 😁
+
+Marcelo C, [2026.12.29 20:17]
+[ Foto ]
+
+Marcelo C, [2026.12.29 20:17]
+boa noite hoje consegui meu 1 membro
+
+TIMI, [2026.12.29 20:17]
+[ Vídeo ]
+
+TIMI, [2026.12.29 20:17]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fbeea6bd39fa09732cf3dbdc411f3ec990f81314e10ee2299f5555b0f3d7be8.png)
+[Contexto 2](../../assets/originals/d24b90d526f1894152e847c214927968b0122f0b54b6fca8c6550c456bc34858.png)
+[Contexto 3](../../assets/originals/cba4118e7e3bb7d91a1e8a371b8ce119f35f025a4c1be8f8d2173d97fd3c7262.png)
+[Contexto 4](../../assets/originals/b86ac4fe695370a218df7e869579229b5e155e9e79f5888fb9edf0c031af9e8a.png)
+[Contexto 5](../../assets/originals/7bf6efcb2cd4f3e5773e51e8097b6d082149680d7ac2bbd001652e8ce005d880.png)
+[Contexto 6](../../assets/originals/a7aa85682ce02829d2de3d3578cb5d843d52cbba93eda9a3d435286342654581.png)
+[Contexto 7](../../assets/originals/a9ead1dac89e19511813aeeea68cfaf7787cd455f9fc67edab33b03b9e11f9e1.png)
+[Contexto 8](../../assets/originals/83919b9b6c9656625f618c7aa612e92854a3139232f19579d25f997f125e0f65.png)
+
