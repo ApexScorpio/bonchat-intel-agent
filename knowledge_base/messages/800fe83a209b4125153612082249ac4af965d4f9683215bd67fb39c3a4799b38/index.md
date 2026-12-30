@@ -1457,3 +1457,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5a125bb5eb937ea7e212187ac85663d8d8d4a345ff0f2e7801c2edbd04ea69e0.png)
 [Contexto 8](../../assets/originals/7e4d24fa8155aec48fbc78ce77a47f8eec05c09577ad5c6c182cac3edcfab85d.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/a0787d96def24a0cac3543156ce501d7d224290c94171e996ee3fae590d97049.png)
+
+```text
+Elsa, [2026.12.29 17:04]
+[ Vídeo ]
+
+António Gomes, [2026.12.29 17:21]
+A TIMI, CRESCER EM EQUIPA VALE MUITO MAIS! 🚀
+
+Acabou de chegar um novo plano de crescimento com duas categorias exclusivas: Elite S e Elite SS — pensadas para recompensar quem lidera e ajuda os seus parceiros a evoluir.
+
+🔹 Elite S: forma uma equipa com 5 membros L1 (cada um com equipamento T3 ou superior) e recebe uma recompensa total de 780 USDT.
+
+🔹 Elite SS: com 5 parceiros L1 a adquirirem equipamentos T4 ou superior, a recompensa total sobe para 2.175 USDT!
+
+E não fica por aqui: ainda ganhas bónus extras de apoio sempre que ajudas a tua equipa a expandir-se e a formar os seus próprios grupos.
+
+Aqui, o sucesso não se constrói sozinho — quanto mais apoias os outros a crescer, maiores são os teus resultados.
+
+António Gomes, [2026.12.29 17:21]
+[ Vídeo ]
+
+António Gomes, [2026.12.29 17:22]
+[ Foto ]
+
+Elaine, [2026.12.29 17:26]
+No meio do corre-corre do Final de Ano, consegui entregar as prendas de Natal.
+
+Elaine, [2026.12.29 17:26]
+[ Foto ]
+
+Elaine, [2026.12.29 17:26]
+[ Foto ]
+
+Elaine, [2026.12.29 17:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e4d24fa8155aec48fbc78ce77a47f8eec05c09577ad5c6c182cac3edcfab85d.png)
+[Contexto 2](../../assets/originals/3374af36c35d2ccd46a4ad279adbcc412cbcc0a53a776072c2ce4574f2a7b8f3.png)
+[Contexto 3](../../assets/originals/bbbc2416fafcc8f8cc925583d9b97817623e55d8afbf45004162dcf26dce4c34.png)
+[Contexto 4](../../assets/originals/e0a4e74612f879ca4b4057f2b19bda7ac1a17169a783fd2131c6a5e318cef040.png)
+[Contexto 5](../../assets/originals/b28e60c87c383054788f4e04146cde6d7d9fe7407e151440667f0bcf64c40085.png)
+[Contexto 6](../../assets/originals/602a9cd94979cef6b5012793d50717e51f468b8745d72118677bc269e81944e5.png)
+[Contexto 7](../../assets/originals/e4eebee20c876ff7c489acae26fae0ae913966d2d3e3219398cbe1e0785c1027.png)
+[Contexto 8](../../assets/originals/a0787d96def24a0cac3543156ce501d7d224290c94171e996ee3fae590d97049.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/cc29d7d97feaa2c2f5e6d0a846d81d55ba539fb94cac2fdd8d02d7c4eeab252a.png)
+
+```text
+Ivana Zeidan, [2026.12.29 16:07]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.29 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Aline, [2026.12.29 16:12]
+[ Foto ]
+
+cardoso, [2026.12.29 16:19]
+Quais são os presentes Aline e onde posso pegar?
+
+Hernâni, [2026.12.29 16:32]
+🫶
+
+Iolanda Gomes, [2026.12.29 16:32]
+👌👌
+
+Ferr.:, [2026.12.29 16:42]
+[ Foto ]
+
+Amandinha, [2026.12.29 17:03]
+[ Vídeo ]
+
+Elsa, [2026.12.29 17:04]
+[ Vídeo ]
+
+António Gomes, [2026.12.29 17:21]
+A TIMI, CRESCER EM EQUIPA VALE MUITO MAIS! 🚀
+
+Acabou de chegar um novo plano de crescimento com duas categorias exclusivas: Elite S e Elite SS — pensadas para recompensar quem lidera e ajuda os seus parceiros a evoluir.
+
+🔹 Elite S: forma uma equipa com 5 membros L1 (cada um com equipamento T3 ou superior) e recebe uma recompensa total de 780 USDT.
+
+🔹 Elite SS: com 5 parceiros L1 a adquirirem equipamentos T4 ou superior, a recompensa total sobe para 2.175 USDT!
+
+E não fica por aqui: ainda ganhas bónus extras de apoio sempre que ajudas a tua equipa a expandir-se e a formar os seus próprios grupos.
+
+Aqui, o sucesso não se constrói sozinho — quanto mais apoias os outros a crescer, maiores são os teus resultados.
+
+António Gomes, [2026.12.29 17:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0787d96def24a0cac3543156ce501d7d224290c94171e996ee3fae590d97049.png)
+[Contexto 2](../../assets/originals/00e74c2d5e9d96977eb10953980b8302177b7cb768b0a87adb1d8c40fa98ba18.png)
+[Contexto 3](../../assets/originals/e338f16dc3b2cda5f303a10e3bf1d218bcc0285f2300933d062e057e8f6c6916.png)
+[Contexto 4](../../assets/originals/ae69dc6b580ee8054393365866ad8e3b7bd560dcd1ef38e57a62e7d5cecbfd33.png)
+[Contexto 5](../../assets/originals/df50756b1b03e4df5d0fe5886336c1684651c48b1ca6f562caf74e1c52d12a54.png)
+[Contexto 6](../../assets/originals/86a590e8661d3e8d977f507d9d51c56bc40541cf4ac1f2fd39bef8b046ca76d1.png)
+[Contexto 7](../../assets/originals/71decb1b007003a3cba91ba5582ae67b0076c96dc45a9f05bb3a27741c530fb7.png)
+[Contexto 8](../../assets/originals/cc29d7d97feaa2c2f5e6d0a846d81d55ba539fb94cac2fdd8d02d7c4eeab252a.png)
+
