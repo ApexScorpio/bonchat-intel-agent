@@ -418,3 +418,149 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3d8df9d62f76b62947db5bec677cfb68a791b20a93d42b3361d255b8d9987e42.png)
 [Contexto 2](../../assets/originals/6930a8300b09084419a12e1d32aec122d7a3ccaea42d722da158d8f236f626c5.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/474464c2e3dec98ed9530bad726a04ac191d666420b36eb983f71b9be4bab174.png)
+
+```text
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+mais um levantamento da TIMI !
+São idênticos todas as semanas e sempre a aumentar.
+
+Elaine, [2026.12.30 00:45]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6930a8300b09084419a12e1d32aec122d7a3ccaea42d722da158d8f236f626c5.png)
+[Contexto 2](../../assets/originals/474464c2e3dec98ed9530bad726a04ac191d666420b36eb983f71b9be4bab174.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f18a5515d8ee10d020d82f3655612443ea2360bd466c6b996ce05034347445c6.png)
+
+```text
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+mais um levantamento da TIMI !
+São idênticos todas as semanas e sempre a aumentar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/474464c2e3dec98ed9530bad726a04ac191d666420b36eb983f71b9be4bab174.png)
+[Contexto 2](../../assets/originals/f18a5515d8ee10d020d82f3655612443ea2360bd466c6b996ce05034347445c6.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e45f5d74669d714d383a62ab7d3226a1f7929a606dc1787e53fb7964120a9292.png)
+
+```text
+Frederica, [2026.12.30 00:28]
+[ Foto ]
+
+Frederica, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f18a5515d8ee10d020d82f3655612443ea2360bd466c6b996ce05034347445c6.png)
+[Contexto 2](../../assets/originals/e45f5d74669d714d383a62ab7d3226a1f7929a606dc1787e53fb7964120a9292.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ceaaa074b5ac0c4b2c3291fca6feb89894b4333f069efceaa135b2c08b40eec3.png)
+
+```text
+Frederica, [2026.12.30 00:28]
+[ Foto ]
+
+Frederica, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e45f5d74669d714d383a62ab7d3226a1f7929a606dc1787e53fb7964120a9292.png)
+[Contexto 2](../../assets/originals/ceaaa074b5ac0c4b2c3291fca6feb89894b4333f069efceaa135b2c08b40eec3.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/013b8be184dabfc72dbb54472334a454e2cb43654df9b06a6c4149e3c528f5b9.png)
+
+```text
+marcia almeida, [2026.12.30 00:18]
+Meus levantamentos de hoje💰
+
+Frederica, [2026.12.30 00:28]
+[ Foto ]
+
+Frederica, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ceaaa074b5ac0c4b2c3291fca6feb89894b4333f069efceaa135b2c08b40eec3.png)
+[Contexto 2](../../assets/originals/013b8be184dabfc72dbb54472334a454e2cb43654df9b06a6c4149e3c528f5b9.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/58b258c91abd6c364457233ceadea45011f26e0e0370af0471b318c65243d5d7.png)
+
+```text
+marcia almeida, [2026.12.30 00:18]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:18]
+Meus levantamentos de hoje💰
+
+Frederica, [2026.12.30 00:28]
+[ Foto ]
+
+Frederica, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+Anaisa Clementina, [2026.12.30 00:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/013b8be184dabfc72dbb54472334a454e2cb43654df9b06a6c4149e3c528f5b9.png)
+[Contexto 2](../../assets/originals/58b258c91abd6c364457233ceadea45011f26e0e0370af0471b318c65243d5d7.png)
+
