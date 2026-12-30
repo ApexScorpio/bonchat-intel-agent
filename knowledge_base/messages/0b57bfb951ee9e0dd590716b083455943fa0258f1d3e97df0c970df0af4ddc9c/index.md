@@ -5257,3 +5257,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/213d75b38b5f939965ae7f9faa8a36917ff0fd9ffe9c1d0ad9e8ab87beb10b55.png)
 [Contexto 8](../../assets/originals/3287327528b3d6d992a2aba72ba4415dfabfee869682411e4a0ba4fdf5f727c1.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/635f32689242020569467f5a44084afd804f39f5866cf6c4db6eceb6e0b88f40.png)
+
+```text
+Andrea Bispo, [2026.12.29 21:19]
+[ Foto ]
+
+Fernanda, [2026.12.29 21:19]
+Theodore  é  espectáculo
+
+Ligia, [2026.12.29 21:19]
+ok
+
+Mena, [2026.12.29 21:20]
+👏👏👏👏👏
+
+Theodore, [2026.12.29 21:20]
+Vamos fazer uma pequena tarefa. Partilhem estas duas imagens individualmente pelo WhatsApp com os vossos membros L1 ou com quem vos convidou, e depois partilhem a captura de ecrã no grupo. Dentro de cinco minutos envio outra recompensa da sorte para todos receberem.
+
+Theodore, [2026.12.29 21:20]
+[ Foto ]
+
+Theodore, [2026.12.29 21:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0579e8e1914875a9dd584d7243535e5a7b9d372c5d47fc08dec6c0652b6ed62b.png)
+[Contexto 2](../../assets/originals/4606295744dc8aac6a111b91cd803ed54e16a25789f11298b8478ea45ca3c88c.png)
+[Contexto 3](../../assets/originals/4916060cae4e745885ce02eecb6c66180dbf83d33dda0425e9f915e54333558f.png)
+[Contexto 4](../../assets/originals/d79e3ecedf8b9a953d1329883ae4e239c67bda0bd3dc85d29c721fc8d687d7c8.png)
+[Contexto 5](../../assets/originals/8f48b0391b4f92cfba3a7bf67c17b9dcc2dc5bb2385ba9634756a083562e50d7.png)
+[Contexto 6](../../assets/originals/6f901489f5ee87c8ea067f024fe4312ad841065a43a8afb2730721d593a3421a.png)
+[Contexto 7](../../assets/originals/0d5b23afa721d3a2a80744f5e001a645504e656b7131ab2d828b8490f24aa9e5.png)
+[Contexto 8](../../assets/originals/635f32689242020569467f5a44084afd804f39f5866cf6c4db6eceb6e0b88f40.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/ab767e046c5cd8b83c06cca442ba71f69b4d52862f3560002a02cef2960da245.png)
+
+```text
+xenia, [2026.12.29 21:19]
+Ótimo
+
+jhordan, [2026.12.29 21:19]
+[ Foto ]
+
+Adaisa, [2026.12.29 21:19]
+💪💪
+
+jhordan, [2026.12.29 21:19]
+Sim
+
+Williams, [2026.12.29 21:19]
+👍
+
+Andrea Bispo, [2026.12.29 21:19]
+[ Foto ]
+
+Fernanda, [2026.12.29 21:19]
+Theodore  é  espectáculo
+
+Ligia, [2026.12.29 21:19]
+ok
+
+Mena, [2026.12.29 21:20]
+👏👏👏👏👏
+
+Theodore, [2026.12.29 21:20]
+Vamos fazer uma pequena tarefa. Partilhem estas duas imagens individualmente pelo WhatsApp com os vossos membros L1 ou com quem vos convidou, e depois partilhem a captura de ecrã no grupo. Dentro de cinco minutos envio outra recompensa da sorte para todos receberem.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/635f32689242020569467f5a44084afd804f39f5866cf6c4db6eceb6e0b88f40.png)
+[Contexto 2](../../assets/originals/c712460d31b8189cb85b9d86230164d1f4154a193d71ea3020ee6f236982ccd8.png)
+[Contexto 3](../../assets/originals/ef898080de6fe0968aa99327baaa0a68cd77c4e86f15d2fd15d03a610a19fc9f.png)
+[Contexto 4](../../assets/originals/4b87cd714822856f1dfc890070300b2ab36f2c3bfa26628bf10de5cf36861311.png)
+[Contexto 5](../../assets/originals/457d569c4d41c9da13ee37ee6c7bc142111420afd0c6571710ce62eb4eb362a8.png)
+[Contexto 6](../../assets/originals/0948d415b24ee294f55fba3386c1526d81f040f0c6578110910a521411ee141b.png)
+[Contexto 7](../../assets/originals/99a8961054d0f2e92ed8961e5100b32cffe89fd5301e36e6a5753c34111f8a66.png)
+[Contexto 8](../../assets/originals/ab767e046c5cd8b83c06cca442ba71f69b4d52862f3560002a02cef2960da245.png)
+
