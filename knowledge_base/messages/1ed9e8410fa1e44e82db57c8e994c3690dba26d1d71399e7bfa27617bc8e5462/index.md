@@ -2848,3 +2848,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9408502aab02447056c44cf7d4b7209ae799922163224fbefb58e581380f7462.png)
 [Contexto 8](../../assets/originals/0d252c3c4f2d01c8af021cf9656533e0ce6e9f271436bfe754536e0d97a4bed8.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/cac48d140aa5c0d310ff581a5e8c27a2a72bb525f337b75c763c9e2cc5c8c17d.png)
+
+```text
+Ferr.:, [2026.12.29 21:03]
+[ Foto ]
+
+Olinda, [2026.12.29 21:03]
+presente
+
+Cristorrone, [2026.12.29 21:03]
+gestor Alexey o melhor gestor do ano
+
+Patrícia, [2026.12.29 21:03]
+Olá malta. Estou a convidar novos parceiros.
+
+barata, [2026.12.29 21:03]
+A paciência é uma virtude 🙏🙏🥰
+
+nunes, [2026.12.29 21:03]
+Ferreira
+
+Robson Sena, [2026.12.29 21:03]
+Pelo visto não haverá mais reunião de hoje.
+
+gkajx, [2026.12.29 21:03]
+[ Foto ]
+
+Doriel, [2026.12.29 21:03]
+Já chega senhor Edgar.
+não vê que estão zoando de você.
+
+Edgar, [2026.12.29 21:04]
+A REUNIAO E NO GRUPO ARCA DOS SONHOS
+
+gkajx, [2026.12.29 21:04]
+A recompensa da comissão de convite já está na minha conta TIMI e a equipa conseguiu integrar um novo parceiro
+
+barata, [2026.12.29 21:04]
+Bravo
+
+Jessé, [2026.12.29 21:04]
+[ Vídeo ]
+
+Edgar, [2026.12.29 21:04]
+em vez de estarem a enviar boa noite vejam...a reunião e no grupo arca dos sonhos
+
+PADRINHO, [2026.12.29 21:05]
+Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good afternoon." We appreciate everyone's cooperation. Please do not send "Present." We appreciate everyone's cooperation. Please do not send any greetings. We appreciate everyone's cooperation.
+
+Vera, [2026.12.29 21:05]
+boa
+
+PADRINHO, [2026.12.29 21:05]
+Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good afternoon." We appreciate everyone's cooperation. Please do not send "Present." We appreciate everyone's cooperation. Please do not send any greetings. We appreciate everyone's cooperation.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d252c3c4f2d01c8af021cf9656533e0ce6e9f271436bfe754536e0d97a4bed8.png)
+[Contexto 2](../../assets/originals/4ca93b40ceb8333ad1c016aa2403d8425e552777a5f892e4d4b9fc4646b4cae5.png)
+[Contexto 3](../../assets/originals/f6c059eecfc50e2c54807d272c44bc5900efa34e085b8bb128906ae2a0fbd1e0.png)
+[Contexto 4](../../assets/originals/04dab266749cca81bd2136510a9b073a96502074333d772794c0170fddbd283c.png)
+[Contexto 5](../../assets/originals/1ff44686ac1e2ba83cc269920fd6d619a6bd3a9bc34782ca570f85ceb2084341.png)
+[Contexto 6](../../assets/originals/549bfd5ecfbc54ba9d1cd633628dc1cbba63b8dae560c5956069176aa2e1b70f.png)
+[Contexto 7](../../assets/originals/38db58a0bb9c83b2e45dc84732b98076275a2cb1704cdf084a7068c54887647a.png)
+[Contexto 8](../../assets/originals/cac48d140aa5c0d310ff581a5e8c27a2a72bb525f337b75c763c9e2cc5c8c17d.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/a964222b4af705dba9fef7c12b37b0ee48e48e6c7b9ec63e61e006f939cd5a9f.png)
+
+```text
+Suellen, [2026.12.29 21:02]
+[ Foto ]
+
+Neusa, [2026.12.29 21:03]
+ja tou a convidar pessoas
+
+Ferr.:, [2026.12.29 21:03]
+[ Foto ]
+
+Olinda, [2026.12.29 21:03]
+presente
+
+Cristorrone, [2026.12.29 21:03]
+gestor Alexey o melhor gestor do ano
+
+Patrícia, [2026.12.29 21:03]
+Olá malta. Estou a convidar novos parceiros.
+
+barata, [2026.12.29 21:03]
+A paciência é uma virtude 🙏🙏🥰
+
+nunes, [2026.12.29 21:03]
+Ferreira
+
+Robson Sena, [2026.12.29 21:03]
+Pelo visto não haverá mais reunião de hoje.
+
+gkajx, [2026.12.29 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4aff64a1d1254bc3d2fa71f1f6ef8fafe053abbf707d1911ed097cbdc0f1fcda.png)
+[Contexto 2](../../assets/originals/7c454df16eb1aacca2e60f29f3cb507a1feff8e1585db75d3e47024e2d0eece2.png)
+[Contexto 3](../../assets/originals/e2dbfa7629b9b5d78eadc5ab22f083dab157e751288f586791f038dc051f3807.png)
+[Contexto 4](../../assets/originals/8464323e8256736999579332fb5cd998f4ef22d794d3a831f2f6c58f8c3ddcc8.png)
+[Contexto 5](../../assets/originals/b69f9e0a85e961136b32d14609ed7c831163f9b908a38731d14dee4911ea5184.png)
+[Contexto 6](../../assets/originals/e0231acd34c8562876fc1c1ac14f8fad9d7459a1eb8e38046668dc868deed6f7.png)
+[Contexto 7](../../assets/originals/c6773ada5af23f890a01f9b9c386fc9a4d897eec40ed838b17bc770631779856.png)
+[Contexto 8](../../assets/originals/a964222b4af705dba9fef7c12b37b0ee48e48e6c7b9ec63e61e006f939cd5a9f.png)
+
