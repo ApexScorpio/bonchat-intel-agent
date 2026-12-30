@@ -958,3 +958,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/adbb93f6d797bcb4f96dae4789318f93ab61b272d732e268912d91e2da321e27.png)
 [Contexto 8](../../assets/originals/29f968f514cf91db5afa038028ee0adb56d789c19773cc69decc41a0a9045e4a.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/765599dca19a76d92182cb42ee332dcc5e8789bb96171de10d92b6894a11c1ee.png)
+
+```text
+ismael, [2026.12.29 22:04]
+[ Vídeo ]
+
+Andreia Lima, [2026.12.29 22:05]
+Boa noite TIMI,
+
+Antes de mais obrigada à TIMI, ao Alexey e ao meu recrutador Lima.
+Passei a agente de nível 1 e ao mesmo tempo SS de elite.
+Como recompensas recebi:
+ - 120 dólares pela promoção a agente de nível 1.
+- Uma recompensa de 1.000 dólares pela promoção a Elite SS
+- 2 vezes 602,50 dólares de comissão de recrutamento
+Total = 2325 dólares 
+TUDO É POSSIVEL NA TIMI, BASTA TRABALHARMOS
+
+Marie, [2026.12.29 22:06]
+Parabéns 🎊🍾
+
+Wellington, [2026.12.29 22:06]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.29 22:06]
+[ Foto ]
+
+Marianne Leal, [2026.12.29 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2400f1a3aa3e74c016815de87b57aa10774ebaed18c8ed5fa669d33425dce52e.png)
+[Contexto 2](../../assets/originals/88e296c25da674792e0693f53490d8a44a5a69745eeba3d1369a8ecc60c6aa96.png)
+[Contexto 3](../../assets/originals/a4e4f9d4fcc3a21c176998bf3ad0388d5ccaaac225ce2c052219045a3c0a2897.png)
+[Contexto 4](../../assets/originals/97a39b53a8f1c4cc6db9bf630c3b767f5e016b2bab488431188f4fe523cda49f.png)
+[Contexto 5](../../assets/originals/e9db146691a45adcb2c23b14a2c6c73852c5c623f1998975f83ca049fea7a757.png)
+[Contexto 6](../../assets/originals/3d5acc74f171cafa8f34c115c3d4d4ffaa4f47f7293374a76db46c9e7d040470.png)
+[Contexto 7](../../assets/originals/1ed050c11481cd4aedbf7a5d131036da4de17a173a0d51183d5eb218ac334940.png)
+[Contexto 8](../../assets/originals/765599dca19a76d92182cb42ee332dcc5e8789bb96171de10d92b6894a11c1ee.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/522449c46393158a041beb47b9bf102981e3afc6e8274603e7ad0c1ce7716f09.png)
+
+```text
+Rivane, [2026.12.29 22:02]
+Faz na OkX ela é fácil e não cobra taxas. Enviei o passo a passo
+
+Gisele, [2026.12.29 22:02]
+Gostaria de deixar um agradecimento muito especial pelo gesto incrível que tiveram conosco neste Natal. A iniciativa de nos oferecer a possibilidade de presentear quem amamos e reembolsar esse valor vai muito além de um benefício: é uma atitude de extremo carinho, empatia e valorização humana.
+Fico realmente a refletir: qual empresa faz isso hoje em dia? Em um mercado tão acelerado e focado apenas em números, ver uma gestão que se importa genuinamente com o bem-estar e os momentos fora do trabalho faz toda a diferença.
+Obrigado, Timi, e obrigado, Alexey, por tornarem o nosso Natal ainda mais especial e por construírem um ambiente onde nos sentimos verdadeiramente cuidados.
+Gratidão!! 🙏
+
+Dolores, [2026.12.29 22:02]
+@Vítor Parabéns tens mesmo muita sorte 👏🏻👏🏻
+
+Francisco, [2026.12.29 22:04]
+👏🏻👏🏻
+
+VivianiHenrique, [2026.12.29 22:04]
+Boa noite
+
+Lorenzo Barili, [2026.12.29 22:04]
+boa noite
+
+juliana, [2026.12.29 22:04]
+👏👏👏👏👏
+
+ismael, [2026.12.29 22:04]
+[ Vídeo ]
+
+Andreia Lima, [2026.12.29 22:05]
+Boa noite TIMI,
+
+Antes de mais obrigada à TIMI, ao Alexey e ao meu recrutador Lima.
+Passei a agente de nível 1 e ao mesmo tempo SS de elite.
+Como recompensas recebi:
+ - 120 dólares pela promoção a agente de nível 1.
+- Uma recompensa de 1.000 dólares pela promoção a Elite SS
+- 2 vezes 602,50 dólares de comissão de recrutamento
+Total = 2325 dólares 
+TUDO É POSSIVEL NA TIMI, BASTA TRABALHARMOS
+
+Marie, [2026.12.29 22:06]
+Parabéns 🎊🍾
+
+Wellington, [2026.12.29 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/765599dca19a76d92182cb42ee332dcc5e8789bb96171de10d92b6894a11c1ee.png)
+[Contexto 2](../../assets/originals/6e8eecde653fba770367d83623df1fb1cba80da3ce8c6a1ae328804d4b34e511.png)
+[Contexto 3](../../assets/originals/f2af64c30decfd5f28d08efc9bb3923c179b890b2ed7561a9887010874c0009a.png)
+[Contexto 4](../../assets/originals/449afd3ae0245777a98da444a1b548489716fad449ddcb1f539b8424c7060359.png)
+[Contexto 5](../../assets/originals/99d53ae46d34869c92770d104e7f800084345e4228c84a61d1563df89d01b84e.png)
+[Contexto 6](../../assets/originals/bc7afaa4c19a5ea3be4b2470a730ab3b06db5346cf121bd701e0aa4bb33c73df.png)
+[Contexto 7](../../assets/originals/2a324b4e1deb4122a26674b5821e0881a647ee9af49445fa220262ef7e507791.png)
+[Contexto 8](../../assets/originals/522449c46393158a041beb47b9bf102981e3afc6e8274603e7ad0c1ce7716f09.png)
+
