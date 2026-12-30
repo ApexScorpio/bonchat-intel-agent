@@ -5200,3 +5200,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b282a1d8a091ac34e7d8c792e8349f301bace21322986769ea45f23fd460b033.png)
 [Contexto 8](../../assets/originals/ce7df0fd800e1ce82f149748e6146e63d9bc865e2e9cf44c723fe1b88031c079.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/a96fcb66e87edebb096fc9ceff96fd02ef2779f1dd105986b2e09e6cb8aefc66.png)
+
+```text
+Ana Rita, [2026.12.29 20:33]
+Presente
+
+Edgar, [2026.12.29 20:33]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Sobral.Rique, [2026.12.29 20:34]
+acho q o povo não sabe ler... não te lógica
+
+Andreia, [2026.12.29 20:34]
+[ Foto ]
+
+frances, [2026.12.29 20:34]
+fogooo
+
+Edgar, [2026.12.29 20:34]
+pois não ou então não gostam de respeitar
+
+Sobral.Rique, [2026.12.29 20:34]
+tbm acho
+
+Edgar, [2026.12.29 20:35]
+tem de haver castigos para ver se aprendem
+
+PADRINHO, [2026.12.29 20:35]
+Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good afternoon." We appreciate everyone's cooperation. Please do not send "Present." We appreciate everyone's cooperation. Please do not send any greetings. We appreciate everyone's cooperation.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82602f825a5e7e25a42c4e45a81c223d213abf3e11c23e2a41eebb40f878b790.png)
+[Contexto 2](../../assets/originals/09bdfb6f7a5b376a59e8d1f9c7c00c5a523eece4445c892220043c0c0f978ad0.png)
+[Contexto 3](../../assets/originals/24495667a349d763a23fb45e59e04d92234f0014fc945db07ed5b10a8eca9b48.png)
+[Contexto 4](../../assets/originals/dd9f386193386a78ba41e055db97b20861515a5d8f3815f0cbca8fa9915aa86a.png)
+[Contexto 5](../../assets/originals/7e5361273093040a23a2f6b0f2dabfc83eac77a5df305e7b724bc04c23911303.png)
+[Contexto 6](../../assets/originals/b89230b50616eea1deaf33c9681be35e2e1a738ae6e370da4fbc2dd623c47297.png)
+[Contexto 7](../../assets/originals/3435f9fc1abc12981d650bfc4193c3d961313544c4a633210ec0a0cbe870ba74.png)
+[Contexto 8](../../assets/originals/a96fcb66e87edebb096fc9ceff96fd02ef2779f1dd105986b2e09e6cb8aefc66.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/d49d79453b5d53f19dea3557bc99869003c3f892fad7b9abeb61b80467b75d35.png)
+
+```text
+Edgar, [2026.12.29 20:32]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+barata, [2026.12.29 20:32]
+A perseverança! Leva a vitória 🙏
+
+PADRINHO, [2026.12.29 20:32]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+frances, [2026.12.29 20:32]
+ok,sory
+
+Aynara, [2026.12.29 20:33]
+código
+
+Edgar, [2026.12.29 20:33]
+e uma falta de respeito não respeitarem as coisas que são pedidas ...somos todos adultos não somos crianças
+
+Ana Rita, [2026.12.29 20:33]
+Presente
+
+Edgar, [2026.12.29 20:33]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Sobral.Rique, [2026.12.29 20:34]
+acho q o povo não sabe ler... não te lógica
+
+Andreia, [2026.12.29 20:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b78cd6e9d3691ec257fb3ab4c03425b13537ebb9e3363d2869d9a683114a573.png)
+[Contexto 2](../../assets/originals/b86cb2dc48b40fe3de95f1432919e7bad3a14165d47f5bb7a28a728491c0bc1e.png)
+[Contexto 3](../../assets/originals/a495a28ee2f78e0a900e278bb56b9198cb4f03395fb5c6382930a63bfbc88949.png)
+[Contexto 4](../../assets/originals/37e146b8ee9931816de2b4777d25214a1996fc50ee248d37b4ca3b249173a854.png)
+[Contexto 5](../../assets/originals/8d1949a73507e1cd041b14a8e7f3efb3a18a88f4c0daa2dfdced582c7be2ec19.png)
+[Contexto 6](../../assets/originals/c90b055d495020a9fd05782450a92586b9469ea9316379421f39cd84431806b5.png)
+[Contexto 7](../../assets/originals/44683fea28cf49a853332aaaad6f9d962cccfa3713e5ae0ad817007adad2294f.png)
+[Contexto 8](../../assets/originals/d49d79453b5d53f19dea3557bc99869003c3f892fad7b9abeb61b80467b75d35.png)
+
