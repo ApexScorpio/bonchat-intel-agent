@@ -2618,3 +2618,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e23aa18cf88df534e95a779a307c95f870c5eeb19bff40aab81c5e4de13d9451.png)
 [Contexto 8](../../assets/originals/d84385d0e45736b964aefdb4bed8ea9b2f8dc2adf42ec1f6f55c2b7674e0159a.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/b345d887295a88a47331cbc269a0861b60be4f82755b6ab6e4b5aede41d23105.png)
+
+```text
+Mar, [2026.12.29 10:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:53]
+ok
+
+TIMI Mall — Administrador, [2026.12.29 10:54]
+Não se preocupe, já submeti o seu problema ao assistente de gestão da sua loja; agora vá verificar as informações, ele vai ajudá-lo(a) a resolver este problema.
+
+Mar, [2026.12.29 10:54]
+ajudei um amigo comprar uma T4 e ganhei uma recompensa de 195 dólares,estou grata por isso, obrigada  James.
+
+Mar, [2026.12.29 10:55]
+[ Foto ]
+
+Gomes Sanca, [2026.12.29 10:57]
+Bom dia
+
+Emília, [2026.12.29 11:00]
+[ Foto ]
+
+Emília, [2026.12.29 11:00]
+Utilizar os fundos dos sapatos expirados para continuar a investir.
+
+Infinity, [2026.12.29 11:09]
+Boa tarde
+Não é proibido nada, pode sim.
+Fale com o seu gestor.
+...e sim pode fazer isso, enviar dinheiro para a carteira do seu amigo para comprar o equipamento ou investir na TIMI mall por exemplo.
+Para ajudar a sua equipa ou mesmo que nãoseja da sua equipa e queira ajudar, não tem problema.
+Relativamente a retirar é que deverá ser para a conta do próprio.
+...mas como disse, pode sempre falar com o seu gestor antecipadamente.
+
+mariocosta, [2026.12.29 11:16]
+Boas noticias: Os meus pontos já foram repostos!.
+
+TIMI Mall — Administrador, [2026.12.29 11:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 11:25]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 35 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Cida, [2026.12.29 11:29]
+Bom dia  descontou 3 pontos no meu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d84385d0e45736b964aefdb4bed8ea9b2f8dc2adf42ec1f6f55c2b7674e0159a.png)
+[Contexto 2](../../assets/originals/a19b0c52ed2a6c5b5cfb509a38834424dde8f9447022709760374d97f57a3e09.png)
+[Contexto 3](../../assets/originals/3b5a40285600a1434be1fc4cfb4d65637ec91309dfac7e0106ce34a7590ca3b1.png)
+[Contexto 4](../../assets/originals/09f4296beeb31466cdcf5987c4cac6575090f80468fcd216b215c7f07deca4b3.png)
+[Contexto 5](../../assets/originals/0f7d7aec70a9677cce85f37ed412d56a9d037f1e903b9ce818843d33b8eafdf2.png)
+[Contexto 6](../../assets/originals/c8255ac855cf03d8c1d1d7c07d40840d0567328b483e78d322a7019929704e86.png)
+[Contexto 7](../../assets/originals/7ce7b038fffd552f8215b91ca14e06f83f8eb3f09cdf7179f2501f2bcfe0b8c3.png)
+[Contexto 8](../../assets/originals/b345d887295a88a47331cbc269a0861b60be4f82755b6ab6e4b5aede41d23105.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/3fa64f9ec103cc047d1c1a19bfe9f6764c606c097557a4ca1633b80516f29362.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 10:50]
+[ Foto ]
+
+Diana, [2026.12.29 10:50]
+O novo membro da equipa já está pronto.
+
+TIMI Mall — Administrador, [2026.12.29 10:50]
+Porque uma das suas compras tem data do dia seguinte, consegue compreender?
+
+isabelle, [2026.12.29 10:50]
+bonjour
+
+Salomao, [2026.12.29 10:50]
+Não, pq ja esta concluida
+
+Salomao, [2026.12.29 10:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:51]
+[ Foto ]
+
+Salomao, [2026.12.29 10:51]
+Caiu ontem dia 28 12h e ainda não esta disponivel para levantar
+
+TIMI Mall — Administrador, [2026.12.29 10:52]
+Não se preocupe, vou ajudá-lo(a) a verificar os detalhes agora.
+
+Salomao, [2026.12.29 10:52]
+Ja envie aqui
+
+Mar, [2026.12.29 10:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:53]
+ok
+
+TIMI Mall — Administrador, [2026.12.29 10:54]
+Não se preocupe, já submeti o seu problema ao assistente de gestão da sua loja; agora vá verificar as informações, ele vai ajudá-lo(a) a resolver este problema.
+
+Mar, [2026.12.29 10:54]
+ajudei um amigo comprar uma T4 e ganhei uma recompensa de 195 dólares,estou grata por isso, obrigada  James.
+
+Mar, [2026.12.29 10:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b345d887295a88a47331cbc269a0861b60be4f82755b6ab6e4b5aede41d23105.png)
+[Contexto 2](../../assets/originals/15db71625366891d024cb1d0a009f0bf781da70edda0bb544a99caf17a0cd4eb.png)
+[Contexto 3](../../assets/originals/0be22dbe3d8a841322a62eb3fda4b2d13329aae6a6f91e3225abd0dc3139bd99.png)
+[Contexto 4](../../assets/originals/cf3f3bb626d09af22c5c4878e5a4eb2f0dd6162585339fae69fb61dcdffb3bc7.png)
+[Contexto 5](../../assets/originals/f6cd35099262c33f7bdd7df9853a819db39ca4436a0d72c6b8f29c17ff09d732.png)
+[Contexto 6](../../assets/originals/6561ae821c6343295f633df8226d2f3f87dff3130bb0db2617dfdaed79a3beee.png)
+[Contexto 7](../../assets/originals/94e87c34dbf39cdd6075c9b9d0179a365d23acfbfbd46168f66f56f9cbda4979.png)
+[Contexto 8](../../assets/originals/3fa64f9ec103cc047d1c1a19bfe9f6764c606c097557a4ca1633b80516f29362.png)
+
