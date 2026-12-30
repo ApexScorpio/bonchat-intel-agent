@@ -1480,3 +1480,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db38026590d1bfa0680677684a81b1fd55cf5f692cd560c7e7872fcc0f9ab36d.png)
 [Contexto 8](../../assets/originals/83d6cfcc49cb7bf43a32e28fd4c58156c9d8daf1ce4a2ccf9dfb631aceb05498.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/1e71d3eab6e4b01612831058e94a58c9c76d1d27e737c264fb11b00a376563b3.png)
+
+```text
+Wesley, [2026.12.29 21:29]
+o.53
+
+Relíquia Tioló, [2026.12.29 21:29]
+0.94
+
+Odália, [2026.12.29 21:29]
+Como vejo
+
+mariana, [2026.12.29 21:29]
+obrigada
+
+Iuliana Sacara, [2026.12.29 21:30]
+obrigada Theodore
+
+MORETTO, [2026.12.29 21:30]
+O meuuuu foi 68 \Õ/\Õ/
+
+Junior Almeida, [2026.12.29 21:30]
+Vocês são top👏🏻👏🏻👏🏻👏🏻
+
+Tatss, [2026.12.29 21:30]
+0.63
+
+Nàdiia Pinto 🦋, [2026.12.29 21:30]
+Obrigado theodore
+
+susana, [2026.12.29 21:30]
+[ Foto ]
+
+Guidamota, [2026.12.29 21:30]
+0.18
+
+Junior Almeida, [2026.12.29 21:30]
+Estou trabalhando e acompanhando
+
+Tatss, [2026.12.29 21:30]
+Obrigada!
+
+CarlosV, [2026.12.29 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f5843afbe432d2c62856553997668540377eddd95707a6f20676e9f51090495.png)
+[Contexto 2](../../assets/originals/afd446273af4176ceee109dc71b343882898b242ee99b5f7262f9c8b9e0b89d7.png)
+[Contexto 3](../../assets/originals/88d1879307ad253183adf9df05bc85beb73c97356548a943bdbf49c2397cfb0b.png)
+[Contexto 4](../../assets/originals/5102c4c3f218a42e109e0237c539ec7e8cc2cc43f7b2c213a88c7a264cd31589.png)
+[Contexto 5](../../assets/originals/28d115e702cacacbd8ca4e5511b88a146acb9b54e62a9ea1598b3a5c58b85865.png)
+[Contexto 6](../../assets/originals/09cc5c87dcfc8582c0401d75f4deb56b7d7281b48cb7115e681bf63f7b448a20.png)
+[Contexto 7](../../assets/originals/ef3647164dbddcd7aa5b8b40e62904e839afe9235ab20de6081b123b8731cc9e.png)
+[Contexto 8](../../assets/originals/1e71d3eab6e4b01612831058e94a58c9c76d1d27e737c264fb11b00a376563b3.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/343f76f18252d0a2669654dd42e6dac5f7e0c1593299c771f721ebf17a0cbdf7.png)
+
+```text
+Iuliana Sacara, [2026.12.29 21:29]
+0.2
+
+Alicia, [2026.12.29 21:29]
+0.26
+
+Gabriela Fernandes, [2026.12.29 21:29]
+0.09
+
+Gonçalo, [2026.12.29 21:29]
+Já não fui ao tempo
+
+Luciana Monteiro, [2026.12.29 21:29]
+0.32
+
+Selma Flor., [2026.12.29 21:29]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.29 21:29]
+0.57
+
+AntonioBarreto, [2026.12.29 21:29]
+091
+
+Wesley, [2026.12.29 21:29]
+o.53
+
+Relíquia Tioló, [2026.12.29 21:29]
+0.94
+
+Odália, [2026.12.29 21:29]
+Como vejo
+
+mariana, [2026.12.29 21:29]
+obrigada
+
+Iuliana Sacara, [2026.12.29 21:30]
+obrigada Theodore
+
+MORETTO, [2026.12.29 21:30]
+O meuuuu foi 68 \Õ/\Õ/
+
+Junior Almeida, [2026.12.29 21:30]
+Vocês são top👏🏻👏🏻👏🏻👏🏻
+
+Tatss, [2026.12.29 21:30]
+0.63
+
+Nàdiia Pinto 🦋, [2026.12.29 21:30]
+Obrigado theodore
+
+susana, [2026.12.29 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e71d3eab6e4b01612831058e94a58c9c76d1d27e737c264fb11b00a376563b3.png)
+[Contexto 2](../../assets/originals/a56ed275fdaa9512ec9cf8e5f11acb5ce621094ac56a92bff88f99e8deae4e81.png)
+[Contexto 3](../../assets/originals/3932802426ea9ccb11edda79467ca9ac16b26bfb27aa2ca2dfd5264967654af5.png)
+[Contexto 4](../../assets/originals/883412ec2cc01ea63dfe4a70a14a72138819dd44fb6d7cb2c90ccf6f7817a183.png)
+[Contexto 5](../../assets/originals/8ba58eb8e18df85609a4bf9ef5e33b3343bf7c0b70b1774f1c4f4ed90f7b5ea3.png)
+[Contexto 6](../../assets/originals/7a4e242b309d5122776e19506514f640d72b29732b2b896f3190e82ad794fd3b.png)
+[Contexto 7](../../assets/originals/0ef00743da3b3e77c1613b6dd2c006580f34b5491d745512a5ac56e8d7413364.png)
+[Contexto 8](../../assets/originals/343f76f18252d0a2669654dd42e6dac5f7e0c1593299c771f721ebf17a0cbdf7.png)
+
