@@ -109,3 +109,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/efcf4f295bb27e2bccaaa002f359d44864ddf3ecbdb19edd0f27743dea822c6f.png)
 [Contexto 8](../../assets/originals/11c41bc6f169995c5b0f24ffc5f7e70f40a521a2ccbe76e9920691821002a752.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/e87688cf04bf71fae77b7e2752e873db1f418303cb1bd885c929353a861d9315.png)
+
+```text
+TIMI, [2026.12.29 22:52]
+[ Foto ]
+
+TIMI, [2026.12.29 22:53]
+🎉Boas notícias, 🎉boas notícias, 🎉boas notícias!
+
+Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias os rendimentos de aluguer do equipamento T4 (bicicletas partilhadas), ganhando 90 dólares.
+
+No fim do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 dólares.
+
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar esse dinheiro como desconto para comprar o equipamento, bastando pagar a diferença.
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+
+TIMI, [2026.12.29 22:53]
+[ Foto ]
+
+TIMI, [2026.12.29 22:53]
+[ Foto ]
+
+TIMI, [2026.12.29 22:53]
+🎄 TIMI | Sorteio de sorte de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, pode ainda obter oportunidades adicionais de sorteio!
+
+Ao recrutar um equipamento T3, podes obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11c41bc6f169995c5b0f24ffc5f7e70f40a521a2ccbe76e9920691821002a752.png)
+[Contexto 2](../../assets/originals/76bbaf70e61b3378b5ec1a838084d793ee264944dd949840dffccc8acd329794.png)
+[Contexto 3](../../assets/originals/3ffc07af1ce4955db96e4eddcfe56b611a9fc931af73963213d5468c0fbeb90d.png)
+[Contexto 4](../../assets/originals/3aa928f5d0b8eca65c6e863d6abe51f338f534dda4f19121630c3414f383fc07.png)
+[Contexto 5](../../assets/originals/be449faa54a309f2b112cfa4995130dcce8b7f506795d29f705b9397c105bd32.png)
+[Contexto 6](../../assets/originals/34dbe6b38e1f4df688750baa7ed6ad11c62d5e5c91427cf4a8668470d82bce88.png)
+[Contexto 7](../../assets/originals/b9fca7b4cfb81212f6fdb2390c4013210b364b72fdb2446edbfa259eef9c3e09.png)
+[Contexto 8](../../assets/originals/e87688cf04bf71fae77b7e2752e873db1f418303cb1bd885c929353a861d9315.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f7ab49b79c2222594008ae8e88ff1befa5fab25b7f69b23867c0f935d6515db9.png)
+
+```text
+TIMI, [2026.12.29 22:50]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+TIMI, [2026.12.29 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:50]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+
+TIMI, [2026.12.29 22:52]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:52]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.29 22:52]
+[ Foto ]
+
+TIMI, [2026.12.29 22:53]
+🎉Boas notícias, 🎉boas notícias, 🎉boas notícias!
+
+Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias os rendimentos de aluguer do equipamento T4 (bicicletas partilhadas), ganhando 90 dólares.
+
+No fim do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 dólares.
+
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar esse dinheiro como desconto para comprar o equipamento, bastando pagar a diferença.
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+
+TIMI, [2026.12.29 22:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ba84e196c7aefc6a3e79e54d74a2f3cff026cd7f03b2155efefa537ff2ad329.png)
+[Contexto 2](../../assets/originals/02f89519b4fbfc5933019e5bfc78fdd1508d18c9d7c70121a48a21438b78274b.png)
+[Contexto 3](../../assets/originals/e82b02edb0438ff5b39bbc1f8557fa4093a50dd1b6a526b87595319da1c04272.png)
+[Contexto 4](../../assets/originals/a64d7ce974bb9d13e85088e16a3e0f81bc698b8a5dc0be14a03f1181a413f38e.png)
+[Contexto 5](../../assets/originals/2a6eb0bf70803a8ef2d9c2d2bfc2beabd94daa9ccd64a4d3bbe82f4329e5dfb2.png)
+[Contexto 6](../../assets/originals/b8be299495c357a9d53697e8988bac76381fdbef9e16efff89bbfef78b874a62.png)
+[Contexto 7](../../assets/originals/b844f778af2a5b46052eec81ccc8dc018db60b55be23595b51750ca69ba55bff.png)
+[Contexto 8](../../assets/originals/77a46acee769b5cb5bf7726206876072f7942f30b04a40e9550c48eb1ab1d288.png)
+[Contexto 9](../../assets/originals/f7ab49b79c2222594008ae8e88ff1befa5fab25b7f69b23867c0f935d6515db9.png)
+
