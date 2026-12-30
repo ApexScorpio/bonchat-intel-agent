@@ -1492,3 +1492,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bbc3dde86b64e9fad9e67f17e021b3b1e11ee742ff153d25a9d4be3f6de7f906.png)
 [Contexto 8](../../assets/originals/c752becce08c6dff7382216cb2d45b3bdc6d24edfbfc373dcac3da796b77cc8e.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/1beb734a429b8aae558ed6ec519a8b45570da545f1ae2c9072be7da6c7d47a71.png)
+
+```text
+César Pereira, [2026.12.29 17:34]
+Boa tarde.
+Partilho meu histórico de rendimentos da Timi Mall.
+Agradeço à Timi Mall e aos meus gestores.
+
+António Gomes, [2026.12.29 17:35]
+🔥🔥🔥
+
+Vailavai, [2026.12.29 17:39]
+pede a Alice se foi na mall e se foi na timi pede ao teu gestor ; que te elimine esse endereço e depois coloca o outro que deve de ser o mesmo acho eu .
+
+M、aA, [2026.12.29 17:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 18:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 18:03]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 2 horas!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI Mall — Administrador, [2026.12.29 18:09]
+Quais são as vantagens da TIMI MALL?
+
+1.Os rendimentos são calculados também aos fins de semana e feriados.
+
+2.Taxa de levantamento: 5%.
+
+3.Não é necessário realizar qualquer operação; não é preciso introduzir o código de verificação todos os dias nem ativar o dispositivo diariamente.
+
+4.O acerto é feito no final do período do projeto, e o utilizador pode levantar o capital e os rendimentos obtidos.
+
+5.Cada compra na TIMI MALL dá oportunidade de obter recompensas de compra e recompensas de recomendação.
+
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra, e ao mesmo tempo A também pode receber 5 recompensas de recomendação.
+
+6.É possível comprar simultaneamente vários produtos diferentes e obter separadamente os dividendos de lucro correspondentes a cada produto.
+
+Rozangela, [2026.12.29 18:22]
+boa noite
+
+Leandro, [2026.12.29 18:24]
+boa noite
+
+Bárbara, [2026.12.29 18:27]
+[ Foto ]
+
+Nadisonc7, [2026.12.29 18:36]
+Boa tarde
+
+Afonso Coelho, [2026.12.29 18:49]
+boa  noite
+
+Neusa, [2026.12.29 18:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c752becce08c6dff7382216cb2d45b3bdc6d24edfbfc373dcac3da796b77cc8e.png)
+[Contexto 2](../../assets/originals/9bc465ff0b7909707a1279d5368eb71d260443a6cc6c32305f4f6887415696bf.png)
+[Contexto 3](../../assets/originals/c9b68fe47c744b4781d1b9cbfff554f88640b1f6326df870c15fb0135fab6094.png)
+[Contexto 4](../../assets/originals/1114313e8b5291d77060a7333313ae9133c62d6032c7763c1ef835d58245da7a.png)
+[Contexto 5](../../assets/originals/2a417f96fdf1bedfdd4b96fba858bbd6517935ef56d559c01525e527dce25c49.png)
+[Contexto 6](../../assets/originals/f33e648e1e0e45767c0cc86152af1791b337b8c93928b34118c25ba39f6c5e1c.png)
+[Contexto 7](../../assets/originals/fdd25b325589bf392208fef0ea9b91ca12f124cbeb2e4d8905fdc42ecde3af13.png)
+[Contexto 8](../../assets/originals/1beb734a429b8aae558ed6ec519a8b45570da545f1ae2c9072be7da6c7d47a71.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/dbd961200b87477198040fd0e36b47fe605eec7c7797f5072e053caedff46057.png)
+
+```text
+Infinity, [2026.12.29 16:52]
+O superior então é o Director Jonathan
+
+Simão Soares, [2026.12.29 16:52]
+Como consigo falar com ele?
+
+Infinity, [2026.12.29 16:54]
+Existe pessoas no grupo TIMI 08 que é p grupo geral que são da equipa dele, e peça para transmitir.
+Ou aguarde pelo dia 31 as 20h porque vamos ter reunião com ele.
+
+luiza, [2026.12.29 16:56]
+[ Foto ]
+
+Damasceno, [2026.12.29 17:21]
+boa tarde
+
+Damasceno, [2026.12.29 17:21]
+como faço pra trocar a rede usdt para usdc , coloquei errado
+
+Damasceno, [2026.12.29 17:21]
+alguém q possa me ajudar
+
+Damasceno, [2026.12.29 17:22]
+só q ela não pensa a opção de trocar a rede
+
+Neca, [2026.12.29 17:22]
+Contacta o teu gestor...ele poderá ajudar a fazer a alteração
+
+M、aA, [2026.12.29 17:28]
+[ Foto ]
+
+César Pereira, [2026.12.29 17:33]
+[ Foto ]
+
+César Pereira, [2026.12.29 17:34]
+Boa tarde.
+Partilho meu histórico de rendimentos da Timi Mall.
+Agradeço à Timi Mall e aos meus gestores.
+
+António Gomes, [2026.12.29 17:35]
+🔥🔥🔥
+
+Vailavai, [2026.12.29 17:39]
+pede a Alice se foi na mall e se foi na timi pede ao teu gestor ; que te elimine esse endereço e depois coloca o outro que deve de ser o mesmo acho eu .
+
+M、aA, [2026.12.29 17:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1beb734a429b8aae558ed6ec519a8b45570da545f1ae2c9072be7da6c7d47a71.png)
+[Contexto 2](../../assets/originals/cfd49933353b4875134a72fb6a656e61259b9b82f2f93542dc6fb09de93b922c.png)
+[Contexto 3](../../assets/originals/b71b1a0860a34ab0bb78cde2c7acc9922d148b7a3ecfe9c6e45e822c2ea160c1.png)
+[Contexto 4](../../assets/originals/3b80055668411623ea6ca9ffe1fcdc3a983533c642e797e607a0d2c59c6ac396.png)
+[Contexto 5](../../assets/originals/c52f97d1fa392b9f23e61ba4667d750d0da4f5cf22114ad3f31591b63ba7cc6f.png)
+[Contexto 6](../../assets/originals/4f9667bcd72d914dcaeec7ed3f4572c5d78c39e1124957797dc39f21adddf603.png)
+[Contexto 7](../../assets/originals/caba560234eab124aa5115a848b0a19d5e762d29114e61fe9bc954779d9b75bd.png)
+[Contexto 8](../../assets/originals/dbd961200b87477198040fd0e36b47fe605eec7c7797f5072e053caedff46057.png)
+
