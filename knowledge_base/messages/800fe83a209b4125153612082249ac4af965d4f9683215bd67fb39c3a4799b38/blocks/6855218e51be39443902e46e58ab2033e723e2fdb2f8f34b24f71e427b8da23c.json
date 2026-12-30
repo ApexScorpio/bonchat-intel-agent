@@ -1,0 +1,105 @@
+{
+  "raw_text": "Elaine, [2026.12.30 00:57]\r\n[ Foto ]\r\n\r\nRafael Reis, [2026.12.30 01:13]\r\n[ Foto ]\r\n\r\nRafael Reis, [2026.12.30 01:13]\r\nMais um saque concluído! \r\nObrigado, TIMI e ALEXEY! 💪\r\n\r\nJessé, [2026.12.30 01:24]\r\n[ Foto ]",
+  "raw_sha256": "af3919768b32e13ce232ac83f26b6c02ad019c0c96be2d1681b628c8f95f4c4f",
+  "native_headers": [
+    {
+      "author": "Elaine",
+      "date": "2026-12-30",
+      "time": "00:57",
+      "offset": 0
+    },
+    {
+      "author": "Rafael Reis",
+      "date": "2026-12-30",
+      "time": "01:13",
+      "offset": 40
+    },
+    {
+      "author": "Rafael Reis",
+      "date": "2026-12-30",
+      "time": "01:13",
+      "offset": 85
+    },
+    {
+      "author": "Jessé",
+      "date": "2026-12-30",
+      "time": "01:24",
+      "offset": 175
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    583,
+    180
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-30T01:38:37.111063",
+  "clipboard_owner_pid": 42424,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.1272511000279337,
+      "frame_hash": "913460a97aa5e542e7b0c910f1a9ffc832c671b130ef487ad2ce3d54c013deab"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.0081160000409,
+      "visible_controls_before": 1,
+      "selected_visible_before": 1,
+      "frame_hash": "12ab74f502ec6f686cef41c9567622007f726e9267eb73cedc6ff0e1359811b0",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8614855000050738,
+  "elapsed_seconds": 6.368859599984717,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "170dc7fdc2d910aa50c856a9e7b5bc8d6c2c904ec614b4d2b8d99c2ca3a7ec48",
+    "after_sha256": "170dc7fdc2d910aa50c856a9e7b5bc8d6c2c904ec614b4d2b8d99c2ca3a7ec48"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "913460a97aa5e542e7b0c910f1a9ffc832c671b130ef487ad2ce3d54c013deab",
+      "original_sha256": "477eb99ebfc2834d1d9ff92a2d44537b402e88dd2650378ff9aa0125c2a258f4"
+    },
+    {
+      "frame_hash": "12ab74f502ec6f686cef41c9567622007f726e9267eb73cedc6ff0e1359811b0",
+      "original_sha256": "94a59dae9c526377665cee0b5e3d1d22fcc1f37d415e4c490d76692fa7ca89d5"
+    }
+  ],
+  "frame_hash": "12ab74f502ec6f686cef41c9567622007f726e9267eb73cedc6ff0e1359811b0",
+  "original_sha256": "94a59dae9c526377665cee0b5e3d1d22fcc1f37d415e4c490d76692fa7ca89d5",
+  "scan_key": "800fe83a209b4125153612082249ac4af965d4f9683215bd67fb39c3a4799b38",
+  "block_id": "6855218e51be39443902e46e58ab2033e723e2fdb2f8f34b24f71e427b8da23c",
+  "context_images": [
+    {
+      "frame_hash": "913460a97aa5e542e7b0c910f1a9ffc832c671b130ef487ad2ce3d54c013deab",
+      "original_sha256": "477eb99ebfc2834d1d9ff92a2d44537b402e88dd2650378ff9aa0125c2a258f4",
+      "image": "knowledge_base/assets/originals/477eb99ebfc2834d1d9ff92a2d44537b402e88dd2650378ff9aa0125c2a258f4.png"
+    },
+    {
+      "frame_hash": "12ab74f502ec6f686cef41c9567622007f726e9267eb73cedc6ff0e1359811b0",
+      "original_sha256": "94a59dae9c526377665cee0b5e3d1d22fcc1f37d415e4c490d76692fa7ca89d5",
+      "image": "knowledge_base/assets/originals/94a59dae9c526377665cee0b5e3d1d22fcc1f37d415e4c490d76692fa7ca89d5.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/94a59dae9c526377665cee0b5e3d1d22fcc1f37d415e4c490d76692fa7ca89d5.png",
+  "context_image_kind": "conversation_screenshot"
+}
