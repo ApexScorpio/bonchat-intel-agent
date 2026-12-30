@@ -6060,3 +6060,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9ead1dac89e19511813aeeea68cfaf7787cd455f9fc67edab33b03b9e11f9e1.png)
 [Contexto 8](../../assets/originals/83919b9b6c9656625f618c7aa612e92854a3139232f19579d25f997f125e0f65.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/43bdde717e3f2158e9fdfcac1225f06d499c9fba112705c824a79e71c2a18489.png)
+
+```text
+Andreia B., [2026.12.29 20:11]
+[ Foto ]
+
+Oliveira, [2026.12.29 20:11]
+Acho que mesmo assim não 👀 viam 😅
+
+Iolanda Gomes, [2026.12.29 20:12]
+[ Foto ]
+
+Edgar, [2026.12.29 20:12]
+não adianta já tantas vezes se pediu e não respeitam.e que já se torna cansativo estar sempre a receber notificações no telemóvel e quando se vai a ver e só bom dia,boa tarde,boa noite
+
+barata, [2026.12.29 20:13]
+Não sabem ler ! Ou é cego😃😭😳😳🤣🤣
+
+Fabiano, [2026.12.29 20:13]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Lilly, [2026.12.29 20:13]
+Gente sem noção, é só lê as mensagens anteriores que vai ver que não é para dá boa noite ou saudações…..
+
+barata, [2026.12.29 20:13]
+🙏🙏🙏🙏
+
+Edgar, [2026.12.29 20:14]
+pois mas não adianta daqui a pouco e tudo a dizer isso novamente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83919b9b6c9656625f618c7aa612e92854a3139232f19579d25f997f125e0f65.png)
+[Contexto 2](../../assets/originals/e26691c253f5fcc9398a183baf9585b6ff857bda3924812be9811fa3715f0c0e.png)
+[Contexto 3](../../assets/originals/ba115df5a127f758d7d72369719f5db49c20b5ecd177d1c3eb1759c1813a6caf.png)
+[Contexto 4](../../assets/originals/0b0a069322a04875faf824d8d79c13cbe329ff18c065e287eb425330151783fd.png)
+[Contexto 5](../../assets/originals/ab8789697c2ef43a86802cc4e084b4dda67e0da9c9862d2a7c93653542fc2898.png)
+[Contexto 6](../../assets/originals/4eda73f50eeeaaea3822a6deecd263b03a7e1a422b5545adcfe270e1d90634e9.png)
+[Contexto 7](../../assets/originals/9dfb99b0954677667e5367af41da1790bc8261d4baf16f563630d88948b6ae8d.png)
+[Contexto 8](../../assets/originals/43bdde717e3f2158e9fdfcac1225f06d499c9fba112705c824a79e71c2a18489.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/43143b77e4becbf51a1a0517fd364bfa4d66c22a76c9260114d29b83244103be.png)
+
+```text
+mirianmac, [2026.12.29 20:10]
+[ Foto ]
+
+mirianmac, [2026.12.29 20:10]
+Fiz uma compra no pacote de boas vindas
+
+barata, [2026.12.29 20:11]
+Fazer palavras gigante em neon ! Assim talvez resolva😡😭😃
+
+bruno silva, [2026.12.29 20:11]
+presente
+
+Andreia B., [2026.12.29 20:11]
+[ Foto ]
+
+Oliveira, [2026.12.29 20:11]
+Acho que mesmo assim não 👀 viam 😅
+
+Iolanda Gomes, [2026.12.29 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43bdde717e3f2158e9fdfcac1225f06d499c9fba112705c824a79e71c2a18489.png)
+[Contexto 2](../../assets/originals/74836334f0de536f0391784dc71d37d0b17cc24ae7d693f20d42e281b9b6c512.png)
+[Contexto 3](../../assets/originals/88765e95abc996ce7608f8267737ac81f34c45d1285ebc9791240d85c4e2bf2a.png)
+[Contexto 4](../../assets/originals/6d943d5003d985c92cb2a22933bcf3f64a57ad694a419bea0d65317547997d4d.png)
+[Contexto 5](../../assets/originals/a1529e821b8b55f0c1bde747f515f6c08960df088e5215e2d6aba8d3aa3d9071.png)
+[Contexto 6](../../assets/originals/6dc6e7bdec3cb33914ba3a4aa84af129a3df3e23fdc0fa5c9e0bc1de8fe14d40.png)
+[Contexto 7](../../assets/originals/e2a97d549b6bc22a6e82eaa38d0aa0a8b29f1848478f4ae8be405f12b907487b.png)
+[Contexto 8](../../assets/originals/43143b77e4becbf51a1a0517fd364bfa4d66c22a76c9260114d29b83244103be.png)
+
