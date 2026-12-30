@@ -1145,3 +1145,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/037e59788e7e5285682dcd5a0b7989d2672880275133149035064c1293d654e3.png)
 [Contexto 8](../../assets/originals/6bc7198523e6c4519a810ebdb65cb20b84865cbf4cb0c901f3695ff05c6f470d.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7a0de9b38af13e18708a5f0383965f5014467ff6a81dc31a377a02f20defb463.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.29 21:31]
+Gratidão 🙏🏽
+
+Odália, [2026.12.29 21:31]
+O meuuuu foi 68 \Õ/\Õ/
+
+roxana montes, [2026.12.29 21:31]
+04 enganei-me
+
+Tatarovska, [2026.12.29 21:31]
+obrigada
+
+Elizângela 0linda, [2026.12.29 21:31]
+boa noite a todos
+
+Suely Domingues, [2026.12.29 21:31]
+Boa noite a todos
+
+Andrea Bispo, [2026.12.29 21:31]
+Tens 50 dólares
+
+Martina_Maia, [2026.12.29 21:31]
+Já não foi mau 🤣🤣🤣
+
+Maria Soares, [2026.12.29 21:31]
+[ Foto ]
+
+Jorgedias, [2026.12.29 21:31]
+obrigado boa noite
+
+hellen, [2026.12.29 21:31]
+Obrigada
+
+Josiana, [2026.12.29 21:31]
+boa noite
+
+Gabriela Fernandes, [2026.12.29 21:31]
+Obrigada
+
+Denis Cabral, [2026.12.29 21:31]
+🤑🎉🥳 0,10 Tks!🤑
+ 🤪🤪🤪🤑🎉🥳
+
+Olinda, [2026.12.29 21:31]
+obrigada Sr Theodore
+
+sandra, [2026.12.29 21:31]
+Obrigada 0,03
+
+Agnalda, [2026.12.29 21:31]
+esgotado
+
+Marco, [2026.12.29 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6bc7198523e6c4519a810ebdb65cb20b84865cbf4cb0c901f3695ff05c6f470d.png)
+[Contexto 2](../../assets/originals/9a81406a8705f7987d40d5d22792771732d53a60f07bdfa00a2be3d40801e4bc.png)
+[Contexto 3](../../assets/originals/bc5740730f6f6ac8bd5a5f727709394cfa14948b798c64e1c2926b8ac645c292.png)
+[Contexto 4](../../assets/originals/c284b4488acce3792703e6048e299c4a2447283ef0de9ff077a11e0bc7f63e06.png)
+[Contexto 5](../../assets/originals/a5d50e6a31fb1c0cc3bae3cd46174599710fe88eb77230839ebb0e50b1e16d15.png)
+[Contexto 6](../../assets/originals/ff0559df8edc1e756f81dc96e3ad85d270a6e68b2d7169e0489144f72286d410.png)
+[Contexto 7](../../assets/originals/8b193b792aaff91f1c15815e80ff2387a7231bcd56d2a97ae78b0ebf543a475a.png)
+[Contexto 8](../../assets/originals/7a0de9b38af13e18708a5f0383965f5014467ff6a81dc31a377a02f20defb463.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/e7bb3dcd7121ef86febed8f47add5efb388075bbe6d250609262301a3ea79625.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.29 21:30]
+[ Foto ]
+
+Fernando, [2026.12.29 21:30]
+0 44
+
+Vale, [2026.12.29 21:30]
+0.3
+
+Micaela, [2026.12.29 21:30]
+0.66
+
+Nilza Batista, [2026.12.29 21:30]
+0,44 obrigada theodore feliz ano novo
+
+luana, [2026.12.29 21:30]
+0.3
+
+roxana montes, [2026.12.29 21:30]
+07
+
+Carlos Brandão, [2026.12.29 21:31]
+👍
+
+Ramos, [2026.12.29 21:31]
+esgotado
+
+Salomé, [2026.12.29 21:31]
+Uma boa noite para todos 💫
+
+M. Fernanda Fernandes, [2026.12.29 21:31]
+Gratidão 🙏🏽
+
+Odália, [2026.12.29 21:31]
+O meuuuu foi 68 \Õ/\Õ/
+
+roxana montes, [2026.12.29 21:31]
+04 enganei-me
+
+Tatarovska, [2026.12.29 21:31]
+obrigada
+
+Elizângela 0linda, [2026.12.29 21:31]
+boa noite a todos
+
+Suely Domingues, [2026.12.29 21:31]
+Boa noite a todos
+
+Andrea Bispo, [2026.12.29 21:31]
+Tens 50 dólares
+
+Martina_Maia, [2026.12.29 21:31]
+Já não foi mau 🤣🤣🤣
+
+Maria Soares, [2026.12.29 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a0de9b38af13e18708a5f0383965f5014467ff6a81dc31a377a02f20defb463.png)
+[Contexto 2](../../assets/originals/a45729c29a6fd0020d9546f27c8b90de8d250e10ca8e6eb6237bbbc9892016ab.png)
+[Contexto 3](../../assets/originals/6859fc917e28d64f42c5abc2622d6aa25baa41f16b50f49b21a01a6a04601095.png)
+[Contexto 4](../../assets/originals/d8769bc7bf679ab97798973c38288bd1f41b72070c18087f1e9dc7a272e26bca.png)
+[Contexto 5](../../assets/originals/2da4597fc9e10df1a44de40c6b65315a96d7c71c46683b561b9724005a049eae.png)
+[Contexto 6](../../assets/originals/66c8ac8de9fb43836f08283bc295d1a99a823bd564431f10efaa10b2c9fbbf33.png)
+[Contexto 7](../../assets/originals/92c6314a2d1bff7f2b28f913196553994d24f83ca5d6ca8abdee18292afe1ab5.png)
+[Contexto 8](../../assets/originals/e7bb3dcd7121ef86febed8f47add5efb388075bbe6d250609262301a3ea79625.png)
+
