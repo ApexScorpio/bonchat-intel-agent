@@ -4086,3 +4086,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ed271a7d7116d4fea2ecc84a27d801becebf8827809ef03e73dc760e5b5d6fdc.png)
 [Contexto 8](../../assets/originals/1374e0b58f2bd13b66e96bea5250502430193af8298a4d07df5219918dcb1c78.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/4c82f76a890a83883c5e0519de4cc9238299255e31f0fce8a6ce0d19107fc325.png)
+
+```text
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.29 21:23]
+não está a deixar partilhar
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4790e7448e0ad55ea51f13ea91e513ad1afc8327851c28e3f80546b6137d631e.png)
+[Contexto 2](../../assets/originals/4aa37660c5a874d145515dae40cac9b7ae984c14cd0f7d577a5b721cf930cd97.png)
+[Contexto 3](../../assets/originals/ed1d954eb42b68679cbcc9c7d682ac08274e3915e251624474500f7dccfa98e3.png)
+[Contexto 4](../../assets/originals/23c88e07add9d61d6985e65b87c30fb523a1f3553e42f34daff5f6dfd6283d45.png)
+[Contexto 5](../../assets/originals/6b00d01f861294358573a4dc02fbd676ee22eb37b3dd473566d38255697b1e59.png)
+[Contexto 6](../../assets/originals/14f9e1a2add03b41effdd6fc4342407998893e26e530ec4f88d5faceb06c507a.png)
+[Contexto 7](../../assets/originals/5b36731d322b0db82c65e8b0da0d82ad1c6776bb633e3dd89b9fd66f0b29ac43.png)
+[Contexto 8](../../assets/originals/4c82f76a890a83883c5e0519de4cc9238299255e31f0fce8a6ce0d19107fc325.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/16fd115b0325373475f8816606b17f1b10f589a038db699bd0f745025b413a94.png)
+
+```text
+Fernando, [2026.12.29 21:23]
+[ Foto ]
+
+Ketiene, [2026.12.29 21:23]
+[ Foto ]
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.29 21:23]
+não está a deixar partilhar
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+
+Carlos Brandão, [2026.12.29 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c82f76a890a83883c5e0519de4cc9238299255e31f0fce8a6ce0d19107fc325.png)
+[Contexto 2](../../assets/originals/06b209653039325167b2ee09eb448854f725463f19cb4586664ca749ebd4cf28.png)
+[Contexto 3](../../assets/originals/7c42aba81f7221fca3d7b5810c03f9d52c20b1ce57bc16f684428d10e35c916b.png)
+[Contexto 4](../../assets/originals/698d1ce5f7216af4b9d7031c4149896b0507d8910feef92aafd0e59d6292efd2.png)
+[Contexto 5](../../assets/originals/4259799f30464275ab85ac31bcc86a60d9a94ff43335c2b21cc41a367381ca39.png)
+[Contexto 6](../../assets/originals/93eca621ca6b6e09dd95ce86632d380f9d39d1a9e42e6a66be87fe025b2ded02.png)
+[Contexto 7](../../assets/originals/fe66b4b67a84cb84d2caaf8d879c34224b49e6c366c4eb1f1cc3e724fba23d4f.png)
+[Contexto 8](../../assets/originals/16fd115b0325373475f8816606b17f1b10f589a038db699bd0f745025b413a94.png)
+
