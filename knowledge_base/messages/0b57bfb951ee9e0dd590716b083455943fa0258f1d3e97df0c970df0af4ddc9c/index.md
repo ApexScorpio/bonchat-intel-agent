@@ -2315,3 +2315,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a513b3cc8a780979bebedc5d5540fec08b659a6a851acc9b440b8bfc829d80e7.png)
 [Contexto 8](../../assets/originals/3f6b58acb0bc6d437d6b0b851876d90f0a8b2672e26d10ad77d52b0210c488c1.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/610ec1f754de4f37b660ce5abfaa1bba3d91f44fe4e3787fce52dda64312d5b1.png)
+
+```text
+Nunes, [2026.12.29 21:27]
+[ Foto ]
+
+Albertino Costa, [2026.12.29 21:27]
+[ Foto ]
+
+MVale, [2026.12.29 21:27]
+[ Foto ]
+
+Selma Flor., [2026.12.29 21:27]
+[ Foto ]
+
+Theodore, [2026.12.29 21:27]
+Código da sorte: 282822. Quem tiver o número final 68 pode vir falar comigo para receber uma recompensa de perfume no valor de 50 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f6b58acb0bc6d437d6b0b851876d90f0a8b2672e26d10ad77d52b0210c488c1.png)
+[Contexto 2](../../assets/originals/af36701d92a5e07950cd613d57c936c4b32e3fe5be803be32b5fb9ec332b1c46.png)
+[Contexto 3](../../assets/originals/baba7caab8b4d1b978ced42c010692a7e271b63b7684eb4cc6fc6c4f8bf9248f.png)
+[Contexto 4](../../assets/originals/ca0d9411294e6441085891d59db511f5bd792a0fac7544e59c1bb8a2ec8a3a03.png)
+[Contexto 5](../../assets/originals/8ce868fc038b99ead3965c634cc34ce2068083ff69a270accb0134d05bb1ad3a.png)
+[Contexto 6](../../assets/originals/7438323b1898cb6638985b07dba81a28a6413114d2c28fb97b3e26500e875c4c.png)
+[Contexto 7](../../assets/originals/01d2ab53322cc1e54831a47d585be7ce64460e0dbe5b622a29039fc6edf2eab9.png)
+[Contexto 8](../../assets/originals/610ec1f754de4f37b660ce5abfaa1bba3d91f44fe4e3787fce52dda64312d5b1.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/9572f09c946abd862b33773113aedeedc2342b59bd27b27cfed96d4fe57a55e5.png)
+
+```text
+Vânia, [2026.12.29 21:27]
+[ Foto ]
+
+erick, [2026.12.29 21:27]
+Olá
+
+Irailde, [2026.12.29 21:27]
+salva a foto no telemóvel
+
+Miguel, [2026.12.29 21:27]
+Não sei
+
+Nunes, [2026.12.29 21:27]
+[ Foto ]
+
+Albertino Costa, [2026.12.29 21:27]
+[ Foto ]
+
+MVale, [2026.12.29 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/610ec1f754de4f37b660ce5abfaa1bba3d91f44fe4e3787fce52dda64312d5b1.png)
+[Contexto 2](../../assets/originals/e64fc42d926c1f2eb6d25251593e32cb9c1a16bf097bd3d1adba2b3decf1d55f.png)
+[Contexto 3](../../assets/originals/0eda5b6dd47a68628628cffab1d220e8a3d59d94b1907324a80323092f56c515.png)
+[Contexto 4](../../assets/originals/dd821bad2311afae7a1cea0368effd39112255e53780bd5ba16058eb334cd75d.png)
+[Contexto 5](../../assets/originals/192d185cc6a18c75dcf92db3074646a161c78fb10b7251e649c7e6ae81a13fc6.png)
+[Contexto 6](../../assets/originals/aa68ba2ad9d715f6a0d2cb2dde185bc924c1ea5bbfacfc5b9caeff7c0229880a.png)
+[Contexto 7](../../assets/originals/99528016359f4417524a487564e9f03e37a6d0d60b57170ac63761de45390f1f.png)
+[Contexto 8](../../assets/originals/9572f09c946abd862b33773113aedeedc2342b59bd27b27cfed96d4fe57a55e5.png)
+
