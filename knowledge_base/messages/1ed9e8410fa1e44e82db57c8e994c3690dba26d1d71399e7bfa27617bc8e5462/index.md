@@ -3305,3 +3305,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c945223d6aca9116abbbbcb332b89eeaf46106e09b56f48dc382896ecfbc373c.png)
 [Contexto 8](../../assets/originals/296608a1bb54921b500f15c336ff732ff8a8329e97e23b632f2f06dcbf56b950.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/d8f02b9eb066bf5eff5633d21b9919ff168cf4e20f83903c54cfdce388d9011d.png)
+
+```text
+Doriel, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Sobral.Rique, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Edgar, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/296608a1bb54921b500f15c336ff732ff8a8329e97e23b632f2f06dcbf56b950.png)
+[Contexto 2](../../assets/originals/6a23c1a0a331b477e7d05da005b9371a5afa72e459670d78637c9e27c87c30c5.png)
+[Contexto 3](../../assets/originals/db9199ba189bc82ca3f3add815f30ffdce8acc7e9545150e021566e4169f59e0.png)
+[Contexto 4](../../assets/originals/6cd3639e490702ef3fe66ac5d39289ca116f7fa8bc57d999bc24f5f5111ef1a8.png)
+[Contexto 5](../../assets/originals/ae5e9b0aa04f40c9295c4fc083ad432a015a926df0225abfe3e4b532dfe4fa9f.png)
+[Contexto 6](../../assets/originals/4f352fe556a22eeb2c37b357e7ca6849287a646c4d50ca74e6a7db4d3a7c8d47.png)
+[Contexto 7](../../assets/originals/18cbb055dc49584ee91da28e9980d0a1e7ca89975dbd01c83bf420a4951921fe.png)
+[Contexto 8](../../assets/originals/d8f02b9eb066bf5eff5633d21b9919ff168cf4e20f83903c54cfdce388d9011d.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/7430d38a45eb8832404b2a47c8f6ed834f02b0da19bba4a88cfbacead090907a.png)
+
+```text
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Tatss, [2026.12.29 21:01]
+Presente
+
+Doriel, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b9d1ab3becc7385c7c9fc9d81ddaf220a25903a293483737a69d090824271a8.png)
+[Contexto 2](../../assets/originals/35c21dc5bea5fe2d64cab71a9a68d85166a8a64609c139ff5bf5295660a91caf.png)
+[Contexto 3](../../assets/originals/5d0a99f407bc82e5ef1a346e2040968d94c27f61db411285a6bfd4647ea87ae4.png)
+[Contexto 4](../../assets/originals/d197705a8f41c398a180a40c45e563d48a6564dd64950630f1fce779af1152e3.png)
+[Contexto 5](../../assets/originals/5449b0699bb0778922cc90b9f4933996a01e2bc4b6840faee878e29f31f05b79.png)
+[Contexto 6](../../assets/originals/91513662f1566c0a20104566cdd522b46ea473f94086a01f5dc37552ccdfe7fe.png)
+[Contexto 7](../../assets/originals/b2c208b36d152e4c25b1e788b66e19fd0bc21a4a19068d4b22d8f786fc9c7520.png)
+[Contexto 8](../../assets/originals/7430d38a45eb8832404b2a47c8f6ed834f02b0da19bba4a88cfbacead090907a.png)
+
