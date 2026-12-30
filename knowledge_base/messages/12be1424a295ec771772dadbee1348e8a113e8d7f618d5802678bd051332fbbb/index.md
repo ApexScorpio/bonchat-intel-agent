@@ -2751,3 +2751,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94e87c34dbf39cdd6075c9b9d0179a365d23acfbfbd46168f66f56f9cbda4979.png)
 [Contexto 8](../../assets/originals/3fa64f9ec103cc047d1c1a19bfe9f6764c606c097557a4ca1633b80516f29362.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/18a11f62265cbe37fc9589887e56697b2f27443b47ed3af97c1301ad1605d705.png)
+
+```text
+José Amorim, [2026.12.29 10:42]
+72h amigo
+
+Azorianguy, [2026.12.29 10:42]
+obrigado
+
+Azorianguy, [2026.12.29 10:42]
+so seixta o segunda
+
+Salomao, [2026.12.29 10:43]
+[ Foto ]
+
+Diana, [2026.12.29 10:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:47]
+Clique aqui e continue a enviar-me as capturas de ecrã.
+
+Salomao, [2026.12.29 10:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:50]
+[ Foto ]
+
+Diana, [2026.12.29 10:50]
+O novo membro da equipa já está pronto.
+
+TIMI Mall — Administrador, [2026.12.29 10:50]
+Porque uma das suas compras tem data do dia seguinte, consegue compreender?
+
+isabelle, [2026.12.29 10:50]
+bonjour
+
+Salomao, [2026.12.29 10:50]
+Não, pq ja esta concluida
+
+Salomao, [2026.12.29 10:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fa64f9ec103cc047d1c1a19bfe9f6764c606c097557a4ca1633b80516f29362.png)
+[Contexto 2](../../assets/originals/3f9c0962b6e3cd24bd57ea2c8ff8c6575845b65fae72d6319a8df4f6027cb775.png)
+[Contexto 3](../../assets/originals/788c024a92d4adf0eba8a196882453b8dffa7ca1c673b1230f0f10995e5ec895.png)
+[Contexto 4](../../assets/originals/119fb39495c1e1e20801ba9aa5536f10b1ee0b7e7fd3a199a1ab97869bd3e38a.png)
+[Contexto 5](../../assets/originals/33ac0a75f7e0991512e57018916020249e15271dea453633aff833f921e9ab40.png)
+[Contexto 6](../../assets/originals/e7dff3592704f27f74e97ad51f8452b7266c713627a2721731ec1a0f633f3b88.png)
+[Contexto 7](../../assets/originals/35da406f33d82ddd2b23d8063e7dc00bad2ce292c105c7ce3df0dbe5bc799ca2.png)
+[Contexto 8](../../assets/originals/18a11f62265cbe37fc9589887e56697b2f27443b47ed3af97c1301ad1605d705.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/f0948edca5e152a804d6cb4504e80fe26b5645af6b95bda41d1ce86ed70791f3.png)
+
+```text
+Dulce, [2026.12.29 10:36]
+[ Foto ]
+
+Dulce, [2026.12.29 10:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:38]
+Envie-me uma captura de ecrã da sua página da TIMI Mall, que eu ajudo-o(a) a verificar.
+
+José Amorim, [2026.12.29 10:39]
+fiz um levantamento da TIMI mall no dia 22 e até hoje ainda não recebi nada 
+é normal?
+
+TIMI Mall — Administrador, [2026.12.29 10:39]
+Como os feriados não contam para as 72 horas, não se preocupe e aguarde com paciência.
+
+António Gomes, [2026.12.29 10:40]
+[ Foto ]
+
+Aspr, [2026.12.29 10:40]
+eu diz no dia 21e ainda não recebi
+
+Binhanquerem, [2026.12.29 10:40]
+[ Foto ]
+
+José Amorim, [2026.12.29 10:40]
+ok obrigado resto de bom dia
+
+Binhanquerem, [2026.12.29 10:40]
+Queria sacar
+
+Azorianguy, [2026.12.29 10:41]
+fiz um Levant da Timi mall hoje
+quanto tempo fico esprar pfv?
+
+José Amorim, [2026.12.29 10:42]
+72h amigo
+
+Azorianguy, [2026.12.29 10:42]
+obrigado
+
+Azorianguy, [2026.12.29 10:42]
+so seixta o segunda
+
+Salomao, [2026.12.29 10:43]
+[ Foto ]
+
+Diana, [2026.12.29 10:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18a11f62265cbe37fc9589887e56697b2f27443b47ed3af97c1301ad1605d705.png)
+[Contexto 2](../../assets/originals/c75fdef44a495d55641d91be95dc144101e55070500dd8b315f6588e1c1054ef.png)
+[Contexto 3](../../assets/originals/6467a1f014ac472285bbeabb80d7edb2e2e33be15cfcdd25f26c0da340a7b73d.png)
+[Contexto 4](../../assets/originals/524e546dd0792d3cc0bc9f3a325fa0d1926ae651effbaedd1309ca3a8950615c.png)
+[Contexto 5](../../assets/originals/c7cd4c990ede0db1b895f10bf7174af243f3c3052abc4eb73db92b2a208c0858.png)
+[Contexto 6](../../assets/originals/19725a1bbc00d7455aec892f722c571b9e51991fda1cbf19ccff6413b6eef3bf.png)
+[Contexto 7](../../assets/originals/07240babb1e31fb6bed1234aee41fc009acb62e551d1cbc911f3eceebf3dd267.png)
+[Contexto 8](../../assets/originals/f0948edca5e152a804d6cb4504e80fe26b5645af6b95bda41d1ce86ed70791f3.png)
+
