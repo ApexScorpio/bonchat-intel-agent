@@ -1169,3 +1169,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb3c69287d2bf67ac8344074994914443ddc5a9dcd607597c609aeb43e26b082.png)
 [Contexto 8](../../assets/originals/9e9f99272a948a6cf7f175e68674e9209fccc30fa3abf34e2a51a9c2e7f28868.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/d30907ec84e63d77c6fe51c69deb52ffa6d5722ede969b0e0748390ff3a95c04.png)
+
+```text
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 53 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Anaisa Clementina, [2026.12.29 20:06]
+ok então quem ja comprou outro ja nao pode comprar este ok entendi
+
+A.D, [2026.12.29 20:07]
+[ Foto ]
+
+A.D, [2026.12.29 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e9f99272a948a6cf7f175e68674e9209fccc30fa3abf34e2a51a9c2e7f28868.png)
+[Contexto 2](../../assets/originals/cfbbeb1b02af11a594ba8641f01d6c5271ed336ef34ed94a34881b6df1f66b9b.png)
+[Contexto 3](../../assets/originals/cd7a5a4683e2a0b36363a00c5e6cb04934f7c941911fc54d074eebfcb168449a.png)
+[Contexto 4](../../assets/originals/a0ad617f718e2408c0df68235eba851ffd283a495799677d9d9e3b86cd01c847.png)
+[Contexto 5](../../assets/originals/1b336fe0a5e81da77589cef5a385661783d790e5504871f794916764e5ec3b35.png)
+[Contexto 6](../../assets/originals/5146533968bd54573d020cdb8c2afed76c510ac4c8f4a5eda5e029b1b51fdcf3.png)
+[Contexto 7](../../assets/originals/da47bc5cb16e865bdd97c396c38b7e4446cdd7772fb630ce89b3526c238ee0f1.png)
+[Contexto 8](../../assets/originals/d30907ec84e63d77c6fe51c69deb52ffa6d5722ede969b0e0748390ff3a95c04.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b36ff9aa5bd88eeda0ed9c712b6efc685899c3eb2bef1a37f36ae083ae7e129d.png)
+
+```text
+Filipe, [2026.12.29 20:02]
+[ Foto ]
+
+Dolores, [2026.12.29 20:03]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.29 20:03]
+ola como posso fazer para aderir
+
+Anaisa Clementina, [2026.12.29 20:03]
+ja tenho o saldo disponível
+
+Anaisa Clementina, [2026.12.29 20:03]
+Mas nao me aparece opção de compra
+
+TIMI Mall — Administrador, [2026.12.29 20:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 20:03]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 36.9 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Anaisa Clementina, [2026.12.29 20:04]
+eu ja aderir ao primeiro pacote de boas vindas sera esse o motivo?
+
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+
+Francisco, [2026.12.29 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d30907ec84e63d77c6fe51c69deb52ffa6d5722ede969b0e0748390ff3a95c04.png)
+[Contexto 2](../../assets/originals/9372e5f63ef9529fa9858d6fbf07f03ca42cfcc76259353ecd073f70896d380f.png)
+[Contexto 3](../../assets/originals/1fa20cd2dfa655098260d1c29457fc0608005e0d95d80b8a12af8b5d0bc110bf.png)
+[Contexto 4](../../assets/originals/70c253e5b96f60d70e4cecdda3c1503aaf08c6a56c5d992463f3d55209c98143.png)
+[Contexto 5](../../assets/originals/5d8de16f27b4813112bd6b85d7b8f5bc84bc0d63a429d39b02c9921705acbf5c.png)
+[Contexto 6](../../assets/originals/8d3c78cea21372b76da7da040df1f2ae203851ba88ff61b6934a7b7260f81f8a.png)
+[Contexto 7](../../assets/originals/ca4987854e7cfbfd1060c7fae3eba936df5c4b966a048b4db93708f967c32a1a.png)
+[Contexto 8](../../assets/originals/b36ff9aa5bd88eeda0ed9c712b6efc685899c3eb2bef1a37f36ae083ae7e129d.png)
+
