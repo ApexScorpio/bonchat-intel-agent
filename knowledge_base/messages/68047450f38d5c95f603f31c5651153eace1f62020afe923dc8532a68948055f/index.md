@@ -5001,3 +5001,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/349634698719983027f0bfc955f837d8583300ba8a3b78944f89581c348e976b.png)
 [Contexto 8](../../assets/originals/744ad653c683c43c55d61fb8bf5880a297ca3ad6e84dc262111c81cbcff0c03e.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/40d227dd3456522ea7168f415750d8096ee81a02f324188ebae3f0a797432276.png)
+
+```text
+frances, [2026.12.29 20:37]
+ok
+
+JÚLIO TIMI, [2026.12.29 20:37]
+[ Foto ]
+
+PADRINHO, [2026.12.29 20:37]
+[ Foto ]
+
+Edgar, [2026.12.29 20:37]
+tou a falar dos códigos de meter as bikes a andar.mandam pro grupo e depois enviam tanta MSG que depois não se ve
+
+flavia, [2026.12.29 20:38]
+verdade
+
+Edgar, [2026.12.29 20:38]
+e o dia todo o telemóvel a tocar com tanta mensagem desnecessária fogo
+
+Soares, [2026.12.29 20:39]
+Boa noite
+
+Gênero da Cruz, [2026.12.29 20:39]
+boa noite pessoal Timi
+
+Edgar, [2026.12.29 20:39]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/744ad653c683c43c55d61fb8bf5880a297ca3ad6e84dc262111c81cbcff0c03e.png)
+[Contexto 2](../../assets/originals/9f1a1469f441f88bd78f3d46e132c5076d50f5f974f5771273d32729563b5874.png)
+[Contexto 3](../../assets/originals/cacc5e71f7a74aa117d25177926c5bf4a1ba802f54dd271130b25eaaa07a0ec5.png)
+[Contexto 4](../../assets/originals/ed03d7c8d1a49cb047075b43a63b1b1684be324f1a7c51caffb00ac8db46bf2a.png)
+[Contexto 5](../../assets/originals/ea2412b3b5291c8ab78ae83f539c212fef02a214a43f18646fd1101984656235.png)
+[Contexto 6](../../assets/originals/8f1ac0cb82b1496b2126f9f7169a0a0ccf0ea5886eb967b20a222a33de295ce8.png)
+[Contexto 7](../../assets/originals/35122ff65e61ac9e55574dbd1cb134a7546bf3ba9cb81c2c9b4bbb6e889e5d0d.png)
+[Contexto 8](../../assets/originals/40d227dd3456522ea7168f415750d8096ee81a02f324188ebae3f0a797432276.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/2490d3e4cc9443b07b3b09effb47225c3a1ce06ddb673f5d63329d181459ca3f.png)
+
+```text
+Edgar, [2026.12.29 20:36]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+nunes, [2026.12.29 20:36]
+Pessoal Jonas está aqui
+
+Edgar, [2026.12.29 20:36]
+não sabes ler os avisos?
+
+Camila, [2026.12.29 20:36]
+[ Foto ]
+
+Ivoneide, [2026.12.29 20:36]
+só os código  que expiram antes de ele mostrar  kk
+
+frances, [2026.12.29 20:37]
+ok
+
+JÚLIO TIMI, [2026.12.29 20:37]
+[ Foto ]
+
+PADRINHO, [2026.12.29 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/359dc9adb8bdbe52fed75dae44e05636261252f1b6f4a26812c57dfde70945a1.png)
+[Contexto 2](../../assets/originals/b3f6f8ef874853ff08c03ce302cc811f235e33f9cee14105b749747e6837cbd3.png)
+[Contexto 3](../../assets/originals/d4041d3e795f7df698cf633124a1ecd8bcfa3f3d3832fcbcbbe03aad8d30b841.png)
+[Contexto 4](../../assets/originals/9621f8c00f67156dca10504780ee020835e23de8e32efa1c183b815bde255dbe.png)
+[Contexto 5](../../assets/originals/435ac7252e35aa07efc257e4bb5b08b7dfea68e7d489ec5f44facd1d3d46cecc.png)
+[Contexto 6](../../assets/originals/cd5626ab1cd3059a41bc57c0a2c69187828c38c3f771b45e9d75140aa4bb0cd5.png)
+[Contexto 7](../../assets/originals/f6a77adc27b954c46ec5041777ba8c240310142cde69f9d594eb1e771c9a27cb.png)
+[Contexto 8](../../assets/originals/2490d3e4cc9443b07b3b09effb47225c3a1ce06ddb673f5d63329d181459ca3f.png)
+
