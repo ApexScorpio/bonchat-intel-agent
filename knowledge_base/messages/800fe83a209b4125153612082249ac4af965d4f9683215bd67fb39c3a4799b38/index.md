@@ -1349,3 +1349,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc8a8eee3e348885a49cb9a912da8ecaa17bf85088eaa0504b868520943a376e.png)
 [Contexto 8](../../assets/originals/546c22124a79af8e433981097394fa14a55a963119dd214e3790ede20010543f.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/1397e2bbe2e34244913866fe9d4922569caad99efb59fe09b55731e62eae116b.png)
+
+```text
+Edilson, [2026.12.29 19:15]
+Olá a todos! Sou a Edilson.
+
+Hoje, consegui ajudar o meu colega de equipa layse a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+maria quintinhas, [2026.12.29 19:23]
+848565
+
+maria quintinhas, [2026.12.29 19:23]
+e o codigo
+
+Neto, [2026.12.29 20:02]
+boa noite
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/546c22124a79af8e433981097394fa14a55a963119dd214e3790ede20010543f.png)
+[Contexto 2](../../assets/originals/238537a3cfac0f3eac04dce646b673f22fccd7efca536eb07443d4a125484bbb.png)
+[Contexto 3](../../assets/originals/be6f3506c1fe756c8799bc571e1e34289c539d134675c175a452e9d5a2b56cca.png)
+[Contexto 4](../../assets/originals/8a847180e3a47d3339b0a62149e94ea7e602e0be06d7d9f9b38b4a4cf78dc584.png)
+[Contexto 5](../../assets/originals/cb9f20a46c086be60e16d6782d3807864bbfce592d4fbf882578006398d5d770.png)
+[Contexto 6](../../assets/originals/e8471d335679f1487533ad7b9045719319ae7eb8e0f830608e962bc33afddc86.png)
+[Contexto 7](../../assets/originals/e96cfdad43bc3e0d2528caa94987bc155eb3e59e976be8ab3ce075537dc24495.png)
+[Contexto 8](../../assets/originals/1397e2bbe2e34244913866fe9d4922569caad99efb59fe09b55731e62eae116b.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/7e4d24fa8155aec48fbc78ce77a47f8eec05c09577ad5c6c182cac3edcfab85d.png)
+
+```text
+Elaine, [2026.12.29 17:26]
+[ Foto ]
+
+Elaine, [2026.12.29 17:27]
+[ Foto ]
+
+joao Dakosta, [2026.12.29 17:29]
+[ Foto ]
+
+TIMI, [2026.12.29 17:37]
+[ Vídeo ]
+
+TIMI, [2026.12.29 17:37]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+
+TIMI, [2026.12.29 18:26]
+[ Vídeo ]
+
+TIMI, [2026.12.29 18:26]
+🔔Embora tenha apenas 20 anos, escolheu juntar-se à TIMI e, através da aprendizagem, construiu a sua própria equipa, tendo sido promovido a agente.
+
+maria quintinhas, [2026.12.29 19:02]
+.
+
+Edilson, [2026.12.29 19:15]
+Olá a todos! Sou a Edilson.
+
+Hoje, consegui ajudar o meu colega de equipa layse a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+maria quintinhas, [2026.12.29 19:23]
+848565
+
+maria quintinhas, [2026.12.29 19:23]
+e o codigo
+
+Neto, [2026.12.29 20:02]
+boa noite
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1397e2bbe2e34244913866fe9d4922569caad99efb59fe09b55731e62eae116b.png)
+[Contexto 2](../../assets/originals/8dbce7c92320bd94f43c954a7d43676c534f519c504e73979c94087e8a717e2d.png)
+[Contexto 3](../../assets/originals/ed9b44655d688b161964ed6e7ea37be3cf8ae1ade308dee21ced711ab91149c2.png)
+[Contexto 4](../../assets/originals/1d458c7b268dd01e68f3fbd0892113a71ed62c4fb28d7ff884246d630914a323.png)
+[Contexto 5](../../assets/originals/c4ed9259d2890320f73662d2873e4bdfa227ef3294d37da8ae99bd9c32ce33f5.png)
+[Contexto 6](../../assets/originals/4457cfc263bbed8d713d4cfad787ecbbc443e56be430250f566f3b9c9e2ff79e.png)
+[Contexto 7](../../assets/originals/5a125bb5eb937ea7e212187ac85663d8d8d4a345ff0f2e7801c2edbd04ea69e0.png)
+[Contexto 8](../../assets/originals/7e4d24fa8155aec48fbc78ce77a47f8eec05c09577ad5c6c182cac3edcfab85d.png)
+
