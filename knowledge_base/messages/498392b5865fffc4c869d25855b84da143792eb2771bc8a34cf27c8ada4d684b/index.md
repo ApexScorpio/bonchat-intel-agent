@@ -191,3 +191,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a09303769597f1c1b2ca6a526e80b1b7ccaa8b1a7e8e3d1af4d6facb52d45974.png)
 [Contexto 8](../../assets/originals/040ff5e8ca51bb4578f290bbd771559dc02f17345b686de5b187792b4e693609.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/4bf4f96a8e5e0231e167d7f0683f120115e350fbea227c474aa560fa08754c8e.png)
+
+```text
+Lurdes, [2026.12.29 22:58]
+É só aceder a sua conta de criptomoedas e responder às questões para desbloquear o levantamentk
+
+Fernando, [2026.12.29 22:59]
+tenta com carteiras não alojadas e confirma que vem de uma conta sua e provavelmente sera liberado
+
+Lurdes, [2026.12.29 22:59]
+A maioria das plataformas trabalha assim. Isso não é culpa da TIMI. São políticas da plataforma. 😉
+
+Lurdes, [2026.12.29 22:59]
+Isso
+
+Bruna, [2026.12.29 22:59]
+boa noite
+
+Cláudia, [2026.12.29 22:59]
+Não vi o nome do gestor Alexey.😜
+
+Yolanda, [2026.12.29 23:00]
+eu não pensei que fosse culpa da Timi
+achei foi estranho isso aparecer
+se eu der os meus dados terei de fornecer ao IRS
+
+Fernando, [2026.12.29 23:00]
+ele quem esta a entregar o troféu e reverenciando o Theodore 😃😃😃😃
+
+Cláudia, [2026.12.29 23:00]
+Basta clicar e verificar as informações, mas precisa de compreender que isto não tem nada a ver com a empresa TIMI.
+
+Yolanda, [2026.12.29 23:01]
+sim eu já percebi 
+mas se der os meus dados terei de participar para o IRS
+
+Fernando, [2026.12.29 23:01]
+todas as Corretoras estão a fazer parte do programa MICA então serão todas obrigadas a fornecer nossos dados
+
+Cláudia, [2026.12.29 23:01]
+kkkk
+
+Lurdes, [2026.12.29 23:02]
+Sim... Vai perguntar apenas de que carteira vêm os fundos. Nesse ponto seleciona carteiras não alojadas. É depois informar que o valor é proveniente de uma carteira sua
+
+Fernando, [2026.12.29 23:02]
+😎😂😂😂
+
+Andrea Bispo, [2026.12.29 23:02]
+A demora normalmente é de 72 horas. 
+Sò hoje reeiniciamos as actividades de pagamentos.
+
+Yolanda, [2026.12.29 23:02]
+obrigado pela informação
+
+Lurdes, [2026.12.29 23:02]
+Não pede dados de faturacao nenhuns
+
+Maria Soares, [2026.12.29 23:02]
+Boa noite,
+Saque da TIMI MALL recebido hoje.
+Obrigado Orion, James e TIMI MALL.
+
+Maria Soares, [2026.12.29 23:02]
+[ Foto ]
+
+Maria Soares, [2026.12.29 23:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/040ff5e8ca51bb4578f290bbd771559dc02f17345b686de5b187792b4e693609.png)
+[Contexto 2](../../assets/originals/1bb4ba471b4577eeb8f43ed4a6b23ddac7b3127c83e6026c4d318cb4b604a79b.png)
+[Contexto 3](../../assets/originals/0846d6f19acea4113c4799b6e9cba57c98ddf6456643317fd170280efa98fb61.png)
+[Contexto 4](../../assets/originals/a1a45c47ae24144e0120c6d038d685725715d959c515ae31965b6d1ba3a2d5e5.png)
+[Contexto 5](../../assets/originals/5e89b0e4fcf7e5ff30d6cbda2a52d009416f614f689bba049851e46de1454f27.png)
+[Contexto 6](../../assets/originals/1082252af76e6e5e67d859cd8bf784a08a5c33f050dc288bf5574987810c3820.png)
+[Contexto 7](../../assets/originals/c549f045e28e624174a05257e2bb8251f1f3e4d2f0dbc3610d27d75e8c99a633.png)
+[Contexto 8](../../assets/originals/4bf4f96a8e5e0231e167d7f0683f120115e350fbea227c474aa560fa08754c8e.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/da220b81eca24bb208de1010b5a2b15f5cc98e17640f8503b7a1ad34cf35c686.png)
+
+```text
+Ricardo, [2026.12.29 22:49]
+[ Foto ]
+
+bruno silva, [2026.12.29 22:49]
+Olá
+
+M、aA, [2026.12.29 22:51]
+[ Foto ]
+
+Cláudia, [2026.12.29 22:54]
+Espero ver o Theodore receber o prémio de Melhor Gestor do Ano, no valor de 400000 USDT.
+
+Fernando, [2026.12.29 22:55]
+O Alexey esta la também! entregando o troféu e os 400.000 dólares 😂😂😂😂😂
+
+Fernando, [2026.12.29 22:55]
+😎👏👏👏👏
+
+Fernando, [2026.12.29 22:55]
+[ Foto ]
+
+Yolanda, [2026.12.29 22:57]
+[ Foto ]
+
+Yolanda, [2026.12.29 22:57]
+alguém sabe informar porque está bloqueado o meu saque?
+
+Fernando, [2026.12.29 22:58]
+tens que fornecer informações relativamente de onde provêm os fundos
+
+Yolanda, [2026.12.29 22:58]
+sério??
+
+Lurdes, [2026.12.29 22:58]
+É só aceder a sua conta de criptomoedas e responder às questões para desbloquear o levantamentk
+
+Fernando, [2026.12.29 22:59]
+tenta com carteiras não alojadas e confirma que vem de uma conta sua e provavelmente sera liberado
+
+Lurdes, [2026.12.29 22:59]
+A maioria das plataformas trabalha assim. Isso não é culpa da TIMI. São políticas da plataforma. 😉
+
+Lurdes, [2026.12.29 22:59]
+Isso
+
+Bruna, [2026.12.29 22:59]
+boa noite
+
+Cláudia, [2026.12.29 22:59]
+Não vi o nome do gestor Alexey.😜
+
+Yolanda, [2026.12.29 23:00]
+eu não pensei que fosse culpa da Timi
+achei foi estranho isso aparecer
+se eu der os meus dados terei de fornecer ao IRS
+
+Fernando, [2026.12.29 23:00]
+ele quem esta a entregar o troféu e reverenciando o Theodore 😃😃😃😃
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bf4f96a8e5e0231e167d7f0683f120115e350fbea227c474aa560fa08754c8e.png)
+[Contexto 2](../../assets/originals/fce331f1921d87fd009033bd1805b80b518103fd744adcefa8156423b8cdce57.png)
+[Contexto 3](../../assets/originals/a4ce362c906149f93f21bc3ef68bdcfe0d29c51cdaea7c19e691258c7889ed87.png)
+[Contexto 4](../../assets/originals/dabad0decd0b98bd077b7a8e2b371b8564aa8ee1f83f714fa23c1f4902c812f4.png)
+[Contexto 5](../../assets/originals/68c4884ee21e7c338592436f09a2484de6308a5a40a8a7aa701b03655e713a23.png)
+[Contexto 6](../../assets/originals/f3201cf3fac1316a9ac4c83e0a60efac01edb0986300f20dfa6fdb4da5f177c4.png)
+[Contexto 7](../../assets/originals/cd7b801e9affa99df6fd96aa6478fe29ba2720f3787b4ead7477da8ef2e021bb.png)
+[Contexto 8](../../assets/originals/da220b81eca24bb208de1010b5a2b15f5cc98e17640f8503b7a1ad34cf35c686.png)
+
