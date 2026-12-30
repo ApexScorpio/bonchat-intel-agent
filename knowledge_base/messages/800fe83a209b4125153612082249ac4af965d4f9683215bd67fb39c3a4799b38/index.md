@@ -164,3 +164,120 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5aee62cf244eb266835b4f2448759b6baeacec96e389dc9f7f9751c842c01951.png)
 [Contexto 2](../../assets/originals/3730316875bf350dc274f68f7b30195136e0838f061ce07ea333ea62996b617d.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/66f67ca5246d21de2b9f757a6f1d8ac945b9dcf95ceec1fe42f959aa45481250.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+primeiro saque concluído com sucesso. obrigada querido gestor 🙏🏽🙏🏽🙏🏽💚🚀 James
+
+Elaine, [2026.12.30 00:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3730316875bf350dc274f68f7b30195136e0838f061ce07ea333ea62996b617d.png)
+[Contexto 2](../../assets/originals/66f67ca5246d21de2b9f757a6f1d8ac945b9dcf95ceec1fe42f959aa45481250.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/0fa7c1e487c3655183115b1f7e2f326e1c696131bdc5a66917b192ac07cf0e76.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+primeiro saque concluído com sucesso. obrigada querido gestor 🙏🏽🙏🏽🙏🏽💚🚀 James
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66f67ca5246d21de2b9f757a6f1d8ac945b9dcf95ceec1fe42f959aa45481250.png)
+[Contexto 2](../../assets/originals/0fa7c1e487c3655183115b1f7e2f326e1c696131bdc5a66917b192ac07cf0e76.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/2671722ac6ef6b89399a2770b4580a9a1532880ab09a20c87329796ea130eaf3.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fa7c1e487c3655183115b1f7e2f326e1c696131bdc5a66917b192ac07cf0e76.png)
+[Contexto 2](../../assets/originals/2671722ac6ef6b89399a2770b4580a9a1532880ab09a20c87329796ea130eaf3.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c0d3ec19af8a3f5bebab6bb9484a5b3c775b20302543641968c94af1e890f129.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+
+Nicoly, [2026.12.30 00:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2671722ac6ef6b89399a2770b4580a9a1532880ab09a20c87329796ea130eaf3.png)
+[Contexto 2](../../assets/originals/c0d3ec19af8a3f5bebab6bb9484a5b3c775b20302543641968c94af1e890f129.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/8d7ee82906ac18c97af5d252ea1e1f5c24f96a74f0d270a59171a6df21bff224.png)
+
+```text
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0d3ec19af8a3f5bebab6bb9484a5b3c775b20302543641968c94af1e890f129.png)
+[Contexto 2](../../assets/originals/8d7ee82906ac18c97af5d252ea1e1f5c24f96a74f0d270a59171a6df21bff224.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c992a0f497854a48f8573f47a63bd52bec57bca1639009c98ad4a5b7166e883b.png)
+
+```text
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d7ee82906ac18c97af5d252ea1e1f5c24f96a74f0d270a59171a6df21bff224.png)
+[Contexto 2](../../assets/originals/c992a0f497854a48f8573f47a63bd52bec57bca1639009c98ad4a5b7166e883b.png)
+
