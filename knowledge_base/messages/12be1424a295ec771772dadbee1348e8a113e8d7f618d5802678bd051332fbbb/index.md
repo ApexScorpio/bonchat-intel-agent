@@ -2278,3 +2278,87 @@ Olá Nelson, já verificou se os seus pontos estão repostos?
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/415f27aa1ecfe37fe314abfe0013320fa41e086ea3d8e60ab0f8d43637264990.png)
+
+```text
+A.D, [2026.12.29 12:07]
+[ Foto ]
+
+A.D, [2026.12.29 12:08]
+[ Foto ]
+
+Gaspar, [2026.12.29 12:08]
+[ Foto ]
+
+A.D, [2026.12.29 12:08]
+[ Foto ]
+
+Binhanquerem, [2026.12.29 12:09]
+[ Foto ]
+
+Binhanquerem, [2026.12.29 12:09]
+Com a ajuda do caíque consegui fazer o meu primeiro levantamento na timi mall
+
+A.D, [2026.12.29 12:09]
+[ Foto ]
+
+Infinity, [2026.12.29 12:10]
+Olá Nelson, já verificou se os seus pontos estão repostos?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff.png)
+[Contexto 2](../../assets/originals/f070264fd2e3f9ca1dd6961019d85d7acdae449c3321e09c8da824f780ae8d31.png)
+[Contexto 3](../../assets/originals/25064f1725ffd02aef6bc68c812d8c866988ed1994e43bb5a5bc0c645416ec66.png)
+[Contexto 4](../../assets/originals/af55ab4c2c835eb8f7f534e42fb6bf3839e7d6aa33cce9a35c65e313aa995af8.png)
+[Contexto 5](../../assets/originals/b931a28981a11cebcaf3db83c8c998f0874248836b75a3486cae475dd71ea895.png)
+[Contexto 6](../../assets/originals/b34e431781e2c73270ffa0b4755071e51ea2dae5c5f1beb652b7704ed15d589a.png)
+[Contexto 7](../../assets/originals/9e7f148ed3da27bea0f706c73adc5ed620ab9a3cccfd09fd47c4b6f7f71e1de5.png)
+[Contexto 8](../../assets/originals/415f27aa1ecfe37fe314abfe0013320fa41e086ea3d8e60ab0f8d43637264990.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9a7e7b5ac6825180b5639fee548fb2ce04598746b3bea4c420e3acda6b8b98ba.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 12:04]
+[ Foto ]
+
+María, [2026.12.29 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 37.85 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+María, [2026.12.29 12:05]
+[ Foto ]
+
+Francisco, [2026.12.29 12:06]
+[ Foto ]
+
+Francisco, [2026.12.29 12:07]
+[ Foto ]
+
+A.D, [2026.12.29 12:07]
+[ Foto ]
+
+A.D, [2026.12.29 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/415f27aa1ecfe37fe314abfe0013320fa41e086ea3d8e60ab0f8d43637264990.png)
+[Contexto 2](../../assets/originals/fac0d789bd730d08b8b206e31e833094b18143cd44ed2b34f3bdfbcc6ccc425e.png)
+[Contexto 3](../../assets/originals/c954577976d91a371d04d2d25a1c7bfed386522fc0a85a5157ed3945623d390b.png)
+[Contexto 4](../../assets/originals/3ad8c6757f068f0f326133e4de7ca7085b85335afbe6ecf12488c218125b558f.png)
+[Contexto 5](../../assets/originals/8922d73253759e2114a1bb8c9c73ffc135c538e844acf227b3266dc4da8c0fb3.png)
+[Contexto 6](../../assets/originals/e91183f4e789e1881150cb5e0257a7a06d95e9899a842a666dbff7ee125aeaf5.png)
+[Contexto 7](../../assets/originals/2625217c11e6dd7301893e73c17199b7cd9c300c01ddc69205deec2a3420e495.png)
+[Contexto 8](../../assets/originals/9a7e7b5ac6825180b5639fee548fb2ce04598746b3bea4c420e3acda6b8b98ba.png)
+
