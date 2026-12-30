@@ -608,3 +608,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08ca106affc78ebe8a65c3f3f606978ac635d4b44750cee604eb5e937216d593.png)
 [Contexto 8](../../assets/originals/63d507ff471de30a81e44df1e2826b073d3e47d83f30c96a87e8222c8bc21a59.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/46d9f64e708b962440d1c8cec6347f81a374cadb7d46095270f243e1641f518a.png)
+
+```text
+SiriusBar, [2026.12.29 21:39]
+[ Foto ]
+
+Boni, [2026.12.29 21:40]
+[ Foto ]
+
+Landim, [2026.12.29 21:40]
+boa noite
+
+Helenice, [2026.12.29 21:40]
+👏👏👏👏
+
+Emilina, [2026.12.29 21:42]
+Obrigado pela reunião Theodore boa noite
+
+LenaMoreira, [2026.12.29 21:42]
+[ Foto ]
+
+LenaMoreira, [2026.12.29 21:42]
+aproveito para partilhar convosco que o meu grupo da  TIMI é dos melhores ... pois somos todos unidos e sempre prontos em ajudar-nos uns aos outros 🥂💪🏾...
+
+nuñez, [2026.12.29 21:48]
+boa noite ate amanha
+
+seven, [2026.12.29 21:49]
+até amanhã
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63d507ff471de30a81e44df1e2826b073d3e47d83f30c96a87e8222c8bc21a59.png)
+[Contexto 2](../../assets/originals/bb2e8f4d19537c6f85f3ab1a9012515bb0bf3ede973e9b7aca5d3a1f4e36346e.png)
+[Contexto 3](../../assets/originals/9eb2a0351a1ec43869904843c7af7181f1c1db5666f8d03a7e5be5499c65e860.png)
+[Contexto 4](../../assets/originals/ccafc1e666e56dd91d7d94c40a0012cacce3dc6df163632bb26b8fcf58c9e3bb.png)
+[Contexto 5](../../assets/originals/3efbe2b7157906a66a3ed97265fde3db5d0ffd39594db39ee8bf14d047edfee4.png)
+[Contexto 6](../../assets/originals/c986ed21943d99fb1eede15da78182cf9a849d7d5b34488ba222f65bb99c9fde.png)
+[Contexto 7](../../assets/originals/ce124d50f1cbfc59a6880a2e973bfa0b45d9b46aec35d261b7a2417b5e4d9d21.png)
+[Contexto 8](../../assets/originals/46d9f64e708b962440d1c8cec6347f81a374cadb7d46095270f243e1641f518a.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9435526e8822bfc23ddc5aa71f1d7eb771073e76cd081c04d44d8157865f3cd0.png)
+
+```text
+Denis Cabral, [2026.12.29 21:39]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:39]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.29 21:39]
+💪
+
+SiriusBar, [2026.12.29 21:39]
+[ Foto ]
+
+Boni, [2026.12.29 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11defa54b8365ef4deed5d0d76c2f5db4efdbd7981a41fffc736eebfef393be8.png)
+[Contexto 2](../../assets/originals/6d244ab7bcaaada72ad0f1ac448db464f4dd4d18d92e13c91200a83001e618e8.png)
+[Contexto 3](../../assets/originals/7b8ce10703164e9fbd023b346a5101d7952ea4513fef7c6c922e1a2ef257da08.png)
+[Contexto 4](../../assets/originals/dae18c4afc1ba53b956012d744162007e097432e703d1247a2ce8ef270c97aae.png)
+[Contexto 5](../../assets/originals/3e133f7befd59e37bcf897b9477db524cad1f22c55ba3d9791607018c375d6a8.png)
+[Contexto 6](../../assets/originals/e1451adf9e56780804bf583842814ee1d3c1fc8dd9bb9a702a30c2202bd118f2.png)
+[Contexto 7](../../assets/originals/7bf793295972bfb00f73b7e8d1d9b0664cf15308adc30c26effb10317adcb6ff.png)
+[Contexto 8](../../assets/originals/4612d39d4e8ca8f7e7fd6c4d35e4b7933c4460c1d6fc2f62ee858a4fe74ce1e7.png)
+[Contexto 9](../../assets/originals/9435526e8822bfc23ddc5aa71f1d7eb771073e76cd081c04d44d8157865f3cd0.png)
+
