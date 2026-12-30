@@ -4785,3 +4785,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/360e81dbe87a01291de80c3c73911353e046d9a428685e62d9453a49b50175e3.png)
 [Contexto 8](../../assets/originals/aaa9de7fd4f7108c76173e496fb0a0aa910bf8d7fa6aa156c7e3645cdb2b2deb.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/ff07159cb2c002dd1a448d8c27278d80774fc9ffd4695a15bb1bad9f12c96440.png)
+
+```text
+FerMatos, [2026.12.29 20:41]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 20:41]
+[ Foto ]
+
+TIMI, [2026.12.29 20:42]
+[ Vídeo ]
+
+Rosete, [2026.12.29 20:42]
+Eu ca bloqueio as pessoas  abusadoras  assim fica menos
+
+TIMI, [2026.12.29 20:42]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Alfredo!
+
+Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4e7e29f683369da6c1e19593a97164388803f25e8f4d4dc37a3da23c23afbcf.png)
+[Contexto 2](../../assets/originals/c82c3d07d2c0c1e0ccbcfbb68f4e7f8023cbc4e5a56f8b32a9dfa4f798cd95fc.png)
+[Contexto 3](../../assets/originals/4acfc8f81a81a99106ad3e3c1be1e4c587457c368780c9eb167eb945f53bb727.png)
+[Contexto 4](../../assets/originals/b513bb312a8f20f0e58078decf845dcd4cdb9064f47cdafd2708ec48c9f24f7b.png)
+[Contexto 5](../../assets/originals/73dfc5326f95a6bbb8e683113ae0a6b1a660a4e9711d6c2ac539d35cffbc7da8.png)
+[Contexto 6](../../assets/originals/4c96155218bdca6505636e7f1fe264b626fe5b0e1e634dd84305a3c00306aa28.png)
+[Contexto 7](../../assets/originals/4f076f6f616e89b533a292ba4f3d7907225d29c111dadec5eaee52ef76ed3812.png)
+[Contexto 8](../../assets/originals/ff07159cb2c002dd1a448d8c27278d80774fc9ffd4695a15bb1bad9f12c96440.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d21a9a8fd548de1572d34aa0e12e0369581c1f777bfe797f616b2fb41ad324ab.png)
+
+```text
+correia, [2026.12.29 20:39]
+[ Foto ]
+
+costa, [2026.12.29 20:40]
+Olá boa noite
+
+Edgar, [2026.12.29 20:40]
+e assim tão difícil ler os avisos?
+
+PADRINHO, [2026.12.29 20:40]
+Tire lhe o som porque senao é um inferno de toques .
+
+ingrid, [2026.12.29 20:40]
+Mande o link da Live por favor
+
+Edgar, [2026.12.29 20:40]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Almeida, [2026.12.29 20:40]
+pra cima
+
+Edgar, [2026.12.29 20:40]
+não sabes ler?
+
+FerMatos, [2026.12.29 20:41]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 20:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9266bd541ed2e796c8abd3f80c5c869ed45916ce2e5a8696edffcc442cb518b.png)
+[Contexto 2](../../assets/originals/a9c03ebfbbb511fe8beb1e21a6a2836abd3e41ba7e694b5ed15bd466c3d8cfcf.png)
+[Contexto 3](../../assets/originals/91b4079d2967a96b9f72b192db21390fd0572243926b55ff65c32549b3e823c3.png)
+[Contexto 4](../../assets/originals/6925ad8650dd9c14d205dcd8a590f8c0dcfd2bda197a8e9544e3a9009f49dae1.png)
+[Contexto 5](../../assets/originals/6dd379303d382f9a12282ba02a1d3cbc0adcbe6c3482f9d9624e062c2fccc3a0.png)
+[Contexto 6](../../assets/originals/67e01c52767d9cc57d1823f67c1cb7bacc95eb4bb6202ae8c9e28de4c116c668.png)
+[Contexto 7](../../assets/originals/99334a035d0a6734efee15f0d7ac352a99232e13557a932186b904e1c4a5b33c.png)
+[Contexto 8](../../assets/originals/d21a9a8fd548de1572d34aa0e12e0369581c1f777bfe797f616b2fb41ad324ab.png)
+
