@@ -215,3 +215,84 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/77a46acee769b5cb5bf7726206876072f7942f30b04a40e9550c48eb1ab1d288.png)
 [Contexto 9](../../assets/originals/f7ab49b79c2222594008ae8e88ff1befa5fab25b7f69b23867c0f935d6515db9.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4ee1bb1fe5aac6345fbbcbe9ab432120499eccd7cc909078d42b988317e614b0.png)
+
+```text
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+
+TIMI, [2026.12.29 22:49]
+🎄 TIMI — Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um presente e aproximar-nos com um jantar. Convida os amigos à tua volta para se reunirem, partilharem cara a cara as verdadeiras experiências na TIMI e fazer com que mais pessoas conheçam e se juntem à TIMI! Cada partilha sincera é o melhor presente de Natal para os amigos. Ajam agora e tornem este Natal mais significativo! 🎁✨
+
+TIMI, [2026.12.29 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:50]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+TIMI, [2026.12.29 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:50]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+
+TIMI, [2026.12.29 22:52]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:52]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0d567c36aad34b6c3bce10aa1fb31f238e8d1b21ecfb3366acc95d799d766a3.png)
+[Contexto 2](../../assets/originals/4f5c237be2efd337ca01906be8eaaf976cdc9f4ec70f5171c6351f96042dc716.png)
+[Contexto 3](../../assets/originals/ef3b3465371edbcbd427d6ff8ce4b0defe4fac3104aefeda95427750f8fd3bcb.png)
+[Contexto 4](../../assets/originals/15b95124825c0100bf3217879028fe45bd2517e0bb538d6b18b41600bb8f9d29.png)
+[Contexto 5](../../assets/originals/c4fc382f79ec1f0ba19a1f1075528330bcf0145d97c2d376a9dc3534c845d3c9.png)
+[Contexto 6](../../assets/originals/ba59b20b5b61afe5ef6e9d2d92046ee3988c4abdd9c1f776b71e3f47cadc461b.png)
+[Contexto 7](../../assets/originals/a970c468e12b41bb1586b3a45dfdf7aa9dabc2f2937ece85e2e2570cf0c3f095.png)
+[Contexto 8](../../assets/originals/4ee1bb1fe5aac6345fbbcbe9ab432120499eccd7cc909078d42b988317e614b0.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/643f43d42f1dd38cc493df7cd453ef0d6553dfdc063374d1a983e191a3c9d8f4.png)
+
+```text
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+
+TIMI, [2026.12.29 22:49]
+🎄 TIMI — Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um presente e aproximar-nos com um jantar. Convida os amigos à tua volta para se reunirem, partilharem cara a cara as verdadeiras experiências na TIMI e fazer com que mais pessoas conheçam e se juntem à TIMI! Cada partilha sincera é o melhor presente de Natal para os amigos. Ajam agora e tornem este Natal mais significativo! 🎁✨
+
+TIMI, [2026.12.29 22:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a076b83bbcb8f17734bdd26802189f6149a5c99fce0bf35e2c14ebddaa182d0f.png)
+[Contexto 2](../../assets/originals/e2e398481a72ed4a019f35ee32f2a2073de5a949a6b6a9774d674fbe75d42a5e.png)
+[Contexto 3](../../assets/originals/005945f131bf8a685befe7380e7d9410a8c394165c0a2707513402a444fd567c.png)
+[Contexto 4](../../assets/originals/d772518db742092518b162d5ce9a9a97057b699baeb47a803a0e2155c3a325e5.png)
+[Contexto 5](../../assets/originals/e36ec062c6e3338d3d5a1160cabe89023aa6ee3573595bec01b2339f6c631734.png)
+[Contexto 6](../../assets/originals/4d9247856d3c79aa3cbd7a571caf2ca9d1a20b565e8a2acd27912b86d241a6de.png)
+[Contexto 7](../../assets/originals/b23b9d7a72b7e6917d9e84f81d6f5176c778c4bd4980a144549c2332808490e5.png)
+[Contexto 8](../../assets/originals/643f43d42f1dd38cc493df7cd453ef0d6553dfdc063374d1a983e191a3c9d8f4.png)
+
