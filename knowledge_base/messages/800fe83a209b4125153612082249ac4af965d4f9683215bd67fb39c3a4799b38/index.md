@@ -1063,3 +1063,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/397d9b7f8eff7d82969c54f5d99c175b6bed8053216d4c54e68d033fc8bcb7fc.png)
 [Contexto 8](../../assets/originals/a221f4e2ee6f1087239441ae4e25babd8c2ff2d562b49d307612934083d97dea.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/73128a513f0fef1103c11cc240d277667d1e26aeda453d998c84ebf6e951a4d8.png)
+
+```text
+Jessé, [2026.12.29 21:09]
+[ Vídeo ]
+
+Neto, [2026.12.29 21:20]
+boa noite
+
+sirlene, [2026.12.29 21:22]
+[ Foto ]
+
+sirlene, [2026.12.29 21:22]
+[ Foto ]
+
+iris, [2026.12.29 21:35]
+[ Foto ]
+
+iris, [2026.12.29 21:36]
+investimento concluido com sucesso
+
+iris, [2026.12.29 21:36]
+ja esta análise proximo saque
+
+iris, [2026.12.29 21:36]
+Obrigada theodore pela oportunidade.
+
+Pereira, [2026.12.29 21:36]
+[ Vídeo ]
+
+Elaine, [2026.12.29 21:47]
+[ Foto ]
+
+Doris, [2026.12.29 21:50]
+ola Aline... tens em Mem Martins certo? qual é o horario das festas?
+
+Gisele, [2026.12.29 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a221f4e2ee6f1087239441ae4e25babd8c2ff2d562b49d307612934083d97dea.png)
+[Contexto 2](../../assets/originals/ad0c67f1dfd71cd913e5c7366446c196e429eceb50f78decdc74979dd041be81.png)
+[Contexto 3](../../assets/originals/61a599276ce2dcf4d8fb8fd5993c16035dff0c996d53136fe880d2f7f9445d01.png)
+[Contexto 4](../../assets/originals/5fb2f6adba7ae75a736d5e224ed6743a758d90b292aff4f1dc2ce6c611f72da4.png)
+[Contexto 5](../../assets/originals/643d8d53956f2626e930c04ccbf34aa7cef5dc2fe41100526e55420a8c0aa0f8.png)
+[Contexto 6](../../assets/originals/48dfa4978f1ea6a4139d78c6db3ea189e798696235dac81b465fead71839ccd5.png)
+[Contexto 7](../../assets/originals/737c6047c8a29a573abc4260abbb53c6666b8706744a7eb9fccf28d2e7184be7.png)
+[Contexto 8](../../assets/originals/73128a513f0fef1103c11cc240d277667d1e26aeda453d998c84ebf6e951a4d8.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/617216637900217555f845fac1ed822cf3f71fc431311339df65c324a42106c4.png)
+
+```text
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Vídeo ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Vídeo ]
+
+Eliana, [2026.12.29 20:31]
+Olá a todos! Sou a Eliana.
+
+Hoje, consegui ajudar o meu colega de equipa layse a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite S! 💰
+
+Aline, [2026.12.29 20:38]
+Para todos os agentes, nível 1 para cima 🙌
+
+TIMI, [2026.12.29 20:42]
+[ Vídeo ]
+
+TIMI, [2026.12.29 20:42]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Alfredo!
+
+Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+
+Jessé, [2026.12.29 21:09]
+[ Vídeo ]
+
+Neto, [2026.12.29 21:20]
+boa noite
+
+sirlene, [2026.12.29 21:22]
+[ Foto ]
+
+sirlene, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73128a513f0fef1103c11cc240d277667d1e26aeda453d998c84ebf6e951a4d8.png)
+[Contexto 2](../../assets/originals/b5108d319ef35e9373d24094c87c28109d87bb731a71defab9c52c07235c122d.png)
+[Contexto 3](../../assets/originals/79d549020a2a9790412f5c3648fae88b66748a6ccc126b744a708145a9cd45b9.png)
+[Contexto 4](../../assets/originals/edcd88614c50c9608ba2a89c0313abf58bbf46f7bc0a5dc47ebf64046d6847aa.png)
+[Contexto 5](../../assets/originals/494701f3e88de5b98faa8c1cbc669932d816ec2337de59ebf297476e1cb157ca.png)
+[Contexto 6](../../assets/originals/296e33cbdcc67fe4cc9323cc461c7ed10e7d343f0df1917f2185ecbf351ad7a5.png)
+[Contexto 7](../../assets/originals/d588105a6bebeffa8566f93d528eaa69bc55530804407ac56eee6751052d2039.png)
+[Contexto 8](../../assets/originals/617216637900217555f845fac1ed822cf3f71fc431311339df65c324a42106c4.png)
+
