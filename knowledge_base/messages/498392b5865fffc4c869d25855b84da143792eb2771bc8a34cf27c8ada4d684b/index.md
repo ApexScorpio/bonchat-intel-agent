@@ -1082,3 +1082,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c600e9156632405a5fcb3be0750220576a3692eb24a22883304b0a0f590e6e2.png)
 [Contexto 8](../../assets/originals/96d65917d6534c1857f039a3d1288e53defe49cb38de5efcc2feca7d684a3cc5.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1cd89dd599fd9983588e799b5bde305bb5ce1eab9d2c0d34a8d5566af934779f.png)
+
+```text
+M、aA, [2026.12.29 20:09]
+[ Foto ]
+
+M、aA, [2026.12.29 20:09]
+[ Foto ]
+
+bruno silva, [2026.12.29 20:10]
+presente
+
+Célia, [2026.12.29 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 20:11]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 72.32 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Célia, [2026.12.29 20:11]
+[ Foto ]
+
+Artur Semedo, [2026.12.29 20:13]
+[ Foto ]
+
+Artur Semedo, [2026.12.29 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96d65917d6534c1857f039a3d1288e53defe49cb38de5efcc2feca7d684a3cc5.png)
+[Contexto 2](../../assets/originals/e2c7b7b69adef6c9be3da21153aaf7ed8bc436f3f236fff2f00aeaf903a25d77.png)
+[Contexto 3](../../assets/originals/9c574c35737b402118a923c4be9800d2348e042899399e259031be8c6c5abe5c.png)
+[Contexto 4](../../assets/originals/96edae4b6a958c97c044ecb4003040f8d767e167007452d89f77d90fc1eb0bc3.png)
+[Contexto 5](../../assets/originals/7294786dae1014f30c648118c4341e166d51c0fd697ab241deb2756d529702cc.png)
+[Contexto 6](../../assets/originals/31fe1904e6b1d3661e4a4eb3541285854a216b61fc490c9ed9a7d3c996983b60.png)
+[Contexto 7](../../assets/originals/6c4d168b29a70d366cd0c97517ef0131483bb40ae16e8c7516afd1c63cc5a8c8.png)
+[Contexto 8](../../assets/originals/1cd89dd599fd9983588e799b5bde305bb5ce1eab9d2c0d34a8d5566af934779f.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9e9f99272a948a6cf7f175e68674e9209fccc30fa3abf34e2a51a9c2e7f28868.png)
+
+```text
+A.D, [2026.12.29 20:07]
+[ Foto ]
+
+A.D, [2026.12.29 20:07]
+[ Foto ]
+
+M、aA, [2026.12.29 20:08]
+[ Foto ]
+
+M、aA, [2026.12.29 20:08]
+[ Foto ]
+
+M、aA, [2026.12.29 20:09]
+[ Foto ]
+
+M、aA, [2026.12.29 20:09]
+[ Foto ]
+
+bruno silva, [2026.12.29 20:10]
+presente
+
+Célia, [2026.12.29 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1cd89dd599fd9983588e799b5bde305bb5ce1eab9d2c0d34a8d5566af934779f.png)
+[Contexto 2](../../assets/originals/2017523c065382cd15c712040201a6fd1cdd540e86c4e8bbd97e690cc6dfa945.png)
+[Contexto 3](../../assets/originals/1fd546ba8cc0ddf6c250f6593e42cdb28ca89463d141e9e3787f15a9b63f0ec8.png)
+[Contexto 4](../../assets/originals/0600ea7b2efa2dbd88bc2030dbcbbd6b402f37f5a1a1902f0bdb2c87a286bbd0.png)
+[Contexto 5](../../assets/originals/76e46a42c300f2f5e3e9fbf4baf6845becef3fe922810ddcf653a39036414aa7.png)
+[Contexto 6](../../assets/originals/b1085220958fe72f2c690e9203a930e8aad71bacb9c191c8fb6fb7613b63389a.png)
+[Contexto 7](../../assets/originals/eb3c69287d2bf67ac8344074994914443ddc5a9dcd607597c609aeb43e26b082.png)
+[Contexto 8](../../assets/originals/9e9f99272a948a6cf7f175e68674e9209fccc30fa3abf34e2a51a9c2e7f28868.png)
+
