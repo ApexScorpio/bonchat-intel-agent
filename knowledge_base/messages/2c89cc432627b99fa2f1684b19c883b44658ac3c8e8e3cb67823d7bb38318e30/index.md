@@ -350,3 +350,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bb40558ea1c515c734b8370f646a17821a5353008fe8f3a0b58bd39bf9806c85.png)
 [Contexto 8](../../assets/originals/ae8b9fad9ece7975e41090a0372d75409831407c4e1098828b4687e475ba1184.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/317df1ea4878c1b450e550c6fab0109c131a7bf2edf1811b5da365322602d563.png)
+
+```text
+Theodore, [2026.12.28 22:58]
+João
+Miguel
+Pedro
+Tiago
+André
+Rafael
+Duarte
+Gonçalo
+Francisco
+Martim
+Afonso
+Diogo
+Henrique
+Vasco
+Salvador
+Tomás
+Maria
+Ana
+Beatriz
+Inês
+Matilde
+Leonor
+Carolina
+Mariana
+Sofia
+Rita
+Joana
+Francisca
+Margarida
+Teresa
+Constança
+
+Theodore, [2026.12.28 22:58]
+🎉 Parabéns aos membros premiados acima!
+
+Conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Theodore, [2026.12.29 10:39]
+Bom dia a todos os parceiros! Hoje houve uma dedução indevida de pontos de alguns membros. Não se preocupem para já; trata-se de um erro de operação do sistema. A empresa vai verificar o mais depressa possível e devolver todos os pontos deduzidos. Podem ficar descansados.
+
+Marco Cattoi, [2026.12.29 10:47]
+obrigado porche tegho 3pontos deduzido
+
+Rodrigo Carvalho, [2026.12.29 10:48]
+[ Foto ]
+
+Ferr.:, [2026.12.29 11:06]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.29 11:07]
+obrigado chefe
+
+Nelson Ramos, [2026.12.29 11:14]
+Obrigado patrão
+
+Marisa, [2026.12.29 14:09]
+Ok👌
+
+Aline, [2026.12.29 16:12]
+[ Foto ]
+
+Tania Martins, [2026.12.29 16:28]
+😍👏🏼👏🏼👏🏼👏🏼
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae8b9fad9ece7975e41090a0372d75409831407c4e1098828b4687e475ba1184.png)
+[Contexto 2](../../assets/originals/ecf37212f59bb1377eb44288192170212591576f1b079088f0bc116f22dcc29a.png)
+[Contexto 3](../../assets/originals/b9bef6f93c3fea6ffd92fabef28868cf0d563bb411a4febed456db2faf88f723.png)
+[Contexto 4](../../assets/originals/74004a4de994b6c6909d370994889a2dbe844090b45d6f1b188e182f8eccaca6.png)
+[Contexto 5](../../assets/originals/6581d98caa296cf2bec2dec722522432a7679337691930cbe9d72106db705d73.png)
+[Contexto 6](../../assets/originals/12c0e2106e9dd5cec6e37030cd81d4e52628556cf15798320111d021cb2e7a33.png)
+[Contexto 7](../../assets/originals/3da2c62fcf4e890995798bfaecd5a3e9d7916ee1d5ab01862f4af119022ae89d.png)
+[Contexto 8](../../assets/originals/317df1ea4878c1b450e550c6fab0109c131a7bf2edf1811b5da365322602d563.png)
+
