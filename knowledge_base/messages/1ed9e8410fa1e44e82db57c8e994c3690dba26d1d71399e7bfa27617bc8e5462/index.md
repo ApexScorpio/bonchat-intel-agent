@@ -3383,3 +3383,37 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2c208b36d152e4c25b1e788b66e19fd0bc21a4a19068d4b22d8f786fc9c7520.png)
 [Contexto 8](../../assets/originals/7430d38a45eb8832404b2a47c8f6ed834f02b0da19bba4a88cfbacead090907a.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/baf6f88d986244318546593caa2a15caa443dc4840611bcf76b9178a23508c3b.png)
+
+```text
+PADRINHO, [2026.12.29 21:00]
+mesmo esta saudaçao tb é proibida o melhor será assistir e responder quando pertinente e deixem se de saudacoes .
+
+Simoes1974, [2026.12.29 21:00]
+[ Foto ]
+
+Edgar, [2026.12.29 21:00]
+a quem não entende portugues digam me que língua querem os avisos
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Tatss, [2026.12.29 21:01]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/974756705f96ca3210acb5cc2ac9bd9cb8ac12e31abad469229dd2ed9c1134b8.png)
+[Contexto 2](../../assets/originals/a5cea43dc3c70f1dda8d08527809097405dda1328dde3b49d7b287d5f8e1001e.png)
+[Contexto 3](../../assets/originals/94c9707a975586309b5f29288576aff7a4a5de62be4774567e76d290ecf14518.png)
+[Contexto 4](../../assets/originals/32feec978107ad847ea521db02fe99d7edcbe58ef0c5c6923fadd4e808b6086f.png)
+[Contexto 5](../../assets/originals/c8802dc5107c72c8e26d346699c1a11fed3ec01ab9ffb77854d1b4281edc66ed.png)
+[Contexto 6](../../assets/originals/5e67ed900761b2dd866dfa4da74c08464d231fc2c85d6ff4c13a3292abe3be6f.png)
+[Contexto 7](../../assets/originals/50fa1815d41342cacd45cdab7c565f73434a45aaece7a31b7dde753004f0106d.png)
+[Contexto 8](../../assets/originals/baf6f88d986244318546593caa2a15caa443dc4840611bcf76b9178a23508c3b.png)
+
