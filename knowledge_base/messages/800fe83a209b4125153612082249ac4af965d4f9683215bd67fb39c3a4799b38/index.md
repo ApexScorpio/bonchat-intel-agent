@@ -2080,3 +2080,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2f4a01b41821220ee844d7e0b1cfcc335c596e100cd9b1d08ea1f43aeb100f54.png)
 [Contexto 8](../../assets/originals/86bff25a24dc557a0e08b74f34b56eab1e3efc772476f2334d54d8e2b29b92f6.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/da5a4a74e2da7ed3337ab634017d7399e092f5fe391e727e7c1301460a0a5f3b.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.29 11:49]
+[ Foto ]
+
+TIMI, [2026.12.29 11:53]
+[ Vídeo ]
+
+TIMI, [2026.12.29 11:53]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.29 11:54]
+[ Vídeo ]
+
+TIMI, [2026.12.29 11:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.29 12:06]
+[ Vídeo ]
+
+TIMI, [2026.12.29 12:06]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+IA, [2026.12.29 12:28]
+[ Vídeo ]
+
+IA, [2026.12.29 12:28]
+[ Vídeo ]
+
+IA, [2026.12.29 12:28]
+Hoje é dia de agradecer e, acima de tudo, celebrar uma grande conquista! ❤️
+
+Quero expressar a minha gratidão à TIMI e ao James Vick pela oportunidade e pela confiança que nos proporcionaram.
+
+Mas hoje quero dedicar um carinho e um reconhecimento muito especial à minha filha, Nicoly! ❤️🥰
+
+Tão jovem, mas com uma coragem enorme, garra, dedicação e determinação. Em tão pouco tempo, você abraçou um grande desafio e fez acontecer a abertura desta loja.
+
+Sei que não foi fácil. Houve desafios, responsabilidades e momentos que exigiram muito de você. Mas você não desistiu! Enfrentou cada obstáculo, acreditou na sua capacidade e provou que, com força de vontade, coragem e determinação, somos capazes de realizar grandes coisas.
+
+Nicoly, você me enche de orgulho! Ver você conquistar o seu espaço, assumir responsabilidades e transformar um desafio em realidade é uma alegria que não cabe no meu coração.
+
+Desejo que este seja apenas o começo de uma trajetória brilhante, que você vá muito além das suas expectativas, alcance voos cada vez mais altos e conquiste tudo aquilo com que sonha.
+
+Nunca perca essa força, essa coragem e essa vontade de vencer!
+
+Tenho muito orgulho da mulher que você está se tornando. Te amo infinitamente! ❤️🥰
+
+Ao James Vick e à TIMI, o meu sincero agradecimento pela oportunidade e por acreditarem em nós 🙏
+
+Que venham muitas outras conquistas, crescimento e sucesso! 🙏❤️
+
+Liliana_Leal 🥰❤️, [2026.12.29 12:34]
+nao fui eu que induzi em erro eu so partilhei a mensagem que a timi enviou no timi-news
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86bff25a24dc557a0e08b74f34b56eab1e3efc772476f2334d54d8e2b29b92f6.png)
+[Contexto 2](../../assets/originals/a94bfe52ccdc7c61bdeb0f66586f744a139270aadfa5f7c8f12f098295bf6e89.png)
+[Contexto 3](../../assets/originals/5a3747a0210f03c55ef3d8fbde99427c71d92a867ec8a45198841ce9a0c0cc2c.png)
+[Contexto 4](../../assets/originals/7a9191a273897b8c0a012c70f4a09b5fadbf722052a60f1de8ce83935383c925.png)
+[Contexto 5](../../assets/originals/283118ec4b5c8fe099280a4f7f379dd51094608458725c8027adc3386946e330.png)
+[Contexto 6](../../assets/originals/d29cc659d4e3ee7fc3fe91ff1e875ff1d84cdad1eae2a6d75d7f3a5b161785e9.png)
+[Contexto 7](../../assets/originals/224d92562a1f953955b4f6e85d317d67513049f14f5cceae9a4aac1c73c640bd.png)
+[Contexto 8](../../assets/originals/da5a4a74e2da7ed3337ab634017d7399e092f5fe391e727e7c1301460a0a5f3b.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/7400eb6afc0389d950152270e51b42bcdf88b7c65d806583e78bf0323b2d75b9.png)
+
+```text
+MG, [2026.12.29 11:06]
+É necessário informar o gestor por causa da subtração de 3 pontos ou a restituição é automática e não é necessário?
+
+Ferr.:, [2026.12.29 11:07]
+[ Foto ]
+
+Maria Esteves, [2026.12.29 11:09]
+Sr. Ferreira, partilhei. Espero que não se importe. É sem dúvida o melhor gestor
+
+svitlana, [2026.12.29 11:19]
+[ Foto ]
+
+Rodrigo, [2026.12.29 11:38]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.29 11:49]
+[ Foto ]
+
+TIMI, [2026.12.29 11:53]
+[ Vídeo ]
+
+TIMI, [2026.12.29 11:53]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da5a4a74e2da7ed3337ab634017d7399e092f5fe391e727e7c1301460a0a5f3b.png)
+[Contexto 2](../../assets/originals/2995ea8ad4bdc4e0ef16c81a3c545982c04e028b21988a8535fbabb6ad5c5f93.png)
+[Contexto 3](../../assets/originals/105911c1944d38d781eb839aeed9d011704c37e669db686d2dd78a96c1018f39.png)
+[Contexto 4](../../assets/originals/8cb80360ca535552d33786068211aa505f111f771288bfe9ddb2057e965bf81f.png)
+[Contexto 5](../../assets/originals/56ccde2a198c87d19a2c5a254460b1329baf6ea07249d0d80a54a285718c1e48.png)
+[Contexto 6](../../assets/originals/7414e612c9d27a943e7c1fdeb82def46de70d736cc8ca7e119093beed37810aa.png)
+[Contexto 7](../../assets/originals/e2d79b30f1a6321286db62709f1c86958baed7934c4293bc085b41599406906b.png)
+[Contexto 8](../../assets/originals/7400eb6afc0389d950152270e51b42bcdf88b7c65d806583e78bf0323b2d75b9.png)
+
