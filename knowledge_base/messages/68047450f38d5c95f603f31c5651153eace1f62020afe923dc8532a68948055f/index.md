@@ -5593,3 +5593,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c6e4affb00cc8918f969bdec591ffd1729588430b0b7c32063fc19c971467d7.png)
 [Contexto 8](../../assets/originals/188af1f29dee68a313ad3c5cd3d4404ea31106ddc892abf80c3b246778b06db6.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/aee0f4f6a42eff82dc2723da0a9b1f8c015bde1dc416fbf98c6e7dc9b5d32bfc.png)
+
+```text
+Fatima Carvalho, [2026.12.29 20:26]
+[ Foto ]
+
+Susana, [2026.12.29 20:26]
+Boa noite 🇵🇹
+Boa tarde 🇧🇷
+
+Sobral.Rique, [2026.12.29 20:26]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+isabela, [2026.12.29 20:27]
+Parabéns Alexandra que maravilha 👏👏👏👏
+
+J.Silvano, [2026.12.29 20:28]
+[ Foto ]
+
+Edgar, [2026.12.29 20:29]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:29]
+não vê os avisos que se colocam?
+
+J.Silvano, [2026.12.29 20:30]
+Após mais um recrutamento, recebi uma tentativa no sorteio onde consegui 200USDT 🥳
+Um agradecimento especial ao meu Gestor James, que está sempre me apoiando 🤜🏻🤛🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4285b455615c844982b1cc4bbbe7bc4b9c5b24de385197a34cb081f1b0a42a5a.png)
+[Contexto 2](../../assets/originals/b11e8996324fd45988bee53152358b22785062bb705357dc5ed085137ae33834.png)
+[Contexto 3](../../assets/originals/ba25ec91950923e126c198725a8221ac765e65d850c1e4b89035e5fdbafd2514.png)
+[Contexto 4](../../assets/originals/1faf29fc7a65090b20bc1bb28df47d6f13ddbe1956b125f44e138a15b21a043c.png)
+[Contexto 5](../../assets/originals/4b029d79f6dec1ea6c9e9d345d5215b13d27498c3197dba3ab14a6a9786a837d.png)
+[Contexto 6](../../assets/originals/0a56e7915aca4d415670a7992ebd7980aa0a712115547ef0926301420a8e86d9.png)
+[Contexto 7](../../assets/originals/74755a2772628b998ed5a2c3878b1d82529e89d7e0f2a50a5fc0923facecb99c.png)
+[Contexto 8](../../assets/originals/aee0f4f6a42eff82dc2723da0a9b1f8c015bde1dc416fbf98c6e7dc9b5d32bfc.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/78019cf44d43f3f1ae92e3e27e7d6eb2d10975d5639bed260004dbfec5902b31.png)
+
+```text
+Sobral.Rique, [2026.12.29 20:25]
+verdade.
+
+Cristina Leituga, [2026.12.29 20:25]
+👏🏽👏🏽👏🏽👏🏽👏🏽👏🏽
+
+PADRINHO, [2026.12.29 20:26]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+Fatima Carvalho, [2026.12.29 20:26]
+[ Foto ]
+
+Susana, [2026.12.29 20:26]
+Boa noite 🇵🇹
+Boa tarde 🇧🇷
+
+Sobral.Rique, [2026.12.29 20:26]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+isabela, [2026.12.29 20:27]
+Parabéns Alexandra que maravilha 👏👏👏👏
+
+J.Silvano, [2026.12.29 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2be279dce1b4ec66af21a0e33cb396b6d82cf43d82047521379bb1797b1572fe.png)
+[Contexto 2](../../assets/originals/a5bb33fd375d20d9909a9063bc375f8ee4f9f3db27c9b4ac2c6d7c4f6752328f.png)
+[Contexto 3](../../assets/originals/2af2a0963bb9b805cd67e625597422d7c30b757f22627fc13539c627fda17e67.png)
+[Contexto 4](../../assets/originals/efbdbc736c73139751b8057230bdd92576c5beea039d74eff59ae23c92f230a6.png)
+[Contexto 5](../../assets/originals/543d75a99d985c1d3215e9f999672c237f3eec2f5b57d51bfd251cba65a6d2e8.png)
+[Contexto 6](../../assets/originals/4b668232fe3644ea37b4f08012d5c3ebb4431ecda163e7589cbb34b72b9896bd.png)
+[Contexto 7](../../assets/originals/8c965c934aece9c421e24c289a94b47d8a2444161ab792163657f308917cf94a.png)
+[Contexto 8](../../assets/originals/78019cf44d43f3f1ae92e3e27e7d6eb2d10975d5639bed260004dbfec5902b31.png)
+
