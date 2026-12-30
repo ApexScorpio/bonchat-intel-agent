@@ -6735,3 +6735,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/707267a80d72fd1f66f9955a938fb84b5236f273af35f5be65bd675778704b60.png)
 [Contexto 8](../../assets/originals/013d893688cf1bfcef939f4b97369d0ae71da57c2ffc18ffd07e5fa839a5ddee.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/cbefb2f4b1ab9accb2caf1b8ca0b8b3e15cf6a144632efb6ec5bd5a5645e75cc.png)
+
+```text
+Solange, [2026.12.29 21:12]
+O diabo veste Prada
+
+Dennis Adones, [2026.12.29 21:12]
+👏🏾👏🏾🎁
+
+Nezinho_fonseca, [2026.12.29 21:12]
+Boa noite
+
+Agnalda, [2026.12.29 21:12]
+presente
+
+Josiana, [2026.12.29 21:12]
+💪💪
+
+Theodore, [2026.12.29 21:12]
+Código da sorte: 317020
+
+maria quintinhas, [2026.12.29 21:12]
+perfume  prada
+
+renato, [2026.12.29 21:13]
+0.26
+
+Ilto, [2026.12.29 21:13]
+0.75
+
+Priscila, [2026.12.29 21:13]
+0,54
+
+Daisy, [2026.12.29 21:13]
+0,03
+
+Natalya 🌺, [2026.12.29 21:13]
+0.77
+
+António Matias, [2026.12.29 21:13]
+0.37
+
+lauri, [2026.12.29 21:13]
+0.39
+
+oliveira, [2026.12.29 21:13]
+0.92
+
+Juliana, [2026.12.29 21:13]
+0,80
+
+Papi, [2026.12.29 21:13]
+0.34
+
+Pedro Azevedo, [2026.12.29 21:13]
+0.8
+
+simone, [2026.12.29 21:13]
+0.16
+
+Natanael, [2026.12.29 21:13]
+0.98
+
+Albertino Costa, [2026.12.29 21:13]
+0,71
+
+YARA VARELA, [2026.12.29 21:13]
+0.8
+
+Anna Sofia, [2026.12.29 21:13]
+0.87
+
+Pedro, [2026.12.29 21:13]
+0.64
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/013d893688cf1bfcef939f4b97369d0ae71da57c2ffc18ffd07e5fa839a5ddee.png)
+[Contexto 2](../../assets/originals/4aa3167d6c13b3bd28b28bf0e3c385b12820c1220db7971ca22f8ba4c80d79c4.png)
+[Contexto 3](../../assets/originals/a0a42cbe80be65c32403b3056e7223cf219d67f50f4b10c2360d053c0f4be558.png)
+[Contexto 4](../../assets/originals/fe46b46b05142d030da92ccee75062aa56a34741da377eef3cc34ffce7e696be.png)
+[Contexto 5](../../assets/originals/1686b5654485dca4fe2f8e1c62a1aa62a5dfaf446f7c5bee8d1f03e71980cc5d.png)
+[Contexto 6](../../assets/originals/b58050789ee957836b02da3b3e591dc101f340f4f07876b15f0eceb37c5861b0.png)
+[Contexto 7](../../assets/originals/c8cfd853399df04bcaaeffa128e8fca1c6b1c072dbbc924c06b0dcf72bb883d7.png)
+[Contexto 8](../../assets/originals/cbefb2f4b1ab9accb2caf1b8ca0b8b3e15cf6a144632efb6ec5bd5a5645e75cc.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/d6ce4f9e91ced7b2f4d1b8777eb38ee8a60efb9e0dd32d1194df1fd5c4d8c79c.png)
+
+```text
+Andrea Bispo, [2026.12.29 21:12]
+[ Foto ]
+
+xenia, [2026.12.29 21:12]
+😅
+
+silva, [2026.12.29 21:12]
+O meu carrinho
+
+roxana montes, [2026.12.29 21:12]
+Boa noite presente
+
+Boy on Fleek, [2026.12.29 21:12]
+😂😂😂
+
+Adaisa, [2026.12.29 21:12]
+😂😂😂😂😂
+
+Aliona, [2026.12.29 21:12]
+Oopaa que grande sapato
+
+costa, [2026.12.29 21:12]
+Sapatinho , excelente perfume 😍
+
+Theodore, [2026.12.29 21:12]
+A seguir vou enviar uma recompensa da sorte. Quem tiver o número final 68 pode vir receber um presente de perfume no valor de 50 dólares.
+
+Abril, [2026.12.29 21:12]
+Top
+
+Solange, [2026.12.29 21:12]
+O diabo veste Prada
+
+Dennis Adones, [2026.12.29 21:12]
+👏🏾👏🏾🎁
+
+Nezinho_fonseca, [2026.12.29 21:12]
+Boa noite
+
+Agnalda, [2026.12.29 21:12]
+presente
+
+Josiana, [2026.12.29 21:12]
+💪💪
+
+Theodore, [2026.12.29 21:12]
+Código da sorte: 317020
+
+maria quintinhas, [2026.12.29 21:12]
+perfume  prada
+
+renato, [2026.12.29 21:13]
+0.26
+
+Ilto, [2026.12.29 21:13]
+0.75
+
+Priscila, [2026.12.29 21:13]
+0,54
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbefb2f4b1ab9accb2caf1b8ca0b8b3e15cf6a144632efb6ec5bd5a5645e75cc.png)
+[Contexto 2](../../assets/originals/773b1b692ce8fe433fbe47c20837d20b5058d59275f2c33b06dab166d4c593fc.png)
+[Contexto 3](../../assets/originals/1acd95bac576feee33e15f85acc8b1c3cbfee3663c0024e31b7e0739cb263a65.png)
+[Contexto 4](../../assets/originals/c5c075a8aaf7637ea8fdf9b9a2aa1ab9e308e0f413535e8e3bb37b24bc806e6b.png)
+[Contexto 5](../../assets/originals/58e493313a5735446a4db2eca077428201f3a02802d240b61d34e8dd2c19d73f.png)
+[Contexto 6](../../assets/originals/f5639c8e646e4ab0d4623b2301c2944ccf1591b1ca78b5717531a1cc89cb851a.png)
+[Contexto 7](../../assets/originals/1e6dc4c818cbf2fed41774d8a38340487318dfa53c762caf81767cf2eb5d225f.png)
+[Contexto 8](../../assets/originals/d6ce4f9e91ced7b2f4d1b8777eb38ee8a60efb9e0dd32d1194df1fd5c4d8c79c.png)
+
