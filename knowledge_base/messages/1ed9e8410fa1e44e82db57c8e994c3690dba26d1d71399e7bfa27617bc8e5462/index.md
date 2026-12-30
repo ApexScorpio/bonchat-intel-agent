@@ -3208,3 +3208,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ecab1e4c7762dd4605ed8ea4e5e449b983bbed72a7b8d2ddfc58c01ed72fd595.png)
 [Contexto 8](../../assets/originals/c015a7a01cf9cc19c622918a933d2dc025137b9118689c7d48a27818e9fe5f37.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/53ca0e89bb932f1614ceeffcc81f6e39bbdce99450654c0089eaa8d8a195eacb.png)
+
+```text
+Edgar, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Steven, [2026.12.29 21:01]
+presente
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Edgar, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c015a7a01cf9cc19c622918a933d2dc025137b9118689c7d48a27818e9fe5f37.png)
+[Contexto 2](../../assets/originals/9cd592271891632b2f546dd520e465ce557f58079aebeb15af1916a1d91407ec.png)
+[Contexto 3](../../assets/originals/e7e823d6c5e620c3e883be8b7e7d57adb930a8fb1755c4b86e755130d3eb4e14.png)
+[Contexto 4](../../assets/originals/03a5848890fe24d8d7fb5a01cd092e8a5ea80c8ffc2f1effae0e6695b5445af5.png)
+[Contexto 5](../../assets/originals/df582b5c54658d8d5a2e053fd2818edd5a6632729588abe26510893475a8b9ed.png)
+[Contexto 6](../../assets/originals/5a2e4e2945db9ef18ec83a69f99e095b3c65bd2d01b574bac146473aaa7e8662.png)
+[Contexto 7](../../assets/originals/c9334bb4aa8d81efb0b8a83161817ef48bd3c0595070063480fc73a169800e0d.png)
+[Contexto 8](../../assets/originals/53ca0e89bb932f1614ceeffcc81f6e39bbdce99450654c0089eaa8d8a195eacb.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/296608a1bb54921b500f15c336ff732ff8a8329e97e23b632f2f06dcbf56b950.png)
+
+```text
+Sobral.Rique, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Edgar, [2026.12.29 21:01]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+
+Simoes1974, [2026.12.29 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53ca0e89bb932f1614ceeffcc81f6e39bbdce99450654c0089eaa8d8a195eacb.png)
+[Contexto 2](../../assets/originals/093647525821276e376840618fbfafc3f7d365c9170063e701439fc8d6ca593c.png)
+[Contexto 3](../../assets/originals/286148d489d769f7081417a81c0b00dff0908420f6ffcb09b377e54fb37aac86.png)
+[Contexto 4](../../assets/originals/2c80b1017cbf481653c8339ad2b6715eec13f7b1de360f626418f4ed249896dc.png)
+[Contexto 5](../../assets/originals/0f55da206446c3c5628954b557caa2ce701df508a1823c2d70a1c16407518fe6.png)
+[Contexto 6](../../assets/originals/83928cd9bdafb6c19334262f6eee8bf1840b86ca2cd15ae0b41c3fa58bb5302e.png)
+[Contexto 7](../../assets/originals/c945223d6aca9116abbbbcb332b89eeaf46106e09b56f48dc382896ecfbc373c.png)
+[Contexto 8](../../assets/originals/296608a1bb54921b500f15c336ff732ff8a8329e97e23b632f2f06dcbf56b950.png)
+
