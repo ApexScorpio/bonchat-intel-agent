@@ -977,3 +977,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0ded1d6176332bfc5f614058ddbcf6f962667a216e07058827f8c45d34ba104c.png)
 [Contexto 8](../../assets/originals/8f2e25dca450750d5b4a20f5b3e91f753cb3b9dacdb8c4d4916cfd96121354f1.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/9f4310e0e87c8c27c7f879538ea039bf076f7c62dde73124d1ceabde5cf17bc4.png)
+
+```text
+Gisele, [2026.12.29 22:01]
+Gostaria de deixar um agradecimento muito especial pelo gesto incrível que tiveram conosco neste Natal. A iniciativa de nos oferecer a possibilidade de presentear quem amamos e reembolsar esse valor vai muito além de um benefício: é uma atitude de extremo carinho, empatia e valorização humana.
+Fico realmente a refletir: qual empresa faz isso hoje em dia? Em um mercado tão acelerado e focado apenas em números, ver uma gestão que se importa genuinamente com o bem-estar e os momentos fora do trabalho faz toda a diferença.
+Obrigado, Timi, e obrigado, Alexey, por tornarem o nosso Natal ainda mais especial e por construírem um ambiente onde nos sentimos verdadeiramente cuidados.
+Gratidão!! 🙏
+
+Infante, [2026.12.29 22:02]
+[ Vídeo ]
+
+Fernando, [2026.12.29 22:02]
+[ Foto ]
+
+ismael, [2026.12.29 22:06]
+[ Vídeo ]
+
+Wellington, [2026.12.29 22:07]
+[ Foto ]
+
+Pedro Tiago, [2026.12.29 22:08]
+[ Foto ]
+
+Pedro Tiago, [2026.12.29 22:08]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f2e25dca450750d5b4a20f5b3e91f753cb3b9dacdb8c4d4916cfd96121354f1.png)
+[Contexto 2](../../assets/originals/8228f1ed3149df20449e2bf67561d94a8cc3a21d3181920912089c53c577cc93.png)
+[Contexto 3](../../assets/originals/bd4346b7b0de0baddfe56850fcbbe1c44b960b2004dbc589f97ecd7d5a7ee743.png)
+[Contexto 4](../../assets/originals/1a19553d2f4b41ef76d6b4fedce545fc9035968c0e485a649042da387d013a54.png)
+[Contexto 5](../../assets/originals/f4cd77fb7f03f6c43762071d00b92800c3a30bbf4c6f9b45381de831ea9d11e5.png)
+[Contexto 6](../../assets/originals/33d288e5271565019f531c555d64eaa774c5313d2ca4257b94ba0eb5e20a6a9c.png)
+[Contexto 7](../../assets/originals/f0ead8eacb6fd6cb7032af65e84c7e634c1f717533bda616581101134e26f53e.png)
+[Contexto 8](../../assets/originals/9f4310e0e87c8c27c7f879538ea039bf076f7c62dde73124d1ceabde5cf17bc4.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/a221f4e2ee6f1087239441ae4e25babd8c2ff2d562b49d307612934083d97dea.png)
+
+```text
+Elaine, [2026.12.29 21:47]
+[ Foto ]
+
+Doris, [2026.12.29 21:50]
+ola Aline... tens em Mem Martins certo? qual é o horario das festas?
+
+Gisele, [2026.12.29 22:01]
+[ Foto ]
+
+Gisele, [2026.12.29 22:01]
+[ Foto ]
+
+Gisele, [2026.12.29 22:01]
+[ Foto ]
+
+Gisele, [2026.12.29 22:01]
+Gostaria de deixar um agradecimento muito especial pelo gesto incrível que tiveram conosco neste Natal. A iniciativa de nos oferecer a possibilidade de presentear quem amamos e reembolsar esse valor vai muito além de um benefício: é uma atitude de extremo carinho, empatia e valorização humana.
+Fico realmente a refletir: qual empresa faz isso hoje em dia? Em um mercado tão acelerado e focado apenas em números, ver uma gestão que se importa genuinamente com o bem-estar e os momentos fora do trabalho faz toda a diferença.
+Obrigado, Timi, e obrigado, Alexey, por tornarem o nosso Natal ainda mais especial e por construírem um ambiente onde nos sentimos verdadeiramente cuidados.
+Gratidão!! 🙏
+
+Infante, [2026.12.29 22:02]
+[ Vídeo ]
+
+Fernando, [2026.12.29 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f4310e0e87c8c27c7f879538ea039bf076f7c62dde73124d1ceabde5cf17bc4.png)
+[Contexto 2](../../assets/originals/f38f7abb712bd71cda0ce1f8202adcacb8fef6c5b2d6b39a3b3a0faf60fbf35f.png)
+[Contexto 3](../../assets/originals/08cf284caa1d7296a158672df6cc9948f7209b65d49bddda8af5627acc4cd094.png)
+[Contexto 4](../../assets/originals/d1919d516150ab23f65ab0cd73c1c63a8a587c02c3a37dad50f8003a5c7dae5f.png)
+[Contexto 5](../../assets/originals/0e0865d5dfb2df07f5aba68d7c6b035cd350357338aec5f2289c60ddbf5f3ec5.png)
+[Contexto 6](../../assets/originals/8b4c92130ae41698b4a724703967fbbe049876330b1d995575c8084d50de82d5.png)
+[Contexto 7](../../assets/originals/397d9b7f8eff7d82969c54f5d99c175b6bed8053216d4c54e68d033fc8bcb7fc.png)
+[Contexto 8](../../assets/originals/a221f4e2ee6f1087239441ae4e25babd8c2ff2d562b49d307612934083d97dea.png)
+
