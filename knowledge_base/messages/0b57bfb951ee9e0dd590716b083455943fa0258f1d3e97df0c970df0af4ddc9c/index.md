@@ -360,3 +360,68 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/ea9c6b08214f591ca75749cad9ecbcb5e9e0ce6e1336cbce8fc538f0fa3cde22.png)
 [Contexto 9](../../assets/originals/cb7af28e48f9028e7e5a0a2f0f840e7d5db901d3eae62d66d4282ea40c597f9a.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/ca5713745acce845a42d0bb737977a8c2d785fd05189141eeed194afa4448989.png)
+
+```text
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb7af28e48f9028e7e5a0a2f0f840e7d5db901d3eae62d66d4282ea40c597f9a.png)
+[Contexto 2](../../assets/originals/8135c33253e47e5e11fce63522f01f62a9c3ff62d2097c88573f4f240c6fcddb.png)
+[Contexto 3](../../assets/originals/8b35bc8a16885be9a3ddb671ce3c1c37ce4a253a1db7b317f0ab3a49b47b78b8.png)
+[Contexto 4](../../assets/originals/b668ba653593396a4962d1d7a9c00a4bfae1ae33bafb70bf438d1dfe2fe06215.png)
+[Contexto 5](../../assets/originals/46159136c41470a2640749d5df8e262ca46325e5237dfab6f280d96d90882dc5.png)
+[Contexto 6](../../assets/originals/5460e267b9fc9a880995bdea86815486e3531a0314b6bfa28b058e4f68318aff.png)
+[Contexto 7](../../assets/originals/f08c8b528573d807092786e63dd9f09dad6cb547791bf06ca9e1983ed9ce6690.png)
+[Contexto 8](../../assets/originals/ca5713745acce845a42d0bb737977a8c2d785fd05189141eeed194afa4448989.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/3cce4065ab6b41d003ade70795083d4dc117cfb92658cdad538fbaf6bdaf3f01.png)
+
+```text
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Claudilene, [2026.12.29 22:38]
+Reembolso de jantar de grupo
+
+Claudilene, [2026.12.29 22:38]
+[ Vídeo ]
+
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+
+Claudilene, [2026.12.29 22:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a34200dbf15457e3abadefafd4f042d4ce43e372b65f697a03a060fd6b3abe8f.png)
+[Contexto 2](../../assets/originals/2c63a76f3cf0f2f76117cbdf8397a8ba302625dcf5fd01fcc2fa31a343d4e63a.png)
+[Contexto 3](../../assets/originals/cae8e40a44b46ab7ef993f8fca2894e9782e0feb0864933392546992bcfda4e1.png)
+[Contexto 4](../../assets/originals/7839c84ffd51f7de682d8227e7de934e11e03fed26bc071de47542fc889ce044.png)
+[Contexto 5](../../assets/originals/ff164abd25812a43a43ddfcf1a9fc106a68e9bae76c324b8c1f0aeec24212690.png)
+[Contexto 6](../../assets/originals/df72d588786c753fae844548152501ffd702758e95df17b7b53481901df6f184.png)
+[Contexto 7](../../assets/originals/9c9567439890362af9c65bba13fe05cc3b55b47f2aa8b195e8a5237f94ce697d.png)
+[Contexto 8](../../assets/originals/79544aa96a61635dd39eeaf4bcb6923c7cd75421cf4115e9527999a9906f5810.png)
+[Contexto 9](../../assets/originals/3cce4065ab6b41d003ade70795083d4dc117cfb92658cdad538fbaf6bdaf3f01.png)
+
