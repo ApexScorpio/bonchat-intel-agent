@@ -1252,3 +1252,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27e09b4b9c687046542bfb2b74809b636d79c130a5beed02b3bced1547718fda.png)
 [Contexto 8](../../assets/originals/017c6d48757ad47fc4d8c6017cf8ee9f8268a41d0cb9cddd1a47fcffca541360.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/f7695a3ebb6e8de34a20951b133ab6922a022e02812d8d27eecf7da0982fcea6.png)
+
+```text
+TIMI, [2026.12.29 20:17]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+Ribeiro, [2026.12.29 20:21]
+[ Vídeo ]
+
+Eliana, [2026.12.29 20:24]
+[ Foto ]
+
+Eliana, [2026.12.29 20:24]
+[ Foto ]
+
+Eliana, [2026.12.29 20:24]
+[ Foto ]
+
+Eliana, [2026.12.29 20:25]
+[ Foto ]
+
+Eliana, [2026.12.29 20:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/017c6d48757ad47fc4d8c6017cf8ee9f8268a41d0cb9cddd1a47fcffca541360.png)
+[Contexto 2](../../assets/originals/edc435c068ff39f4aeb0b5502308501138800114786a784b210645710933cc1a.png)
+[Contexto 3](../../assets/originals/fdb13a04420f0b4d3aa294dfc824e8ffa15d2d00f9023037d0c2170b8ce15432.png)
+[Contexto 4](../../assets/originals/62e4cafac20ded17b04345b201bc73f7f805ed679769279db5bbd3c8a07300b5.png)
+[Contexto 5](../../assets/originals/730772ac811cc301bfa0025ed27575f7667f6fd234f13af3c18a8c8de966045e.png)
+[Contexto 6](../../assets/originals/e65ec666463cc757f26adbb393a1bc716d48ffe77bc7a11e894a3b0759873c87.png)
+[Contexto 7](../../assets/originals/4afda24d537833dd9f5ed00c7a34d4855b16642ff4d5c04faf93bdf53dda0256.png)
+[Contexto 8](../../assets/originals/f7695a3ebb6e8de34a20951b133ab6922a022e02812d8d27eecf7da0982fcea6.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/546c22124a79af8e433981097394fa14a55a963119dd214e3790ede20010543f.png)
+
+```text
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.29 20:09]
+[ Vídeo ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Vídeo ]
+
+Fábio Dias, [2026.12.29 20:09]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.29 20:10]
+Já fui buscar meu presente de Natal na loja de Carnaxide 🥰
+
+Irailde, [2026.12.29 20:15]
+Os presentes da TIMI são para os agentes ou são somente para os agentes de Carnaxide?
+
+TIMI, [2026.12.29 20:17]
+[ Vídeo ]
+
+TIMI, [2026.12.29 20:17]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+Ribeiro, [2026.12.29 20:21]
+[ Vídeo ]
+
+Eliana, [2026.12.29 20:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7695a3ebb6e8de34a20951b133ab6922a022e02812d8d27eecf7da0982fcea6.png)
+[Contexto 2](../../assets/originals/0b928f276e8d297ee3c27251d3c68b5d2261fe621deac786aa01bb71ed42095e.png)
+[Contexto 3](../../assets/originals/1a9d95967ba9483b1147a51885a0f0a58f92517d8661bf71aca607869bd852e1.png)
+[Contexto 4](../../assets/originals/6907353569e6d61e448bb551bdaa68a454bde0310c62dc137658a5f61c872cec.png)
+[Contexto 5](../../assets/originals/29ae4e94d3281e8375d492e66844479d21ae43db524bd5d9c5977c3eb15b30b5.png)
+[Contexto 6](../../assets/originals/5d14943e6cf0e400fe82c399ea5355fad05644a9cc2797c74a1581b7a4c1284c.png)
+[Contexto 7](../../assets/originals/cc8a8eee3e348885a49cb9a912da8ecaa17bf85088eaa0504b868520943a376e.png)
+[Contexto 8](../../assets/originals/546c22124a79af8e433981097394fa14a55a963119dd214e3790ede20010543f.png)
+
