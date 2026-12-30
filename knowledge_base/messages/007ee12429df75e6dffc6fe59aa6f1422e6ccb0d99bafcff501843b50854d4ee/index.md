@@ -1588,3 +1588,98 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/f78e6730838364d6b9f8221f2ba104b60517bcaf64e21ff84e1d26ba4e938b98.png)
 [Contexto 9](../../assets/originals/f81ac009014ff0e98ce51c6ed594a5b1a02e2ee7498ec7bd375334c1674a9691.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/9fd0c1ef69d627af8aa2aa0360765168c9a30c285f2890d22f60507e6662ef38.png)
+
+```text
+iris, [2026.12.29 21:34]
+[ Foto ]
+
+Filipe Duarte, [2026.12.29 21:34]
+Fantástico ganhei 200 USDT através do sorteio da TIMI
+
+iris, [2026.12.29 21:34]
+saque bem sucedido
+
+iris, [2026.12.29 21:35]
+ja tenho outro em análise
+
+Pereira, [2026.12.29 21:36]
+[ Vídeo ]
+
+SiriusBar, [2026.12.29 21:39]
+[ Foto ]
+
+Rodrigues, [2026.12.29 21:40]
+ok
+
+LUZ, [2026.12.29 21:42]
+https://youtu.be/Q4F9U40oGus?si=n1CbHD5dwhn_4dsV
+
+Conceição, [2026.12.29 21:43]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Filipe Duarte, [2026.12.29 21:43]
+O conteúdo é realmente fantástico onde fica esta loja
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f81ac009014ff0e98ce51c6ed594a5b1a02e2ee7498ec7bd375334c1674a9691.png)
+[Contexto 2](../../assets/originals/4652e295d863c76b6d37e1ba13a2cae1e4b0acfb7ae7cc01598e8d0269991b24.png)
+[Contexto 3](../../assets/originals/fa42d46efbd7252e844a8218be4c4c01cf3dbaa783ee771afab8d48c2c550d33.png)
+[Contexto 4](../../assets/originals/2d77f24945794aa497c4ebb3d87c815bb3669507129c82fc2b95ab5701fb0630.png)
+[Contexto 5](../../assets/originals/62b08d591e6ce675d18fc2a784320b46053b67acbd19f154da1c49de89dbb290.png)
+[Contexto 6](../../assets/originals/9733b7f394f2f21849d82af42ecaa59e51bbc4ed2b4e300b7f1847002cea7935.png)
+[Contexto 7](../../assets/originals/bf3e26eda4ce6afd1a0568cc426ccd48bd2fea09d9ca63a037bf769216ee3014.png)
+[Contexto 8](../../assets/originals/9fd0c1ef69d627af8aa2aa0360765168c9a30c285f2890d22f60507e6662ef38.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c29bb88310bb3116748bce7f7e5f0beaf9f0ec5cf440ea8c1ac864ae46e85b2f.png)
+
+```text
+Margarida, [2026.12.29 21:33]
+Já ajudei o meu amigo a carregar o valor para experimentar o equipamento T4 durante 3 dias. O meu amigo já contactou o gestor e começou a experiência do equipamento T4.
+
+carla, [2026.12.29 21:33]
+[ Foto ]
+
+A.D, [2026.12.29 21:34]
+👏🏻👏🏻
+
+Francisco, [2026.12.29 21:34]
+🎉🎉
+
+Filipe Duarte, [2026.12.29 21:34]
+[ Foto ]
+
+iris, [2026.12.29 21:34]
+[ Foto ]
+
+Filipe Duarte, [2026.12.29 21:34]
+Fantástico ganhei 200 USDT através do sorteio da TIMI
+
+iris, [2026.12.29 21:34]
+saque bem sucedido
+
+iris, [2026.12.29 21:35]
+ja tenho outro em análise
+
+Pereira, [2026.12.29 21:36]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea9ecc99f749aab3947ca0b9ba6db158ab76eb13af4194b85a503607bba5521a.png)
+[Contexto 2](../../assets/originals/78606bb3b7b63813b2893fc8feab10b969425856449db077ab734e027ec190ba.png)
+[Contexto 3](../../assets/originals/beeba9e7cf270cec6306fa8388268179f2daba6d223737eedd70d193b673b2b8.png)
+[Contexto 4](../../assets/originals/f9161046bd5879c2738726230e682b318abab39cd7325f0c0d65bd54048d1134.png)
+[Contexto 5](../../assets/originals/a373b80878ac506e7d1531076cb5b461e565454a28e2b6de3a7666d37522d764.png)
+[Contexto 6](../../assets/originals/f9b2cb6d21211d5539d6a4e853b06b7f5ddb58837087bcc121aaec782a4afe4f.png)
+[Contexto 7](../../assets/originals/8b61793b48f98a7cab4c4e9df609fb729981b1a46b1953232a22a5fa61900ede.png)
+[Contexto 8](../../assets/originals/3bbe3b4ce1943519694a63d97f35575066b73e21df32203bdaaa4e78528cdcc3.png)
+[Contexto 9](../../assets/originals/be7affde4e7ccdbc8f6dd14e284603c0881646e46e33dc21a889c01cac959cb6.png)
+[Contexto 10](../../assets/originals/05ecbabcfa55fcf61ca94e07aa933643b9e16fa5b29decc1dd98965bbc8d3463.png)
+[Contexto 11](../../assets/originals/c29bb88310bb3116748bce7f7e5f0beaf9f0ec5cf440ea8c1ac864ae46e85b2f.png)
+
