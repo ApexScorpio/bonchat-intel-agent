@@ -4755,3 +4755,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5266170540250da3904917552d460f638243a851a4b78e4fca3d2a38ea5e7468.png)
 [Contexto 8](../../assets/originals/223067dd2104faf70e187c7840ad2c4be776a1e8af5ad9734209406ee4a4e1ea.png)
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/e09538f0fac65f9bc3eda607492d9f89b67cccc11587db52976eaab45f867359.png)
+
+```text
+Salomé, [2026.12.29 21:22]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:22]
+hj mesmo encaminhei uma 🤞🤞🤑🤑🤑
+
+Ediney007, [2026.12.29 21:22]
+[ Foto ]
+
+Carlos, [2026.12.29 21:22]
+😂😂😂😂
+
+Telma Queiroz, [2026.12.29 21:22]
+[ Arquivo : IMG_4613.PNG ]
+
+Valentim Mendes, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/223067dd2104faf70e187c7840ad2c4be776a1e8af5ad9734209406ee4a4e1ea.png)
+[Contexto 2](../../assets/originals/32904cc6f3c467ace8052eea7454cb048e6284edd1c710b67daa1921c297940b.png)
+[Contexto 3](../../assets/originals/a5923fb841ff7c521556ebc809da9bb067acf2fd0e0fee8fb8f791ec5fe68ef0.png)
+[Contexto 4](../../assets/originals/0954acc4fbea590a4f13f0d609f5318607dbbc9d313a91efa30ac3770722a5dd.png)
+[Contexto 5](../../assets/originals/2f7201934c83a7b9c37cde2513df7160a48b9c41b288e8c0a07e4ac6478e05f5.png)
+[Contexto 6](../../assets/originals/5bdfdab5e99e47263037071c068bc7e4aa73cb4dde2841bf9bdcb21de06f8a5e.png)
+[Contexto 7](../../assets/originals/ea7cf7f2e6d517af697f6402a690a71a76dc3e9560b97e2fc3404bb535e535db.png)
+[Contexto 8](../../assets/originals/e09538f0fac65f9bc3eda607492d9f89b67cccc11587db52976eaab45f867359.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/e9d653db13ae948be430c5801b1b0d1ad3638336cf5dcae1314b7c009e250e9b.png)
+
+```text
+Marcia, [2026.12.29 21:22]
+[ Foto ]
+
+xenia, [2026.12.29 21:22]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.29 21:22]
+presente
+
+Salomé, [2026.12.29 21:22]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:22]
+hj mesmo encaminhei uma 🤞🤞🤑🤑🤑
+
+Ediney007, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dd2aa46e51aebb89517a2d8b79e40b0bfa04bd6ed4a2773429d075ff4326e89.png)
+[Contexto 2](../../assets/originals/9ae4dcff317f475fac71ff16780dfc108ad9e5cd76dc0e66b1379d41f94aae9a.png)
+[Contexto 3](../../assets/originals/971d7b6819989cd1ccea0588161d73dbb04352ef3910e1911f17150adaedfe17.png)
+[Contexto 4](../../assets/originals/ad411fad050018c0f8f66647f08c6434552749e8c15b8d9b6545dba14ca7326f.png)
+[Contexto 5](../../assets/originals/643d54ba87527e973252c1553994c45c7f6a6ca956b5c0d012673d29f2a7d32e.png)
+[Contexto 6](../../assets/originals/14c8d65de18af62f86c8c64b2434a04a74e8bca13c77192a5b7e54854c497c16.png)
+[Contexto 7](../../assets/originals/b86273a531c7aace3288d9a9a5f6e98df7feef40264394713998b7a195026fd9.png)
+[Contexto 8](../../assets/originals/e9d653db13ae948be430c5801b1b0d1ad3638336cf5dcae1314b7c009e250e9b.png)
+
