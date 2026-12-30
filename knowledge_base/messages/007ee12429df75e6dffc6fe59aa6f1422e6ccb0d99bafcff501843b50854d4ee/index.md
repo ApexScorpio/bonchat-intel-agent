@@ -1478,3 +1478,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc05072ee19c3147e963a558044415bbf42955b80a73507c4cd89d873b2880b9.png)
 [Contexto 8](../../assets/originals/a854ab0642562b7d936e17917c0bb084b4dd5cd7235d8598d77d31fb1f4fac4d.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/431707eb694c5e4ca8bd844f2915574a9f91470cddd9ddc068b9a950bc9b674b.png)
+
+```text
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+
+Vítor, [2026.12.29 21:47]
+Sou o Vítor e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4) e 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 195 USDT e 405 USDT
+
+Obtive 6 oportunidades de sorteio. Vou agora participar no sorteio; que Deus me ajude a ganhar o prémio máximo.
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alex Novais, [2026.12.29 21:47]
+Parabéns Vítor. Sucesso 🚀🚀❤️
+
+Joelma, [2026.12.29 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4fc4d70c8fe008faaff0250d57267e81843d372a420b12c6ec46c8a896a9321f.png)
+[Contexto 2](../../assets/originals/03b266875d5e3a4077dc31afb21d98f67815066a680726862a09f847a0c28e46.png)
+[Contexto 3](../../assets/originals/d40bc76c7a4fb8f8912fe20395a787dcdde7d73a68cc4fe496a48ac7e8c60672.png)
+[Contexto 4](../../assets/originals/11eef37a74054c7c55da7827251710adcabcd2946a1e2e1e085e9b3f7c00e6ca.png)
+[Contexto 5](../../assets/originals/a6637bf5be76bd0cf7dbc5ed32411dcae57e923106a34d7fdd8bdedde13d8933.png)
+[Contexto 6](../../assets/originals/337c70f08dde302f798cdd632a969df4940bcc6ff179b4b24d0fee9240e76ca7.png)
+[Contexto 7](../../assets/originals/60226a087ecf8a342ea3dcc0570e5750cb891a0c27145a092ec2507a7b900d59.png)
+[Contexto 8](../../assets/originals/431707eb694c5e4ca8bd844f2915574a9f91470cddd9ddc068b9a950bc9b674b.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/df1eff54c0e00f0546a56f68fdd96e1a5a33608c55892eb3aacd75f4b0ecab3e.png)
+
+```text
+Victor De Avila, [2026.12.29 21:44]
+[ Foto ]
+
+Gama, [2026.12.29 21:44]
+O nosso parceiro Edgar está  farto de pedir as pessoas para não enviarem mensagens de Boa noite, Boa tarde. Para melhor se resolver esta situação sugiro aos Diretores da Timi que comecem a DESCONTAR PONTOS a quem insistir, para ver se param, estão a ser inconvenientes demais.
+
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8b413def26aedaf3f737d86c35ef9296653bd2fc39cfde9304f3acee19c2353.png)
+[Contexto 2](../../assets/originals/7831ee37fd86ae73da418a2f5acf5e62851a32db3fe06fd81c23de59935e5eb2.png)
+[Contexto 3](../../assets/originals/e62706401e89cf35d5577447d223afb874ff141dcf3fc55fdd5fc152ef39a292.png)
+[Contexto 4](../../assets/originals/8a0839d289a6ec022db5f703c44963fe4c4983e7762e431858fdc3c681066b81.png)
+[Contexto 5](../../assets/originals/4a5c140c951598e818052533cb6734316d7595fdc054289558a6fd34c7a9c92f.png)
+[Contexto 6](../../assets/originals/1a6dc239448b84284b11fc84d6a4d356d3d5c7d5229f586c4d7a3121f356005d.png)
+[Contexto 7](../../assets/originals/0f456e97bff4ebe6bcc162b1ece2a3fc2dc5769c7f3b1ec186eb4cf0cc1242bc.png)
+[Contexto 8](../../assets/originals/df1eff54c0e00f0546a56f68fdd96e1a5a33608c55892eb3aacd75f4b0ecab3e.png)
+
