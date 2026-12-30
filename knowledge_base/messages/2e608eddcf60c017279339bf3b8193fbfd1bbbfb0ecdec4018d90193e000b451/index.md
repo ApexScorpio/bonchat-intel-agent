@@ -669,3 +669,83 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/28a85a6c7c569383b62f1efab2430d3a44792e8181f18774793fe8a374e7f122.png)
 [Contexto 9](../../assets/originals/c22818f0e488f03cb9aae1a71aed827248950183e5a53200d84a530e7c265436.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/28d9a53527e897ef7942e824a27bf3ca417ed46c135bb11a0224b31f0b7b95af.png)
+
+```text
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Tomás Andrade, [2026.12.29 22:16]
+Não acredito que alguém realmente ganhou um telemóvel na TIMI sempre pensei que estavam a brincar
+
+Cláudia, [2026.12.29 22:16]
+[ Foto ]
+
+Cláudia, [2026.12.29 22:16]
+[ Foto ]
+
+Carla Ventura, [2026.12.29 22:17]
+Boa noite TIMIANOS
+
+Francisco, [2026.12.29 22:17]
+Claro que é verdade a TIMI sempre cumpre o que diz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f4c4a3860eb80ff5cab8028506833555bf9bd451d07db4c21f3a7e69d51bd9d.png)
+[Contexto 2](../../assets/originals/ce0069afe8486ef2858936db3494069abf772e246e1f96d091ec75b2050a2b2a.png)
+[Contexto 3](../../assets/originals/e0fd1759905da6c53dbb0e38f66e54c82b681ebffbde46b60d62c58000100e08.png)
+[Contexto 4](../../assets/originals/9fb8d46731802294999f43b2b048924d805497b477b1ef978c12d5a8b787eab0.png)
+[Contexto 5](../../assets/originals/f71362515489a04cc47b0a4624f6e1ca65c5a215cdab3207d8d23d7f88d4f48c.png)
+[Contexto 6](../../assets/originals/2440e9d47863bd6debd337d6d269d549e8d0bf3d346893bb437ae0d41c50fc61.png)
+[Contexto 7](../../assets/originals/3832fe19b0452ee567730c2ff0867c13d3e915b6f1dc6ab6859496a80c521941.png)
+[Contexto 8](../../assets/originals/6e581e9aea9a674d4e692fff9a23eac847b6453ab08f8f3ec523b7450aebc6c1.png)
+[Contexto 9](../../assets/originals/28d9a53527e897ef7942e824a27bf3ca417ed46c135bb11a0224b31f0b7b95af.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/495180943b62f08d1fd511275134a56e9dc0332370b8ec055c7f2429356ea370.png)
+
+```text
+Aguilar, [2026.12.29 22:10]
+[ Foto ]
+
+Fernando, [2026.12.29 22:11]
+[ Foto ]
+
+Aline, [2026.12.29 22:12]
+Mande o passo a passo por favor
+
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Tomás Andrade, [2026.12.29 22:16]
+Não acredito que alguém realmente ganhou um telemóvel na TIMI sempre pensei que estavam a brincar
+
+Cláudia, [2026.12.29 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28d9a53527e897ef7942e824a27bf3ca417ed46c135bb11a0224b31f0b7b95af.png)
+[Contexto 2](../../assets/originals/603eb9362e979e4a5262f478e99644f520e052e991b7ceb7e823733e599fe17a.png)
+[Contexto 3](../../assets/originals/530113a3b330ab69643d66a90c043ed0e370425bbdea50e423b5504e5f6dffa6.png)
+[Contexto 4](../../assets/originals/72445cfa54e9d477e06dc73cb4d17eeb14232cc907bb6e872db2c502941909e3.png)
+[Contexto 5](../../assets/originals/ee6c8f84738a7b79a058e518cb699d28c6b1dc303a2621979e27c1e7274af80e.png)
+[Contexto 6](../../assets/originals/625c876176b34f62ba044a097198dcbd62d58bde943d8c9fb97a9bc9abd586d9.png)
+[Contexto 7](../../assets/originals/c975c0588ba62df02482c6a179dcb36ee277dc4c0941a5591e1279872e17d699.png)
+[Contexto 8](../../assets/originals/7f916d9f3213990f5f971a05752cf92cc8dbadf4970bf40e6efc1e8d7b8d9497.png)
+[Contexto 9](../../assets/originals/495180943b62f08d1fd511275134a56e9dc0332370b8ec055c7f2429356ea370.png)
+
