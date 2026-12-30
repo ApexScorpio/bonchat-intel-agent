@@ -1943,3 +1943,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d397a37717c39f26c58859e9d4d2ba5707eef0ba81cda3f3adf503d51586cc5.png)
 [Contexto 8](../../assets/originals/44dce8302cd104a6611377059e934e8cec9f7b0cf4c482d7e0e4cf7db1f0d0ff.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/8594542a979a372fc622ca52d387c8ef29600be39597bf507260489c7a9f5db0.png)
+
+```text
+Wellington, [2026.12.29 13:31]
+VOCÊ SABIA QUE NA TIMI O SEU CRESCIMENTO TAMBÉM PODE GERAR RECOMPENSAS PARA VOCÊ E SUA EQUIPE?
+
+A TIMI apresenta um novo plano de crescimento com duas categorias: Elite S e Elite SS!
+
+Para alcançar o Elite S, você precisa desenvolver uma equipe com 5 membros L1, cada um adquirindo um equipamento T3 ou superior. A promoção apresenta uma recompensa total de 780 USDT!
+
+Já no Elite SS, com 5 parceiros L1 adquirindo equipamentos T4 ou superiores, o total apresentado chega a 2.175 USDT!
+
+E tem mais: existem bônus adicionais de apoio quando você ajuda seus parceiros a desenvolverem suas próprias equipes!
+
+Isso significa que o crescimento não precisa ser individual. Você pode crescer ajudando outras pessoas a crescer também!
+
+Vamos conhecer juntos as oportunidades da TIMI!
+
+Goncalves, [2026.12.29 13:35]
+[ Vídeo ]
+
+Maria Moitinho, [2026.12.29 13:59]
+Bom dia agentes timi
+
+Fernando, [2026.12.29 14:04]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.29 14:11]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.29 14:11]
+[ Foto ]
+
+Fernando, [2026.12.29 14:14]
+[ Foto ]
+
+cida, [2026.12.29 14:18]
+Olá a todos, sou a Maria.
+
+Hoje ajudei com sucesso a minha subordinada Maria a ser promovida a Elite S!
+
+💰 Obtive com sucesso uma recompensa de 200 USDT pela formação de equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44dce8302cd104a6611377059e934e8cec9f7b0cf4c482d7e0e4cf7db1f0d0ff.png)
+[Contexto 2](../../assets/originals/96aedfb922e89c5febb0dc0a10621f7a57b54f1b69c99f5fb5112ac54a8e2701.png)
+[Contexto 3](../../assets/originals/051735dc7caf8a6e91298f2eb9265a064a66e834cbe348c48ae8f805142111ce.png)
+[Contexto 4](../../assets/originals/7cf9b81a6fae1dfc36e2d22531ba772e6a1642102f52a9bb2275461099d641cd.png)
+[Contexto 5](../../assets/originals/3d03cf7f10a966a7c516d546821c06597b85cb4f59410e00308a5a7fa40d6644.png)
+[Contexto 6](../../assets/originals/2a59437f7ffb02bc591657a3d6a143b6961e334f258ab115e9796fa531ec550e.png)
+[Contexto 7](../../assets/originals/eb76fbfbe30a66b754c90a6f23d14b09bac2a36805db9246a8a77e5549f9722f.png)
+[Contexto 8](../../assets/originals/8594542a979a372fc622ca52d387c8ef29600be39597bf507260489c7a9f5db0.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/86bff25a24dc557a0e08b74f34b56eab1e3efc772476f2334d54d8e2b29b92f6.png)
+
+```text
+IA, [2026.12.29 12:28]
+Hoje é dia de agradecer e, acima de tudo, celebrar uma grande conquista! ❤️
+
+Quero expressar a minha gratidão à TIMI e ao James Vick pela oportunidade e pela confiança que nos proporcionaram.
+
+Mas hoje quero dedicar um carinho e um reconhecimento muito especial à minha filha, Nicoly! ❤️🥰
+
+Tão jovem, mas com uma coragem enorme, garra, dedicação e determinação. Em tão pouco tempo, você abraçou um grande desafio e fez acontecer a abertura desta loja.
+
+Sei que não foi fácil. Houve desafios, responsabilidades e momentos que exigiram muito de você. Mas você não desistiu! Enfrentou cada obstáculo, acreditou na sua capacidade e provou que, com força de vontade, coragem e determinação, somos capazes de realizar grandes coisas.
+
+Nicoly, você me enche de orgulho! Ver você conquistar o seu espaço, assumir responsabilidades e transformar um desafio em realidade é uma alegria que não cabe no meu coração.
+
+Desejo que este seja apenas o começo de uma trajetória brilhante, que você vá muito além das suas expectativas, alcance voos cada vez mais altos e conquiste tudo aquilo com que sonha.
+
+Nunca perca essa força, essa coragem e essa vontade de vencer!
+
+Tenho muito orgulho da mulher que você está se tornando. Te amo infinitamente! ❤️🥰
+
+Ao James Vick e à TIMI, o meu sincero agradecimento pela oportunidade e por acreditarem em nós 🙏
+
+Que venham muitas outras conquistas, crescimento e sucesso! 🙏❤️
+
+Liliana_Leal 🥰❤️, [2026.12.29 12:34]
+nao fui eu que induzi em erro eu so partilhei a mensagem que a timi enviou no timi-news
+
+Aline, [2026.12.29 13:00]
+[ Vídeo ]
+
+Aline, [2026.12.29 13:00]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.29 13:19]
+[ Foto ]
+
+Junior Almeida, [2026.12.29 13:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Wellington, [2026.12.29 13:31]
+[ Vídeo ]
+
+Wellington, [2026.12.29 13:31]
+VOCÊ SABIA QUE NA TIMI O SEU CRESCIMENTO TAMBÉM PODE GERAR RECOMPENSAS PARA VOCÊ E SUA EQUIPE?
+
+A TIMI apresenta um novo plano de crescimento com duas categorias: Elite S e Elite SS!
+
+Para alcançar o Elite S, você precisa desenvolver uma equipe com 5 membros L1, cada um adquirindo um equipamento T3 ou superior. A promoção apresenta uma recompensa total de 780 USDT!
+
+Já no Elite SS, com 5 parceiros L1 adquirindo equipamentos T4 ou superiores, o total apresentado chega a 2.175 USDT!
+
+E tem mais: existem bônus adicionais de apoio quando você ajuda seus parceiros a desenvolverem suas próprias equipes!
+
+Isso significa que o crescimento não precisa ser individual. Você pode crescer ajudando outras pessoas a crescer também!
+
+Vamos conhecer juntos as oportunidades da TIMI!
+
+Goncalves, [2026.12.29 13:35]
+[ Vídeo ]
+
+Maria Moitinho, [2026.12.29 13:59]
+Bom dia agentes timi
+
+Fernando, [2026.12.29 14:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8594542a979a372fc622ca52d387c8ef29600be39597bf507260489c7a9f5db0.png)
+[Contexto 2](../../assets/originals/2a5b20aa6a6354276e51e8842a40d3e3c065f2abc00aa473cf8a416a156e6370.png)
+[Contexto 3](../../assets/originals/844e0a1cbdab5be68a7a8a30db467b3a2887c1c65066279804265a8b0926cbd7.png)
+[Contexto 4](../../assets/originals/a5f5b9c7ab2053fa4081fb3cf5183a1c95b7c0b854d225e544294f9c059ad3b7.png)
+[Contexto 5](../../assets/originals/3348762db83439c77db6a2e9dfdf9281a33eb220862cc18a37c208a9314d0e6e.png)
+[Contexto 6](../../assets/originals/f615a01c09d3db1fffa93eeb8cb1b89d242fd1a78eacd356206d00435389ebe1.png)
+[Contexto 7](../../assets/originals/2f4a01b41821220ee844d7e0b1cfcc335c596e100cd9b1d08ea1f43aeb100f54.png)
+[Contexto 8](../../assets/originals/86bff25a24dc557a0e08b74f34b56eab1e3efc772476f2334d54d8e2b29b92f6.png)
+
