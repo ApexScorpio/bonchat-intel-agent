@@ -1826,3 +1826,113 @@ presente
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/59f0262d49f1c683c0e39034b87e12a7a343c5cea0f6f5d954664b4f81a02227.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/b1f81555c9de11757f016aee1f56077030ecf1c8e4aab3a2eb33de034dd67a90.png)
+
+```text
+Erick, [2026.12.29 21:26]
+Muito bom
+
+Nuno Figueiredo, [2026.12.29 21:26]
+👌🏼
+
+Iolanda Gomes, [2026.12.29 21:26]
+😥
+
+Abel, [2026.12.29 21:27]
+presente
+
+zeca, [2026.12.29 21:27]
+Estou a trabalhar
+
+José Bernardo, [2026.12.29 21:28]
+presente
+
+Juvenil, [2026.12.29 21:28]
+engraçado317020 não chegou pra mim agora
+
+Moisés, [2026.12.29 21:28]
+presente
+
+Cardoso, [2026.12.29 21:28]
+[ Foto ]
+
+TIMI, [2026.12.29 21:28]
+[ Foto ]
+
+Neves, [2026.12.29 21:28]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59f0262d49f1c683c0e39034b87e12a7a343c5cea0f6f5d954664b4f81a02227.png)
+[Contexto 2](../../assets/originals/f39aa3dd55233260436bf6899d7217b855bf1224479b885d29df1514057b59be.png)
+[Contexto 3](../../assets/originals/222598bc9cac46f01e073a5c9273e4fdec2c20da6065d4a92c106f0d39de8cfc.png)
+[Contexto 4](../../assets/originals/70bf1af41392a71486d9ff58983459af10d928050602d773f94e24164a47f3e7.png)
+[Contexto 5](../../assets/originals/248f28f79965a12a79559d5ac301c30c9da406c2fd2da84413bf6a5b7d3000e4.png)
+[Contexto 6](../../assets/originals/062f5d3cb27b5ce20cfe4b60820b7ac18b2e5a0936715d54fbf6fd5311836d99.png)
+[Contexto 7](../../assets/originals/feb1e0f8e3588ab91971a79f994404fdb8ab9bcbe72b8cd7054e1453db755a9e.png)
+[Contexto 8](../../assets/originals/b1f81555c9de11757f016aee1f56077030ecf1c8e4aab3a2eb33de034dd67a90.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/a123144c0cf58d8edcadd64b2b7eaea1d29ccf8a0c5ce890881390eebfbf9993.png)
+
+```text
+Andrea Bispo, [2026.12.29 21:24]
+[ Foto ]
+
+Marina🌺😘💃🏽, [2026.12.29 21:24]
+teu gestor que vai te adicionar aos grupos que são necessários tu teres
+
+Filipe Mealha, [2026.12.29 21:24]
+848565
+
+sotte, [2026.12.29 21:25]
+obrigado pela atenção
+
+barata, [2026.12.29 21:26]
+317020 foi o código das 21 horas
+
+arlete, [2026.12.29 21:26]
+já esgotou, nao adianta
+
+Erick, [2026.12.29 21:26]
+Muito bom
+
+Nuno Figueiredo, [2026.12.29 21:26]
+👌🏼
+
+Iolanda Gomes, [2026.12.29 21:26]
+😥
+
+Abel, [2026.12.29 21:27]
+presente
+
+zeca, [2026.12.29 21:27]
+Estou a trabalhar
+
+José Bernardo, [2026.12.29 21:28]
+presente
+
+Juvenil, [2026.12.29 21:28]
+engraçado317020 não chegou pra mim agora
+
+Moisés, [2026.12.29 21:28]
+presente
+
+Cardoso, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a1c477a9bb3a8ff7a8b162961f84ba49af1e5e9548fd697a1a913d1870c5724.png)
+[Contexto 2](../../assets/originals/47587af5382fcced36ca16b121f12b114257b7dd28962306cc19fc6e99eaef36.png)
+[Contexto 3](../../assets/originals/aa243448ab4d5e0f3f2a1fef2bb56b65e252c1cc519dfa2930a31790f453a597.png)
+[Contexto 4](../../assets/originals/139344c261916cdbac1e9142c7b203894a11699fb0a4e0818a5b72e1334be08f.png)
+[Contexto 5](../../assets/originals/9ac24de9464b1fd28b45bd6e8bf74dac9b4c8531f86b0a7387baf2519eb8f6ee.png)
+[Contexto 6](../../assets/originals/6b3814306e5fc52200f1fe305aab629674ddcf3de2b6e5bc7ebecf1c3a180b00.png)
+[Contexto 7](../../assets/originals/3934863f108d1d2964eb05786c841547f6b47a61143e64d25a443452fc351694.png)
+[Contexto 8](../../assets/originals/a123144c0cf58d8edcadd64b2b7eaea1d29ccf8a0c5ce890881390eebfbf9993.png)
+
