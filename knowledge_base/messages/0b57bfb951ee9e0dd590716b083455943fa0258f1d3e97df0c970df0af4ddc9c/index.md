@@ -5456,3 +5456,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ea074e86769c67406f121302b6f3f662964136244cd89a056441a7b641ba72f.png)
 [Contexto 8](../../assets/originals/5b3fd34918548737cd1f1bb472ce713da3cf2d4adc75e6dc50c46bf09624ccc7.png)
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/ef3074c35c5aeaaad723cafb5ecab9f10f98fd9beb653a419cb38a8c0cd6b19b.png)
+
+```text
+Avelina Cobn8, [2026.12.29 21:17]
+👍
+
+Ilto, [2026.12.29 21:17]
+yes
+
+Jorgedias, [2026.12.29 21:18]
+💪💪💪💪💪💪💪💪💪💪
+
+Guidamota, [2026.12.29 21:18]
+👍
+
+nuñez, [2026.12.29 21:18]
+👏
+
+Odália, [2026.12.29 21:18]
+Verdade muito bom
+
+Fernanda, [2026.12.29 21:18]
+[ Foto ]
+
+Theodore, [2026.12.29 21:18]
+Atualmente, a atividade de experiência T4 de três dias por 100 dólares lançada pela empresa é uma oportunidade que vale a pena aproveitarem. Ultimamente, muitas pessoas aproveitaram esta atividade para impulsionar rapidamente o desenvolvimento das suas equipas. Acredito que muitas pessoas no grupo já sabem como se faz. A seguir, é aproveitar esta atividade para fazer o sprint final pelo subsídio de fim de ano.
+
+Salomé, [2026.12.29 21:18]
+👌👌👌
+
+Neusa, [2026.12.29 21:18]
+obrigada pessual
+
+Agnalda, [2026.12.29 21:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b3fd34918548737cd1f1bb472ce713da3cf2d4adc75e6dc50c46bf09624ccc7.png)
+[Contexto 2](../../assets/originals/60980a08c37ab96d15ccd194b956aaf4c8d9b8db2be4d883c79742d93e9b0e8a.png)
+[Contexto 3](../../assets/originals/546147b44e23c625e519947f8d3b94b1593a420033d0ff50ef75a19bdb4b3d1c.png)
+[Contexto 4](../../assets/originals/e25f21e9848c47ea1b1addc15e419ef99746c35bf3b6c9c4c458dfb503d13a46.png)
+[Contexto 5](../../assets/originals/bc7540f63be816cbe5db339dcc117fa878abc053d598857417b31dc1663fde2c.png)
+[Contexto 6](../../assets/originals/3f86e3ce6777d09c48a07851cb125cbb35be33101094cffc321584b5b47bfa9e.png)
+[Contexto 7](../../assets/originals/d5e3a10c7bf3d79d1951478187c5c1832889381a8d733b0b82ca391f6fb57ca8.png)
+[Contexto 8](../../assets/originals/ef3074c35c5aeaaad723cafb5ecab9f10f98fd9beb653a419cb38a8c0cd6b19b.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/26d8960b302f76b783cb14b6abb98b37fa245d53c471cae3d899cf9f6d75a5a5.png)
+
+```text
+Joana, [2026.12.29 21:17]
+💪💪💪
+
+xenia, [2026.12.29 21:17]
+👏👏
+
+Fernando, [2026.12.29 21:17]
+concordo
+
+jonatas, [2026.12.29 21:17]
+🙏
+
+YARA VARELA, [2026.12.29 21:17]
+👍
+
+Daisy, [2026.12.29 21:17]
+💪🏼👍
+
+Neusa, [2026.12.29 21:17]
+muito bom
+
+Salomé, [2026.12.29 21:17]
+nada... não fazes nada
+
+Rui, [2026.12.29 21:17]
+👍
+
+Marco, [2026.12.29 21:17]
+Theodore, melhor gestor
+
+Ligia, [2026.12.29 21:17]
+👏
+
+Avelina Cobn8, [2026.12.29 21:17]
+👍
+
+Ilto, [2026.12.29 21:17]
+yes
+
+Jorgedias, [2026.12.29 21:18]
+💪💪💪💪💪💪💪💪💪💪
+
+Guidamota, [2026.12.29 21:18]
+👍
+
+nuñez, [2026.12.29 21:18]
+👏
+
+Odália, [2026.12.29 21:18]
+Verdade muito bom
+
+Fernanda, [2026.12.29 21:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef3074c35c5aeaaad723cafb5ecab9f10f98fd9beb653a419cb38a8c0cd6b19b.png)
+[Contexto 2](../../assets/originals/37a3aece1bd9e512dd1138cd81faa34b33cf339082aa6eb9d5e335c18e15e956.png)
+[Contexto 3](../../assets/originals/33bdd8770a3de5488ea6fe1711866f17c9d5bf28c594fb5ea8942375686670a7.png)
+[Contexto 4](../../assets/originals/345e9d8b70818d6697728f6305a8c4a40565cc97032491df9c10888f01033b1a.png)
+[Contexto 5](../../assets/originals/0f545de08770067a287d5a92b0353980290e4315ee5ba6c3562dd4a4734051c5.png)
+[Contexto 6](../../assets/originals/cab93b1dd15ffac568857aeff963b4ddc0b3213b8d22f9f0ec5da7bebbbb3b50.png)
+[Contexto 7](../../assets/originals/c9018e2cf280bc867523bf43df852d9d89fbf84d2545d7737a2ec39c6755f867.png)
+[Contexto 8](../../assets/originals/26d8960b302f76b783cb14b6abb98b37fa245d53c471cae3d899cf9f6d75a5a5.png)
+
