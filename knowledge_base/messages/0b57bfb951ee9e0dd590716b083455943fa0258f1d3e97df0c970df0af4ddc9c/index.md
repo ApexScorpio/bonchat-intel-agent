@@ -507,3 +507,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa212c3cb9668076aaf1c71a4ca489aa76742ae8f7a0bee6587ff7a182ef9fb9.png)
 [Contexto 8](../../assets/originals/47b5a502ebf20239d2ab20e3607057dc5f0351ca813bd7c083b22452769a5717.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/4223bf4a9b3592e7369610519bdaad3bf4a33233a999aa5d7743a94cc6102502.png)
+
+```text
+Arlete, [2026.12.29 21:50]
+Obrigada
+
+Rui Santos, [2026.12.29 21:51]
+boa noite
+
+Mariana Santos, [2026.12.29 21:51]
+Obrigada
+
+Pedro Santos, [2026.12.29 21:51]
+Obrigado
+
+Marisa, [2026.12.29 21:51]
+Obrigada
+
+Pedro Valente, [2026.12.29 21:52]
+[ Foto ]
+
+Ludovino, [2026.12.29 21:52]
+Muito obrigado pela excelente reunião Theodore
+
+Denis Cabral, [2026.12.29 21:53]
+[ Foto ]
+
+Santos, [2026.12.29 21:53]
+Obrigado
+
+Adalberto, [2026.12.29 21:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c19895d3362d3350a03c062ec8e32507e39eb7c40d5310371bd91543b289e57f.png)
+[Contexto 2](../../assets/originals/75945da084f9a41699f02cb54aa950eb117dbb240b88e1d24dcf2a5de29b904f.png)
+[Contexto 3](../../assets/originals/95cf0281d2113a5457322d93be05359a8cd5d3379b0a39e77127b6340cac3fe3.png)
+[Contexto 4](../../assets/originals/3f2917ab82acd354a5fd13a0751d0933f9f1e72ebc1e11bf92c51b01c3c72f6f.png)
+[Contexto 5](../../assets/originals/30c26ab63c7d41794544259c105321d0bb8354dc98f187733a4ae09785ad93c2.png)
+[Contexto 6](../../assets/originals/f58ca0bed41adb14c80f26c541b424f79755391e7f834f45a4ff3f6fd0ed4efa.png)
+[Contexto 7](../../assets/originals/59a237a005798f04aacc6bedba90dea2409b91f1beaca1b7f3e70b9346d4a0f3.png)
+[Contexto 8](../../assets/originals/4223bf4a9b3592e7369610519bdaad3bf4a33233a999aa5d7743a94cc6102502.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/63d507ff471de30a81e44df1e2826b073d3e47d83f30c96a87e8222c8bc21a59.png)
+
+```text
+Emilina, [2026.12.29 21:42]
+Obrigado pela reunião Theodore boa noite
+
+LenaMoreira, [2026.12.29 21:42]
+[ Foto ]
+
+LenaMoreira, [2026.12.29 21:42]
+aproveito para partilhar convosco que o meu grupo da  TIMI é dos melhores ... pois somos todos unidos e sempre prontos em ajudar-nos uns aos outros 🥂💪🏾...
+
+nuñez, [2026.12.29 21:48]
+boa noite ate amanha
+
+seven, [2026.12.29 21:49]
+até amanhã
+
+maria quintinhas, [2026.12.29 21:49]
+ate a manha
+
+Marlon BRASIL, [2026.12.29 21:50]
+obrigado Theodore pela reunião boa noite
+
+Arlete, [2026.12.29 21:50]
+Obrigada
+
+Rui Santos, [2026.12.29 21:51]
+boa noite
+
+Mariana Santos, [2026.12.29 21:51]
+Obrigada
+
+Pedro Santos, [2026.12.29 21:51]
+Obrigado
+
+Marisa, [2026.12.29 21:51]
+Obrigada
+
+Pedro Valente, [2026.12.29 21:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4223bf4a9b3592e7369610519bdaad3bf4a33233a999aa5d7743a94cc6102502.png)
+[Contexto 2](../../assets/originals/0e6c8ffc38dd141b59693ea418997de743909e4b58354cddfba16d2a5dcbf9e8.png)
+[Contexto 3](../../assets/originals/58c5ecb3313972d70051f1f99708ac90c068b071cf37bdf1c6c47180226766d2.png)
+[Contexto 4](../../assets/originals/a2f31fec5254617c28dbc45405299fa4569804f72529d185a376348e662349de.png)
+[Contexto 5](../../assets/originals/b8fd1cff4869d49093b23a55131f6cda0d5285084174f0b6636d20a399e42e81.png)
+[Contexto 6](../../assets/originals/03142f02aad8505dd3e50aff4b39aed77a2fc4fc54ed297fd3e3e95e7821f64b.png)
+[Contexto 7](../../assets/originals/08ca106affc78ebe8a65c3f3f606978ac635d4b44750cee604eb5e937216d593.png)
+[Contexto 8](../../assets/originals/63d507ff471de30a81e44df1e2826b073d3e47d83f30c96a87e8222c8bc21a59.png)
+
