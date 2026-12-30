@@ -1749,3 +1749,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5f3e4f8666cdc63b02abeeae5b48034433f536c5f8c9d0968ec770da2bfc550a.png)
 [Contexto 8](../../assets/originals/7edcff3ce2ea64c4ebe862545ebf5f572526d5c6e0d850de252ef21ef9f1a536.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3f7251d2db854265104bfcc8048e5bf297cc7a1d6b17a2bbd06f91f1bfd0a353.png)
+
+```text
+Tavares, [2026.12.29 14:06]
+🤑🤑🤑
+
+Tavares, [2026.12.29 14:06]
+[ Foto ]
+
+cleide, [2026.12.29 14:14]
+[ Foto ]
+
+Francisco, [2026.12.29 14:31]
+[ Foto ]
+
+Aynara, [2026.12.29 14:31]
+bom dia
+
+garalhoz, [2026.12.29 14:40]
+boas
+
+Leonor, [2026.12.29 14:52]
+mas eu fiz uma questão, quando e como é disponibilizado o cartão vip?
+
+Dolores, [2026.12.29 15:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 15:03]
+Por favor, fiquem atentos às informações do grupo. Quando for possível receber e como receber, irei notificar todos.
+
+Salomé, [2026.12.29 15:04]
+Leonor, deve haver aqui um engano, eu não sou administradora do grupo. Não sei responder a isso. Eu também estou a aguardar o meu, assim como tu.
+😉
+
+Marie, [2026.12.29 15:26]
+[ Arquivo : PHOTO-2026-12-29-15-20-37.jpg ]
+
+inara, [2026.12.29 15:52]
+Boa tarde
+
+João Dias, [2026.12.29 15:57]
+[ Arquivo : 4_5881894807780991533.mp4 ]
+
+João Dias, [2026.12.29 15:59]
+[ Arquivo : VID_20261229_155450_947.mp4 ]
+
+João Dias, [2026.12.29 16:00]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7edcff3ce2ea64c4ebe862545ebf5f572526d5c6e0d850de252ef21ef9f1a536.png)
+[Contexto 2](../../assets/originals/6375754e63e34abcbb606d2de4b91b6db50eeec122840a0194bdd4c83ff79695.png)
+[Contexto 3](../../assets/originals/fbb37965709f1a3f47ef8172b8715808344f3d5b26d256213290919cda71e873.png)
+[Contexto 4](../../assets/originals/ceccea5ecca7a573246c6ecfb6de1b51f35eea4310e515f6c9f676a0057159eb.png)
+[Contexto 5](../../assets/originals/ad086d9cc67a06e077ce18fe3ef43bf92d40a4df1d17ef4deb069d20eb77d6d6.png)
+[Contexto 6](../../assets/originals/433b677fd5cca27e067c9c044153a513ebba781e28ccc7c4f9716a300ac0ef83.png)
+[Contexto 7](../../assets/originals/253046d55930c5718817aa02f202dee6498d0fe47c30d2542a7eb98775b5ddb7.png)
+[Contexto 8](../../assets/originals/3f7251d2db854265104bfcc8048e5bf297cc7a1d6b17a2bbd06f91f1bfd0a353.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a40dca996b2753812a7be73eb336a83eb9626145995db4565935894c1840da8a.png)
+
+```text
+escobar, [2026.12.29 13:26]
+[ Foto ]
+
+A.D, [2026.12.29 13:27]
+[ Foto ]
+
+Vailavai, [2026.12.29 13:28]
+A AI faz coisas maravilhosas
+
+Fabiana, [2026.12.29 13:38]
+[ Foto ]
+
+bruno silva, [2026.12.29 14:04]
+presente
+
+Fernando, [2026.12.29 14:05]
+[ Foto ]
+
+bruno silva, [2026.12.29 14:05]
+Olá
+
+Pedro, [2026.12.29 14:06]
+[ Foto ]
+
+Tavares, [2026.12.29 14:06]
+🤑🤑🤑
+
+Tavares, [2026.12.29 14:06]
+[ Foto ]
+
+cleide, [2026.12.29 14:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f7251d2db854265104bfcc8048e5bf297cc7a1d6b17a2bbd06f91f1bfd0a353.png)
+[Contexto 2](../../assets/originals/775ddf2a8d1c6be61cb18ca8c6520cb9208e2d1694bbb9154dc9bf1c4e4015c9.png)
+[Contexto 3](../../assets/originals/767a9b5d65ee27f3d44ea9856ccdf753f486aa23e890d3ecacc7124ab5336f3b.png)
+[Contexto 4](../../assets/originals/8468d7f269fd937f4e476edfd31ff635289b5dbb0591696144b84b58ffafb183.png)
+[Contexto 5](../../assets/originals/24818c2879a4035c5d7d4b9a98fa3976380ec810af227d82e5a80ded5e94c81e.png)
+[Contexto 6](../../assets/originals/a43e592d4838422a5a0a59adbd615a647358833c17f5f8550b0e1a58c6bd6e7e.png)
+[Contexto 7](../../assets/originals/1fe8935b95dd24f0fb3a64a1003964b01861ec4f76078038b1d9a29d351b0295.png)
+[Contexto 8](../../assets/originals/a40dca996b2753812a7be73eb336a83eb9626145995db4565935894c1840da8a.png)
+
