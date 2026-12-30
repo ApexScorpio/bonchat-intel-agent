@@ -2141,3 +2141,137 @@ Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para e
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3f890307c11d67b2b2c81dadf363b375e70d16a07d61783e59a9bdaeadc4d14d.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/cb0bfc140ca3ce662bb725103e7b50c8436c190da60285f194e9d649c79c524a.png)
+
+```text
+João, [2026.12.29 21:20]
+[ Foto ]
+
+Vitalii, [2026.12.29 21:20]
+Presente
+
+Mirah, [2026.12.29 21:20]
+presente
+
+barata, [2026.12.29 21:20]
+Nessa confusão o código saiu e poucos pegaram 317020
+
+Mara caseiro, [2026.12.29 21:20]
+Presente
+
+marquinho, [2026.12.29 21:20]
+presente
+
+Ana Rita, [2026.12.29 21:20]
+Presente
+
+arlete, [2026.12.29 21:20]
+esgotado
+
+Andressa, [2026.12.29 21:20]
+muita mensagem nem vê o código
+
+Nelson, [2026.12.29 21:20]
+presente
+
+flavia, [2026.12.29 21:21]
+muito rápido
+
+barata, [2026.12.29 21:21]
+É isso
+
+Botelho, [2026.12.29 21:21]
+Verdade
+
+Juvenil, [2026.12.29 21:21]
+esse código foi das 13horas
+
+srmad, [2026.12.29 21:21]
+boa noite
+
+barata, [2026.12.29 21:22]
+Não das 21 horas
+
+João, [2026.12.29 21:22]
+Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para ele experimentar o equipamento T4 durante 3 dias. Durante os 3 dias, o equipamento T4 dá um rendimento de 90 USDT. Depois de terminar, se o meu amigo quiser juntar-se à TIMI como parceiro, basta completar a diferença para ter o equipamento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/293827c70588ef68443aa70c105de9ea773a1a0b998cdbc3d4623b2963bfe242.png)
+[Contexto 2](../../assets/originals/940d983c33fd183395567a6fa421af8ea79b9d9868bab25e30b8f2176881ee6e.png)
+[Contexto 3](../../assets/originals/2731643cb860ed9f51f9186343f1d70541bfb26e4486580675ae7c97f9885967.png)
+[Contexto 4](../../assets/originals/168b93d27362b8b71211944de9e7be9a9d5aded0f69f66ed213d6afbb87947cf.png)
+[Contexto 5](../../assets/originals/8198b9e62a0d3a1ea727d8e07fa6c78b56e9a19ebd679595894ad2dc28c88c94.png)
+[Contexto 6](../../assets/originals/a096cefc9b443b6a7463a686e42c8044f626e96153268952b0825d8c5d029561.png)
+[Contexto 7](../../assets/originals/7060a17f623912cab5069ce615a8bc5922711ef74f9b944f664a7fa70aa113ce.png)
+[Contexto 8](../../assets/originals/cb0bfc140ca3ce662bb725103e7b50c8436c190da60285f194e9d649c79c524a.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/45a4dd86bf0a1012a78523a211cbb2788bcfbed7ca25e05673d9712ca0b7044e.png)
+
+```text
+Juvenil, [2026.12.29 21:18]
+pessoal todos sabem que estamos aqui não precisa nem de presente pra que isso
+
+Ronald, [2026.12.29 21:18]
+presente
+
+ana, [2026.12.29 21:18]
+Presente
+
+Niacol, [2026.12.29 21:18]
+Presente
+
+barata, [2026.12.29 21:18]
+Se o código já foi liberado! Ficamos por aqui 🙏🥰
+
+Freitas, [2026.12.29 21:18]
+💪
+
+Niacol, [2026.12.29 21:18]
+💪🏽💪🏽
+
+ana, [2026.12.29 21:18]
+Qual é o código de hj ?
+
+cris, [2026.12.29 21:19]
+presente 🎁
+
+barata, [2026.12.29 21:19]
+Certo 🙏🥰
+
+Juvenil, [2026.12.29 21:19]
+povo difícil não lê deus e mais
+
+sotte, [2026.12.29 21:20]
+presente
+
+João, [2026.12.29 21:20]
+[ Foto ]
+
+Vitalii, [2026.12.29 21:20]
+Presente
+
+Mirah, [2026.12.29 21:20]
+presente
+
+barata, [2026.12.29 21:20]
+Nessa confusão o código saiu e poucos pegaram 317020
+
+Mara caseiro, [2026.12.29 21:20]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb0bfc140ca3ce662bb725103e7b50c8436c190da60285f194e9d649c79c524a.png)
+[Contexto 2](../../assets/originals/04bb7c26370b231cd01a0032dd7c15a1f28e98411d3471d2d41824bcdfd6e12e.png)
+[Contexto 3](../../assets/originals/bf26351a35e322246a5218c97e9d9ee0c1f40fc43afeb0f3fe3f5abd5f0fc2d5.png)
+[Contexto 4](../../assets/originals/85bc0cb0b760b57c6a627f0dc17eca5cb46ced8fddd6ee0f3ee871dfad06837d.png)
+[Contexto 5](../../assets/originals/d4aa8693655e985ae6471fb960e4612b142f6bd53404a1f7f966ef5fad23fe4a.png)
+[Contexto 6](../../assets/originals/e5f42ec534eaadbf0a721798ab562e3550f15f28d5d821c1df9b24566ad6d3e1.png)
+[Contexto 7](../../assets/originals/8d6eb284e8c149e418d7c2768171edb81a61e7d5c1f24d13a9e1d0839f65b535.png)
+[Contexto 8](../../assets/originals/45a4dd86bf0a1012a78523a211cbb2788bcfbed7ca25e05673d9712ca0b7044e.png)
+
