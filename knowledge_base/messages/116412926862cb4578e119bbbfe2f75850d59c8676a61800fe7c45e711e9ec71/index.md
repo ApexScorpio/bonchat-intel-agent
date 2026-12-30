@@ -1936,3 +1936,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3934863f108d1d2964eb05786c841547f6b47a61143e64d25a443452fc351694.png)
 [Contexto 8](../../assets/originals/a123144c0cf58d8edcadd64b2b7eaea1d29ccf8a0c5ce890881390eebfbf9993.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/bab7a005612495519db966a572e4378f5bb90bf4e05264a840132bc751e6bccb.png)
+
+```text
+barata, [2026.12.29 21:23]
+Seja bem-vindo
+
+Edgar, [2026.12.29 21:23]
+a reunião e na arca dos sonhos
+
+Nizan, [2026.12.29 21:23]
+presente
+
+Arruda, [2026.12.29 21:23]
+alô
+
+sotte, [2026.12.29 21:23]
+alguém poderia me tirar uma dúvida?tenho que participar de todos os grupos ou existe um específico pra mim? sou novato, tenho uma t3 e ainda não consegui agregar ninguém!
+
+guida, [2026.12.29 21:23]
+Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para ele experimentar o equipamento T4 durante 3 dias. Durante os 3 dias, o equipamento T4 dá um rendimento de 90 USDT. Depois de terminar, se o meu amigo quiser juntar-se à TIMI como parceiro, basta completar a diferença para ter o equipamento.
+
+barata, [2026.12.29 21:24]
+Todos os grupos nos esclareceram e ajudam sobre a TIMI
+
+arlete, [2026.12.29 21:24]
+a.principio sim
+olha com quem te ajudou a entrar pra explicar melhor
+
+Andrea Bispo, [2026.12.29 21:24]
+[ Foto ]
+
+Marina🌺😘💃🏽, [2026.12.29 21:24]
+teu gestor que vai te adicionar aos grupos que são necessários tu teres
+
+Filipe Mealha, [2026.12.29 21:24]
+848565
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a123144c0cf58d8edcadd64b2b7eaea1d29ccf8a0c5ce890881390eebfbf9993.png)
+[Contexto 2](../../assets/originals/c20f8b5b33f5c9e22167dc71102afdccb9dca8d075e7c4ebbef076584af9aa75.png)
+[Contexto 3](../../assets/originals/da91e273bf6d630a74f3bbfaa58109cc817f78c5ce5c1a4f518f4f447c0a5a07.png)
+[Contexto 4](../../assets/originals/2db1d30dfaadd1054cfa30f93ab06ea985770870e2c09aec3d3b8c18e3805a86.png)
+[Contexto 5](../../assets/originals/ac40a1c0261bba2483a927116c15975c52d04111e7f8c7f2e861949b4f53af3c.png)
+[Contexto 6](../../assets/originals/8f353198b1c6dd1cd60e2c98e6be6ef927650d13448bd963feaedbd15cd1b4e6.png)
+[Contexto 7](../../assets/originals/18f43027f3311877f23bc8a14b0fe79866c34ad6456ad2bca26b55f3d160beb2.png)
+[Contexto 8](../../assets/originals/bab7a005612495519db966a572e4378f5bb90bf4e05264a840132bc751e6bccb.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/0f81955a32f5172cc5c36ec0606cf702a165677a44bea963cc87e1187bc1d85a.png)
+
+```text
+Filipe Duarte, [2026.12.29 21:22]
+[ Foto ]
+
+Filipe Duarte, [2026.12.29 21:22]
+[ Foto ]
+
+Lorenzo, [2026.12.29 21:22]
+[ Foto ]
+
+Galyna, [2026.12.29 21:22]
+Presente
+
+Romero, [2026.12.29 21:22]
+presente
+
+Filipe Duarte, [2026.12.29 21:22]
+Boa noite a todos comprei um equipamento T4 e entrei na TIMI
+
+ingred, [2026.12.29 21:22]
+Presente
+
+sirlene, [2026.12.29 21:22]
+terá reunião agora?
+
+barata, [2026.12.29 21:23]
+Seja bem-vindo
+
+Edgar, [2026.12.29 21:23]
+a reunião e na arca dos sonhos
+
+Nizan, [2026.12.29 21:23]
+presente
+
+Arruda, [2026.12.29 21:23]
+alô
+
+sotte, [2026.12.29 21:23]
+alguém poderia me tirar uma dúvida?tenho que participar de todos os grupos ou existe um específico pra mim? sou novato, tenho uma t3 e ainda não consegui agregar ninguém!
+
+guida, [2026.12.29 21:23]
+Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para ele experimentar o equipamento T4 durante 3 dias. Durante os 3 dias, o equipamento T4 dá um rendimento de 90 USDT. Depois de terminar, se o meu amigo quiser juntar-se à TIMI como parceiro, basta completar a diferença para ter o equipamento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bab7a005612495519db966a572e4378f5bb90bf4e05264a840132bc751e6bccb.png)
+[Contexto 2](../../assets/originals/8a2381de4d677972342a709d8ee991f18337a7efe79a8587c29947b5e1805a5e.png)
+[Contexto 3](../../assets/originals/5c415a1084dd2c1ccd359d116a6a8db42e974d9b6a72afa120ea11f056a854d4.png)
+[Contexto 4](../../assets/originals/4b53374bcb11cdc71700adfad420f51f7a1ff495cf9865ec8137714215f8acc7.png)
+[Contexto 5](../../assets/originals/1d108b25a1eb833fa68ded1225488db835c4692cafe2bfe48259bdebea478b9d.png)
+[Contexto 6](../../assets/originals/5336eff6bab726adfee9a8d9d9cc5be6c2fe2ed1a7e2d527db3f5f6fa5f0f3d5.png)
+[Contexto 7](../../assets/originals/877f3514b0321bc4647d351878dfd855fec50fe4e7b867c76d64c3d5a0f08e65.png)
+[Contexto 8](../../assets/originals/56f1171bf7a63f85be1b20620fbd4cfe1ff273475dcf0696a23bcdb218a41d88.png)
+[Contexto 9](../../assets/originals/942eedfbb96c9398da8351964c8893ed3af217de5c16284f53a3632130932492.png)
+[Contexto 10](../../assets/originals/23288011153cc3e20962be5031d11dc9019a8f6cd5d6aaf7f3809c02152b8dd5.png)
+[Contexto 11](../../assets/originals/0f81955a32f5172cc5c36ec0606cf702a165677a44bea963cc87e1187bc1d85a.png)
+
