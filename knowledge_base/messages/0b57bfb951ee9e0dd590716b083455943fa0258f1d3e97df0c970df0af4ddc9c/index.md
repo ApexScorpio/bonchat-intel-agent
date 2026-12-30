@@ -425,3 +425,85 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/79544aa96a61635dd39eeaf4bcb6923c7cd75421cf4115e9527999a9906f5810.png)
 [Contexto 9](../../assets/originals/3cce4065ab6b41d003ade70795083d4dc117cfb92658cdad538fbaf6bdaf3f01.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5ae142b78410f17a580da2b7e0e38acd1161a426470848c4c1a48831dad02970.png)
+
+```text
+Hélder, [2026.12.29 21:58]
+[ Foto ]
+
+Diama Santos, [2026.12.29 21:58]
+Boa noite até amanhã
+
+Carlos Pereira, [2026.12.29 22:02]
+obrigado Theodore
+
+Lorenzo Barili, [2026.12.29 22:04]
+boa noite, obrigado
+
+Martins, [2026.12.29 22:05]
+boa noite, infelizmente não consegui estar presente nesta reunião
+
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Claudilene, [2026.12.29 22:38]
+Reembolso de jantar de grupo
+
+Claudilene, [2026.12.29 22:38]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3cce4065ab6b41d003ade70795083d4dc117cfb92658cdad538fbaf6bdaf3f01.png)
+[Contexto 2](../../assets/originals/4222d485080f58377a48215ce45f5abaab305708c03cb936e98bdc30d6919848.png)
+[Contexto 3](../../assets/originals/e94d6d410d4f65d74e9ecab353e494cfd4584ba2c0be479b3d270a96e5d13bc6.png)
+[Contexto 4](../../assets/originals/9f9816458b93d5efe557a9a352d40fd941e70956e71e186827fb117fab944daf.png)
+[Contexto 5](../../assets/originals/bf01001cca0f6311c12af190826da5c4736f71739a1feeac39bc47834d1e78f0.png)
+[Contexto 6](../../assets/originals/107e0ba702876e26da215ad51acfc3c289526ef45e4d7b5302262de1af8e9a3c.png)
+[Contexto 7](../../assets/originals/d3a807e40d16f455da4a1febb9090178606c03aa6ab226e82311de92990ddd55.png)
+[Contexto 8](../../assets/originals/5ae142b78410f17a580da2b7e0e38acd1161a426470848c4c1a48831dad02970.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/47b5a502ebf20239d2ab20e3607057dc5f0351ca813bd7c083b22452769a5717.png)
+
+```text
+Denis Cabral, [2026.12.29 21:53]
+[ Foto ]
+
+Santos, [2026.12.29 21:53]
+Obrigado
+
+Adalberto, [2026.12.29 21:56]
+[ Foto ]
+
+Hélder, [2026.12.29 21:58]
+[ Foto ]
+
+Diama Santos, [2026.12.29 21:58]
+Boa noite até amanhã
+
+Carlos Pereira, [2026.12.29 22:02]
+obrigado Theodore
+
+Lorenzo Barili, [2026.12.29 22:04]
+boa noite, obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ae142b78410f17a580da2b7e0e38acd1161a426470848c4c1a48831dad02970.png)
+[Contexto 2](../../assets/originals/7e7dec927158d9c056fc25f3175fefac7bbe109e0efe1cd47f1e3c00d153c0f9.png)
+[Contexto 3](../../assets/originals/47e0d112c41b9a92c04d85f93c0866ee9795188706696346eee4ab7737d46b45.png)
+[Contexto 4](../../assets/originals/0417929106b1251951f1e49a46abfbf5f8eded09f2c1e349e54d1a530cbc5323.png)
+[Contexto 5](../../assets/originals/d7dfad119e57456a0ffabe8307311420f02073e505dc387e96b342be4371e209.png)
+[Contexto 6](../../assets/originals/35af92371df8cd8c424b990bd3263241eedadd0d8077157d4d6936f1804047e3.png)
+[Contexto 7](../../assets/originals/fa212c3cb9668076aaf1c71a4ca489aa76742ae8f7a0bee6587ff7a182ef9fb9.png)
+[Contexto 8](../../assets/originals/47b5a502ebf20239d2ab20e3607057dc5f0351ca813bd7c083b22452769a5717.png)
+
