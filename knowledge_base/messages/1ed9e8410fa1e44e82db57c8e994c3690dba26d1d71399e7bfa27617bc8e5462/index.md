@@ -3837,3 +3837,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06f95014755b3afaaa04333b6da69f2546288be18b0ef7bb448cb55aec7aea41.png)
 [Contexto 8](../../assets/originals/e157b0f66ec3f5579f567621c857eef3d2718178660aa9989f7af9945ae7f6c5.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/d23540ab95afab4b26180e8b349bb77a736e6429ffc897e089ccf67426cdcbfd.png)
+
+```text
+carla, [2026.12.29 20:58]
+[ Foto ]
+
+nunes, [2026.12.29 20:58]
+aquu
+
+nunes, [2026.12.29 20:58]
+aqui
+
+flavia, [2026.12.29 20:58]
+cadê a reunião
+
+Sacramento, [2026.12.29 20:58]
+tá divertido isso hein, e a reunião nada 🥺
+
+Davi Kailler, [2026.12.29 20:58]
+ola boa noite, presente na reunião.
+
+nanda, [2026.12.29 20:58]
+A postos
+
+Edgar, [2026.12.29 20:58]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Sobral.Rique, [2026.12.29 20:58]
+juntou 740 USDT?
+
+Francisca, [2026.12.29 20:58]
+[ Foto ]
+
+Ediney007, [2026.12.29 20:59]
+presente
+
+vitória, [2026.12.29 20:59]
+presente
+
+Sobral.Rique, [2026.12.29 20:59]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40efd1cd027628cff143674b0ebb4b9677bb95d165fe36f6cdeb906b1e95397b.png)
+[Contexto 2](../../assets/originals/35d78a0cb5254bdd68cefa5fcce413d1c0887760c7118d51480ca3780391bed3.png)
+[Contexto 3](../../assets/originals/7f1c061a6a9e67822eadb14072871afebabd03f280ffc8dc4bc4aa1b8b4f357d.png)
+[Contexto 4](../../assets/originals/741d4a89fed01c01194999515bbd4ee91c5940efbedee1955660eabd3a04f553.png)
+[Contexto 5](../../assets/originals/5e47a62ac9a664d93a744be4627bc05ea6ecd2239121943263e2bc05fadaac2e.png)
+[Contexto 6](../../assets/originals/aaa49e45ebbe0b82fb988e982f571edfe1689cd9a10a2c2efe4772272ed9a5f8.png)
+[Contexto 7](../../assets/originals/56346edd8ec44cab0511d6034853f9640c0d5d8fa2a758269d4e0f994508b6a1.png)
+[Contexto 8](../../assets/originals/d23540ab95afab4b26180e8b349bb77a736e6429ffc897e089ccf67426cdcbfd.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/110d2a14262eaf7b93fa713e6cfa7ab84176597de4b560a7afb57af304649dff.png)
+
+```text
+castanheira, [2026.12.29 20:57]
+[ Foto ]
+
+carla, [2026.12.29 20:58]
+[ Foto ]
+
+nunes, [2026.12.29 20:58]
+aquu
+
+nunes, [2026.12.29 20:58]
+aqui
+
+flavia, [2026.12.29 20:58]
+cadê a reunião
+
+Sacramento, [2026.12.29 20:58]
+tá divertido isso hein, e a reunião nada 🥺
+
+Davi Kailler, [2026.12.29 20:58]
+ola boa noite, presente na reunião.
+
+nanda, [2026.12.29 20:58]
+A postos
+
+Edgar, [2026.12.29 20:58]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d23540ab95afab4b26180e8b349bb77a736e6429ffc897e089ccf67426cdcbfd.png)
+[Contexto 2](../../assets/originals/09f520b1779b0373cc2d0120695c0fe5414efad80b6aeaa6c9efecad96a87333.png)
+[Contexto 3](../../assets/originals/52d96acc0765e2fa887aec3158c22594faa64df773174de625f124f4ae64e41f.png)
+[Contexto 4](../../assets/originals/5df4265174645e04d29489036707c4f7217078e8b3e2c73757a603bf253d408a.png)
+[Contexto 5](../../assets/originals/7ee3dd2e853f1683a8426a94312ef94e2570929a1356ac0acc3a050a448e4889.png)
+[Contexto 6](../../assets/originals/516382078c8e33bd5f60163cf90b3e207fd1e4de0db7661ce69cc666bb34d93c.png)
+[Contexto 7](../../assets/originals/20ddf96a321067e291924a85879c4d53bd3a1e00de4bd807d8cbe7bade48cfc3.png)
+[Contexto 8](../../assets/originals/110d2a14262eaf7b93fa713e6cfa7ab84176597de4b560a7afb57af304649dff.png)
+
