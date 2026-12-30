@@ -5575,3 +5575,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c9018e2cf280bc867523bf43df852d9d89fbf84d2545d7737a2ec39c6755f867.png)
 [Contexto 8](../../assets/originals/26d8960b302f76b783cb14b6abb98b37fa245d53c471cae3d899cf9f6d75a5a5.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/bc079c50fcaf9cf1e7c6e0765b6f744cda608e45a300e7aadc097a99959acfc3.png)
+
+```text
+renato, [2026.12.29 21:16]
+👍
+
+Lucas, [2026.12.29 21:16]
+👏🏾
+
+lauri, [2026.12.29 21:16]
+👍
+
+costa, [2026.12.29 21:16]
+[ Foto ]
+
+Neusa, [2026.12.29 21:17]
+tive 0,32 uk faco?
+
+Aliona, [2026.12.29 21:17]
+👍
+
+Joana, [2026.12.29 21:17]
+💪💪💪
+
+xenia, [2026.12.29 21:17]
+👏👏
+
+Fernando, [2026.12.29 21:17]
+concordo
+
+jonatas, [2026.12.29 21:17]
+🙏
+
+YARA VARELA, [2026.12.29 21:17]
+👍
+
+Daisy, [2026.12.29 21:17]
+💪🏼👍
+
+Neusa, [2026.12.29 21:17]
+muito bom
+
+Salomé, [2026.12.29 21:17]
+nada... não fazes nada
+
+Rui, [2026.12.29 21:17]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26d8960b302f76b783cb14b6abb98b37fa245d53c471cae3d899cf9f6d75a5a5.png)
+[Contexto 2](../../assets/originals/e0e93619f7ebc50c9f4fb1eb9877bcc9f334bf87e53a9e046e0f678902c88c2a.png)
+[Contexto 3](../../assets/originals/85eb860cf7cacc71477c586eab4f2dcd39e956b624eefb9326e6936b50792ff0.png)
+[Contexto 4](../../assets/originals/8282cdc3cf9318fd50994fdb8a3005d9ad1378d610f4986bc5366b37c0d8c44f.png)
+[Contexto 5](../../assets/originals/9e5b251cc95bc49f1ba4997431999997aed361bdf588ab468b1e47d78259d446.png)
+[Contexto 6](../../assets/originals/8ecaec992b841718357fa70bad37c971b506281d2ca223e9ecfde119cc1158d7.png)
+[Contexto 7](../../assets/originals/07512f423d0e8ba67abf3dcb7438b4ff0a5539d415ded1c414deaf61139d0175.png)
+[Contexto 8](../../assets/originals/bc079c50fcaf9cf1e7c6e0765b6f744cda608e45a300e7aadc097a99959acfc3.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/66d6cb394c2a3547d654191299dc0c6dae6d35cda1227e4b43665255d3e982cb.png)
+
+```text
+Aliona, [2026.12.29 21:16]
+Eu ainda não sei dê subsídio
+
+Williams, [2026.12.29 21:16]
+👍
+
+susana, [2026.12.29 21:16]
+sim sei
+
+Ana Silva, [2026.12.29 21:16]
+algumas
+
+Lorenzo, [2026.12.29 21:16]
+o que?
+
+iara isidro, [2026.12.29 21:16]
+tbm nao sei qual é o subsidio de fim de ano
+
+Luciana Monteiro, [2026.12.29 21:16]
+sim
+
+Gouveia, [2026.12.29 21:16]
+algumas
+
+Patrícia, [2026.12.29 21:16]
+esgotado
+
+carla, [2026.12.29 21:16]
+Sim 👍
+
+Miguel Libanio, [2026.12.29 21:16]
+THEODORE MELHOR DO ANO
+
+JSoares, [2026.12.29 21:16]
+algumas
+
+Telma Queiroz, [2026.12.29 21:16]
+Sim
+
+renato, [2026.12.29 21:16]
+👍
+
+Lucas, [2026.12.29 21:16]
+👏🏾
+
+lauri, [2026.12.29 21:16]
+👍
+
+costa, [2026.12.29 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc079c50fcaf9cf1e7c6e0765b6f744cda608e45a300e7aadc097a99959acfc3.png)
+[Contexto 2](../../assets/originals/e41a8c2b52c6056b13b055876972042e184031c0e70fd383d202f15288ff59d5.png)
+[Contexto 3](../../assets/originals/39644eedd45fb73894975f117e86418c70e865be23092f3fe4b22e7dbb6b67dc.png)
+[Contexto 4](../../assets/originals/9b878f2ca4c8f44d7a0ee3e3d0e72909e5bdcd22359ab4f9385878c45a3677d8.png)
+[Contexto 5](../../assets/originals/bba3ea76c2a788c77ea81c19a8c0000b80d7a30348dedce0fa62c3d27b413215.png)
+[Contexto 6](../../assets/originals/11cdc164c7eec5fdc4147d119b751654df2e09830dddf7e182c41474f53643a8.png)
+[Contexto 7](../../assets/originals/cbdba4282345fb066e3e9be78878ab2d53f73ceb56cab84ebab0b2f40c5a1d4c.png)
+[Contexto 8](../../assets/originals/66d6cb394c2a3547d654191299dc0c6dae6d35cda1227e4b43665255d3e982cb.png)
+
