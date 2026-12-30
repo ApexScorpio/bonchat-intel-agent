@@ -189,3 +189,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12667d16031d52c6fb90590c5c9cb25d87d1553e9bd6ed103cc94de4cb178152.png)
 [Contexto 8](../../assets/originals/3ad0401962b5de7f897d8bcc435d85d6de30160ecf90db404e43830dd47ac9e5.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/23431c8090575abc5c408c960fc2f994b0b808e8bd7756e64c70d0290ded16ec.png)
+
+```text
+TIMI, [2026.12.28 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.28 17:59]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.28 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.28 18:46]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.28 19:04]
+[ Foto ]
+
+TIMI, [2026.12.28 19:04]
+🎄 Vamos receber este maravilhoso Natal com gratidão e amor!
+
+🎉Ofereçam aos amigos à nossa volta um presente natalício cheio de bênçãos!
+
+❤️ Que o calor da TIMI seja a mais bela paisagem nas festas de todos!
+
+TIMI, [2026.12.28 19:46]
+[ Foto ]
+
+TIMI, [2026.12.28 19:46]
+🎁 Um presente transmite uma boa ação, uma partilha traz uma alegria!
+
+🎊Vamos participar ativamente na campanha de oferta de presentes de Natal e aquecer os amigos à nossa volta!
+
+❤️ Que a equipa TIMI seja uma grande família cheia de amor e boa vontade!
+
+TIMI, [2026.12.29 10:30]
+🔔Prezados parceiros
+
+Durante as férias de Natal, os equipamentos não foram ligados e o sistema acabou descontando os pontos automaticamente.
+
+No momento, todos os pontos já foram devolvidos às contas de vocês. Pedimos que acessem a plataforma TIMI para conferir se os pontos chegaram certinho.
+
+Agradecemos pela compreensão e apoio! Desejamos tudo de bom a todos!
+
+TIMI, [2026.12.29 10:55]
+[ Foto ]
+
+TIMI, [2026.12.29 10:55]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ad0401962b5de7f897d8bcc435d85d6de30160ecf90db404e43830dd47ac9e5.png)
+[Contexto 2](../../assets/originals/12ef5317b9fedcff9622ebfe85195a26be8eeaf9bbccc755d101708fdb738ce1.png)
+[Contexto 3](../../assets/originals/6c8dbb68595a0d1f3f7ee7425b13d4dfeb182144ebf19fd9eb752d96bab9d671.png)
+[Contexto 4](../../assets/originals/00e48097d2dcebf0aeabd72c5fd154b95b06efc59088915b5d12e50a682e1c67.png)
+[Contexto 5](../../assets/originals/26244694330f72b9a64d04318d3d701cb1afeee0a8646de633c6c94d842e7c74.png)
+[Contexto 6](../../assets/originals/70062a552955b82e97c2928faaf827076b49b389283042b0bcc04594fbfea158.png)
+[Contexto 7](../../assets/originals/4d4bfd89f9ab144b2b12aead4a9839366dee7de95c6688c582975bc073957ab8.png)
+[Contexto 8](../../assets/originals/23431c8090575abc5c408c960fc2f994b0b808e8bd7756e64c70d0290ded16ec.png)
+
