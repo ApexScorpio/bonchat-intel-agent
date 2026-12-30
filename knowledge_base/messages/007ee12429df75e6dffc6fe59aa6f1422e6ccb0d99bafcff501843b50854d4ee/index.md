@@ -1547,3 +1547,44 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f456e97bff4ebe6bcc162b1ece2a3fc2dc5769c7f3b1ec186eb4cf0cc1242bc.png)
 [Contexto 8](../../assets/originals/df1eff54c0e00f0546a56f68fdd96e1a5a33608c55892eb3aacd75f4b0ecab3e.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/f81ac009014ff0e98ce51c6ed594a5b1a02e2ee7498ec7bd375334c1674a9691.png)
+
+```text
+SiriusBar, [2026.12.29 21:39]
+[ Foto ]
+
+Rodrigues, [2026.12.29 21:40]
+ok
+
+LUZ, [2026.12.29 21:42]
+https://youtu.be/Q4F9U40oGus?si=n1CbHD5dwhn_4dsV
+
+Conceição, [2026.12.29 21:43]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Filipe Duarte, [2026.12.29 21:43]
+O conteúdo é realmente fantástico onde fica esta loja
+
+Victor De Avila, [2026.12.29 21:44]
+[ Foto ]
+
+Gama, [2026.12.29 21:44]
+O nosso parceiro Edgar está  farto de pedir as pessoas para não enviarem mensagens de Boa noite, Boa tarde. Para melhor se resolver esta situação sugiro aos Diretores da Timi que comecem a DESCONTAR PONTOS a quem insistir, para ver se param, estão a ser inconvenientes demais.
+
+Vítor, [2026.12.29 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a1a99f6d7159f1dfe4caae3cb1830c42cc051bb152ed77e3e4fe01dc626018e.png)
+[Contexto 2](../../assets/originals/8df0476c7d318138616dc447b2b559f1bb3c6b1d0e131a74a8cb698a993ddc95.png)
+[Contexto 3](../../assets/originals/6d8c58d08a6647c9f1ca5a214bf6dccabf74749f982a10484ec797d8d56153cf.png)
+[Contexto 4](../../assets/originals/c198cf14cdcdb9ee4ac5388e5d4f973809503ce8a7ffd16c78ab66c94c92c53c.png)
+[Contexto 5](../../assets/originals/97389309e741424397926af1d478b81a0b571430b0e74415c940cb2070d687eb.png)
+[Contexto 6](../../assets/originals/3f622e2fbfb4bd1b6ef9bbafc0889dee3ef9b44413c318af92a5c00a5a07423c.png)
+[Contexto 7](../../assets/originals/6b0ab01d1a349b58341dbcc8705130020da98893782c9660b348a652e62428aa.png)
+[Contexto 8](../../assets/originals/f78e6730838364d6b9f8221f2ba104b60517bcaf64e21ff84e1d26ba4e938b98.png)
+[Contexto 9](../../assets/originals/f81ac009014ff0e98ce51c6ed594a5b1a02e2ee7498ec7bd375334c1674a9691.png)
+
