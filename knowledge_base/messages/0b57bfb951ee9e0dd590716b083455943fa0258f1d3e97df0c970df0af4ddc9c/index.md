@@ -2253,3 +2253,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6dea3ee6fd01b50b7a396db70708d5719b189c83a6f11a2aeac80922d1470995.png)
 [Contexto 8](../../assets/originals/7ca853e9616d957a31b5199ab54312e9bf05bd2b078c5679d80af301770f7e1b.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/9172e29c4438ced07bb0e1cb510e9171876d40825b46671122f7fe633cc66388.png)
+
+```text
+Bruna, [2026.12.29 21:27]
+[ Foto ]
+
+nuñez, [2026.12.29 21:27]
+[ Foto ]
+
+Martina_Maia, [2026.12.29 21:27]
+[ Foto ]
+
+Bruna, [2026.12.29 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73cbe78c8c2d98812343c6a34ad1eaa35511f9135a78aeb489dcdb60816f9487.png)
+[Contexto 2](../../assets/originals/0292dc36ab4f11d0ffa20b4359d1d21ef49f77118e0911b9accaf8fb18febb2b.png)
+[Contexto 3](../../assets/originals/10b58adda8b1b4a234cf187aa2a18ac89925db81e198e1e05f2b35cde68f3ef5.png)
+[Contexto 4](../../assets/originals/29aa14db59fff505fa78012ec98ea1ce087d8e6b12b036460e673ad4e401f0d3.png)
+[Contexto 5](../../assets/originals/db11c9bf1594ca67bccc6e6043921962b29d2a3d904b743212a1649f27de0f89.png)
+[Contexto 6](../../assets/originals/54b05dcc4678eb7ea00dd56cb295084fee6a98d0cfa9624f7356c8a932cd8087.png)
+[Contexto 7](../../assets/originals/1fc8108fe5727612261e170536d2a50e865bf5233310c0255c8ddc0b0d15bdd6.png)
+[Contexto 8](../../assets/originals/9172e29c4438ced07bb0e1cb510e9171876d40825b46671122f7fe633cc66388.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3f6b58acb0bc6d437d6b0b851876d90f0a8b2672e26d10ad77d52b0210c488c1.png)
+
+```text
+MVale, [2026.12.29 21:27]
+[ Foto ]
+
+Selma Flor., [2026.12.29 21:27]
+[ Foto ]
+
+Theodore, [2026.12.29 21:27]
+Código da sorte: 282822. Quem tiver o número final 68 pode vir falar comigo para receber uma recompensa de perfume no valor de 50 dólares.
+
+Vânia, [2026.12.29 21:27]
+tarefa concluída
+
+Bruna, [2026.12.29 21:27]
+[ Foto ]
+
+nuñez, [2026.12.29 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f22f7d65e2ec48a8b1d330b08a4dbee1c41016ead761d96f6215166e9e385430.png)
+[Contexto 2](../../assets/originals/18ff94beae8a0c898f14f482fbc2695e867fffc82616e95caf8a03e2677eef71.png)
+[Contexto 3](../../assets/originals/696b5a73f5fce48a99820a9ab3e7fc0bf6c99da8098c4d6a0f45c8d604bd9c05.png)
+[Contexto 4](../../assets/originals/b4dc71336533828caecdca5bc4b9e66af8b24771c76c6d7470559568ad9b96f3.png)
+[Contexto 5](../../assets/originals/ca6a35bcae0c2e9af80ce638b3078e30d7d2c95e0f24069762efe170197ae6d9.png)
+[Contexto 6](../../assets/originals/0c136be8e536989b2d12d2557d48e2b6f43b8d22e0197a935dc039900a8946bf.png)
+[Contexto 7](../../assets/originals/a513b3cc8a780979bebedc5d5540fec08b659a6a851acc9b440b8bfc829d80e7.png)
+[Contexto 8](../../assets/originals/3f6b58acb0bc6d437d6b0b851876d90f0a8b2672e26d10ad77d52b0210c488c1.png)
+
