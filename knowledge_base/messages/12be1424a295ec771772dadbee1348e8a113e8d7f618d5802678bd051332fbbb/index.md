@@ -2875,3 +2875,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07240babb1e31fb6bed1234aee41fc009acb62e551d1cbc911f3eceebf3dd267.png)
 [Contexto 8](../../assets/originals/f0948edca5e152a804d6cb4504e80fe26b5645af6b95bda41d1ce86ed70791f3.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/c06e2f6246baa019db42c026285a0d9dcd180f591c953e54e0057c5d3c21103e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 10:25]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 1 hora e 35 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Goncalves, [2026.12.29 10:27]
+[ Vídeo ]
+
+Rodrigo, [2026.12.29 10:30]
+Pra cima família bora faturar
+
+María, [2026.12.29 10:35]
+[ Foto ]
+
+Salomao, [2026.12.29 10:35]
+Bom dia os 3 valores do sapato de ciclismo terminaram mas só 2 tão válidos para levantar
+
+Preciso que me vejam pq da outra vez foi a mesma coisa, o valor ficou finalizado ontem mas não disponível pra levantar, disseram para aguardar até hoje mas ainda não dá, sendo assim em vez de 72horas para levantar ultrapassa por tempo indeterminado.
+Até agora não me responderam o pq nem quando fica disponivel para levantamento
+
+Salomao, [2026.12.29 10:36]
+[ Foto ]
+
+Dulce, [2026.12.29 10:36]
+[ Foto ]
+
+Dulce, [2026.12.29 10:36]
+[ Foto ]
+
+Dulce, [2026.12.29 10:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:38]
+Envie-me uma captura de ecrã da sua página da TIMI Mall, que eu ajudo-o(a) a verificar.
+
+José Amorim, [2026.12.29 10:39]
+fiz um levantamento da TIMI mall no dia 22 e até hoje ainda não recebi nada 
+é normal?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0948edca5e152a804d6cb4504e80fe26b5645af6b95bda41d1ce86ed70791f3.png)
+[Contexto 2](../../assets/originals/0ba9cdb6f15146bcc6516f183f62e9961de252b6c4ae98d66a79699b2ccfc3b0.png)
+[Contexto 3](../../assets/originals/e54e640aa0543cfb53279b0f4e514d85d896b714298bf44132825351e16d437f.png)
+[Contexto 4](../../assets/originals/9768074f772bfd2ad338e0c632792da510b552e45b31ed4ba3abf97e69f7f96c.png)
+[Contexto 5](../../assets/originals/829712fa7337b5904de816bcdd3ea68e5d34c4a6c9fea0cd12ffb8f9ab7a6277.png)
+[Contexto 6](../../assets/originals/d8f58ef616ec508d92812107925420fe9d0bc9dcc73ecf932a285311fd8c978c.png)
+[Contexto 7](../../assets/originals/ed1eefcd5a43ea071f8302e3424e620d5b54b1ed8c89ed524e9993dcee0eae65.png)
+[Contexto 8](../../assets/originals/c06e2f6246baa019db42c026285a0d9dcd180f591c953e54e0057c5d3c21103e.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/ef1dc6c7a5f800e57f29cd6c44e4bac0083e0a54a76f733e1c73571d87e9c6de.png)
+
+```text
+Gray Mercer, [2026.12.29 10:11]
+[ Foto ]
+
+Repuche, [2026.12.29 10:11]
+bom dia
+isso não dá para fazer
+tem de tirar primeiro e depois manda para a outra pessoa
+
+Dolores, [2026.12.29 10:11]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 10:11]
+Bom dia! Concordo. Não é permitido.
+
+TIMI Mall — Administrador, [2026.12.29 10:14]
+Hoje mesmo já podes levantar os fundos da tua conta TIMI; depois de receberes o dinheiro, podes ajudar o teu amigo.
+
+Erick, [2026.12.29 10:15]
+Muito obrigado ☺️
+
+Denis Cabral, [2026.12.29 10:16]
+Sim, mas com atenção às regras.
+Há outras formas... eu tbm acho esta forma  a ideal e mais prática mas não é permitida. 🤷‍♂️ 🙌
+
+TIMI Mall — Administrador, [2026.12.29 10:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 10:25]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 1 hora e 35 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Goncalves, [2026.12.29 10:27]
+[ Vídeo ]
+
+Rodrigo, [2026.12.29 10:30]
+Pra cima família bora faturar
+
+María, [2026.12.29 10:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c06e2f6246baa019db42c026285a0d9dcd180f591c953e54e0057c5d3c21103e.png)
+[Contexto 2](../../assets/originals/38afebfe7daa14cb3ba7eb19bab17f91b6ab2ad37c61683ea43da6f83fdc21c1.png)
+[Contexto 3](../../assets/originals/5ba69c85f5d1155be9b70a516593dd8d3a8c8ddd4ee45f4451d5ab01e5e023a0.png)
+[Contexto 4](../../assets/originals/b0352100941577f29bc839e0c7419ce883259759c45ff3ee03a2e6a7765d1508.png)
+[Contexto 5](../../assets/originals/73cec05b807ecc9b99625806482b28874e111e537b082ae6efa17b59aa3ab0d8.png)
+[Contexto 6](../../assets/originals/22a35803947ba15fbd920b83bd0835b41bd74eb067543480a453e0c43c597c81.png)
+[Contexto 7](../../assets/originals/f2000abd640f79cf6f04b1269d352374d72db8473c47c390280dcc2bf6c09cbe.png)
+[Contexto 8](../../assets/originals/ef1dc6c7a5f800e57f29cd6c44e4bac0083e0a54a76f733e1c73571d87e9c6de.png)
+
