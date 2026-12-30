@@ -2397,3 +2397,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77dda0ef18d62815b78079dbabb030df4a28dbb7d15c47b05c9891961e40f1a4.png)
 [Contexto 8](../../assets/originals/ce4f3c3445a9d8ca68e0303100358f11a2225c579c78717b283b107e719b4666.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/5104119c247480966849551db947e982a6d6d96ee6c0d05398af820ebd48f0c0.png)
+
+```text
+Monteiro, [2026.12.28 22:13]
+[ Foto ]
+
+Monteiro, [2026.12.28 22:17]
+👏🏽👏🏽
+
+Nicoly Breve, [2026.12.28 23:04]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.28 23:04]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.28 23:04]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.28 23:04]
+Nossa loja linda de Londrina-PR já está a todo vapor após nossa inauguração 💚💚💚💚💚🇧🇷
+
+Elaine, [2026.12.28 23:09]
+Parabéns Nicoly!! Tão jovem e já és uma vencedora!!
+
+Marcia, [2026.12.28 23:23]
+parabéns
+
+sirlene, [2026.12.28 23:51]
+parabéns nicoly 👏🏻👏🏻 logo será a minha em Goiânia
+
+Epinto, [2026.12.28 23:52]
+Muito bem meus parabéns
+
+Carlos, [2026.12.28 23:53]
+Nicoly 
+Deus Abençoe vc 
+vai pá frente vc merece
+
+keliane, [2026.12.29 00:08]
+[ Foto ]
+
+Ferr.:, [2026.12.29 00:22]
+Show
+
+Junior Almeida, [2026.12.29 00:26]
+Parabéns Nick bora trabalhar 🚀🚀🚀🚀
+
+Nicoly Breve, [2026.12.29 00:45]
+Obrigada, família Timi!
+Muito feliz e grata por todo esse carinho e pelas felicitações. Que venham muitas conquistas para todos nós! 💚🙏👏
+
+Junior Almeida, [2026.12.29 00:54]
+https://youtu.be/ym7ylaJ8rzs?is=BrNtS24T5EmZ8lIQ
+
+Mais um vídeo pro Canal sobre o depoimento da Claudilene. Assistam, curtem e se inscrevam no canal!
+
+isac dantas, [2026.12.29 01:55]
+parabéns Nicoly
+
+António Gomes, [2026.12.29 08:57]
+Parabens parceira. Muito sucesso! 🔥💚
+
+Boni, [2026.12.29 09:10]
+Bom dia
+
+Simão Soares, [2026.12.29 09:39]
+[ Foto ]
+
+Simão Soares, [2026.12.29 09:39]
+Vão devolver os pontos?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce4f3c3445a9d8ca68e0303100358f11a2225c579c78717b283b107e719b4666.png)
+[Contexto 2](../../assets/originals/4553c55493529cd2a55de6abf0cc35d34dd9bcad8c17fd0dda56191195e88392.png)
+[Contexto 3](../../assets/originals/86bfeb31ad360f8beb95a261f0d62409e96a997b3ce27062f73e2bb860a4989b.png)
+[Contexto 4](../../assets/originals/72b5f325a60efc390dd671693632b9bd9fcdf173e404abe097b7cd5f04ad20a5.png)
+[Contexto 5](../../assets/originals/95f3a2720cf9956ea548a4bdea983a4e08caef2c1ba84d502e972c6579abf1db.png)
+[Contexto 6](../../assets/originals/84fc20c89967a1d4c5702e180ba9657c8fba1106d97556c4a4746b9b99cc8a94.png)
+[Contexto 7](../../assets/originals/7515d908c78d3740dac26ef87e885c4d0a5d1c996754c9e38b724681bb024110.png)
+[Contexto 8](../../assets/originals/5104119c247480966849551db947e982a6d6d96ee6c0d05398af820ebd48f0c0.png)
+
