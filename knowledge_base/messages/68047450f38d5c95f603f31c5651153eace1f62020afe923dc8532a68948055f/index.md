@@ -4872,3 +4872,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99334a035d0a6734efee15f0d7ac352a99232e13557a932186b904e1c4a5b33c.png)
 [Contexto 8](../../assets/originals/d21a9a8fd548de1572d34aa0e12e0369581c1f777bfe797f616b2fb41ad324ab.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/9204ad1cb16bc7130a8609373b9bab0e0f0e14e3a0487ada02d73213221859ba.png)
+
+```text
+Edgar, [2026.12.29 20:39]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:39]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Ivoneide, [2026.12.29 20:39]
+bicicleta  848565
+
+correia, [2026.12.29 20:39]
+[ Foto ]
+
+costa, [2026.12.29 20:40]
+Olá boa noite
+
+Edgar, [2026.12.29 20:40]
+e assim tão difícil ler os avisos?
+
+PADRINHO, [2026.12.29 20:40]
+Tire lhe o som porque senao é um inferno de toques .
+
+ingrid, [2026.12.29 20:40]
+Mande o link da Live por favor
+
+Edgar, [2026.12.29 20:40]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6e8fc45944ae7d83a7daaafd47d8c7eeef4d2ded06a444483a5da7d635590b5.png)
+[Contexto 2](../../assets/originals/aaa4f60dea0f9d22d9e8e4f4ba35838e14069882b315fbaa8f82cab00df23bc8.png)
+[Contexto 3](../../assets/originals/5e588b95ebf7244dab3d812871c2aa16d91917d52d32e4aedca65a327d348c2d.png)
+[Contexto 4](../../assets/originals/7c6bdc4be79234a4a894fafc30eee62bf039acc0a5944ef0f20e84f79a099b3b.png)
+[Contexto 5](../../assets/originals/2e925bce3371a1c248980f1e05441ca3eb7f668a18864a844c6e35b708a674dd.png)
+[Contexto 6](../../assets/originals/53b806de824ec5cd6d2c19f4a23048f7de06c18500d9670b89e78b46ca0a9647.png)
+[Contexto 7](../../assets/originals/c196573fcbc1f006c4d4c1e5cbb32ff1294be26876695a4093a54d377151974f.png)
+[Contexto 8](../../assets/originals/9204ad1cb16bc7130a8609373b9bab0e0f0e14e3a0487ada02d73213221859ba.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/744ad653c683c43c55d61fb8bf5880a297ca3ad6e84dc262111c81cbcff0c03e.png)
+
+```text
+PADRINHO, [2026.12.29 20:37]
+[ Foto ]
+
+Edgar, [2026.12.29 20:37]
+tou a falar dos códigos de meter as bikes a andar.mandam pro grupo e depois enviam tanta MSG que depois não se ve
+
+flavia, [2026.12.29 20:38]
+verdade
+
+Edgar, [2026.12.29 20:38]
+e o dia todo o telemóvel a tocar com tanta mensagem desnecessária fogo
+
+Soares, [2026.12.29 20:39]
+Boa noite
+
+Gênero da Cruz, [2026.12.29 20:39]
+boa noite pessoal Timi
+
+Edgar, [2026.12.29 20:39]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:39]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Ivoneide, [2026.12.29 20:39]
+bicicleta  848565
+
+correia, [2026.12.29 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9204ad1cb16bc7130a8609373b9bab0e0f0e14e3a0487ada02d73213221859ba.png)
+[Contexto 2](../../assets/originals/ddca6b9550b7ae799920c1deee57a948b34c8ca48dbedccfb574f22569d7c2ea.png)
+[Contexto 3](../../assets/originals/f03157d8ac10c5db2c69b352dffee3e8e9d20c855b312a005b94082cdd8fe112.png)
+[Contexto 4](../../assets/originals/9c1f2e29cb07ad9c2a7d59d0228923a9f783969c8e899cc0e3e2c050df81f7a9.png)
+[Contexto 5](../../assets/originals/783e56144ed2f00cb548963a62fc3075e4ca298a37111ce8c485ec64f00cdbfe.png)
+[Contexto 6](../../assets/originals/41823005e13e3a23005cc6edf2834825bf24015ff2e748d5f5f0280eb2dae4ab.png)
+[Contexto 7](../../assets/originals/349634698719983027f0bfc955f837d8583300ba8a3b78944f89581c348e976b.png)
+[Contexto 8](../../assets/originals/744ad653c683c43c55d61fb8bf5880a297ca3ad6e84dc262111c81cbcff0c03e.png)
+
