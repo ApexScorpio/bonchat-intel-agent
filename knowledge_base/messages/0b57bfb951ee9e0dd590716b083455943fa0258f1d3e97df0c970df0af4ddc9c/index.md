@@ -1382,3 +1382,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1fe7c05be1415ee15439ce67f105c1f56a9bf98e7efa60ac3916491303a2b532.png)
 [Contexto 8](../../assets/originals/9d2a1a3c7e08de5f8893bce541932a5c6c66e5629e0e3ae7cf98ae1e830e5698.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c839341560a0ff3e6ba21498782fc0fe15abe613f910372607aede7cf50d0929.png)
+
+```text
+Pedro Azevedo, [2026.12.29 21:30]
+obrigado
+
+CarlosV, [2026.12.29 21:30]
+0.97
+
+Guilherme, [2026.12.29 21:30]
+68
+
+Denis Cabral, [2026.12.29 21:30]
+[ Foto ]
+
+Cláudia, [2026.12.29 21:30]
+Boa Noite !
+
+Andrea Bispo, [2026.12.29 21:30]
+0.57 , Obrigado. 🙏
+
+Martins, [2026.12.29 21:30]
+obrigado chefe
+
+Natanael, [2026.12.29 21:30]
+0.36
+
+nuñez, [2026.12.29 21:30]
+[ Foto ]
+
+renato, [2026.12.29 21:30]
+Obrigada
+
+carla, [2026.12.29 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dec46398093ffe4a0c29d408353775cf1e0b90e6e323f4aa584211f90ac58345.png)
+[Contexto 2](../../assets/originals/c1427f47d3f324bef3aa03758708a1aee31efa9ef2a39569e60fcdefe6758688.png)
+[Contexto 3](../../assets/originals/374befc395321e4051d2323eb3eb95756cc9f583751b8c720de8ae062a45e522.png)
+[Contexto 4](../../assets/originals/f28d8f86622164f6e534335e8898c2692f155086552b0723cbf4736b6da05e4d.png)
+[Contexto 5](../../assets/originals/4a8c08d7dbac8a018a421fedbc7496148bc83c5a048c94a8f1eade0701ef9981.png)
+[Contexto 6](../../assets/originals/c702244005f5bc46e9ca44f283918ae5b67e78dd3877942fa09e47bc5a7c6f46.png)
+[Contexto 7](../../assets/originals/60bba931b5b813a3f73c2d7dcc7cec4272d745f6762cf728936c05e1a05c73fb.png)
+[Contexto 8](../../assets/originals/c839341560a0ff3e6ba21498782fc0fe15abe613f910372607aede7cf50d0929.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/83d6cfcc49cb7bf43a32e28fd4c58156c9d8daf1ce4a2ccf9dfb631aceb05498.png)
+
+```text
+susana, [2026.12.29 21:30]
+[ Foto ]
+
+Guidamota, [2026.12.29 21:30]
+0.18
+
+Junior Almeida, [2026.12.29 21:30]
+Estou trabalhando e acompanhando
+
+Tatss, [2026.12.29 21:30]
+Obrigada!
+
+CarlosV, [2026.12.29 21:30]
+[ Foto ]
+
+Diogo, [2026.12.29 21:30]
+0,37
+
+Pedro Azevedo, [2026.12.29 21:30]
+obrigado
+
+CarlosV, [2026.12.29 21:30]
+0.97
+
+Guilherme, [2026.12.29 21:30]
+68
+
+Denis Cabral, [2026.12.29 21:30]
+[ Foto ]
+
+Cláudia, [2026.12.29 21:30]
+Boa Noite !
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c839341560a0ff3e6ba21498782fc0fe15abe613f910372607aede7cf50d0929.png)
+[Contexto 2](../../assets/originals/3faccbf0b83d1a9a6372dce6f0b0383ac927a2f86a0b5238300dcd6cad5df9c9.png)
+[Contexto 3](../../assets/originals/18edc2415a9bfbdf79527671d56d2d49e93b2fabbb5787290e38c3292aa4caf3.png)
+[Contexto 4](../../assets/originals/8ae63d9ee68b50972f4f81490907e83131a47f01dfb2fb01906d655d245f0c57.png)
+[Contexto 5](../../assets/originals/4c1e74d6510743566f69b4bb85cace2583d11ee3ca7eff9174dd9cb458e8f510.png)
+[Contexto 6](../../assets/originals/599e8b99e7506adf4f0d6d41b5b6ffdabe0c6b7dd89edc49d7a4e3131162582d.png)
+[Contexto 7](../../assets/originals/db38026590d1bfa0680677684a81b1fd55cf5f692cd560c7e7872fcc0f9ab36d.png)
+[Contexto 8](../../assets/originals/83d6cfcc49cb7bf43a32e28fd4c58156c9d8daf1ce4a2ccf9dfb631aceb05498.png)
+
