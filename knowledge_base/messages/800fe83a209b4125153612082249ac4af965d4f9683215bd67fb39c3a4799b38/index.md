@@ -1577,3 +1577,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71decb1b007003a3cba91ba5582ae67b0076c96dc45a9f05bb3a27741c530fb7.png)
 [Contexto 8](../../assets/originals/cc29d7d97feaa2c2f5e6d0a846d81d55ba539fb94cac2fdd8d02d7c4eeab252a.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/ef977db001e30e18a6a178822f63c0efe8b1ceab743e4ff86d9c85513b2b27cf.png)
+
+```text
+Antonieta, [2026.12.29 15:56]
+[ Foto ]
+
+Antonieta, [2026.12.29 15:56]
+[ Foto ]
+
+Amandinha, [2026.12.29 15:57]
+[ Foto ]
+
+Sousa, [2026.12.29 15:59]
+Olá a todos! Sou o Victor.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovido a S Elite de nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio de promoção a agente júnior: 120 USDT
+Prémio de S Elite júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 326 USDT!
+
+Obrigado ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+João Dias, [2026.12.29 16:01]
+[ Vídeo ]
+
+Ivana Zeidan, [2026.12.29 16:07]
+Olá a todos, o meu nome é Ivana e hoje completo três meses na TIMI.
+
+Consegui aumentar a minha equipa de 10 para 36 pessoas num desafio de 20 dias.
+
+A minha recompensa: um iPhone 18 do meu gestor.
+
+Recompensa do desafio: iPhone 18.
+
+Agradeço ao meu manager, James Vic, e à TIMI.
+
+Ivana Zeidan, [2026.12.29 16:07]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.29 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.29 16:08]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc29d7d97feaa2c2f5e6d0a846d81d55ba539fb94cac2fdd8d02d7c4eeab252a.png)
+[Contexto 2](../../assets/originals/27538f42662e801873857a0af1d57aa63998f514b7cf9c4f66c02e127998aaaa.png)
+[Contexto 3](../../assets/originals/6d548606d74698b5edda7fd381d715ce702f50fad352fae4bec77bcb8de949db.png)
+[Contexto 4](../../assets/originals/d4f2194425fe5963a621b1aaed6b5cfcf03260fcedde3d23c1f88bf771718ae5.png)
+[Contexto 5](../../assets/originals/915abe2a06181bb8ae307290a0a361d30151b5ca930cfff7298150fcd8fd5bef.png)
+[Contexto 6](../../assets/originals/7d3ec94f184441afd7aacc67a9540e52d1dc4b57d02ff82acb9644afb99f3875.png)
+[Contexto 7](../../assets/originals/3c8f9a94ad8c3cdf9db45785afdb7ed8454cc0093cd25a00d2971a81a24bb731.png)
+[Contexto 8](../../assets/originals/ef977db001e30e18a6a178822f63c0efe8b1ceab743e4ff86d9c85513b2b27cf.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/90658703cd43ce6c744b922acb22f040722c11354ed4ca2f13cc877eb7cc1971.png)
+
+```text
+Antonieta, [2026.12.29 15:45]
+[ Foto ]
+
+RICKI PIRI, [2026.12.29 15:55]
+[ Foto ]
+
+RICKI PIRI, [2026.12.29 15:55]
+[ Foto ]
+
+Antonieta, [2026.12.29 15:56]
+[ Foto ]
+
+Antonieta, [2026.12.29 15:56]
+[ Foto ]
+
+Amandinha, [2026.12.29 15:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef977db001e30e18a6a178822f63c0efe8b1ceab743e4ff86d9c85513b2b27cf.png)
+[Contexto 2](../../assets/originals/cc5732f867a398aeb1554aa95b7b9261db65afaae08c06d87c6e31d17696a5df.png)
+[Contexto 3](../../assets/originals/230ab54349ac32f175a387aa47333d144396e3c0fa6bf96de48dea4199a6c07a.png)
+[Contexto 4](../../assets/originals/727f33e6097837181321509a77720969e88866b5c8969e50ce0df5690237574e.png)
+[Contexto 5](../../assets/originals/13ac2045ade16ed69c690569b20a939dfdaf2b8c4214838e98bb08d9aecdf4cb.png)
+[Contexto 6](../../assets/originals/6374c2e36f255409b55c840f4f90768e5200fb3540bfc7bd9bd52bba73de9a2e.png)
+[Contexto 7](../../assets/originals/e4c36c1d62f1ca09480fe8064e0aab567364acfda208929ae626f55fbec9acb8.png)
+[Contexto 8](../../assets/originals/90658703cd43ce6c744b922acb22f040722c11354ed4ca2f13cc877eb7cc1971.png)
+
