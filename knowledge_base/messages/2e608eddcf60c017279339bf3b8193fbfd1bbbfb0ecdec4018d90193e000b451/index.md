@@ -395,3 +395,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a33f4db5c1c1abf78e0d948aeda11d2e6b544ddeac5c59b66d128ad0e25124c.png)
 [Contexto 8](../../assets/originals/344b84f5d9f167f6a507d411936d351c45d611e3883b482dde6c15bd423ade49.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/46b1bad719cc61637ff80c80ae8241e690eab0984dd089f449947ea5ca39fc77.png)
+
+```text
+Taiara Moura, [2026.12.29 22:24]
+[ Foto ]
+
+Tomás Andrade, [2026.12.29 22:26]
+Fantástico explicaste com muito detalhe vou tentar convidar os meus amigos para entrarem na minha equipa assim consigo obter oportunidades de sorteio 😁
+
+A.D, [2026.12.29 22:29]
+Força desde que te esforces acredito que vais conseguir
+
+TIMI, [2026.12.29 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:42]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.29 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:44]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela promoção a agente de nível 4! 👏
+
+Esperamos também que mais parceiros sejam proativos, procurem melhorar-se constantemente e alcancem novos progressos o mais breve possível! 💪❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/344b84f5d9f167f6a507d411936d351c45d611e3883b482dde6c15bd423ade49.png)
+[Contexto 2](../../assets/originals/6960e44e7be00248e8744310320111b1e552487ad58cdea9725c2c068f05ff89.png)
+[Contexto 3](../../assets/originals/55cba66732403646e3f08c7545fc45be30f84fd6f1aa45ad7c1423f45bc04d70.png)
+[Contexto 4](../../assets/originals/d536d860da9febbea88902084117f9c4bc01c53ed9667aa52c31f38760b644b7.png)
+[Contexto 5](../../assets/originals/72095eb0666b6678cd9110df32b52251bdbe0bb097ab6a3a5c7f1007ca5be9e3.png)
+[Contexto 6](../../assets/originals/257bc1a080db60990aa13cf3d76e848220f1ead4115a28677c996233307da3b4.png)
+[Contexto 7](../../assets/originals/2433c4207b9ee239ed7538a74b2b3b2674eb8098677726414c1c88f5196d7217.png)
+[Contexto 8](../../assets/originals/46b1bad719cc61637ff80c80ae8241e690eab0984dd089f449947ea5ca39fc77.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/c8765d1b677f94da7f97bdaf68feb69994030bd550838cedc963af077aefc8f3.png)
+
+```text
+Mariovic, [2026.12.29 22:23]
+[ Foto ]
+
+Joao Carreira, [2026.12.29 22:23]
+[ Arquivo : Screen_Recording_20261229_203444_TIMI.mp4 ]
+
+Francisco, [2026.12.29 22:23]
+Quando convidas um amigo a comprar um equipamento T3 ganhas uma oportunidade de sorteio quando convidas um amigo a comprar um equipamento T4 ganhas três oportunidades de sorteio e o teu amigo ganha uma oportunidade de sorteio quando o teu amigo compra um equipamento T5 também ganhas três oportunidades de sorteio e o teu amigo ganha duas oportunidades de sorteio
+
+Ricardo, [2026.12.29 22:24]
+Basta colocar membros na sua equipa e terá a chance da roleta, acima foi publicado sobre a campanha
+
+Taiara Moura, [2026.12.29 22:24]
+Boa tarde! Hoje consegui meu primeiro recrutamento graças ao auxílio do meu gestor!
+
+Taiara Moura, [2026.12.29 22:24]
+[ Foto ]
+
+Tomás Andrade, [2026.12.29 22:26]
+Fantástico explicaste com muito detalhe vou tentar convidar os meus amigos para entrarem na minha equipa assim consigo obter oportunidades de sorteio 😁
+
+A.D, [2026.12.29 22:29]
+Força desde que te esforces acredito que vais conseguir
+
+TIMI, [2026.12.29 22:42]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef41512880c2f6e4047618f0f22e25b7ff08facf5e67d9df962de1b73c612d31.png)
+[Contexto 2](../../assets/originals/6c19be425a4e78e31178c705c8b6cc3f52a5b58ea705b5eacf3d7e4e2acb37ea.png)
+[Contexto 3](../../assets/originals/79e18fddc3284317e09168b4ddc184209e1fe27abab1570d01914dd1b1c7f50b.png)
+[Contexto 4](../../assets/originals/6d16aeee550617427036ee4b9aafb818488ff61f5439cf88626e751da8cc1b08.png)
+[Contexto 5](../../assets/originals/3d1abccb7d9cd601e074dbdc839a11e409890d1fe7f9ee3a285640afcd90f315.png)
+[Contexto 6](../../assets/originals/e4618ef8d69427672366d0d5be9e8bb7723fe39843924f8e39326514479d7bde.png)
+[Contexto 7](../../assets/originals/4bcca49ff5e42e95b68b89cdfa75a80065cd17c60f470cb58a73de573ff421e8.png)
+[Contexto 8](../../assets/originals/3a9b991147d07d2bc94e80b308816f81c257f480419c311d704b5a6360bdaba9.png)
+[Contexto 9](../../assets/originals/c8765d1b677f94da7f97bdaf68feb69994030bd550838cedc963af077aefc8f3.png)
+
