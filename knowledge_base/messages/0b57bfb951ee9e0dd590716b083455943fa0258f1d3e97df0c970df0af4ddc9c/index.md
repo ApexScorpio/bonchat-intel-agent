@@ -5340,3 +5340,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99a8961054d0f2e92ed8961e5100b32cffe89fd5301e36e6a5753c34111f8a66.png)
 [Contexto 8](../../assets/originals/ab767e046c5cd8b83c06cca442ba71f69b4d52862f3560002a02cef2960da245.png)
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/590fb595eea25476f68eed0a1a1d6777f3e2bbb6c13cac2eeba9d90f14d79148.png)
+
+```text
+MORETTO, [2026.12.29 21:18]
+👍👍👍
+
+cris, [2026.12.29 21:18]
+👏👏👏👏👏👏
+
+Vânia, [2026.12.29 21:18]
+ahh okk
+
+Fernando, [2026.12.29 21:18]
+Theodore será o vencedor do prêmio de gestor.
+
+renato, [2026.12.29 21:18]
+👌
+
+SERGIOSILVA, [2026.12.29 21:18]
+faz um bolo de arroz 😁😁😁
+
+Amaral, [2026.12.29 21:19]
+Pois
+
+Salomé, [2026.12.29 21:19]
+🤣🤣🤣🤣🤣
+
+Agnalda, [2026.12.29 21:19]
+ok
+
+xenia, [2026.12.29 21:19]
+Ótimo
+
+jhordan, [2026.12.29 21:19]
+[ Foto ]
+
+Adaisa, [2026.12.29 21:19]
+💪💪
+
+jhordan, [2026.12.29 21:19]
+Sim
+
+Williams, [2026.12.29 21:19]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab767e046c5cd8b83c06cca442ba71f69b4d52862f3560002a02cef2960da245.png)
+[Contexto 2](../../assets/originals/f7d90cda2e8b1465ef7a82c00331a1472787050f90687ce9d37608dfe3898917.png)
+[Contexto 3](../../assets/originals/fa1dbfff6d766ff01ea361fe23aa33c80e831f34ac60fa8198267a9d3d451f7c.png)
+[Contexto 4](../../assets/originals/3ea76fe480056b5340f7e8753cdddc09f7ef4aa0dc2408e758b5f0feca119907.png)
+[Contexto 5](../../assets/originals/b557e049272bbde5b25bb800eb8c5a0be2f7ea7d3a3c4dc8fe3736579d72e284.png)
+[Contexto 6](../../assets/originals/ed4afc225e3f486e5549b4a5dfbd10213384650dfbe8d175e2fd882816c6ba01.png)
+[Contexto 7](../../assets/originals/9c005d9ce5309784315ed1e981c08fb8617f4c6d8cdc4e9be4a5074bf64bc7da.png)
+[Contexto 8](../../assets/originals/590fb595eea25476f68eed0a1a1d6777f3e2bbb6c13cac2eeba9d90f14d79148.png)
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/5b3fd34918548737cd1f1bb472ce713da3cf2d4adc75e6dc50c46bf09624ccc7.png)
+
+```text
+Theodore, [2026.12.29 21:18]
+Atualmente, a atividade de experiência T4 de três dias por 100 dólares lançada pela empresa é uma oportunidade que vale a pena aproveitarem. Ultimamente, muitas pessoas aproveitaram esta atividade para impulsionar rapidamente o desenvolvimento das suas equipas. Acredito que muitas pessoas no grupo já sabem como se faz. A seguir, é aproveitar esta atividade para fazer o sprint final pelo subsídio de fim de ano.
+
+Salomé, [2026.12.29 21:18]
+👌👌👌
+
+Neusa, [2026.12.29 21:18]
+obrigada pessual
+
+Agnalda, [2026.12.29 21:18]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.29 21:18]
+💪
+
+Daisy, [2026.12.29 21:18]
+Ok
+
+MORETTO, [2026.12.29 21:18]
+👍👍👍
+
+cris, [2026.12.29 21:18]
+👏👏👏👏👏👏
+
+Vânia, [2026.12.29 21:18]
+ahh okk
+
+Fernando, [2026.12.29 21:18]
+Theodore será o vencedor do prêmio de gestor.
+
+renato, [2026.12.29 21:18]
+👌
+
+SERGIOSILVA, [2026.12.29 21:18]
+faz um bolo de arroz 😁😁😁
+
+Amaral, [2026.12.29 21:19]
+Pois
+
+Salomé, [2026.12.29 21:19]
+🤣🤣🤣🤣🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/590fb595eea25476f68eed0a1a1d6777f3e2bbb6c13cac2eeba9d90f14d79148.png)
+[Contexto 2](../../assets/originals/7e73bdf2a7027e0c0d1821518c75b59602bf082ef7120c693250c0dac544638b.png)
+[Contexto 3](../../assets/originals/61afbd92fe8d546a72cf2f7c4e2ab7fc1c6643686b79cd40819ed8762e65b51d.png)
+[Contexto 4](../../assets/originals/a70c1251d03cc3b2c70470c2896490ea1982a687353295fb2011bb5fc32c873e.png)
+[Contexto 5](../../assets/originals/05ab85745d1b1678a2d94cce7c111fc74665d1a9f0122d5c6e3e76b299074a8c.png)
+[Contexto 6](../../assets/originals/aff6e94e0714776cebc9bfc7d032ea36d9623edf583c5606561313522c51f514.png)
+[Contexto 7](../../assets/originals/2ea074e86769c67406f121302b6f3f662964136244cd89a056441a7b641ba72f.png)
+[Contexto 8](../../assets/originals/5b3fd34918548737cd1f1bb472ce713da3cf2d4adc75e6dc50c46bf09624ccc7.png)
+
