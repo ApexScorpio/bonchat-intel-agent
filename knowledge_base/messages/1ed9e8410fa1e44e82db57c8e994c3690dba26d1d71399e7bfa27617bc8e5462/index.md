@@ -2962,3 +2962,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6773ada5af23f890a01f9b9c386fc9a4d897eec40ed838b17bc770631779856.png)
 [Contexto 8](../../assets/originals/a964222b4af705dba9fef7c12b37b0ee48e48e6c7b9ec63e61e006f939cd5a9f.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/239e21c19fee1515c822d4c919d29c7cde673d3fdff44f12fbcbfce5a427a3b2.png)
+
+```text
+Divina, [2026.12.29 21:02]
+presente
+
+Andressa, [2026.12.29 21:02]
+boa noite
+
+Marcela, [2026.12.29 21:02]
+apoio nisso gestor James 
+o melhor 🚀
+
+Pinto, [2026.12.29 21:02]
+Não é preciso escrever "Boa noite "
+
+Neusa, [2026.12.29 21:02]
+[ Foto ]
+
+Sobral.Rique, [2026.12.29 21:02]
+avisa não
+
+Suellen, [2026.12.29 21:02]
+[ Foto ]
+
+Neusa, [2026.12.29 21:03]
+ja tou a convidar pessoas
+
+Ferr.:, [2026.12.29 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a964222b4af705dba9fef7c12b37b0ee48e48e6c7b9ec63e61e006f939cd5a9f.png)
+[Contexto 2](../../assets/originals/0f7872015269ffe04ec5b333461bf152ba6d96db7a437c5b62e92351365d4bfc.png)
+[Contexto 3](../../assets/originals/2f5dd9549999bf417d98b47d49f05dbe8c20561168d2fd9fd05964e43696920e.png)
+[Contexto 4](../../assets/originals/c641e10e7b5068a2602dd657105b7dea3584c28b583215032ee0c5ae776113a1.png)
+[Contexto 5](../../assets/originals/47b43181db1f3cb77a9a164e22a6cde3681c9413fc850769df19ffb1683a49d0.png)
+[Contexto 6](../../assets/originals/d702b040395307298c6f94574004f6626a5a0567ac148a4ca08f52bd02e41889.png)
+[Contexto 7](../../assets/originals/d1b8aa3faccc8e168e7c01704869192f9ff1d81b038d22b192cc6a0e1c061969.png)
+[Contexto 8](../../assets/originals/239e21c19fee1515c822d4c919d29c7cde673d3fdff44f12fbcbfce5a427a3b2.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/935577bbec2caf3ff909bee32af1ae52fcfcc15950f0b42199822b73d065f62f.png)
+
+```text
+nunes, [2026.12.29 21:02]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Gonçalo Sousa, [2026.12.29 21:02]
+boa noite
+
+Sobral.Rique, [2026.12.29 21:02]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+PADRINHO, [2026.12.29 21:02]
+mira lo caralho es mui dificil hehe
+
+genisvaldo_mdl💪, [2026.12.29 21:02]
+Boa noite
+
+Beckham Das Neves, [2026.12.29 21:02]
+Boa noite
+
+Edgar, [2026.12.29 21:02]
+e para quem quer saber a reunião e na arca dos sonhos
+
+Divina, [2026.12.29 21:02]
+presente
+
+Andressa, [2026.12.29 21:02]
+boa noite
+
+Marcela, [2026.12.29 21:02]
+apoio nisso gestor James 
+o melhor 🚀
+
+Pinto, [2026.12.29 21:02]
+Não é preciso escrever "Boa noite "
+
+Neusa, [2026.12.29 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/239e21c19fee1515c822d4c919d29c7cde673d3fdff44f12fbcbfce5a427a3b2.png)
+[Contexto 2](../../assets/originals/fefab97814ab6dc79b23ca2bf695dd88dd55c7be4e3e03ab7d6eec72fee7e73c.png)
+[Contexto 3](../../assets/originals/ea3e3b75b186474dd39500c2b8b3c032202ceb938fc1e02e4a7b6e6045fc35f0.png)
+[Contexto 4](../../assets/originals/ab9b5e4987edf967b7b6a64f2838809f0493ab800635628850194153d3f256d7.png)
+[Contexto 5](../../assets/originals/97dcccf0dfa6fdb1c4c577c7ea3dcc01d4c0bab2a882f5ade6081b6aa7def26c.png)
+[Contexto 6](../../assets/originals/6d3f09e014f5b4e238a6b0b0acbc62a8df8f3eb69c05e4f63f9abd30edbbe2d0.png)
+[Contexto 7](../../assets/originals/db698be2814bcfb5b79870c9500a28bb4d7a78240da87849783b09aec360ae92.png)
+[Contexto 8](../../assets/originals/935577bbec2caf3ff909bee32af1ae52fcfcc15950f0b42199822b73d065f62f.png)
+
