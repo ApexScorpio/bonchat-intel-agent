@@ -281,3 +281,140 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8d7ee82906ac18c97af5d252ea1e1f5c24f96a74f0d270a59171a6df21bff224.png)
 [Contexto 2](../../assets/originals/c992a0f497854a48f8573f47a63bd52bec57bca1639009c98ad4a5b7166e883b.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a12bbc2ba8bf0855bc0616f8968805c5e2045579aebdcaab466df61295862fa1.png)
+
+```text
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c992a0f497854a48f8573f47a63bd52bec57bca1639009c98ad4a5b7166e883b.png)
+[Contexto 2](../../assets/originals/a12bbc2ba8bf0855bc0616f8968805c5e2045579aebdcaab466df61295862fa1.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d84a22b040228d9cef0ed51ff98e522d7e4557ba93b4832657ebfd6d798a394f.png)
+
+```text
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a12bbc2ba8bf0855bc0616f8968805c5e2045579aebdcaab466df61295862fa1.png)
+[Contexto 2](../../assets/originals/d84a22b040228d9cef0ed51ff98e522d7e4557ba93b4832657ebfd6d798a394f.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2ee9e82b3d5cfc2da189ca8d8421be77d658ee2ea371da3a6797ededef9a0f20.png)
+
+```text
+Elaine, [2026.12.30 00:50]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d84a22b040228d9cef0ed51ff98e522d7e4557ba93b4832657ebfd6d798a394f.png)
+[Contexto 2](../../assets/originals/2ee9e82b3d5cfc2da189ca8d8421be77d658ee2ea371da3a6797ededef9a0f20.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/58c9d6e58ee9e67c09c6380cc40adcd87ad1f0aea168e1092c3b4a6c51d3fe71.png)
+
+```text
+Elaine, [2026.12.30 00:45]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+
+Elaine, [2026.12.30 00:46]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:50]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ee9e82b3d5cfc2da189ca8d8421be77d658ee2ea371da3a6797ededef9a0f20.png)
+[Contexto 2](../../assets/originals/58c9d6e58ee9e67c09c6380cc40adcd87ad1f0aea168e1092c3b4a6c51d3fe71.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/3d8df9d62f76b62947db5bec677cfb68a791b20a93d42b3361d255b8d9987e42.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+mais um levantamento da TIMI !
+São idênticos todas as semanas e sempre a aumentar.
+
+Elaine, [2026.12.30 00:45]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+
+Elaine, [2026.12.30 00:46]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:50]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58c9d6e58ee9e67c09c6380cc40adcd87ad1f0aea168e1092c3b4a6c51d3fe71.png)
+[Contexto 2](../../assets/originals/3d8df9d62f76b62947db5bec677cfb68a791b20a93d42b3361d255b8d9987e42.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/6930a8300b09084419a12e1d32aec122d7a3ccaea42d722da158d8f236f626c5.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+mais um levantamento da TIMI !
+São idênticos todas as semanas e sempre a aumentar.
+
+Elaine, [2026.12.30 00:45]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+
+Elaine, [2026.12.30 00:46]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d8df9d62f76b62947db5bec677cfb68a791b20a93d42b3361d255b8d9987e42.png)
+[Contexto 2](../../assets/originals/6930a8300b09084419a12e1d32aec122d7a3ccaea42d722da158d8f236f626c5.png)
+
