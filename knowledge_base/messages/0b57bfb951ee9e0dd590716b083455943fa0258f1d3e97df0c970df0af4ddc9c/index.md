@@ -6025,3 +6025,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d245f10495bf5c4dacab8c783b6fc17c30c2a09fcaf452946cccf52d32b7893.png)
 [Contexto 8](../../assets/originals/a687336e167edcb18e59962bf4f7ce56321d9292a4be780db8fb929fdb502ea0.png)
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/1f74a35c8e7572edd04bfb86b5fcddaa754f89f1509b6a97cf0e0c7c2fb7e129.png)
+
+```text
+Selma Maria, [2026.12.29 21:14]
+esgotado
+
+Aliona, [2026.12.29 21:14]
+0.45
+
+Adaisa, [2026.12.29 21:14]
+0.32
+
+Said Ali, [2026.12.29 21:14]
+Obrigada Theodore 😊
+
+MVale, [2026.12.29 21:14]
+obrigada
+
+Theodore, [2026.12.29 21:14]
+A seguir vamos falar do subsídio de fim de ano. Alguém ainda tem dúvidas sobre o subsídio de fim de ano?
+
+luiza, [2026.12.29 21:14]
+muito rápido credo
+
+jonatas, [2026.12.29 21:15]
+0.41
+
+Aliona, [2026.12.29 21:15]
+Obrigada Theodore
+
+Neusa, [2026.12.29 21:15]
+tenho
+
+Lucas, [2026.12.29 21:15]
+eu
+
+Andrea Bispo, [2026.12.29 21:15]
+Sim.
+
+xenia, [2026.12.29 21:15]
+Sim
+
+Amaral, [2026.12.29 21:15]
+Sim
+
+Maria Soares, [2026.12.29 21:15]
+obrigada
+
+renato, [2026.12.29 21:15]
+Sim
+
+Sandra de Sá Pereira, [2026.12.29 21:15]
+Esgotado
+
+Max, [2026.12.29 21:15]
+nao
+
+Angela Sousa, [2026.12.29 21:15]
+Eu
+
+Daisy, [2026.12.29 21:15]
+Sim
+
+Abril, [2026.12.29 21:15]
+sim
+
+Priscila, [2026.12.29 21:15]
+sim
+
+Ligia, [2026.12.29 21:15]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a687336e167edcb18e59962bf4f7ce56321d9292a4be780db8fb929fdb502ea0.png)
+[Contexto 2](../../assets/originals/06cdd0581b0aa6587732ce0d756b1a3f657288c0773b4fc7da213e9e28269ac1.png)
+[Contexto 3](../../assets/originals/6f25a7c7c479f9b9fad7e623b886af2db15772425ceeef9a716a8be6c7dcd677.png)
+[Contexto 4](../../assets/originals/9522cd358a30b6739707415260b2991e0723102a11b7fd8c69e2854ec3184725.png)
+[Contexto 5](../../assets/originals/a5f530200c2c60d7dc63af238951441c6a038d7b42a8bb62e36b4060dee01c07.png)
+[Contexto 6](../../assets/originals/b8aa889513c896663cabb434c0c75aa3ae44565a1b9120bb32fcd8006e914a25.png)
+[Contexto 7](../../assets/originals/c87d3ac030229ef682c684a0148f6b0c8d24bac26f39a5cbf8ba27469886d3ca.png)
+[Contexto 8](../../assets/originals/1f74a35c8e7572edd04bfb86b5fcddaa754f89f1509b6a97cf0e0c7c2fb7e129.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/2281de6b1925a068fc21206d0176472852947f5d0bf5b1e0cb5a311ddb54fb47.png)
+
+```text
+Suely Domingues, [2026.12.29 21:14]
+obrigado
+
+Neusa, [2026.12.29 21:14]
+032
+
+Irailde, [2026.12.29 21:14]
+0.96
+
+Denny, [2026.12.29 21:14]
+317020
+
+nuñez, [2026.12.29 21:14]
+Obrigada
+
+rosa, [2026.12.29 21:14]
+0.12
+
+Neusa, [2026.12.29 21:14]
+0,32
+
+Vale, [2026.12.29 21:14]
+obrigada
+
+Odália, [2026.12.29 21:14]
+I 003
+
+Emerson, [2026.12.29 21:14]
+Muito rápido esse codigo
+
+renato, [2026.12.29 21:14]
+Obrigada
+
+Guidamota, [2026.12.29 21:14]
+esgotado
+
+Neusa, [2026.12.29 21:14]
+obrigada
+
+Raiane Schlickmann, [2026.12.29 21:14]
+0,95
+
+Selma Maria, [2026.12.29 21:14]
+esgotado
+
+Aliona, [2026.12.29 21:14]
+0.45
+
+Adaisa, [2026.12.29 21:14]
+0.32
+
+Said Ali, [2026.12.29 21:14]
+Obrigada Theodore 😊
+
+MVale, [2026.12.29 21:14]
+obrigada
+
+Theodore, [2026.12.29 21:14]
+A seguir vamos falar do subsídio de fim de ano. Alguém ainda tem dúvidas sobre o subsídio de fim de ano?
+
+luiza, [2026.12.29 21:14]
+muito rápido credo
+
+jonatas, [2026.12.29 21:15]
+0.41
+
+Aliona, [2026.12.29 21:15]
+Obrigada Theodore
+
+Neusa, [2026.12.29 21:15]
+tenho
+
+Lucas, [2026.12.29 21:15]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f74a35c8e7572edd04bfb86b5fcddaa754f89f1509b6a97cf0e0c7c2fb7e129.png)
+[Contexto 2](../../assets/originals/d706f57081811ce2c07cbb37902b208f3dabcb9df8b0dc684b1897afed92060f.png)
+[Contexto 3](../../assets/originals/f56f1a5e2ec695b29f7674d038b49d0be05b6983e8dac1953ce38cfd81b29bf5.png)
+[Contexto 4](../../assets/originals/136bed0a3eebf4a73897ae95ca596f226ae46e2a0f2cb532a516b8131d3c3870.png)
+[Contexto 5](../../assets/originals/a4704e190222b2ca725b27e409f36757ce62a398b63c17283c93ec778308717f.png)
+[Contexto 6](../../assets/originals/7f7dd8a7bac9c5513e298181e3804e42ae2669235c94cec31a1796ed0b71c770.png)
+[Contexto 7](../../assets/originals/8376c4a7065ea2e7cebcf09a727e3b0a15127d65f88ccc8cc71be23fbd1ed915.png)
+[Contexto 8](../../assets/originals/2281de6b1925a068fc21206d0176472852947f5d0bf5b1e0cb5a311ddb54fb47.png)
+
