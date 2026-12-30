@@ -480,3 +480,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4d934bee9d50121900108b7670472d4647fec1e05a23a14b09a9f818459a0b1.png)
 [Contexto 8](../../assets/originals/4089d1e861bd6d08a9613ee48ea49f45d51cfdd45efe7841cf5d5d75e0694564.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e289511f9bfa130fee63d917a5c890155a777edd3833b88e4d03e93de5f17252.png)
+
+```text
+Neves, [2026.12.29 21:56]
+O endereço de carteira é uma identificação única da tua carteira digital, utilizada para receber e enviar criptomoedas, como USDT.
+
+Por exemplo:
+
+* É uma sequência de letras e números.
+
+* Funciona como um IBAN, mas para criptomoedas.
+
+* Cada carteira tem o seu próprio endereço.
+
+* Deve corresponder sempre à rede utilizada (por exemplo, BEP20 ou Polygon).
+
+Onde encontrar?
+
+Na Binance, KuCoin ou SafePal:
+
+* Entra na tua carteira.
+
+* Escolhe USDT.
+
+* Carrega em Receber (Deposit/Receive).
+
+* Seleciona a rede correta.
+
+* Copia o endereço apresentado.
+
+⚠️ Atenção: Nunca partilhes a tua palavra-passe ou frase de recuperação. E confirma sempre a rede antes de fazer uma transferência.
+
+A.D, [2026.12.29 21:56]
+[ Foto ]
+
+Fernando, [2026.12.29 21:57]
+Endereço da carteira é uma chave de números e letras, carteira de cripto,
+
+Rivane, [2026.12.29 21:57]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼 excelente resposta
+
+Francisco, [2026.12.29 21:58]
+@Neves  👏🏻👏🏻
+
+Aline, [2026.12.29 21:59]
+Ok obrigada
+
+Fernando, [2026.12.29 21:59]
+Enviar, receber e gerir ativos digitais de forma segura
+
+Fernando, [2026.12.29 22:00]
+Busque a tua na plataforma que utilizas, okx binance etc
+
+Infante, [2026.12.29 22:03]
+[ Vídeo ]
+
+Wellington, [2026.12.29 22:06]
+[ Foto ]
+
+Aline, [2026.12.29 22:08]
+Estou procurando e não acho nada , que processo complicado!
+
+Aguilar, [2026.12.29 22:11]
+[ Foto ]
+
+iris, [2026.12.29 22:15]
+vc quer recebe ou envia ?qual a tua plataforma usa?
+
+iris, [2026.12.29 22:16]
+okx ou kraken?
+
+Aline, [2026.12.29 22:19]
+Uso a Binance
+
+Aline, [2026.12.29 22:19]
+Quero receber
+
+Aline, [2026.12.29 22:20]
+Fiz um investimento e quero resgatar o valor de rendimento
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4089d1e861bd6d08a9613ee48ea49f45d51cfdd45efe7841cf5d5d75e0694564.png)
+[Contexto 2](../../assets/originals/f6d2fdee0b921ed5f5d0d326006282e7ee13fdc291ca5be463519765b3d8da37.png)
+[Contexto 3](../../assets/originals/f168e9d7791f8c5f7a933ac3d4c503c7436b93ea0b603d6d636f291d58c1796d.png)
+[Contexto 4](../../assets/originals/c8bbfed23e9bb9b4ceae67222bd951e284b4cbb7ea932df953771c42399c01d1.png)
+[Contexto 5](../../assets/originals/08cfeca17872e50d4617ec3b0e0c7712eba42d11494d3b0433740b1461ea90e8.png)
+[Contexto 6](../../assets/originals/2b261cfb523b72391f2636ff7447054d128f0c3f19b0bedddba898826dd819b3.png)
+[Contexto 7](../../assets/originals/63a792f7ea1debc12140d3545a92dd5f86170f56d281f9b837844b0b20a368bb.png)
+[Contexto 8](../../assets/originals/e289511f9bfa130fee63d917a5c890155a777edd3833b88e4d03e93de5f17252.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8299d12e5c4339200008e350c24f73554683b5f4b26005361f90375965e1b82c.png)
+
+```text
+Victor De Avila, [2026.12.29 21:44]
+[ Foto ]
+
+iris, [2026.12.29 21:44]
+eu não levo mal.nada sou dona fo meu próprio nariz .e faço o que eu acho certo.
+
+Vailavai, [2026.12.29 21:44]
+Peço desculpa
+
+iris, [2026.12.29 21:46]
+ta tudo bem...so estava mostra que se eu conseguir transformar meu pouco dinheiro em mais um pouco ,outras pessoas também pode fazer sem medo .pois vai dar certo!!!
+
+Joelma, [2026.12.29 21:49]
+[ Foto ]
+
+Aline, [2026.12.29 21:55]
+Boa tarde ! Alguém pode me dizer o que é o endereço de carteira?
+
+timi, [2026.12.29 21:56]
+seu número da conta que vc usa do seu celular
+
+Neves, [2026.12.29 21:56]
+O endereço de carteira é uma identificação única da tua carteira digital, utilizada para receber e enviar criptomoedas, como USDT.
+
+Por exemplo:
+
+* É uma sequência de letras e números.
+
+* Funciona como um IBAN, mas para criptomoedas.
+
+* Cada carteira tem o seu próprio endereço.
+
+* Deve corresponder sempre à rede utilizada (por exemplo, BEP20 ou Polygon).
+
+Onde encontrar?
+
+Na Binance, KuCoin ou SafePal:
+
+* Entra na tua carteira.
+
+* Escolhe USDT.
+
+* Carrega em Receber (Deposit/Receive).
+
+* Seleciona a rede correta.
+
+* Copia o endereço apresentado.
+
+⚠️ Atenção: Nunca partilhes a tua palavra-passe ou frase de recuperação. E confirma sempre a rede antes de fazer uma transferência.
+
+A.D, [2026.12.29 21:56]
+[ Foto ]
+
+Fernando, [2026.12.29 21:57]
+Endereço da carteira é uma chave de números e letras, carteira de cripto,
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee365561eda8233ef08422cda550a5e8a91ecc68319bf1a8048c7aec767bc373.png)
+[Contexto 2](../../assets/originals/e019bbc5d251dc1e26e63aaf7a4811b87400026a4a887b32517b3d8b611ecf11.png)
+[Contexto 3](../../assets/originals/0f6305fed34b56cbd76772b4161ec6c5fdf3f5ec46705a34577ebd693e144c92.png)
+[Contexto 4](../../assets/originals/e856a652181d887a8572a8d2b1d5a7e78ca06815a445ef9ba71fa49f0041318b.png)
+[Contexto 5](../../assets/originals/0fa329872b69984a0e3a1f3a7f4200baa00b3f48f66e1a5443e6872305f5a2c7.png)
+[Contexto 6](../../assets/originals/c1748b2884e14f9fa34d45c394c9afeb304c6111156eb21b574cbfb203e81870.png)
+[Contexto 7](../../assets/originals/e0d76c1850c4afe50fd31366ba32dd434fcd2ba56dbd35d729c80a9a8cf9ee2e.png)
+[Contexto 8](../../assets/originals/8299d12e5c4339200008e350c24f73554683b5f4b26005361f90375965e1b82c.png)
+
