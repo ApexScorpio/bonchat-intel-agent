@@ -2463,3 +2463,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/30de3b427efa7f1b75027623bc51e4654541d5be1695a4526fd1e442b05a7ce2.png)
 [Contexto 8](../../assets/originals/27b704788c2bc708895f38385c4c3ee2d31a585e32895b2f36743df4f56d0d92.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/f759c00c66fe74d9b31cc166be9dc7476cedb132a922d3363c1eebf3899e2804.png)
+
+```text
+Salomé, [2026.12.29 11:39]
+ahh, ok Susana, obrigada ☺️😂
+É que como diz taxa... fiquei assustada.
+Obrigada pela tua ajuda
+
+Susana leal Assistente, [2026.12.29 11:40]
+Sem problema estamos aqui para ajudar
+
+Salomé, [2026.12.29 11:40]
+tens toda a razão, já apaguei para não induzir mais ninguém em erro. Eu perguntei à Millie primeiro, ela é que não respondeu. Tudo certo.
+obrigada a todos
+
+Mário Santos, [2026.12.29 11:41]
+Bom dia
+
+Salomé, [2026.12.29 11:41]
+obrigada mais uma vez. 🩷
+
+Salomé, [2026.12.29 11:42]
+está tudo ok Marcella, fica tranquila
+
+A.D, [2026.12.29 11:48]
+[ Foto ]
+
+Edu, [2026.12.29 11:49]
+[ Foto ]
+
+Patrocínio, [2026.12.29 11:49]
+[ Foto ]
+
+Patrocínio, [2026.12.29 11:50]
+Bom dia, solicito que elimine este endereço de carteira
+
+Edu, [2026.12.29 11:51]
+3 investimentos já disponíveis na minha conta... e 2 novos investimentos em andamento💪💚🙏🙏🙏
+
+Patrocínio, [2026.12.29 11:51]
+[ Foto ]
+
+Patrocínio, [2026.12.29 11:51]
+Bom dia, solicito que elimine este endereço de carteira
+
+Manuel Duarte, [2026.12.29 11:54]
+boa, fizeste muito bem 👌👌👌
+
+Leonor, [2026.12.29 11:59]
+está tudo ok... ? foi feita uma questão que ainda não foi respondida
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27b704788c2bc708895f38385c4c3ee2d31a585e32895b2f36743df4f56d0d92.png)
+[Contexto 2](../../assets/originals/dd428adb004c473f7426ea3dbdc9e6f729936b49e554df28bc237f40ffaa0309.png)
+[Contexto 3](../../assets/originals/ab5980f5bf0dc4292b50131d0b5bb53be048552fd1aa49f846c7fc8bba670adb.png)
+[Contexto 4](../../assets/originals/02670dbeeba30f7c8f4ed0d5dde1c556b819269f1c0c09c4b6525cc724a63cf1.png)
+[Contexto 5](../../assets/originals/c61ddbd18dfa3dbfe770751ed2803f84229dedcdf07787c1dba02530a1d1787d.png)
+[Contexto 6](../../assets/originals/216216851070934beb2f8dba5c967c7e419eb5f901e9824c65977cddd71f24da.png)
+[Contexto 7](../../assets/originals/61c55db53758838b917bb0ffec2d567dcd42c0613e2d763a1d0200aacd346fa5.png)
+[Contexto 8](../../assets/originals/f759c00c66fe74d9b31cc166be9dc7476cedb132a922d3363c1eebf3899e2804.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/d84385d0e45736b964aefdb4bed8ea9b2f8dc2adf42ec1f6f55c2b7674e0159a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 11:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 11:25]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 35 minutos!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+Cida, [2026.12.29 11:29]
+Bom dia  descontou 3 pontos no meu
+
+Erica, [2026.12.29 11:30]
+bom dia
+
+Francisco, [2026.12.29 11:30]
+[ Foto ]
+
+Branca, [2026.12.29 11:31]
+bom dia 🙏
+
+Vinícius galletti, [2026.12.29 11:32]
+bom dia , como faço pra investir no timi mall
+
+Infinity, [2026.12.29 11:32]
+Gente linda, se verificarem, certamente já vão constatar que os vossos pontos já foram repostos.
+👍🏻😉😘
+
+Nelson Sousa, [2026.12.29 11:33]
+Olá Infinity 🌹
+
+Leonor, [2026.12.29 11:33]
+Bom dia. como é recebido o cartão vip?
+
+Marcella Carvalho, [2026.12.29 11:34]
+Bom dia! Gostaria de saber também, obrigada
+
+Susana leal Assistente, [2026.12.29 11:38]
+A taxa é 5% o que dá o valor de 15.40 de desconto de taxa
+
+Dulce, [2026.12.29 11:39]
+Se não percebes, podes perguntar a todos ou ao administrador, ou podes contactar o teu referenciador, mas será que publicar comentários assim não vai afetar os outros parceiros?
+
+Salomé, [2026.12.29 11:39]
+ahh, ok Susana, obrigada ☺️😂
+É que como diz taxa... fiquei assustada.
+Obrigada pela tua ajuda
+
+Susana leal Assistente, [2026.12.29 11:40]
+Sem problema estamos aqui para ajudar
+
+Salomé, [2026.12.29 11:40]
+tens toda a razão, já apaguei para não induzir mais ninguém em erro. Eu perguntei à Millie primeiro, ela é que não respondeu. Tudo certo.
+obrigada a todos
+
+Mário Santos, [2026.12.29 11:41]
+Bom dia
+
+Salomé, [2026.12.29 11:41]
+obrigada mais uma vez. 🩷
+
+Salomé, [2026.12.29 11:42]
+está tudo ok Marcella, fica tranquila
+
+A.D, [2026.12.29 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f759c00c66fe74d9b31cc166be9dc7476cedb132a922d3363c1eebf3899e2804.png)
+[Contexto 2](../../assets/originals/4a0ad95c7f2994f27f2c9b35989648b25167d327acd4f91e00fa39b403170a98.png)
+[Contexto 3](../../assets/originals/88eee67ba103c2495e9c95cf8a254b3654ad5a58f834f8eb1b4e8e2206fff83f.png)
+[Contexto 4](../../assets/originals/b2fdeba8bc01699cc86b19a1640c0987bfb7edead2a2d682878ddfb29ba5a900.png)
+[Contexto 5](../../assets/originals/2b85e913850a31f167d6bf42c19c0a2cf53b9bab5c8ddd4612812dc37291b4c5.png)
+[Contexto 6](../../assets/originals/6eae64d20411b69116f5bed1f50998479582e66809409137a62527fec2b99890.png)
+[Contexto 7](../../assets/originals/e23aa18cf88df534e95a779a307c95f870c5eeb19bff40aab81c5e4de13d9451.png)
+[Contexto 8](../../assets/originals/d84385d0e45736b964aefdb4bed8ea9b2f8dc2adf42ec1f6f55c2b7674e0159a.png)
+
