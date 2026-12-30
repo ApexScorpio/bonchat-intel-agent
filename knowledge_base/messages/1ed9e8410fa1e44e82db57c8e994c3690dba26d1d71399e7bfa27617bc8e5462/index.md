@@ -4057,3 +4057,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c06f1afff175f92d7230d04719b7fa5cae1a24a5b297cba0a2e1e7972f73d682.png)
 [Contexto 8](../../assets/originals/6359efa331cce9073b9651365d7643eb769e1f3d84a3d88c2b409b2891be6849.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/326d3722d4e0b6060ed31ca30213791a2a4df99532fdda8bbc64741f52e8c21e.png)
+
+```text
+Sobral.Rique, [2026.12.29 20:52]
+vc foi um dos q postou boa noite
+
+vanessa, [2026.12.29 20:53]
+olá 🤝
+
+Edgar, [2026.12.29 20:53]
+entao peça a quem está a enviar sempre a mesma coisa aí não reclama pois nao?
+
+Simoes1974, [2026.12.29 20:53]
+fui...e por isso sou um criminoso?
+
+Simoes1974, [2026.12.29 20:53]
+sr Edgar...
+
+Edgar, [2026.12.29 20:53]
+está cansado dos avisos mas não se cansa de receber tantos boas noites
+
+Sobral.Rique, [2026.12.29 20:54]
+desse jeito.
+
+Sobral.Rique, [2026.12.29 20:54]
+não
+
+Simoes1974, [2026.12.29 20:54]
+alguém se esqueceu de tomar a medicação...
+
+Edgar, [2026.12.29 20:54]
+isso e para mim?
+
+Sobral.Rique, [2026.12.29 20:56]
+ou é carente, ou não sabe ler as regras ou é mal educado mesmo. tudo na vida temos regras para uma boa convivência.
+
+Edgar, [2026.12.29 20:56]
+não adianta amigo.esse senhor já entrou naquela de provocar em mandar tomar medicação e etc
+
+Olga, [2026.12.29 20:57]
+Boa noite
+
+Edgar, [2026.12.29 20:57]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6359efa331cce9073b9651365d7643eb769e1f3d84a3d88c2b409b2891be6849.png)
+[Contexto 2](../../assets/originals/a260fcdaab0fb49d930f22e2c55148b844076d5e6a41f5a9d7f81e36a26c1397.png)
+[Contexto 3](../../assets/originals/35b153bceaf70ffcb11054a06d8576509e3545b75933b5c44277b13f48073242.png)
+[Contexto 4](../../assets/originals/e1c9a6901317dd42e0c94dbe6c633c96bca7548bd5c03336e3f17f247968062d.png)
+[Contexto 5](../../assets/originals/dcfa4e0a1e8ee95006d52796490c8e9fb4f355040095ca935678dfa712aeebde.png)
+[Contexto 6](../../assets/originals/389be90841adc33995e30b8f5c2d81cdd7034fdbfc4e50ef1b313868d9416d4b.png)
+[Contexto 7](../../assets/originals/30cc3411732e74535dded95fbde85d93686ba466535ac5acb72daefca992feae.png)
+[Contexto 8](../../assets/originals/326d3722d4e0b6060ed31ca30213791a2a4df99532fdda8bbc64741f52e8c21e.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/80c95e71d71d8a3bfcd895cc8f05d3840430ae22fa7d1b7b17a67158f422306b.png)
+
+```text
+Simoes1974, [2026.12.29 20:51]
+posso fazer uma pergunta...
+vai haver alguma reunião aqui no grupo?
+
+Luísa Montenegro, [2026.12.29 20:51]
+boa noite
+
+Edgar, [2026.12.29 20:51]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+flavia, [2026.12.29 20:52]
+Edgar não adianta
+
+Sobral.Rique, [2026.12.29 20:52]
+em todas as línguas
+
+flavia, [2026.12.29 20:52]
+vc vai cansar
+
+Simoes1974, [2026.12.29 20:52]
+sr Edgar importa se de parar com os avisos pff
+
+Simoes1974, [2026.12.29 20:52]
+estou a ficar com tonturas...
+
+Sobral.Rique, [2026.12.29 20:52]
+vc foi um dos q postou boa noite
+
+vanessa, [2026.12.29 20:53]
+olá 🤝
+
+Edgar, [2026.12.29 20:53]
+entao peça a quem está a enviar sempre a mesma coisa aí não reclama pois nao?
+
+Simoes1974, [2026.12.29 20:53]
+fui...e por isso sou um criminoso?
+
+Simoes1974, [2026.12.29 20:53]
+sr Edgar...
+
+Edgar, [2026.12.29 20:53]
+está cansado dos avisos mas não se cansa de receber tantos boas noites
+
+Sobral.Rique, [2026.12.29 20:54]
+desse jeito.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/326d3722d4e0b6060ed31ca30213791a2a4df99532fdda8bbc64741f52e8c21e.png)
+[Contexto 2](../../assets/originals/cca8ba58793df30deedaa5d038c6db251ed1162ce7cafdeb4aad9a953b4a9b7b.png)
+[Contexto 3](../../assets/originals/6fcea31b4f5267b874f343075ec32b62497ae15d2c418d77e8ee36e5a859dee1.png)
+[Contexto 4](../../assets/originals/cd6e63d86e48e33b358d5c923844d0c7ef0ba75489f5c66862ab3aec25f0509a.png)
+[Contexto 5](../../assets/originals/b84b30aa67e925f2f52e0a01f0b65ce96af2962d58b482ba6dde7936b3e9d853.png)
+[Contexto 6](../../assets/originals/8798f970cb89b3e69f90a34bdb66008b5e8e9e8024660492be6cea82df0d0142.png)
+[Contexto 7](../../assets/originals/860b33b31fc4525662bd206fa56a90235af2c28d5722d86033cec3603cdd27ad.png)
+[Contexto 8](../../assets/originals/80c95e71d71d8a3bfcd895cc8f05d3840430ae22fa7d1b7b17a67158f422306b.png)
+
