@@ -564,3 +564,116 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/013b8be184dabfc72dbb54472334a454e2cb43654df9b06a6c4149e3c528f5b9.png)
 [Contexto 2](../../assets/originals/58b258c91abd6c364457233ceadea45011f26e0e0370af0471b318c65243d5d7.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/fe6e84c4c61091f2a6e953b5edcab333afb7862702b78494fe40f3f0ec0a8e8f.png)
+
+```text
+marcia almeida, [2026.12.30 00:16]
+[ Vídeo ]
+
+marcia almeida, [2026.12.30 00:18]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:18]
+Meus levantamentos de hoje💰
+
+Frederica, [2026.12.30 00:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58b258c91abd6c364457233ceadea45011f26e0e0370af0471b318c65243d5d7.png)
+[Contexto 2](../../assets/originals/fe6e84c4c61091f2a6e953b5edcab333afb7862702b78494fe40f3f0ec0a8e8f.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/c23baf2a43a0121cfa35efe329859ce9b7ebd9fcd3e36419d077446cd85c3a85.png)
+
+```text
+RRego, [2026.12.30 00:16]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:16]
+[ Vídeo ]
+
+marcia almeida, [2026.12.30 00:18]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:18]
+Meus levantamentos de hoje💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe6e84c4c61091f2a6e953b5edcab333afb7862702b78494fe40f3f0ec0a8e8f.png)
+[Contexto 2](../../assets/originals/c23baf2a43a0121cfa35efe329859ce9b7ebd9fcd3e36419d077446cd85c3a85.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/2e51d902ade08bbe03dcd3d567dcf2f95c85c1365bff4c56f77fabb9b8f82329.png)
+
+```text
+rosangela, [2026.12.30 00:03]
+[ Foto ]
+
+rosangela, [2026.12.30 00:03]
+Obrigada James ❤️
+
+RRego, [2026.12.30 00:16]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:16]
+[ Vídeo ]
+
+marcia almeida, [2026.12.30 00:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c23baf2a43a0121cfa35efe329859ce9b7ebd9fcd3e36419d077446cd85c3a85.png)
+[Contexto 2](../../assets/originals/2e51d902ade08bbe03dcd3d567dcf2f95c85c1365bff4c56f77fabb9b8f82329.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/36d7769f4c37aabfd0e64b1259509b2cc3248a8e5dc010e51083ad9268aa26df.png)
+
+```text
+rosangela, [2026.12.30 00:03]
+[ Foto ]
+
+rosangela, [2026.12.30 00:03]
+Obrigada James ❤️
+
+RRego, [2026.12.30 00:16]
+[ Foto ]
+
+marcia almeida, [2026.12.30 00:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e51d902ade08bbe03dcd3d567dcf2f95c85c1365bff4c56f77fabb9b8f82329.png)
+[Contexto 2](../../assets/originals/36d7769f4c37aabfd0e64b1259509b2cc3248a8e5dc010e51083ad9268aa26df.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/f562f90707e68c6e096c812868ef1397b33de45ba2a8269bb80b10e7d9512ad3.png)
+
+```text
+jeff, [2026.12.29 23:59]
+Saque caiu!!! Obrigado James
+
+rosangela, [2026.12.30 00:03]
+[ Foto ]
+
+rosangela, [2026.12.30 00:03]
+Obrigada James ❤️
+
+RRego, [2026.12.30 00:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36d7769f4c37aabfd0e64b1259509b2cc3248a8e5dc010e51083ad9268aa26df.png)
+[Contexto 2](../../assets/originals/f562f90707e68c6e096c812868ef1397b33de45ba2a8269bb80b10e7d9512ad3.png)
+
