@@ -645,3 +645,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e0d76c1850c4afe50fd31366ba32dd434fcd2ba56dbd35d729c80a9a8cf9ee2e.png)
 [Contexto 8](../../assets/originals/8299d12e5c4339200008e350c24f73554683b5f4b26005361f90375965e1b82c.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/9a4c1a589633264cbc33fe5666582607beea372ef058d97a515aedb6eb445c09.png)
+
+```text
+M、aA, [2026.12.29 21:37]
+[ Foto ]
+
+Vailavai, [2026.12.29 21:38]
+Investimento nao a timi nao precisa de investidores ?
+
+iris, [2026.12.29 21:39]
+timi mall
+
+iris, [2026.12.29 21:39]
+timi mall
+
+Ricardo92, [2026.12.29 21:40]
+[ Foto ]
+
+Vailavai, [2026.12.29 21:40]
+Timi mall e igual .
+
+iris, [2026.12.29 21:40]
+timi Não precisa !,quem precisa sou eu investi meu dinheiro que esta parado .se posso fazer ele render com ajuda da timi .então eu faço.
+
+Ricardo92, [2026.12.29 21:41]
+comecei na timi mall com 100 dólares , em 1 mês acabei de fazer levantamento de 842 dólares trabalhando nos juros e comissões
+
+António Gomes, [2026.12.29 21:41]
+👏🏼 So um cego nao ve o potencial.
+
+iris, [2026.12.29 21:41]
+também comecei assim
+
+iris, [2026.12.29 21:42]
+consegui juntar o suficiente para trocar de equipamento. agora vou t6
+
+iris, [2026.12.29 21:42]
+com ajuda timi mall foi mais rápido
+
+iris, [2026.12.29 21:43]
+👊👊👊👊
+
+Vailavai, [2026.12.29 21:43]
+Nao leves a mal eu estou a brincar contigo  acho muito bem .
+
+Victor De Avila, [2026.12.29 21:44]
+[ Foto ]
+
+iris, [2026.12.29 21:44]
+eu não levo mal.nada sou dona fo meu próprio nariz .e faço o que eu acho certo.
+
+Vailavai, [2026.12.29 21:44]
+Peço desculpa
+
+iris, [2026.12.29 21:46]
+ta tudo bem...so estava mostra que se eu conseguir transformar meu pouco dinheiro em mais um pouco ,outras pessoas também pode fazer sem medo .pois vai dar certo!!!
+
+Joelma, [2026.12.29 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8299d12e5c4339200008e350c24f73554683b5f4b26005361f90375965e1b82c.png)
+[Contexto 2](../../assets/originals/fd587a5b280e3242c7fe68da8c3ee0f758a389ce1e8c873f5e96b0f5bb04c0f3.png)
+[Contexto 3](../../assets/originals/419f57f700cfe32aa69c268094e330a849124e922fbf1975e70908c631881bca.png)
+[Contexto 4](../../assets/originals/5deaeba612836582d2263dd391f9252082277e6e61eb7296b3a58cd972abd5f2.png)
+[Contexto 5](../../assets/originals/c368fa63f9c733815c76dabfd4bc8bd5a5a877be006717183e8b14e341e5a87a.png)
+[Contexto 6](../../assets/originals/810571911065799c9297e37aa7f9a8e99277be0aca68e5f20354e3a9686b7e25.png)
+[Contexto 7](../../assets/originals/993b6eca08bfa4aa2ffd3ba31a229b706d77269cac48f66645b26c4ddc0cd490.png)
+[Contexto 8](../../assets/originals/9a4c1a589633264cbc33fe5666582607beea372ef058d97a515aedb6eb445c09.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/9b2820b0feef6e5d428bd1180c0817d0422246eeea2cf51eef9986b93adfaf8c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 21:09]
+Quais são as vantagens da TIMI MALL?
+
+1.Os rendimentos são calculados também aos fins de semana e feriados.
+
+2.Taxa de levantamento: 5%.
+
+3.Não é necessário realizar qualquer operação; não é preciso introduzir o código de verificação todos os dias nem ativar o dispositivo diariamente.
+
+4.O acerto é feito no final do período do projeto, e o utilizador pode levantar o capital e os rendimentos obtidos.
+
+5.Cada compra na TIMI MALL dá oportunidade de obter recompensas de compra e recompensas de recomendação.
+
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra, e ao mesmo tempo A também pode receber 5 recompensas de recomendação.
+
+6.É possível comprar simultaneamente vários produtos diferentes e obter separadamente os dividendos de lucro correspondentes a cada produto.
+
+Francisco, [2026.12.29 21:13]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 21:24]
+[ Foto ]
+
+iris, [2026.12.29 21:31]
+[ Foto ]
+
+iris, [2026.12.29 21:32]
+saque bem sucedidos e ja tenho outro a caminho.
+
+iris, [2026.12.29 21:32]
+muito bom investi timi mall.graças a theodore .
+
+marcus, [2026.12.29 21:32]
+Parabéns
+
+marcus, [2026.12.29 21:32]
+Íris
+
+iris, [2026.12.29 21:33]
+Obrigada. vale muito apena .
+
+iris, [2026.12.29 21:33]
+proximo investimento suporte da bicicleta.
+
+M、aA, [2026.12.29 21:37]
+[ Foto ]
+
+Vailavai, [2026.12.29 21:38]
+Investimento nao a timi nao precisa de investidores ?
+
+iris, [2026.12.29 21:39]
+timi mall
+
+iris, [2026.12.29 21:39]
+timi mall
+
+Ricardo92, [2026.12.29 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a4c1a589633264cbc33fe5666582607beea372ef058d97a515aedb6eb445c09.png)
+[Contexto 2](../../assets/originals/63f8653d77c70dab94ae52ce652aacca0f84adcf17dc82c86d8ae342ab2a3e34.png)
+[Contexto 3](../../assets/originals/369da5dbf4cbaf3f774fd8e69b94f3b30cb4a8b3a140c1d467b8a25190170420.png)
+[Contexto 4](../../assets/originals/6b0a14df05120583460b093f132a063f424e0f48e5b493411c993b7ec4c4b487.png)
+[Contexto 5](../../assets/originals/757c4641d054d8fcc537c396fe3f9fa2568d08d75c281d999d868f7c3043fc07.png)
+[Contexto 6](../../assets/originals/691f5a749fe5c817eaa808dc0601ca3a1ad4222073010b351e6f63af501b7c13.png)
+[Contexto 7](../../assets/originals/7427fb5724272377dd35ec57d3e6ee7f21290c002318984a526fba650bd76eb8.png)
+[Contexto 8](../../assets/originals/9b2820b0feef6e5d428bd1180c0817d0422246eeea2cf51eef9986b93adfaf8c.png)
+
