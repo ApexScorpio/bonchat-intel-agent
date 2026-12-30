@@ -1970,3 +1970,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9f62b562966576f2b4b9aa582ba450eb9bb59b5ae1517e7d8511f1ef0289f1d.png)
 [Contexto 8](../../assets/originals/79df03e3d28752acd97baf54d1f41e4ff01909ae3945c662851b659786365407.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/94c6a3559b990241ad11dd0d7e519e356ebe0482a2b2e251e49ed7e4fca76562.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 12:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:32]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:32]
+🔥 Caros parceiros, atenção por favor: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e voltar a participar na compra hoje à noite, às 20:00.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+Diana, [2026.12.29 12:35]
+[ Foto ]
+
+Gray Mercer, [2026.12.29 12:37]
+[ Foto ]
+
+Teresa, [2026.12.29 12:44]
+[ Foto ]
+
+Teresa, [2026.12.29 12:44]
+O meu amigo também já comprou o pacote de boas-vindas para novos membros
+
+carvalho, [2026.12.29 12:45]
+Mas hoje a mota não anda ?
+
+Sandra Pereira, [2026.12.29 12:49]
+anda
+
+Neves, [2026.12.29 12:49]
+anda sim
+
+Sandra Pereira, [2026.12.29 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79df03e3d28752acd97baf54d1f41e4ff01909ae3945c662851b659786365407.png)
+[Contexto 2](../../assets/originals/e370c5ddbb4d0a431c7665bafc69e069e7176734d40a63fc2336c6b74e38e194.png)
+[Contexto 3](../../assets/originals/6d34429748ca787bcde5fbf7365ceacb87be2a1dceb05ac6452ff30e30c3bb6a.png)
+[Contexto 4](../../assets/originals/71d2490870d603a69488a5768e9f8400c241aea65fbc2d26379e6ff9dc81e666.png)
+[Contexto 5](../../assets/originals/170b998b97488b98167e37efa0ea7476f0d9b4aed6f826009bb066b59f88de4c.png)
+[Contexto 6](../../assets/originals/db78ff3f39ad272a7c2bca1795845a4c44df12777391649f4dced61f1abc6a74.png)
+[Contexto 7](../../assets/originals/403ba7613adff487587f46ba3e51ae78fd2303c5ce083dd389e7d01ff03c99d5.png)
+[Contexto 8](../../assets/originals/94c6a3559b990241ad11dd0d7e519e356ebe0482a2b2e251e49ed7e4fca76562.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c56ed8fc3e77b10f54d10fed2dc93516a12e81c5ec11386037fad4994f559d85.png)
+
+```text
+ACAC, [2026.12.29 12:28]
+[ Foto ]
+
+Beatriz, [2026.12.29 12:30]
+[ Foto ]
+
+Salomao, [2026.12.29 12:30]
+bom dia continuam sem resolver meu problema
+
+TIMI Mall — Administrador, [2026.12.29 12:30]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Salomao, [2026.12.29 12:30]
+[ Foto ]
+
+Salomao, [2026.12.29 12:31]
+continua sem permitir levantar
+
+TIMI Mall — Administrador, [2026.12.29 12:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94c6a3559b990241ad11dd0d7e519e356ebe0482a2b2e251e49ed7e4fca76562.png)
+[Contexto 2](../../assets/originals/fa07cdb1eca6b58add9816fec89ca73c805411c0dc0ada310a0e05e6e3ec7585.png)
+[Contexto 3](../../assets/originals/b53ab0bdc6bb93d023a6500bcbda56aa6be44328801ed4dec0f007f25e07908e.png)
+[Contexto 4](../../assets/originals/4c2e1d9625d41a129da51aa5f7e021e08c500326565edd0911bc00ea56d9964d.png)
+[Contexto 5](../../assets/originals/c4185f7e58d7ee8fffaea52e02874129825d2a6eb7ba9197f219f161603166ca.png)
+[Contexto 6](../../assets/originals/6f383e79f846181dee7f5f4b95a9893284adfc5ba9e5d8fcea5935886cd415a0.png)
+[Contexto 7](../../assets/originals/346d2d0132134354255fbbf6dd7221d1e0cac7056488452d1363c0206dbb3369.png)
+[Contexto 8](../../assets/originals/c56ed8fc3e77b10f54d10fed2dc93516a12e81c5ec11386037fad4994f559d85.png)
+
