@@ -1046,3 +1046,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9b04d777855c4759da6899d347a0fcadb1c4f0aa72778fc4b09c0226269ae1f.png)
 [Contexto 8](../../assets/originals/e8aaf6263d1dab4b8f4a3560694ddb02f9a76620ae4f993754614c7d14faa2b8.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/61b0814ab90129d923c643abeb4c3a481ed7fa54b8a6c6210ec08d5b8ab841ed.png)
+
+```text
+Marco, [2026.12.29 21:31]
+[ Foto ]
+
+Ligia, [2026.12.29 21:31]
+esgotado
+
+joao pedro, [2026.12.29 21:31]
+[ Foto ]
+
+António Matias, [2026.12.29 21:31]
+boa noite ✌
+
+hellen, [2026.12.29 21:32]
+[ Foto ]
+
+Wesley, [2026.12.29 21:32]
+obrigado Theodore
+
+hellen, [2026.12.29 21:32]
+Convidei um amigo para t4 e fui recompensada! Obrigada TIMI e theodore.
+
+Neusa, [2026.12.29 21:32]
+boa
+
+Adriano, [2026.12.29 21:32]
+até amanha pessoal
+
+Adriano, [2026.12.29 21:32]
+boa noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6294b1e099981b813bee73bb8972afa01a59530efde0cd8a3d4aa3ed632932cb.png)
+[Contexto 2](../../assets/originals/2238ab7cc4614d8ce791949326820875cd3b8b283860619db741e7d96f4387b3.png)
+[Contexto 3](../../assets/originals/6c0a3267faff1df30ea8fd5a63e4329588f77bcb96edcea72ee0a0ca231054ad.png)
+[Contexto 4](../../assets/originals/0b0d504ba657016e6d798d7a18d240a9490450f546d11b882e13df54b99be1cb.png)
+[Contexto 5](../../assets/originals/5ac65e71cbbdf6ff0df0fd9ec822f926f57807acc0366f850c80d588e6610d6e.png)
+[Contexto 6](../../assets/originals/fec4fd4572a0b36a72ce624f30fd45a07e7ae57625690cf5df29cb613a5f0ea1.png)
+[Contexto 7](../../assets/originals/d1018015d9a4c7e889b8e347eb4030556c1f99e76042ec3917587856b1c643b1.png)
+[Contexto 8](../../assets/originals/61b0814ab90129d923c643abeb4c3a481ed7fa54b8a6c6210ec08d5b8ab841ed.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6bc7198523e6c4519a810ebdb65cb20b84865cbf4cb0c901f3695ff05c6f470d.png)
+
+```text
+Maria Soares, [2026.12.29 21:31]
+[ Foto ]
+
+Jorgedias, [2026.12.29 21:31]
+obrigado boa noite
+
+hellen, [2026.12.29 21:31]
+Obrigada
+
+Josiana, [2026.12.29 21:31]
+boa noite
+
+Gabriela Fernandes, [2026.12.29 21:31]
+Obrigada
+
+Denis Cabral, [2026.12.29 21:31]
+🤑🎉🥳 0,10 Tks!🤑
+ 🤪🤪🤪🤑🎉🥳
+
+Olinda, [2026.12.29 21:31]
+obrigada Sr Theodore
+
+sandra, [2026.12.29 21:31]
+Obrigada 0,03
+
+Agnalda, [2026.12.29 21:31]
+esgotado
+
+Marco, [2026.12.29 21:31]
+[ Foto ]
+
+Ligia, [2026.12.29 21:31]
+esgotado
+
+joao pedro, [2026.12.29 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61b0814ab90129d923c643abeb4c3a481ed7fa54b8a6c6210ec08d5b8ab841ed.png)
+[Contexto 2](../../assets/originals/6f6698b33de4e628331175b2413b87151c9fba82e464ae52f0efc60dacb2c23f.png)
+[Contexto 3](../../assets/originals/50ead758e682e1f4224b26cb41f1529dec7ecb08c9b8d95c89d0e7d9b8441e02.png)
+[Contexto 4](../../assets/originals/2696329d427f0250060b7b89254025b023ec30730de2c61106d23c7e203a4055.png)
+[Contexto 5](../../assets/originals/bdba53e4fc375a608fc0e1047435c2e0785a3dac21da7330e635665fdf29e39f.png)
+[Contexto 6](../../assets/originals/e81ed5c7400b286db1187611b6686b1d3d3e7553a0fc3c3e446412dbb0ee3f2c.png)
+[Contexto 7](../../assets/originals/037e59788e7e5285682dcd5a0b7989d2672880275133149035064c1293d654e3.png)
+[Contexto 8](../../assets/originals/6bc7198523e6c4519a810ebdb65cb20b84865cbf4cb0c901f3695ff05c6f470d.png)
+
