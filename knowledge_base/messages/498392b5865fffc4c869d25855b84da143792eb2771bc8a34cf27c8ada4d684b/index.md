@@ -1642,3 +1642,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/caba560234eab124aa5115a848b0a19d5e762d29114e61fe9bc954779d9b75bd.png)
 [Contexto 8](../../assets/originals/dbd961200b87477198040fd0e36b47fe605eec7c7797f5072e053caedff46057.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b449403ea2c6ee7ce04157333c3696bc192a55d0204b0c6fc6f90fb063ae01cd.png)
+
+```text
+Ferr.:, [2026.12.29 16:43]
+[ Foto ]
+
+Clara, [2026.12.29 16:45]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.29 16:47]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.29 16:47]
+[ Foto ]
+
+Deuza, [2026.12.29 16:51]
+qual senha transação pra saque na timi mal
+
+Infinity, [2026.12.29 16:51]
+Boa tarde Simão 
+Quem é o seu Gestor?
+
+Deuza, [2026.12.29 16:51]
+mall
+
+Infinity, [2026.12.29 16:52]
+O superior então é o Director Jonathan
+
+Simão Soares, [2026.12.29 16:52]
+Como consigo falar com ele?
+
+Infinity, [2026.12.29 16:54]
+Existe pessoas no grupo TIMI 08 que é p grupo geral que são da equipa dele, e peça para transmitir.
+Ou aguarde pelo dia 31 as 20h porque vamos ter reunião com ele.
+
+luiza, [2026.12.29 16:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbd961200b87477198040fd0e36b47fe605eec7c7797f5072e053caedff46057.png)
+[Contexto 2](../../assets/originals/6389d4750bbf9b201be53f302b785666855f5914a07c60491102807ad996275d.png)
+[Contexto 3](../../assets/originals/9cffa49abba60700e091bc8ccb90418f9b7ca492f7b274f237bd5d9b908d6538.png)
+[Contexto 4](../../assets/originals/a06ffb9c0eb9e8d86e5fd8b63a6d0959a8efbb6be2dd555f40134066bf12d1f0.png)
+[Contexto 5](../../assets/originals/276fe40b38534022df02327a1ebb101675e1f26926fb6f4ac70f534e7c34b10a.png)
+[Contexto 6](../../assets/originals/257db45fab9b003889449fe1a56c09ce8932335b7918bd84449e1bc729a6e456.png)
+[Contexto 7](../../assets/originals/b109234c2fdc208ef66486c093f763d25619eb7e814f422660c744d51c5a959f.png)
+[Contexto 8](../../assets/originals/b449403ea2c6ee7ce04157333c3696bc192a55d0204b0c6fc6f90fb063ae01cd.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7edcff3ce2ea64c4ebe862545ebf5f572526d5c6e0d850de252ef21ef9f1a536.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 15:03]
+Por favor, fiquem atentos às informações do grupo. Quando for possível receber e como receber, irei notificar todos.
+
+Salomé, [2026.12.29 15:04]
+Leonor, deve haver aqui um engano, eu não sou administradora do grupo. Não sei responder a isso. Eu também estou a aguardar o meu, assim como tu.
+😉
+
+Marie, [2026.12.29 15:26]
+[ Arquivo : PHOTO-2026-12-29-15-20-37.jpg ]
+
+inara, [2026.12.29 15:52]
+Boa tarde
+
+João Dias, [2026.12.29 15:57]
+[ Arquivo : 4_5881894807780991533.mp4 ]
+
+João Dias, [2026.12.29 15:59]
+[ Arquivo : VID_20261229_155450_947.mp4 ]
+
+João Dias, [2026.12.29 16:00]
+[ Vídeo ]
+
+Alexandre, [2026.12.29 16:07]
+[ Foto ]
+
+Miguel, [2026.12.29 16:25]
+[ Foto ]
+
+Miguel, [2026.12.29 16:25]
+Compra efetuada com sucesso.
+
+Miguel, [2026.12.29 16:25]
+[ Foto ]
+
+Ferr.:, [2026.12.29 16:43]
+[ Foto ]
+
+Clara, [2026.12.29 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf4714aebc580609b556423605ab0e8a8cd14ec4c859b516561939aac7dc2ce9.png)
+[Contexto 2](../../assets/originals/1e57a5fca87d4c8187a267705cd64b057aeabc15c9e0116dec35d36512813b22.png)
+[Contexto 3](../../assets/originals/3d35a9815beec13fc846e1a27559ee17d76d931ca28ae41998acc2639c91250b.png)
+[Contexto 4](../../assets/originals/83be8ca01a0139a1f7afbe64e19a9e1da68960f19fbca8fb4a15003ad521c59b.png)
+[Contexto 5](../../assets/originals/e685a056bd089a49985edb387b250f28293df44ff5ee3715f1c650784629c357.png)
+[Contexto 6](../../assets/originals/c5220fb6ef23de4ec934a17c8abb374c92476913af76c2e1b8c199ae05e62dbe.png)
+[Contexto 7](../../assets/originals/5f3e4f8666cdc63b02abeeae5b48034433f536c5f8c9d0968ec770da2bfc550a.png)
+[Contexto 8](../../assets/originals/7edcff3ce2ea64c4ebe862545ebf5f572526d5c6e0d850de252ef21ef9f1a536.png)
+
