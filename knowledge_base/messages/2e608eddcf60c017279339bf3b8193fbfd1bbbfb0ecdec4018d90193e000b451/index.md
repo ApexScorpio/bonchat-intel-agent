@@ -296,3 +296,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b23b9d7a72b7e6917d9e84f81d6f5176c778c4bd4980a144549c2332808490e5.png)
 [Contexto 8](../../assets/originals/643f43d42f1dd38cc493df7cd453ef0d6553dfdc063374d1a983e191a3c9d8f4.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9390ac767f538c2ef1ab2fd942db7b69bf96043ac29e2fcc06b47c841acf4d6b.png)
+
+```text
+TIMI, [2026.12.29 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:46]
+🎉🎉🎉O agente Paulo, do Brasil, partilha contigo que já levantou um total de 10000 USDT desde que se juntou à TIMI.
+
+TIMI, [2026.12.29 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:47]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+TIMI, [2026.12.29 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:48]
+🛡Vamos aprender juntos com a partilha do nosso parceiro: que tipo de garantias podemos obter ao juntar-nos à TIMI.
+
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+
+TIMI, [2026.12.29 22:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff5921d5753bc776a0a3848261397a90e945b4e851628074f83322d8aba52252.png)
+[Contexto 2](../../assets/originals/b37790642fdb427b6147fdfd1a439aadbad91cb7bce5a6e2411582fd4fa86d8b.png)
+[Contexto 3](../../assets/originals/9f896f6790112503579f4b77f19638bc43c4064e93f39cdc4180fb763f78169d.png)
+[Contexto 4](../../assets/originals/08caf800638b011a839852297709f4b6348055651e6f9bbee44bdc325847ec7c.png)
+[Contexto 5](../../assets/originals/7e55f6a3d9e046a7b7c365aad1c99aa003fd8148dba3ae0ba162c7d1a95391b0.png)
+[Contexto 6](../../assets/originals/4f64c85989d41d1e990cbda7f4ada9183aa3133f0234dff0766281cc627e768b.png)
+[Contexto 7](../../assets/originals/7c1f7600dd1aa645f000939ffcdc49d639deb94f3f35935bc2f52bfc7ecc78d6.png)
+[Contexto 8](../../assets/originals/9390ac767f538c2ef1ab2fd942db7b69bf96043ac29e2fcc06b47c841acf4d6b.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/344b84f5d9f167f6a507d411936d351c45d611e3883b482dde6c15bd423ade49.png)
+
+```text
+TIMI, [2026.12.29 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:42]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.29 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:44]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela promoção a agente de nível 4! 👏
+
+Esperamos também que mais parceiros sejam proativos, procurem melhorar-se constantemente e alcancem novos progressos o mais breve possível! 💪❤️
+
+TIMI, [2026.12.29 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:46]
+🎉🎉🎉O agente Paulo, do Brasil, partilha contigo que já levantou um total de 10000 USDT desde que se juntou à TIMI.
+
+TIMI, [2026.12.29 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:47]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+TIMI, [2026.12.29 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.29 22:48]
+🛡Vamos aprender juntos com a partilha do nosso parceiro: que tipo de garantias podemos obter ao juntar-nos à TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9390ac767f538c2ef1ab2fd942db7b69bf96043ac29e2fcc06b47c841acf4d6b.png)
+[Contexto 2](../../assets/originals/a694b341cafe7542fd634f59224595f4b51c418515b762b4733edcbfeaefa492.png)
+[Contexto 3](../../assets/originals/3e6148109c0ceddbd7ac127d5bbccf2f8d0c0b9054835fcd7937492c4e5df74e.png)
+[Contexto 4](../../assets/originals/4f00246824151fd9adca3ecee86c6f294cb4b6dc200a9b4ba510d428babe1074.png)
+[Contexto 5](../../assets/originals/f095d1662f8e8bb8e42b3a691a638ccf080b7a78b16b606bcee89fda7abb248f.png)
+[Contexto 6](../../assets/originals/5155b2c7133f7f6d081e86383b7c34fb62ee35ca6b516414500fc5673ac2ba7e.png)
+[Contexto 7](../../assets/originals/6a33f4db5c1c1abf78e0d948aeda11d2e6b544ddeac5c59b66d128ad0e25124c.png)
+[Contexto 8](../../assets/originals/344b84f5d9f167f6a507d411936d351c45d611e3883b482dde6c15bd423ade49.png)
+
