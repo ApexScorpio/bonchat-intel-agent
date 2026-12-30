@@ -794,3 +794,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7427fb5724272377dd35ec57d3e6ee7f21290c002318984a526fba650bd76eb8.png)
 [Contexto 8](../../assets/originals/9b2820b0feef6e5d428bd1180c0817d0422246eeea2cf51eef9986b93adfaf8c.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/130b4aeead619001b9276622e023fccaeca11dfa9d4da80af4eea3d18c2a3908.png)
+
+```text
+Gabriel, [2026.12.29 20:35]
+[ Foto ]
+
+Afonso Costa, [2026.12.29 20:45]
+[ Foto ]
+
+Teresa, [2026.12.29 20:55]
+[ Foto ]
+
+Elisângela Gonçalves, [2026.12.29 20:57]
+boa noite
+
+Sirius, [2026.12.29 21:00]
+[ Foto ]
+
+Sirius, [2026.12.29 21:00]
+um projecto mais culminado
+
+marcus, [2026.12.29 21:09]
+A todos ao
+
+TIMI Mall — Administrador, [2026.12.29 21:09]
+Quais são as vantagens da TIMI MALL?
+
+1.Os rendimentos são calculados também aos fins de semana e feriados.
+
+2.Taxa de levantamento: 5%.
+
+3.Não é necessário realizar qualquer operação; não é preciso introduzir o código de verificação todos os dias nem ativar o dispositivo diariamente.
+
+4.O acerto é feito no final do período do projeto, e o utilizador pode levantar o capital e os rendimentos obtidos.
+
+5.Cada compra na TIMI MALL dá oportunidade de obter recompensas de compra e recompensas de recomendação.
+
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra, e ao mesmo tempo A também pode receber 5 recompensas de recomendação.
+
+6.É possível comprar simultaneamente vários produtos diferentes e obter separadamente os dividendos de lucro correspondentes a cada produto.
+
+Francisco, [2026.12.29 21:13]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b2820b0feef6e5d428bd1180c0817d0422246eeea2cf51eef9986b93adfaf8c.png)
+[Contexto 2](../../assets/originals/f82e4ce90cc99b88211be461a3b84d83dcb8e03192ddd1ed2283bf13817a4aa8.png)
+[Contexto 3](../../assets/originals/1ab8958f6176734b2c5a652a77223bd9f668df0daa9e668ea1599ef3515c6e43.png)
+[Contexto 4](../../assets/originals/707dd79d0ad05b9fb0f7fa5c09e6e6c50896895daa496b6b6538de0133e79898.png)
+[Contexto 5](../../assets/originals/c8c85e22059e8fde4908261d8becb7293d99312942432e7172b6f829328d7136.png)
+[Contexto 6](../../assets/originals/65b3a92be5e200f1428f3b0100ef6dc7041ddc9e9836ff09fa548ae56a5e1beb.png)
+[Contexto 7](../../assets/originals/7b2c3fe7411c7ae818e3226b93fb3cdb7ce937f397751ce0a9c201f33d70044e.png)
+[Contexto 8](../../assets/originals/130b4aeead619001b9276622e023fccaeca11dfa9d4da80af4eea3d18c2a3908.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/8e9e2c95425c209f3b773a7590545294dbdf29e786eb2612e1980ce4ff2637b6.png)
+
+```text
+MatildeM, [2026.12.29 20:32]
+[ Foto ]
+
+Maria, [2026.12.29 20:33]
+[ Foto ]
+
+Maria, [2026.12.29 20:33]
+[ Foto ]
+
+Alice, [2026.12.29 20:34]
+[ Foto ]
+
+Gabriel, [2026.12.29 20:35]
+[ Foto ]
+
+Gabriel, [2026.12.29 20:35]
+[ Foto ]
+
+Afonso Costa, [2026.12.29 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/130b4aeead619001b9276622e023fccaeca11dfa9d4da80af4eea3d18c2a3908.png)
+[Contexto 2](../../assets/originals/fe716c7936a39bf5b43dad8d88bb24825efdda5e8107d50b563f42844c0183a7.png)
+[Contexto 3](../../assets/originals/d12932f5c7324d0007dc200055d6aa2e33a358bb7bac95e279dfcaf98a9bfb11.png)
+[Contexto 4](../../assets/originals/ea9a2d48cd8af8469da0606288141f38099cadc9954ee679fa10fdb0c6b8b3e5.png)
+[Contexto 5](../../assets/originals/28625bc1456c922110e113040a301b31f14f20098d3cb7b41d97cf8532369a42.png)
+[Contexto 6](../../assets/originals/5083cb330e5489d450abe0dec440f84f7cd02aa01bf3243a7451f637d3ec46af.png)
+[Contexto 7](../../assets/originals/ccc47d551fd36ef71fcd05f82c9adb71004cf5d5176534d0cdfe3a7b02599839.png)
+[Contexto 8](../../assets/originals/8e9e2c95425c209f3b773a7590545294dbdf29e786eb2612e1980ce4ff2637b6.png)
+
