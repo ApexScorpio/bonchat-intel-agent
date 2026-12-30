@@ -2010,3 +2010,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d5fae3b7c6befcf687d34d45e85e8f4a89aa2bd787b677abfbf94dfec0e88fb7.png)
 [Contexto 8](../../assets/originals/aba7f855328629b884bc54b75ee17a441186cf39130b328df99a973580a9f580.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/2e37d48e2874ca2929736470578bda81060a8c16f2dede5b83478c334b7c9816.png)
+
+```text
+Nàdiia Pinto 🦋, [2026.12.29 21:28]
+[ Foto ]
+
+Angela Sousa, [2026.12.29 21:28]
+48
+
+LenaMoreira, [2026.12.29 21:28]
+[ Foto ]
+
+Sandy, [2026.12.29 21:28]
+carregue na imagem e tem uma seta em baixo. carregue nessa seta para guardar a imagem
+
+Natalya 🌺, [2026.12.29 21:28]
+1.0
+
+Irailde, [2026.12.29 21:28]
+0,84.
+
+Ivonice, [2026.12.29 21:28]
+0.49
+
+Elly, [2026.12.29 21:28]
+o.66
+
+Gustavo henrique, [2026.12.29 21:28]
+0.85
+
+YARA VARELA, [2026.12.29 21:28]
+0.22
+
+Dulce, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aba7f855328629b884bc54b75ee17a441186cf39130b328df99a973580a9f580.png)
+[Contexto 2](../../assets/originals/82e40b12a121e6b01275cc39775e9406096e984161ef96730c5fe3a561fbf455.png)
+[Contexto 3](../../assets/originals/6e1481a68009119c75a1280102de615b5f01c6034f8d85f7e5a57ea8efdbfa59.png)
+[Contexto 4](../../assets/originals/d57b3f3a2c8143466f787f8276449b9fa91ddee17e6480386ae81d4048c7561c.png)
+[Contexto 5](../../assets/originals/6966870dd38dcd2eef4c8fc299b454015a0a6e8327dae297a4403df7859a1eca.png)
+[Contexto 6](../../assets/originals/a031af7e3aa69e7d50451904edfbfca2c65da9cf6de8977c1d673f513937d2de.png)
+[Contexto 7](../../assets/originals/5e5d4ab22f2beab0c770b4efc1f14f4e254c50ae335a4759880046a365c2ea8f.png)
+[Contexto 8](../../assets/originals/2e37d48e2874ca2929736470578bda81060a8c16f2dede5b83478c334b7c9816.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/5a3b7888f227a4315cb7e7f7c274d5d24184a0989313e00592f44da5a2e3cfb6.png)
+
+```text
+lauri, [2026.12.29 21:28]
+0.32
+
+Priscila, [2026.12.29 21:28]
+0,6😔
+
+Marlon BRASIL, [2026.12.29 21:28]
+0,53
+
+António Matias, [2026.12.29 21:28]
+0.20
+
+jhordan, [2026.12.29 21:28]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.29 21:28]
+[ Foto ]
+
+Angela Sousa, [2026.12.29 21:28]
+48
+
+LenaMoreira, [2026.12.29 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b77fd5babf161977a45d18a61dbdad7f4d966eea1df44de9105f8e994bc7c988.png)
+[Contexto 2](../../assets/originals/5cb34b2057579b27037f9950b8bb79f3e2d133d18525d2df4af568cb68110efc.png)
+[Contexto 3](../../assets/originals/d2db9af01de216048427048a8344b7e8a2e03d64988a430220289b65f9b9bf2b.png)
+[Contexto 4](../../assets/originals/23421a24c26472235b5d1a6f16d9a6b673b026997b7e1eb6d1cda3c543e51209.png)
+[Contexto 5](../../assets/originals/fb8341471b620933972ed53288dc881cfd66c3ef9eeab6075813e9631d3ff23e.png)
+[Contexto 6](../../assets/originals/9890c6dcd0783414435f7a3a287145ef9dd05618dfb628fd51673ab326d97573.png)
+[Contexto 7](../../assets/originals/b59d25af1534108a6cc00e21b10b70ac9b1e9a7117b5143882c387867eca2911.png)
+[Contexto 8](../../assets/originals/5a3b7888f227a4315cb7e7f7c274d5d24184a0989313e00592f44da5a2e3cfb6.png)
+
