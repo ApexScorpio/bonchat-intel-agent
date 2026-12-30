@@ -6201,3 +6201,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8376c4a7065ea2e7cebcf09a727e3b0a15127d65f88ccc8cc71be23fbd1ed915.png)
 [Contexto 8](../../assets/originals/2281de6b1925a068fc21206d0176472852947f5d0bf5b1e0cb5a311ddb54fb47.png)
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/414d93f82c2c91fa039a32f8ad3d6acfbb9a79d5bf56857fed81ddc5662257d0.png)
+
+```text
+nunes, [2026.12.29 21:14]
+[ Foto ]
+
+Dália Da Silva, [2026.12.29 21:14]
+0,27
+
+Ketiene, [2026.12.29 21:14]
+Obrigado
+
+Marcelino, [2026.12.29 21:14]
+Boa noite
+
+Sandra sousa, [2026.12.29 21:14]
+021
+
+Gabriela Fernandes, [2026.12.29 21:14]
+Obrigada
+
+Emilina, [2026.12.29 21:14]
+0.47
+
+roxana montes, [2026.12.29 21:14]
+072
+
+Elly, [2026.12.29 21:14]
+Obrigada
+
+nunes, [2026.12.29 21:14]
+Obrigado Teodoro
+
+Regivaldo, [2026.12.29 21:14]
+0.96 obg Theodore
+
+Adaisa, [2026.12.29 21:14]
+obrigado
+
+Suely Domingues, [2026.12.29 21:14]
+obrigado
+
+Neusa, [2026.12.29 21:14]
+032
+
+Irailde, [2026.12.29 21:14]
+0.96
+
+Denny, [2026.12.29 21:14]
+317020
+
+nuñez, [2026.12.29 21:14]
+Obrigada
+
+rosa, [2026.12.29 21:14]
+0.12
+
+Neusa, [2026.12.29 21:14]
+0,32
+
+Vale, [2026.12.29 21:14]
+obrigada
+
+Odália, [2026.12.29 21:14]
+I 003
+
+Emerson, [2026.12.29 21:14]
+Muito rápido esse codigo
+
+renato, [2026.12.29 21:14]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2281de6b1925a068fc21206d0176472852947f5d0bf5b1e0cb5a311ddb54fb47.png)
+[Contexto 2](../../assets/originals/429b9473b08de8349a9cbb5d3cd8a25291e7a63d51a57f7e2f339a46705e86d9.png)
+[Contexto 3](../../assets/originals/ece99ee7b3decee771f47ce609ebc914de1a1b67ce21e924baa899cf111100ba.png)
+[Contexto 4](../../assets/originals/aacfa1e9eeda252e189f468a917a748073cc6e8f3bb098a8a001fead13146877.png)
+[Contexto 5](../../assets/originals/150eae218fb54ddc61c91f4fc8ca65012dd78eab610ced089dc27570420d6d62.png)
+[Contexto 6](../../assets/originals/cb9f6bddeb01e9a86d396fffa010b401a959e3193dba663e188b0d41ba9d7c52.png)
+[Contexto 7](../../assets/originals/80d57e117515bc53faf1ee66b7f2f310eebbfd470b35a7402ade560c68a6ca08.png)
+[Contexto 8](../../assets/originals/414d93f82c2c91fa039a32f8ad3d6acfbb9a79d5bf56857fed81ddc5662257d0.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/b1f8ae9ae25837966b7c688d94ce88af28c022348a200bacf4d093547a4810e8.png)
+
+```text
+Carlos Sousa, [2026.12.29 21:13]
+0.83
+
+raniely, [2026.12.29 21:13]
+0.82
+
+susana, [2026.12.29 21:13]
+0,20
+
+Freitas, [2026.12.29 21:13]
+0.66:(
+
+Ligia, [2026.12.29 21:13]
+0.4
+
+Andre Azevedo, [2026.12.29 21:13]
+1.25
+
+Nezinho_fonseca, [2026.12.29 21:14]
+Esgotou rápido
+
+Odália, [2026.12.29 21:14]
+Quero também u. Deste carro
+
+Andrea Bispo, [2026.12.29 21:14]
+0.56 , Obrigado!🙏
+
+Williams, [2026.12.29 21:14]
+0,42
+
+maria quintinhas, [2026.12.29 21:14]
+esgotado
+
+nunes, [2026.12.29 21:14]
+[ Foto ]
+
+Dália Da Silva, [2026.12.29 21:14]
+0,27
+
+Ketiene, [2026.12.29 21:14]
+Obrigado
+
+Marcelino, [2026.12.29 21:14]
+Boa noite
+
+Sandra sousa, [2026.12.29 21:14]
+021
+
+Gabriela Fernandes, [2026.12.29 21:14]
+Obrigada
+
+Emilina, [2026.12.29 21:14]
+0.47
+
+roxana montes, [2026.12.29 21:14]
+072
+
+Elly, [2026.12.29 21:14]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c06abf8abc3df9699661861ed44da4f3e46f3b39f07edd0a86c50b1eb06756e4.png)
+[Contexto 2](../../assets/originals/02ee84ceacad5201205c0c9a2860661b7f860c4a410c669ec0c95b3246a20e55.png)
+[Contexto 3](../../assets/originals/baa4e1acd71be12cf1da28e5a6bc1ac5abf5a5f1c58386f60539600882ab088c.png)
+[Contexto 4](../../assets/originals/cce6d24945d045de1ce68d0a9d114504f752dc1f2bc2956836d6d405bfa03a84.png)
+[Contexto 5](../../assets/originals/3e3fef1b8561562c840bf9eac931a36d957c87efbcd7021474e4bfee6af0c216.png)
+[Contexto 6](../../assets/originals/83d3d452a6bc5dbb35751e08bf70ea4ea1a51eaaf43f6c37089c65c37ed0a0f4.png)
+[Contexto 7](../../assets/originals/d1c3d667fd54856a6590bd6a4d1a6552a8f4872d059715816f8850d261dd94d2.png)
+[Contexto 8](../../assets/originals/b1f8ae9ae25837966b7c688d94ce88af28c022348a200bacf4d093547a4810e8.png)
+
