@@ -1173,3 +1173,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d588105a6bebeffa8566f93d528eaa69bc55530804407ac56eee6751052d2039.png)
 [Contexto 8](../../assets/originals/617216637900217555f845fac1ed822cf3f71fc431311339df65c324a42106c4.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/4698fa99980611bc54a2e7ba4162f097233623945a8ab47380194b1bec33d6dc.png)
+
+```text
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/617216637900217555f845fac1ed822cf3f71fc431311339df65c324a42106c4.png)
+[Contexto 2](../../assets/originals/f2f559192f59b9ba7b16cfb5e2d995edb84d9aa976607371184ff8f98bf45e10.png)
+[Contexto 3](../../assets/originals/0ab2c6d6588aad98855d5eebc05a3bbee5e195db0a2ba8693d0e17ae235a0d5f.png)
+[Contexto 4](../../assets/originals/466dc85f1c8e850c061e3fa238f27c606e9e81eb11dc23c0282d7c92c570c87a.png)
+[Contexto 5](../../assets/originals/371d56cfb0a73ba5caae789487be313fc97beb53fe94ce5dd1e586f00481b735.png)
+[Contexto 6](../../assets/originals/27785f0a6e471a4edd5485a6ddca48758d76b8edc749217ed6a6fd6a57345319.png)
+[Contexto 7](../../assets/originals/6b47a35c3f547b200ba8434d6af282dabf3482c2f506c6ff6cc0957c34f7761d.png)
+[Contexto 8](../../assets/originals/4698fa99980611bc54a2e7ba4162f097233623945a8ab47380194b1bec33d6dc.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/017c6d48757ad47fc4d8c6017cf8ee9f8268a41d0cb9cddd1a47fcffca541360.png)
+
+```text
+Eliana, [2026.12.29 20:24]
+[ Foto ]
+
+Eliana, [2026.12.29 20:25]
+[ Foto ]
+
+Eliana, [2026.12.29 20:25]
+[ Foto ]
+
+Eliana, [2026.12.29 20:25]
+obrigada Alexey pelas recompensas
+
+Eliana, [2026.12.29 20:25]
+Hoje quero agradecer a Timi e ao gestor Alexey por todo o carinho com cada parceiro.
+Neste Natal  fomos todos abraçados com um gesto muito lindo que a Timi oferece aos seus colaboradores.
+Que possamos todos juntos abraçar esse projeto e desenvolver cada vez mais, com parceiros dedicado e disposto a crescer e fazer da Timi uma oportunidade expandida a mais pessoas e nessa jornada sigo apoiando ao nosso melhor gestor @Alexey e conquistar ao título e prêmio de melhor gestor do ano 🏆🎁🚀💎👏🏻👏🏻
+
+Eliana, [2026.12.29 20:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+
+Fábio Dias, [2026.12.29 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4698fa99980611bc54a2e7ba4162f097233623945a8ab47380194b1bec33d6dc.png)
+[Contexto 2](../../assets/originals/6eee5cbc4a96cc7f55c32cc23c3873e8931ca5885b96bcb61eb5eb5d1a1e7928.png)
+[Contexto 3](../../assets/originals/14d369091e28107d1e9bd9673192d744da3e22395c6f902c3e4501e177d378ff.png)
+[Contexto 4](../../assets/originals/062380566b300333d40a876758966cdafdb061cb6630221bdf7bf969fa29456b.png)
+[Contexto 5](../../assets/originals/d4c2501e0eb1c4f2c59270d2335c7c7946e887fcb11d682ab7c4a0d8ea9d3418.png)
+[Contexto 6](../../assets/originals/2fd3af184dfc90730a64d01517fb75554a8136e24db3abfd1b0e501567855156.png)
+[Contexto 7](../../assets/originals/27e09b4b9c687046542bfb2b74809b636d79c130a5beed02b3bced1547718fda.png)
+[Contexto 8](../../assets/originals/017c6d48757ad47fc4d8c6017cf8ee9f8268a41d0cb9cddd1a47fcffca541360.png)
+
