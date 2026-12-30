@@ -1748,3 +1748,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4b53e9a5d566e1acc35655668a4aef87d546e4f57477965c9789bb4ad6ec430.png)
 [Contexto 8](../../assets/originals/9af4aa29ee1f4945608444c0690d05bbf0ce5cd0888b90ffede9f63aaaa3a2aa.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/3c5b0c68ca09952f35f69374701f1ebe52b4235f4105beb1c002993651527923.png)
+
+```text
+RICKI PIRI, [2026.12.29 14:57]
+[ Foto ]
+
+RICKI PIRI, [2026.12.29 14:57]
+[ Foto ]
+
+Maria Vani, [2026.12.29 15:02]
+Olá a todos, sou a Maria.
+
+Hoje recrutei com sucesso o 5.º membro e subi a Elite S!
+
+Já recebi uma recompensa de 300 USDT do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa Elite S.
+
+💰 Total da recompensa desta vez: 780 USDT!
+
+Obrigada ao meu convidador Cida e ao gestor Theodore! Vou continuar a esforçar-me para liderar a equipa e crescer juntos! 👏
+
+TIMI, [2026.12.29 15:13]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.29 15:13]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+cida, [2026.12.29 15:14]
+E nois parabéns
+
+Fernando, [2026.12.29 15:20]
+[ Foto ]
+
+Antonieta, [2026.12.29 15:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9af4aa29ee1f4945608444c0690d05bbf0ce5cd0888b90ffede9f63aaaa3a2aa.png)
+[Contexto 2](../../assets/originals/747596f111969052f2d13268c48c8e8e2e4202ed69afef89e68c794ba0f26f2b.png)
+[Contexto 3](../../assets/originals/d8e2689b8fa3209e4042e55a6ea0bf41e5c77eca642f134d0a5ca10877803985.png)
+[Contexto 4](../../assets/originals/5c8ac1bbedbc62432711f8292cb6b2ba1b7be997db5c7af949e81a94f3c454ff.png)
+[Contexto 5](../../assets/originals/16c7b49a6bfd7260b942c27a76f0441fa4bd97c33553ffa871fa90d28056b8f2.png)
+[Contexto 6](../../assets/originals/4259e6c3ee1cac7bee8b5a4d6324a41091c59ea0874807aa74194fe870069313.png)
+[Contexto 7](../../assets/originals/170648d174d27ce568b2c10fa3674e766a89e69da1104c205cfe2a6a1428c165.png)
+[Contexto 8](../../assets/originals/3c5b0c68ca09952f35f69374701f1ebe52b4235f4105beb1c002993651527923.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/23de490f2528e623632bb11928b12b8af0cebc13cb409cab4891c9d0c3ec3288.png)
+
+```text
+keliane, [2026.12.29 14:42]
+[ Foto ]
+
+keliane, [2026.12.29 14:42]
+[ Vídeo ]
+
+Antonieta, [2026.12.29 14:48]
+Parabéns amiga 🎉❣️
+
+Fernando, [2026.12.29 14:51]
+😎👏👏👏
+
+Fernando, [2026.12.29 14:51]
+[ Foto ]
+
+Ferr.:, [2026.12.29 14:55]
+[ Foto ]
+
+RICKI PIRI, [2026.12.29 14:57]
+[ Foto ]
+
+RICKI PIRI, [2026.12.29 14:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c5b0c68ca09952f35f69374701f1ebe52b4235f4105beb1c002993651527923.png)
+[Contexto 2](../../assets/originals/1c82064c319014bf456a56220bf7c9b244de05439945c372351c7bd987cb7ca7.png)
+[Contexto 3](../../assets/originals/469d2d11e46a8673e83929aa56e8677d45b28cde905b9f1a82771dcf87ce264e.png)
+[Contexto 4](../../assets/originals/3497999ec970d7b50e63cef36f7825d2ae86dbf638cab36675835517ebf0bd54.png)
+[Contexto 5](../../assets/originals/c5e3a7788843ee9acd2917e9529e31e678a0b2e4063cfe7166642b1813941b1f.png)
+[Contexto 6](../../assets/originals/d717d488a1449660359cc1075a3d9c6126a73a7848f47e8e3a9a245b87656898.png)
+[Contexto 7](../../assets/originals/53951b5a1709c04daf377bfcddd2226764caa793bcdc86aa35c3efe1d1612c4c.png)
+[Contexto 8](../../assets/originals/23de490f2528e623632bb11928b12b8af0cebc13cb409cab4891c9d0c3ec3288.png)
+
