@@ -4502,3 +4502,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/585edc602ef31e46a02947351aeedf3f945264ec1ba575566731833d9eba3d1a.png)
 [Contexto 8](../../assets/originals/6c3d0bae8fc7d8177f3e2a962bbfcc7b7d4801462a3a9025958db9abc00182ac.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/b2fe751cc4e612c82729722ad8d80265a3b4c177bf7b8aa2d1932e2232295da3.png)
+
+```text
+Issac Velozo, [2026.12.29 21:22]
+[ Foto ]
+
+Ivonice, [2026.12.29 21:22]
+[ Foto ]
+
+Ivonice, [2026.12.29 21:23]
+[ Foto ]
+
+Aline, [2026.12.29 21:23]
+Um dente novo 😳😳😂😂
+
+Telma Queiroz, [2026.12.29 21:23]
+[ Arquivo : IMG_4612.PNG ]
+
+Williams, [2026.12.29 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c3d0bae8fc7d8177f3e2a962bbfcc7b7d4801462a3a9025958db9abc00182ac.png)
+[Contexto 2](../../assets/originals/c07c691e7e3e5ec53cc11d32db77999851c7deaf1e767bf1d96fd458f63ae629.png)
+[Contexto 3](../../assets/originals/d4bfff39a0d5d057b4d9185b4c064de4280da2467fda23086fa4cecb90c506ad.png)
+[Contexto 4](../../assets/originals/d0ef9850726b810ce60a96febb366eec321b1613b2cae040a8a38126fedc72f9.png)
+[Contexto 5](../../assets/originals/4e60cfa2e211de595c3f8ee0dc89b4574a93dc4453a6ae4fbf6f5734619f54ab.png)
+[Contexto 6](../../assets/originals/6a963552c16ff8d1a1b4ccce1cffe00f974bab0999eff3f39a2f6f9bc94b0444.png)
+[Contexto 7](../../assets/originals/62b1d3741e22e5ac347d4512a7509c01745015435317c3ce35b6108fa041de87.png)
+[Contexto 8](../../assets/originals/b2fe751cc4e612c82729722ad8d80265a3b4c177bf7b8aa2d1932e2232295da3.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/a10010a78961afc776d622ee430a609393cb93b0e2c3a7b1edc14b5d7005da45.png)
+
+```text
+Mena, [2026.12.29 21:22]
+no meu telemóvel o ecrã fica preto 😔😔😔😭😭😭
+
+Andreia Marques, [2026.12.29 21:22]
+[ Foto ]
+
+Andreia Marques, [2026.12.29 21:22]
+[ Foto ]
+
+Issac Velozo, [2026.12.29 21:22]
+[ Foto ]
+
+Ivonice, [2026.12.29 21:22]
+[ Foto ]
+
+Ivonice, [2026.12.29 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2fe751cc4e612c82729722ad8d80265a3b4c177bf7b8aa2d1932e2232295da3.png)
+[Contexto 2](../../assets/originals/2dc1915e071d3cddf637a9414b72970da2b62d7f4d54f01f82161febc64e17ba.png)
+[Contexto 3](../../assets/originals/eef5363fe7eca37b99fbb4e01bffa9f3edd9ca26b3ce9cfc962f010b195607a3.png)
+[Contexto 4](../../assets/originals/e2f0681b87ba74fc5359836d8e25ba5ae5e1fffc6d451e66fb1998a5854a0325.png)
+[Contexto 5](../../assets/originals/4dc0c2f96b0849dbd77a32839e33546dcb85b63b48285a11f03e3c596361aa1f.png)
+[Contexto 6](../../assets/originals/533a09170e69c9712c476f5a3b38aa9dc2ce475668ad8c5e828d01705ac9b389.png)
+[Contexto 7](../../assets/originals/ad69fac03d1efa46153e261de324d4061c352234d4b08aaefe2ceb86fd64d6ca.png)
+[Contexto 8](../../assets/originals/7489f27ee92ce307421d13c7d644301b29f1603709993422423372edfcf2c71d.png)
+[Contexto 9](../../assets/originals/12c4ad862dba3338bfde161df4961cc0ab2b657c1f9018a1e870fac2a6a7db16.png)
+[Contexto 10](../../assets/originals/a10010a78961afc776d622ee430a609393cb93b0e2c3a7b1edc14b5d7005da45.png)
+
