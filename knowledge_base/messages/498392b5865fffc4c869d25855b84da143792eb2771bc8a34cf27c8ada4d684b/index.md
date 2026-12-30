@@ -2169,3 +2169,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b14e4512777ed79e960295521e04ceeb53bca9faa36f0084ad48916acf74b80.png)
 [Contexto 8](../../assets/originals/e91c9abd955ed5c65f8f4d4b73662c896c6f309a180f91a2d975fef958fab071.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/7fcc87123fd2e2f4690c80aa5e50b9db07049657b2693794ea4ec4ce1d4bb26d.png)
+
+```text
+María, [2026.12.29 12:12]
+[ Foto ]
+
+María, [2026.12.29 12:12]
+[ Foto ]
+
+Doriel, [2026.12.29 12:14]
+Quando o meu cartão Black vai chegar aqui no Brasil no meu endereço?
+
+Francisco, [2026.12.29 12:14]
+[ Foto ]
+
+keven_dodoi, [2026.12.29 12:15]
+Boa galera
+
+Emília, [2026.12.29 12:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:16]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 64.23 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Emília, [2026.12.29 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e91c9abd955ed5c65f8f4d4b73662c896c6f309a180f91a2d975fef958fab071.png)
+[Contexto 2](../../assets/originals/a4c2a1ba3be9e76167dff2c5ba6f705f178e4338e8ca2a7c1175ac42cba1f1ee.png)
+[Contexto 3](../../assets/originals/31220df86c176815710898196970c30b40602ae2c2f49c81c71eadc7e0c5e2f1.png)
+[Contexto 4](../../assets/originals/a164d255186d63fab559594aab82e4a5b8888a892d8a654016e74a002f087a07.png)
+[Contexto 5](../../assets/originals/f4f1d5b542b7fe9de05cabf59cc2273e64bdb6b3bfc8489971ea7a3759a4da16.png)
+[Contexto 6](../../assets/originals/6ea69ef2a64ecc4f15867645d6e517a0b9ec6d13110102504a9e1740baab8823.png)
+[Contexto 7](../../assets/originals/462b65163d15b6dcf9549d23ee343771ff43a92cadabe275ad2c548131d905e7.png)
+[Contexto 8](../../assets/originals/7fcc87123fd2e2f4690c80aa5e50b9db07049657b2693794ea4ec4ce1d4bb26d.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/47e70f35f3a372357e5bb3615d58761bca2e9f8d767437ca37d7b592847b6d24.png)
+
+```text
+A.D, [2026.12.29 12:09]
+[ Foto ]
+
+Infinity, [2026.12.29 12:10]
+Olá Nelson, já verificou se os seus pontos estão repostos?
+
+TIMI Mall — Administrador, [2026.12.29 12:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:11]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 51.68 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+María, [2026.12.29 12:12]
+[ Foto ]
+
+María, [2026.12.29 12:12]
+[ Foto ]
+
+María, [2026.12.29 12:12]
+[ Foto ]
+
+María, [2026.12.29 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fcc87123fd2e2f4690c80aa5e50b9db07049657b2693794ea4ec4ce1d4bb26d.png)
+[Contexto 2](../../assets/originals/df4689c41c64c543ef100ce6c47611d6e1b95c45dd3f3227d20daadab3df317e.png)
+[Contexto 3](../../assets/originals/dc84951e760f089f59e1aeab6257e9d16ae7b3e3d83cbf78aeed1be0fe75168c.png)
+[Contexto 4](../../assets/originals/03069dd8c12eb84fdbf4d9f5dd70a6ccc754f0acc8dc8862640eadeb0d6ecbd9.png)
+[Contexto 5](../../assets/originals/6951d9c89aae17ec47be89cadd453dc4895671cd8ebce0e4cb892d9525864e35.png)
+[Contexto 6](../../assets/originals/4ba6ef4165248e92c9a1cb9ec8670760b74bcf3670d746a65c6ca44f9e509c8e.png)
+[Contexto 7](../../assets/originals/eb34f95ef2e61e2cf006796cd50f962cd766d45aeefc042f7fb8da0c19af6d96.png)
+[Contexto 8](../../assets/originals/47e70f35f3a372357e5bb3615d58761bca2e9f8d767437ca37d7b592847b6d24.png)
+
