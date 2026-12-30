@@ -4664,3 +4664,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1d7f222b49efd50b51a638f1a6bcf2698d322db43ef9bed3bcac6612372f5c0f.png)
 [Contexto 8](../../assets/originals/1dd4b9b2cc85e21f88e25b9ddb6b55867a8dcfb861b7d381c3e254f469874bb2.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/e4639ad92292b45d9f8e9544da80eb36a963638906cf7062c0a09930f48f2914.png)
+
+```text
+Tiago, [2026.12.29 20:42]
+[ Foto ]
+
+Gleicy mello, [2026.12.29 20:42]
+Boa noite
+
+Edgar, [2026.12.29 20:42]
+então tem de se bloquear muita gente
+
+Aguiar, [2026.12.29 20:42]
+Boa noite
+
+Gleicy mello, [2026.12.29 20:42]
+que horas é a reunião
+
+Edgar, [2026.12.29 20:42]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:43]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Tiago, [2026.12.29 20:43]
+Os 100 USDT já estão prontos. Convidei um amigo para participar na experiência do equipamento T4.
+
+Edgar, [2026.12.29 20:43]
+vou ter de começar a escrever em marroquino,italiano,francês pra ver se entendem
+
+Rosete, [2026.12.29 20:43]
+Elgar porque sao abusadores  todos avisam e continuam abusar
+
+Gleicy mello, [2026.12.29 20:44]
+ok começou a reunião ja
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd0ff354e83f81db9754d0396d344721cf8b63ff17a96f1d8fd52fa3b8186552.png)
+[Contexto 2](../../assets/originals/7e69feb1577ce03b04dd24fd9b936b589d518df1409675878291a1fa2771ba51.png)
+[Contexto 3](../../assets/originals/6ea0ded78b7b8aaa033d9d49496ca7d9ac2da5736f8aae98d9db2351c80325d0.png)
+[Contexto 4](../../assets/originals/3e11d09e1044c98f3edd7adc456be57bd863bd1f103bd494995e9882a72c4235.png)
+[Contexto 5](../../assets/originals/40cf5799e3f30f4c03e4ee0f384b241054499090950e7e804762b25013c76138.png)
+[Contexto 6](../../assets/originals/92d44650752c5b5039f20883160dd992abe11a4bdd2fa779b37a3e7e1e0f4fbf.png)
+[Contexto 7](../../assets/originals/f988177cda1bc983fdc00b371ac2bcd840b42e69ee5fd765851a27c2a30dd25d.png)
+[Contexto 8](../../assets/originals/e4639ad92292b45d9f8e9544da80eb36a963638906cf7062c0a09930f48f2914.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/aaa9de7fd4f7108c76173e496fb0a0aa910bf8d7fa6aa156c7e3645cdb2b2deb.png)
+
+```text
+Andrea Bispo, [2026.12.29 20:41]
+[ Foto ]
+
+TIMI, [2026.12.29 20:42]
+[ Vídeo ]
+
+Rosete, [2026.12.29 20:42]
+Eu ca bloqueio as pessoas  abusadoras  assim fica menos
+
+TIMI, [2026.12.29 20:42]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Alfredo!
+
+Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+
+Tiago, [2026.12.29 20:42]
+[ Foto ]
+
+Gleicy mello, [2026.12.29 20:42]
+Boa noite
+
+Edgar, [2026.12.29 20:42]
+então tem de se bloquear muita gente
+
+Aguiar, [2026.12.29 20:42]
+Boa noite
+
+Gleicy mello, [2026.12.29 20:42]
+que horas é a reunião
+
+Edgar, [2026.12.29 20:42]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4639ad92292b45d9f8e9544da80eb36a963638906cf7062c0a09930f48f2914.png)
+[Contexto 2](../../assets/originals/6f326f8b443964d7e6b4dd476c6c330d86e1d19058e6fe6d85b2b8aa3839e6b1.png)
+[Contexto 3](../../assets/originals/36e99af82aa3d681f9de2c387b21fb535c48624bf18180cabab9ff4167348158.png)
+[Contexto 4](../../assets/originals/ca7b2dd2a987f90140001a7c284626e8da587b6be66ca0974de2511de1461e39.png)
+[Contexto 5](../../assets/originals/e8af2e285b27f5efd1e5bea40d1f7de3d8777a471e2ef9a65f1d13c91942a977.png)
+[Contexto 6](../../assets/originals/3cd547542688cd22d3c723f6a7bc4965ff286efd792d722b4b17db0f000d8a32.png)
+[Contexto 7](../../assets/originals/360e81dbe87a01291de80c3c73911353e046d9a428685e62d9453a49b50175e3.png)
+[Contexto 8](../../assets/originals/aaa9de7fd4f7108c76173e496fb0a0aa910bf8d7fa6aa156c7e3645cdb2b2deb.png)
+
