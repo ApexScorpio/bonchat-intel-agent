@@ -1,0 +1,86 @@
+{
+  "raw_text": "Theodore, [2026.12.29 23:13]\r\n[ Vídeo ]\r\n\r\nTheodore, [2026.12.29 23:13]\r\n[ Vídeo ]\r\n\r\nTheodore, [2026.12.29 23:14]\r\n[ Vídeo ]\r\n\r\nTheodore, [2026.12.29 23:15]\r\nNovo ano, além do desenvolvimento da equipa, também podem definir uma meta desafiadora que vos dê mais motivação! Seja carro, telemóvel, relógio ou ouro, digam-me. Com base na situação atual da vossa equipa, vou criar uma meta personalizada para vos ajudar a conquistar o prémio que desejam. Não fiquem só com inveja dos outros — dêem também a vocês próprios a oportunidade de lutar por aquilo que querem! 🎁",
+  "raw_sha256": "9914cae1688df44a07550210c17d1eaa2af2d277c68aa97d683f52839e2d3136",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-29",
+      "time": "23:13",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-29",
+      "time": "23:13",
+      "offset": 43
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-29",
+      "time": "23:14",
+      "offset": 86
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-29",
+      "time": "23:15",
+      "offset": 129
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    722,
+    670
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-30T02:02:59.627048",
+  "clipboard_owner_pid": 42908,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.2825977000175044,
+      "frame_hash": "d1cbb703861fb5c9f3cc6555e645c6cff139b78b981e59724cfea79b3408acf2"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.8695005000336096,
+  "elapsed_seconds": 5.352102400036529,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4fc0a7d81084047155323a99b1135c1f4c89fbd7f34e160bfcece2f0d53afe1e",
+    "after_sha256": "4fc0a7d81084047155323a99b1135c1f4c89fbd7f34e160bfcece2f0d53afe1e"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "d1cbb703861fb5c9f3cc6555e645c6cff139b78b981e59724cfea79b3408acf2",
+      "original_sha256": "f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a"
+    }
+  ],
+  "frame_hash": "d1cbb703861fb5c9f3cc6555e645c6cff139b78b981e59724cfea79b3408acf2",
+  "original_sha256": "f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a",
+  "scan_key": "fd48f2f2202e34128b8a1901d6bf5aee2a12694bb131ac9021368de039bdd74f",
+  "block_id": "773564304a2324609ba8ede27d4dfb66d2308c4aafcae5415f2e302b798b70d6",
+  "inherited_from_scan": "d02ddc971611e030b231bf04ba6a3b656d8fa428064a30ede1b5760e6d0dfcd5",
+  "context_images": [
+    {
+      "frame_hash": "d1cbb703861fb5c9f3cc6555e645c6cff139b78b981e59724cfea79b3408acf2",
+      "original_sha256": "f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a",
+      "image": "knowledge_base/assets/originals/f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a.png",
+  "context_image_kind": "conversation_screenshot"
+}

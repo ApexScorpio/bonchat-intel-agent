@@ -1,0 +1,277 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a.png)
+
+```text
+Theodore, [2026.12.29 23:13]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:13]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:14]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:15]
+Novo ano, além do desenvolvimento da equipa, também podem definir uma meta desafiadora que vos dê mais motivação! Seja carro, telemóvel, relógio ou ouro, digam-me. Com base na situação atual da vossa equipa, vou criar uma meta personalizada para vos ajudar a conquistar o prémio que desejam. Não fiquem só com inveja dos outros — dêem também a vocês próprios a oportunidade de lutar por aquilo que querem! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/69dc422f836857f2a1bf843ad353d022149d57d583720819fa0f927daac22da5.png)
+
+```text
+Theodore, [2026.12.29 23:08]
+João
+Pedro
+Miguel
+Tiago
+Ricardo
+Nuno
+Bruno
+Filipe
+Duarte
+Gonçalo
+Diogo
+Rui
+Vasco
+Afonso
+Henrique
+Tomás
+Maria
+Ana
+Beatriz
+Inês
+Catarina
+Mariana
+Sofia
+Rita
+Leonor
+Matilde
+Carolina
+Joana
+Teresa
+Luísa
+Francisca
+Margarida
+
+Theodore, [2026.12.29 23:08]
+🎉 Parabéns aos membros premiados acima!
+
+Conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+
+Theodore, [2026.12.29 23:13]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:13]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:14]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:15]
+Novo ano, além do desenvolvimento da equipa, também podem definir uma meta desafiadora que vos dê mais motivação! Seja carro, telemóvel, relógio ou ouro, digam-me. Com base na situação atual da vossa equipa, vou criar uma meta personalizada para vos ajudar a conquistar o prémio que desejam. Não fiquem só com inveja dos outros — dêem também a vocês próprios a oportunidade de lutar por aquilo que querem! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f931c5e86c5aa3c2c15ef735e887a4f75a79972f37545aada8c95930e506150a.png)
+[Contexto 2](../../assets/originals/f0310b619a1000c59edf96b3d3157e21b5d23bbde4fea23fed023373be943830.png)
+[Contexto 3](../../assets/originals/d6eed042731ea82b2a04589f0c1c0ffc1d6a1fb42844f96e05536fde88bad967.png)
+[Contexto 4](../../assets/originals/6f425be6127549f743cdb0bf8f318dbad8d19919e8e44c69692b42e824f637b2.png)
+[Contexto 5](../../assets/originals/00c5aa12a6f63383a32c0d42ae1b4976119a74b0e288b413cce827e5443c097b.png)
+[Contexto 6](../../assets/originals/0103b82c506757f769dabdcefb45ef04483d4c437213ddac56ff165133219aef.png)
+[Contexto 7](../../assets/originals/ab5057974163fa50a768c7ad46304d098e10b38a3b26e65557bf566c5469f8ff.png)
+[Contexto 8](../../assets/originals/69dc422f836857f2a1bf843ad353d022149d57d583720819fa0f927daac22da5.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/48b943211cfe4f769e353e544db6992d548d0883b0e1de95c669454fed83507e.png)
+
+```text
+Theodore, [2026.12.29 23:08]
+🎉 Boas notícias sobre o Prémio Elite TIMI e o Prémio de Apoio à Equipa!
+
+Parabéns calorosos aos parceiros excelentes que hoje receberam o Prémio Elite e o Prémio de Apoio à Equipa! 👏 Vocês agiram ativamente no desenvolvimento da equipa, tiveram resultados excelentes, cumpriram as condições de promoção e conquistaram o vosso próprio reconhecimento e recompensa!
+
+🏆 Prémio Elite Elite SS
+Hoje, 36  parceiros receberam o Prémio Elite Elite SS, cada um recebeu 1000 USDT!
+
+🎁 Prémio de Apoio Elite SS
+36  parceiros receberam o Prémio de Apoio à Equipa, cada um pode receber 500 USDT, acumulando até um máximo de 2500 USDT!
+
+🌟 Prémio Elite Elite S
+Hoje, 18  parceiros receberam o Prémio Elite Elite S, cada um recebeu 200 USDT!
+
+🎁 Prémio de Apoio à Equipa Elite S
+Por cada ajuda no desenvolvimento de uma equipa L1 direta até 5 pessoas, pode receber 200 USDT de prémio de apoio, acumulando até um máximo de 1000 USDT!
+
+👏 Mais uma vez, parabéns a todos os parceiros premiados! Cada prémio é o testemunho do esforço e dos resultados da equipa. Espero que continuem a agir ativamente, a liderar a equipa no crescimento conjunto, a formar mais novos talentos excelentes e, no desenvolvimento seguinte, a lutar por melhores resultados, mais honras e recompensas! 🚀
+
+Theodore, [2026.12.29 23:08]
+João
+Pedro
+Miguel
+Tiago
+Ricardo
+Nuno
+Bruno
+Filipe
+Duarte
+Gonçalo
+Diogo
+Rui
+Vasco
+Afonso
+Henrique
+Tomás
+Maria
+Ana
+Beatriz
+Inês
+Catarina
+Mariana
+Sofia
+Rita
+Leonor
+Matilde
+Carolina
+Joana
+Teresa
+Luísa
+Francisca
+Margarida
+
+Theodore, [2026.12.29 23:08]
+🎉 Parabéns aos membros premiados acima!
+
+Conseguiram convidar mais de 10 novos membros, cada um deles recarregou 100 dólares e registou-se para experimentar os produtos da empresa, e alguns até subiram a agente de nível 1. Muito bem!
+
+Lembrem-se de avisar os novos membros: ao fim de semana também podem ativar o equipamento e fazer levantamentos normalmente, o dinheiro deve chegar à conta em cerca de 30 minutos.
+
+Para incentivar todos a desenvolverem a equipa, vou dar pessoalmente um bónus de 200 dólares a cada um dos membros acima. Contactem-me por mensagem privada amanhã para receber.
+
+Espero que os outros membros sigam o exemplo deles, ajam ativamente, convidem novos parceiros e alcancem o objetivo o mais rápido possível para receberem também o seu prémio! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69dc422f836857f2a1bf843ad353d022149d57d583720819fa0f927daac22da5.png)
+[Contexto 2](../../assets/originals/5321a7a2971f9c964571e129b0e7294694c63ab4b92db4a42bfcf7b70bc7fe61.png)
+[Contexto 3](../../assets/originals/8bcf7b7edce2229c71572c470997795c1bc396d05968f57371701e44265f6e0d.png)
+[Contexto 4](../../assets/originals/ba68d50bf1e8f602f7a2e8f4bdf853e84335952ce234b64302478a5042f911d8.png)
+[Contexto 5](../../assets/originals/01930cc81b428d9bcc4cad08f2d50d4d934278ddacbe733859ae7044d0cf3bbb.png)
+[Contexto 6](../../assets/originals/db091fb189da4ab3c3d12718b466f415c73966c3149a81aa0c964ef758c4f26f.png)
+[Contexto 7](../../assets/originals/f781b6e6c8c3a3bf76652a4c7c1f775221ee56ae6caf84460755958a223a5155.png)
+[Contexto 8](../../assets/originals/48b943211cfe4f769e353e544db6992d548d0883b0e1de95c669454fed83507e.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/ca7a3365a50bababb8bb3e12011c6f524b4bd8bca097bfd4a0cbefaec3401939.png)
+
+```text
+João Batista, [2026.12.29 22:57]
+[ Foto ]
+
+Theodore, [2026.12.29 23:07]
+[ Vídeo ]
+
+Theodore, [2026.12.29 23:08]
+🎉 Boas notícias sobre o Prémio Elite TIMI e o Prémio de Apoio à Equipa!
+
+Parabéns calorosos aos parceiros excelentes que hoje receberam o Prémio Elite e o Prémio de Apoio à Equipa! 👏 Vocês agiram ativamente no desenvolvimento da equipa, tiveram resultados excelentes, cumpriram as condições de promoção e conquistaram o vosso próprio reconhecimento e recompensa!
+
+🏆 Prémio Elite Elite SS
+Hoje, 36  parceiros receberam o Prémio Elite Elite SS, cada um recebeu 1000 USDT!
+
+🎁 Prémio de Apoio Elite SS
+36  parceiros receberam o Prémio de Apoio à Equipa, cada um pode receber 500 USDT, acumulando até um máximo de 2500 USDT!
+
+🌟 Prémio Elite Elite S
+Hoje, 18  parceiros receberam o Prémio Elite Elite S, cada um recebeu 200 USDT!
+
+🎁 Prémio de Apoio à Equipa Elite S
+Por cada ajuda no desenvolvimento de uma equipa L1 direta até 5 pessoas, pode receber 200 USDT de prémio de apoio, acumulando até um máximo de 1000 USDT!
+
+👏 Mais uma vez, parabéns a todos os parceiros premiados! Cada prémio é o testemunho do esforço e dos resultados da equipa. Espero que continuem a agir ativamente, a liderar a equipa no crescimento conjunto, a formar mais novos talentos excelentes e, no desenvolvimento seguinte, a lutar por melhores resultados, mais honras e recompensas! 🚀
+
+Theodore, [2026.12.29 23:08]
+João
+Pedro
+Miguel
+Tiago
+Ricardo
+Nuno
+Bruno
+Filipe
+Duarte
+Gonçalo
+Diogo
+Rui
+Vasco
+Afonso
+Henrique
+Tomás
+Maria
+Ana
+Beatriz
+Inês
+Catarina
+Mariana
+Sofia
+Rita
+Leonor
+Matilde
+Carolina
+Joana
+Teresa
+Luísa
+Francisca
+Margarida
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48b943211cfe4f769e353e544db6992d548d0883b0e1de95c669454fed83507e.png)
+[Contexto 2](../../assets/originals/d8b89ae16a9613474f5029d55413a5664f04312ddc32018b2407102a55e39a24.png)
+[Contexto 3](../../assets/originals/aaca1f3f33e04038c61b3430eca10279d88e80c581184b11702628352b0f40cd.png)
+[Contexto 4](../../assets/originals/89974222b87138fce4b1e7d786b028d6e0af7ef8d49e1999f302c2a3d72c6790.png)
+[Contexto 5](../../assets/originals/20a310183777e27195c0077d08bf20a7074709a553c4e966190047c96cad5237.png)
+[Contexto 6](../../assets/originals/ebc4d9385295c39a0de376cad9c9146d87654c69256cc05ddc5016f6cb20c893.png)
+[Contexto 7](../../assets/originals/285c91ffe327c553a6814207402d1f9205e1706d828462a7d7f2dbedd13642b2.png)
+[Contexto 8](../../assets/originals/aa40aed2b12887ef66bf5a05bf669908ea7f0c5ae552b173775c364a1a9a2d02.png)
+[Contexto 9](../../assets/originals/ca7a3365a50bababb8bb3e12011c6f524b4bd8bca097bfd4a0cbefaec3401939.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/dae831aee5f16aa86fbca8ab3c633fad15cc86dfd0932d7ecd73b8a83c7d98d0.png)
+
+```text
+SiriusBar, [2026.12.29 22:54]
+[ Foto ]
+
+SiriusBar, [2026.12.29 22:54]
+Estejam atentos..
+
+João Batista, [2026.12.29 22:57]
+[ Foto ]
+
+Theodore, [2026.12.29 23:07]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dae831aee5f16aa86fbca8ab3c633fad15cc86dfd0932d7ecd73b8a83c7d98d0.png)
+
