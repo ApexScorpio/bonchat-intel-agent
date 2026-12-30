@@ -882,3 +882,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/04ecdcfbe6ba6f0204ca2f1c6d1247de514a0489210ac9e39da159301b303113.png)
 [Contexto 8](../../assets/originals/6b2593c32c1614bafe552ac466e79c7dd3448132c0f3af43a5510fd98978f9ec.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f0a57e80fd555c749352d7a95e8bfef56b6aa32a07d82c58852b8ca160c89c97.png)
+
+```text
+Mariovic, [2026.12.29 22:22]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:22]
+[ Foto ]
+
+cynthia, [2026.12.29 22:34]
+Boa noite,alguém está tendo alguma dificuldade em comprar a bicicleta pela poligon?
+
+Fernando, [2026.12.29 22:42]
+[ Foto ]
+
+cleo Oliveira, [2026.12.29 22:42]
+Olá a todos! Sou a Cleoneide.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 724 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Mazim, [2026.12.29 22:42]
+[ Foto ]
+
+Mazim, [2026.12.29 22:42]
+[ Foto ]
+
+Yolanda, [2026.12.29 22:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b2593c32c1614bafe552ac466e79c7dd3448132c0f3af43a5510fd98978f9ec.png)
+[Contexto 2](../../assets/originals/2106ff108d6698bd0b550fff53c5ebbeffcda75c5e3abf2f78e8a8f763f633a8.png)
+[Contexto 3](../../assets/originals/84d81b9d394fb33bd623289e69cd9c60e50b0bd9e4e15efe898f665676b9ef58.png)
+[Contexto 4](../../assets/originals/39cf43f280fa3eeb74c93be7f8d72aa98585c660cf90aa10c0d5fe9bbfad31f6.png)
+[Contexto 5](../../assets/originals/6e15b4bc5c7fc98182ef596289977f14f674fb9845670cc93d052a7dd71bd6d5.png)
+[Contexto 6](../../assets/originals/0e9636944c8b9950ba5c325623270e53b4401ea7ccfb2389aa4e90f191511a08.png)
+[Contexto 7](../../assets/originals/85d4412009a035f6475ff21d596627b856a5508138e039d3ee198c16b582dd17.png)
+[Contexto 8](../../assets/originals/f0a57e80fd555c749352d7a95e8bfef56b6aa32a07d82c58852b8ca160c89c97.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/8f2e25dca450750d5b4a20f5b3e91f753cb3b9dacdb8c4d4916cfd96121354f1.png)
+
+```text
+Pedro Tiago, [2026.12.29 22:08]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+[ Foto ]
+
+TIMI, [2026.12.29 22:13]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Mariovic, [2026.12.29 22:20]
+[ Vídeo ]
+
+Mariovic, [2026.12.29 22:20]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:22]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:22]
+[ Foto ]
+
+cynthia, [2026.12.29 22:34]
+Boa noite,alguém está tendo alguma dificuldade em comprar a bicicleta pela poligon?
+
+Fernando, [2026.12.29 22:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0a57e80fd555c749352d7a95e8bfef56b6aa32a07d82c58852b8ca160c89c97.png)
+[Contexto 2](../../assets/originals/0faab7b7e5170b0e126e567566ec7efbe83f6fd5892e0590cf9e38f012cd9845.png)
+[Contexto 3](../../assets/originals/2df11ce37241d1d7492b7cc4ae7eb24aed50c11515174d9ed2cd6e80197dc87b.png)
+[Contexto 4](../../assets/originals/40e211216b71ea1807a2869c591430793032941a40d56918dbd61756e94f9f0e.png)
+[Contexto 5](../../assets/originals/43b4bb331d9e621f8257a7d37ad7135f782bd910d2c3d43f235b850584c215a2.png)
+[Contexto 6](../../assets/originals/213b3a3747d5a93a9f28c71f978fdc3c300dec061cf46d658754458788800857.png)
+[Contexto 7](../../assets/originals/0ded1d6176332bfc5f614058ddbcf6f962667a216e07058827f8c45d34ba104c.png)
+[Contexto 8](../../assets/originals/8f2e25dca450750d5b4a20f5b3e91f753cb3b9dacdb8c4d4916cfd96121354f1.png)
+
