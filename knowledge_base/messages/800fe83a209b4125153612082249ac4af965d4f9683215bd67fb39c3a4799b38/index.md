@@ -2197,3 +2197,203 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2d79b30f1a6321286db62709f1c86958baed7934c4293bc085b41599406906b.png)
 [Contexto 8](../../assets/originals/7400eb6afc0389d950152270e51b42bcdf88b7c65d806583e78bf0323b2d75b9.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/165ad7a800942e0d7e736968b4025bf452f7af3bdba45e87f6038967a63503de.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.29 10:32]
+🔔Prezados parceiros
+
+Durante as férias de Natal, os equipamentos não foram ligados e o sistema acabou descontando os pontos automaticamente.
+
+No momento, todos os pontos já foram devolvidos às contas de vocês. Pedimos que acessem a plataforma TIMI para conferir se os pontos chegaram certinho.
+
+Agradecemos pela compreensão e apoio! Desejamos tudo de bom a todos!
+
+Euclides, [2026.12.29 10:36]
+O meu ainda não foram devolvido
+
+TIMI, [2026.12.29 10:40]
+[ Vídeo ]
+
+TIMI, [2026.12.29 10:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Vânia, [2026.12.29 10:43]
+Ainda não.
+
+Ana Silva, [2026.12.29 10:46]
+ainda não recebi nada... tudo igual
+
+Liliana_Leal 🥰❤️, [2026.12.29 10:47]
+eles vao repor nao se preocupem
+
+luis Vicente, [2026.12.29 10:50]
+A mim também me reduziram 3pontos
+
+Pedro Soares, [2026.12.29 10:51]
+[ Foto ]
+
+Pedro Soares, [2026.12.29 10:51]
+Muito obrigado James ❤️
+
+IA, [2026.12.29 10:59]
+Parabéns pelo seu esforço filha,e pela garra que você teve por organizar a abertura da loja com tão pouco tempo,tenho muito orgulho de você,parabéns por mais uma conquista graças a Timi e ao James Vick,você merece ❤️🥰🙏
+
+Leonor, [2026.12.29 11:02]
+vários ainda não foram devolvidos não
+
+Liliana_Leal 🥰❤️, [2026.12.29 11:03]
+acabaram de me devolver os pontos
+
+Lurdes, [2026.12.29 11:03]
+Com tempo serão devolvidos
+
+Lurdes, [2026.12.29 11:03]
+Somos muitos... Demora a processar. Mas tudo será regularizado
+
+Leonor, [2026.12.29 11:05]
+acredito que sejamos muitos e demore a ser reposto, então não induzam em erro a dizer que todos já foram devolvidos
+
+PMoraes, [2026.12.29 11:05]
+Ainda tenho menos 3 pontos na conta e minha equipa tenho quase 50 reclamações
+
+António Gomes, [2026.12.29 11:06]
+[ Foto ]
+
+MG, [2026.12.29 11:06]
+É necessário informar o gestor por causa da subtração de 3 pontos ou a restituição é automática e não é necessário?
+
+Ferr.:, [2026.12.29 11:07]
+[ Foto ]
+
+Maria Esteves, [2026.12.29 11:09]
+Sr. Ferreira, partilhei. Espero que não se importe. É sem dúvida o melhor gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7400eb6afc0389d950152270e51b42bcdf88b7c65d806583e78bf0323b2d75b9.png)
+[Contexto 2](../../assets/originals/04f35e8f91edcf25cb5a171a976b5b599978e0f554cf44b324c56b7869a86800.png)
+[Contexto 3](../../assets/originals/9125d58604d82f00bc419bd088a24bbe96da5bcd1d37d455038eecfeeb04de07.png)
+[Contexto 4](../../assets/originals/a71f8d70c03871e4a3f265b41e1bfaecb610ef3c4683964b88759d9e212cb31b.png)
+[Contexto 5](../../assets/originals/6320ba8b46ebed54355c0e9d3bdf352b48eb3834048a3aa21415f9ab35969912.png)
+[Contexto 6](../../assets/originals/42c010aca6c5c8d81d9b4a79a2a1641cabe5c1810f82c18e1ca9212fbd72bb55.png)
+[Contexto 7](../../assets/originals/ff51a5c0ede77b791200303dc95687194ecfec1e034378ca39ebb75e3f7c8185.png)
+[Contexto 8](../../assets/originals/165ad7a800942e0d7e736968b4025bf452f7af3bdba45e87f6038967a63503de.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/ce4f3c3445a9d8ca68e0303100358f11a2225c579c78717b283b107e719b4666.png)
+
+```text
+Junior Almeida, [2026.12.29 00:54]
+https://youtu.be/ym7ylaJ8rzs?is=BrNtS24T5EmZ8lIQ
+
+Mais um vídeo pro Canal sobre o depoimento da Claudilene. Assistam, curtem e se inscrevam no canal!
+
+isac dantas, [2026.12.29 01:55]
+parabéns Nicoly
+
+António Gomes, [2026.12.29 08:57]
+Parabens parceira. Muito sucesso! 🔥💚
+
+Boni, [2026.12.29 09:10]
+Bom dia
+
+Simão Soares, [2026.12.29 09:39]
+[ Foto ]
+
+Simão Soares, [2026.12.29 09:39]
+Vão devolver os pontos?
+
+Simão Soares, [2026.12.29 09:39]
+A empresa esteve fechada…
+
+Costinha, [2026.12.29 09:54]
+Acho que seria o correto a se fazer na minha opinião
+
+viegas, [2026.12.29 09:58]
+Também diminuíram meus pontos e da minha equipa
+
+icaro306, [2026.12.29 10:02]
+há aqueles que terão o rendimento diminuido
+
+icaro306, [2026.12.29 10:03]
+após tantos dias sem rodar, e quando volta as pessoas recebem menos?
+
+viegas, [2026.12.29 10:03]
+Não entendo,  o porquê? Que diminuíram pontos
+
+icaro306, [2026.12.29 10:03]
+foi automático do sistema
+"sem atividade por 3 dias"
+
+icaro306, [2026.12.29 10:03]
+foi uma falha 
+mas eles deveriam corrigir antes de vir o código para rodar
+
+icaro306, [2026.12.29 10:04]
+não tivemos atividades pq eles estiveram fechados, então não é culpa de ninguém
+
+Neves, [2026.12.29 10:05]
+De certeza que tudo vai ser resolvido, quem tem menos de 70 pontos com esta situação, será melhor colocar a rodar equipamento só no final de os pontos serem restabelecidos
+
+viegas, [2026.12.29 10:06]
+Sim
+
+viegas, [2026.12.29 10:07]
+Quando os gestores aparecem as coisas vão volta a normal e os pontos serão atribuídos a todos
+
+TIMI Administrator, [2026.12.29 10:26]
+Os pontos serão adicionados automaticamente em breve.
+
+TIMI Administrator, [2026.12.29 10:26]
+Não se preocupe, os pontos serão adicionados automaticamente em breve.
+
+Goncalves, [2026.12.29 10:27]
+[ Vídeo ]
+
+dasilva, [2026.12.29 10:31]
+alguém além de mim perdeu 3 pontos por falta de atividade por três dias?  bom dia a todos
+
+Liliana_Leal 🥰❤️, [2026.12.29 10:32]
+🔔Prezados parceiros
+
+Durante as férias de Natal, os equipamentos não foram ligados e o sistema acabou descontando os pontos automaticamente.
+
+No momento, todos os pontos já foram devolvidos às contas de vocês. Pedimos que acessem a plataforma TIMI para conferir se os pontos chegaram certinho.
+
+Agradecemos pela compreensão e apoio! Desejamos tudo de bom a todos!
+
+Euclides, [2026.12.29 10:36]
+O meu ainda não foram devolvido
+
+TIMI, [2026.12.29 10:40]
+[ Vídeo ]
+
+TIMI, [2026.12.29 10:40]
+🎉🎉🎉Parabéns à parceira Susanna, da equipa do gestor Theodore, por ter ganhado com sucesso um iPhone 18 no sorteio da sorte! 📱🎁
+
+🍀 A sorte está cheia de surpresas e cada participação pode trazer uma alegria inesperada!
+
+Esperamos que o próximo sortudo seja você! 🎊
+
+Vânia, [2026.12.29 10:43]
+Ainda não.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/165ad7a800942e0d7e736968b4025bf452f7af3bdba45e87f6038967a63503de.png)
+[Contexto 2](../../assets/originals/e66fcc6fb3a0c8911b5d57a51e96c9a5496169abeeb1a2231522aeee2e92d47c.png)
+[Contexto 3](../../assets/originals/8430200efc49453fe572fad79fd26f9e2708ac818567129290c0a49f68ec0f97.png)
+[Contexto 4](../../assets/originals/19bf413bd1f2ac62a8254b88c468e970262560bf5c4cadf1a649e4af4d2f752b.png)
+[Contexto 5](../../assets/originals/31f592925ab76fc601be07d34da7aa25a2073d99d1b8894f2c2b145a360ff528.png)
+[Contexto 6](../../assets/originals/646ec5ec90cb70494eb78cb28e3357c4afa94036c0b12ff3a2be790c376b1ab9.png)
+[Contexto 7](../../assets/originals/77dda0ef18d62815b78079dbabb030df4a28dbb7d15c47b05c9891961e40f1a4.png)
+[Contexto 8](../../assets/originals/ce4f3c3445a9d8ca68e0303100358f11a2225c579c78717b283b107e719b4666.png)
+
