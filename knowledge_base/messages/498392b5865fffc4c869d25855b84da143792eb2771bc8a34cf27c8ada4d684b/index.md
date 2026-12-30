@@ -1266,3 +1266,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca4987854e7cfbfd1060c7fae3eba936df5c4b966a048b4db93708f967c32a1a.png)
 [Contexto 8](../../assets/originals/b36ff9aa5bd88eeda0ed9c712b6efc685899c3eb2bef1a37f36ae083ae7e129d.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/ccf623594dcdb70740b2f4465168744bc69018124de5631d5e930b0467013f2b.png)
+
+```text
+Filipe, [2026.12.29 19:57]
+[ Foto ]
+
+Dolores, [2026.12.29 20:00]
+[ Foto ]
+
+Dolores, [2026.12.29 20:01]
+[ Foto ]
+
+Aline, [2026.12.29 20:02]
+[ Foto ]
+
+Filipe, [2026.12.29 20:02]
+[ Foto ]
+
+Filipe, [2026.12.29 20:02]
+[ Foto ]
+
+Dolores, [2026.12.29 20:03]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.29 20:03]
+ola como posso fazer para aderir
+
+Anaisa Clementina, [2026.12.29 20:03]
+ja tenho o saldo disponível
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b36ff9aa5bd88eeda0ed9c712b6efc685899c3eb2bef1a37f36ae083ae7e129d.png)
+[Contexto 2](../../assets/originals/25ea956f811bf6059098c7da65ebfdf51eb88fb70393275c81573b266b3453bf.png)
+[Contexto 3](../../assets/originals/7eea8614a87eed8d9784c5f2b451491c73de8b1339b5d97422800a226393094e.png)
+[Contexto 4](../../assets/originals/98089c493086928253d54e96068366ef780979fcd80ebcae893d5c959d7414f2.png)
+[Contexto 5](../../assets/originals/30a426d28b4d48bde1fd77f2792068496b3a7eda14b63ae735964810e659d645.png)
+[Contexto 6](../../assets/originals/78258936fb4c90f70c1f980c39432de5df1e014d015cb430bb0d24bfb3f12cb5.png)
+[Contexto 7](../../assets/originals/7f25d2d4ceb824faa0273e48b8b6979e7ab96d351401683688dd64de4f6017a2.png)
+[Contexto 8](../../assets/originals/ccf623594dcdb70740b2f4465168744bc69018124de5631d5e930b0467013f2b.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7572e6651e07ee2ad68d20f56bf102ab4c6d341318836130ae3a8d68d63c22eb.png)
+
+```text
+Simão, [2026.12.29 19:37]
+[ Foto ]
+
+Simão, [2026.12.29 19:37]
+Boa noite a todos. Já estou à espera deste valor na minha carteira desde dia 15 e o valor ainda não chegou.
+Preciso que verifiquem com urgência, pois já estou a aguardar há algum tempo.
+
+Miguel, [2026.12.29 19:39]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.29 19:41]
+Não se preocupe, vou ajudá-lo(a) a tratar disso agora.
+
+Simão, [2026.12.29 19:45]
+Obrigada !
+
+A.D, [2026.12.29 19:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 19:50]
+Já submeti as suas informações ao assistente de gestão da sua loja. Agora pode ir ver as mensagens entre ele e você; ele vai ajudá-lo(a) a resolver este problema. Não se preocupe.
+
+Simão, [2026.12.29 19:52]
+Está bem. Obrigada !
+
+César Pereira, [2026.12.29 19:56]
+[ Foto ]
+
+César Pereira, [2026.12.29 19:57]
+Partilho com os meus parceiros o levantamento efetuado da TIMI-Mall.
+Aproveitem, é bom e fácil ganhar dinheiro com a nossa Timi-Mall.
+Agradeço ao meu gestor James Vick por me ter incentivado a investir e a ganhar dinheiro.
+
+Filipe, [2026.12.29 19:57]
+[ Foto ]
+
+Dolores, [2026.12.29 20:00]
+[ Foto ]
+
+Dolores, [2026.12.29 20:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccf623594dcdb70740b2f4465168744bc69018124de5631d5e930b0467013f2b.png)
+[Contexto 2](../../assets/originals/1ccf47e2eff178169f8c9ee1e1350879974c1908aedeaa924368346c379b7e01.png)
+[Contexto 3](../../assets/originals/f73edaa3d044bc33fa2320676c98e3282e5f121d2096f5597b77c6c447a389f8.png)
+[Contexto 4](../../assets/originals/a047e70290cda5221c6f73cd215d3f59f2c96e84d59b482b89981c0cb0e95a39.png)
+[Contexto 5](../../assets/originals/74b3334157febc269592978e92ee2cf37cfff539efa041d32362f1c78ae2754a.png)
+[Contexto 6](../../assets/originals/b33612b9ebd77a1c35bd9248d317cf0fce0c9939ad3cb1e880e7e443275dae3f.png)
+[Contexto 7](../../assets/originals/a4a214f870be52d09a3536be74c40b129e317179b3d3b306e8a31474283a77c3.png)
+[Contexto 8](../../assets/originals/7572e6651e07ee2ad68d20f56bf102ab4c6d341318836130ae3a8d68d63c22eb.png)
+
