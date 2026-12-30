@@ -1137,3 +1137,68 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/3ed0ba3f50fd596e1787dabfc56d16a83b4139112f34937ddfa296157980e1e0.png)
 [Contexto 9](../../assets/originals/4e598d325839ae5d1f6cb9782df2abfb8404eba5a7cceeee3bf5437db92eea1d.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/92584dabfdb0922eca8fae6d7c056d11aa9ed4516f5f2bc572285de0412ee5dd.png)
+
+```text
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+Olá a todos, hoje estou muito feliz. Convidei 2 colegas para se juntarem à minha equipa; eles escolheram os equipamentos T5 e T4, e por isso recebi 195 USDT e 405 USDT de comissão de recrutamento. Obtive 6 oportunidades de sorteio de sorte e recebi: 100 USDT, 30 USDT, 50 USDT, 200 USDT, iPhone Duo e 20 USDT. Antes era sempre a ver os outros a receber recompensas; hoje também recebi esta recompensa. Obrigado, Theodore, e obrigado aos meus colegas.
+
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2a956513a1f0f3f60dcdb85cdc379b0be0df9221e686bb738a453b29980c734.png)
+[Contexto 2](../../assets/originals/ffb1568dedf5b5a74de6c2a40807a682e26b25d1069ae459e94f69f4c2c05be2.png)
+[Contexto 3](../../assets/originals/2677273eddbfe60321ac49ba02d8732544b45d8ce6192d222439b65920a2daeb.png)
+[Contexto 4](../../assets/originals/490579be03680dc799c2823b4fdfd1c73dc4daa471c990272e005d9e08efb378.png)
+[Contexto 5](../../assets/originals/a6d1fb322fb14a8f7cf148b8a1f40f990de80b42b1558da0393afd8a344a9d44.png)
+[Contexto 6](../../assets/originals/d72215cdedd419a27158f75f98a553aca6841fe1b0ad125452c2f9591b5e0e99.png)
+[Contexto 7](../../assets/originals/8c6e49c27fa7a0780035f5ba7909c72afc553fa4a1c5da74a1109bbc33e218b3.png)
+[Contexto 8](../../assets/originals/92584dabfdb0922eca8fae6d7c056d11aa9ed4516f5f2bc572285de0412ee5dd.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/11756913751dc46108a8869e33250844ae68a32b2306e0c17f61d69e97b79ee1.png)
+
+```text
+Paula Nunes, [2026.12.29 22:00]
+[ Foto ]
+
+Rivane, [2026.12.29 22:01]
+[ Arquivo : TIMI--OKX.pdf ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7963547c98a7ad64b1b56f9530a13349977867ad293056739202203313ecb84d.png)
+[Contexto 2](../../assets/originals/949f2af0eb627cd62a4253a5e151d76e3664d9ec3c219227af1337b0ba42be4e.png)
+[Contexto 3](../../assets/originals/d9db0e86ca1b782a8acdac2390e08df65ac25d6580b9a409a526428e99d3717f.png)
+[Contexto 4](../../assets/originals/5aaf685dbab13de3e7a29769decda7f3f1b7395ebf4778286e73cca34593292b.png)
+[Contexto 5](../../assets/originals/0e054ebf411d56119287fe04067ff3f4fd1d300d44e602d26dc63341ef67a44c.png)
+[Contexto 6](../../assets/originals/f3d12de9b72ca960ff193afe75c4f72d475f60705bcde3efc4eab561f64c1940.png)
+[Contexto 7](../../assets/originals/e526eb934b8d0c436845a2c6cc9061f4e9660a361df70cb9b76e481a1304fc53.png)
+[Contexto 8](../../assets/originals/11756913751dc46108a8869e33250844ae68a32b2306e0c17f61d69e97b79ee1.png)
+
