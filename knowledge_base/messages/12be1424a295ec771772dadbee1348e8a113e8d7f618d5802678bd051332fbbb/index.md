@@ -2362,3 +2362,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2625217c11e6dd7301893e73c17199b7cd9c300c01ddc69205deec2a3420e495.png)
 [Contexto 8](../../assets/originals/9a7e7b5ac6825180b5639fee548fb2ce04598746b3bea4c420e3acda6b8b98ba.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/92f42d70a505c2ffcf764540f9a5d6e3efcfb7231d2f75f2a80650b625e01792.png)
+
+```text
+Dolores, [2026.12.29 12:02]
+[ Foto ]
+
+Hugo, [2026.12.29 12:03]
+[ Foto ]
+
+Hugo, [2026.12.29 12:03]
+[ Foto ]
+
+Hugo, [2026.12.29 12:03]
+Ajudar o L2 a concluir a compra com sucesso
+
+María, [2026.12.29 12:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:04]
+[ Foto ]
+
+María, [2026.12.29 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 37.85 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a7e7b5ac6825180b5639fee548fb2ce04598746b3bea4c420e3acda6b8b98ba.png)
+[Contexto 2](../../assets/originals/8d14944d9161cf13f5e307ef61ee88d8aaf5e4ac63ad5940134f7449395a8d8f.png)
+[Contexto 3](../../assets/originals/ffe6e354229310ee230a1606bbd65032ba2368d732128e6b53ca5b94895a0af1.png)
+[Contexto 4](../../assets/originals/2bcc8baef76f17381c4ca48d276c75fe1fa85c18afa8392ea7e5b56fe131f9a0.png)
+[Contexto 5](../../assets/originals/bbff7c550a3773d42077209af2b8a40eb588881247569ff81db1c1c777d17a02.png)
+[Contexto 6](../../assets/originals/da579fc4a1f7e4c256c7c3ace39a336601ffd31060a9c3717a3fa9e26ef68680.png)
+[Contexto 7](../../assets/originals/8f0f57d11e0c51d369c378c00b36b3c08f48a8df361843ff501ad47389a1d61d.png)
+[Contexto 8](../../assets/originals/92f42d70a505c2ffcf764540f9a5d6e3efcfb7231d2f75f2a80650b625e01792.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/27b704788c2bc708895f38385c4c3ee2d31a585e32895b2f36743df4f56d0d92.png)
+
+```text
+Edu, [2026.12.29 11:51]
+3 investimentos já disponíveis na minha conta... e 2 novos investimentos em andamento💪💚🙏🙏🙏
+
+Patrocínio, [2026.12.29 11:51]
+[ Foto ]
+
+Patrocínio, [2026.12.29 11:51]
+Bom dia, solicito que elimine este endereço de carteira
+
+Manuel Duarte, [2026.12.29 11:54]
+boa, fizeste muito bem 👌👌👌
+
+Leonor, [2026.12.29 11:59]
+está tudo ok... ? foi feita uma questão que ainda não foi respondida
+
+TIMI Mall — Administrador, [2026.12.29 12:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 12:00]
+🚀🚀🚀 Caros parceiros, atenção: o período de compra por tempo limitado dos produtos promocionais da TIMI Mall começou oficialmente!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: Este pacote de boas-vindas destina-se apenas a novos parceiros que nunca efetuaram qualquer compra.
+
+Dolores, [2026.12.29 12:02]
+[ Foto ]
+
+Dolores, [2026.12.29 12:02]
+[ Foto ]
+
+Hugo, [2026.12.29 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92f42d70a505c2ffcf764540f9a5d6e3efcfb7231d2f75f2a80650b625e01792.png)
+[Contexto 2](../../assets/originals/0c088111dc4fd6036a1e99b55da0d485f19f916883daf55088704813ffecb496.png)
+[Contexto 3](../../assets/originals/51f358a28cb2d39a46cedcf45378176ce26d00e98a7e5f533317b0618a2caaec.png)
+[Contexto 4](../../assets/originals/91fc1f09d2046ae6efeafe3bbba9ba232c8aa3fc0af12e4f7901b2a9fd3a65e6.png)
+[Contexto 5](../../assets/originals/b195d8b4c8eea5072923f95062a756e5232ca21d48c37d8b9adf650a017f477c.png)
+[Contexto 6](../../assets/originals/e6e9480384bb20925c28b27e74661b5d87ba2aec89de49af45fc4fe318e2f157.png)
+[Contexto 7](../../assets/originals/30de3b427efa7f1b75027623bc51e4654541d5be1695a4526fd1e442b05a7ce2.png)
+[Contexto 8](../../assets/originals/27b704788c2bc708895f38385c4c3ee2d31a585e32895b2f36743df4f56d0d92.png)
+
