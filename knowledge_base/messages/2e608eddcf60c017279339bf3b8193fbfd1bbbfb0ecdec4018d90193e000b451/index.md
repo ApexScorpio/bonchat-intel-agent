@@ -873,3 +873,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77c496bceba91d0eaba9cd6605a75208da060215d971f19949e053e9656e9a76.png)
 [Contexto 8](../../assets/originals/3bf5f2d916bb267dea6e8624b274491a55a164089a08c25eff0829dec8987378.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/4331eccd9ffaedd955f28bc102207638df71b157be2ceb173f9d66b22a2c1727.png)
+
+```text
+Marianne Leal, [2026.12.29 22:06]
+Estou muito feliz com o meu PRIMEIRO SAQUE DA TIMI MALL. 😍
+Obrigada TIMI, TIMI MALL e Jame s Vick por essa oportunidade de rendimento. 🇧🇷❤️
+
+Paulo Pereira, [2026.12.29 22:07]
+👏👏👏👏👏
+
+marina, [2026.12.29 22:07]
+👏👏👏
+
+valerio Rosario Vaz, [2026.12.29 22:07]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+juliana, [2026.12.29 22:07]
+👏👏👏👏👏
+
+frances, [2026.12.29 22:07]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.29 22:08]
+[ Foto ]
+
+Ricardo, [2026.12.29 22:08]
+[ Foto ]
+
+Fernando, [2026.12.29 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ceb5463ff845aefcc05654fbd38ab07ad8699d6882343e118aede7c8f13d228a.png)
+[Contexto 2](../../assets/originals/9fd0214dc250427dc5d86eb2936742aa8e7b8ec9b9afacb45bb4eb7d3e09a37b.png)
+[Contexto 3](../../assets/originals/9479f40353431bb1990861a56c1961a9f8d54d51d2617e2444b718420f705a7a.png)
+[Contexto 4](../../assets/originals/2048e28a3053a497d16868f576a83de02bfa6306772c1f66c46676c52d28e647.png)
+[Contexto 5](../../assets/originals/78a5874ee2b2610867b3fa9f55bace68846478b75a313d39106ee52b37558d87.png)
+[Contexto 6](../../assets/originals/a6e89de8cee164644a12f4db8bac7e1f3712b5abca921ea1edbdfb83149f2f0b.png)
+[Contexto 7](../../assets/originals/48b1fa61f05d71c759b8de2ddf2c7b6845741cdb0fca1fb1df95bf83d6e1f243.png)
+[Contexto 8](../../assets/originals/4331eccd9ffaedd955f28bc102207638df71b157be2ceb173f9d66b22a2c1727.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/29f968f514cf91db5afa038028ee0adb56d789c19773cc69decc41a0a9045e4a.png)
+
+```text
+valerio Rosario Vaz, [2026.12.29 22:06]
+[ Foto ]
+
+Marianne Leal, [2026.12.29 22:06]
+[ Foto ]
+
+Marianne Leal, [2026.12.29 22:06]
+Estou muito feliz com o meu PRIMEIRO SAQUE DA TIMI MALL. 😍
+Obrigada TIMI, TIMI MALL e Jame s Vick por essa oportunidade de rendimento. 🇧🇷❤️
+
+Paulo Pereira, [2026.12.29 22:07]
+👏👏👏👏👏
+
+marina, [2026.12.29 22:07]
+👏👏👏
+
+valerio Rosario Vaz, [2026.12.29 22:07]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+juliana, [2026.12.29 22:07]
+👏👏👏👏👏
+
+frances, [2026.12.29 22:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4331eccd9ffaedd955f28bc102207638df71b157be2ceb173f9d66b22a2c1727.png)
+[Contexto 2](../../assets/originals/3ca659b7bfe33f095d9d665d051233a16938e21edb8484a8d004613d669c7925.png)
+[Contexto 3](../../assets/originals/9399bc5e7aae4353c18642af8418ca80eb5fbaf0f4155d71b3f638499652c917.png)
+[Contexto 4](../../assets/originals/f8022495762dc9c98ac2e609224072763c1b3b44d72c61b9ed6daebb1956e359.png)
+[Contexto 5](../../assets/originals/b35371c66e49cae61de134334e499b941b5d79239fca64d4fb0d5f8876381571.png)
+[Contexto 6](../../assets/originals/e11972fb5a0d9e48cbc8246f9418c120648dc28cfe8fdbe29c3b5af6fc26f6e5.png)
+[Contexto 7](../../assets/originals/adbb93f6d797bcb4f96dae4789318f93ab61b272d732e268912d91e2da321e27.png)
+[Contexto 8](../../assets/originals/29f968f514cf91db5afa038028ee0adb56d789c19773cc69decc41a0a9045e4a.png)
+
