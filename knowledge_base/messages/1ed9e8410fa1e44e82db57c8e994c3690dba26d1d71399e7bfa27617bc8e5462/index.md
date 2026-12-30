@@ -3570,3 +3570,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45aff86292bed2f6509fe90d61d9e9a1951a84d69b2fb33d73150f2e6c51b28d.png)
 [Contexto 8](../../assets/originals/bfefe221534e8e8c8ba8d846115a0264ab3c6db4deaf0ad1e60dbeec720279c8.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/940099f57c4067837ea2ebec73667027db49e21bb98a1383caae3512c791f5c1.png)
+
+```text
+carlos, [2026.12.29 21:00]
+presente
+
+Rodrigues, [2026.12.29 21:00]
+Presente
+
+Edgar, [2026.12.29 21:00]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Albertino Costa, [2026.12.29 21:00]
+Boa noite
+
+Rodrigues, [2026.12.29 21:00]
+Borra Alexey
+
+Simoes1974, [2026.12.29 21:00]
+[ Foto ]
+
+Sobral.Rique, [2026.12.29 21:00]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 21:00]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ec089947d5152a9027ec0bb15becf5003bfbce0873f3c4af39a7f4a6557d83c.png)
+[Contexto 2](../../assets/originals/f9014b3e37dcb0e9defdd38cebd97c2a002a6e5c016ea2c86dfb9b87bb3339ac.png)
+[Contexto 3](../../assets/originals/b64aa353c3f03732223b9095fb1330f0af9762f96f9ba0ed09c31f8307c20d8b.png)
+[Contexto 4](../../assets/originals/906bb1a3e1fea683659564196de8a0b3c1558a24201e0a183430bce386f55af4.png)
+[Contexto 5](../../assets/originals/4ec3931317e58247c934955fea0337626cd865fb840db293977dec92c5c17ac8.png)
+[Contexto 6](../../assets/originals/44fcd4b7dfa0813cac07e9b30ae810281b985e1bdd89bdbd9d9a9a930be43261.png)
+[Contexto 7](../../assets/originals/2fe408ce3c1dd285692efed6dd7b10877db9ec8da2c064a93232eea7baa9e830.png)
+[Contexto 8](../../assets/originals/940099f57c4067837ea2ebec73667027db49e21bb98a1383caae3512c791f5c1.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/b644c8ebf5e84cf318d9d8d59adf46124faf0e8b62be08623bba2289f21ee7b4.png)
+
+```text
+joao Dakosta, [2026.12.29 20:59]
+[ Foto ]
+
+Edgar, [2026.12.29 20:59]
+está gente não deve ter cérebro deve ser palha
+
+Simoes1974, [2026.12.29 20:59]
+[ Foto ]
+
+Luis, [2026.12.29 21:00]
+presente
+
+barata, [2026.12.29 21:00]
+Bravo
+
+Luis, [2026.12.29 21:00]
+Vamos Alexey
+
+carlos, [2026.12.29 21:00]
+presente
+
+Rodrigues, [2026.12.29 21:00]
+Presente
+
+Edgar, [2026.12.29 21:00]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Albertino Costa, [2026.12.29 21:00]
+Boa noite
+
+Rodrigues, [2026.12.29 21:00]
+Borra Alexey
+
+Simoes1974, [2026.12.29 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/940099f57c4067837ea2ebec73667027db49e21bb98a1383caae3512c791f5c1.png)
+[Contexto 2](../../assets/originals/b1ebbbadc1b151895defe92a6ccc176bbecb70b0306db6c35200eb0aa7aac7ca.png)
+[Contexto 3](../../assets/originals/30f75073b0d3076023367f57460308ed17cb1b72d4030e3437714f375a987bac.png)
+[Contexto 4](../../assets/originals/55b33399aab6e5b308348a4fbbd74015b84ba7f5d45651936befb3a5d0e5abcb.png)
+[Contexto 5](../../assets/originals/753e347dae61f3e3e0b1f1fb93659b095b1fe94efc8d25d25fb75da1a7439d4b.png)
+[Contexto 6](../../assets/originals/69f87ce66c2449ef15c0fd846b369599369156f8b2b477b207e599fc4c84e573.png)
+[Contexto 7](../../assets/originals/62f23bfe4bbde9eca743ac030ceea159f0378691efa7075089085ecd081036bc.png)
+[Contexto 8](../../assets/originals/b644c8ebf5e84cf318d9d8d59adf46124faf0e8b62be08623bba2289f21ee7b4.png)
+
