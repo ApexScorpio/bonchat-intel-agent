@@ -5708,3 +5708,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c965c934aece9c421e24c289a94b47d8a2444161ab792163657f308917cf94a.png)
 [Contexto 8](../../assets/originals/78019cf44d43f3f1ae92e3e27e7d6eb2d10975d5639bed260004dbfec5902b31.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/9ba66a8a6c30200178968cf7571ee0163f0a4578f40daf547b80d06aa37f68aa.png)
+
+```text
+souza, [2026.12.29 20:23]
+😊
+
+barata, [2026.12.29 20:23]
+🙏🙏🙏💕
+
+Cleinox, [2026.12.29 20:23]
+Olá
+
+Aynara, [2026.12.29 20:23]
+😊
+
+Edgar, [2026.12.29 20:23]
+mesmo e depois não sabem esperar estão sempre a perguntar ah reunião?a isto ?a aquilo?
+
+Nuno, [2026.12.29 20:23]
+presente
+
+Man, [2026.12.29 20:24]
+Obrigada 🙏
+
+Neto, [2026.12.29 20:25]
+150 soteio  +195 recrutamento =345 USDT
+obrigado alexey
+
+Edgar, [2026.12.29 20:25]
+só uma pergunta.....e preciso estarem a enviar..... PRESENTE?Não acham que isso era escusado?estão a encher o grupo com estas coisas e mensagens importantes ficam perdidas e fica difícil assim
+
+Sobral.Rique, [2026.12.29 20:25]
+verdade.
+
+Cristina Leituga, [2026.12.29 20:25]
+👏🏽👏🏽👏🏽👏🏽👏🏽👏🏽
+
+PADRINHO, [2026.12.29 20:26]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+Fatima Carvalho, [2026.12.29 20:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91e38f86aed5bf2f81541bcb376ba886b2ee50da0b4c7c54c7464f1b8172e709.png)
+[Contexto 2](../../assets/originals/aca4550660f7e0aeb9d49b833aa8c79718509a50130cdd5d4416a8a73a976836.png)
+[Contexto 3](../../assets/originals/33a7b01a3ccba751a465cf5079b98294b61e29503d575eaa9c241c64a1d3df8a.png)
+[Contexto 4](../../assets/originals/6916dde0a3609b7b4b010943651ae63f2f3ee6ba5acbc33a028c7207fedd0f83.png)
+[Contexto 5](../../assets/originals/9f9ab48edd66835a1e880b98dd22b1d39509020f4df17e8e2fcd0ef73caf0bbb.png)
+[Contexto 6](../../assets/originals/43367bca6b003b33e1c67459fd630017b570704a30bc02557ec137d05f5803fc.png)
+[Contexto 7](../../assets/originals/4716735cb08ee699b5adcf6136afc865a6d6086751f780a903a7a77d411d4a31.png)
+[Contexto 8](../../assets/originals/9ba66a8a6c30200178968cf7571ee0163f0a4578f40daf547b80d06aa37f68aa.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/2cf20b9290863790ee74ffa00b8e67f64fb9c4514a3fe74460d2e58f769275ca.png)
+
+```text
+Jorge Dias, [2026.12.29 20:22]
+É sempre a mesma coisa, uma pessoa a ver isto cheio de mensagens dessas até se perde e não encontra as mensagens úteis e importantes. e até deixa o telemóvel lento.
+
+JaimeP, [2026.12.29 20:22]
+presente
+
+pedrini, [2026.12.29 20:22]
+boa
+
+Lfranca, [2026.12.29 20:22]
+estou perguntando sobre a reunião .
+
+Dahnert, [2026.12.29 20:22]
+boas
+
+steve, [2026.12.29 20:22]
+presente
+
+PADRINHO, [2026.12.29 20:22]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:23]
+não sabem aguardar se oubee reunião o gestor envia mensagem
+
+souza, [2026.12.29 20:23]
+😊
+
+barata, [2026.12.29 20:23]
+🙏🙏🙏💕
+
+Cleinox, [2026.12.29 20:23]
+Olá
+
+Aynara, [2026.12.29 20:23]
+😊
+
+Edgar, [2026.12.29 20:23]
+mesmo e depois não sabem esperar estão sempre a perguntar ah reunião?a isto ?a aquilo?
+
+Nuno, [2026.12.29 20:23]
+presente
+
+Man, [2026.12.29 20:24]
+Obrigada 🙏
+
+Neto, [2026.12.29 20:25]
+150 soteio  +195 recrutamento =345 USDT
+obrigado alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ba66a8a6c30200178968cf7571ee0163f0a4578f40daf547b80d06aa37f68aa.png)
+[Contexto 2](../../assets/originals/a2a677f1c8d5e06602264fe26190847a9b6a94d9e0fe4b9e16de31cf321d1a7a.png)
+[Contexto 3](../../assets/originals/39b0898747a053cd83e83c02e690979cb63627782e9de266dcef282a62dbff1c.png)
+[Contexto 4](../../assets/originals/a958d8a90e25e20c72482ea7bd5af1fb59e909c61ae33bd6a48153093fc339f9.png)
+[Contexto 5](../../assets/originals/33f0b275a9e5a09e070b270bbe7ad1ed73e1e0dd9cd1dc3dabdcb622c9a037b6.png)
+[Contexto 6](../../assets/originals/e9ca10ada207d2cb9e946811d45d6992ec99898d7884f1769fcfdff0e08d3837.png)
+[Contexto 7](../../assets/originals/e3474649c73838f262f7b380a4bf0e1cf9cebd19c25a649cda733f53f53db156.png)
+[Contexto 8](../../assets/originals/2cf20b9290863790ee74ffa00b8e67f64fb9c4514a3fe74460d2e58f769275ca.png)
+
