@@ -3487,3 +3487,59 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d5c439a4a34fd41dbb3b4278f211b3cbf7249b072030dccdc767b7a1ef014808.png)
 [Contexto 8](../../assets/originals/c7a21dc8bee67566ef1827f83869db2d329970e07b84c1b5c39f154ebd45d7d9.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/5b15b775da0e6a1109788d03357fdf596f67851f88300c42d0d7951e8cd07423.png)
+
+```text
+Catarina, [2026.12.29 21:24]
+[ Foto ]
+
+Guidamota, [2026.12.29 21:24]
+[ Foto ]
+
+Catarina, [2026.12.29 21:24]
+[ Foto ]
+
+Amaral, [2026.12.29 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a038b8daf897b9e307b48eebc8dfe44786931adad9635cbfbd6ac5021d2543ef.png)
+[Contexto 2](../../assets/originals/d616d0fb7df26338e36f2d26bd2d2d32887ed32d4983db62c2539ab6aca48ca1.png)
+[Contexto 3](../../assets/originals/5b6f92d6832fd08c814dda10283f5d63ae2e371d590b36345bf44a9065cd1255.png)
+[Contexto 4](../../assets/originals/fa23392107f0e1ecbaa906a33d68697e25aae7db8f8b1625484ca034b14f1d4e.png)
+[Contexto 5](../../assets/originals/f6f9cca43ff9ec0d2c0abab96ed3acd12f365c7348353e703656162f793f6c8f.png)
+[Contexto 6](../../assets/originals/b3395976cdfa888a3c14b30b438822b9165ca4a7b38d40404ed69f53b2b00a03.png)
+[Contexto 7](../../assets/originals/f5bdc36ca9d462298c0579f2c6dca96ec34f1b2b20af2291bc03b8d9afbf5719.png)
+[Contexto 8](../../assets/originals/5b15b775da0e6a1109788d03357fdf596f67851f88300c42d0d7951e8cd07423.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a8d7663b78ecd3f9fdd8d39a7faff8614cba3353e2ff84f9c5dc60e39709cf35.png)
+
+```text
+Max, [2026.12.29 21:24]
+[ Foto ]
+
+Sandy, [2026.12.29 21:24]
+[ Foto ]
+
+Catarina, [2026.12.29 21:24]
+[ Foto ]
+
+Guidamota, [2026.12.29 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2299e6c1e5c19cec61d1d32d90df64dbcd09b7f756d1a839c9502f429e8a7620.png)
+[Contexto 2](../../assets/originals/3beb0ffaa2333cc73eb7c5285e2553c99d867b0fd1a9d063491417b483cf7eb3.png)
+[Contexto 3](../../assets/originals/3a3d90512a1e53fbe4fa77032a1ccc9bf17dfa84e04cd69dc0f627e186901692.png)
+[Contexto 4](../../assets/originals/c4d61260d974346e0e2dc9f609e2c851f2db565894dba41d66fbe3993796f2b6.png)
+[Contexto 5](../../assets/originals/a0d4b03268c7f8a329d04e3354dd145103151d1ef40cfba0c925b7c19b50c07b.png)
+[Contexto 6](../../assets/originals/15e19ee1c529a0dc063eafb30e967ad9128f688f627ed21c8058eb00b0ab45b0.png)
+[Contexto 7](../../assets/originals/f915ee7322183b0f4e4ac4a89b66371ec47aa744d70a024aa6390753a298dfff.png)
+[Contexto 8](../../assets/originals/a8d7663b78ecd3f9fdd8d39a7faff8614cba3353e2ff84f9c5dc60e39709cf35.png)
+
