@@ -683,3 +683,101 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4612d39d4e8ca8f7e7fd6c4d35e4b7933c4460c1d6fc2f62ee858a4fe74ce1e7.png)
 [Contexto 9](../../assets/originals/9435526e8822bfc23ddc5aa71f1d7eb771073e76cd081c04d44d8157865f3cd0.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/237de858df917d7dd1cd45b600d1ccec38b15ac5a11f34ddf49017a86bf42619.png)
+
+```text
+Denis Cabral, [2026.12.29 21:36]
+[ Foto ]
+
+Ketiene, [2026.12.29 21:36]
+👏🏽
+
+Andrea Bispo, [2026.12.29 21:36]
+Tens sorte no amor linda. 🤣♥️🙏😘
+
+Martina_Maia, [2026.12.29 21:36]
+Já encerrou a reunião theodore ?
+
+Neusa, [2026.12.29 21:36]
+parabens seja benvinda
+
+Joana, [2026.12.29 21:37]
+boa noite
+
+Said Ali, [2026.12.29 21:37]
+Graças a Deus 🙏 🤣🤣🤣
+
+Sandra sousa, [2026.12.29 21:37]
+boa noite a todos
+
+joao pedro, [2026.12.29 21:38]
+Boa noite até amanhã
+
+Denis Cabral, [2026.12.29 21:39]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9435526e8822bfc23ddc5aa71f1d7eb771073e76cd081c04d44d8157865f3cd0.png)
+[Contexto 2](../../assets/originals/782b467bf5794330d0cf28d20b1529b9031961de4fef66c56eb332448145437b.png)
+[Contexto 3](../../assets/originals/3a23459820ff592e3208942c3cf8c0bde1dd533cd95d0444bd5e69cd71f48278.png)
+[Contexto 4](../../assets/originals/ab74ced440bbdcada94c75e64e285d9826a142adb6920a95f7f3d466f0e95c95.png)
+[Contexto 5](../../assets/originals/3594c8b3b56c85e474402669bccdc035f110ffd6a4fd539f23c1f83e78f8614a.png)
+[Contexto 6](../../assets/originals/a013bc9278bba562917f6b87fc148d9109604a49bd54fd73fea3c0f146dd76a9.png)
+[Contexto 7](../../assets/originals/5cb6a498efd5cea41c9e8bd15d27075508714959d8492326fcbc4c2df4bacb8b.png)
+[Contexto 8](../../assets/originals/237de858df917d7dd1cd45b600d1ccec38b15ac5a11f34ddf49017a86bf42619.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/616e1c09c3a08258dceef00aa3cf0bd99611692afd10201496e40e7e29bdf3a9.png)
+
+```text
+Nuno Rebelo, [2026.12.29 21:34]
+obrigado Theodore 💫🍀🪬✨️
+
+Sandra sousa, [2026.12.29 21:35]
+obrigado
+
+Andrea Bispo, [2026.12.29 21:35]
+Sim,  parabéns aos vencedores.
+
+carla, [2026.12.29 21:35]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:36]
+[ Foto ]
+
+Ketiene, [2026.12.29 21:36]
+👏🏽
+
+Andrea Bispo, [2026.12.29 21:36]
+Tens sorte no amor linda. 🤣♥️🙏😘
+
+Martina_Maia, [2026.12.29 21:36]
+Já encerrou a reunião theodore ?
+
+Neusa, [2026.12.29 21:36]
+parabens seja benvinda
+
+Joana, [2026.12.29 21:37]
+boa noite
+
+Said Ali, [2026.12.29 21:37]
+Graças a Deus 🙏 🤣🤣🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bbfb31487f226db7462bdc388e263d9bd250f6d85902de1b16e43127c834994.png)
+[Contexto 2](../../assets/originals/dfd55d714f19c50abfe25176a3c93ca1b792c781c2303b36c8b63a1554615121.png)
+[Contexto 3](../../assets/originals/e47c2d6c86f3603994e20aff9c7092af48b669c2c81a1d5bd09154611f5584f1.png)
+[Contexto 4](../../assets/originals/cb60bd6eb15e2f0b481d66d8a0b5de8a91be6f50465b4c54c8d9a7dac26149f9.png)
+[Contexto 5](../../assets/originals/4dffaaed21feab8c4b35805a27daa423a4c6ed0379a43c6432a4b48f48d418c7.png)
+[Contexto 6](../../assets/originals/2b58a9a1b72e48c1c8c26dbd6fc285bf93b547a34c2cf9a833adc14cc7e0996c.png)
+[Contexto 7](../../assets/originals/e5126799affb36502a30b8b58b58c2b2e5f5eca38cdd96d0136e19f1ddec4a1b.png)
+[Contexto 8](../../assets/originals/616e1c09c3a08258dceef00aa3cf0bd99611692afd10201496e40e7e29bdf3a9.png)
+
