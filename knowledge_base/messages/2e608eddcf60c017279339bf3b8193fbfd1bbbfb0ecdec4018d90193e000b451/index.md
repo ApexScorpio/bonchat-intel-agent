@@ -1062,3 +1062,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a324b4e1deb4122a26674b5821e0881a647ee9af49445fa220262ef7e507791.png)
 [Contexto 8](../../assets/originals/522449c46393158a041beb47b9bf102981e3afc6e8274603e7ad0c1ce7716f09.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/baf4a4d28dcb2c4c5006e0985d519cbff36869f70f9147bb34f6199f663c61b3.png)
+
+```text
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+
+Rivane, [2026.12.29 22:02]
+Faz na OkX ela é fácil e não cobra taxas. Enviei o passo a passo
+
+Gisele, [2026.12.29 22:02]
+Gostaria de deixar um agradecimento muito especial pelo gesto incrível que tiveram conosco neste Natal. A iniciativa de nos oferecer a possibilidade de presentear quem amamos e reembolsar esse valor vai muito além de um benefício: é uma atitude de extremo carinho, empatia e valorização humana.
+Fico realmente a refletir: qual empresa faz isso hoje em dia? Em um mercado tão acelerado e focado apenas em números, ver uma gestão que se importa genuinamente com o bem-estar e os momentos fora do trabalho faz toda a diferença.
+Obrigado, Timi, e obrigado, Alexey, por tornarem o nosso Natal ainda mais especial e por construírem um ambiente onde nos sentimos verdadeiramente cuidados.
+Gratidão!! 🙏
+
+Dolores, [2026.12.29 22:02]
+@Vítor Parabéns tens mesmo muita sorte 👏🏻👏🏻
+
+Francisco, [2026.12.29 22:04]
+👏🏻👏🏻
+
+VivianiHenrique, [2026.12.29 22:04]
+Boa noite
+
+Lorenzo Barili, [2026.12.29 22:04]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b737fdcfacce4507ea458ec5824b6ea773288b5579b130a84ff51985c5621fb.png)
+[Contexto 2](../../assets/originals/2ad34dcd49c978e2760ccd48ee67665bf3ac9b14f8c735145c97ede184e58836.png)
+[Contexto 3](../../assets/originals/7db3b78d2f177faf194d023e52c002804a4714a65465d565c41539a7623a5deb.png)
+[Contexto 4](../../assets/originals/1e0d5b5638cac71266707cfb1bb44ac3d04e1331bc711e698e4259a2ecdcba7f.png)
+[Contexto 5](../../assets/originals/0db123b8ced1c2adc570952e0bdf9358fc3d2744d845c73d9938cef768faf58a.png)
+[Contexto 6](../../assets/originals/d1d03f21ebd210f1b52e1690a4d24610c2b7c2cd352bff9184e6a9cdbd83e418.png)
+[Contexto 7](../../assets/originals/e28f8245323ebb92161c5a424ba9d0151cc21e9ea7560d5b3271a99b5f833e85.png)
+[Contexto 8](../../assets/originals/baf4a4d28dcb2c4c5006e0985d519cbff36869f70f9147bb34f6199f663c61b3.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4e598d325839ae5d1f6cb9782df2abfb8404eba5a7cceeee3bf5437db92eea1d.png)
+
+```text
+Vítor, [2026.12.29 22:01]
+[ Foto ]
+
+Vítor, [2026.12.29 22:01]
+Olá a todos, hoje estou muito feliz. Convidei 2 colegas para se juntarem à minha equipa; eles escolheram os equipamentos T5 e T4, e por isso recebi 195 USDT e 405 USDT de comissão de recrutamento. Obtive 6 oportunidades de sorteio de sorte e recebi: 100 USDT, 30 USDT, 50 USDT, 200 USDT, iPhone Duo e 20 USDT. Antes era sempre a ver os outros a receber recompensas; hoje também recebi esta recompensa. Obrigado, Theodore, e obrigado aos meus colegas.
+
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+
+Gisele, [2026.12.29 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/639d3dfe60ac4abfd2d5a4e71d7904adbf93f65957bf43c79bfeb3728833adec.png)
+[Contexto 2](../../assets/originals/abbb042a37caed78db4eb65cb824ffc4c77b3bbf1afeccef297fce5a5c51c3dc.png)
+[Contexto 3](../../assets/originals/43b41b379ed16269c7a905d8975214333442ea4b5274b9dbbac9af70775e56b8.png)
+[Contexto 4](../../assets/originals/6cb629811acb883f7af973ed583f5d2d249b33a7a9e65538e209340723378ce6.png)
+[Contexto 5](../../assets/originals/33c39cb5ace4a9f3750c485fcae0d3504404fb73b1ffa7ab887aaa8019619b2b.png)
+[Contexto 6](../../assets/originals/c386bc74e6734e4eea592347ac5ebc319cf614c66feb566f17c7a1c768822ef1.png)
+[Contexto 7](../../assets/originals/b5f0f2baaf3b6b07f9c90488694f55709f0ba15e52530cf78cc9bee5cb3a1c01.png)
+[Contexto 8](../../assets/originals/3ed0ba3f50fd596e1787dabfc56d16a83b4139112f34937ddfa296157980e1e0.png)
+[Contexto 9](../../assets/originals/4e598d325839ae5d1f6cb9782df2abfb8404eba5a7cceeee3bf5437db92eea1d.png)
+
