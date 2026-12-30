@@ -2672,3 +2672,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6acf35778e53ef7e4e9f978e80523590fa616373c1085a1307224fdd2dad4c45.png)
 [Contexto 8](../../assets/originals/03460353deb1a88bdf870bb12c8840440122113f2de9d2bfa030530eecfd8ddc.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/e9ea40965ad8fc65e26ae608195d617c76a7214651bb9438eaa4507525d8fffa.png)
+
+```text
+Tiago, [2026.12.29 21:06]
+Boa noite
+
+PADRINHO, [2026.12.29 21:07]
+Tu tb nao sabes ler e compreender
+
+Juvenil, [2026.12.29 21:07]
+nao
+
+RPM, [2026.12.29 21:07]
+Presente
+
+Edgar, [2026.12.29 21:07]
+n adiante
+
+Fabiana, [2026.12.29 21:07]
+presente
+
+Saba, [2026.12.29 21:08]
+Excelente vídeo! 
+Resumido e bem explicado!
+
+Tiago, [2026.12.29 21:08]
+Presente
+
+ciri, [2026.12.29 21:08]
+Presente
+
+Rodrigo, [2026.12.29 21:08]
+Bora galera pra cima faturar
+
+Miguel oliveira, [2026.12.29 21:08]
+Presente
+
+Mylla, [2026.12.29 21:08]
+🤣
+
+PADRINHO, [2026.12.29 21:08]
+pois nao so estao por ca para arranjarem uns tostoes e depois dizem me que nao precisam de investidores
+
+Erick, [2026.12.29 21:08]
+Estou pronto ✔️
+
+Erick, [2026.12.29 21:08]
+🚀🚀🚀🚀
+
+Oscar, [2026.12.29 21:08]
+presente
+
+Cilene, [2026.12.29 21:08]
+Presente
+
+gkajx, [2026.12.29 21:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03460353deb1a88bdf870bb12c8840440122113f2de9d2bfa030530eecfd8ddc.png)
+[Contexto 2](../../assets/originals/12bd26e64bab076c184e92a3de906de738b4f4e108527187ea1717a04c685be3.png)
+[Contexto 3](../../assets/originals/aee7142ea9110aa3827fea5f014873e63e5f35a5306c695a8719f59277547847.png)
+[Contexto 4](../../assets/originals/89f59af7541a7f279500795f426ed2222a653969af3205bd95c6cb6cd4adbb8e.png)
+[Contexto 5](../../assets/originals/235ba13c7419f29e28c94f9090696c4e33d4922d3a5300e00e7d14890b580699.png)
+[Contexto 6](../../assets/originals/54d6fbabdc28565b9a532d7c216b2733933eaf59e2c79fbeb7515410a91c3674.png)
+[Contexto 7](../../assets/originals/416025660897c87bb315d09df06504a49a744462a0963ea77137022108236582.png)
+[Contexto 8](../../assets/originals/e9ea40965ad8fc65e26ae608195d617c76a7214651bb9438eaa4507525d8fffa.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/b5abf48c0fb580bab36a075719c40657d90ecb7999b07c6ad41eba95ebe850f1.png)
+
+```text
+Neusa, [2026.12.29 21:06]
+oi pessual
+
+Vera, [2026.12.29 21:06]
+bymbi
+
+PADRINHO, [2026.12.29 21:06]
+Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good afternoon." We appreciate everyone's cooperation. Please do not send "Present." We appreciate everyone's cooperation. Please do not send any greetings. We appreciate everyone's cooperation.
+
+Fernanda Cavalcante, [2026.12.29 21:06]
+[ Foto ]
+
+Juvenil, [2026.12.29 21:06]
+kkk entendi tudo
+
+João Fonseca, [2026.12.29 21:06]
+sim
+
+Tiago, [2026.12.29 21:06]
+Boa noite
+
+PADRINHO, [2026.12.29 21:07]
+Tu tb nao sabes ler e compreender
+
+Juvenil, [2026.12.29 21:07]
+nao
+
+RPM, [2026.12.29 21:07]
+Presente
+
+Edgar, [2026.12.29 21:07]
+n adiante
+
+Fabiana, [2026.12.29 21:07]
+presente
+
+Saba, [2026.12.29 21:08]
+Excelente vídeo! 
+Resumido e bem explicado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f189c925c0e1270410feca63c7e250e9d6940ac5b36f9f9fb61f879c7d092d23.png)
+[Contexto 2](../../assets/originals/1caa69778d46a52a0703c8eebcc6a326e9489f640941330cfd0f8ef040adaf3e.png)
+[Contexto 3](../../assets/originals/9bd5352318e0dbb8f1570f819d2b44d77d95921286c20ba1d218c9f0ebf92b17.png)
+[Contexto 4](../../assets/originals/9943a4ad3b489716d8e1efa4bfc5f73610cbc841ab21f037f4977a53e3985d9c.png)
+[Contexto 5](../../assets/originals/46142670f2eb20e5ca370c86755062fc00fa8f0db5006f81caf2a78f78cd4455.png)
+[Contexto 6](../../assets/originals/384d624cf80aa07d54c6f40c6f1b1c74e6a4f147d3bea9e72393a992fdd7a239.png)
+[Contexto 7](../../assets/originals/4aa8c635948ce7658bd4b920dd40602768a9a9ed6cffc7f9dc638c0d9a3abddc.png)
+[Contexto 8](../../assets/originals/b5abf48c0fb580bab36a075719c40657d90ecb7999b07c6ad41eba95ebe850f1.png)
+
