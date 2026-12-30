@@ -2275,3 +2275,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d6eb284e8c149e418d7c2768171edb81a61e7d5c1f24d13a9e1d0839f65b535.png)
 [Contexto 8](../../assets/originals/45a4dd86bf0a1012a78523a211cbb2788bcfbed7ca25e05673d9712ca0b7044e.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/52e158546275ddd0da131e4c0a09692d51fc311dad3ccaad171cb931ba15d804.png)
+
+```text
+PADRINHO, [2026.12.29 21:14]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+Juvenil, [2026.12.29 21:15]
+ainda vão mandar esculta
+
+PADRINHO, [2026.12.29 21:15]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+edivana, [2026.12.29 21:15]
+presente
+
+Ciso, [2026.12.29 21:16]
+Boa noite
+
+Juvenil, [2026.12.29 21:16]
+kkkkkkkkkkkkkkkk
+
+edivana, [2026.12.29 21:16]
+😎
+
+Andressa, [2026.12.29 21:17]
+presente
+
+arlete, [2026.12.29 21:18]
+presente
+
+Juvenil, [2026.12.29 21:18]
+pessoal todos sabem que estamos aqui não precisa nem de presente pra que isso
+
+Ronald, [2026.12.29 21:18]
+presente
+
+ana, [2026.12.29 21:18]
+Presente
+
+Niacol, [2026.12.29 21:18]
+Presente
+
+barata, [2026.12.29 21:18]
+Se o código já foi liberado! Ficamos por aqui 🙏🥰
+
+Freitas, [2026.12.29 21:18]
+💪
+
+Niacol, [2026.12.29 21:18]
+💪🏽💪🏽
+
+ana, [2026.12.29 21:18]
+Qual é o código de hj ?
+
+cris, [2026.12.29 21:19]
+presente 🎁
+
+barata, [2026.12.29 21:19]
+Certo 🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45a4dd86bf0a1012a78523a211cbb2788bcfbed7ca25e05673d9712ca0b7044e.png)
+[Contexto 2](../../assets/originals/43707a708b033f875493964f890aabf67d5593c1393b9a149d72df822a129d86.png)
+[Contexto 3](../../assets/originals/18f500570a306775bfb725c76f10c250301649df6b9dd8ddbfc6cd2b31bd5a94.png)
+[Contexto 4](../../assets/originals/ca8b8cc1bcf05c9cde3621636cf803a625a57ebc41ec5909d769e1dbd5472c20.png)
+[Contexto 5](../../assets/originals/400d7f8226ee5293a2bb98607555b4f9ff6f583e4f1c1263e5a9d66dd9946dee.png)
+[Contexto 6](../../assets/originals/4e81997d49a451ab5d04ec75a2d784238cc419ebb36ccf00f7fbda7ae5c10b7a.png)
+[Contexto 7](../../assets/originals/5ed6e753a0aa5da46db9eae648c0fa07dc6d086e6c0eae9a5f5de159e71775c3.png)
+[Contexto 8](../../assets/originals/52e158546275ddd0da131e4c0a09692d51fc311dad3ccaad171cb931ba15d804.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/abdc4c497b33e5332676e0d1f62c6c93a7dc330cc9a4e0671d991d6118079f27.png)
+
+```text
+PADRINHO, [2026.12.29 21:13]
+[ Foto ]
+
+barata, [2026.12.29 21:14]
+0. 71 obrigada
+
+PADRINHO, [2026.12.29 21:14]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+Juvenil, [2026.12.29 21:15]
+ainda vão mandar esculta
+
+PADRINHO, [2026.12.29 21:15]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa tarde". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Presente". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Qualquer saudação". Agradecemos a colaboração de todos.
+
+edivana, [2026.12.29 21:15]
+presente
+
+Ciso, [2026.12.29 21:16]
+Boa noite
+
+Juvenil, [2026.12.29 21:16]
+kkkkkkkkkkkkkkkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52e158546275ddd0da131e4c0a09692d51fc311dad3ccaad171cb931ba15d804.png)
+[Contexto 2](../../assets/originals/3b6cb4dea1395c363f87bc877c3dda82b271d9a21d6b76659a1463822cb15f26.png)
+[Contexto 3](../../assets/originals/6c6bcdc39a6ff522ee257d5483a4223fce6065a92782003530d4784f5d48f360.png)
+[Contexto 4](../../assets/originals/ae6535325368fd079af630bf657f4299295929b97f447ad014de3753efd0bb89.png)
+[Contexto 5](../../assets/originals/86e16c826ec9f7e523f35cff086733f4a6dad554853e8734751cb67fe5c9ac76.png)
+[Contexto 6](../../assets/originals/94a242445f949f277ec92ba7d021b25c291c2c44f73ee5a8a92ca32e91fbbcc5.png)
+[Contexto 7](../../assets/originals/a365549dcd1ebdf034aa45770cb38a1021220259434b4fcdf40767137bb66911.png)
+[Contexto 8](../../assets/originals/ce61728e46d5bd086e6c7c882311de30d5f2083901fa44af664967a53e01ec82.png)
+[Contexto 9](../../assets/originals/abdc4c497b33e5332676e0d1f62c6c93a7dc330cc9a4e0671d991d6118079f27.png)
+
