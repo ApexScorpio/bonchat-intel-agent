@@ -488,3 +488,90 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/3a9b991147d07d2bc94e80b308816f81c257f480419c311d704b5a6360bdaba9.png)
 [Contexto 9](../../assets/originals/c8765d1b677f94da7f97bdaf68feb69994030bd550838cedc963af077aefc8f3.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f3a93f71bc4ef4a892bb54db83e793ddcc5a56df2043ed0dc3924c937a73713f.png)
+
+```text
+Francisco, [2026.12.29 22:22]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:23]
+[ Vídeo ]
+
+Mariovic, [2026.12.29 22:23]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:23]
+[ Foto ]
+
+Joao Carreira, [2026.12.29 22:23]
+[ Arquivo : Screen_Recording_20261229_203444_TIMI.mp4 ]
+
+Francisco, [2026.12.29 22:23]
+Quando convidas um amigo a comprar um equipamento T3 ganhas uma oportunidade de sorteio quando convidas um amigo a comprar um equipamento T4 ganhas três oportunidades de sorteio e o teu amigo ganha uma oportunidade de sorteio quando o teu amigo compra um equipamento T5 também ganhas três oportunidades de sorteio e o teu amigo ganha duas oportunidades de sorteio
+
+Ricardo, [2026.12.29 22:24]
+Basta colocar membros na sua equipa e terá a chance da roleta, acima foi publicado sobre a campanha
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8765d1b677f94da7f97bdaf68feb69994030bd550838cedc963af077aefc8f3.png)
+[Contexto 2](../../assets/originals/22f4c5261bf13f73d86e226d3c39d8190302e4f59da85e10485004e545183530.png)
+[Contexto 3](../../assets/originals/77b8924d81650b264386e36a08b559704b14c33284c87aee0f5dc1006779be75.png)
+[Contexto 4](../../assets/originals/028db98ae5ebb088d3278eaf97883fcb076ed8f2860e4563978e8bcb7d30d1a1.png)
+[Contexto 5](../../assets/originals/d3764a16eaa644b277719407c3fba7fc1ecfd7f1773b78b845927b346aebf33c.png)
+[Contexto 6](../../assets/originals/23958e93adec3a140089f2fd0ddfac1f26a5dacec73dd446e1dfd855c77f27cc.png)
+[Contexto 7](../../assets/originals/8c25605f4d0213ebfdd293d033daaf396d2df8c8ac87d3fcd795a279bf4c15a4.png)
+[Contexto 8](../../assets/originals/f3a93f71bc4ef4a892bb54db83e793ddcc5a56df2043ed0dc3924c937a73713f.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/01b08a4e7d971c4539ab1fc1567bf77f005c2af128688fa7ea81475243c6c0a6.png)
+
+```text
+Joana Assistente, [2026.12.29 22:19]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+Francisco, [2026.12.29 22:19]
+[ Vídeo ]
+
+Tomás Andrade, [2026.12.29 22:20]
+Então como é que posso participar neste sorteio do telemóvel
+
+Patrick, [2026.12.29 22:22]
+[ Vídeo ]
+
+Francisco, [2026.12.29 22:22]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:23]
+[ Vídeo ]
+
+Mariovic, [2026.12.29 22:23]
+[ Foto ]
+
+Mariovic, [2026.12.29 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f23565f992c06eef7e80ca201346370fa4eede6c6b641da186c6052de9a835d.png)
+[Contexto 2](../../assets/originals/aac614b1dc0c1c166df8fa740e831e667e12108997414476e386757d78692d6e.png)
+[Contexto 3](../../assets/originals/7f7bf2c549f7f00b9013b453fe030f5b11ee764632f92fcb5f8da9f37f94ed7d.png)
+[Contexto 4](../../assets/originals/54ae032a28bd3a000f719ed5bbce6fc0010c2bfa9afd798d66a95603eb8c5bc7.png)
+[Contexto 5](../../assets/originals/f310cfc027088ea543065b1960fad0d89ba2a40a6fff5d56a61bc2d27a0475c3.png)
+[Contexto 6](../../assets/originals/eb8800cc4e7cc1367c3e8b351c3809f32ca83a098d262d6a19eab968f7b7deaf.png)
+[Contexto 7](../../assets/originals/c613c6f15200f8885501b912915a2dbc5a69811a888a1468fe54a900204263bd.png)
+[Contexto 8](../../assets/originals/01b08a4e7d971c4539ab1fc1567bf77f005c2af128688fa7ea81475243c6c0a6.png)
+
