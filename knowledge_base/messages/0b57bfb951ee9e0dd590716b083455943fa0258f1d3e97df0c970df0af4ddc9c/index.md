@@ -1289,3 +1289,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92c6314a2d1bff7f2b28f913196553994d24f83ca5d6ca8abdee18292afe1ab5.png)
 [Contexto 8](../../assets/originals/e7bb3dcd7121ef86febed8f47add5efb388075bbe6d250609262301a3ea79625.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/5ce47a8c6eb9b429ad49a96fb13183f9d4e20ab7d5fd0a1ea590bdcd43a5c47f.png)
+
+```text
+carla, [2026.12.29 21:30]
+[ Foto ]
+
+MVale, [2026.12.29 21:30]
+0.91
+
+Jose Balbino, [2026.12.29 21:30]
+obrigado Theodore,  vou ter de sair para fazer um tratamento à minha esposa.
+
+SUCESSO a todos
+
+Luciana Monteiro, [2026.12.29 21:30]
+Obrigada Theodore
+
+Junior Almeida, [2026.12.29 21:30]
+[ Foto ]
+
+M. Fernanda Fernandes, [2026.12.29 21:30]
+[ Foto ]
+
+Fernando, [2026.12.29 21:30]
+0 44
+
+Vale, [2026.12.29 21:30]
+0.3
+
+Micaela, [2026.12.29 21:30]
+0.66
+
+Nilza Batista, [2026.12.29 21:30]
+0,44 obrigada theodore feliz ano novo
+
+luana, [2026.12.29 21:30]
+0.3
+
+roxana montes, [2026.12.29 21:30]
+07
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7bb3dcd7121ef86febed8f47add5efb388075bbe6d250609262301a3ea79625.png)
+[Contexto 2](../../assets/originals/47ead72db4fac0f712cbb3654c3b0e3f405a7178eaad00a2ed4b04fd7b0c69ff.png)
+[Contexto 3](../../assets/originals/1cde7ec1431498fc4ed4adcf9aa0810e5fbddf203ed8530be99d3b3e8db25b9d.png)
+[Contexto 4](../../assets/originals/c1876e446c7ab7d78cdfa33f371404b0575cd6dd873f8b22d2f38c42fdf6797d.png)
+[Contexto 5](../../assets/originals/b10907ce55857bd4e96c28f2ac7ef98c3fbd8a057cdd819ff8479a10cb85b735.png)
+[Contexto 6](../../assets/originals/13341df5fde8108e27be04230c225591fd9e296c8c7431e42b362f3e9d924df4.png)
+[Contexto 7](../../assets/originals/a01d353d5f5acb72d41a57dccb249207416bc4576192dc2342341619cc5d2875.png)
+[Contexto 8](../../assets/originals/5ce47a8c6eb9b429ad49a96fb13183f9d4e20ab7d5fd0a1ea590bdcd43a5c47f.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/9d2a1a3c7e08de5f8893bce541932a5c6c66e5629e0e3ae7cf98ae1e830e5698.png)
+
+```text
+nuñez, [2026.12.29 21:30]
+[ Foto ]
+
+renato, [2026.12.29 21:30]
+Obrigada
+
+carla, [2026.12.29 21:30]
+[ Foto ]
+
+MVale, [2026.12.29 21:30]
+0.91
+
+Jose Balbino, [2026.12.29 21:30]
+obrigado Theodore,  vou ter de sair para fazer um tratamento à minha esposa.
+
+SUCESSO a todos
+
+Luciana Monteiro, [2026.12.29 21:30]
+Obrigada Theodore
+
+Junior Almeida, [2026.12.29 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ce47a8c6eb9b429ad49a96fb13183f9d4e20ab7d5fd0a1ea590bdcd43a5c47f.png)
+[Contexto 2](../../assets/originals/ce296c37fec95b36c24144ada037dc1d95d0b54e3f8171ec80e33611c58dfdfa.png)
+[Contexto 3](../../assets/originals/db4fc728769374912d6a2ff0667068b5657b492e68e9ab2c159c8535befac67e.png)
+[Contexto 4](../../assets/originals/68b4987839093ed1db29b1345b015b817b8765f90c549732a8420a60c4336c34.png)
+[Contexto 5](../../assets/originals/54e4fa642a4efe011025490269563bac8611847d3edd3131ad83593df1bb7c2c.png)
+[Contexto 6](../../assets/originals/7a3865acfeb71eea54813af4fb5e37648156703369de328a2efb8f2def273a9d.png)
+[Contexto 7](../../assets/originals/1fe7c05be1415ee15439ce67f105c1f56a9bf98e7efa60ac3916491303a2b532.png)
+[Contexto 8](../../assets/originals/9d2a1a3c7e08de5f8893bce541932a5c6c66e5629e0e3ae7cf98ae1e830e5698.png)
+
