@@ -1367,3 +1367,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a4a214f870be52d09a3536be74c40b129e317179b3d3b306e8a31474283a77c3.png)
 [Contexto 8](../../assets/originals/7572e6651e07ee2ad68d20f56bf102ab4c6d341318836130ae3a8d68d63c22eb.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/767fdcec81e16cb9b3fc5469c5e252db39d9d4fa9dad2b07e00b96128973e9a7.png)
+
+```text
+Helena, [2026.12.29 19:21]
+[ Foto ]
+
+MarianaSantos, [2026.12.29 19:27]
+[ Arquivo : Screenshot_20261229_155618_Chrome.jpg ]
+
+MarianaSantos, [2026.12.29 19:27]
+Comprei o produto guarda chuva no timi mall, graças a ajuda do meu superior
+
+TIMI Mall — Administrador, [2026.12.29 19:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 19:30]
+🚀🚀🚀Caros parceiros, atenção por favor: a compra relâmpago dos produtos de benefício da TIMI Mall começa dentro de 30 minutos!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+M、aA, [2026.12.29 19:33]
+[ Foto ]
+
+Simão, [2026.12.29 19:37]
+[ Foto ]
+
+Simão, [2026.12.29 19:37]
+Boa noite a todos. Já estou à espera deste valor na minha carteira desde dia 15 e o valor ainda não chegou.
+Preciso que verifiquem com urgência, pois já estou a aguardar há algum tempo.
+
+Miguel, [2026.12.29 19:39]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.29 19:41]
+Não se preocupe, vou ajudá-lo(a) a tratar disso agora.
+
+Simão, [2026.12.29 19:45]
+Obrigada !
+
+A.D, [2026.12.29 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7572e6651e07ee2ad68d20f56bf102ab4c6d341318836130ae3a8d68d63c22eb.png)
+[Contexto 2](../../assets/originals/101f54b24635b2efa5461f965e52c4dc5fb0abb221b944076dbc957b1eb7cfad.png)
+[Contexto 3](../../assets/originals/df9e68e99bd0fedbb55c224b2d95f48868a2c9456905459d0d3aba9842f7efe7.png)
+[Contexto 4](../../assets/originals/30c710263cfb21973ee2d1525829fc56eed05afcea914b8770fd7d0e688272e7.png)
+[Contexto 5](../../assets/originals/05079b64254eda8165c512d09940c5e81d377e15765c35222b7d12c2b6ceddfe.png)
+[Contexto 6](../../assets/originals/df9f1acc59d67567dd8dc536eef2ad21173861174842f7e884e7dfb4355532a6.png)
+[Contexto 7](../../assets/originals/04a8dbab283c19a2ce80fe94bbac26f109d9c78f879c36713b67f0fa90185a4c.png)
+[Contexto 8](../../assets/originals/767fdcec81e16cb9b3fc5469c5e252db39d9d4fa9dad2b07e00b96128973e9a7.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c752becce08c6dff7382216cb2d45b3bdc6d24edfbfc373dcac3da796b77cc8e.png)
+
+```text
+Bárbara, [2026.12.29 18:27]
+[ Foto ]
+
+Nadisonc7, [2026.12.29 18:36]
+Boa tarde
+
+Afonso Coelho, [2026.12.29 18:49]
+boa  noite
+
+Neusa, [2026.12.29 18:55]
+[ Foto ]
+
+Dionisia, [2026.12.29 18:58]
+As ferias também não contam ??
+
+Neves, [2026.12.29 18:59]
+não as férias não contam
+
+LuizJunior, [2026.12.29 19:01]
+[ Arquivo : Screenshot_20261229_155618_Chrome.jpg ]
+
+maria quintinhas, [2026.12.29 19:02]
+.
+
+LuizJunior, [2026.12.29 19:02]
+Ajudei uma pessoa a investir no timi mall comprando o investimento de guarda chuva!🙏
+
+Dionisia, [2026.12.29 19:05]
+Obrigada
+
+Tavares, [2026.12.29 19:07]
+[ Foto ]
+
+Helena, [2026.12.29 19:21]
+[ Foto ]
+
+MarianaSantos, [2026.12.29 19:27]
+[ Arquivo : Screenshot_20261229_155618_Chrome.jpg ]
+
+MarianaSantos, [2026.12.29 19:27]
+Comprei o produto guarda chuva no timi mall, graças a ajuda do meu superior
+
+TIMI Mall — Administrador, [2026.12.29 19:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/767fdcec81e16cb9b3fc5469c5e252db39d9d4fa9dad2b07e00b96128973e9a7.png)
+[Contexto 2](../../assets/originals/0a00a05ab994dca9b2cc7945f996d0e05980a9b039a1508add56f18cc2990c31.png)
+[Contexto 3](../../assets/originals/6b95cbfe48c88837c93d837b6c48487a15c8eefcc97b1adb5eb7b36d4a219cb6.png)
+[Contexto 4](../../assets/originals/68b985372f5a2cd34559090a84b4adac90b8259f316ee4e23c4d207eacdaecb1.png)
+[Contexto 5](../../assets/originals/6a41383c862b751e574d7a14ec2a14b4c571f0b6ffdca5f48ebc9c5669b5e6ee.png)
+[Contexto 6](../../assets/originals/281510d0746c55aa4a02062b02bdac3529ddb94053ca467c669e57591bfd2e36.png)
+[Contexto 7](../../assets/originals/bbc3dde86b64e9fad9e67f17e021b3b1e11ee742ff153d25a9d4be3f6de7f906.png)
+[Contexto 8](../../assets/originals/c752becce08c6dff7382216cb2d45b3bdc6d24edfbfc373dcac3da796b77cc8e.png)
+
