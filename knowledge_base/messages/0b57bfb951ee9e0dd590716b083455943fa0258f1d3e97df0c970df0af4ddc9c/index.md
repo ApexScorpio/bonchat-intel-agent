@@ -3304,3 +3304,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ecca7b4a078b1f293fc6e669fa804b1f3f69f7006cfdc82b93510cdf617bfe85.png)
 [Contexto 8](../../assets/originals/973ef72d337e73868dc2819a6508d576672d2701e97fff4a7b32cf8db5c25f82.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/493cacd3a975cec6340f799af473a7d9f8b54f0e48b1f106b37e4f03917d71f5.png)
+
+```text
+lauri, [2026.12.29 21:25]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.29 21:25]
+não estou conseguindo fazer o print
+
+Pedro, [2026.12.29 21:25]
+clica na imagem baixa manda pro colega depois tira print da tela e manda aqui no ícone de paisagem
+
+Agnalda, [2026.12.29 21:25]
+[ Foto ]
+
+lauri, [2026.12.29 21:25]
+[ Foto ]
+
+Elsa, [2026.12.29 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27552b1e89fd5dee6f73d4d7a4a83fac6247d9744508836360faa11f801031cf.png)
+[Contexto 2](../../assets/originals/b14668a5f22d9c4db4ef6fcaea89c8af6b757f1cc3be48f01164d87597cc32ed.png)
+[Contexto 3](../../assets/originals/5e34f552d24e7b818764a08f06702bacbcda049d40c8a3c9c89d5c38150dee18.png)
+[Contexto 4](../../assets/originals/db024900d1f821c9527ba9b5b44825c934f32ec04a3834bf3c9e238aedc3f099.png)
+[Contexto 5](../../assets/originals/cf32704493267623e831c784b95a223c1c591428559b6aea48e5331484180586.png)
+[Contexto 6](../../assets/originals/1b7548f8fe21b30ca50abb8a5bc675e2f0b98609303d6274ef8f95c78dbe7217.png)
+[Contexto 7](../../assets/originals/ead6181cc92753a71eafc37ef64a35d35fcb1232e7cbede3d717845b2616e945.png)
+[Contexto 8](../../assets/originals/493cacd3a975cec6340f799af473a7d9f8b54f0e48b1f106b37e4f03917d71f5.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/dd5c7815cb0803c0ee07a35303d3af80ede5f9ce003310dd9f23fd91c68163f9.png)
+
+```text
+kabama, [2026.12.29 21:25]
+Quem ganhou?
+
+lauri, [2026.12.29 21:25]
+[ Foto ]
+
+lauri, [2026.12.29 21:25]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.29 21:25]
+não estou conseguindo fazer o print
+
+Pedro, [2026.12.29 21:25]
+clica na imagem baixa manda pro colega depois tira print da tela e manda aqui no ícone de paisagem
+
+Agnalda, [2026.12.29 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/493cacd3a975cec6340f799af473a7d9f8b54f0e48b1f106b37e4f03917d71f5.png)
+[Contexto 2](../../assets/originals/c30c9d6ae868a28f514e991a9f716529c38b4cafa6a58cb07f5d06c09a8ab5c8.png)
+[Contexto 3](../../assets/originals/80e87fc38c9c14d788f9cb39c024060be9983fec2a6a7ecc15f1c5fd4ed47b20.png)
+[Contexto 4](../../assets/originals/c07a95b25ab236870fd82a2724a4a29c36f7519278acd11e5239f18c6167b95c.png)
+[Contexto 5](../../assets/originals/cd43995508bd79529c6946ab9f782f0ceb49a6b0a2c0a2c444c69ce9f525045b.png)
+[Contexto 6](../../assets/originals/1c7b50aaa9e3d67a6e685d4c958b8ef1daae20ec2ab8c58b86f6988630f47978.png)
+[Contexto 7](../../assets/originals/5dd3eaf00077cd27af5d96916604cd905f872e87587cfbed3faabf57f79e1855.png)
+[Contexto 8](../../assets/originals/dd5c7815cb0803c0ee07a35303d3af80ede5f9ce003310dd9f23fd91c68163f9.png)
+
