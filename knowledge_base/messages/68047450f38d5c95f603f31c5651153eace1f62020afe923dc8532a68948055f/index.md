@@ -5100,3 +5100,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f6a77adc27b954c46ec5041777ba8c240310142cde69f9d594eb1e771c9a27cb.png)
 [Contexto 8](../../assets/originals/2490d3e4cc9443b07b3b09effb47225c3a1ce06ddb673f5d63329d181459ca3f.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/69e93c99e7002604a672a752c8f3eb44d0068d52f18c2b10fcf701efefd1fdc0.png)
+
+```text
+Diane, [2026.12.29 20:36]
+[ Foto ]
+
+Diane, [2026.12.29 20:36]
+Live boa demais
+
+Simoes1974, [2026.12.29 20:36]
+Booa noite a todos!!!
+
+Edgar, [2026.12.29 20:36]
+mesmo e as mensagem importantes ficam perdidas e depois vêem perguntar .. o código?e não sei que e não sei que mais
+
+Edgar, [2026.12.29 20:36]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+nunes, [2026.12.29 20:36]
+Pessoal Jonas está aqui
+
+Edgar, [2026.12.29 20:36]
+não sabes ler os avisos?
+
+Camila, [2026.12.29 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2490d3e4cc9443b07b3b09effb47225c3a1ce06ddb673f5d63329d181459ca3f.png)
+[Contexto 2](../../assets/originals/5f3b81f0f905ff561076c430d93731018f96fbfe0973313793be71ee68a791b3.png)
+[Contexto 3](../../assets/originals/23aa7d9f416ff44f0a7636ca5c453eba3e4fda37df27234ad3e7784adfd4fbe8.png)
+[Contexto 4](../../assets/originals/bac40e4410b6fb377a25524c84d777a8b0a297388019f33ead6799f80bdf4da4.png)
+[Contexto 5](../../assets/originals/0fde8f89356110e7489d579ca42affc9bb3751c05c2cc09790263c1e99198eab.png)
+[Contexto 6](../../assets/originals/43eb593d0923fc64d6a5168281f0f9ae82e47711e44503d6c5e385fd80c2bdf4.png)
+[Contexto 7](../../assets/originals/3fa54c0e48ac73dfe1c3159e0bdc46631b65deb0842bceff7b4f6ba010de442f.png)
+[Contexto 8](../../assets/originals/69e93c99e7002604a672a752c8f3eb44d0068d52f18c2b10fcf701efefd1fdc0.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/ce7df0fd800e1ce82f149748e6146e63d9bc865e2e9cf44c723fe1b88031c079.png)
+
+```text
+Andreia, [2026.12.29 20:34]
+[ Foto ]
+
+frances, [2026.12.29 20:34]
+fogooo
+
+Edgar, [2026.12.29 20:34]
+pois não ou então não gostam de respeitar
+
+Sobral.Rique, [2026.12.29 20:34]
+tbm acho
+
+Edgar, [2026.12.29 20:35]
+tem de haver castigos para ver se aprendem
+
+PADRINHO, [2026.12.29 20:35]
+Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good evening." We appreciate everyone's cooperation. Please do not send "Good afternoon." We appreciate everyone's cooperation. Please do not send "Present." We appreciate everyone's cooperation. Please do not send any greetings. We appreciate everyone's cooperation.
+
+flavia, [2026.12.29 20:35]
+enchem de mensagem
+
+flavia, [2026.12.29 20:35]
+já que falaram que não pode
+
+Diane, [2026.12.29 20:36]
+[ Foto ]
+
+Diane, [2026.12.29 20:36]
+Live boa demais
+
+Simoes1974, [2026.12.29 20:36]
+Booa noite a todos!!!
+
+Edgar, [2026.12.29 20:36]
+mesmo e as mensagem importantes ficam perdidas e depois vêem perguntar .. o código?e não sei que e não sei que mais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69e93c99e7002604a672a752c8f3eb44d0068d52f18c2b10fcf701efefd1fdc0.png)
+[Contexto 2](../../assets/originals/18d5eb134efb9d2525e195ffc3f3e9b1ce2cf3363739baef92f89cc934a30fec.png)
+[Contexto 3](../../assets/originals/725df80c056762b7a3b2ae5e69ae235462e022baf34a2a0072d5bcf5107ea950.png)
+[Contexto 4](../../assets/originals/e5b5198ae0b50869fb66d2f7d4d185d0c22c0b3a1b71044f12fa42f82cf0d6c5.png)
+[Contexto 5](../../assets/originals/0f615d75264c8cdbab56a90953f88a5834fc0db4fca63156f714d139fad5179e.png)
+[Contexto 6](../../assets/originals/7a177ebeb92e12f69a2da413a3bfa0fc08760bf1cc3924a48498ecaef6008900.png)
+[Contexto 7](../../assets/originals/b282a1d8a091ac34e7d8c792e8349f301bace21322986769ea45f23fd460b033.png)
+[Contexto 8](../../assets/originals/ce7df0fd800e1ce82f149748e6146e63d9bc865e2e9cf44c723fe1b88031c079.png)
+
