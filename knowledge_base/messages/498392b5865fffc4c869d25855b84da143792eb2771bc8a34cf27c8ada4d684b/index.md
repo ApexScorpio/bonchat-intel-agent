@@ -1860,3 +1860,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1fe8935b95dd24f0fb3a64a1003964b01861ec4f76078038b1d9a29d351b0295.png)
 [Contexto 8](../../assets/originals/a40dca996b2753812a7be73eb336a83eb9626145995db4565935894c1840da8a.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f33c70455c309216db212c0b26932d3efd39a33212c47d77720008b3cffb3e23.png)
+
+```text
+Francisco, [2026.12.29 13:07]
+[ Foto ]
+
+Francisco, [2026.12.29 13:08]
+Concluí novamente o investimento ☺️
+
+Almeida, [2026.12.29 13:09]
+pra cima
+
+João Dias, [2026.12.29 13:09]
+[ Foto ]
+
+Regina, [2026.12.29 13:10]
+[ Foto ]
+
+Neusa, [2026.12.29 13:18]
+[ Foto ]
+
+Salomé, [2026.12.29 13:18]
+foi respondida sim, Leonor, fui eu que me equivoquei e fui esclarecida. Por isso disse que está tudo ok... não há problema algum.
+
+escobar, [2026.12.29 13:26]
+[ Foto ]
+
+A.D, [2026.12.29 13:27]
+[ Foto ]
+
+Vailavai, [2026.12.29 13:28]
+A AI faz coisas maravilhosas
+
+Fabiana, [2026.12.29 13:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a40dca996b2753812a7be73eb336a83eb9626145995db4565935894c1840da8a.png)
+[Contexto 2](../../assets/originals/62d888aab7e3ad7c28e968d4ff83b313e69db231527297d8521b7e4f730045bc.png)
+[Contexto 3](../../assets/originals/66309f2161ad469edcd39680d6fe78339c3899d97ca2a64e53ffe39903e6a040.png)
+[Contexto 4](../../assets/originals/f0966262d3a984b2c05cac594e88dea65cbe55c8d06bccfad6bf4ce2da7a2171.png)
+[Contexto 5](../../assets/originals/a20387d32d56d5a79ee5b148b2d688f81179840ca38825ba8994f8d71d339ff2.png)
+[Contexto 6](../../assets/originals/e15c4c71f0870d5f91fcbc8c957b3a6d891fccb4b7d421a5dcfb90bffff7e61f.png)
+[Contexto 7](../../assets/originals/406de15b9df52f5c267b8fb470b890b7f87c54c1aba2367812df700735866aff.png)
+[Contexto 8](../../assets/originals/f33c70455c309216db212c0b26932d3efd39a33212c47d77720008b3cffb3e23.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/79df03e3d28752acd97baf54d1f41e4ff01909ae3945c662851b659786365407.png)
+
+```text
+Teresa, [2026.12.29 12:44]
+[ Foto ]
+
+Teresa, [2026.12.29 12:44]
+O meu amigo também já comprou o pacote de boas-vindas para novos membros
+
+carvalho, [2026.12.29 12:45]
+Mas hoje a mota não anda ?
+
+Sandra Pereira, [2026.12.29 12:49]
+anda
+
+Neves, [2026.12.29 12:49]
+anda sim
+
+Sandra Pereira, [2026.12.29 12:49]
+[ Foto ]
+
+Carvalho, [2026.12.29 12:49]
+856443
+
+Neves, [2026.12.29 12:50]
+856443
+
+Almeida, [2026.12.29 13:03]
+boa
+
+António Gomes, [2026.12.29 13:05]
+🔥🚴🏼🔥🚴🏼🔥🚴🏼
+
+Mariano, [2026.12.29 13:07]
+[ Foto ]
+
+Francisco, [2026.12.29 13:07]
+[ Foto ]
+
+Francisco, [2026.12.29 13:08]
+Concluí novamente o investimento ☺️
+
+Almeida, [2026.12.29 13:09]
+pra cima
+
+João Dias, [2026.12.29 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f33c70455c309216db212c0b26932d3efd39a33212c47d77720008b3cffb3e23.png)
+[Contexto 2](../../assets/originals/21c0b0ad33b181e10c3aec168c17b337988c008dd50331b594368c76bae3457e.png)
+[Contexto 3](../../assets/originals/4d08508c8da24776896d5288835d10e3ea4c9dc241e5f6273d41e31d2b9e65bd.png)
+[Contexto 4](../../assets/originals/31bef88197278a8c39f5ed26a146ee7c6aa243278339a077d8a3ecf3e1b13c6c.png)
+[Contexto 5](../../assets/originals/1111526cf4d60d9583edd35f208d8e5a3b053acf526a267fb4e752f65eed7d63.png)
+[Contexto 6](../../assets/originals/a99a1624ebdfbd5729dbe134b535f864cfd5d5b0ed9e67cea513b7079f351716.png)
+[Contexto 7](../../assets/originals/a9f62b562966576f2b4b9aa582ba450eb9bb59b5ae1517e7d8511f1ef0289f1d.png)
+[Contexto 8](../../assets/originals/79df03e3d28752acd97baf54d1f41e4ff01909ae3945c662851b659786365407.png)
+
