@@ -4435,3 +4435,105 @@ Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a9870c48fa1b4665f52e8400c25e7cbf8387d718c604da47ac3cbb96f41fa51c.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/b8d9e271cf622d96d727f041e911ac7251507046f83a42b88a02fdab841459ca.png)
+
+```text
+Edgar, [2026.12.29 20:46]
+e mesmo assim não sei se entenden
+
+Rosangela, [2026.12.29 20:46]
+alguém pode mandar para mim o código
+
+Angela Sousa, [2026.12.29 20:46]
+Acredito que aqui só tem gente adulta e inteligente não desrespeite o que foi pedido pra não fazer
+
+isac dantas, [2026.12.29 20:46]
+[ Foto ]
+
+kelsonn, [2026.12.29 20:46]
+[ Foto ]
+
+Edgar, [2026.12.29 20:47]
+aqui temos adultos que entendem e depois temos as crianças que não respeitam
+
+Josiana, [2026.12.29 20:47]
+presente
+
+Angela Sousa, [2026.12.29 20:47]
+É isso
+
+carina almada, [2026.12.29 20:47]
+presente
+
+Edgar, [2026.12.29 20:47]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60950126ced4b444e615ae0475bad89525a960685ddcbf1ce34880f98545091c.png)
+[Contexto 2](../../assets/originals/483394bc344deb22a2ecc394f8153fccb779d44464ad80120200bc4a71e0ff60.png)
+[Contexto 3](../../assets/originals/607565726c8a1dbb2d015c48086cef8d6b86caa02c51bf8996672cdfed6f786e.png)
+[Contexto 4](../../assets/originals/9397c8ad6123b9a52a07c8f73cfc4e539481e68a4291142797628b1b0fa319f5.png)
+[Contexto 5](../../assets/originals/a3ba7083ae0d241c4dffe9f14f9d157c4710d62d78d4600f72f4f4f50138189d.png)
+[Contexto 6](../../assets/originals/c526caa53da5b7dd9c95d37e24d7b09eec1161b1a077e9a90a4b6e68f738aa73.png)
+[Contexto 7](../../assets/originals/480465ab525149e2d1413d0cd484905fc25d454b9949f4cf63779ae41f701cbf.png)
+[Contexto 8](../../assets/originals/b8d9e271cf622d96d727f041e911ac7251507046f83a42b88a02fdab841459ca.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/0d3e45d3559f0e0a3930673bce93912d74bdf0ab1a899816f5e623bc34e295ae.png)
+
+```text
+Edgar, [2026.12.29 20:45]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jesus, [2026.12.29 20:45]
+eu acho que a única maneira pra eles entenderem
+
+Geny, [2026.12.29 20:45]
+[ Foto ]
+
+seven, [2026.12.29 20:45]
+👍
+
+Edgar, [2026.12.29 20:46]
+e mesmo assim não sei se entenden
+
+Rosangela, [2026.12.29 20:46]
+alguém pode mandar para mim o código
+
+Angela Sousa, [2026.12.29 20:46]
+Acredito que aqui só tem gente adulta e inteligente não desrespeite o que foi pedido pra não fazer
+
+isac dantas, [2026.12.29 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d57f391a32b1549822df75f80e34623e908266d3651bd9c260edc585964849a.png)
+[Contexto 2](../../assets/originals/3454bc50ed77a6244614330e8311d8315e6218f65a3edcf856413350ccfa499b.png)
+[Contexto 3](../../assets/originals/303c773f97a66febafc7e173690e0a5cc8e812d330f13076c21232998f0120e6.png)
+[Contexto 4](../../assets/originals/7ca5be0233b01a0b9b5cb90ff102e040e328f3fb2c500a599ac9d0c8108f2365.png)
+[Contexto 5](../../assets/originals/2a03d2a8ecf20711970168bdb2f93223a4548e66b5289c4226a237bd89689820.png)
+[Contexto 6](../../assets/originals/05ed804f3fad62e3d60fecb4aad4af98ab750b4795563068130c5505b319a2ee.png)
+[Contexto 7](../../assets/originals/50762aecc2c0d7bbc397a606ac6e3a2efda7a17d41030d33ffd5eccbe26f0cf2.png)
+[Contexto 8](../../assets/originals/0d3e45d3559f0e0a3930673bce93912d74bdf0ab1a899816f5e623bc34e295ae.png)
+
