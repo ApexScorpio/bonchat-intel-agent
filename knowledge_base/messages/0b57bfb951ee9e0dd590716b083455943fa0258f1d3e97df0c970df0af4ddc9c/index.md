@@ -5703,3 +5703,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbdba4282345fb066e3e9be78878ab2d53f73ceb56cab84ebab0b2f40c5a1d4c.png)
 [Contexto 8](../../assets/originals/66d6cb394c2a3547d654191299dc0c6dae6d35cda1227e4b43665255d3e982cb.png)
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/439380eba89e69a196e6b732cc4466e043819c2e5dd28c10a81c3a29e820818a.png)
+
+```text
+Gustavo Gomes, [2026.12.29 21:15]
+pode falar
+
+Agnalda, [2026.12.29 21:15]
+sim
+
+Gustavo Gomes, [2026.12.29 21:15]
+por favor
+
+Anna Sofia, [2026.12.29 21:16]
+qual subsídio?
+
+Theodore, [2026.12.29 21:16]
+[ Foto ]
+
+enddy, [2026.12.29 21:16]
+👏🏽👏🏽
+
+Pedro, [2026.12.29 21:16]
+sim
+
+Sandra sousa, [2026.12.29 21:16]
+sim
+
+Aliona, [2026.12.29 21:16]
+Eu ainda não sei dê subsídio
+
+Williams, [2026.12.29 21:16]
+👍
+
+susana, [2026.12.29 21:16]
+sim sei
+
+Ana Silva, [2026.12.29 21:16]
+algumas
+
+Lorenzo, [2026.12.29 21:16]
+o que?
+
+iara isidro, [2026.12.29 21:16]
+tbm nao sei qual é o subsidio de fim de ano
+
+Luciana Monteiro, [2026.12.29 21:16]
+sim
+
+Gouveia, [2026.12.29 21:16]
+algumas
+
+Patrícia, [2026.12.29 21:16]
+esgotado
+
+carla, [2026.12.29 21:16]
+Sim 👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66d6cb394c2a3547d654191299dc0c6dae6d35cda1227e4b43665255d3e982cb.png)
+[Contexto 2](../../assets/originals/d6c351a21d0389410c91284f8f36a50ab1bab8eb2a3d2fe5194c8cc10e843f78.png)
+[Contexto 3](../../assets/originals/5d7bbdf20e5a34a6108b384e7c889fa251c0c8ae687f435929f5f9d78d8a9266.png)
+[Contexto 4](../../assets/originals/cfd0e0ac467933a53bf470a567c5c5f7271b58d0141fa5e090f0bb867a92a840.png)
+[Contexto 5](../../assets/originals/eb1c4baba8b35dfc098acce15d7474f266d13d55181ed80c25f1cba8fe98250a.png)
+[Contexto 6](../../assets/originals/fcc292448ed69a9681b70e55f0cafa11d7262a25be86cb064f1d24c9dac9341a.png)
+[Contexto 7](../../assets/originals/bce9a7dbac24a07800eb44cf28a045c1e61ea82f6eac4c64e29e5fce495a7926.png)
+[Contexto 8](../../assets/originals/439380eba89e69a196e6b732cc4466e043819c2e5dd28c10a81c3a29e820818a.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/6de7fa99ffac0d828df231aa0a123dfddb1cea24a7b91156fb8bb38a3e79bb41.png)
+
+```text
+Elly, [2026.12.29 21:15]
+temos sim
+
+Ion Ursu, [2026.12.29 21:15]
+sim
+
+Maria Soares, [2026.12.29 21:15]
+sim
+
+Joao Ursu, [2026.12.29 21:15]
+ok
+
+roxana montes, [2026.12.29 21:15]
+Sim
+
+Arlinda, [2026.12.29 21:15]
+sim
+
+Ediney007, [2026.12.29 21:15]
+sim
+
+nuñez, [2026.12.29 21:15]
+sim
+
+Nini, [2026.12.29 21:15]
+sim
+
+Vânia, [2026.12.29 21:15]
+N sei sobre esse subsídio
+
+miguel silva, [2026.12.29 21:15]
+sim
+
+Andreia Baron, [2026.12.29 21:15]
+Sim
+
+YARA VARELA, [2026.12.29 21:15]
+sim
+
+Neusa, [2026.12.29 21:15]
+0.32
+
+Juliana, [2026.12.29 21:15]
+sim
+
+Gustavo Gomes, [2026.12.29 21:15]
+pode falar
+
+Agnalda, [2026.12.29 21:15]
+sim
+
+Gustavo Gomes, [2026.12.29 21:15]
+por favor
+
+Anna Sofia, [2026.12.29 21:16]
+qual subsídio?
+
+Theodore, [2026.12.29 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/439380eba89e69a196e6b732cc4466e043819c2e5dd28c10a81c3a29e820818a.png)
+[Contexto 2](../../assets/originals/71964ebe7ffd9b8312ffcce6324ff8007f29beb6a2c3f5f7a0a63b2c37c049d9.png)
+[Contexto 3](../../assets/originals/ff00194960994e7aa8c6f9d4210a34319d13b58e688586c58984df9b56151bdb.png)
+[Contexto 4](../../assets/originals/b7587a8309a1f46d30b910471b7b14bd362207b26cfd3a69f92d6d8493fbb24d.png)
+[Contexto 5](../../assets/originals/da4ad467de58f9736c4badd6131464ea89573007b74dde323cca34a07d4e6eb4.png)
+[Contexto 6](../../assets/originals/47cbaab25b2c9e2bab1ad1ec8f808a8003d8d5cc316332327f3eb39ebb793c61.png)
+[Contexto 7](../../assets/originals/179fd35c107405e021a146127fd01323f19d698096f19c19d59b6f37e9b3a21a.png)
+[Contexto 8](../../assets/originals/6de7fa99ffac0d828df231aa0a123dfddb1cea24a7b91156fb8bb38a3e79bb41.png)
+
