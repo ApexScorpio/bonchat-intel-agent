@@ -153,6 +153,88 @@ class LevelDBExtractorTests(unittest.TestCase):
             self.assertEqual(ks_out, sample_ks)
             self.assertEqual(info["source"], "cache")
 
+    def test_iter_ldb_skips_file_not_found_gracefully(self):
+        skipped = []
+        with mock.patch("builtins.open", side_effect=FileNotFoundError("compacted")):
+            items = list(lx.iter_ldb(r"D:\fake\023000.ldb", skipped_files=skipped))
+        self.assertEqual(items, [])
+        self.assertEqual(len(skipped), 1)
+        self.assertIn("FileNotFoundError", skipped[0]["reason"])
+        self.assertIn("023000.ldb", skipped[0]["path"])
+
+    def test_scan_big_db_retries_once_on_ldb_compaction(self):
+        calls = {"count": 0}
+
+        def fake_list(_db_dir):
+            calls["count"] += 1
+            return [("ldb", r"D:\fake\000001.ldb")]
+
+        def fake_iter_ldb(path, key_min=None, key_max=None, skipped_files=None):
+            if calls["count"] == 1 and skipped_files is not None:
+                skipped_files.append({"path": path, "reason": "FileNotFoundError: gone"})
+            return iter([])
+
+        skipped = []
+        with (
+            mock.patch.object(lx, "_list_db_files", side_effect=fake_list),
+            mock.patch.object(lx, "iter_ldb", side_effect=fake_iter_ldb),
+        ):
+            clean, max_blen, _stat = lx._scan_big_db_for_day(
+                r"D:\fake", "test", b"\x00" * 81, 0, 1000, skipped
+            )
+        self.assertEqual(calls["count"], 2)
+        self.assertEqual(clean, {})
+        self.assertEqual(max_blen, 0)
+        self.assertEqual(skipped, [])
+
+    def test_hidden_subprocess_kwargs_hides_console_on_windows(self):
+        kw = lx._hidden_subprocess_kwargs()
+        if os.name == "nt":
+            self.assertEqual(kw["creationflags"], lx.subprocess.CREATE_NO_WINDOW)
+            self.assertEqual(kw["startupinfo"].wShowWindow, lx.subprocess.SW_HIDE)
+            self.assertTrue(kw["startupinfo"].dwFlags & lx.subprocess.STARTF_USESHOWWINDOW)
+            self.assertEqual(kw["stdin"], lx.subprocess.DEVNULL)
+        kw_in = lx._hidden_subprocess_kwargs(with_input=True)
+        self.assertNotIn("stdin", kw_in)
+
+    def test_fetch_and_save_media_deduplicates_and_uses_disk_index(self):
+        import io
+        import json
+        from PIL import Image
+
+        buf = io.BytesIO()
+        Image.new("RGB", (8, 8), (10, 200, 10)).save(buf, format="JPEG")
+        jpg = buf.getvalue()
+        fk = os.urandom(32)
+        enc = _encrypt_bonchat_chunked(jpg, fk)
+        att_json = json.dumps({
+            "attType": 1,
+            "FileKey_base64": base64.b64encode(fk).decode("ascii"),
+            "fileUrl": "https://example.invalid/img1.bin",
+        })
+        records = [{"uuid": "u1"}, {"uuid": "u2"}]
+        raw_map = {"u1": att_json, "u2": att_json}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            media_dir = Path(tmp) / "media"
+            with mock.patch.object(lx, "_download_url", return_value=enc) as m_dl:
+                stats1 = lx.fetch_and_save_media(records, raw_map, {}, [], media_dir, max_workers=2)
+            self.assertEqual(m_dl.call_count, 1)
+            self.assertEqual(stats1["attempted"], 2)
+            self.assertEqual(stats1["unique_tasks"], 1)
+            self.assertEqual(stats1["saved_total"], 2)
+            self.assertEqual(stats1["from_https"], 2)
+            self.assertIn("media_saved", records[0])
+            self.assertIn("media_saved", records[1])
+
+            # Second run hits _url_index.json without downloading
+            records2 = [{"uuid": "u1"}, {"uuid": "u2"}]
+            with mock.patch.object(lx, "_download_url", side_effect=AssertionError("must hit disk_index")):
+                stats2 = lx.fetch_and_save_media(records2, raw_map, {}, [], media_dir, max_workers=2)
+            self.assertEqual(stats2["from_disk_index"], 2)
+            self.assertEqual(stats2["from_https"], 0)
+            self.assertEqual(stats2["failed"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

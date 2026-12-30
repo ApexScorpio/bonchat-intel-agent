@@ -24,11 +24,28 @@ import re
 import struct
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
 
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+
+def _hidden_subprocess_kwargs(*, with_input: bool = False) -> dict:
+    """Return Windows kwargs that prevent any console window flash."""
+    if os.name != "nt":
+        return {}
+    si = subprocess.STARTUPINFO()
+    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    si.wShowWindow = subprocess.SW_HIDE
+    kw: dict = {
+        "creationflags": subprocess.CREATE_NO_WINDOW,
+        "startupinfo": si,
+    }
+    if not with_input:
+        kw["stdin"] = subprocess.DEVNULL
+    return kw
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 KEYSTREAM_CACHE_PATH = BASE_DIR / "data" / "leveldb_keystreams.json"
@@ -184,50 +201,61 @@ def parse_block(raw: bytes) -> list[tuple[bytes, bytes]]:
     return entries
 
 
-def iter_ldb(path: str | Path, key_min: bytes | None = None, key_max: bytes | None = None):
+def iter_ldb(
+    path: str | Path,
+    key_min: bytes | None = None,
+    key_max: bytes | None = None,
+    skipped_files: list[dict[str, str]] | None = None,
+):
     """Yield (user_key, seq, vtype, val) from a LevelDB SSTable (.ldb)."""
-    with open(path, "rb") as f:
-        f.seek(0, 2)
-        sz = f.tell()
-        if sz < 48:
-            return
-        f.seek(sz - 48)
-        footer = f.read(48)
-        if footer[40:48] != LEVELDB_MAGIC:
-            return
-        _, p = read_varint(footer, 0)  # metaindex offset
-        _, p = read_varint(footer, p)  # metaindex size
-        io_off, p = read_varint(footer, p)
-        isz, p = read_varint(footer, p)
-        f.seek(io_off)
-        ir = f.read(isz + 5)
-        if len(ir) < isz + 1:
-            return
-        idx_raw = snappy_uncompress(ir[:isz]) if ir[isz] == 1 else ir[:isz]
-        idx_entries = parse_block(idx_raw)
-        prev_sep = b""
-        for sep_ik, handle in idx_entries:
-            sep_uk = sep_ik[:-8] if len(sep_ik) >= 8 else sep_ik
-            if key_max is not None and prev_sep > key_max:
-                break
-            if key_min is not None and sep_uk < key_min:
-                prev_sep = sep_uk
-                continue
-            prev_sep = sep_uk
-            bo, pp = read_varint(handle, 0)
-            bs, pp = read_varint(handle, pp)
-            f.seek(bo)
-            br = f.read(bs + 5)
-            if len(br) < bs + 1:
-                continue
-            bd = snappy_uncompress(br[:bs]) if br[bs] == 1 else br[:bs]
-            for ik, val in parse_block(bd):
-                if len(ik) < 8:
+    path_str = str(path)
+    try:
+        with open(path_str, "rb") as f:
+            f.seek(0, 2)
+            sz = f.tell()
+            if sz < 48:
+                return
+            f.seek(sz - 48)
+            footer = f.read(48)
+            if footer[40:48] != LEVELDB_MAGIC:
+                return
+            _, p = read_varint(footer, 0)  # metaindex offset
+            _, p = read_varint(footer, p)  # metaindex size
+            io_off, p = read_varint(footer, p)
+            isz, p = read_varint(footer, p)
+            f.seek(io_off)
+            ir = f.read(isz + 5)
+            if len(ir) < isz + 1:
+                return
+            idx_raw = snappy_uncompress(ir[:isz]) if ir[isz] == 1 else ir[:isz]
+            idx_entries = parse_block(idx_raw)
+            prev_sep = b""
+            for sep_ik, handle in idx_entries:
+                sep_uk = sep_ik[:-8] if len(sep_ik) >= 8 else sep_ik
+                if key_max is not None and prev_sep > key_max:
+                    break
+                if key_min is not None and sep_uk < key_min:
+                    prev_sep = sep_uk
                     continue
-                trailer = struct.unpack("<Q", ik[-8:])[0]
-                vtype = trailer & 0xFF
-                seq = trailer >> 8
-                yield ik[:-8], seq, vtype, val
+                prev_sep = sep_uk
+                bo, pp = read_varint(handle, 0)
+                bs, pp = read_varint(handle, pp)
+                f.seek(bo)
+                br = f.read(bs + 5)
+                if len(br) < bs + 1:
+                    continue
+                bd = snappy_uncompress(br[:bs]) if br[bs] == 1 else br[:bs]
+                for ik, val in parse_block(bd):
+                    if len(ik) < 8:
+                        continue
+                    trailer = struct.unpack("<Q", ik[-8:])[0]
+                    vtype = trailer & 0xFF
+                    seq = trailer >> 8
+                    yield ik[:-8], seq, vtype, val
+    except (FileNotFoundError, PermissionError, OSError) as exc:
+        if skipped_files is not None:
+            skipped_files.append({"path": path_str, "reason": f"{type(exc).__name__}: {exc}"})
+        return
 
 
 def iter_wal(path: str | Path, skipped_files: list[dict[str, str]] | None = None):
@@ -490,7 +518,7 @@ def bootstrap_ks81_generic(big_dirs: list[str], skipped_files: list[dict[str, st
     for db_dir in big_dirs:
         for kind, path in _list_db_files(db_dir):
             it = (
-                iter_ldb(path, key_min=b"message:peer:", key_max=b"message:peer;")
+                iter_ldb(path, key_min=b"message:peer:", key_max=b"message:peer;", skipped_files=skipped_files)
                 if kind == "ldb"
                 else iter_wal(path, skipped_files)
             )
@@ -518,7 +546,7 @@ def bootstrap_ks81_generic(big_dirs: list[str], skipped_files: list[dict[str, st
         for kind, path in _list_db_files(db_dir):
             files_checked += 1
             it = (
-                iter_ldb(path, key_min=b"message:", key_max=b"message;")
+                iter_ldb(path, key_min=b"message:", key_max=b"message;", skipped_files=skipped_files)
                 if kind == "ldb"
                 else iter_wal(path, [])
             )
@@ -597,7 +625,7 @@ def bootstrap_ks81_generic(big_dirs: list[str], skipped_files: list[dict[str, st
         for db_dir in big_dirs:
             for kind, path in _list_db_files(db_dir):
                 it = (
-                    iter_ldb(path, key_min=b"message:", key_max=b"message;")
+                    iter_ldb(path, key_min=b"message:", key_max=b"message;", skipped_files=skipped_files)
                     if kind == "ldb"
                     else iter_wal(path, [])
                 )
@@ -658,6 +686,7 @@ def recover_long_keystream_from_git(
     ls = subprocess.run(
         ["git", "-C", str(intel_repo), "ls-tree", "-r", "-l", "origin/main", "knowledge_base/messages"],
         capture_output=True, text=True, check=True,
+        **_hidden_subprocess_kwargs(),
     )
     blobs: list[tuple[int, str, str]] = []
     for line in ls.stdout.splitlines():
@@ -673,6 +702,7 @@ def recover_long_keystream_from_git(
     proc = subprocess.run(
         ["git", "-C", str(intel_repo), "cat-file", "--batch"],
         input=shas_input, capture_output=True, check=True,
+        **_hidden_subprocess_kwargs(with_input=True),
     )
     out = proc.stdout
     pos = 0
@@ -856,7 +886,7 @@ def _extract_localfile_hashes(small_dirs: list[str], ks: bytes, skipped_files: l
     for sd in small_dirs:
         for kind, path in _list_db_files(sd):
             it = (
-                iter_ldb(path, key_min=b"localfilekey::", key_max=b"localfilekey:;")
+                iter_ldb(path, key_min=b"localfilekey::", key_max=b"localfilekey:;", skipped_files=skipped_files)
                 if kind == "ldb"
                 else iter_wal(path, skipped_files)
             )
@@ -898,15 +928,43 @@ def sanitize_attachment_obj(obj: dict) -> dict:
     return keep
 
 
+def _media_url_index_key(kind: str, url: str, fk: bytes) -> str:
+    fk_sha = hashlib.sha256(fk).hexdigest()[:16]
+    return hashlib.sha256(f"{kind}|{url}|{fk_sha}".encode("utf-8")).hexdigest()
+
+
+def _load_media_url_index(media_dir: Path) -> dict[str, dict]:
+    idx_path = media_dir / "_url_index.json"
+    if not idx_path.is_file():
+        return {}
+    try:
+        data = json.loads(idx_path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def _save_media_url_index(media_dir: Path, idx: dict[str, dict]) -> None:
+    idx_path = media_dir / "_url_index.json"
+    tmp = media_dir / f"_url_index.{os.getpid()}.{threading.get_ident()}.tmp"
+    try:
+        tmp.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, idx_path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def _process_one_media_task(task: dict) -> dict:
     """Download/load from cache, decrypt, verify, and save one media item."""
-    msg_uid = task["uuid"]
+    msg_uuids: list[str] = list(task.get("uuids") or ([task["uuid"]] if "uuid" in task else []))
+    msg_uid = msg_uuids[0] if msg_uuids else ""
     kind = task["kind"]
     fk = task["fk"]
     urls = task["urls"]
     cache_paths = task["cache_paths"]
     media_dir: Path = task["media_dir"]
     orig_name = task.get("original_name") or ""
+    url_index: dict[str, dict] = task.get("url_index") or {}
     max_bytes = MAX_PDF_BYTES if kind == "pdf" else MAX_IMG_BYTES
 
     def _try_save(pt: bytes, source: str) -> dict | None:
@@ -931,9 +989,12 @@ def _process_one_media_task(task: dict) -> dict:
         sha = hashlib.sha256(pt).hexdigest()
         dest = media_dir / f"{sha}{ext}"
         if not dest.exists():
-            tmp = media_dir / f"{sha}.{os.getpid()}.tmp"
-            tmp.write_bytes(pt)
-            os.replace(tmp, dest)
+            tmp = media_dir / f"{sha}.{os.getpid()}.{threading.get_ident()}.tmp"
+            try:
+                tmp.write_bytes(pt)
+                os.replace(tmp, dest)
+            finally:
+                tmp.unlink(missing_ok=True)
         return {
             "path": str(dest),
             "sha256": sha,
@@ -945,6 +1006,16 @@ def _process_one_media_task(task: dict) -> dict:
             "original_name": Path(orig_name).name if orig_name else None,
         }
 
+    # 0. Fast disk index hit (skip already-downloaded URLs in ms)
+    for url in urls:
+        ikey = _media_url_index_key(kind, url, fk)
+        cached_meta = url_index.get(ikey)
+        if isinstance(cached_meta, dict) and cached_meta.get("path") and os.path.isfile(str(cached_meta["path"])):
+            reused = dict(cached_meta, source="disk_index")
+            if orig_name and not reused.get("original_name"):
+                reused["original_name"] = Path(orig_name).name
+            return {"uuid": msg_uid, "uuids": msg_uuids, "ok": True, "media": reused, "index_keys": []}
+
     # 1. Try local D877 cache first (only for images — never confuse thumb with full PDF)
     if kind in ("image", "video_thumb"):
         for cp in cache_paths:
@@ -955,7 +1026,8 @@ def _process_one_media_task(task: dict) -> dict:
                 pt = decrypt_bonchat_blob(blob, fk)
                 saved = _try_save(pt, "local_cache")
                 if saved:
-                    return {"uuid": msg_uid, "ok": True, "media": saved}
+                    ikeys = [_media_url_index_key(kind, u, fk) for u in urls]
+                    return {"uuid": msg_uid, "uuids": msg_uuids, "ok": True, "media": saved, "index_keys": ikeys}
             except Exception:
                 continue
 
@@ -967,12 +1039,13 @@ def _process_one_media_task(task: dict) -> dict:
             pt = decrypt_bonchat_blob(blob, fk)
             saved = _try_save(pt, "https")
             if saved:
-                return {"uuid": msg_uid, "ok": True, "media": saved}
+                ikeys = [_media_url_index_key(kind, u, fk) for u in urls]
+                return {"uuid": msg_uid, "uuids": msg_uuids, "ok": True, "media": saved, "index_keys": ikeys}
             last_err = f"verification_failed:{url}"
         except Exception as exc:
             last_err = f"{type(exc).__name__}:{exc}"
 
-    return {"uuid": msg_uid, "ok": False, "kind": kind, "error": last_err or "no_valid_source"}
+    return {"uuid": msg_uid, "uuids": msg_uuids, "ok": False, "kind": kind, "error": last_err or "no_valid_source"}
 
 
 def fetch_and_save_media(
@@ -988,8 +1061,9 @@ def fetch_and_save_media(
     max_workers: int = 6,
 ) -> dict:
     media_dir.mkdir(parents=True, exist_ok=True)
+    url_index = _load_media_url_index(media_dir)
     rec_by_uid = {r["uuid"]: r for r in records}
-    tasks: list[dict] = []
+    dedup_tasks: dict[tuple, dict] = {}
 
     for r in records:
         uid = r["uuid"]
@@ -1036,22 +1110,38 @@ def fetch_and_save_media(
         if not urls and not cache_paths:
             continue
 
-        tasks.append({
-            "uuid": uid,
-            "kind": kind,
-            "fk": fk,
-            "urls": urls,
-            "cache_paths": cache_paths,
-            "media_dir": media_dir,
-            "original_name": obj.get("srcUri") or obj.get("fileName") or "",
-        })
+        dkey = (kind, tuple(urls), fk) if urls else (kind, tuple(cache_paths), fk)
+        existing = dedup_tasks.get(dkey)
+        if existing is not None:
+            if uid not in existing["uuids"]:
+                existing["uuids"].append(uid)
+            for cp in cache_paths:
+                if cp not in existing["cache_paths"]:
+                    existing["cache_paths"].append(cp)
+            if not existing["original_name"] and (obj.get("srcUri") or obj.get("fileName")):
+                existing["original_name"] = obj.get("srcUri") or obj.get("fileName") or ""
+        else:
+            dedup_tasks[dkey] = {
+                "uuid": uid,
+                "uuids": [uid],
+                "kind": kind,
+                "fk": fk,
+                "urls": urls,
+                "cache_paths": cache_paths,
+                "media_dir": media_dir,
+                "original_name": obj.get("srcUri") or obj.get("fileName") or "",
+                "url_index": url_index,
+            }
 
+    tasks = list(dedup_tasks.values())
     stats = {
-        "attempted": len(tasks),
+        "attempted": sum(len(t["uuids"]) for t in tasks),
+        "unique_tasks": len(tasks),
         "saved_total": 0,
         "images_ok": 0,
         "pdfs_ok": 0,
         "video_thumbs_ok": 0,
+        "from_disk_index": 0,
         "from_local_cache": 0,
         "from_https": 0,
         "failed": 0,
@@ -1060,30 +1150,47 @@ def fetch_and_save_media(
     if not tasks:
         return stats
 
+    index_dirty = False
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
         futs = [pool.submit(_process_one_media_task, t) for t in tasks]
         for fut in as_completed(futs):
             res = fut.result()
+            uuids = list(res.get("uuids") or [res["uuid"]])
             if res["ok"]:
                 m = res["media"]
-                rec_by_uid[res["uuid"]]["media_saved"] = m
-                stats["saved_total"] += 1
-                if m["kind"] == "image":
-                    stats["images_ok"] += 1
-                elif m["kind"] == "pdf":
-                    stats["pdfs_ok"] += 1
-                elif m["kind"] == "video_thumb":
-                    stats["video_thumbs_ok"] += 1
-                if m["source"] == "local_cache":
-                    stats["from_local_cache"] += 1
-                else:
-                    stats["from_https"] += 1
+                if res.get("index_keys"):
+                    safe_meta = {k: m.get(k) for k in ("path", "sha256", "ext", "bytes", "size_px", "kind", "original_name")}
+                    for ik in res["index_keys"]:
+                        if url_index.get(ik) != safe_meta:
+                            url_index[ik] = safe_meta
+                            index_dirty = True
+                for uid in uuids:
+                    if uid in rec_by_uid:
+                        rec_by_uid[uid]["media_saved"] = m
+                    stats["saved_total"] += 1
+                    if m["kind"] == "image":
+                        stats["images_ok"] += 1
+                    elif m["kind"] == "pdf":
+                        stats["pdfs_ok"] += 1
+                    elif m["kind"] == "video_thumb":
+                        stats["video_thumbs_ok"] += 1
+                    if m["source"] == "disk_index":
+                        stats["from_disk_index"] += 1
+                    elif m["source"] == "local_cache":
+                        stats["from_local_cache"] += 1
+                    else:
+                        stats["from_https"] += 1
             else:
-                stats["failed"] += 1
+                stats["failed"] += len(uuids)
                 if len(stats["failures_sample"]) < 10:
                     stats["failures_sample"].append(
                         {"uuid": res["uuid"], "kind": res["kind"], "error": res["error"]}
                     )
+    if index_dirty:
+        try:
+            _save_media_url_index(media_dir, url_index)
+        except Exception:
+            pass
     return stats
 
 
@@ -1098,13 +1205,16 @@ def _scan_big_db_for_day(
     t_start_ms: int,
     t_end_ms: int,
     skipped_files: list[dict[str, str]],
+    *,
+    _retry: bool = True,
 ):
     t0 = time.time()
+    before_idx = len(skipped_files)
     files = _list_db_files(db_dir)
     ts_state: dict[bytes, tuple[int, int, int | None]] = {}
     for kind, path in files:
         it = (
-            iter_ldb(path, key_min=b"message:", key_max=b"message;")
+            iter_ldb(path, key_min=b"message:", key_max=b"message;", skipped_files=skipped_files)
             if kind == "ldb"
             else iter_wal(path, skipped_files)
         )
@@ -1132,7 +1242,7 @@ def _scan_big_db_for_day(
     if target_uuids:
         for kind, path in files:
             it = (
-                iter_ldb(path, key_min=b"message:", key_max=b"message;")
+                iter_ldb(path, key_min=b"message:", key_max=b"message;", skipped_files=skipped_files)
                 if kind == "ldb"
                 else iter_wal(path, [])
             )
@@ -1153,6 +1263,28 @@ def _scan_big_db_for_day(
                 if prev is None or seq >= prev[0]:
                     d[field] = (seq, vt, val)
 
+    # If LevelDB compacted an .ldb out from under us mid-scan, retry once cleanly.
+    new_skips = skipped_files[before_idx:]
+    compacted = any(
+        str(e.get("path") or "").lower().endswith(".ldb")
+        and "FileNotFoundError" in str(e.get("reason") or "")
+        for e in new_skips
+    )
+    if compacted and _retry:
+        kept = [
+            e for e in new_skips
+            if not (
+                str(e.get("path") or "").lower().endswith(".ldb")
+                and "FileNotFoundError" in str(e.get("reason") or "")
+            )
+        ]
+        del skipped_files[before_idx:]
+        skipped_files.extend(kept)
+        print(f"  [{label}] LevelDB compaction detected mid-scan; retrying once cleanly...")
+        return _scan_big_db_for_day(
+            db_dir, label, ks81, t_start_ms, t_end_ms, skipped_files, _retry=False
+        )
+
     clean: dict[str, dict[bytes, bytes]] = {}
     max_content_blen = 0
     for uid_b, fdict in fields.items():
@@ -1170,12 +1302,14 @@ def _scan_big_db_for_day(
     return clean, max_content_blen, {"files": len(files), "elapsed_s": elapsed, "msgs": len(clean)}
 
 
-def _collect_long_index(big_dirs: list[str], ks81: bytes) -> dict[tuple[int, bytes], tuple[int, bytes]]:
+def _collect_long_index(
+    big_dirs: list[str], ks81: bytes, skipped_files: list[dict[str, str]] | None = None
+) -> dict[tuple[int, bytes], tuple[int, bytes]]:
     long_index: dict[tuple[int, bytes], tuple[int, bytes]] = {}
     for db_dir in big_dirs:
         for kind, path in _list_db_files(db_dir):
             it = (
-                iter_ldb(path, key_min=b"message:", key_max=b"message;")
+                iter_ldb(path, key_min=b"message:", key_max=b"message;", skipped_files=skipped_files)
                 if kind == "ldb"
                 else iter_wal(path, [])
             )
@@ -1203,7 +1337,7 @@ def _load_small_db_names(
         for kind, path in _list_db_files(sd):
             if kind == "ldb":
                 for rng in ((b"group:", b"group;"), (b"user:", b"user;")):
-                    for uk, seq, vt, val in iter_ldb(path, key_min=rng[0], key_max=rng[1]):
+                    for uk, seq, vt, val in iter_ldb(path, key_min=rng[0], key_max=rng[1], skipped_files=skipped_files):
                         if (uk.startswith(b"group:") and uk.endswith(b":nickname")) or (
                             uk.startswith(b"user:") and (uk.endswith(b":nickname") or uk.endswith(b":remark"))
                         ):
@@ -1343,7 +1477,7 @@ def extract_day(
             pname,
             ks81,
             max_blen,
-            lambda _bd=big_dirs, _k=ks81: _collect_long_index(_bd, _k),
+            lambda _bd=big_dirs, _k=ks81, _sk=skipped_files: _collect_long_index(_bd, _k, _sk),
             cache_path=cache_path,
         )
         print(f"  [{pname}] keystream ready: source={ks_info['source']} id={ks_info['ks16_id']} len={ks_info['ks_len_bytes']}B verified={ks_info['verified_matches']}")
@@ -1634,6 +1768,7 @@ def compare_with_github(target_date_str: str, export_payload: dict, intel_repo: 
     ls = subprocess.run(
         ["git", "-C", str(intel_repo), "ls-tree", "-r", "origin/main", "knowledge_base/messages"],
         capture_output=True, text=True, check=True,
+        **_hidden_subprocess_kwargs(),
     )
     manifests: list[tuple[str, str]] = []
     for line in ls.stdout.splitlines():
@@ -1647,6 +1782,7 @@ def compare_with_github(target_date_str: str, export_payload: dict, intel_repo: 
         proc = subprocess.run(
             ["git", "-C", str(intel_repo), "cat-file", "--batch"],
             input=inp, capture_output=True, check=True,
+            **_hidden_subprocess_kwargs(with_input=True),
         )
         out = proc.stdout
         pos = 0
@@ -1710,6 +1846,7 @@ def compare_with_github(target_date_str: str, export_payload: dict, intel_repo: 
         st_proc = subprocess.run(
             ["git", "-C", str(intel_repo), "show", "origin/main:knowledge_base/inbox/STATUS.json"],
             capture_output=True, text=True,
+            **_hidden_subprocess_kwargs(),
         )
         if st_proc.returncode == 0:
             try:

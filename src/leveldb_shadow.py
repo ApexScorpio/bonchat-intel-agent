@@ -59,7 +59,9 @@ def setup_logging(target_date: str) -> Path:
         fh = logging.FileHandler(str(log_path), encoding="utf-8")
         fh.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] [%(name)s] %(message)s"))
         root.addHandler(fh)
-    if not any(isinstance(h, logging.StreamHandler) and not isinstance(h, logging.FileHandler) for h in root.handlers):
+    if sys.stdout is not None and not any(
+        isinstance(h, logging.StreamHandler) and not isinstance(h, logging.FileHandler) for h in root.handlers
+    ):
         sh = logging.StreamHandler(sys.stdout)
         sh.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] [%(name)s] %(message)s"))
         root.addHandler(sh)
@@ -86,36 +88,52 @@ def _find_acc3_processes() -> list[psutil.Process]:
     return procs
 
 
-def _post_wm_close_to_pids(pids: set[int]) -> int:
-    """Post WM_CLOSE to top-level windows owned by `pids` on Default and TIMI_GHOST."""
-    import win32gui
-    import win32process
+def _get_acc3_window_desktops(pids: set[int]) -> dict[int, set[str]]:
+    """Map Acc3 PIDs -> set of desktops ('TIMI_GHOST' / 'Default') where they own windows."""
     from .desktop_isolation import get_default_windows, get_ghost_windows
 
-    posted = 0
-    seen_hwnds: set[int] = set()
-    for getter in (get_ghost_windows, get_default_windows):
+    mapping: dict[int, set[str]] = {}
+    for desk_name, getter in (("TIMI_GHOST", get_ghost_windows), ("Default", get_default_windows)):
         try:
             windows = getter(include_minimized=True)
         except Exception:
             continue
         for w in windows:
-            hwnd = int(w.get("hwnd") or 0)
-            if not hwnd or hwnd in seen_hwnds:
-                continue
             pid = int(w.get("pid") or 0)
-            if not pid:
-                try:
-                    _, pid = win32process.GetWindowThreadProcessId(hwnd)
-                except Exception:
-                    continue
-            if pid in pids:
-                seen_hwnds.add(hwnd)
-                try:
-                    win32gui.PostMessage(hwnd, WM_CLOSE, 0, 0)
-                    posted += 1
-                except Exception:
-                    continue
+            if pid and pid in pids:
+                mapping.setdefault(pid, set()).add(desk_name)
+    return mapping
+
+
+def _post_wm_close_to_pids(pids: set[int]) -> int:
+    """Post WM_CLOSE ONLY to top-level windows owned by `pids` on TIMI_GHOST (never Default)."""
+    import win32gui
+    import win32process
+    from .desktop_isolation import get_ghost_windows
+
+    posted = 0
+    seen_hwnds: set[int] = set()
+    try:
+        windows = get_ghost_windows(include_minimized=True)
+    except Exception:
+        windows = []
+    for w in windows:
+        hwnd = int(w.get("hwnd") or 0)
+        if not hwnd or hwnd in seen_hwnds:
+            continue
+        pid = int(w.get("pid") or 0)
+        if not pid:
+            try:
+                _, pid = win32process.GetWindowThreadProcessId(hwnd)
+            except Exception:
+                continue
+        if pid in pids:
+            seen_hwnds.add(hwnd)
+            try:
+                win32gui.PostMessage(hwnd, WM_CLOSE, 0, 0)
+                posted += 1
+            except Exception:
+                continue
     return posted
 
 
@@ -176,10 +194,36 @@ def sync_all_groups_on_acc3(settle_seconds: float = 3.5) -> dict:
 
     reader = BonChatReader(tesseract_cmd=cfg.get("tesseract_cmd"))
     hwnd, launched_pid = reader.find_bonchat_window_for_exe(ACC3_EXE, auto_launch=True)
+    if not hwnd and launched_pid:
+        from .desktop_isolation import get_ghost_windows
+
+        logger.info("A aguardar janela de Acc3 em TIMI_GHOST (pid=%s, ate 25s extra)...", launched_pid)
+        deadline = time.monotonic() + 25.0
+        while time.monotonic() < deadline:
+            try:
+                gw = get_ghost_windows(include_minimized=True)
+            except Exception:
+                gw = []
+            for w in gw:
+                c = str(w.get("class") or "").lower()
+                if int(w.get("pid") or 0) == int(launched_pid) and "qt5qwindowicon" in c:
+                    hwnd = int(w.get("hwnd") or 0)
+                    if hwnd:
+                        reader.hwnd = hwnd
+                        reader.is_ghost = True
+                        break
+            if hwnd:
+                break
+            time.sleep(1.0)
     report["launched_pid"] = launched_pid
     report["was_ghost"] = bool(getattr(reader, "is_ghost", False))
     if not hwnd:
-        logger.warning("Acc3 sem janela confirmada para sync; a prosseguir sem sync UI.")
+        logger.warning("Acc3 sem janela confirmada em TIMI_GHOST para sync; a prosseguir sem sync UI.")
+        report["elapsed_s"] = round(time.monotonic() - t0, 2)
+        return report
+    if not report["was_ghost"]:
+        logger.warning("Acc3 esta no desktop Default; a ignorar sync UI para nao tocar na sessao real.")
+        report["skipped_real_desktop"] = True
         report["elapsed_s"] = round(time.monotonic() - t0, 2)
         return report
 
@@ -244,8 +288,20 @@ def snapshot_acc3_leveldb(
 
     if procs:
         pids = {p.pid for p in procs}
+        desk_map = _get_acc3_window_desktops(pids)
+        default_pids = sorted(pid for pid, desks in desk_map.items() if "Default" in desks)
+        if default_pids:
+            logger.warning(
+                "Acc3 tem janela no desktop Default (pids=%s); snapshot abortado sem fechar nem tocar na sessao real.",
+                default_pids,
+            )
+            return None, {
+                "closed": False,
+                "reason": "acc3_on_default_desktop",
+                "default_pids": default_pids,
+            }
         posted = _post_wm_close_to_pids(pids)
-        logger.info("A fechar Acc3 (pids=%s, WM_CLOSE=%d) para flush do WAL LevelDB...", sorted(pids), posted)
+        logger.info("A fechar Acc3 em TIMI_GHOST (pids=%s, WM_CLOSE=%d) para flush do WAL LevelDB...", sorted(pids), posted)
         close_method = "wm_close"
         gone, alive = psutil.wait_procs(procs, timeout=6.0)
         if alive:
@@ -292,28 +348,22 @@ def snapshot_acc3_leveldb(
     else:
         report_err = None
 
-    # Immediately relaunch Acc3 if it was running before snapshot so 00:02 Intel finds it ready
+    # Immediately relaunch Acc3 ONLY inside TIMI_GHOST so Default desktop is never touched
     relaunched = False
     relaunch_pid = None
     if had_procs:
         active_now, _ = is_maestro_running()
         if not active_now:
             try:
-                if was_ghost:
-                    from .desktop_isolation import launch_process_on_ghost_desktop
-                    relaunch_pid = launch_process_on_ghost_desktop(ACC3_EXE, cwd=str(Path(ACC3_EXE).parent))
-                    relaunched = bool(relaunch_pid)
+                from .desktop_isolation import launch_process_on_ghost_desktop
+                relaunch_pid = launch_process_on_ghost_desktop(ACC3_EXE, cwd=str(Path(ACC3_EXE).parent))
+                relaunched = bool(relaunch_pid)
+                if relaunched:
+                    logger.info("Acc3 relancada apos snapshot (ghost=True, pid=%s)", relaunch_pid)
                 else:
-                    proc = subprocess.Popen(
-                        [ACC3_EXE],
-                        cwd=str(Path(ACC3_EXE).parent),
-                        close_fds=True,
-                    )
-                    relaunch_pid = proc.pid
-                    relaunched = True
-                logger.info("Acc3 relancada apos snapshot (ghost=%s, pid=%s)", was_ghost, relaunch_pid)
+                    logger.error("Falha ao relancar Acc3 em TIMI_GHOST; nunca relancada no desktop Default.")
             except Exception as exc:
-                logger.warning("Falha ao relancar Acc3 apos snapshot: %s", exc)
+                logger.warning("Falha ao relancar Acc3 em TIMI_GHOST apos snapshot: %s", exc)
 
     report = {
         "closed": bool(procs) and closed_cleanly,
@@ -329,7 +379,7 @@ def snapshot_acc3_leveldb(
     return snap_result, report
 
 
-def run_shadow(args: argparse.Namespace) -> int:
+def run_shadow(args: argparse.Namespace, original_argv: list[str] | None = None) -> int:
     from .leveldb_extractor import PROFILES, discover_profile_dbs, extract_day
     from .process_guard import is_maestro_running
 
@@ -367,10 +417,26 @@ def run_shadow(args: argparse.Namespace) -> int:
         logger.info("Dry-run concluido sem tocar UI, BonChat ou ficheiros.")
         return 0
 
-    logger.info("=== Inicio LevelDB Shadow %s (profiles=%s) ===", target_date, profiles)
+    # Enforce 100% execution inside TIMI_GHOST whenever UI sync or snapshot close is enabled
+    if not args.in_ghost and (not args.skip_sync or not args.skip_close):
+        from .desktop_isolation import get_current_desktop_name, launch_process_on_ghost_desktop
+
+        cur_desk = get_current_desktop_name()
+        if cur_desk.casefold() != "timi_ghost":
+            fwd_argv = list(original_argv) if original_argv is not None else sys.argv[1:]
+            cmd = [sys.executable, "-B", "-u", "-m", "src.leveldb_shadow", *fwd_argv, "--in-ghost"]
+            pid = launch_process_on_ghost_desktop(cmd, cwd=str(BASE_DIR))
+            if not pid:
+                logger.error("Falha ao re-executar LevelDB Shadow em TIMI_GHOST (desktop atual=%s); abortado sem tocar sessao real.", cur_desk)
+                return 1
+            logger.info("LevelDB Shadow delegado para TIMI_GHOST (desktop_origem=%s, pid=%s).", cur_desk, pid)
+            return 0
+
+    logger.info("=== Inicio LevelDB Shadow %s (profiles=%s, in_ghost=%s) ===", target_date, profiles, bool(args.in_ghost))
     sync_report: dict = {"skipped": bool(args.skip_sync)}
     snapshot_report: dict = {"closed": False, "skipped": bool(args.skip_close)}
     snap_dir: str | None = None
+    receipt_path = out_root / target_date / "shadow_receipt.json"
 
     try:
         # Hold intel_run_lock ONLY during Step A (sync) + Step B (flush/snapshot)
@@ -402,20 +468,20 @@ def run_shadow(args: argparse.Namespace) -> int:
         )
         finished_at = dt.datetime.now().astimezone().isoformat()
         receipt = {
+            "ok": True,
             "target_date": target_date,
             "started_at": started_at,
             "finished_at": finished_at,
             "profiles": profiles,
             "sync_report": sync_report,
             "snapshot_report": snapshot_report,
+            "skipped_files": payload.get("skipped_files", []),
             "total_unique_messages": payload.get("total_unique_messages", 0),
             "truncated_content_total": payload.get("truncated_content_total", 0),
             "missing_canonical_groups": payload.get("missing_canonical_groups", []),
-            "skipped_files": payload.get("skipped_files", []),
             "media_stats": payload.get("media_stats"),
             "summary_by_group": payload.get("summary_by_group", []),
         }
-        receipt_path = out_root / target_date / "shadow_receipt.json"
         receipt_path.parent.mkdir(parents=True, exist_ok=True)
         receipt_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         logger.info(
@@ -426,6 +492,24 @@ def run_shadow(args: argparse.Namespace) -> int:
             receipt_path,
         )
         return 0
+    except Exception as exc:
+        logger.exception("LevelDB Shadow %s falhou: %s", target_date, exc)
+        err_receipt = {
+            "ok": False,
+            "target_date": target_date,
+            "started_at": started_at,
+            "finished_at": dt.datetime.now().astimezone().isoformat(),
+            "profiles": profiles,
+            "sync_report": sync_report,
+            "snapshot_report": snapshot_report,
+            "error": f"{type(exc).__name__}: {exc}",
+        }
+        try:
+            receipt_path.parent.mkdir(parents=True, exist_ok=True)
+            receipt_path.write_text(json.dumps(err_receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        except Exception as rec_exc:
+            logger.error("Falha ao gravar shadow_receipt de erro: %s", rec_exc)
+        return 1
     finally:
         if snap_dir and os.path.isdir(snap_dir):
             shutil.rmtree(snap_dir, ignore_errors=True)
@@ -444,12 +528,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--skip-sync", action="store_true", help="Skip 10-group UI sync on Acc3")
     parser.add_argument("--skip-close", action="store_true", help="Skip closing/snapshotting Acc3 LevelDB")
     parser.add_argument("--dry-run", action="store_true", help="Log planned actions without touching UI or files")
+    parser.add_argument("--in-ghost", action="store_true", help=argparse.SUPPRESS)
     parser.add_argument("--out-dir", default=str(DEFAULT_OUT_ROOT), help="Output directory root")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
-    return run_shadow(parse_args(argv))
+    raw_argv = list(argv) if argv is not None else sys.argv[1:]
+    return run_shadow(parse_args(raw_argv), original_argv=raw_argv)
 
 
 if __name__ == "__main__":
