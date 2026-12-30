@@ -3959,3 +3959,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20ddf96a321067e291924a85879c4d53bd3a1e00de4bd807d8cbe7bade48cfc3.png)
 [Contexto 8](../../assets/originals/110d2a14262eaf7b93fa713e6cfa7ab84176597de4b560a7afb57af304649dff.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/bfcc74dad4ab60e18aa27138f5353b47330afded2d2c62df4db3e1b8004bd062.png)
+
+```text
+Edgar, [2026.12.29 20:57]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jessica, [2026.12.29 20:57]
+[ Foto ]
+
+Mel07, [2026.12.29 20:57]
+vamos q vamos
+
+Santiago, [2026.12.29 20:57]
+👏👏👏
+
+castanheira, [2026.12.29 20:57]
+[ Foto ]
+
+carla, [2026.12.29 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbcfc4f5bc55806c665f237344cb15f24a2c4058f51c5e71d972e806ff767260.png)
+[Contexto 2](../../assets/originals/6a0eb0448257315c063412565350e126458cd1d53605ca8b22288dce38b47b65.png)
+[Contexto 3](../../assets/originals/211081710fd46c748cc9b0be98d9ff3026fd379014fdb2abc2fd8d24ec6c4ae5.png)
+[Contexto 4](../../assets/originals/cc8770078558643f49dcec7020a08c9642b0427ad1a6953b8ce151af2b36a6e4.png)
+[Contexto 5](../../assets/originals/778fb19b5061aed108c849a60a7b9dd98ec0392765485ca29ea881b66a3dd5df.png)
+[Contexto 6](../../assets/originals/4e9c14862ac02f959717bd4094b3e2dff73f5a0f53f1df350d7d170fb9677c21.png)
+[Contexto 7](../../assets/originals/32f81d0f36a671f131415ed6820e6d4899a7e25aea3e94c21b975f3e697be01c.png)
+[Contexto 8](../../assets/originals/bfcc74dad4ab60e18aa27138f5353b47330afded2d2c62df4db3e1b8004bd062.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/6359efa331cce9073b9651365d7643eb769e1f3d84a3d88c2b409b2891be6849.png)
+
+```text
+Edgar, [2026.12.29 20:54]
+isso e para mim?
+
+Sobral.Rique, [2026.12.29 20:56]
+ou é carente, ou não sabe ler as regras ou é mal educado mesmo. tudo na vida temos regras para uma boa convivência.
+
+Edgar, [2026.12.29 20:56]
+não adianta amigo.esse senhor já entrou naquela de provocar em mandar tomar medicação e etc
+
+Olga, [2026.12.29 20:57]
+Boa noite
+
+Edgar, [2026.12.29 20:57]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+nanda, [2026.12.29 20:57]
+Boa noite
+
+Edgar, [2026.12.29 20:57]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jessica, [2026.12.29 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfcc74dad4ab60e18aa27138f5353b47330afded2d2c62df4db3e1b8004bd062.png)
+[Contexto 2](../../assets/originals/25ff3e092f54ada61e5210dcefd02eac016518cac15dd97bbab3ffa35b66b885.png)
+[Contexto 3](../../assets/originals/06ed4b76ee0c1f2852526de2c5b6024bba29575eba0e9718a78d511c330c922f.png)
+[Contexto 4](../../assets/originals/e7d29f1b37aedf9daee645f50ccb33782ffdd6a58658b7ef5c3df921b6dd978b.png)
+[Contexto 5](../../assets/originals/cbf068f94e7815219b86ba19d91429809e18b3a1946eeaeb38db39dc270109b3.png)
+[Contexto 6](../../assets/originals/f527cb2f2dd93225edf4279f664aa251f3f776bfc7c19b39a8b8e48027645b04.png)
+[Contexto 7](../../assets/originals/c06f1afff175f92d7230d04719b7fa5cae1a24a5b297cba0a2e1e7972f73d682.png)
+[Contexto 8](../../assets/originals/6359efa331cce9073b9651365d7643eb769e1f3d84a3d88c2b409b2891be6849.png)
+
