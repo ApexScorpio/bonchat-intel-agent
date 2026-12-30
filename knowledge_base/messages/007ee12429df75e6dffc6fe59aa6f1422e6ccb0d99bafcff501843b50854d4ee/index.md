@@ -1683,3 +1683,81 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/05ecbabcfa55fcf61ca94e07aa933643b9e16fa5b29decc1dd98965bbc8d3463.png)
 [Contexto 11](../../assets/originals/c29bb88310bb3116748bce7f7e5f0beaf9f0ec5cf440ea8c1ac864ae46e85b2f.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/f60b58eea89627459a7e776ab6b14d77abb664756ec66e4eaf8fe4105f7eb238.png)
+
+```text
+Mariane, [2026.12.29 21:32]
+[ Foto ]
+
+Elaine, [2026.12.29 21:32]
+[ Foto ]
+
+Margarida, [2026.12.29 21:33]
+Já ajudei o meu amigo a carregar o valor para experimentar o equipamento T4 durante 3 dias. O meu amigo já contactou o gestor e começou a experiência do equipamento T4.
+
+carla, [2026.12.29 21:33]
+[ Foto ]
+
+A.D, [2026.12.29 21:34]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c29bb88310bb3116748bce7f7e5f0beaf9f0ec5cf440ea8c1ac864ae46e85b2f.png)
+[Contexto 2](../../assets/originals/6652234d51cab65798d5862d14d8f98cae0da71c901db12f234ebac62e70ba84.png)
+[Contexto 3](../../assets/originals/b7fd1d1932432387f0b49347e5c7da5f121ccf2a22448889c6e2d179503acbae.png)
+[Contexto 4](../../assets/originals/e5ed6c2fd0930662a0df22e528abe3495077adae70a0ecd83cd840b329f0611d.png)
+[Contexto 5](../../assets/originals/e6d4b1bbfbdb093fdb01f656f7c8517450ba7f3b15ab9e1fbb4790c82bd3ca74.png)
+[Contexto 6](../../assets/originals/653227ba84a449c8bf925979579c04136d0b2895bbead02547b4ee21a50b28f0.png)
+[Contexto 7](../../assets/originals/373f055d548572aebd0bcac80dfd77a678044505aac4ade002a3180da45042d3.png)
+[Contexto 8](../../assets/originals/f60b58eea89627459a7e776ab6b14d77abb664756ec66e4eaf8fe4105f7eb238.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/4c19bf315285e368f4151b1b14b5b0f8a451c5720a4f52da99b7d31c0a8f2b44.png)
+
+```text
+TIMI, [2026.12.29 21:28]
+🚨⚠️ TIMI a todos os parceiros ⚠️🚨
+
+🚫 Não confies em ninguém que te peça dinheiro emprestado em nome da TIMI especialmente aqueles que te pedem dinheiro emprestado em nome da TIMI
+
+🚫 Não confies facilmente em ninguém que te convide a investir em nome da TIMI ou te peça para transferir fundos para outras plataformas
+
+🚫 Tem cuidado com pessoas que recrutam parceiros online Nunca transfiras dinheiro nem faças remessas para estranhos para evitar perdas desnecessárias
+
+📸 Se alguém te pedir dinheiro emprestado em nome da TIMI ou dos seus gestores te pedir para transferir dinheiro ou tentar convencer-te a investir noutro lugar guarda as provas tira capturas de ecrã e denuncia imediatamente ao teu gestor
+
+🛡 Queremos que todos os parceiros deem muita importância à segurança não só para protegerem os vossos fundos e dados pessoais mas também para alertarem os membros da equipa e evitar que mais pessoas sejam enganadas
+
+ely, [2026.12.29 21:29]
+presente
+
+A.D, [2026.12.29 21:29]
+Os nossos gerentes são diferentes gerentes diferentes têm grupos diferentes e equipas diferentes também têm grupos diferentes por isso acho que só precisas de dar atenção especial ao grupo 08 e depois aos outros grupos para onde o teu gerente te convidar
+
+Mena, [2026.12.29 21:30]
+o das 21 é 282822
+
+Margarida, [2026.12.29 21:31]
+[ Foto ]
+
+Mariane, [2026.12.29 21:32]
+[ Foto ]
+
+Elaine, [2026.12.29 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4f7f8759841fe29ec18e3909b3ea6c27a84488f093b5c6290cd26773d66a0fa.png)
+[Contexto 2](../../assets/originals/9fe437328af664f45af2410569ce2e7fa23fa995a865055c1d180fc800d1b828.png)
+[Contexto 3](../../assets/originals/8a49d3f5f7ba9fa17d3c9f8c8c8fff7b770a85c9bf7a528b22c2d62eebc6fa29.png)
+[Contexto 4](../../assets/originals/a96131fa892da7c71873ca9b53bc972d90cc9032c6eb8565df8b73bf6f1a1fde.png)
+[Contexto 5](../../assets/originals/78965d6e40a63b1f7b03a19b3a594201c525d86d3261df7cb2041c58d1496158.png)
+[Contexto 6](../../assets/originals/75d4d29eb657d54826f0b97a52129719337d1e2caf1f1c10c6131e23c49bca33.png)
+[Contexto 7](../../assets/originals/e7c5d47bd279d13db1b0c0ef3b27a19abbc37361485e009de0e3bd66da9e29c2.png)
+[Contexto 8](../../assets/originals/4c19bf315285e368f4151b1b14b5b0f8a451c5720a4f52da99b7d31c0a8f2b44.png)
+
