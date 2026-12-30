@@ -1,0 +1,79 @@
+{
+  "raw_text": "Binhanquerem, [2026.12.29 12:09]\r\nCom a ajuda do caíque consegui fazer o meu primeiro levantamento na timi mall\r\n\r\nA.D, [2026.12.29 12:09]\r\n[ Foto ]\r\n\r\nInfinity, [2026.12.29 12:10]\r\nOlá Nelson, já verificou se os seus pontos estão repostos?",
+  "raw_sha256": "772a41748481239e9b003e693115f7dc2ed9c9034126af884a536cb9525e4554",
+  "native_headers": [
+    {
+      "author": "Binhanquerem",
+      "date": "2026-12-29",
+      "time": "12:09",
+      "offset": 0
+    },
+    {
+      "author": "A.D",
+      "date": "2026-12-29",
+      "time": "12:09",
+      "offset": 115
+    },
+    {
+      "author": "Infinity",
+      "date": "2026-12-29",
+      "time": "12:10",
+      "offset": 152
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    694,
+    237
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-30T01:29:19.451293",
+  "clipboard_owner_pid": 42424,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.1225364999845624,
+      "frame_hash": "f65c9e400656bf73b58f719c2e8a4a5737e5302200927ddb1b57e34fd1fc852d"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9099448000197299,
+  "elapsed_seconds": 4.20000800001435,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "1d3b1229dc0c1a90e30a73f64240a7ba6586cfefaa3242e599ae45cb5e339027",
+    "after_sha256": "1d3b1229dc0c1a90e30a73f64240a7ba6586cfefaa3242e599ae45cb5e339027"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f65c9e400656bf73b58f719c2e8a4a5737e5302200927ddb1b57e34fd1fc852d",
+      "original_sha256": "2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff"
+    }
+  ],
+  "frame_hash": "f65c9e400656bf73b58f719c2e8a4a5737e5302200927ddb1b57e34fd1fc852d",
+  "original_sha256": "2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff",
+  "scan_key": "12be1424a295ec771772dadbee1348e8a113e8d7f618d5802678bd051332fbbb",
+  "block_id": "11fed954ccd8f90ae180c322b88d8df3de68b844b66d29f207ed77914ec8fb63",
+  "context_images": [
+    {
+      "frame_hash": "f65c9e400656bf73b58f719c2e8a4a5737e5302200927ddb1b57e34fd1fc852d",
+      "original_sha256": "2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff",
+      "image": "knowledge_base/assets/originals/2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2d17d621cf77f426dda54fabb72fb7e168c25fbb79ce837bd962b174508995ff.png",
+  "context_image_kind": "conversation_screenshot"
+}
