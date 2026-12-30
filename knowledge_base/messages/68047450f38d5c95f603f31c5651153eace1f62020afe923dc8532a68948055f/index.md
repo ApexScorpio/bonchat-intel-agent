@@ -5453,3 +5453,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27290f36f2570aa2f1e17790072f5c696253e53aab214cc3a68debc0e85c463b.png)
 [Contexto 8](../../assets/originals/25a0013d1ac39eb4170ff0bcf857ab37ed94c813a3257e567c1af349c1c7d651.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/e71ca3dc3452bd734e198288bf097b167dff75b645d471994b4a3e224b928df8.png)
+
+```text
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jessica, [2026.12.29 20:31]
+Presente
+
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Zaqueu Lucio, [2026.12.29 20:31]
+presente
+
+silva, [2026.12.29 20:31]
+Boa noite
+
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+moreira, [2026.12.29 20:31]
+presente
+
+Queieoz, [2026.12.29 20:31]
+Presente
+
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25a0013d1ac39eb4170ff0bcf857ab37ed94c813a3257e567c1af349c1c7d651.png)
+[Contexto 2](../../assets/originals/4736942c0c93d871bc3fb41285e703c822e375bf5682b46762b6d35f58888984.png)
+[Contexto 3](../../assets/originals/16d9d6bac6da96496ddc7c1e8328e895c4a0fada8dcafb78cc6be0924b1ceb51.png)
+[Contexto 4](../../assets/originals/4e608d70ede1ebd6e4d53e01640855b216cd3823955601ca01e6b9cda74374ef.png)
+[Contexto 5](../../assets/originals/fd0ccb5ab4e8e8f192feb758e52e80649d1a851dad9ff1a8665b87e59509adf1.png)
+[Contexto 6](../../assets/originals/b7ff753b70afab762942c00c8b94dc22af23f667808249b1d4c4237da0a480da.png)
+[Contexto 7](../../assets/originals/0fa1d3e8da96be0bf054efc33f4f7bf933de5c3a613a20106117edfc240273b0.png)
+[Contexto 8](../../assets/originals/e71ca3dc3452bd734e198288bf097b167dff75b645d471994b4a3e224b928df8.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/188af1f29dee68a313ad3c5cd3d4404ea31106ddc892abf80c3b246778b06db6.png)
+
+```text
+J.Silvano, [2026.12.29 20:28]
+[ Foto ]
+
+Edgar, [2026.12.29 20:29]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Edgar, [2026.12.29 20:29]
+não vê os avisos que se colocam?
+
+J.Silvano, [2026.12.29 20:30]
+Após mais um recrutamento, recebi uma tentativa no sorteio onde consegui 200USDT 🥳
+Um agradecimento especial ao meu Gestor James, que está sempre me apoiando 🤜🏻🤛🏻
+
+Saloua⚡️, [2026.12.29 20:30]
+Presente
+
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jessica, [2026.12.29 20:31]
+Presente
+
+Edgar, [2026.12.29 20:31]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e71ca3dc3452bd734e198288bf097b167dff75b645d471994b4a3e224b928df8.png)
+[Contexto 2](../../assets/originals/a7cdf15561454f2143b7018ca81700f33074b3a1af932d80b7f649e71df99655.png)
+[Contexto 3](../../assets/originals/3ca847c76772919e96fe9336f6a08c1edb14fae413d9e28ad345077b60ba8972.png)
+[Contexto 4](../../assets/originals/cc60fa3e120cbb25f3b84a9269fbb5775ce588ce8ec430c183ebf29c99f70c3d.png)
+[Contexto 5](../../assets/originals/e1893fb6880cbb84210eb9b7b545c165ab53a13be3320a38cd8127dbcc1eaac6.png)
+[Contexto 6](../../assets/originals/a7be3177c259d4802a1e178e611d34aaac4b1f186b9d57d8244ec80a20e13dd4.png)
+[Contexto 7](../../assets/originals/5c6e4affb00cc8918f969bdec591ffd1729588430b0b7c32063fc19c971467d7.png)
+[Contexto 8](../../assets/originals/188af1f29dee68a313ad3c5cd3d4404ea31106ddc892abf80c3b246778b06db6.png)
+
