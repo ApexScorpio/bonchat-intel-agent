@@ -781,3 +781,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0319c7b3426973e537428103f890fc28e23068e5a79dcef9ea224822a9b36266.png)
 [Contexto 8](../../assets/originals/ad3297aa86ad29bfb8a0bd5c2c44074689a12087bb26b5ef5aed3b37933e3431.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/7eb70bd9fa854f5242cdc39dcd3369401a7751f1e95349ff2f81fd194fccab1e.png)
+
+```text
+Luiz Moura, [2026.12.29 23:13]
+[ Foto ]
+
+Luiz Moura, [2026.12.29 23:13]
++1 James 🚀🚀
+
+Rosi Soares, [2026.12.29 23:27]
+[ Foto ]
+
+Rosi Soares, [2026.12.29 23:28]
+Obrigado James e TIMI! Acabei de receber a comunicação do recebimento dos meus ganhos.
+
+Danny, [2026.12.29 23:30]
+[ Foto ]
+
+Danny, [2026.12.29 23:30]
+Mais um saque recebido obrigado Timi e James
+
+Isis, [2026.12.29 23:31]
+[ Foto ]
+
+Alberto, [2026.12.29 23:31]
+[ Foto ]
+
+Alberto, [2026.12.29 23:31]
+mais um saque bem sucedido, obrigado a Timi e obrigado ao gestor Theodore
+
+Paulo Vitor, [2026.12.29 23:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad3297aa86ad29bfb8a0bd5c2c44074689a12087bb26b5ef5aed3b37933e3431.png)
+[Contexto 2](../../assets/originals/12dd72968a147b2eca2b7b7446da91370db85576e90f62ec62cb007ac5fef4d1.png)
+[Contexto 3](../../assets/originals/b132b4146e751310eb6f96b9427586b4e0f7ce190cb1f02f32f86b11401d3e75.png)
+[Contexto 4](../../assets/originals/81c86b01d59294755fd98a43fed521e81ba36c4af020df9e52b4f0ccacdf6841.png)
+[Contexto 5](../../assets/originals/7529d347de81cc5742842bc6c10d1c4e9b8907d24ec19e2c469b9abb709938ea.png)
+[Contexto 6](../../assets/originals/ef658a35c449d8017a3c1161c02133091f94e3e4e8a7403bb9b0146aa2faa177.png)
+[Contexto 7](../../assets/originals/b681a1125a62500ff57e5a7251c41acd601cc7d312c8a74c50f79d1fab407cd8.png)
+[Contexto 8](../../assets/originals/7eb70bd9fa854f5242cdc39dcd3369401a7751f1e95349ff2f81fd194fccab1e.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/6b2593c32c1614bafe552ac466e79c7dd3448132c0f3af43a5510fd98978f9ec.png)
+
+```text
+Mazim, [2026.12.29 22:42]
+[ Foto ]
+
+Mazim, [2026.12.29 22:42]
+[ Foto ]
+
+Yolanda, [2026.12.29 22:58]
+[ Foto ]
+
+Yolanda, [2026.12.29 22:58]
+mas alguém ficou com o saque bloqueado
+
+Rosi Soares, [2026.12.29 22:59]
+vai para ativos bloqueados
+
+Rosi Soares, [2026.12.29 22:59]
+isso é normal na OKX
+
+Rosi Soares, [2026.12.29 23:00]
+tens que desbloquear
+
+Lurdes, [2026.12.29 23:00]
+Sim... Okx e em mais algumas plataformas
+
+Lurdes, [2026.12.29 23:00]
+É só preencher o questionário que os fundos são desbloqueados
+
+Luiz Moura, [2026.12.29 23:13]
+[ Foto ]
+
+Luiz Moura, [2026.12.29 23:13]
++1 James 🚀🚀
+
+Rosi Soares, [2026.12.29 23:27]
+[ Foto ]
+
+Rosi Soares, [2026.12.29 23:28]
+Obrigado James e TIMI! Acabei de receber a comunicação do recebimento dos meus ganhos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7eb70bd9fa854f5242cdc39dcd3369401a7751f1e95349ff2f81fd194fccab1e.png)
+[Contexto 2](../../assets/originals/3edea411b329825ac04a81ca577591e3a97a402dad96ec1d7af6d6768d02fb36.png)
+[Contexto 3](../../assets/originals/16b1eb36fb500b1af648eda5f275715bb9de30262291b3f8e9406ed4d30904bf.png)
+[Contexto 4](../../assets/originals/efd2a7d7917111c59cecf595b94243a5bbdfe8135d9edaec3abbc2f3fac87c52.png)
+[Contexto 5](../../assets/originals/23ab13469e37ac0f72b431f2ef8c03f80b981f3faea634ebcb8898873446047d.png)
+[Contexto 6](../../assets/originals/a64af5c4dcf459fd6a73db6ae36233c4b9ba49dbc7177980d40c4dede2c66db8.png)
+[Contexto 7](../../assets/originals/04ecdcfbe6ba6f0204ca2f1c6d1247de514a0489210ac9e39da159301b303113.png)
+[Contexto 8](../../assets/originals/6b2593c32c1614bafe552ac466e79c7dd3448132c0f3af43a5510fd98978f9ec.png)
+
