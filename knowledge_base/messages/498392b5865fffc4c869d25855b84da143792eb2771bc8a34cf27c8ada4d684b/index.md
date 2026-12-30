@@ -348,3 +348,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd7b801e9affa99df6fd96aa6478fe29ba2720f3787b4ead7477da8ef2e021bb.png)
 [Contexto 8](../../assets/originals/da220b81eca24bb208de1010b5a2b15f5cc98e17640f8503b7a1ad34cf35c686.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/ec50400d6c577841f1a227faf8ae9fb41afca5702c4969ffb773ab620c53a84b.png)
+
+```text
+Elisabete Fernanda, [2026.12.29 22:29]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 22:31]
+Obrigado você. 
+Depende se o levantamento é  para 2 dias ou instantaneo. 
+A informação lá está bem detalhada.
+
+Fernando, [2026.12.29 22:35]
+[ Foto ]
+
+Isabel FN😍, [2026.12.29 22:36]
+Parabéns 👏🏼
+
+CZ, [2026.12.29 22:42]
+Está muito longe dessa realidade. James Vick é o melhor bebê
+
+Fernando, [2026.12.29 22:42]
+😎😂😂😂
+
+Marie, [2026.12.29 22:43]
+👍
+
+Fernando, [2026.12.29 22:44]
+melhor que o Jean? ta bom então ele fica em segundo 😂😂😂😂😂
+
+CZ, [2026.12.29 22:45]
+Jemes Vick e Teodoro tem as maiores equipes de Portugal e do Brasil
+
+Andrea Bispo, [2026.12.29 22:45]
+Eu acredito nad Infinitas possibilidades.
+
+Andrea Bispo, [2026.12.29 22:45]
+[ Foto ]
+
+Ricardo, [2026.12.29 22:49]
+[ Foto ]
+
+bruno silva, [2026.12.29 22:49]
+Olá
+
+M、aA, [2026.12.29 22:51]
+[ Foto ]
+
+Cláudia, [2026.12.29 22:54]
+Espero ver o Theodore receber o prémio de Melhor Gestor do Ano, no valor de 400000 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da220b81eca24bb208de1010b5a2b15f5cc98e17640f8503b7a1ad34cf35c686.png)
+[Contexto 2](../../assets/originals/d0c21af2dbfbc16677a6e1c2184eb861311b9cfd7562bd98933c13ff4702e829.png)
+[Contexto 3](../../assets/originals/ad80d2a4cb8ba759644ec610599e88de7ef83c1f3b3955fc2f7f6bc8ce71a926.png)
+[Contexto 4](../../assets/originals/dde19b14c4c9104f521e552339462e5f7e7ff04f97b4632a7c6cefae8c24c08a.png)
+[Contexto 5](../../assets/originals/890efacd0234d673f01a7144baa72fcaa3a40e58350a34b6af119c8a2571a531.png)
+[Contexto 6](../../assets/originals/708d102feb7b3db97430b7b57bddc451f43987d9be664eb0d4a039ef1f3033f3.png)
+[Contexto 7](../../assets/originals/fe797d6dbf4515a8d43349434523f3d5ac411012d16c41447d82f4cfd3bac01d.png)
+[Contexto 8](../../assets/originals/ec50400d6c577841f1a227faf8ae9fb41afca5702c4969ffb773ab620c53a84b.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4089d1e861bd6d08a9613ee48ea49f45d51cfdd45efe7841cf5d5d75e0694564.png)
+
+```text
+Aguilar, [2026.12.29 22:11]
+[ Foto ]
+
+iris, [2026.12.29 22:15]
+vc quer recebe ou envia ?qual a tua plataforma usa?
+
+iris, [2026.12.29 22:16]
+okx ou kraken?
+
+Aline, [2026.12.29 22:19]
+Uso a Binance
+
+Aline, [2026.12.29 22:19]
+Quero receber
+
+Aline, [2026.12.29 22:20]
+Fiz um investimento e quero resgatar o valor de rendimento
+
+César Pereira, [2026.12.29 22:22]
+[ Foto ]
+
+César Pereira, [2026.12.29 22:22]
+Saque efetuado com sucesso
+
+Flávio, [2026.12.29 22:24]
+Alguém sabe me dizer quanto podemos sacar de uma só vez através da OKX sem congelar ? 500? 1000? 2000? Quanto é que já alguém sacou no máximo ?
+
+Andrea Bispo, [2026.12.29 22:26]
+[ Arquivo : TIMI--OKX.pdf ]
+
+Andrea Bispo, [2026.12.29 22:27]
+Tens informações sobre a okx.👆
+
+Flávio, [2026.12.29 22:28]
+Obrigado pelos guias mas a minha questão era sobre montantes
+
+Flávio, [2026.12.29 22:29]
+Ou seja , quanto já sacaram de uma só vez ? É que existem investimentos na mall que são volumes consideráveis … podemos sacar tudo de uma só vez ? Tipo 2000 usdt na boa ?
+
+Dolores, [2026.12.29 22:29]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.29 22:29]
+[ Foto ]
+
+Andrea Bispo, [2026.12.29 22:31]
+Obrigado você. 
+Depende se o levantamento é  para 2 dias ou instantaneo. 
+A informação lá está bem detalhada.
+
+Fernando, [2026.12.29 22:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec50400d6c577841f1a227faf8ae9fb41afca5702c4969ffb773ab620c53a84b.png)
+[Contexto 2](../../assets/originals/d9df50f2c24bf6fbdfbbdae8b60c5ccda8ecc97a3d37d235429eca39e17417fb.png)
+[Contexto 3](../../assets/originals/1a0ffc32ccea23a90ec2e53a4e00739135492a492dd915f562b86bc8042f8588.png)
+[Contexto 4](../../assets/originals/ac313d2d0819b2aa75402bbc4122da62b15e2da97aaab7348503aa680d11d36e.png)
+[Contexto 5](../../assets/originals/6763e94f805d659455539086651611548be536cb210e574f36449b81caf11fb5.png)
+[Contexto 6](../../assets/originals/046ce69ddecc20df6d7eaa974aa4a39c951afcab4cf903ef94d0ff300db06936.png)
+[Contexto 7](../../assets/originals/f4d934bee9d50121900108b7670472d4647fec1e05a23a14b09a9f818459a0b1.png)
+[Contexto 8](../../assets/originals/4089d1e861bd6d08a9613ee48ea49f45d51cfdd45efe7841cf5d5d75e0694564.png)
+
