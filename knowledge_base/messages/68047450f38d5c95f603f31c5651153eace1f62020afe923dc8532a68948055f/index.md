@@ -4537,3 +4537,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50762aecc2c0d7bbc397a606ac6e3a2efda7a17d41030d33ffd5eccbe26f0cf2.png)
 [Contexto 8](../../assets/originals/0d3e45d3559f0e0a3930673bce93912d74bdf0ab1a899816f5e623bc34e295ae.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/9f6b3fb5f61747b21b4f9e8422e4a893364f48b8304b351cfe7ced67c859cfb1.png)
+
+```text
+Joaquim, [2026.12.29 20:44]
+boa noite família
+
+Edgar, [2026.12.29 20:44]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Joaquim, [2026.12.29 20:44]
+presente
+
+Rosete, [2026.12.29 20:44]
+Era boa ideia essa Elgar
+
+Edgar, [2026.12.29 20:45]
+chegou agora e não sabe ver as MSG que se envia?
+
+Edgar, [2026.12.29 20:45]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Jesus, [2026.12.29 20:45]
+eu acho que a única maneira pra eles entenderem
+
+Geny, [2026.12.29 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c083710a277a987326979ad8ec02d2b67c3d55d9826e4d06bbc81b972535eb19.png)
+[Contexto 2](../../assets/originals/1d309eddb0b868c6e81d1750e8f8255ffc9c2b50bcacdb90f6996525322bd9b6.png)
+[Contexto 3](../../assets/originals/b0f94b4cf85facffdb452df6e1b2d8870983c79e9b021c8fb1df3922306c8182.png)
+[Contexto 4](../../assets/originals/c63aae17fd1c2684f2e3e60d13c755114d1f640b2007c9fae59c843472e23afe.png)
+[Contexto 5](../../assets/originals/279bd727807a0474c2cfec4d25e032948141ef855ae51e89a2568951a9dacfda.png)
+[Contexto 6](../../assets/originals/d3a7a55faa9885cac76a0c11747194398fdbba18d4a43dc16b20f12f954c6055.png)
+[Contexto 7](../../assets/originals/49f2ce9083c9c69a364cb381926093a5d0b4ec030ce01d8b0d1aaed0171e10eb.png)
+[Contexto 8](../../assets/originals/9f6b3fb5f61747b21b4f9e8422e4a893364f48b8304b351cfe7ced67c859cfb1.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/1dd4b9b2cc85e21f88e25b9ddb6b55867a8dcfb861b7d381c3e254f469874bb2.png)
+
+```text
+Edgar, [2026.12.29 20:43]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Tiago, [2026.12.29 20:43]
+Os 100 USDT já estão prontos. Convidei um amigo para participar na experiência do equipamento T4.
+
+Edgar, [2026.12.29 20:43]
+vou ter de começar a escrever em marroquino,italiano,francês pra ver se entendem
+
+Rosete, [2026.12.29 20:43]
+Elgar porque sao abusadores  todos avisam e continuam abusar
+
+Gleicy mello, [2026.12.29 20:44]
+ok começou a reunião ja
+
+Edgar, [2026.12.29 20:44]
+tem de ser os gestores a castigarem
+
+beto, [2026.12.29 20:44]
+Isso só pode ser brincadeira gente
+
+Gleicy mello, [2026.12.29 20:44]
+cheguei agora
+
+Joaquim, [2026.12.29 20:44]
+boa noite família
+
+Edgar, [2026.12.29 20:44]
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Por favor, não enviem "Boa noite". Agradecemos a colaboração de todos.
+
+Joaquim, [2026.12.29 20:44]
+presente
+
+Rosete, [2026.12.29 20:44]
+Era boa ideia essa Elgar
+
+Edgar, [2026.12.29 20:45]
+chegou agora e não sabe ver as MSG que se envia?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/619c08ca8e0409adfc5b45b30a21f6f40f5e51605b499926a0478a6e42a86030.png)
+[Contexto 2](../../assets/originals/e25d5dd8536f9c9495d5a0e0ac9217bdc51442632d595026f8d00163c15136ee.png)
+[Contexto 3](../../assets/originals/136f31ddb37b64e06583a41aedfdcd380e758d154fc0c1b666eebf8714d63870.png)
+[Contexto 4](../../assets/originals/c0edf625d07e40066eb6ed490c8ea6290eb1b5dc2d1dd698c05ff2fef5d1aefa.png)
+[Contexto 5](../../assets/originals/07c0ee136a6a699f2e6a404a1c6605dabf0ea80ab1c628116d055710fe666d14.png)
+[Contexto 6](../../assets/originals/e8f60feec03f00efc1a6c0a7baa033771f8c79eb15ec34a6867e3ee43c8e16fe.png)
+[Contexto 7](../../assets/originals/1d7f222b49efd50b51a638f1a6bcf2698d322db43ef9bed3bcac6612372f5c0f.png)
+[Contexto 8](../../assets/originals/1dd4b9b2cc85e21f88e25b9ddb6b55867a8dcfb861b7d381c3e254f469874bb2.png)
+
