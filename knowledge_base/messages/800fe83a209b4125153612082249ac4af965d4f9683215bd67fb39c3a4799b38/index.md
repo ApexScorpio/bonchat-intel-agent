@@ -677,3 +677,107 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/36d7769f4c37aabfd0e64b1259509b2cc3248a8e5dc010e51083ad9268aa26df.png)
 [Contexto 2](../../assets/originals/f562f90707e68c6e096c812868ef1397b33de45ba2a8269bb80b10e7d9512ad3.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a26a6ba5948772d43364ce28cbcb8e0d29b777ff910182af2cba37ed97735bfd.png)
+
+```text
+larissa, [2026.12.29 23:43]
+[ Foto ]
+
+larissa, [2026.12.29 23:43]
+Obg TIMI e James pelo pagamento de hj.
+
+João Morrão, [2026.12.29 23:44]
+[ Foto ]
+
+João Morrão, [2026.12.29 23:45]
+obrigado James pelo meu levantamento
+
+Leituga, [2026.12.29 23:45]
+[ Foto ]
+
+Leituga, [2026.12.29 23:45]
+Mais uma retirada com sucesso e mais virão.
+Obrigado James.
+
+jeff, [2026.12.29 23:58]
+[ Foto ]
+
+jeff, [2026.12.29 23:59]
+Saque caiu!!! Obrigado James
+
+rosangela, [2026.12.30 00:03]
+[ Foto ]
+
+rosangela, [2026.12.30 00:03]
+Obrigada James ❤️
+
+RRego, [2026.12.30 00:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f562f90707e68c6e096c812868ef1397b33de45ba2a8269bb80b10e7d9512ad3.png)
+[Contexto 2](../../assets/originals/51ab6241f94a0de285d8c30abdfa75fe65c03e1d98c6246daa39641cacc0497c.png)
+[Contexto 3](../../assets/originals/58e556615a911a68f246609d394d4c820aacd2fd43605f28df6c208c56767992.png)
+[Contexto 4](../../assets/originals/3a32dd4d91eb3707da2fd923454c50b8f7ffb0e58c2111e74fd7f70f7a38517a.png)
+[Contexto 5](../../assets/originals/8acad19dbf64318be00db692f08bae3c10a81b9c0bc4ecbdf0384747f58474a5.png)
+[Contexto 6](../../assets/originals/0dc8830a73990900f88289c3eb2e650ef0e4f3c66ee431038b7f8cf47d402f88.png)
+[Contexto 7](../../assets/originals/c77f57bdae406edd48b9bb5fdb98229f7c73797d29cfe81598c599656afc9b97.png)
+[Contexto 8](../../assets/originals/a26a6ba5948772d43364ce28cbcb8e0d29b777ff910182af2cba37ed97735bfd.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ad3297aa86ad29bfb8a0bd5c2c44074689a12087bb26b5ef5aed3b37933e3431.png)
+
+```text
+Alberto, [2026.12.29 23:31]
+[ Foto ]
+
+Alberto, [2026.12.29 23:31]
+mais um saque bem sucedido, obrigado a Timi e obrigado ao gestor Theodore
+
+Paulo Vitor, [2026.12.29 23:32]
+[ Foto ]
+
+Paulo Vitor, [2026.12.29 23:32]
+Mais um saque concluído com sucesso e reembolso do jantar de boas vindas dos novos colaboradores de minha equipe.
+MUITO Obrigado TIMI 🙏🏻🙏🏻 🙏🏻 🙏🏻 🙏🏻 
+MIITO Obrigado James 🙏🏻🙏🏻🙏🏻🙏🏻🙏🏻
+
+sirlene, [2026.12.29 23:34]
+[ Arquivo : VID-20261229-WA0314.mp4 ]
+
+Íris Fernandes, [2026.12.29 23:37]
+[ Foto ]
+
+Íris Fernandes, [2026.12.29 23:37]
+Saque recebido com sucesso
+
+maick, [2026.12.29 23:38]
+[ Foto ]
+
+maick, [2026.12.29 23:38]
+mais uma recompensa neutra amigo indicou uma t3 obrigado timi e obrigado James
+
+larissa, [2026.12.29 23:43]
+[ Foto ]
+
+larissa, [2026.12.29 23:43]
+Obg TIMI e James pelo pagamento de hj.
+
+João Morrão, [2026.12.29 23:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a26a6ba5948772d43364ce28cbcb8e0d29b777ff910182af2cba37ed97735bfd.png)
+[Contexto 2](../../assets/originals/89bf75da865f8fdc910593546e62ac6fb3b03a3de44a63dd02deab23b81a4e80.png)
+[Contexto 3](../../assets/originals/8ea61bf4abfc64859d9438d378c8384cb9c7bd9d3590ffa927725572bc163880.png)
+[Contexto 4](../../assets/originals/97f6a8bc12dd70cd0a79279bd7b0fe01d9696836dc480ecae22c1604cf4b1861.png)
+[Contexto 5](../../assets/originals/a4efbc815e05bdf3b3b4788cf50389726f0b788011e7c23555882e0fc0be316c.png)
+[Contexto 6](../../assets/originals/3a3a3824544bd87b15926ee05e239824137df3debcaeabe0e0d0bd218fee6352.png)
+[Contexto 7](../../assets/originals/0319c7b3426973e537428103f890fc28e23068e5a79dcef9ea224822a9b36266.png)
+[Contexto 8](../../assets/originals/ad3297aa86ad29bfb8a0bd5c2c44074689a12087bb26b5ef5aed3b37933e3431.png)
+
