@@ -2062,3 +2062,82 @@ Filipe Duarte, [2026.12.29 21:22]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/65f39e3687e3787651ca4a643e508de69a424fb564e75070403061a3d0d1e9a8.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/e981cb7edd189f04c105901e488a11ae058d31daae484cccaa93fa97511d675b.png)
+
+```text
+Nelson, [2026.12.29 21:20]
+presente
+
+flavia, [2026.12.29 21:21]
+muito rápido
+
+barata, [2026.12.29 21:21]
+É isso
+
+Botelho, [2026.12.29 21:21]
+Verdade
+
+Juvenil, [2026.12.29 21:21]
+esse código foi das 13horas
+
+srmad, [2026.12.29 21:21]
+boa noite
+
+barata, [2026.12.29 21:22]
+Não das 21 horas
+
+João, [2026.12.29 21:22]
+Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para ele experimentar o equipamento T4 durante 3 dias. Durante os 3 dias, o equipamento T4 dá um rendimento de 90 USDT. Depois de terminar, se o meu amigo quiser juntar-se à TIMI como parceiro, basta completar a diferença para ter o equipamento.
+
+Filipe Duarte, [2026.12.29 21:22]
+[ Foto ]
+
+Filipe Duarte, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65f39e3687e3787651ca4a643e508de69a424fb564e75070403061a3d0d1e9a8.png)
+[Contexto 2](../../assets/originals/c3dfe3f24e5ace56e50852f416fa9f66fd21e930e99feb598f94084e6c1492d6.png)
+[Contexto 3](../../assets/originals/914e6067e89c03b1cbde86d099a4616f60b0243328afdfd50ed67e6b4fa3c2c2.png)
+[Contexto 4](../../assets/originals/66e6c0bd960c0a7e1d63b7a6d76dadcb79e8be74add59d9635fa8844e7f2c67d.png)
+[Contexto 5](../../assets/originals/890e6dda7ce831bcf748c75bfb45291f20cd35042cdf2206f79521824ba5ca0a.png)
+[Contexto 6](../../assets/originals/e5a07571f14a7eb69c94267415e713ff516903c4f026dd5892c5a7274337bbec.png)
+[Contexto 7](../../assets/originals/c9dbe76c4096a52be0c2a042e67bdc9ddff2f726db52eae1b27a6c63d8db1f8f.png)
+[Contexto 8](../../assets/originals/e981cb7edd189f04c105901e488a11ae058d31daae484cccaa93fa97511d675b.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/3f890307c11d67b2b2c81dadf363b375e70d16a07d61783e59a9bdaeadc4d14d.png)
+
+```text
+Nelson, [2026.12.29 21:20]
+presente
+
+flavia, [2026.12.29 21:21]
+muito rápido
+
+barata, [2026.12.29 21:21]
+É isso
+
+Botelho, [2026.12.29 21:21]
+Verdade
+
+Juvenil, [2026.12.29 21:21]
+esse código foi das 13horas
+
+srmad, [2026.12.29 21:21]
+boa noite
+
+barata, [2026.12.29 21:22]
+Não das 21 horas
+
+João, [2026.12.29 21:22]
+Acabei de ajudar o meu amigo a registar a conta TIMI e carreguei 100 USDT para ele experimentar o equipamento T4 durante 3 dias. Durante os 3 dias, o equipamento T4 dá um rendimento de 90 USDT. Depois de terminar, se o meu amigo quiser juntar-se à TIMI como parceiro, basta completar a diferença para ter o equipamento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f890307c11d67b2b2c81dadf363b375e70d16a07d61783e59a9bdaeadc4d14d.png)
+
