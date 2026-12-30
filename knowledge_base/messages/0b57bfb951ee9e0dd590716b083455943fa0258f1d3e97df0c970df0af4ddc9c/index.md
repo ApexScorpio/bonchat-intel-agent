@@ -903,3 +903,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64b5ebf0bdb144ee3aa2b3a6a4cedecb6f2a9b302ab21146b3178f0b08c8cc93.png)
 [Contexto 8](../../assets/originals/91cdeab824ee60765e59e604e6e2e2e3f713364610f6cd59f4e509cee12108f9.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/63230f148e567bac730bdc02e797186e5147fa50e0d45315bc01d6ade235fe1f.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.29 21:33]
+Boa noite a todos🙏🏽
+
+franklin costa, [2026.12.29 21:33]
+Até amanhã boa noite malta
+
+roxana montes, [2026.12.29 21:33]
+Boa noite
+
+YARA VARELA, [2026.12.29 21:33]
+Boa noite
+
+SERGIOSILVA, [2026.12.29 21:33]
+[ Foto ]
+
+Machado, [2026.12.29 21:33]
+boa noite a todos
+
+MORETTO, [2026.12.29 21:33]
+Valeu Theodore pela reunião
+
+Nilza Batista, [2026.12.29 21:33]
+boa noite
+
+Said Ali, [2026.12.29 21:33]
+Esgotou 🙈 Obrigada pela reunião Theodore 🙋😊👌👏
+
+AntonioBarreto, [2026.12.29 21:33]
+Boa noite 😴
+
+monteiro dos reis, [2026.12.29 21:33]
+boa noite
+
+Odália, [2026.12.29 21:33]
+Boaaaa
+
+Josiane, [2026.12.29 21:33]
+Boa noite
+
+Neusa, [2026.12.29 21:33]
+boa noite theodor e pessual
+
+Andrea Bispo, [2026.12.29 21:33]
+Tens 50 dólares.
+
+Ligia, [2026.12.29 21:33]
+Obrigado Theodore pela reunião
+
+Diogo, [2026.12.29 21:33]
+até amanhã
+
+nicole, [2026.12.29 21:33]
+Até amanhã
+
+Papi, [2026.12.29 21:33]
+Até amanhã!
+
+Giovanna, [2026.12.29 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91cdeab824ee60765e59e604e6e2e2e3f713364610f6cd59f4e509cee12108f9.png)
+[Contexto 2](../../assets/originals/9659298d6364ce31bcb922f4ebf3a5369f3e57e9a0dff3c1328cd41765daaa9c.png)
+[Contexto 3](../../assets/originals/d8f5afa5425f9fa9ef07a041b5510317d2639a9f6f627845b3ad45f975eb5f94.png)
+[Contexto 4](../../assets/originals/204260b1cbad9b0d5a309ed94b6d8d8889934a1dcb5fc30e7cce308e703cd712.png)
+[Contexto 5](../../assets/originals/68dbdda27b02f90db5f4db8047b0966e2f22d11818ff7a7453dc40f0f4d8ac90.png)
+[Contexto 6](../../assets/originals/ca397963f6683d4cb3d00e1d3be1afe1756eb625343e1c704c6597625cfd6636.png)
+[Contexto 7](../../assets/originals/6a5f63cad3144d5d5920cc83365fc7c86a6204564288ef18e812ef0c5848054a.png)
+[Contexto 8](../../assets/originals/63230f148e567bac730bdc02e797186e5147fa50e0d45315bc01d6ade235fe1f.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e8aaf6263d1dab4b8f4a3560694ddb02f9a76620ae4f993754614c7d14faa2b8.png)
+
+```text
+hellen, [2026.12.29 21:32]
+[ Foto ]
+
+Wesley, [2026.12.29 21:32]
+obrigado Theodore
+
+hellen, [2026.12.29 21:32]
+Convidei um amigo para t4 e fui recompensada! Obrigada TIMI e theodore.
+
+Neusa, [2026.12.29 21:32]
+boa
+
+Adriano, [2026.12.29 21:32]
+até amanha pessoal
+
+Adriano, [2026.12.29 21:32]
+boa noite a todos
+
+Adriano, [2026.12.29 21:32]
+obrigado
+
+Aliona, [2026.12.29 21:32]
+Até amanhã á todos boa noite
+
+Natércia, [2026.12.29 21:32]
+Boa noite
+
+M. Fernanda Fernandes, [2026.12.29 21:33]
+Boa noite a todos🙏🏽
+
+franklin costa, [2026.12.29 21:33]
+Até amanhã boa noite malta
+
+roxana montes, [2026.12.29 21:33]
+Boa noite
+
+YARA VARELA, [2026.12.29 21:33]
+Boa noite
+
+SERGIOSILVA, [2026.12.29 21:33]
+[ Foto ]
+
+Machado, [2026.12.29 21:33]
+boa noite a todos
+
+MORETTO, [2026.12.29 21:33]
+Valeu Theodore pela reunião
+
+Nilza Batista, [2026.12.29 21:33]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57dd2215d08726a4519a3be07c7aacb974f7617e6e013f307fe6b5fdf9a48420.png)
+[Contexto 2](../../assets/originals/c2c5adb7d80032b50ddecce352d8ca219d2c224118dfb76f466c9ed32b6dc8ec.png)
+[Contexto 3](../../assets/originals/bed53e441c292d2fc4f21731c6d5ad54624c962b27f70c3c735526cdd20b3576.png)
+[Contexto 4](../../assets/originals/e0f55a3e38310ff454a0068de357bee36802bc45fd21497f59dab94ff78a08be.png)
+[Contexto 5](../../assets/originals/671a6e012349c24e4c5b4d594cdad6470c3c17695aeca2912787b035cdc85bb7.png)
+[Contexto 6](../../assets/originals/cf60284ff6ce2b27bb6da715e4c37c43bc35d41513ca0084b873d9c5c3329dd6.png)
+[Contexto 7](../../assets/originals/a9b04d777855c4759da6899d347a0fcadb1c4f0aa72778fc4b09c0226269ae1f.png)
+[Contexto 8](../../assets/originals/e8aaf6263d1dab4b8f4a3560694ddb02f9a76620ae4f993754614c7d14faa2b8.png)
+
