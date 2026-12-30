@@ -4947,3 +4947,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8dad7cfff6ea3e052342bb99cb43512bb0ed3b04085a345990c2065643dccf57.png)
 [Contexto 8](../../assets/originals/4652707cb16a733986e1e02908629331ea1df7bc83b3cee282444be21a48ec8a.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/b95daf3f4eadf79eed2d7454120fcdafc90c5aaabe5a2364945b6dc0a35a36ec.png)
+
+```text
+Lucília, [2026.12.29 21:22]
+[ Foto ]
+
+Theodore, [2026.12.29 21:22]
+O que queremos dizer é que partilhem as imagens com os membros da vossa equipa, e não façam a captura de ecrã aqui.
+
+jefferson neves, [2026.12.29 21:22]
+[ Foto ]
+
+Daisy, [2026.12.29 21:22]
+[ Foto ]
+
+Pedro, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f1b27a6a106522480bc4c759f27693021a5725a8942045c072f412e87763075.png)
+[Contexto 2](../../assets/originals/42638d5d931536b2a9b94722efc9421edef661a5e79ab780d7c1055e29231e55.png)
+[Contexto 3](../../assets/originals/714257532796d72c31a6a3e9f1e317350c5aaea88a873b5ae4f59eaea57f5a0f.png)
+[Contexto 4](../../assets/originals/c08b350701f299fc20cde50db90a1c7421c6d79253aacfef74fc1ce536c8c476.png)
+[Contexto 5](../../assets/originals/adac953c8ea4bc65e739a2eab4b59d719b1d229c38996128552a1f4dcaeea72b.png)
+[Contexto 6](../../assets/originals/c716ac563a7261e7debeb9193c86c5811267db937692f7c6fa3d4c167e6e40f0.png)
+[Contexto 7](../../assets/originals/78b9fb03d8bf450354122de02490cbd5e98cfc9a8109b1a029ca9837c2ebde5f.png)
+[Contexto 8](../../assets/originals/b95daf3f4eadf79eed2d7454120fcdafc90c5aaabe5a2364945b6dc0a35a36ec.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/3b656bc35dcc20ad46a11d95603f5973b61a3a8e84a2da451ec9578985d742e0.png)
+
+```text
+Natalya 🌺, [2026.12.29 21:21]
+[ Foto ]
+
+Adaisa, [2026.12.29 21:22]
+ok
+
+Andreia Marques, [2026.12.29 21:22]
+dá para baixar a foto
+
+Lucília, [2026.12.29 21:22]
+[ Foto ]
+
+Theodore, [2026.12.29 21:22]
+O que queremos dizer é que partilhem as imagens com os membros da vossa equipa, e não façam a captura de ecrã aqui.
+
+jefferson neves, [2026.12.29 21:22]
+[ Foto ]
+
+Daisy, [2026.12.29 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b95daf3f4eadf79eed2d7454120fcdafc90c5aaabe5a2364945b6dc0a35a36ec.png)
+[Contexto 2](../../assets/originals/7724362a5ccb47ed1b223dc94ea2afe33964db099bbffbca210c6e39c834d31f.png)
+[Contexto 3](../../assets/originals/46cdf8e5b923897ed86cee5a2ef59a2c0c022c72b52babeb027beced83990544.png)
+[Contexto 4](../../assets/originals/477d6f91e6ee3245202f7b4cf66c760c387f34eff2a390a29f4126bb639959ca.png)
+[Contexto 5](../../assets/originals/9b4e95c7e8e7ac415567fb494a00c3173902484e36f26c693975c41ae1ec5a05.png)
+[Contexto 6](../../assets/originals/783ff266123b6a83d6413f7cd5f31e2956dc0b6899a9d3db59578e46a0ac7daa.png)
+[Contexto 7](../../assets/originals/0d8d9aa96123ce7f6bc35113936708c1b35eb8aafb24ad1990ef53265e8c7602.png)
+[Contexto 8](../../assets/originals/3b656bc35dcc20ad46a11d95603f5973b61a3a8e84a2da451ec9578985d742e0.png)
+
