@@ -575,3 +575,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c613c6f15200f8885501b912915a2dbc5a69811a888a1468fe54a900204263bd.png)
 [Contexto 8](../../assets/originals/01b08a4e7d971c4539ab1fc1567bf77f005c2af128688fa7ea81475243c6c0a6.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/87e309493bebaa70fb35e7329a20ae0ad078bf781166f6f185729d8c767c1656.png)
+
+```text
+Ricardo, [2026.12.29 22:19]
+É verdade sim,
+tenho um amigo que ganhou e acredito que eu ainda irei ganhar e poder publicar aqui pra vcs🙏
+
+Francisco, [2026.12.29 22:19]
+[ Vídeo ]
+
+Joana Assistente, [2026.12.29 22:19]
+[ Foto ]
+
+Joana Assistente, [2026.12.29 22:19]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+Francisco, [2026.12.29 22:19]
+[ Vídeo ]
+
+Tomás Andrade, [2026.12.29 22:20]
+Então como é que posso participar neste sorteio do telemóvel
+
+Patrick, [2026.12.29 22:22]
+[ Vídeo ]
+
+Francisco, [2026.12.29 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e12ac3724628b054d92f2f0c552921da88286873a579b85ed64b3527d3b9d2c.png)
+[Contexto 2](../../assets/originals/1bf94ac132c43878fd6c0e5cab9693a7a1904bf5faff30806c8db0c9261e34ab.png)
+[Contexto 3](../../assets/originals/ec6331ae2259c13cb7d459bd79caa54ecd3de2ebcd61aa000178d7a01b1f5889.png)
+[Contexto 4](../../assets/originals/371775cdad96bc1a417cf5d1e936e73965d548934351dc6d46696acb4bdb6980.png)
+[Contexto 5](../../assets/originals/05a9025b3f253a1b979f1090c2ff2b5af492fc68a8bdf9385db722fbba00da57.png)
+[Contexto 6](../../assets/originals/ea9cade29af9a53b14c24c29471a37780c035108c55429a401773d0aa2560125.png)
+[Contexto 7](../../assets/originals/a8db3775c5d28de2f3dad434f2d634064670bc39917e75a9598c0ffce45d914b.png)
+[Contexto 8](../../assets/originals/71a4c6606c115cbc5e05953a5f5c3446b8594f1dd4db0ed4e2fa49e97ea9fcea.png)
+[Contexto 9](../../assets/originals/87e309493bebaa70fb35e7329a20ae0ad078bf781166f6f185729d8c767c1656.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c22818f0e488f03cb9aae1a71aed827248950183e5a53200d84a530e7c265436.png)
+
+```text
+Cláudia, [2026.12.29 22:16]
+[ Foto ]
+
+Cláudia, [2026.12.29 22:16]
+[ Foto ]
+
+Carla Ventura, [2026.12.29 22:17]
+Boa noite TIMIANOS
+
+Francisco, [2026.12.29 22:17]
+Claro que é verdade a TIMI sempre cumpre o que diz
+
+Camala Té, [2026.12.29 22:18]
+boa noite
+
+Ricardo, [2026.12.29 22:19]
+É verdade sim,
+tenho um amigo que ganhou e acredito que eu ainda irei ganhar e poder publicar aqui pra vcs🙏
+
+Francisco, [2026.12.29 22:19]
+[ Vídeo ]
+
+Joana Assistente, [2026.12.29 22:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87e309493bebaa70fb35e7329a20ae0ad078bf781166f6f185729d8c767c1656.png)
+[Contexto 2](../../assets/originals/c7e9dd6f1f1f7abeba19e4512a094a7fba06716f6b571a50057504a3e52908ac.png)
+[Contexto 3](../../assets/originals/7217bbfe02928636615e0d406fb6a99834d49301b21669cd4bb49f7decac2d53.png)
+[Contexto 4](../../assets/originals/b725d02266ec454b983c2bb3809f575959bcd41fa4cb6a4d2d00ca19de51d7e4.png)
+[Contexto 5](../../assets/originals/556b549648dcc72927a17e9472c765d6fb6ba406b691d6252b790134e0f70bd3.png)
+[Contexto 6](../../assets/originals/87a68e3d94b439dc46c50549306e5435af3307f7528a38dff67661f3ba80fdab.png)
+[Contexto 7](../../assets/originals/947e5b3e570869a284e02f90731e4d1b197ec00784d1af041b472934d9b9f8d1.png)
+[Contexto 8](../../assets/originals/28a85a6c7c569383b62f1efab2430d3a44792e8181f18774793fe8a374e7f122.png)
+[Contexto 9](../../assets/originals/c22818f0e488f03cb9aae1a71aed827248950183e5a53200d84a530e7c265436.png)
+
