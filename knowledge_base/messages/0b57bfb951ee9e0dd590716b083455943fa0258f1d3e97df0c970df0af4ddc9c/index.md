@@ -781,3 +781,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5126799affb36502a30b8b58b58c2b2e5f5eca38cdd96d0136e19f1ddec4a1b.png)
 [Contexto 8](../../assets/originals/616e1c09c3a08258dceef00aa3cf0bd99611692afd10201496e40e7e29bdf3a9.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/80c49652cf9bf5d2b0b1dcd2cf59b9273ed03d47ba3e8541e650547684f73a26.png)
+
+```text
+Giovanna, [2026.12.29 21:33]
+[ Foto ]
+
+Dulce, [2026.12.29 21:33]
+[ Foto ]
+
+MORETTO, [2026.12.29 21:33]
+Eu tb \Õ/ \Õ/
+
+Avelina Cobn8, [2026.12.29 21:34]
+Boa noite a todos
+
+Ivonice, [2026.12.29 21:34]
+Encerrada a reunião?
+
+Paulo, [2026.12.29 21:34]
+Boa noite
+
+Giovanna, [2026.12.29 21:34]
+Fiz meu primeiro investimento na Mall 🤩
+
+Albertino Costa, [2026.12.29 21:34]
+Obrigado pela reunião Theodore
+
+Gabriela Fernandes, [2026.12.29 21:34]
+Boa noite  obrigada
+
+jhordan, [2026.12.29 21:34]
+Boa noite
+
+Nuno Rebelo, [2026.12.29 21:34]
+obrigado Theodore 💫🍀🪬✨️
+
+Sandra sousa, [2026.12.29 21:35]
+obrigado
+
+Andrea Bispo, [2026.12.29 21:35]
+Sim,  parabéns aos vencedores.
+
+carla, [2026.12.29 21:35]
+[ Foto ]
+
+Denis Cabral, [2026.12.29 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/616e1c09c3a08258dceef00aa3cf0bd99611692afd10201496e40e7e29bdf3a9.png)
+[Contexto 2](../../assets/originals/ece64a3c508c4294bcb73b0cdc2f39bcb63ab8c6a10b1ba91bf675441ed06f94.png)
+[Contexto 3](../../assets/originals/39a3baddad63acfb714950b8b405cc16782f07e90252f6b9d8cbe882c7d90739.png)
+[Contexto 4](../../assets/originals/340be7f925c960614a4eb7f340d14573eb87c93671647737fe2f8dfc774b38c8.png)
+[Contexto 5](../../assets/originals/10a4e3b6ebbf2d398043185d60bca5dcc7dd096b10ad55fa05131ff40db35ab2.png)
+[Contexto 6](../../assets/originals/eaf79d9a7297b85ee3028c4dcb4fa0665c770152f112292e02f9007863622a3e.png)
+[Contexto 7](../../assets/originals/10ae64375454fc4b97413a5d851bde12190d1c997ed8d714fa100f68764319bf.png)
+[Contexto 8](../../assets/originals/80c49652cf9bf5d2b0b1dcd2cf59b9273ed03d47ba3e8541e650547684f73a26.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/91cdeab824ee60765e59e604e6e2e2e3f713364610f6cd59f4e509cee12108f9.png)
+
+```text
+Odália, [2026.12.29 21:33]
+Boaaaa
+
+Josiane, [2026.12.29 21:33]
+Boa noite
+
+Neusa, [2026.12.29 21:33]
+boa noite theodor e pessual
+
+Andrea Bispo, [2026.12.29 21:33]
+Tens 50 dólares.
+
+Ligia, [2026.12.29 21:33]
+Obrigado Theodore pela reunião
+
+Diogo, [2026.12.29 21:33]
+até amanhã
+
+nicole, [2026.12.29 21:33]
+Até amanhã
+
+Papi, [2026.12.29 21:33]
+Até amanhã!
+
+Giovanna, [2026.12.29 21:33]
+[ Foto ]
+
+Dulce, [2026.12.29 21:33]
+[ Foto ]
+
+MORETTO, [2026.12.29 21:33]
+Eu tb \Õ/ \Õ/
+
+Avelina Cobn8, [2026.12.29 21:34]
+Boa noite a todos
+
+Ivonice, [2026.12.29 21:34]
+Encerrada a reunião?
+
+Paulo, [2026.12.29 21:34]
+Boa noite
+
+Giovanna, [2026.12.29 21:34]
+Fiz meu primeiro investimento na Mall 🤩
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a966cfc7b0cfa98e41357c0023a021570873bde4e7ee5f8549076be33f008525.png)
+[Contexto 2](../../assets/originals/0b6598cf271c208ba9ea46ad768481108d9edef30c1afa35d17654a9a04125fd.png)
+[Contexto 3](../../assets/originals/4fdca86ff679a1394e3bcec9079d675cd3cc126b5c8f8a1ec42092273d7dd408.png)
+[Contexto 4](../../assets/originals/df382a6fd3a8a1b0224282d14dc206b53d8cfee547ef9b9d71b14028d31bf740.png)
+[Contexto 5](../../assets/originals/a4f27d4bcabdfdaa0102410a0b6b80a443c27f07e3c8a8155420a8d77c52a137.png)
+[Contexto 6](../../assets/originals/622bfbb7083e77feefa225df874953650744417759d65b16cf88754cfe348a23.png)
+[Contexto 7](../../assets/originals/64b5ebf0bdb144ee3aa2b3a6a4cedecb6f2a9b302ab21146b3178f0b08c8cc93.png)
+[Contexto 8](../../assets/originals/91cdeab824ee60765e59e604e6e2e2e3f713364610f6cd59f4e509cee12108f9.png)
+
