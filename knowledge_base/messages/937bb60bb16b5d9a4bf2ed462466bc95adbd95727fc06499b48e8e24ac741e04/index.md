@@ -2101,3 +2101,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27d01b0d2c05553062905ac0ad8de2448a6f8ceb52070bfa9bf4dc59cc0eb33a.png)
 [Contexto 8](../../assets/originals/9e22e630590e1ed4c958221c5b7daa9e5163eda4a5954804d7af7fdff7fabcb1.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/dd3f64288f2a2de232803f242c6973442ddb21388ae0c46c192cb40a999b6aed.png)
+
+```text
+Gisele, [2026.12.30 15:19]
+[ Foto ]
+
+Gisele, [2026.12.30 15:19]
+[ Foto ]
+
+Gisele, [2026.12.30 15:19]
+[ Vídeo ]
+
+Gisele, [2026.12.30 15:20]
+[ Vídeo ]
+
+Carlos Samuel de Sousa, [2026.12.30 15:33]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 15:33]
+Mais uma tranche a caminho.
+Todas as semanas, são semanas TIMI !!!
+
+empty, [2026.12.30 15:41]
+Sou a Bárbara.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 12 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 38 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e22e630590e1ed4c958221c5b7daa9e5163eda4a5954804d7af7fdff7fabcb1.png)
+[Contexto 2](../../assets/originals/42644a48ce1d2be640be78e1ad9cd6594f8d8c054e0ccd9d4d43c4850721f53b.png)
+[Contexto 3](../../assets/originals/90ebab2a6bce5436e85314adf17ee84c8fbbfd186617c541bb09b63412cc20c9.png)
+[Contexto 4](../../assets/originals/afdc2f561b791187c2b83e5b9794349d59114b27fe8164b586d1c737e643f38d.png)
+[Contexto 5](../../assets/originals/55809509a77e29dea515a915b61e6099f6dcc04a660461137d9f8e543af0279c.png)
+[Contexto 6](../../assets/originals/15dfeb6e799c50d9783bc48bfc4da257d8c657746d286a2dcacc861de94bb700.png)
+[Contexto 7](../../assets/originals/a603f410572ebdde82db074353a45375447f12401bccabee3b0571bcbde7b53d.png)
+[Contexto 8](../../assets/originals/dd3f64288f2a2de232803f242c6973442ddb21388ae0c46c192cb40a999b6aed.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/eb5fa7d0a2747d22a1ad268ca55f96878622ddc0658885f28bdc14522ba36118.png)
+
+```text
+TIMI, [2026.12.30 14:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.30 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:55]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+TIMI, [2026.12.30 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.30 15:03]
+🌟 Juntou-se à TIMI e em menos de 30 dias promoveu a agente, e ao fim de três meses acumulou ganhos superiores a 8.000 USDT!
+
+Bárbara partilha o seu percurso de crescimento: com ação, alcançou a superação pessoal; com o trabalho em equipa, criou mais possibilidades!
+
+Vamos seguir o exemplo dos nossos parceiros de excelência, participar ativamente no Plano de Crescimento Elite, ajudar os membros da equipa a alcançar a promoção e desenvolver-nos em conjunto! 💪❤️
+
+larissa, [2026.12.30 15:16]
+O meu nome é Larissa e hoje inscrevi-me num desafio de equipa proposto pelo meu gestor.
+
+Acredito que, com um objetivo e ação, posso definitivamente alcançá-lo.
+
+Tamanho da Equipa: 16 pessoas
+Objetivo do Desafio: Aumentar a equipa para 40 pessoas
+Duração do Desafio: 20 dias
+Recompensa do Desafio: 2000 USDT
+Desafio Bónus: Recompensa de 500 USDT ao atingir 50% do tamanho da equipa em compras no TIMI-MALL, recompensa de 1000 USDT ao atingir 100%
+
+Espero concluir o desafio e receber a recompensa através das minhas ações, e espero também liderar a equipa para que progridamos e cresçamos juntos.
+
+Gisele, [2026.12.30 15:19]
+[ Foto ]
+
+Gisele, [2026.12.30 15:19]
+[ Foto ]
+
+Gisele, [2026.12.30 15:19]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd3f64288f2a2de232803f242c6973442ddb21388ae0c46c192cb40a999b6aed.png)
+[Contexto 2](../../assets/originals/3e69c80ec7ab39c5b1435ebb57d8f383264935b845bb65aac5c9df2a56a2b7fb.png)
+[Contexto 3](../../assets/originals/9d6d451f388e10650d0754d63015a78a7ad0c1e4a15a6d620598f2b2854f8fed.png)
+[Contexto 4](../../assets/originals/7989815f5e76a6e180e9c96365c066e9a54738dca95cef8c25efe2746c047043.png)
+[Contexto 5](../../assets/originals/7d058459c1ce031cca4b97b66f9949718c93d47838db2917148dece377c3d543.png)
+[Contexto 6](../../assets/originals/a80243efbed382e1fc5c3493931ba61cafba13a5aa2cc87e741471c8f69d8726.png)
+[Contexto 7](../../assets/originals/38e732db7b8bafc7f58379a0a5c23c7b7a2f685cffec1ed4dbb3272fe842b21f.png)
+[Contexto 8](../../assets/originals/eb5fa7d0a2747d22a1ad268ca55f96878622ddc0658885f28bdc14522ba36118.png)
+
