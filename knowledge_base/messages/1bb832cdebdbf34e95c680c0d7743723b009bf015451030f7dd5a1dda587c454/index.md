@@ -1106,3 +1106,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c866c5e2fd9d51a445564d18731426a3487b449b4afc0cfda95c8a36b4ab7353.png)
 [Contexto 8](../../assets/originals/efa27b2d5185c5235b790172b8e2abfa1e2ffe94ad4e5a30083a21fd12cd7a8c.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/fb5c2ffa02574f5ef454cd3d144850c2d45a6baa9eb717aae1bc23906e8da320.png)
+
+```text
+Eduardo Viegas, [2026.12.30 21:39]
+Obrigado pela reunião
+
+empty, [2026.12.30 21:39]
+nem para Jesus? 😪
+
+Paula, [2026.12.30 21:39]
+esgotou
+
+Nilza Batista, [2026.12.30 21:40]
+Não tenho nenhum  arrependimento falar da família foi muito bom
+
+empty, [2026.12.30 21:40]
+[ Foto ]
+
+empty, [2026.12.30 21:40]
+Obrigado pela informação e pela reunião bom ano
+
+jesus, [2026.12.30 21:40]
+obrigada por ter respondido 
+mas parece que já expirou 😞
+
+Nilza Batista, [2026.12.30 21:40]
+bom ano a todos
+
+Andrea Bispo, [2026.12.30 21:40]
+🤣🤣🤣Para mim também esgotou. 🤗
+
+empty, [2026.12.30 21:41]
+[ Foto ]
+
+Carlos Fernandes, [2026.12.30 21:41]
+0,29
+
+Andrea Bispo, [2026.12.30 21:41]
+O código resgate. 🤗
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efa27b2d5185c5235b790172b8e2abfa1e2ffe94ad4e5a30083a21fd12cd7a8c.png)
+[Contexto 2](../../assets/originals/7d6ac57148e249988c6356dac2dc0ae11258bf095564dffa8f224874e2c2596d.png)
+[Contexto 3](../../assets/originals/8e8d925d01a983b7e385259c714528049979bcca27851717574faa96f7eb7f12.png)
+[Contexto 4](../../assets/originals/fc980de613f93c7256d47a36f7b584eef1b5946241e2d2e957e7b608cac990bd.png)
+[Contexto 5](../../assets/originals/e44b181017b94b70a4554778d67ed6517341c43749522036a52dcf851c8364fa.png)
+[Contexto 6](../../assets/originals/8e8d7bea0b007cf973dab43aabf28d4645649d49fa2f404f31808d70e38437f6.png)
+[Contexto 7](../../assets/originals/82bf319d97a71473255d8bff6a4ec5a0077be6e16d3c0a8f29b36ed6ceb282bf.png)
+[Contexto 8](../../assets/originals/fb5c2ffa02574f5ef454cd3d144850c2d45a6baa9eb717aae1bc23906e8da320.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/a4109d007cda49888e1c26b12e89b8bf89bff70abdfa591c81ef4c6bf53be3f7.png)
+
+```text
+empty, [2026.12.30 21:38]
+O meu também esgotou
+
+empty, [2026.12.30 21:38]
+[ Foto ]
+
+empty, [2026.12.30 21:38]
+amigo o código já expirou à 15 minutos
+
+jesus, [2026.12.30 21:38]
+Ivonice obrigada
+
+Alberto negrita, [2026.12.30 21:38]
+Peço imensa desculpa não estar da reunião
+
+empty, [2026.12.30 21:38]
+🙄🤔 FIQUEI COM A IMPRESSÃO DE QUE HOJE JÁ É DIA 31 OU QUE ESSE GRANDE NR. DE PESSOAS NÃO APARECERÁ AQUI NO GRUPO AMANHÃ. 🤷‍♂️🙄🤔 SERÁ QUE SÓ EU? 🫤🫢🤭
+
+Ivonice, [2026.12.30 21:38]
+👍
+
+Andrea Bispo, [2026.12.30 21:38]
+🤣🥂🍾
+
+Eduardo Viegas, [2026.12.30 21:39]
+Obrigado pela reunião
+
+empty, [2026.12.30 21:39]
+nem para Jesus? 😪
+
+Paula, [2026.12.30 21:39]
+esgotou
+
+Nilza Batista, [2026.12.30 21:40]
+Não tenho nenhum  arrependimento falar da família foi muito bom
+
+empty, [2026.12.30 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb5c2ffa02574f5ef454cd3d144850c2d45a6baa9eb717aae1bc23906e8da320.png)
+[Contexto 2](../../assets/originals/985d78193e2f29845a1290b3cc43b9cbdfe621f4d7a6328cb4e2d387e86b6729.png)
+[Contexto 3](../../assets/originals/14efe15e1aee7ffc9a8e1a595b7e93ef50447207e0d0c01fa0a9148a9f0a65ca.png)
+[Contexto 4](../../assets/originals/bb4769d76730a12aeedd86e2fe1f4a57d9430f31adf288168a7dd897abe19468.png)
+[Contexto 5](../../assets/originals/ddccd28a6fc11b5aa0f8fe12f4401f8e1a953f7400ae740ae9e04d70e4f26780.png)
+[Contexto 6](../../assets/originals/65c9b56d7ba31d3e03554880fcc4d33858e8b5d92bfce15e7fdf309260fa0ec4.png)
+[Contexto 7](../../assets/originals/3e7ee82ad05076093266df9443a33c2bdd6d853a9fe10977347fe652f0bb7db4.png)
+[Contexto 8](../../assets/originals/a4109d007cda49888e1c26b12e89b8bf89bff70abdfa591c81ef4c6bf53be3f7.png)
+
