@@ -10948,3 +10948,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ad9a3d8589af47f210f73613626fd0e1d3716fd2e9049b736e5f707a1b51925.png)
 [Contexto 8](../../assets/originals/80a06e6ac609637a4f965900341c991fdaa6e35c6cc0e6a592467c9f7daf3dfa.png)
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/7a9fd60ad9ca83fa2435ed6fa016f791ca4ef5a700241288facac0caced66fbf.png)
+
+```text
+Pedro Tomas, [2026.12.30 13:08]
+[ Foto ]
+
+Pedro Tomas, [2026.12.30 13:09]
+saque recebido com sucesso, obrigado Gestor Theodore e líder Santiago
+
+Oliveira, [2026.12.30 13:10]
+Bom dia
+
+Carolina, [2026.12.30 13:13]
+[ Foto ]
+
+Carolina, [2026.12.30 13:13]
+Ajudei outra vez outro amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Agnalda, [2026.12.30 13:21]
+Bom dia pessoal
+
+Mozi, [2026.12.30 13:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ede349244fc9f4879e2d055c7e25206364769ec1f914b2aca4ad70be852fdc92.png)
+[Contexto 2](../../assets/originals/9a2df6e3b952d88dc3610c8b6866159bddbb1a3b05299843e3a351cc0e9cc0b2.png)
+[Contexto 3](../../assets/originals/2ab90590bfc3b7f87cf01134e9b874fcf52b6bb53f129400641a52d68dfadeb8.png)
+[Contexto 4](../../assets/originals/92ef0fb4e6a01cb1973c3acc6eeecc617f69bf8ab3769a5369d5ed7c7b926fab.png)
+[Contexto 5](../../assets/originals/c30c2c56eb879ba5220b745b888dfdedef275b2bbf46734ce846a3090d9f75d7.png)
+[Contexto 6](../../assets/originals/4914294ed868d2dbd0e66a80528a46daf5c703133c54294273463f743e9b8581.png)
+[Contexto 7](../../assets/originals/2768f161a1250361401e9cff6efe94ea693412ab7aaee742a9686885142e1678.png)
+[Contexto 8](../../assets/originals/7a9fd60ad9ca83fa2435ed6fa016f791ca4ef5a700241288facac0caced66fbf.png)
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/70a85ebaf60d1b5bd5d95fec4d529e11781d9c1ccb4d13970d6af068878ae0bf.png)
+
+```text
+Fernando, [2026.12.30 13:02]
+[ Foto ]
+
+Ana Petrucci, [2026.12.30 13:05]
+[ Foto ]
+
+Pedro Tomas, [2026.12.30 13:08]
+[ Foto ]
+
+Pedro Tomas, [2026.12.30 13:09]
+saque recebido com sucesso, obrigado Gestor Theodore e líder Santiago
+
+Oliveira, [2026.12.30 13:10]
+Bom dia
+
+Carolina, [2026.12.30 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a9fd60ad9ca83fa2435ed6fa016f791ca4ef5a700241288facac0caced66fbf.png)
+[Contexto 2](../../assets/originals/e0ef176c71689500dc11738f63eb878dee46ede56bec044ec375854d77cd04cf.png)
+[Contexto 3](../../assets/originals/364c6c7fd0afb828e0172f8e32071c7d64a866175c0e1f2b78217495a4c2551c.png)
+[Contexto 4](../../assets/originals/efe79304e670e3a939205d37891af6f3c46fced28debd8f19d18653ceb69a514.png)
+[Contexto 5](../../assets/originals/3876720f04b8f6d8d332ee5a0b4d64f41502a4fa035f2fa947ccac1d25e79a04.png)
+[Contexto 6](../../assets/originals/806166f8c4b6c47c6d61e9a7b2d8c1ad9fa90ac522bb67783dcfc51c91c49731.png)
+[Contexto 7](../../assets/originals/2ecd8987dddfcd2311e550f08a1ed8e06e4335e6941e564fa38764cd3a4af6df.png)
+[Contexto 8](../../assets/originals/70a85ebaf60d1b5bd5d95fec4d529e11781d9c1ccb4d13970d6af068878ae0bf.png)
+
