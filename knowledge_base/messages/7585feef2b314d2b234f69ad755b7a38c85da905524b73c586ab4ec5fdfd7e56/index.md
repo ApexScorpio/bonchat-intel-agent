@@ -1,0 +1,3226 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/3c78f142a1f514c5d9978a08eaafce4b0b2a217655a7d7afc5245a4172d9fa31.png)
+
+```text
+TIMI--NO.08, [2026.12.31 00:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.31 00:11]
+Caros parceiros:
+
+Com o ano de 2026 a chegar ao fim, vamos também dar as boas-vindas ao novo ano de 2027. Agradecemos a vossa confiança, apoio e companhia ao longo deste ano!
+
+Acima está o calendário de férias da empresa. Pedimos que organizem os assuntos relacionados com antecedência.
+
+Despedimo-nos de 2026 e damos as boas-vindas a 2027! Que o novo ano vos traga mais esperança, oportunidades e conquistas!
+
+Desejamos a todos uma excelente noite de passagem de ano e um feliz Ano Novo!
+
+A TIMI está convosco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c78f142a1f514c5d9978a08eaafce4b0b2a217655a7d7afc5245a4172d9fa31.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/a98e1e3022f503ad1317e626e52160e0920b747f40d008f6080e4229f182d772.png)
+
+```text
+TIMI--NO.08, [2026.12.31 00:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.31 00:11]
+Caros parceiros:
+
+Com o ano de 2026 a chegar ao fim, vamos também dar as boas-vindas ao novo ano de 2027. Agradecemos a vossa confiança, apoio e companhia ao longo deste ano!
+
+Acima está o calendário de férias da empresa. Pedimos que organizem os assuntos relacionados com antecedência.
+
+Despedimo-nos de 2026 e damos as boas-vindas a 2027! Que o novo ano vos traga mais esperança, oportunidades e conquistas!
+
+Desejamos a todos uma excelente noite de passagem de ano e um feliz Ano Novo!
+
+A TIMI está convosco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c78f142a1f514c5d9978a08eaafce4b0b2a217655a7d7afc5245a4172d9fa31.png)
+[Contexto 2](../../assets/originals/a98e1e3022f503ad1317e626e52160e0920b747f40d008f6080e4229f182d772.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/18383470bc550312e7739f63c84dd60aa0e9d1bce38bf5dfd8cb9ada8b8398db.png)
+
+```text
+TIMI, [2026.12.30 22:37]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+TIMI--NO.08, [2026.12.31 00:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.31 00:11]
+Caros parceiros:
+
+Com o ano de 2026 a chegar ao fim, vamos também dar as boas-vindas ao novo ano de 2027. Agradecemos a vossa confiança, apoio e companhia ao longo deste ano!
+
+Acima está o calendário de férias da empresa. Pedimos que organizem os assuntos relacionados com antecedência.
+
+Despedimo-nos de 2026 e damos as boas-vindas a 2027! Que o novo ano vos traga mais esperança, oportunidades e conquistas!
+
+Desejamos a todos uma excelente noite de passagem de ano e um feliz Ano Novo!
+
+A TIMI está convosco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a98e1e3022f503ad1317e626e52160e0920b747f40d008f6080e4229f182d772.png)
+[Contexto 2](../../assets/originals/18383470bc550312e7739f63c84dd60aa0e9d1bce38bf5dfd8cb9ada8b8398db.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/4e893ed95e4dfcffeed8be30451b303573b72631aa8ab6f8d4e2ebb765b09c91.png)
+
+```text
+TIMI, [2026.12.30 22:36]
+[ Foto ]
+
+TIMI, [2026.12.30 22:37]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, poderá obter oportunidades adicionais de sorteio!
+
+Recrutar um equipamento T3 dá direito a 1 oportunidade de sorteio;
+Recrutar um equipamento T4 dá direito a 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Recrutar um equipamento T5 dá direito a 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+TIMI, [2026.12.30 22:37]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+TIMI--NO.08, [2026.12.31 00:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.31 00:11]
+Caros parceiros:
+
+Com o ano de 2026 a chegar ao fim, vamos também dar as boas-vindas ao novo ano de 2027. Agradecemos a vossa confiança, apoio e companhia ao longo deste ano!
+
+Acima está o calendário de férias da empresa. Pedimos que organizem os assuntos relacionados com antecedência.
+
+Despedimo-nos de 2026 e damos as boas-vindas a 2027! Que o novo ano vos traga mais esperança, oportunidades e conquistas!
+
+Desejamos a todos uma excelente noite de passagem de ano e um feliz Ano Novo!
+
+A TIMI está convosco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18383470bc550312e7739f63c84dd60aa0e9d1bce38bf5dfd8cb9ada8b8398db.png)
+[Contexto 2](../../assets/originals/5256672f912581a8dfb49a12b7ee4af0dd577af8c45c2b5b709bee747429b368.png)
+[Contexto 3](../../assets/originals/fb69e911119db892760f215af11f5a000d9b91247532db020b4f786864dc6a0a.png)
+[Contexto 4](../../assets/originals/77c2500c3b1d8ba33e8f962bcfd4c5a36a5633168ebe43d5648aa3f65fe128e5.png)
+[Contexto 5](../../assets/originals/0b19f6649c629e871ce5cd40a69b23a7ad90d6504aecd9383599925771676e58.png)
+[Contexto 6](../../assets/originals/f959b2d2b2c6e47e732f62befc225ee38353dcc0ca7b9c4fcc3b057215c7c804.png)
+[Contexto 7](../../assets/originals/5d6e9c3c73c5741888fd4c17a491e9b17691e68cdc774730883b5aa6b7e0c4ff.png)
+[Contexto 8](../../assets/originals/d57367e0cbf1eeb5205608a66a8756901f9929ba4fe487cd12c2887f0ea66d97.png)
+[Contexto 9](../../assets/originals/f669f0fdca4b1a144abfa58bf960a543e9d71ede482160100d6b3191e687be2d.png)
+[Contexto 10](../../assets/originals/70abcc5a7565b8f0bed9e001b0b5cf1494e8815d2982e5457e752eaefc153df7.png)
+[Contexto 11](../../assets/originals/4e893ed95e4dfcffeed8be30451b303573b72631aa8ab6f8d4e2ebb765b09c91.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/1914a7a7147bc9f00198dc40102d1753157fa92d7840d58b189f69326ae5446b.png)
+
+```text
+TIMI, [2026.12.30 22:35]
+[ Foto ]
+
+TIMI, [2026.12.30 22:36]
+👏Boa notícia, 👏boa notícia, 👏boa notícia!
+
+Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias o rendimento de aluguer do equipamento T4 de bicicleta partilhada, ganhando 90 dólares.
+
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 dólares.
+
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode utilizar esses fundos como desconto para comprar equipamento, bastando complementar a diferença.
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+
+TIMI, [2026.12.30 22:36]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:36]
+[ Foto ]
+
+TIMI, [2026.12.30 22:37]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, poderá obter oportunidades adicionais de sorteio!
+
+Recrutar um equipamento T3 dá direito a 1 oportunidade de sorteio;
+Recrutar um equipamento T4 dá direito a 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Recrutar um equipamento T5 dá direito a 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e893ed95e4dfcffeed8be30451b303573b72631aa8ab6f8d4e2ebb765b09c91.png)
+[Contexto 2](../../assets/originals/080ece17be4cc4093e4a51236b21e84c960ffcdbcaf8100e3bdb9a9566d545c3.png)
+[Contexto 3](../../assets/originals/9dcc06b2ddc9ca530b42a20e9818720ce8ce256b408157c61e0fb823df13f5cc.png)
+[Contexto 4](../../assets/originals/7d764679a7f5ce617be514178362471d024bc24ec59df3c6589d26d42d227f1a.png)
+[Contexto 5](../../assets/originals/2da7a6628f78b812cd255dfee78a86de738f42e9ef1d77f78aa849c59056aa62.png)
+[Contexto 6](../../assets/originals/365d8393a46562528bf6ccf7ef868164c06eaf727f030b5184730b32e74b282b.png)
+[Contexto 7](../../assets/originals/27a2956b539148d67f86eeefb494f2fa9ba76859a10ad153f81f41da1ebb7f1d.png)
+[Contexto 8](../../assets/originals/1914a7a7147bc9f00198dc40102d1753157fa92d7840d58b189f69326ae5446b.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/ab645b8bd52d3824f8390f29831ca620b949680a7a362df3a998bd9b4d418847.png)
+
+```text
+TIMI, [2026.12.30 22:34]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:35]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:35]
+❤️❤️❤️O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+Em 5 meses na TIMI, acumulou ganhos de 11.000 USDT.
+
+TIMI, [2026.12.30 22:35]
+[ Foto ]
+
+TIMI, [2026.12.30 22:36]
+👏Boa notícia, 👏boa notícia, 👏boa notícia!
+
+Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias o rendimento de aluguer do equipamento T4 de bicicleta partilhada, ganhando 90 dólares.
+
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 dólares.
+
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode utilizar esses fundos como desconto para comprar equipamento, bastando complementar a diferença.
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ef29146cc2a48f95fbd7220f35baccc4e45851e07af8f03cb6fee2c897d6aaf.png)
+[Contexto 2](../../assets/originals/0f89172d22688b21105ed0a2a62d331d505ff524584d2f23ecf0ce562746de10.png)
+[Contexto 3](../../assets/originals/d0fab6ae8826e42ccec0ff760d83488ffb8eb9e25f3493b0a374a9cd20e34d2c.png)
+[Contexto 4](../../assets/originals/0f7cbff39a9a6fb0c4c3418b76e3d8ea34868d3b7c565811b955c3ba5b2b69ba.png)
+[Contexto 5](../../assets/originals/60d45d9f46f815ac3f173b97c0aedd055f7d1de5d0a2cde68e55b48f00affd69.png)
+[Contexto 6](../../assets/originals/b7fc862bed32e0d13ba69f0abcedec25715024768b52e3c503bbc31e954b204e.png)
+[Contexto 7](../../assets/originals/b3be6f18f55573d9959df1968c3e9c8957f4bbd11d237b67db6996b8759d4007.png)
+[Contexto 8](../../assets/originals/ab645b8bd52d3824f8390f29831ca620b949680a7a362df3a998bd9b4d418847.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f639a31d5a1a62150918a858c6a9471a502678a93cac190b0567441be1797ed2.png)
+
+```text
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+🎄 TIMI——Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um gesto de carinho e encurtar distâncias com um encontro. Convida os amigos à tua volta para se reunirem, partilhando cara a cara a verdadeira experiência da TIMI, para que mais pessoas conheçam a TIMI e se juntem à TIMI!
+
+Cada partilha sincera é o melhor presente de Natal para os amigos; cada companhia atenta é a memória mais calorosa deste inverno. Passa à ação e torna este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.30 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:34]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:35]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab645b8bd52d3824f8390f29831ca620b949680a7a362df3a998bd9b4d418847.png)
+[Contexto 2](../../assets/originals/cc09bdc9617323a7b443e22aab06d3a3078b5b8b8478f678c2dcdd2f09c54bbd.png)
+[Contexto 3](../../assets/originals/c24a86451163506ea91d2c63e720ff59ff723f9efcea80872a82f9f7f836a6c7.png)
+[Contexto 4](../../assets/originals/d3745ee8abb99acc79b63898a6ac5f9f624a35db76622a5e362ebe8c07d32aea.png)
+[Contexto 5](../../assets/originals/2832310072f9563f97f9b3d789c241f74499a852ad239aca7bd83d620b7005dd.png)
+[Contexto 6](../../assets/originals/1d7b9f410224eade796577bef9026828040e92fd2a0c0e88f545da443a62bc34.png)
+[Contexto 7](../../assets/originals/e8bde018eeeef25d3353176d0857c747be7f5a5fc079e667bffd4bb4fe7293bb.png)
+[Contexto 8](../../assets/originals/f639a31d5a1a62150918a858c6a9471a502678a93cac190b0567441be1797ed2.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+
+```text
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+🎄 TIMI——Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um gesto de carinho e encurtar distâncias com um encontro. Convida os amigos à tua volta para se reunirem, partilhando cara a cara a verdadeira experiência da TIMI, para que mais pessoas conheçam a TIMI e se juntem à TIMI!
+
+Cada partilha sincera é o melhor presente de Natal para os amigos; cada companhia atenta é a memória mais calorosa deste inverno. Passa à ação e torna este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.30 22:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0a5cac3421d367e409ff2fea2aba0be089adebace9df8f3b931d3f077d2af93.png)
+[Contexto 2](../../assets/originals/333032f705b003fb40980db45806fc8c61d00aa71b5fbf6b189adb581b2f0c2d.png)
+[Contexto 3](../../assets/originals/025068eeb935880232d7a9cdf2c7946989abef41b8732507a933d921652b4103.png)
+[Contexto 4](../../assets/originals/ce36a4830ebe915836a8a562f85a26e95e3637b2006504e06a8052b994750999.png)
+[Contexto 5](../../assets/originals/8f4fb21fb0c725ce10773e7db83b5a983fad228a7d4f8a1754b84ad1de144c20.png)
+[Contexto 6](../../assets/originals/acb9a9f29909074889d9ea3bd103d18b8caa739d5471a7603b5be9fdb772b57b.png)
+[Contexto 7](../../assets/originals/64eb8e7373c747aad1d8ced1e9378d278ae7dc56e06c6d710dc2ee8bca6b660b.png)
+[Contexto 8](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+
+```text
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 Parabéns ao parceiro Fernando, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Podem assistir ao conteúdo do vídeo para aprender a gerir melhor a equipa e ajudar-se a promover a níveis de agente mais elevados.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉🎉🎉O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+[Contexto 2](../../assets/originals/d000dcd11cca60877fc851cb9296a1f93bb2bcead44c47e6cf46feae62c63e1a.png)
+[Contexto 3](../../assets/originals/0c7b90999697d322d09923b257a662d92002c0d42963dad49434a82ee52983cb.png)
+[Contexto 4](../../assets/originals/842b53288b3ac91d8bdfe4b05e2998bcb745f10e746876c5b0243c3e54d308da.png)
+[Contexto 5](../../assets/originals/989f38f4339bdb39ef0ecd529cc511a937ad2f4c80d5fdc6914e7d2b1dc28366.png)
+[Contexto 6](../../assets/originals/85eec683068f839215cf737d12439eba778725f8daeaa99ff76a7e007d2a1a92.png)
+[Contexto 7](../../assets/originals/7d03fb7e6abcc7c584355e36d7ecdc8b2dd5702b7997fcd225645993190c61e1.png)
+[Contexto 8](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/93dbd88955f4e89b349271c8e4c4aabc21b3e1f3acdb695b8a155ce4a6cd3ec2.png)
+
+```text
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Francisca, [2026.12.30 22:29]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 Parabéns ao parceiro Fernando, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Podem assistir ao conteúdo do vídeo para aprender a gerir melhor a equipa e ajudar-se a promover a níveis de agente mais elevados.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+[Contexto 2](../../assets/originals/d3cc85a51af47912827f96f5fc19b2993df307eaa322ee9eeae688e8a480eed2.png)
+[Contexto 3](../../assets/originals/ebb67ec93784e84fe2c19a3ff29d1c42a19a7274a5c5d13f791ee05b5d161484.png)
+[Contexto 4](../../assets/originals/98da35167c2db5c8f3bc82ac38da11bb82a58255bbb76ab3b80042f69bb6036a.png)
+[Contexto 5](../../assets/originals/838dc5d0b19b1f8c51ad1c1f1131c203abf79218fcfb9803dc1600cda5168286.png)
+[Contexto 6](../../assets/originals/26c562b6f46cf16c71d11970ad178543c459b115c916131740144408978d8544.png)
+[Contexto 7](../../assets/originals/c6847da7a521f2cd2d64bd48966574cf69f3854579c648e51893667aaa770eb8.png)
+[Contexto 8](../../assets/originals/93dbd88955f4e89b349271c8e4c4aabc21b3e1f3acdb695b8a155ce4a6cd3ec2.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a9d471836cd60f1e8b88080086e805b21c8f397864d9742bc5467068342649e5.png)
+
+```text
+Elaine, [2026.12.30 22:28]
+[ Foto ]
+
+Divina, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Francisca, [2026.12.30 22:29]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ade2517631092b23124abeefdba3607412c84e7ccecb85f3498dd20a23ea33ce.png)
+[Contexto 2](../../assets/originals/f6b6ba5ef36698702fae90e77b6e1255eb2e1fc9b08894250d47fdef037b1504.png)
+[Contexto 3](../../assets/originals/b6c3f91bfd520b2b0c1ac31eac1c91daaef83f203c774fa855555cd8cdf18cdd.png)
+[Contexto 4](../../assets/originals/293c14b090e5d71c9fd6bc991131ccae5689632338c84a18d5037529d5db3e47.png)
+[Contexto 5](../../assets/originals/432ab5e7d41cade1b3dc2778eae86ca19041b4f22411baf3a3178dceb84bfbf8.png)
+[Contexto 6](../../assets/originals/f1632a8ff5b0ff2796c592e58303a9d31beb4e33a13461019f58552436e5794d.png)
+[Contexto 7](../../assets/originals/3a9599c3962eb9c9586790c309491851531bfb4f5c17f0bfb7a46033953de689.png)
+[Contexto 8](../../assets/originals/a9d471836cd60f1e8b88080086e805b21c8f397864d9742bc5467068342649e5.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/197a2048fe272d4522d4f8727e10abd9a3d3956b5ad1cfba64fd17037155a0f3.png)
+
+```text
+Carlos, [2026.12.30 22:27]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.vou e com toda
+
+Vasco Correia, [2026.12.30 22:27]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rosa, [2026.12.30 22:28]
+[ Foto ]
+
+Elaine, [2026.12.30 22:28]
+[ Foto ]
+
+Divina, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/131c891f45b31a1e88a70b0482865d1653da96349d02094334137f8489c49cf4.png)
+[Contexto 2](../../assets/originals/d4e49e8932d4c4baa6fbf617c395e5f3360a0a269d0bcbae592226d299307646.png)
+[Contexto 3](../../assets/originals/ccb3a0bd52928545c30966659afe1c4ef0f5d45bb754e64d033ab3807a78b336.png)
+[Contexto 4](../../assets/originals/e757562210e7c9d17f44dca12ca913ab617af6291eeb59a43977a07f4ed6fd07.png)
+[Contexto 5](../../assets/originals/426f5b22a23600cc8182f606a29e92d707ae447ba7feb153a032cfe767ab469b.png)
+[Contexto 6](../../assets/originals/d384cab0617129100e28c9b9c6d50c834a21cf1fdeefc77bdfe6085fdf4eab73.png)
+[Contexto 7](../../assets/originals/ea59a2a3207034fb27455d98da36e97047dfd0e42b14fba164bbe3d2084f89cf.png)
+[Contexto 8](../../assets/originals/197a2048fe272d4522d4f8727e10abd9a3d3956b5ad1cfba64fd17037155a0f3.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/07a5e186dcfb61fc72f1707bb9c8544a260a9f6a73989a2b94c9038b6fe7bb6b.png)
+
+```text
+Aguilar, [2026.12.30 22:26]
+[ Foto ]
+
+Eliana, [2026.12.30 22:26]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+frances, [2026.12.30 22:27]
+[ Foto ]
+
+frances, [2026.12.30 22:27]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+nina, [2026.12.30 22:27]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Carlos, [2026.12.30 22:27]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.vou e com toda
+
+Vasco Correia, [2026.12.30 22:27]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rosa, [2026.12.30 22:28]
+[ Foto ]
+
+Elaine, [2026.12.30 22:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/197a2048fe272d4522d4f8727e10abd9a3d3956b5ad1cfba64fd17037155a0f3.png)
+[Contexto 2](../../assets/originals/69bcc829794544ad1b9d0b59bd3bb03073cb40231a4daf4b646f7e29dd399d2b.png)
+[Contexto 3](../../assets/originals/1eb0f70666e5a2bb77a272472d6e7e9e564775256f6dfe119e2d92b4d2dfcc52.png)
+[Contexto 4](../../assets/originals/0d30d13a95970bc4034330b2fdbe653318e696fccf98c06f5e8655e18be1301c.png)
+[Contexto 5](../../assets/originals/923c1b0db5457dce7068001e2b6dfb165ae768e36aed71ad2e8d8944e363aba5.png)
+[Contexto 6](../../assets/originals/13a059fb40bd0445f942b911598b517f7c8206ba185d2fd2ef8cb899e0284c5a.png)
+[Contexto 7](../../assets/originals/8476d7c31efaed381a00525437124129facf80dabb1c95c45a5f8f404d41afd0.png)
+[Contexto 8](../../assets/originals/07a5e186dcfb61fc72f1707bb9c8544a260a9f6a73989a2b94c9038b6fe7bb6b.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7be70a98ca6335232993d969ea16c1fb617fc60fa8e3a183ee0e27f9ef0c6f86.png)
+
+```text
+Cláudio da silva, [2026.12.30 22:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aguilar, [2026.12.30 22:26]
+[ Foto ]
+
+Eliana, [2026.12.30 22:26]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+frances, [2026.12.30 22:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7be70a98ca6335232993d969ea16c1fb617fc60fa8e3a183ee0e27f9ef0c6f86.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b2d0ee3dd3dd0aafd6845435678dda1d9dac63451b8e8dcb1de097cb4f727baf.png)
+
+```text
+Almeida, [2026.12.30 22:25]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aguilar, [2026.12.30 22:26]
+[ Foto ]
+
+Eliana, [2026.12.30 22:26]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+frances, [2026.12.30 22:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7be70a98ca6335232993d969ea16c1fb617fc60fa8e3a183ee0e27f9ef0c6f86.png)
+[Contexto 2](../../assets/originals/f652ba908b4513d9b67aed38dba04b6a03b80fde7e25dde3007cb02c447c2587.png)
+[Contexto 3](../../assets/originals/9972e8e1d552d11f52eefb45610c29689bebf66e9f47c0e94da99ff7838ae690.png)
+[Contexto 4](../../assets/originals/ed31ba0da6121efd6f8c3007ca0443b32a16c5a06ec0fdcb4d48d7407d195dd7.png)
+[Contexto 5](../../assets/originals/cfd35c47755193760c8f6a1aba8cd845dbd1d6bbe884e5199e18ef3885aeecab.png)
+[Contexto 6](../../assets/originals/feebc4da90a6caa1faf5716060c4facca0020ad78a85f8531f9a59295718c8ee.png)
+[Contexto 7](../../assets/originals/6a185ad16e955542aed3681807b7edfb64756799947107e86d2d4690cb68043d.png)
+[Contexto 8](../../assets/originals/b2d0ee3dd3dd0aafd6845435678dda1d9dac63451b8e8dcb1de097cb4f727baf.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b8e72e637e9575a510875173a47fcfc40b0ff7aa93217f9aebd8079c68dbba51.png)
+
+```text
+Raquel Raimundo, [2026.12.30 22:24]
+[ Foto ]
+
+Aguilar, [2026.12.30 22:25]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Adriana, [2026.12.30 22:25]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Fernando, [2026.12.30 22:25]
+[ Foto ]
+
+Almeida, [2026.12.30 22:25]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58ba86f5c317551cde9c10c41327337458285e8ad3fdca191803a22e3689bfd5.png)
+[Contexto 2](../../assets/originals/505ccdbdd6ddb0e776c326c69df4861ff220bd595fb121b7a3329c3b50405404.png)
+[Contexto 3](../../assets/originals/c8c4087504a023d112a15cc1d8a96671f51f3f30023981a6b54de209cb0f3264.png)
+[Contexto 4](../../assets/originals/854b5b3f8cb7ee9e4501cc907192cf693cb592e648e9637aed9d72d1d25c3d66.png)
+[Contexto 5](../../assets/originals/01729614246c0f83e2c98169ba018da00f7b6ef6373efd363f30d67e8f0d094e.png)
+[Contexto 6](../../assets/originals/f25d8114ab19969661561363f0594455b6d0b7ce2b7b4dd5cdb94378d42975fd.png)
+[Contexto 7](../../assets/originals/caa195bcb2511114731d4fb2496cff1856a3736539349844e2f5606e8c4bc144.png)
+[Contexto 8](../../assets/originals/b8e72e637e9575a510875173a47fcfc40b0ff7aa93217f9aebd8079c68dbba51.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e7fdfa38fb840705ac78a78af3503383aa8c5a8d10c988320ad0410ce693201d.png)
+
+```text
+Rafael Reis, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Raquel Raimundo, [2026.12.30 22:24]
+[ Foto ]
+
+Aguilar, [2026.12.30 22:25]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Adriana, [2026.12.30 22:25]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7fdfa38fb840705ac78a78af3503383aa8c5a8d10c988320ad0410ce693201d.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/592f1cbe982850f9b1c76b52b7b6665479abedd3bb78ccfda0e1011418fbcb53.png)
+
+```text
+Maylon Diniz, [2026.12.30 22:24]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rafael Reis, [2026.12.30 22:24]
+[ Foto ]
+
+Rafael Reis, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Raquel Raimundo, [2026.12.30 22:24]
+[ Foto ]
+
+Aguilar, [2026.12.30 22:25]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Adriana, [2026.12.30 22:25]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7fdfa38fb840705ac78a78af3503383aa8c5a8d10c988320ad0410ce693201d.png)
+[Contexto 2](../../assets/originals/c798a33ab80defb189d9ef5fa64df0e0fc709f57c1246c54584d5fb93788f937.png)
+[Contexto 3](../../assets/originals/095d65a2e92f11361ea0f95e05731fa7d6954dbebc53d701dbe159ed95eebb14.png)
+[Contexto 4](../../assets/originals/42243d9a2af3533ea4584af784ab437d71bbb2a2b3e7a21521e54c80084402bc.png)
+[Contexto 5](../../assets/originals/26c1dbd85f2864f63cd52f95569cc05ab15aec4bbc76feb9c5e342ec62880c5b.png)
+[Contexto 6](../../assets/originals/834effd631302abc6bff175c2da41da665b33ec93df3ec2d2fc506671fab47f5.png)
+[Contexto 7](../../assets/originals/f627a23a461ef2ab4bebf507c1bb50c81de5c7ed4087c44f6c28da9f68aec60f.png)
+[Contexto 8](../../assets/originals/592f1cbe982850f9b1c76b52b7b6665479abedd3bb78ccfda0e1011418fbcb53.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/6c4f87493ea39b8f7f66e21dbcf158f88e01f4e7eb2c6720447f611189083dda.png)
+
+```text
+frances, [2026.12.30 22:23]
+[ Foto ]
+
+Aline, [2026.12.30 22:23]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rafael Reis, [2026.12.30 22:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49675b1dbd8029f879c67af95263404a45cf7b4beb914c7f636eb88bad3f2961.png)
+[Contexto 2](../../assets/originals/121a05bc652b917d3a7092ae1b89e05c6b066755558af552883dcdd6f0182460.png)
+[Contexto 3](../../assets/originals/34f7ba8ec8df557bb48d8a55a7548df9dafea18d5c0d120d8e44c13a974f519d.png)
+[Contexto 4](../../assets/originals/4e845c53b54eb6d344407fc01f9c5f6d124ca094a93ea32a8ae92969ddf845a0.png)
+[Contexto 5](../../assets/originals/48bb3d48b5c95d328212e5082930f6f6a3b45919fac3ff4fa7a802803c16fb23.png)
+[Contexto 6](../../assets/originals/2d9631962838dff8cc912a62e4171003482ea13e689aec41867f3a41aef91509.png)
+[Contexto 7](../../assets/originals/2c1458b2811b80592f843c2b743149e809be92c35dffbc9852c109c42f632acf.png)
+[Contexto 8](../../assets/originals/6c4f87493ea39b8f7f66e21dbcf158f88e01f4e7eb2c6720447f611189083dda.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6bd7267b3c3e3a79553c000a94975a5c2a22117fc6d779c48dbac04d46085cf5.png)
+
+```text
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+frances, [2026.12.30 22:23]
+[ Foto ]
+
+Aline, [2026.12.30 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd76612cae5dcfec998b241200ec6e9f977da6525d3c42f4214b8cbc8291f324.png)
+[Contexto 2](../../assets/originals/d0aab516bf214f52408e088de853c4ac25d2bfbac46f409ab9d3bda71dc7b3a4.png)
+[Contexto 3](../../assets/originals/e7ad459d98bfc9674c663a61334901231f3d3ef865c85a9ce950b3787d23a1a8.png)
+[Contexto 4](../../assets/originals/7fb5d57d6c8a387d55d0d7b1bbfed9a48e0767d8fdc577d77b5a358ccd60eeee.png)
+[Contexto 5](../../assets/originals/acbdeb87e74b10de15934f6f8e32056f4f5239bc4aa3490afa33030a85b8bb87.png)
+[Contexto 6](../../assets/originals/ff26945be2f6ee2cc95ccf4df81755ff4c93621cc6d7b010860b72862bb03346.png)
+[Contexto 7](../../assets/originals/95e09c5bcda5b33b284971aadd9747e5d65704d77344cf53fb6c3951b5873c05.png)
+[Contexto 8](../../assets/originals/6bd7267b3c3e3a79553c000a94975a5c2a22117fc6d779c48dbac04d46085cf5.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+
+```text
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+[ Foto ]
+
+Rivane, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8da4332dc66cf8afd4bfc64365c5223615598bbde7081d272854ffe5adc79c96.png)
+[Contexto 2](../../assets/originals/b911a697713e05fad41c07f6431022ffb00c2ec2e6da27a828ca410c6bd0badc.png)
+[Contexto 3](../../assets/originals/56c24ed5ce950087c6b861d1086cbf7fcfb8afd037abbab6cc6972e2ec1df2ca.png)
+[Contexto 4](../../assets/originals/602316e3ebc649df98f5828f5dd205bd92691a08e061ce9089d6f3ca20b9ff4f.png)
+[Contexto 5](../../assets/originals/7bc53761bfacada51f414419ad8dabf544620492cb64b14a372a30fa92a09346.png)
+[Contexto 6](../../assets/originals/84adb10652804056140b0d1061aa805457e53f79ec007b96c01c6cbdf2fb7d83.png)
+[Contexto 7](../../assets/originals/8f802e52b6d99361066f141380ba55cf8a53f8e3b5fd0e200c6a8765a0f62b2d.png)
+[Contexto 8](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d4041d61c042fcec71faa2e9c674a8f5d76be23feb9ebfff1e11dd40123bb292.png)
+
+```text
+Patrícia, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+Gratidão
+
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+[ Foto ]
+
+Rivane, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+[Contexto 2](../../assets/originals/c378fc00c5ac1ac6e9bb6146699de39c7df49c8794646e705e599ba9f650a8cb.png)
+[Contexto 3](../../assets/originals/67e504e004d20da2313d9517fe0377c35ad648a9d19c3954228080a35d30ce12.png)
+[Contexto 4](../../assets/originals/d803d3368336374b4350a6320b95bb8755aafe6ea5244f2c8b8ba208ba719fc5.png)
+[Contexto 5](../../assets/originals/68b98a38cb46c2359b6feb42f210968f0dc70deab9492056de71a781fbf6d798.png)
+[Contexto 6](../../assets/originals/d9da2eab96572bfbe3168628b30bcdf85f78ab8f306c525ed6f2967d46af7411.png)
+[Contexto 7](../../assets/originals/b79836e7351bc887217d4d1a327f179d284087a0a5cc48cdd164092b677de22e.png)
+[Contexto 8](../../assets/originals/d4041d61c042fcec71faa2e9c674a8f5d76be23feb9ebfff1e11dd40123bb292.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+
+```text
+Justino, [2026.12.30 22:21]
+[ Foto ]
+
+Vinicius, [2026.12.30 22:21]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Fernando, [2026.12.30 22:21]
+Respect
+
+Aline, [2026.12.30 22:22]
+Todos juntos 💪🙏
+
+Justino, [2026.12.30 22:22]
+Ajudei um novo membro a participar no período de experiência da TIMI
+
+Patrícia, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+Gratidão
+
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f555b0b9e10cf9e13762e117057ccc6f1f6549f0301d4f93918a80fa408beeb.png)
+[Contexto 2](../../assets/originals/0252d99cf0dff109230bd497529108b4166747267161f584dc8291bba5e32e88.png)
+[Contexto 3](../../assets/originals/60bfc5c8d2c96212e9360a1a72ed7635f8c8b2bcf5ea00b678191aa0fd0b7cd5.png)
+[Contexto 4](../../assets/originals/d35ac7aee9bdfee0d15c82211515ddeefce676dd8e981f6ec4ebd4a13e31d25e.png)
+[Contexto 5](../../assets/originals/7fa9968410e0fe7b288977f5f2f2a96d657254c2487aa86e81f308adf9eb078e.png)
+[Contexto 6](../../assets/originals/973262ea3f60587cf1e277788afbd6e9a5ad5bb3f9b2262d5a8beee9df9bd13e.png)
+[Contexto 7](../../assets/originals/f586523b23f6e99cf4248ff95f07f01e28b25b632f43ae2af65e46cfc0a14518.png)
+[Contexto 8](../../assets/originals/f34c9bfbd6fae3d0944ac4d2e86c3fc806555f6d72c9f0ff68589850507119e5.png)
+[Contexto 9](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+
+```text
+Yolanda, [2026.12.30 22:20]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Jennifer, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Nivaldo, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:21]
+Caramba! Que maravilhoso ouvir isso. Gratidão a todos! Meu maior prémio são ver todos vocês evoluir e felizes com a nossa TIMI.😍😎
+
+Vinicius, [2026.12.30 22:21]
+[ Foto ]
+
+Justino, [2026.12.30 22:21]
+[ Foto ]
+
+Vinicius, [2026.12.30 22:21]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Fernando, [2026.12.30 22:21]
+Respect
+
+Aline, [2026.12.30 22:22]
+Todos juntos 💪🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+[Contexto 2](../../assets/originals/f9f0e21c587af2d5be608f29b75a35f27b72b723648525a478e725d8d83111f9.png)
+[Contexto 3](../../assets/originals/d5efcfc90b9ba15ab12fcae3b242cbb645e5b70c9e4c113cae08b2200794965c.png)
+[Contexto 4](../../assets/originals/8efe81fbc2a34c815e288fb0ffc5a511ef46c1629637f43fb0268f706db63c1d.png)
+[Contexto 5](../../assets/originals/0d879ace8098d874a99a78ff36d51fdd96ab4d443234c354d619e93683a6dfc2.png)
+[Contexto 6](../../assets/originals/99b41113674a435e1344874ad0a72ee8d4a148570191a587bacc6d2f49dbd2a1.png)
+[Contexto 7](../../assets/originals/ad82169bd753a1beb553e6b40c56d95229874f8b4b63281130eeaf2d9d5ee45e.png)
+[Contexto 8](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0cca232ceffe67623c87e2f31c3e792f0dd484794ceb31214fd0e4f6de8ae887.png)
+
+```text
+Marcia, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Jennifer, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Nivaldo, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:21]
+Caramba! Que maravilhoso ouvir isso. Gratidão a todos! Meu maior prémio são ver todos vocês evoluir e felizes com a nossa TIMI.😍😎
+
+Vinicius, [2026.12.30 22:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+[Contexto 2](../../assets/originals/4786a139739a45efea47f6458ccda5b3f49d49e35cdfd545cbd00a9e2c95e99a.png)
+[Contexto 3](../../assets/originals/ab8291667521c4e6778d020adc6e5825b5a25381cd76a544768c9f93adf6a47e.png)
+[Contexto 4](../../assets/originals/34c26702c3ee6d6c0c2608d52473994b1a8faa93aa4ce5acb8b431db7e8bee6d.png)
+[Contexto 5](../../assets/originals/932de43d548f7b70d0c0ebb297eed2578fc37b1c0e1ad28f6c52bd60be465b36.png)
+[Contexto 6](../../assets/originals/786be0465b0c38f3b9f28ec674894f1b95cf842920b79f7c8b719a7c3973a296.png)
+[Contexto 7](../../assets/originals/c4c2aa3d265788a34c21657d0363d21ca4a90e26029559d05f4dca01ec9ed558.png)
+[Contexto 8](../../assets/originals/0cca232ceffe67623c87e2f31c3e792f0dd484794ceb31214fd0e4f6de8ae887.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+
+```text
+Aline, [2026.12.30 22:18]
+Fernando é isto : uma pessoa que não mede esforços para ajudar alguém.
+O bem que ele quer para ele, ele quer para os outros.
+Não é ganancioso, não é invejoso, tem o coração puro e merece reconhecimento por ser incansável no seu crescimento pessoal e no crescimento de todos à sua volta. Meu voto é teu! E da minha Manu! 💚
+
+Fernando, [2026.12.30 22:19]
+😎👏👏👏👏👏👏👏  ela merece
+
+Túlio Vaz, [2026.12.30 22:19]
+Exatamente é isso 👏🏻👏🏻
+
+Marilia, [2026.12.30 22:19]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:19]
+Não tiro uma palavra da Aline! Fernando, o cara do bem!
+
+Aynara, [2026.12.30 22:20]
+vão mandar código
+
+Aline, [2026.12.30 22:20]
+Desculpa amiga, live you, torcendo para o 2° lugar por você, batalhou Muuuuitooo! 💪
+
+Marcia, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba0dcf19b1a56ce9a0aaa9bbe34ad8bc8aa1246f1242b6729802ec09050df167.png)
+[Contexto 2](../../assets/originals/553c83b09d879cd45b0e3891db21570111156365bc1f1f4b3270aab5224d76d8.png)
+[Contexto 3](../../assets/originals/2adf5818e10b3fd32b8aaf06d0522c3835c6e771f61af316f803ae5a91718f83.png)
+[Contexto 4](../../assets/originals/7fcd9a9a730b6a5da3ab2ec105f5277602638377508a0eb2a765ad8a14193c35.png)
+[Contexto 5](../../assets/originals/76d63dc285cf778aedc17b763a9e70a34f0d79c3beb5bf961b19dd791276de7f.png)
+[Contexto 6](../../assets/originals/3f61c544af146f07ca54aa7e786137ab4e9e576c850a2103cca151d7b6fb2839.png)
+[Contexto 7](../../assets/originals/b2c9cf98e4a4b1a69e476a5cbd89aa2fb4a7f7670e161f8b544b50658a72152a.png)
+[Contexto 8](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+
+```text
+Neves, [2026.12.30 22:17]
+qual é o teu gestor?
+
+Luise, [2026.12.30 22:17]
+[ Arquivo : Screenshot_20261230_191642_OKX.jpg ]
+
+Luise, [2026.12.30 22:17]
+mais uma retirada com sucesso
+
+Catarino seita, [2026.12.30 22:17]
+não desanima não Alexey, para o ano será a sua vês
+
+Olinda, [2026.12.30 22:18]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Aline, [2026.12.30 22:18]
+Fernando é isto : uma pessoa que não mede esforços para ajudar alguém.
+O bem que ele quer para ele, ele quer para os outros.
+Não é ganancioso, não é invejoso, tem o coração puro e merece reconhecimento por ser incansável no seu crescimento pessoal e no crescimento de todos à sua volta. Meu voto é teu! E da minha Manu! 💚
+
+Fernando, [2026.12.30 22:19]
+😎👏👏👏👏👏👏👏  ela merece
+
+Túlio Vaz, [2026.12.30 22:19]
+Exatamente é isso 👏🏻👏🏻
+
+Marilia, [2026.12.30 22:19]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:19]
+Não tiro uma palavra da Aline! Fernando, o cara do bem!
+
+Aynara, [2026.12.30 22:20]
+vão mandar código
+
+Aline, [2026.12.30 22:20]
+Desculpa amiga, live you, torcendo para o 2° lugar por você, batalhou Muuuuitooo! 💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+[Contexto 2](../../assets/originals/08cc0c95a4d3ae1bcd6ebda61800d8797aebbc282db50678577cb8a52b2af943.png)
+[Contexto 3](../../assets/originals/851235add3371e939d886a0c6b7b3b42a8e242e18da07cca076c3091e01a653f.png)
+[Contexto 4](../../assets/originals/fd87405076b5b1106ea04638b94d52980121a97093fbf81958aff62b5603d35c.png)
+[Contexto 5](../../assets/originals/095e4470033365b9c2c05d50fe1ad7a2588a9e98ddfe8d42a68c3a19b37853ea.png)
+[Contexto 6](../../assets/originals/c261edec9c8a908a6cdde6220ab578912abd28fbfc2fd6a8cf41b19a9767704e.png)
+[Contexto 7](../../assets/originals/7120d88493deea734fa020978f886690143d0895ebf0c8870111c328a42fd488.png)
+[Contexto 8](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+
+```text
+Karollayne, [2026.12.30 22:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Brenda, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 22:16]
+Podes dizer qual é o problema que encontraste
+
+Maria, [2026.12.30 22:16]
+Olá sou Maria antonia novo membro da familia time estou muito contente por fazer parte da família Timi obg
+
+Neves, [2026.12.30 22:17]
+qual é o teu gestor?
+
+Luise, [2026.12.30 22:17]
+[ Arquivo : Screenshot_20261230_191642_OKX.jpg ]
+
+Luise, [2026.12.30 22:17]
+mais uma retirada com sucesso
+
+Catarino seita, [2026.12.30 22:17]
+não desanima não Alexey, para o ano será a sua vês
+
+Olinda, [2026.12.30 22:18]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+[Contexto 2](../../assets/originals/997664ec0e7ed514f8bf129c38283706e0523edce62921b72a6efada100e6873.png)
+[Contexto 3](../../assets/originals/9998ffd281c3d25f963ac6fc1a1fa7252d91d1789acf1b2f76cb84ff1aec4bbe.png)
+[Contexto 4](../../assets/originals/85230945de93d37bc25820895d00e7b1ab213042162550d1f856746093f0ea1a.png)
+[Contexto 5](../../assets/originals/736ac2e8a0917d6bdecceef5662723a91f97863a72ec9ff2579ec7d85437a2ed.png)
+[Contexto 6](../../assets/originals/f4942a93fa12729a0fd4bf5c27a093528719f12179af147fb79f028cda46b7b4.png)
+[Contexto 7](../../assets/originals/1d5b0ce381b643254105c5d5c2fea8857bf641a0770c07c6242a656881d58999.png)
+[Contexto 8](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+
+```text
+Neves, [2026.12.30 22:16]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aline, [2026.12.30 22:16]
+😂😂
+
+Lurdes, [2026.12.30 22:16]
+🔥 JAMES VICK — RUMO AO TOPO! 🔥
+🏆 MELHOR GESTOR DO ANO 2026!
+Determinação, liderança, visão e resultados! O sucesso é fruto de trabalho, dedicação e ambição.
+O topo é o destino! 💚🚀
+#JamesVick #RumoAoTopo #MelhorGestor2026 #Liderança 💚
+
+Elaine, [2026.12.30 22:16]
+Fernando, você é o cara!!!! bjnhos
+
+Fernando, [2026.12.30 22:16]
+Gratidão minha amiga
+
+Léu, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+😎 Gratidão
+
+igor nascimento, [2026.12.30 22:16]
+Algum gestor que me possa ajudar
+
+Karollayne, [2026.12.30 22:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Brenda, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 22:16]
+Podes dizer qual é o problema que encontraste
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+[Contexto 2](../../assets/originals/5a4234a1ce13bee42c4e3b25f9e57a257ef25363d47c465b881c00af47fac156.png)
+[Contexto 3](../../assets/originals/e84c5faeca36ec17e9eef9d7029e470aa9eb009ebe9348118d786bc246e00548.png)
+[Contexto 4](../../assets/originals/bfc8de89dc51af6fe1e85ade48989fc4e2c809eab068956fdad51341c609b71b.png)
+[Contexto 5](../../assets/originals/15cc991fc84aeb24c7357dd8dd9269c9528053bba6e92d54570f2cc10d08f6d8.png)
+[Contexto 6](../../assets/originals/c6f29bfd64cea6eb4d8c857a993edaa231cae4bdf8c9d2bc0ff6ea4d0e840bff.png)
+[Contexto 7](../../assets/originals/d6df934d933a32d4129aa69528dd9ba1ff436025365216ed3c2884c57de80ef5.png)
+[Contexto 8](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/917602272a6b1b027d9f419d244619f97d72a2eb9249c01d8a63edb4844df45d.png)
+
+```text
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+
+Wellington, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Jorge Santos, [2026.12.30 22:16]
+👏
+
+Nuno, [2026.12.30 22:16]
+obrigado Timi
+
+Neves, [2026.12.30 22:16]
+[ Foto ]
+
+Neves, [2026.12.30 22:16]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aline, [2026.12.30 22:16]
+😂😂
+
+Lurdes, [2026.12.30 22:16]
+🔥 JAMES VICK — RUMO AO TOPO! 🔥
+🏆 MELHOR GESTOR DO ANO 2026!
+Determinação, liderança, visão e resultados! O sucesso é fruto de trabalho, dedicação e ambição.
+O topo é o destino! 💚🚀
+#JamesVick #RumoAoTopo #MelhorGestor2026 #Liderança 💚
+
+Elaine, [2026.12.30 22:16]
+Fernando, você é o cara!!!! bjnhos
+
+Fernando, [2026.12.30 22:16]
+Gratidão minha amiga
+
+Léu, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+[Contexto 2](../../assets/originals/fa83d647a5250d01e9b4d59e0c02f8fc4e90b9bd7caa0f132828827b3729fe93.png)
+[Contexto 3](../../assets/originals/2f3b4d161c1c5c77a7abeb8023fe1ca0502b5964a8526b9a8802679f99b76861.png)
+[Contexto 4](../../assets/originals/07bf6688c91d6c54570b3a739351b86c1a87a43a14f42f5b0bad9421e375f8c4.png)
+[Contexto 5](../../assets/originals/98661ef3922b801d42750ebbc7eddd49b64731377294ed4560fd33d53d5462c2.png)
+[Contexto 6](../../assets/originals/b91effb1e9e307f53c466550c1b233ede64d62b2bf22b026b5fdf6e9eb4ba484.png)
+[Contexto 7](../../assets/originals/0b6741cb9b29c74f55da6469a3c283b2a7d3aa2f2ff770b45a587f1a33221196.png)
+[Contexto 8](../../assets/originals/917602272a6b1b027d9f419d244619f97d72a2eb9249c01d8a63edb4844df45d.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/d16a7c806250782fb9b191b1f81e01e22260e6a886d9b64f66cd9d5386505284.png)
+
+```text
+Aline, [2026.12.30 22:15]
+Já sabes, na torcida por ti! 🙏
+
+Cláudia, [2026.12.30 22:15]
+Já tratei do carregamento. O meu amigo começou a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. Depois de terminar a experiência, se o meu amigo quiser juntar-se à TIMI e comprar o equipamento, eu também o ajudo. 👍👍👍
+
+Nuno, [2026.12.30 22:15]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:15]
+Até o Gestor Alexey já sabe quem é o melhor 😎😂😂😂😂😂😂😂😂
+
+Nuno, [2026.12.30 22:15]
+[ Arquivo : Screenshot_20261230_221405_Revolut.jpg ]
+
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+
+Wellington, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Jorge Santos, [2026.12.30 22:16]
+👏
+
+Nuno, [2026.12.30 22:16]
+obrigado Timi
+
+Neves, [2026.12.30 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02f92e33037405b532357e7adfadd7a267c14fcf1749a2608c540b7a72de4173.png)
+[Contexto 2](../../assets/originals/ced66b8b0afa1ff0caf5233eae5ddb83a051a0078990d39e51e02f7f704fd1b9.png)
+[Contexto 3](../../assets/originals/a5ed720a6d85e5af78ec09be809c0911e5489071f7e14bdfe57a1e20410a1109.png)
+[Contexto 4](../../assets/originals/7587e998d78faab6aade8d45d897f8effb9c506e3920b9d2eb1bdfb29f0d435a.png)
+[Contexto 5](../../assets/originals/191352a2ba88ff1ee78eb47ff5bdd5e36bb013dfee308bc7cc38cbeb70877386.png)
+[Contexto 6](../../assets/originals/f2dbd597105822993e99ccb95274007ddf6262b1f83938bf5127d0221587f4af.png)
+[Contexto 7](../../assets/originals/b203e69b02b0adf8801708016df6e91504f518538beda4dc237b92d3025b2e1d.png)
+[Contexto 8](../../assets/originals/d16a7c806250782fb9b191b1f81e01e22260e6a886d9b64f66cd9d5386505284.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+
+```text
+Monica Monteiro, [2026.12.30 22:14]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Fernando, [2026.12.30 22:15]
+👏👏😂😂😂😂
+
+Fernando, [2026.12.30 22:15]
+[ Foto ]
+
+Aline, [2026.12.30 22:15]
+Já sabes, na torcida por ti! 🙏
+
+Cláudia, [2026.12.30 22:15]
+Já tratei do carregamento. O meu amigo começou a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. Depois de terminar a experiência, se o meu amigo quiser juntar-se à TIMI e comprar o equipamento, eu também o ajudo. 👍👍👍
+
+Nuno, [2026.12.30 22:15]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:15]
+Até o Gestor Alexey já sabe quem é o melhor 😎😂😂😂😂😂😂😂😂
+
+Nuno, [2026.12.30 22:15]
+[ Arquivo : Screenshot_20261230_221405_Revolut.jpg ]
+
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49e4396fb21873b48d789d9b7b1a79f001976d7f5f3aee7c33151f826a73fac6.png)
+[Contexto 2](../../assets/originals/19b47a168bba9e25da573eb5123a61944f5a060b9ea23816ff94a1a53494098b.png)
+[Contexto 3](../../assets/originals/e96b7c4fcbe4555db805c0ad1c0394c4ef385f02197c17a81b6d7c88741372d0.png)
+[Contexto 4](../../assets/originals/8e247d726fa7b3fab850421907698a8304832d6c34dab4c83091b08fdcbb7b4b.png)
+[Contexto 5](../../assets/originals/26b1d19956c62ee691fd8a843e88bed45acde8c11a3bee95006982c0f564de53.png)
+[Contexto 6](../../assets/originals/61305419662e8165db9e8171efecfab7df72b6bf7a64acf4b9df7c1f43e55ebb.png)
+[Contexto 7](../../assets/originals/b8a3085c842513cd6747ddf3451ece195eddf1bbf47ba2bc2538e8f7262c315a.png)
+[Contexto 8](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+
+```text
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Bué armado. Txiii
+
+Monica Monteiro, [2026.12.30 22:14]
+[ Foto ]
+
+Monica Monteiro, [2026.12.30 22:14]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Fernando, [2026.12.30 22:15]
+👏👏😂😂😂😂
+
+Fernando, [2026.12.30 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+[Contexto 2](../../assets/originals/8bd32d209cfa422b9dffe1af1cfc38ef80b5744b6baff9450d40a0678cc428da.png)
+[Contexto 3](../../assets/originals/866cb11aaab3a4e122ca503d04f935b3d9290e06585ccb9624e273fd7e7d7f4a.png)
+[Contexto 4](../../assets/originals/0b37774942ff8b9a53d66f23aa734e1a7b266772a7eeef119f09d61b559eea3f.png)
+[Contexto 5](../../assets/originals/8e5e64297ad7d40d47a0d339de3b0bf136621f3b47c1f40ae64dbfff66bedc13.png)
+[Contexto 6](../../assets/originals/9dfe11ea8f4868db39e132a5205f68e94df7d4b098dca1ffbe4f1e4401a7399b.png)
+[Contexto 7](../../assets/originals/8a034019ef3bee97726213dbfad243c93bfcb15d42486f7050895b1dc05385d2.png)
+[Contexto 8](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/9327cbb76ae86e0bbbfb11e2aff16f18eeadaba991e19c7a7dd72aa5f91085f2.png)
+
+```text
+Elaine, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Apoiado! O melhor!! 💪
+
+Fernando, [2026.12.30 22:14]
+😎👍👍👍👍👏👏👏
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Bué armado. Txiii
+
+Monica Monteiro, [2026.12.30 22:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+[Contexto 2](../../assets/originals/586197ccb838f52bf5ae906118a4b65721c64528ebc13cbcd4adb98e9736dec8.png)
+[Contexto 3](../../assets/originals/60e1e106ae5a16e91060188fa89565a8d938079df26f200a47a9043c0914bef3.png)
+[Contexto 4](../../assets/originals/7bed0a77f07f14fa9bd3d06f4fb200203c6b11e94aabc0173027bcda159b2b14.png)
+[Contexto 5](../../assets/originals/f1c2dc14b66fcbc30bfcc1ada5d8cfcabb6cb527d082ebbffbdc5ba50272f1d5.png)
+[Contexto 6](../../assets/originals/c54ca27a60ebb09df13e3b0c530ecf0ab5f5937b56e308ba8f86e0c615f0eceb.png)
+[Contexto 7](../../assets/originals/f799f6fe67f3ee7a7fa2133f6f5f52a47548452473d57a577f466ec31853b48a.png)
+[Contexto 8](../../assets/originals/364fdc63cec7ed56e7572564cdce81ea3d8e05abb210a8729dbe0661fe5f3032.png)
+[Contexto 9](../../assets/originals/9327cbb76ae86e0bbbfb11e2aff16f18eeadaba991e19c7a7dd72aa5f91085f2.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/863e13d83be0da8fcfaaac7e670eefc1a36eab613cce71e670def149ea548070.png)
+
+```text
+Aline, [2026.12.30 22:13]
+💪💪💪💪💪🙏🙏🙏🙏🙏
+
+Yolanda, [2026.12.30 22:13]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Cláudia, [2026.12.30 22:13]
+[ Foto ]
+
+Fernando, [2026.12.30 22:14]
+alguém sensato 😂😂😂😂
+
+Tiago.L, [2026.12.30 22:14]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Apoiado! O melhor!! 💪
+
+Fernando, [2026.12.30 22:14]
+😎👍👍👍👍👏👏👏
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d513510323da3ff7d3c466e98af3a000856a0d0a65f9a42e0b74a1967e5b979.png)
+[Contexto 2](../../assets/originals/565a970008cb0e61cb58fb944cfdcdf84038542e6ef4ce8d33c57c1f3402e323.png)
+[Contexto 3](../../assets/originals/7ca68a8c0422b1ee6da5e729a2d0a0b2ba7da346d5ea7861d53adecc83c28a68.png)
+[Contexto 4](../../assets/originals/9fe52c12e0fa7bad95ce9d23246e558dde69fa0322ded30721dac36973c55f16.png)
+[Contexto 5](../../assets/originals/c31e2b5cb34b470b58a0417831a1c061fb2ecc7a29a1847c22654a096cf86c7b.png)
+[Contexto 6](../../assets/originals/3ff9817c2aed048e51ed1be27e91a3e1f2548cff68a69f26e12439ba19d33517.png)
+[Contexto 7](../../assets/originals/c26ed67f68ff3fd3b2920bae76b9117b922edbd60c829bc4790a5e707bc33301.png)
+[Contexto 8](../../assets/originals/863e13d83be0da8fcfaaac7e670eefc1a36eab613cce71e670def149ea548070.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+
+```text
+kelsonn, [2026.12.30 22:12]
+[ Foto ]
+
+Francisca, [2026.12.30 22:12]
+[ Foto ]
+
+Fernando, [2026.12.30 22:13]
+😎 Gratidão Francisca!
+
+Aline, [2026.12.30 22:13]
+💪💪💪💪💪🙏🙏🙏🙏🙏
+
+Yolanda, [2026.12.30 22:13]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Cláudia, [2026.12.30 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39b09ab00361b1576b5e6b6f7d3e2acf372931408fca14936f767b53e2a790c1.png)
+[Contexto 2](../../assets/originals/e4707e9891a5c82186c41e65bd0423c86e8dd5a25ca9b7490ddb34e24af5054e.png)
+[Contexto 3](../../assets/originals/c7ea77462fc73dfc7eb8c1d601bccf1c1f33f397818e466d63da4d674e7196db.png)
+[Contexto 4](../../assets/originals/d2977e76c2d63facc03d183a62d940a224846b018903939aef792f2810ebaa78.png)
+[Contexto 5](../../assets/originals/1a08d66b6eba5e507d70f9e966fdb055bbef846083d454de293aa7ff53963efb.png)
+[Contexto 6](../../assets/originals/477b725038a9fa3e8560d7525ef68cb07d52405c0360d9868cacf41cb6b2a504.png)
+[Contexto 7](../../assets/originals/8dd290b5edae0bb71426e215e8cfe9cc353b064274c6cfd756f717e5f484afae.png)
+[Contexto 8](../../assets/originals/00446a1f9a40839f22f8a5e7ae3e55ad0ab10ef8e99e9c5c1463cfe944c6f26e.png)
+[Contexto 9](../../assets/originals/51d5c7852e03958ba5732767628511b28d9b5027089ec912824ada05a5ab3ca8.png)
+[Contexto 10](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+
+```text
+Marcelo C, [2026.12.30 22:11]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Aynara, [2026.12.30 22:11]
+Olá timi
+
+Aynara, [2026.12.30 22:11]
+presente
+
+PMoraes, [2026.12.30 22:12]
+Estas mensagens SPAM é pior que BOM DIA e BOA NOITE! Paciência!!!
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+
+Yolanda, [2026.12.30 22:12]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 22:12]
+Feliz ao
+
+kelsonn, [2026.12.30 22:12]
+[ Foto ]
+
+Francisca, [2026.12.30 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+[Contexto 2](../../assets/originals/f705a1b52cf539cb791757129a1fc5f06503289f09dff1741ab0ed5e9e51e23b.png)
+[Contexto 3](../../assets/originals/932a46ce73725e96ea8d5300d67e3d90e9fa9f9be36a6a222c6a6eac7ae76480.png)
+[Contexto 4](../../assets/originals/15e8672dd2116cbfa6248bee67a4f0c8cd4e778f553068e712937e76edbc85f9.png)
+[Contexto 5](../../assets/originals/f8be0d46f535a9a80605dce14bf44fde2a3ec7c5af02ae9bb797b5dfcd9a950f.png)
+[Contexto 6](../../assets/originals/01dcd2318ab2df4f6082ef61b541461ecf0bb55872638541eaff32f2a3d164c0.png)
+[Contexto 7](../../assets/originals/b43e1d3f027ddb854fc45bfca4a6a3604bc9b22d9476f3759ea080078e818c89.png)
+[Contexto 8](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/07ab371209a70b589a85276b070144745d3f055920b03b9a61f83ca051efdc30.png)
+
+```text
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+julio, [2026.12.30 22:08]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Mário Machado, [2026.12.30 22:09]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:10]
+Bora lá!!! Vamos publicar o tempo todo! Vamos ajudar nosso gestor Alexey na premiação!!!
+
+marcia, [2026.12.30 22:10]
+eu tbm apoio
+
+Inês, [2026.12.30 22:11]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 605 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Marcelo C, [2026.12.30 22:11]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Aynara, [2026.12.30 22:11]
+Olá timi
+
+Aynara, [2026.12.30 22:11]
+presente
+
+PMoraes, [2026.12.30 22:12]
+Estas mensagens SPAM é pior que BOM DIA e BOA NOITE! Paciência!!!
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+
+Yolanda, [2026.12.30 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+[Contexto 2](../../assets/originals/d30fe086aa8ebd63f395c06d323f812f8e8e1d60153fb01c44572d90202f9f06.png)
+[Contexto 3](../../assets/originals/50dbeafa6382552a6ed6dede5fdfa891d6a9a35897e8c3235e667a14ad0b05ea.png)
+[Contexto 4](../../assets/originals/8a7adb56a4e7f124cd83e6b94d8c3a628b0ab4c864bc8ad1481ff400c17e9ea8.png)
+[Contexto 5](../../assets/originals/4b3997f1d69b25fad7355246cb3fbf96205e9643e0d7684f565d1124a1015c13.png)
+[Contexto 6](../../assets/originals/a853ff02673d2f9285b4f9cbec476f8665732f1281775203d706d0d677300487.png)
+[Contexto 7](../../assets/originals/c84ee5a436314e8b773c33fdc3d5d5233ee2caffbc13e6549a60124ea908c2e6.png)
+[Contexto 8](../../assets/originals/07ab371209a70b589a85276b070144745d3f055920b03b9a61f83ca051efdc30.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/02cc691a38782c8fd2ee08ed61b772b397eb89fcffe53857d15cf39191be2a42.png)
+
+```text
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+julio, [2026.12.30 22:08]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Mário Machado, [2026.12.30 22:09]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:10]
+Bora lá!!! Vamos publicar o tempo todo! Vamos ajudar nosso gestor Alexey na premiação!!!
+
+marcia, [2026.12.30 22:10]
+eu tbm apoio
+
+Inês, [2026.12.30 22:11]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 605 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05e69477b0479816e0d836900c50eaf44267bd662f5e4d889dc7132d11b37b03.png)
+[Contexto 2](../../assets/originals/4e380daa97fdd3bc1d8d7bc454f32654c25c8edfc0aa2afbac13b85455288b7b.png)
+[Contexto 3](../../assets/originals/409f9b88f47ea10894c524f51ab6893f1a12f8c805a45d823c7cfb961311c886.png)
+[Contexto 4](../../assets/originals/0e36b3c908b3e7e65f073481c8c0e6b078755ae4672ce48ed13b97ca6a2afe11.png)
+[Contexto 5](../../assets/originals/ce67593ff26c78564c8bc9115746e3893fc7a4efd01e32902fc8ed69a099628d.png)
+[Contexto 6](../../assets/originals/43fbcec6dba052eac73471f1053bc9396b9b5afe43e5bb712c78b5392e21f724.png)
+[Contexto 7](../../assets/originals/3964db75c6d4c5abe902cdf880d9986c9d80d8c303b620225a195868879c7be4.png)
+[Contexto 8](../../assets/originals/02cc691a38782c8fd2ee08ed61b772b397eb89fcffe53857d15cf39191be2a42.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/7d54aa9b9abd9865df37d3149b2d92ade4586156ae3ca211e057032eb81d0213.png)
+
+```text
+nei, [2026.12.30 22:06]
+[ Foto ]
+
+Eduardo, [2026.12.30 22:06]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+nei, [2026.12.30 22:06]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+José Carlos, [2026.12.30 22:07]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paulo Pereira, [2026.12.30 22:07]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/278936f47b9c1325540d97bdeb953e8b81a01ea1d110ad7236537ebf8b6bfe95.png)
+[Contexto 2](../../assets/originals/5695b5f00b960f9ee62b00c43302c285f47f308db6d3fa897be1362180ed2f59.png)
+[Contexto 3](../../assets/originals/76daa898ea3d336d73330ea9e8be19cd6508a56a8bdf317d86f897f7355593fd.png)
+[Contexto 4](../../assets/originals/edc5a9db69fc2e3fe11dc8f777bd7d28d91117271bc7a10f13c9de03864b4637.png)
+[Contexto 5](../../assets/originals/2ce017d299afb7a785a1b0677114c0f34827221f6f8fb05e6ca31fcdec347a23.png)
+[Contexto 6](../../assets/originals/a1f4d47c5b873fb28f61c82a294abefc4aed8dd4118fa78ceaa04e0c2d993cd5.png)
+[Contexto 7](../../assets/originals/edeb9eec069d7045797cb57c7e714e0110002e61334a2546c2ae0916246801db.png)
+[Contexto 8](../../assets/originals/7d54aa9b9abd9865df37d3149b2d92ade4586156ae3ca211e057032eb81d0213.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/2fac2ab141f3954975cd0531190873d62ad709ff114bb4c4333baac57bac23be.png)
+
+```text
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+
+Aline, [2026.12.30 22:05]
+[ Foto ]
+
+nei, [2026.12.30 22:06]
+[ Foto ]
+
+Eduardo, [2026.12.30 22:06]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+nei, [2026.12.30 22:06]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+José Carlos, [2026.12.30 22:07]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paulo Pereira, [2026.12.30 22:07]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61c4860961b4bb32592f962e4cbbb899d82d8b47a92647409d99bad36a4fa982.png)
+[Contexto 2](../../assets/originals/290b435654dba7f6ff819114f29e2b6b3dccc6c2cdc2c7da8142323041396129.png)
+[Contexto 3](../../assets/originals/eb935fe5dcb64f3873c3e2751b9ef88e4fc8bb238136c6698e3f0bc2d530e951.png)
+[Contexto 4](../../assets/originals/fc3b1f5a6925b0aaba4a4677f1856c56540a269a84e0c0cd6b442921d67bb2e9.png)
+[Contexto 5](../../assets/originals/98af327649c3454442b9ca5e0229aabf771473df91dcdf2b482c2bc12f77dec6.png)
+[Contexto 6](../../assets/originals/25b7b80e975dea3963c6944a92fc986b4cc2ef3d8c681e72e1ed0897335bc732.png)
+[Contexto 7](../../assets/originals/cb3ab759bef55be0dc88aac3a0670c1ee6ac200bea9addde86870b075a843d61.png)
+[Contexto 8](../../assets/originals/2fac2ab141f3954975cd0531190873d62ad709ff114bb4c4333baac57bac23be.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/52aec88da918d244e29b776113c26927b452d545b915e33c11bbd3d01714a993.png)
+
+```text
+vaw, [2026.12.30 22:05]
+Faço parte da equipa de Vaw weno. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Wanderson, [2026.12.30 22:05]
+faço parte da equipe do James, ano de 2027 promete, tenho muito a crescer com a Timi
+
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+
+Aline, [2026.12.30 22:05]
+[ Foto ]
+
+nei, [2026.12.30 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e78afb12f4d06a91122771ae93a11dd03a3f3f4abac4ef381dac01ad7bd4ea86.png)
+[Contexto 2](../../assets/originals/9bf1579a625c9ec69c77d38801fc8ff63ef34e51c86371f362b05bdbb4c4643f.png)
+[Contexto 3](../../assets/originals/6e82530cf2342507f0d667590ca4e4a748551da067f604ccb44cad472d5a1838.png)
+[Contexto 4](../../assets/originals/6cb60edaecb35cde3c751cedf36693f6afb22114398ed16645ec609e215ec052.png)
+[Contexto 5](../../assets/originals/a619b3947764c7a8213edf684cd88cf792c6f759a3dc79fe38ea79c0fae1854e.png)
+[Contexto 6](../../assets/originals/f6c8ff1340a39e2b66f623a1b958077282f92110d2784ee61ab7566da2de1431.png)
+[Contexto 7](../../assets/originals/0f9488c17f49560c53ae80cd2e377d4f2f0caaae9cd8b7e64baec1d5c06149d9.png)
+[Contexto 8](../../assets/originals/52aec88da918d244e29b776113c26927b452d545b915e33c11bbd3d01714a993.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/4e42ba937af1c23149fb96fdca87cc71a642ae1d36e7f4b7688dbb8c317a185e.png)
+
+```text
+LeilaZ, [2026.12.30 22:04]
+[ Foto ]
+
+Vieira, [2026.12.30 22:04]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Inês, [2026.12.30 22:04]
+A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Justino, [2026.12.30 22:04]
+👏🏻👏🏻
+
+Rosi Soares, [2026.12.30 22:04]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+vaw, [2026.12.30 22:05]
+Faço parte da equipa de Vaw weno. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Wanderson, [2026.12.30 22:05]
+faço parte da equipe do James, ano de 2027 promete, tenho muito a crescer com a Timi
+
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52aec88da918d244e29b776113c26927b452d545b915e33c11bbd3d01714a993.png)
+[Contexto 2](../../assets/originals/8e3a2af5cf4ee95e407ca3cd5c437923a99071b7a6a071cd2ea7f598b5e56256.png)
+[Contexto 3](../../assets/originals/42e472e52477a6bb87c4891480e5ab3a0d930ce747a3acd4b6f53694f1021495.png)
+[Contexto 4](../../assets/originals/39c9be6abf1b41cb18948bc0bbbb94ba0aaa82544c6b5adafeed51a8e0717c70.png)
+[Contexto 5](../../assets/originals/af1f665c399c672ac800a8286191518fd37e7562910a055f1420048e06301113.png)
+[Contexto 6](../../assets/originals/1f948192c2a6064642cf9d37c005b0a012a13b081438f3f4a348abaf025ba4b5.png)
+[Contexto 7](../../assets/originals/48538b3919477b4be9e1c7af5cde3336286e5b7184db555ef188bb2608b08965.png)
+[Contexto 8](../../assets/originals/a8a45d9186eccd4e1bcd7ea6900f3cd7a4080f1df3d0322b5f1bc9972470408e.png)
+[Contexto 9](../../assets/originals/4e42ba937af1c23149fb96fdca87cc71a642ae1d36e7f4b7688dbb8c317a185e.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/bd5b71529106a1d5d2d7b85631c5efe4f6138d684e1f8664a72d24c71e35091e.png)
+
+```text
+jeff, [2026.12.30 22:02]
+[ Foto ]
+
+Carol, [2026.12.30 22:03]
+[ Foto ]
+
+almada, [2026.12.30 22:03]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fatima Carvalho, [2026.12.30 22:03]
+[ Arquivo : 7e455635-3a3c-40a0-9d0b-745a967cfbac.JPG ]
+
+Castro, [2026.12.30 22:03]
+[ Vídeo ]
+
+LeilaZ, [2026.12.30 22:04]
+[ Foto ]
+
+Vieira, [2026.12.30 22:04]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Inês, [2026.12.30 22:04]
+A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Justino, [2026.12.30 22:04]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e42ba937af1c23149fb96fdca87cc71a642ae1d36e7f4b7688dbb8c317a185e.png)
+[Contexto 2](../../assets/originals/e97719bafd55695f3fbd42d2a259bfc5bb1f49eeef8f645fb4a797b778a6fa50.png)
+[Contexto 3](../../assets/originals/26000c690b7108fc1a98ab2488f6ab435687149be7112eb6489e13e5d61b9dc6.png)
+[Contexto 4](../../assets/originals/c46863f58aba0f272907fd04be43a0fe03e84bd770e0e1ac8491da6a880f6381.png)
+[Contexto 5](../../assets/originals/827940ace426ce2a481ba0c70e08d2e2a58bf441153a4a9ef97998cbb35fdb2d.png)
+[Contexto 6](../../assets/originals/d5fb33d28c24440e02f8877d71fa8394b503ca728a4b66cd495f0e96278e7f9f.png)
+[Contexto 7](../../assets/originals/b41e979748f4e5165e42611d4b97c213281cb866b03deeeceec58f3f80565dc3.png)
+[Contexto 8](../../assets/originals/bd5b71529106a1d5d2d7b85631c5efe4f6138d684e1f8664a72d24c71e35091e.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/13052b1c1cc3dab107623762937c43211a507c6e2e1cae0d9ea3f0a6b7e97413.png)
+
+```text
+Filipa, [2026.12.30 22:01]
+[ Arquivo : vft4856952861851109990.jpg ]
+
+Inês, [2026.12.30 22:02]
+[ Foto ]
+
+luckmorais, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+VM, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 22:02]
+[ Foto ]
+
+Carol, [2026.12.30 22:03]
+[ Foto ]
+
+almada, [2026.12.30 22:03]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fatima Carvalho, [2026.12.30 22:03]
+[ Arquivo : 7e455635-3a3c-40a0-9d0b-745a967cfbac.JPG ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd5b71529106a1d5d2d7b85631c5efe4f6138d684e1f8664a72d24c71e35091e.png)
+[Contexto 2](../../assets/originals/91c0212b882342f313f947b599bbccac1f1dace2905aaf4b7b96ca93db666cf6.png)
+[Contexto 3](../../assets/originals/ffd3ef3c63470812a7ccfcba50e44ccbc9cf475473d78c858f8ef21700ecdd48.png)
+[Contexto 4](../../assets/originals/ebac50dfa5c7b3962189b4365b6f45e3bcb1eee3e5f888cfa586e4efb76a9ce5.png)
+[Contexto 5](../../assets/originals/199af73c63cf3efad3a749d0dcd9b5dc6950b24dd0072f25c2655e964bcd7edb.png)
+[Contexto 6](../../assets/originals/4792455933bdbece35d837e6a12c8b629506f9df64145cfdbf848e0a64b41545.png)
+[Contexto 7](../../assets/originals/95f5f9fb8773a951c2458e0a7b7d33d2bf8f3e312914e7f00d1063874e932660.png)
+[Contexto 8](../../assets/originals/13052b1c1cc3dab107623762937c43211a507c6e2e1cae0d9ea3f0a6b7e97413.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3a8ea2f816f479e067e68e8ceb2d86c4deef1f2d0f7bc0b7afd683f164152b83.png)
+
+```text
+ulisses, [2026.12.30 22:01]
+[ Foto ]
+
+Sousa, [2026.12.30 22:01]
+[ Foto ]
+
+Carlos Henrique, [2026.12.30 22:01]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Filipa, [2026.12.30 22:01]
+[ Arquivo : vft4856952861851109990.jpg ]
+
+Inês, [2026.12.30 22:02]
+[ Foto ]
+
+luckmorais, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+VM, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13052b1c1cc3dab107623762937c43211a507c6e2e1cae0d9ea3f0a6b7e97413.png)
+[Contexto 2](../../assets/originals/568f492e03e8ba78d89351a32fe201832ab18656cb60861a80f35569fe6b3e11.png)
+[Contexto 3](../../assets/originals/f533d9ad6f49ca87ef0f6d4e3d18a347b536b1e37744835ab758906b7eee8c6b.png)
+[Contexto 4](../../assets/originals/7db708deaec2e5ad974c01a74966391ea3f3f107b972afef1ab223cface50596.png)
+[Contexto 5](../../assets/originals/e5651abd1e9c804df169ad36f278286ec4e1807ee36832731e0ae530c8211b37.png)
+[Contexto 6](../../assets/originals/51aa6c01f322de1090cb9844afe6a48e31f3189a543e1f91ca0553d43b738b04.png)
+[Contexto 7](../../assets/originals/537e245373327872a5355816b77c4d63acd1d6d924efe0daef16560db2e34de3.png)
+[Contexto 8](../../assets/originals/3a8ea2f816f479e067e68e8ceb2d86c4deef1f2d0f7bc0b7afd683f164152b83.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/1963361a99944baa6b760b0767ec60d7952ffdf8ca7ef670578d2188a4bf19fa.png)
+
+```text
+susana, [2026.12.30 22:00]
+[ Foto ]
+
+Antonio, [2026.12.30 22:01]
+[ Foto ]
+
+ulisses, [2026.12.30 22:01]
+[ Foto ]
+
+Sousa, [2026.12.30 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52e21ffc8ebbf30c5aaf87f84a25d9d60e7a08e5da91e4cffadeb56e3e4bef89.png)
+[Contexto 2](../../assets/originals/95ca77d3b8957233fdd974c7e89226e6fb1e5a215f18c9725b45de61af57e371.png)
+[Contexto 3](../../assets/originals/60b883453afd991514880da17e9454ba004971315441ac7f853475db1c654968.png)
+[Contexto 4](../../assets/originals/5e0390351700640508b69afed8bcec8ef419d03c4de50f4943e031660f303863.png)
+[Contexto 5](../../assets/originals/f9a60dd3e7b3aaa84470c2d61645b01a75e7dc453683a4b457a7a4d1af3c2971.png)
+[Contexto 6](../../assets/originals/cd48078a25de7af7e96d8dfa7792ee021bd81fd11851f6c10a7eb38361d4503a.png)
+[Contexto 7](../../assets/originals/b83a8c3f140837a4d8d065a8081339b93c1a48ef623cbf945c0acf8ad4a68201.png)
+[Contexto 8](../../assets/originals/1963361a99944baa6b760b0767ec60d7952ffdf8ca7ef670578d2188a4bf19fa.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/ec6965e6e2963b36d7277ef168c72ac06b6c4f5aa911984742fdfadfea22654a.png)
+
+```text
+PapaiRafa, [2026.12.30 21:59]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Anjos, [2026.12.30 21:59]
+Bom ano
+
+Mirian, [2026.12.30 21:59]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.30 21:59]
+[ Foto ]
+
+susana, [2026.12.30 22:00]
+[ Foto ]
+
+Antonio, [2026.12.30 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0de43d9e5b7d55ffd8aea8e6fabae88cc04716c9e0a9650bb1047ad9be9399fc.png)
+[Contexto 2](../../assets/originals/6c07a2f6e8f739df90a156327ee27942b2a0c655fee7185821d85025afec3022.png)
+[Contexto 3](../../assets/originals/acd72b58687b65a012b5dfff9a0f25a7012cba8cb34f9b8428f35bbe15fcb4dc.png)
+[Contexto 4](../../assets/originals/321944dd150c6f5ada19004120bf98cb9373affcb111d9079a23d2d068bf16e9.png)
+[Contexto 5](../../assets/originals/400918c468021ef132b545f973ea9e1b53acc1adb237caa5ef13dd3e8ee9b6f5.png)
+[Contexto 6](../../assets/originals/f452b7b1abb78555305427e04a03a66c19257a45bd817cb826d5625e23272168.png)
+[Contexto 7](../../assets/originals/5e9df88b88080b1252cf64aa4619bc911ec918c468305a32e59d0dad34043a6d.png)
+[Contexto 8](../../assets/originals/ec6965e6e2963b36d7277ef168c72ac06b6c4f5aa911984742fdfadfea22654a.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/1cda1c81bdb74a7bf22c860286be76c19e6eb019ae6f5d8582f8fdd300220fa2.png)
+
+```text
+Carol, [2026.12.30 21:58]
+[ Foto ]
+
+Elaine, [2026.12.30 21:59]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Elaine, [2026.12.30 21:59]
+[ Foto ]
+
+PapaiRafa, [2026.12.30 21:59]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Anjos, [2026.12.30 21:59]
+Bom ano
+
+Mirian, [2026.12.30 21:59]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.30 21:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec6965e6e2963b36d7277ef168c72ac06b6c4f5aa911984742fdfadfea22654a.png)
+[Contexto 2](../../assets/originals/2eecde10259098d4d12ea5a944587f53b9b41dff2abeff4ddda85b1b64dad7c5.png)
+[Contexto 3](../../assets/originals/4a35caafcd2f483cf033da6ef534e5d8b5cfaa443908ba92ce3b93753ec984ea.png)
+[Contexto 4](../../assets/originals/041d37ce60a9a5bf567ba987978c0c347105d12b6d1050a4dc5bdf84dcc7b63a.png)
+[Contexto 5](../../assets/originals/76481ba6b4bfbee4f8a6e71a3fe9e7b3b80b7ba71c824d15b40b4a47f180f29d.png)
+[Contexto 6](../../assets/originals/1407948398a044ff2840393c9269ce8e62d16903c952cd8d5efa5d9b7f5cf8d5.png)
+[Contexto 7](../../assets/originals/72575ef1f0c02448ec26acc5aaba021256bf42504e481d14cb95c037c38bf3a0.png)
+[Contexto 8](../../assets/originals/1cda1c81bdb74a7bf22c860286be76c19e6eb019ae6f5d8582f8fdd300220fa2.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+
+```text
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.30 21:58]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Odália, [2026.12.30 21:58]
+Feliz ano novo a todos
+
+Gilm12ferreira, [2026.12.30 21:58]
+746756
+
+Elaine, [2026.12.30 21:58]
+[ Foto ]
+
+Carol, [2026.12.30 21:58]
+[ Foto ]
+
+Elaine, [2026.12.30 21:59]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Elaine, [2026.12.30 21:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c11a53b5fc10b1c1d360c6254b9a35bfc562f4794d4109986b3710027cedc1fd.png)
+[Contexto 2](../../assets/originals/140a41b06282fb614721e295c1cef119b052e813ee415b5ab5e8e2e1f16f098a.png)
+[Contexto 3](../../assets/originals/4830b5604d435801bf418fe0cd1497d0899d11aaf7affcff25cc8cce126b703c.png)
+[Contexto 4](../../assets/originals/00f59e3adb5a41a5b7b436c94c4bc53fe032213dda2934c17604239bfeecaaa9.png)
+[Contexto 5](../../assets/originals/b2a87b1a002e4705a8b697ef6c3070aa124a857615ed5513d633ced3a94d5208.png)
+[Contexto 6](../../assets/originals/1f0df54bd557f07c0c89d4f0fdf05619dc3a88a0f7cd6c5ab0f5bbcf2a37c0f3.png)
+[Contexto 7](../../assets/originals/18d567945a90cdb077df7cf53c6cfbc7dd781c2c32643cfebd4f6ce3aaf8b048.png)
+[Contexto 8](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/d849978b15edafa9f55c3f716fc9b08d6e9236fe2f85557d443c8b965aef8cf6.png)
+
+```text
+Raquel Raimundo, [2026.12.30 21:56]
+[ Foto ]
+
+sandro, [2026.12.30 21:56]
+boa noite amigos
+
+Diego, [2026.12.30 21:57]
+Feliz Ano Novo TIMI Apoiamos ou Theodore ou melhor gestor
+
+Anderson Felipe, [2026.12.30 21:57]
+Qual código da bike
+
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.30 21:58]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Odália, [2026.12.30 21:58]
+Feliz ano novo a todos
+
+Gilm12ferreira, [2026.12.30 21:58]
+746756
+
+Elaine, [2026.12.30 21:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+[Contexto 2](../../assets/originals/f447a2d10b1bd84a5f7b6490225752f1b9f871fe013e38fb79ac29ce9833ea9a.png)
+[Contexto 3](../../assets/originals/501edf74d7515c8c2eb71c351fdf001fd0b19bfcc332d4657bf20c5e7ba5963f.png)
+[Contexto 4](../../assets/originals/04d29e4ed22ecf717ecd9d27eddf8ac9173734677e6b38ce9073a2df0e709d31.png)
+[Contexto 5](../../assets/originals/325d4718730db6a12be3621c48e4bd451a16ed8adbd35e6d71d874ba7ef422da.png)
+[Contexto 6](../../assets/originals/17bc2b6164003013098af10901ce95b9e9b6c3cbd70207677ca71be1c35714ab.png)
+[Contexto 7](../../assets/originals/7a59dae24df25f448d47c8ecfd4c0ce6e4d0eea2bcb6a66b8a4ff15b1ae3029e.png)
+[Contexto 8](../../assets/originals/d849978b15edafa9f55c3f716fc9b08d6e9236fe2f85557d443c8b965aef8cf6.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/d1bd3f93d3f13ba4113a532bd460f3a69ff26d575a455c7627c92bdf0c691105.png)
+
+```text
+Fernandes, [2026.12.30 21:55]
+[ Foto ]
+
+Hugo, [2026.12.30 21:55]
+Faço parte dê equipa dê Theodore, Feliz Ano Novo TIMI,!Apoiamos ou nosso Gestor Theodore
+
+IvoneMaria, [2026.12.30 21:56]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pedrosuker, [2026.12.30 21:56]
+tive ontem mas falei com o Theodore e o assunto resolveu se
+
+Raquel Raimundo, [2026.12.30 21:56]
+[ Foto ]
+
+sandro, [2026.12.30 21:56]
+boa noite amigos
+
+Diego, [2026.12.30 21:57]
+Feliz Ano Novo TIMI Apoiamos ou Theodore ou melhor gestor
+
+Anderson Felipe, [2026.12.30 21:57]
+Qual código da bike
+
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ac05b67a2a944cd057ca9e8315bf47df762e407534d6ebca05041e45d3aefcd.png)
+[Contexto 2](../../assets/originals/bcd8f3bf1627bcc5d1dad637c031238d906a38799d376097f9e0a19e02a03145.png)
+[Contexto 3](../../assets/originals/2d76bdd89c937202aeb9589537e33e27b7c144591c3f5b0cff2fdc2f41954726.png)
+[Contexto 4](../../assets/originals/685ff4f41575f3c3f214e7d0186eb50b54090526a7d3f59b5f1d7b0477e6da8c.png)
+[Contexto 5](../../assets/originals/1c28a2f41c5f149a8a55ef8979c9ed73e06c4dd00f535cf166b5157bd5b99c4d.png)
+[Contexto 6](../../assets/originals/a0d66cadbf5829c22769cbb3ca6885fa070c159a1d56dff65b89a9f71820a8de.png)
+[Contexto 7](../../assets/originals/fd3b39a491a3308ef538189c4ee878e28fe3cb22ce1d52195621b5a180de57e8.png)
+[Contexto 8](../../assets/originals/d1bd3f93d3f13ba4113a532bd460f3a69ff26d575a455c7627c92bdf0c691105.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+
+```text
+bernardo, [2026.12.30 21:54]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+Adrianamaria, [2026.12.30 21:54]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+maria quintinhas, [2026.12.30 21:54]
+.
+
+Pedrosuker, [2026.12.30 21:55]
+[ Foto ]
+
+Fernandes, [2026.12.30 21:55]
+alguns de vocês têm  alguém na experiência que não consegui colocar a bicicleta rodar?
+
+Dora, [2026.12.30 21:55]
+boas festas boa entrada de ano pra toda equipa timiiiii
+
+Fernandes, [2026.12.30 21:55]
+[ Foto ]
+
+Hugo, [2026.12.30 21:55]
+Faço parte dê equipa dê Theodore, Feliz Ano Novo TIMI,!Apoiamos ou nosso Gestor Theodore
+
+IvoneMaria, [2026.12.30 21:56]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pedrosuker, [2026.12.30 21:56]
+tive ontem mas falei com o Theodore e o assunto resolveu se
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de0c1039f6168800b94ad8d9f4854530eb7289d41998b57c2f96ff7e69b6dc74.png)
+[Contexto 2](../../assets/originals/8b0b825a763a8f10352c75688e6c5318f1cdf435153941cdb5f31637e3e44fb1.png)
+[Contexto 3](../../assets/originals/23d624862aa79dc28a8966ac69dbe723fcf2bf88c6b71cf30af38684c8ad5e48.png)
+[Contexto 4](../../assets/originals/ce56ab4540b0d4980eaabedfef8a9187d37b3835614858ca4ad0bc0a9446299e.png)
+[Contexto 5](../../assets/originals/0e7f5b9e6033767080e31596209d5e49a482d28de76edb0318167740fb285321.png)
+[Contexto 6](../../assets/originals/84ed8118aa24f0f015979887100b3b3a9e6b20087d6874e2e6566b5d7010cad5.png)
+[Contexto 7](../../assets/originals/fd42a4606b49a7ba7fee83b191d2852f2ac6d727cb14a58618ca639e2d531905.png)
+[Contexto 8](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/87d4d8710be61511958fab661f650978cf8d5806eee57258c6bfe61cbdb21058.png)
+
+```text
+Alicia, [2026.12.30 21:53]
+[ Foto ]
+
+Aline, [2026.12.30 21:53]
+[ Foto ]
+
+vieira, [2026.12.30 21:54]
+Faço parte de equipa James Vick
+
+bernardo, [2026.12.30 21:54]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+Adrianamaria, [2026.12.30 21:54]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+maria quintinhas, [2026.12.30 21:54]
+.
+
+Pedrosuker, [2026.12.30 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+[Contexto 2](../../assets/originals/1fdefe2bfd653888b614c3c7070f89c5d5532e4bf4c2aee1398a3a44c3a32697.png)
+[Contexto 3](../../assets/originals/e7e21089b23a70cf1cfb7e695bc0dc1408f02681aa423826b9d499f5be5cf882.png)
+[Contexto 4](../../assets/originals/7ac8ea1d267b6e16a22c48969f6f0146a122b7d2c882b52879fdbcc5005cefbf.png)
+[Contexto 5](../../assets/originals/e294db89fc5989b6352d6d110b9511d9849aa7ad12510a187309c1a13dcbf744.png)
+[Contexto 6](../../assets/originals/a2d61f5cd5b0ddcd1b6fa171189d8e2fec80865579f90fc7703015177e20843f.png)
+[Contexto 7](../../assets/originals/32c6834b69e87db9a268982a69ecb5f899746240c85f2ea74b5065e9cd4c3da1.png)
+[Contexto 8](../../assets/originals/87d4d8710be61511958fab661f650978cf8d5806eee57258c6bfe61cbdb21058.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+
+```text
+Monteiro, [2026.12.30 21:52]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+luis, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Luís, [2026.12.30 21:52]
+Feliz Ano Novo TIMI, Apoiamos ou Theodore ou melhor gestor
+
+taism, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:53]
+[ Foto ]
+
+Alicia, [2026.12.30 21:53]
+[ Foto ]
+
+Aline, [2026.12.30 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68a411c254bb6bbbc48851781a5c60ac26c4e42ae1a4b9e718f04ee92d7f9e36.png)
+[Contexto 2](../../assets/originals/27d2d9f27f4cbbf598dce4b82cf545a910143e70a502b13613be8087140f6a7d.png)
+[Contexto 3](../../assets/originals/4af021dbe8459d68daf6aee2239d4118b6919d838eab33f3e65d7d2a59237166.png)
+[Contexto 4](../../assets/originals/18678804df4b3f0aa9556ea609c5e52ae3542384d647523e1d0afcfd523932ee.png)
+[Contexto 5](../../assets/originals/f731575b65c348bfe4ebeee87d1a47b7c34ae02b8f1de6138fb5b6c1eb189e68.png)
+[Contexto 6](../../assets/originals/b68cd97b5355897b7e439bc98d6ab47bacbda3aca492a20c2693f8c2d4fc49b1.png)
+[Contexto 7](../../assets/originals/a65985b767c231c880c9fae0f7ee0c25bfe8a62bb7f12718595ede1738ec3de9.png)
+[Contexto 8](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+
+```text
+Miguel Silva, [2026.12.30 21:51]
+[ Foto ]
+
+Telmo, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 21:51]
+[ Foto ]
+
+Maria, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marcelino, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Luís
+
+Monteiro, [2026.12.30 21:52]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+luis, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Luís, [2026.12.30 21:52]
+Feliz Ano Novo TIMI, Apoiamos ou Theodore ou melhor gestor
+
+taism, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+[Contexto 2](../../assets/originals/4cda93c04ea7e9054249404845c67295aaf1087c17965e73495f281a7efc9468.png)
+[Contexto 3](../../assets/originals/3312a3cb24bd7a2ba6dfbb30635952ebd26e1423489514410e28cb487944d013.png)
+[Contexto 4](../../assets/originals/4bfaeb29a2bfcc5402f8a7ce730c19594b6fcbfa46dcc2071cc1a51d76712de9.png)
+[Contexto 5](../../assets/originals/10a72278d8da56bb91bc161635c95d595049d57780603f76a042744347101367.png)
+[Contexto 6](../../assets/originals/bb63f2589630c98e47d9ab6fac47453557f976c55b73a28097d2cbf6069870ec.png)
+[Contexto 7](../../assets/originals/7ac1de9ef6d2ab800f604ad286e3d0341eb08e4ccee94d57059cb3ae83eed9b1.png)
+[Contexto 8](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/cdb82e116b8cff29e059966f86b1f0df1cd16860460841297675477056198088.png)
+
+```text
+Rui, [2026.12.30 21:51]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+
+Miguel Silva, [2026.12.30 21:51]
+APROVEITO PARA DAR,  BOA NOITE A TODOS OS MEMBROS DE TODOS OS GESTORES. 💪💪💪
+
+FAMÍLIA TIMI TODA JUNTA NO GRUPO 8.
+
+Filipe Mealha, [2026.12.30 21:51]
+746756
+
+Miguel Silva, [2026.12.30 21:51]
+[ Foto ]
+
+Telmo, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+[Contexto 2](../../assets/originals/18a5f84f23e75b1bd8fdc5dbf931613c0213261f7808b6f6d6e0d6fa2aef91b1.png)
+[Contexto 3](../../assets/originals/0a4496c08daa4592549b4642b4a7cec1a432a836f6efca37e887a81a160e69d9.png)
+[Contexto 4](../../assets/originals/f9347cce78eae535bfc99d1dfe3bfb41ecdec3cbbed837417262bb7653a254a8.png)
+[Contexto 5](../../assets/originals/a6ca47eb9661f4f292c7ac9e45b8b3bc6b6bb98fe96719d80bc7775bdc95244f.png)
+[Contexto 6](../../assets/originals/1d3b5314b1e862b40f65b2d3be173c836ae3c2a69c5b86626be1c9859b7a35c2.png)
+[Contexto 7](../../assets/originals/7abfde2062750dc0bae595151b1957fabc9423d90a3945dbd2fc3177e75a28d4.png)
+[Contexto 8](../../assets/originals/cdb82e116b8cff29e059966f86b1f0df1cd16860460841297675477056198088.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0b7fbce730dbd7354301791672ebfe868a3809bc17419e9cf50bc16c77d48e6c.png)
+
+```text
+Dora, [2026.12.30 21:51]
+.
+
+Igor, [2026.12.30 21:51]
+Apoiamos ou Theodore, Feliz Ano Novo TIMI
+
+Rui, [2026.12.30 21:51]
+[ Foto ]
+
+Rui, [2026.12.30 21:51]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+
+Miguel Silva, [2026.12.30 21:51]
+APROVEITO PARA DAR,  BOA NOITE A TODOS OS MEMBROS DE TODOS OS GESTORES. 💪💪💪
+
+FAMÍLIA TIMI TODA JUNTA NO GRUPO 8.
+
+Filipe Mealha, [2026.12.30 21:51]
+746756
+
+Miguel Silva, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdb82e116b8cff29e059966f86b1f0df1cd16860460841297675477056198088.png)
+[Contexto 2](../../assets/originals/9689f6db5af3e50351467d3ca3a0921d7403ac36a4b3904cabf9f0165d637a38.png)
+[Contexto 3](../../assets/originals/edeeb78084e4ac8f41ae255ff8b526c01cc242fe05828b0b8face145a585a28f.png)
+[Contexto 4](../../assets/originals/ffb578b1dbb2e98bef12437a1c3228a3b5ce2b8d7fd14409a2876fad3fbec6a8.png)
+[Contexto 5](../../assets/originals/1f9b7c832b10a6672b6e5b6c37ae48cb4a4dbb7582e1d8b3295a88cee5412107.png)
+[Contexto 6](../../assets/originals/57acb300b6a483bdafa9cc2d67b4ab20f76df7fd34872bee9b2f5481d30eb693.png)
+[Contexto 7](../../assets/originals/c1926286e9390448fcb5151a6d055fafb3073922b09b2aee5c17b3d5003f8aec.png)
+[Contexto 8](../../assets/originals/0b7fbce730dbd7354301791672ebfe868a3809bc17419e9cf50bc16c77d48e6c.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/58a9a5477ec1abeae00e11cadb9d71e3a2c38ef201857c6c9209fb4ec6954c1b.png)
+
+```text
+Graziele, [2026.12.30 21:51]
+[ Foto ]
+
+elsa, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:51]
+[ Foto ]
+
+Dora, [2026.12.30 21:51]
+.
+
+Igor, [2026.12.30 21:51]
+Apoiamos ou Theodore, Feliz Ano Novo TIMI
+
+Rui, [2026.12.30 21:51]
+[ Foto ]
+
+Rui, [2026.12.30 21:51]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b7fbce730dbd7354301791672ebfe868a3809bc17419e9cf50bc16c77d48e6c.png)
+[Contexto 2](../../assets/originals/782245e1403b072fd753901cc7a5dc64a5abd56a6adf2b55c865bfddc74b6c18.png)
+[Contexto 3](../../assets/originals/bb980d92fa8869e0f36a09c1f937b9fa9ea856555e60aa5742e5f08036992855.png)
+[Contexto 4](../../assets/originals/cae2bc82dc98a38419e0b8642726ed2ca52b24f4550676d4e4d64eff8f02f3ce.png)
+[Contexto 5](../../assets/originals/29e268835d6b5f2123211d3a27e91070a42e2f2c23f5355373666eac63b009a5.png)
+[Contexto 6](../../assets/originals/bbf2ac495984160f02c28a53210ce965604fd5edbc626d3e5ea0377fd03cb719.png)
+[Contexto 7](../../assets/originals/d5c61786e43bbcbe152eaa9ea7e91d7d855878ae698ba9e84af7a06984d4ac8e.png)
+[Contexto 8](../../assets/originals/58a9a5477ec1abeae00e11cadb9d71e3a2c38ef201857c6c9209fb4ec6954c1b.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/acb7254c682a77eb8d2f47282b19b25801fbead2e360c34af0d2bd1c5f1e3e36.png)
+
+```text
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+TM, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferr.:, [2026.12.30 21:51]
+[ Foto ]
+
+Graziele, [2026.12.30 21:51]
+[ Foto ]
+
+elsa, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1430bf9941e024a5ac5a0d74879d79bdb2cc34bd6d41ba8673940fbe3b30b8b.png)
+[Contexto 2](../../assets/originals/8c115e01fcf2d73db1bdae00dfcfa40887a555d017a3b6411031128704fe5e13.png)
+[Contexto 3](../../assets/originals/8451abda80ae5700714964e1b559896e8bd8e347b9332a8d0f3fb2db0d9cc54c.png)
+[Contexto 4](../../assets/originals/fb6eda4fe7d5302ea44ffbc71be4bf58b4c46fafe259f6f97f2652f665b058ae.png)
+[Contexto 5](../../assets/originals/85d842bf3bbba9cf0cdbe732eb7dafc49fb6dc5efcea7bdd5fd1b7b05710a121.png)
+[Contexto 6](../../assets/originals/a98a778dffd88ecfaead1b9471e9f17f18cc9552c14b05566d93c409c3f4d431.png)
+[Contexto 7](../../assets/originals/7c012d32cc44f4b290286247c3e3420bc275b9aa87d8f20891492d4c9327d03f.png)
+[Contexto 8](../../assets/originals/acb7254c682a77eb8d2f47282b19b25801fbead2e360c34af0d2bd1c5f1e3e36.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/1842172cecf265ae7d78f0e58cb84a7bbb6a9917a9736bce36cc8a333dee3407.png)
+
+```text
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:50]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+TM, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferr.:, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abd7b2f0767670c8d29d12f675a79d8e6544f4aec11cd9268ee07752b6336255.png)
+[Contexto 2](../../assets/originals/e921911a5819eaaedfabf66a1cfd0a536bff3fa17f0b5ae95475b04b207aed13.png)
+[Contexto 3](../../assets/originals/3ed287cb38c9d62c1bc9ecff5c46c620de91b777df1db4071ab94753ad9819be.png)
+[Contexto 4](../../assets/originals/35564e169354363194abcacf588201376c2f803d15b5e9caeab6ebafa5e54fc5.png)
+[Contexto 5](../../assets/originals/6ab8f807b7e2227c2d1e5e6798791a5c3d6554676997b74143b8111f8a1e2d54.png)
+[Contexto 6](../../assets/originals/52f5582f759b3d879d3c54448d357ec5a5babdadced8864ef67e513ad72eb977.png)
+[Contexto 7](../../assets/originals/b729ae1d1f739d0c6e9df816c595868d71094c2bd68e112cd3e4f06a4428ae66.png)
+[Contexto 8](../../assets/originals/9dc366756d189827e3d30068114e332512f0ee984e4e02230bfc6807bbedb0ea.png)
+[Contexto 9](../../assets/originals/1842172cecf265ae7d78f0e58cb84a7bbb6a9917a9736bce36cc8a333dee3407.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/a499eff6722c24756e3f3cc0c1644ea901907252caf88099190122228c6489db.png)
+
+```text
+Monteiro, [2026.12.30 21:50]
+[ Foto ]
+
+VMMW, [2026.12.30 21:50]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+manuel, [2026.12.30 21:50]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:50]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1842172cecf265ae7d78f0e58cb84a7bbb6a9917a9736bce36cc8a333dee3407.png)
+[Contexto 2](../../assets/originals/e90a855d8c7b9d59ca4f4a1c9e586b8605b92c911560136704b4b13d3bc19409.png)
+[Contexto 3](../../assets/originals/5cf0de2f3e709381c3be454fddc1bbe49e6e0f057e6c9960c033f98f785fb76b.png)
+[Contexto 4](../../assets/originals/c48607c12191d701dbaaa89414bfcf248fca0f7473eeabb4a02f6e166839f177.png)
+[Contexto 5](../../assets/originals/9fa163ef4fcbfa1758fb60404bb0234c2a580662c836309cb275d42c11f8687e.png)
+[Contexto 6](../../assets/originals/f721579a2685f08e201fd2569b4f2e612e64b504e38c57525ec392660d4fdbfc.png)
+[Contexto 7](../../assets/originals/91b673c5e8c0d8381285e4497952854d467f39b41e3c033437d76bf2fe69bbf5.png)
+[Contexto 8](../../assets/originals/6e1a8882d4a4248357d3c6f2083f49f3f66257ccbcfb00bf6fd610d0b44738a9.png)
+[Contexto 9](../../assets/originals/a499eff6722c24756e3f3cc0c1644ea901907252caf88099190122228c6489db.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/1ba7fb34c98063540a4021e4a67fcb61070709d0ab218e688f861fd8ec50f3b2.png)
+
+```text
+Eduardo, [2026.12.30 21:49]
+[ Foto ]
+
+Graziele, [2026.12.30 21:49]
+[ Foto ]
+
+Odália, [2026.12.30 21:50]
+Olá timi fami9 grande
+
+Monteiro, [2026.12.30 21:50]
+[ Foto ]
+
+VMMW, [2026.12.30 21:50]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+manuel, [2026.12.30 21:50]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Aline, [2026.12.30 21:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a499eff6722c24756e3f3cc0c1644ea901907252caf88099190122228c6489db.png)
+[Contexto 2](../../assets/originals/bac164c1a40561048796dde2c5c154486cd20662534b6bfdfa06673ca22bf807.png)
+[Contexto 3](../../assets/originals/04a8c1091d1ec6d226f2480b76d5b67efc1acabb27c0a537614aaa21d900bdc7.png)
+[Contexto 4](../../assets/originals/f85fcb7aeb9be5695926110eab8fcab5c94087f1a5723d8f970df8aae2a063a7.png)
+[Contexto 5](../../assets/originals/df95ec660e34dba1a28daedd74f780f37f590db2d65d07ab7b1a39839bc1514f.png)
+[Contexto 6](../../assets/originals/9b7ca676aa625bc93efa68299e460ab19fa08942909df947696a89b93d25a6fb.png)
+[Contexto 7](../../assets/originals/dfb2d1c28b469f902f65344472f8bb487e60a79eb65002fffcfc71a1fee21ba7.png)
+[Contexto 8](../../assets/originals/1ba7fb34c98063540a4021e4a67fcb61070709d0ab218e688f861fd8ec50f3b2.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+
+```text
+Xavier, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Miguel Silva, [2026.12.30 21:49]
+[ Foto ]
+
+Queieoz, [2026.12.30 21:49]
+Faço parte da equipe do Theodore
+
+Tamires Lorrany, [2026.12.30 21:49]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Carlos Coimbra, [2026.12.30 21:49]
+Faço parte da equipa do James Vick. Ao despedir me de 2026 entrarei em 2027 com a máxima força, confiança determinação para alcançar o sucesso.
+
+Eduardo, [2026.12.30 21:49]
+[ Foto ]
+
+Graziele, [2026.12.30 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/958e8f27ddcdc5e8b505019ca60d90b62c9db9ece3a4e9e667161b417dadce94.png)
+[Contexto 2](../../assets/originals/9730346300b3e6bf828ef84928ef67ebb42309e9e6f8541d86f3fba9a0a9fdd1.png)
+[Contexto 3](../../assets/originals/252e5e6a8cc873b4eee45fad5c181c2704615046834cc99fb2382d6eff0c9367.png)
+[Contexto 4](../../assets/originals/8adc1ebd3702dd26d66b93cc3df95795395a8fed54c12ad115aea45f9d27b804.png)
+[Contexto 5](../../assets/originals/a0e92425da9489afeb506c5811a64fe111f4c4434a95db30dd63c6de7a2bee25.png)
+[Contexto 6](../../assets/originals/3e3cabfff469b480b5cfb692081790851ea17a2f015d076780e8620fa1b4011e.png)
+[Contexto 7](../../assets/originals/d162c26cd72a399719a7830f3f6ef8fbf7ea2c397eec716a7eea4ffa60fbb134.png)
+[Contexto 8](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/30ccfb4a55b9ea7bb2ccf12c7663458cf7cb64808fdded5e839f25ab10751f5d.png)
+
+```text
+Fernandes, [2026.12.30 21:49]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:49]
+[ Foto ]
+
+Matheus, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Xavier, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Miguel Silva, [2026.12.30 21:49]
+[ Foto ]
+
+Queieoz, [2026.12.30 21:49]
+Faço parte da equipe do Theodore
+
+Tamires Lorrany, [2026.12.30 21:49]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+[Contexto 2](../../assets/originals/0fd6342bcb54d258479ab2571d62fbd3dae333525b68a9b22900aa568bb91366.png)
+[Contexto 3](../../assets/originals/92eb645f861d1224909219e53ec0ac80b07972e52aea22b04c505225f9d59104.png)
+[Contexto 4](../../assets/originals/59a2ee796279e68c8d93d6552fbf8b2f2eb47a1e6dfb87bab4ea5f565f015efb.png)
+[Contexto 5](../../assets/originals/3d82d6cdab039ba304ca133a007b007d3e4b802457984e9bc2219fa824afb36b.png)
+[Contexto 6](../../assets/originals/f2b283180024ce6e5f06c2bf6592150dcf5929903e67e6d9b1bde1cb0cd8c7ed.png)
+[Contexto 7](../../assets/originals/1540071e13986d2eb0d15a8e083578ced392913af9d3c89f134bb69042fbdd3a.png)
+[Contexto 8](../../assets/originals/30ccfb4a55b9ea7bb2ccf12c7663458cf7cb64808fdded5e839f25ab10751f5d.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/3e2cec0dfc5ccad3e54fe7fdd49c1521fb3957be0fd51ac8a0f98d673cd1bf3d.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Oliveira, [2026.12.30 21:49]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!
+
+Fernandes, [2026.12.30 21:49]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7b68f718caaeecd975b2bf7b7a308837855b8e5bc36f885c3fabfd93ae0d987.png)
+[Contexto 2](../../assets/originals/b33f78052d75fcd269ebc0d41e8df3682860f369e69c13acbda43172b0732bee.png)
+[Contexto 3](../../assets/originals/60e90f4ffa078ed4efc7386a3b6b5c528f5039c25a623f5d8c90db9712bc8d10.png)
+[Contexto 4](../../assets/originals/4e47f2a3df4f8d662cd31981d3d28e35b556cc117cfbc0c1d8a07863a1b630c2.png)
+[Contexto 5](../../assets/originals/74c4bd0cd32adbb586dd241b84910452404787a50441bde60175d0281fd325f4.png)
+[Contexto 6](../../assets/originals/f231ae43edc57d9bf9f00a9355966accac6387913d79d4dd0026d9b827127985.png)
+[Contexto 7](../../assets/originals/76a9b1087fc7ccbb0f732fe5b44f277b846d84f9c9d9c151111650df552ca1a3.png)
+[Contexto 8](../../assets/originals/3e2cec0dfc5ccad3e54fe7fdd49c1521fb3957be0fd51ac8a0f98d673cd1bf3d.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/9fad0dd7f474092bc9216bb44ed478d3ac4900e9662d30e81b1bbc81e7338113.png)
+
+```text
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Oliveira, [2026.12.30 21:49]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bd4df1c604d8c84e20bdbad6a5cbfcd29daa87eea1f3c193e0b03cd16cf79c3.png)
+[Contexto 2](../../assets/originals/30b7096774abb7b0c9e5d5bfa39ba91e187cc602dca9b42f7d0ef3d52132de6e.png)
+[Contexto 3](../../assets/originals/0d6cdc27e24de025029dd728f3b8b9002d6073492cd6121393b79571afb3709e.png)
+[Contexto 4](../../assets/originals/8411423fefadfe217d7b45fe06ed7c8f19e515208db0eebdecc5dd52e16298de.png)
+[Contexto 5](../../assets/originals/57bcd825093acce157f26356c6cfeefc7926dcd78f5d8f307d5778870d9715af.png)
+[Contexto 6](../../assets/originals/0c205444f5b69a076559041bc2f8cb1e34244ac7ccd780c3c464d7267a2f7a59.png)
+[Contexto 7](../../assets/originals/84f88b5e16dc5a438a0f071309968178445e7b12bfbcf93e9ebd31edf8a28b25.png)
+[Contexto 8](../../assets/originals/9fad0dd7f474092bc9216bb44ed478d3ac4900e9662d30e81b1bbc81e7338113.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/4e7b35563b56718c79aa5c83f37f73a8d5439742fbe0766d41dc695aee640569.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87efedfef69bd7137b3ca758db79bb46367c5413f20aef2741b641cc0889d047.png)
+[Contexto 2](../../assets/originals/29ec6b3487545772c1217fb3d47b3b345951fd0ecd0e3ed0884c3d6f3402d01e.png)
+[Contexto 3](../../assets/originals/f7a8db34de0d5d93ed57fd904f19a9dabbb17e4f5a55bc8e342b743c38b7e47e.png)
+[Contexto 4](../../assets/originals/cf792c3ee6db1148328192926d65ec6ba39628ad137a8b0e2f4fefe8cf17c11a.png)
+[Contexto 5](../../assets/originals/9c4fac02973a88eac35451360f84e9e466c8e15de7e6af6bc7f625cab55ed589.png)
+[Contexto 6](../../assets/originals/b6ac19322325449f6ce31027033affa8e8ae9dc6ae880bbc2ebcba22e6febf04.png)
+[Contexto 7](../../assets/originals/90368c66a41c1f279de1459eb92e7c6f9d7a0f4e36766e59e9b4ae3b2da48bd7.png)
+[Contexto 8](../../assets/originals/fa2bee1aba48d7c2ed99d3d6ff06ff68568dd5b6c015000ec10ec057f956e7cb.png)
+[Contexto 9](../../assets/originals/4e7b35563b56718c79aa5c83f37f73a8d5439742fbe0766d41dc695aee640569.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/0063a9bdbce55ffaa177b7f133520ee4df5ccff909b3204e501cc5c111e8ea47.png)
+
+```text
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e7b35563b56718c79aa5c83f37f73a8d5439742fbe0766d41dc695aee640569.png)
+[Contexto 2](../../assets/originals/966fed0ce74a893bf1466f21d301024f25afc136d490497ca0b79ab7da4c66c1.png)
+[Contexto 3](../../assets/originals/611de2851a11c868e5c8844ef3132787f08a8f7af60433104b48b478672b7ce4.png)
+[Contexto 4](../../assets/originals/afc14d70bf9a123a7c4376dbe001b1025564b0639efa4f3dff62369b678694c5.png)
+[Contexto 5](../../assets/originals/76e3839c5c149aecaadedabc6fb6df40620e090102d828ccc4e2ea5de66a6940.png)
+[Contexto 6](../../assets/originals/5dd2f5899ad188349b4425c6c5e2b677d80a0fd0d8257fd4ea1db27b3f0dc35a.png)
+[Contexto 7](../../assets/originals/9325c4fbdf356129431b787df626672cb9b93d120848cc5c0c82c5d2924fe491.png)
+[Contexto 8](../../assets/originals/af1d70aeac647d219f1cbd948fb4810214fcba5e8abf6e0e3b27be79a258a932.png)
+[Contexto 9](../../assets/originals/0063a9bdbce55ffaa177b7f133520ee4df5ccff909b3204e501cc5c111e8ea47.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+
+```text
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Eduardo, [2026.12.30 21:48]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0063a9bdbce55ffaa177b7f133520ee4df5ccff909b3204e501cc5c111e8ea47.png)
+[Contexto 2](../../assets/originals/9b7accbe87b6be2db9dbf30315f938956cf64796feb4802c576f243ac3301e0b.png)
+[Contexto 3](../../assets/originals/f42de8d0fc376fed32fce733c18fdc5fac7eaa270e374bdf8b8fdade1b99274a.png)
+[Contexto 4](../../assets/originals/d8839bf4263eb2654106c21085e8d9333ec37826002b67ff9a4a3070b069bbe1.png)
+[Contexto 5](../../assets/originals/50c1416031b7cf3c094e09bdf23cbf2fa298b3e10f369d68f8b4eaaa7fc8423c.png)
+[Contexto 6](../../assets/originals/02145c0677119c1f5ec12b441260be2239957e40e04080d945475976e9756c5f.png)
+[Contexto 7](../../assets/originals/e876e5e8f648f1b43902a1dd138dd67e1112e7a5b0b32edd7bff799e2485e80b.png)
+[Contexto 8](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+
+```text
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+Angela, [2026.12.30 21:48]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:48]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Eduardo, [2026.12.30 21:48]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+[Contexto 2](../../assets/originals/ab0985d899773085013bd8f3ecfa47ed6fbe0f1b684b7186e718105ec08355a1.png)
+[Contexto 3](../../assets/originals/010dba5ceae0268bd9326c3c5ad94ae2e9d24518e73a9e38b61c165bd8a145af.png)
+[Contexto 4](../../assets/originals/122eadde3457f55334b248107dc256a0c894084a0558168a5def83ebb399eebc.png)
+[Contexto 5](../../assets/originals/b6c9a563a9d5f07921317f35c188fc18bcd63fab3b7a3ad5fa2a7b82028481a9.png)
+[Contexto 6](../../assets/originals/5a6dbafaa00f10f624d2a237cd6285170d8d9c453c070d63001201c2635b9d1d.png)
+[Contexto 7](../../assets/originals/43ddbf56978d51d3dc3288015d7e183219f1b011f5bac2d4bf69880068de8633.png)
+[Contexto 8](../../assets/originals/b09e43129fd0d19fbb2379cb83560db45c5f0c312848da9aaba881519a3fa1e1.png)
+[Contexto 9](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+
+```text
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:47]
+[ Foto ]
+
+Elena, [2026.12.30 21:48]
+Feliz Ano Novo TIMI !Faço parte da equipa dê Theodore.Ao despedir- me dê 2026 ,entrarei em 2027 com confiança é força, é alcançar com sucesso.Apoiamos o nosso Gestor Theodore
+
+Eduardo, [2026.12.30 21:48]
+obrigado meu gestor James Vick por me ensinar muito sobre esse trabalho magnífico da TIMI estaremos em 2027 com mais força ainda
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+Angela, [2026.12.30 21:48]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:48]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+[Contexto 2](../../assets/originals/882e42aba93d0f166dc6202ab3c47c6d4775139de80d0019a9692869c058146e.png)
+[Contexto 3](../../assets/originals/8f39267385b2aa14eac572e775116de225e83958db34fae300c5636272235511.png)
+[Contexto 4](../../assets/originals/68910bd414a483598429a1b7b497ec817b152bde20aa524a234a168c02e1b6c0.png)
+[Contexto 5](../../assets/originals/b00ec966b72e0a5d19230a36c863b5825e897f7b0ac621801a6932ce1a28f7c1.png)
+[Contexto 6](../../assets/originals/1b15df768d1cd2973db77eada4ec927e49d0b68eb1c64d77462cd7b4d18bc9b7.png)
+[Contexto 7](../../assets/originals/cb593254384986b46f0dc732f8a6bc231f418034b1583027a1ceb4fb86767b5e.png)
+[Contexto 8](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+
+Telma, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+ci, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adaisa, [2026.12.30 21:47]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano.
+
+Rodrigo, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+gratidão por essa oportunidade
+
+Everson Nascimento, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:47]
+[ Foto ]
+
+Elena, [2026.12.30 21:48]
+Feliz Ano Novo TIMI !Faço parte da equipa dê Theodore.Ao despedir- me dê 2026 ,entrarei em 2027 com confiança é força, é alcançar com sucesso.Apoiamos o nosso Gestor Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+[Contexto 2](../../assets/originals/0f16c2ecfeb0204d8df92b2aa809dbccaae22cbaeb0344dc51e48f0a82b89aa7.png)
+[Contexto 3](../../assets/originals/bad7f76182fd5b89bda61b750ee0ce67ec661f99ae54c8d3c6c2d6c8ff26b45e.png)
+[Contexto 4](../../assets/originals/34ad1e597f846b246280609f381cd71af14d4392ae166cfe1d44edd37a52aa22.png)
+[Contexto 5](../../assets/originals/fdbd0c1727256460200588d39b1bbefaed815039ce6981c22d8f43860b139ecb.png)
+[Contexto 6](../../assets/originals/40e4d407bfd1707b92f7104e072a291ed8cd3811f1967a07c1901d8c40656b9c.png)
+[Contexto 7](../../assets/originals/2cae5ff0aec529807c94ef3c8599efe2e1891b81713ec1e5a75d353059165906.png)
+[Contexto 8](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/d90790ea8f219b4d97f16551042b7e4aee426e3a8b322c401aebe2b9c41bc160.png)
+
+```text
+Luciana Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Sandra Santos, [2026.12.30 21:46]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafaela Gonçalves, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+
+Telma, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+ci, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adaisa, [2026.12.30 21:47]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano.
+
+Rodrigo, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+gratidão por essa oportunidade
+
+Everson Nascimento, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+[Contexto 2](../../assets/originals/b001aa22f321c84555ecf1e0c3b1dd15348b74a9894cae52ea2a9ac150941fe4.png)
+[Contexto 3](../../assets/originals/02afe03375823625d826ce22b7a260b2b1ff1be9f8c6b5081980eeb78585f4dd.png)
+[Contexto 4](../../assets/originals/32ac5c6f8fb9b03a45c7374a0acaf51f26a1393f56047bc59315fa3695c31e86.png)
+[Contexto 5](../../assets/originals/93c6c74396a6c0062996af91b518f18113eb55663ab633e62f91c32f6e62647b.png)
+[Contexto 6](../../assets/originals/df9c34ecdc963dc37f04e9361690d108ebdec97f24b4bbff1b5644e461fe3f18.png)
+[Contexto 7](../../assets/originals/3a82c43be7ce664c5724b8180b3237c022aadfaf978e9bfb03c9a3e9f28da4c3.png)
+[Contexto 8](../../assets/originals/d90790ea8f219b4d97f16551042b7e4aee426e3a8b322c401aebe2b9c41bc160.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+
+```text
+RRego, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:46]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Marcelo Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Sandra Santos, [2026.12.30 21:46]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafaela Gonçalves, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc50711226a72fd8878cb0df82cea4b37d118bc3efad430ceebc719851b1233e.png)
+[Contexto 2](../../assets/originals/a1a6a23fd919acd275716a21708665974a42d02ea1a22e57819cdacb639a93c3.png)
+[Contexto 3](../../assets/originals/0538113a2a6431054110b156eacd04c4b6a29f8b4d7adcde0969818e7e2b904c.png)
+[Contexto 4](../../assets/originals/364bc76a9e504df916556f362c18e88ca427d9993684f643a9de0f9edfb18dd1.png)
+[Contexto 5](../../assets/originals/99ba4601143856ba24a38e2b6b8dab5e8fc035335fee4b1d90463e00ce7c5009.png)
+[Contexto 6](../../assets/originals/16bafeea7894da23522ffafb771d75a9f6dea4e406e180fff6ad538073758885.png)
+[Contexto 7](../../assets/originals/9340f32b25a4752583132868b0779a9e1ecd5d8e7aa1b4e7965e1ea759aeefdd.png)
+[Contexto 8](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+
+```text
+Monteiro, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+
+leoncio, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+RRego, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:46]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Marcelo Rocha, [2026.12.30 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+[Contexto 2](../../assets/originals/482a703ee2c869c2954dc6195d77faf83900a1a5d1b120bf1aab3da807fc5654.png)
+[Contexto 3](../../assets/originals/1043bcdc109d120f0b71a357fe6bdbab205084e24d0e150e21b8eab987ffe6f3.png)
+[Contexto 4](../../assets/originals/af4da090e005ad7ead9581b0972894feb2604d7241278c350125f7f5a0fcbdf2.png)
+[Contexto 5](../../assets/originals/a8638db4adcfcdc753458929c59b787dc9c84364883a977064b021fb016f2154.png)
+[Contexto 6](../../assets/originals/63a531f306454984c2620d8cfcdcf4477f4094309b9c03a4e0273bae72a1f7a8.png)
+[Contexto 7](../../assets/originals/8c2c566ccece8fbcda580860f5043f02d003b87280e587b3823b3d06c30b5186.png)
+[Contexto 8](../../assets/originals/cbf1c39faed988529c50da6b1dc392a12077d69c671146bd0d284767b6f33495.png)
+[Contexto 9](../../assets/originals/cd1388314b1795f76b05545e9bd1f2297fc39cfe79cd618129b3ed96a8a074ea.png)
+[Contexto 10](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/66b7151ad5dba4b7b2390282d8400ca97892e77523b0fcf51afb717bc4fd40a5.png)
+
+```text
+Aline, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+
+Monteiro, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+[Contexto 2](../../assets/originals/aee79ad7a8a189daec72a5e65c29312c120b82bbced02b248389ff34b37b93ce.png)
+[Contexto 3](../../assets/originals/24403f9fd27d7a78c60afa7d7d6beac7ac48bcf4ab5277a6bab51614cf5fdb6e.png)
+[Contexto 4](../../assets/originals/e080c4223aacb3033e2465c139e5925069215866da3b3cbdf88ccd0e962fb6cb.png)
+[Contexto 5](../../assets/originals/e942c086b1952cbd2a8ae36de0874b51ffe123c6c90a92b1750defb1ea2bab0a.png)
+[Contexto 6](../../assets/originals/b9e3ad16ba75cccae56a74da0562786a39995e7ccd3fcc9793cb98b25993181d.png)
+[Contexto 7](../../assets/originals/30ac3f3966a9147f3a32fc4881ec83f00ef1a418044ce20db1740e3ce3598c16.png)
+[Contexto 8](../../assets/originals/66b7151ad5dba4b7b2390282d8400ca97892e77523b0fcf51afb717bc4fd40a5.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/845fc12bfef065d747921bd712c0a5d2ff2e7c1263913b4227fb94140a6d071d.png)
+
+```text
+Fénix Infinity, [2026.12.30 21:45]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:45]
+[ Foto ]
+
+Aline, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78b2e739d967c70f51aaf837b8c8a400ef200de4f860c90435b9ff6d9d334c65.png)
+[Contexto 2](../../assets/originals/d838321070136ed99c61ad02823469c261179de098795d81faa740f80766b9d2.png)
+[Contexto 3](../../assets/originals/ec44354e585feeba41d7908801d3049e3b4f1606d6ffe5fd5c85f05397da6942.png)
+[Contexto 4](../../assets/originals/725cf9aea0c6499a33b6fcce21fe7ef5a5cff604bbdacfe6163f230b878b5c2a.png)
+[Contexto 5](../../assets/originals/e924beebdb4f95840fd8751e32ddf131a8ae6589d38885f15745c6d6ff74e57c.png)
+[Contexto 6](../../assets/originals/2a34a3ba13012d95ffd8e57cd6f9e661fbcaf68fad8d5d39fa705a433659a8cb.png)
+[Contexto 7](../../assets/originals/522f6509740d9f24fd0e057818a6d6d9ff7cc58082caed5495b641b17de8fe6f.png)
+[Contexto 8](../../assets/originals/845fc12bfef065d747921bd712c0a5d2ff2e7c1263913b4227fb94140a6d071d.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/134be598851390207376ec93dde05ee0ddfa5e4c74da422e2360f475b5bd45fa.png)
+
+```text
+RICKI PIRI, [2026.12.30 21:45]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:45]
+[ Foto ]
+
+Fénix Infinity, [2026.12.30 21:45]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25ef80c08e5e3d7439d718b3d8a9a5cb9904c88e8dc5979cfbe3d3c034fcb880.png)
+[Contexto 2](../../assets/originals/0d28827eb812a49cf7fccd561a16df766773860fbbbf32c3b6e949b688bc5f80.png)
+[Contexto 3](../../assets/originals/ce81704b1acb38449f52cea2753b47fc496adef9d0764c46a22b94ba80879612.png)
+[Contexto 4](../../assets/originals/cf07847ccf5e28e893ba004118817eb03dc2d9e0b6e3b4401c1e9f12c0d1aa94.png)
+[Contexto 5](../../assets/originals/eb245f58a7e16938bdb47bfb8f7c6730bc67560f9b99e71455d436761110873a.png)
+[Contexto 6](../../assets/originals/c32b717d6ef114d121bc0237a169d85ceddd89abf3b4e09256305e61e85817c5.png)
+[Contexto 7](../../assets/originals/3ea24cc96d42184ed5f03a2e85ce8861f6fe201cf4f374764ab3be6c672ea5c2.png)
+[Contexto 8](../../assets/originals/134be598851390207376ec93dde05ee0ddfa5e4c74da422e2360f475b5bd45fa.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/f87dd7724efd33ed84abca02aaff743b81ca75b3c33c58b9d5f318f25902baa0.png)
+
+```text
+costa, [2026.12.30 21:45]
+Olá Theodore,
+
+Neste fim de ano, quero agradecer-te pela confiança, pelo apoio e por tudo o que tenho aprendido contigo na TIMI.
+
+2026 foi um ano de novos desafios e de crescimento, e sou grata por fazer parte deste projeto e desta equipa.
+
+Que 2027 nos traga saúde, paz, coragem e grandes vitórias — e que continuemos a avançar juntos, com a mesma energia e visão.
+
+Feliz Ano Novo para ti e para a tua família! ✨🚲💚
+
+Um abraço,
+Carla
+
+RICKI PIRI, [2026.12.30 21:45]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f87dd7724efd33ed84abca02aaff743b81ca75b3c33c58b9d5f318f25902baa0.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135.png)
+
+```text
+Laura, [2026.12.30 21:45]
+Feliz Ano novo
+
+Silvia, [2026.12.30 21:45]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano
+
+costa, [2026.12.30 21:45]
+Olá Theodore,
+
+Neste fim de ano, quero agradecer-te pela confiança, pelo apoio e por tudo o que tenho aprendido contigo na TIMI.
+
+2026 foi um ano de novos desafios e de crescimento, e sou grata por fazer parte deste projeto e desta equipa.
+
+Que 2027 nos traga saúde, paz, coragem e grandes vitórias — e que continuemos a avançar juntos, com a mesma energia e visão.
+
+Feliz Ano Novo para ti e para a tua família! ✨🚲💚
+
+Um abraço,
+Carla
+
+RICKI PIRI, [2026.12.30 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135.png)
+

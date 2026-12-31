@@ -1,0 +1,85 @@
+{
+  "raw_text": "Laura, [2026.12.30 21:45]\r\nFeliz Ano novo\r\n\r\nSilvia, [2026.12.30 21:45]\r\nFeliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano\r\n\r\ncosta, [2026.12.30 21:45]\r\nOlá Theodore,\r\n\r\nNeste fim de ano, quero agradecer-te pela confiança, pelo apoio e por tudo o que tenho aprendido contigo na TIMI.\r\n\r\n2026 foi um ano de novos desafios e de crescimento, e sou grata por fazer parte deste projeto e desta equipa.\r\n\r\nQue 2027 nos traga saúde, paz, coragem e grandes vitórias — e que continuemos a avançar juntos, com a mesma energia e visão.\r\n\r\nFeliz Ano Novo para ti e para a tua família! ✨🚲💚\r\n\r\nUm abraço,\r\nCarla\r\n\r\nRICKI PIRI, [2026.12.30 21:45]\r\n[ Foto ]",
+  "raw_sha256": "c18e9bdde42ab09295fb9a1e039dadd89a2b827b48d13376021b798a1f3e35d4",
+  "native_headers": [
+    {
+      "author": "Laura",
+      "date": "2026-12-30",
+      "time": "21:45",
+      "offset": 0
+    },
+    {
+      "author": "Silvia",
+      "date": "2026-12-30",
+      "time": "21:45",
+      "offset": 45
+    },
+    {
+      "author": "costa",
+      "date": "2026-12-30",
+      "time": "21:45",
+      "offset": 201
+    },
+    {
+      "author": "RICKI PIRI",
+      "date": "2026-12-30",
+      "time": "21:45",
+      "offset": 676
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    725,
+    222
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-31T05:55:33.665479",
+  "clipboard_owner_pid": 24156,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.2291910000058124,
+      "frame_hash": "94e6943b20651fa437c8c5da0f9ca143fbd4d8a2246cdaf7d2523a330ce8383b"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9920140000031097,
+  "elapsed_seconds": 4.77385890000005,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "30700a81ab06c56ea73ac30fd4ec684d9ef7aabb1cf66d3882495def3ee3d3a2",
+    "after_sha256": "30700a81ab06c56ea73ac30fd4ec684d9ef7aabb1cf66d3882495def3ee3d3a2"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "94e6943b20651fa437c8c5da0f9ca143fbd4d8a2246cdaf7d2523a330ce8383b",
+      "original_sha256": "e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135"
+    }
+  ],
+  "frame_hash": "94e6943b20651fa437c8c5da0f9ca143fbd4d8a2246cdaf7d2523a330ce8383b",
+  "original_sha256": "e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135",
+  "scan_key": "7585feef2b314d2b234f69ad755b7a38c85da905524b73c586ab4ec5fdfd7e56",
+  "block_id": "b43885aeaf0de4e6a4f10f2402a804456c105b46f64f260a234ed209b30722e2",
+  "context_images": [
+    {
+      "frame_hash": "94e6943b20651fa437c8c5da0f9ca143fbd4d8a2246cdaf7d2523a330ce8383b",
+      "original_sha256": "e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135",
+      "image": "knowledge_base/assets/originals/e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e4f9e87f553d84ee4198fbf7d3394b91a9ad345652afaec1ff120871c9461135.png",
+  "context_image_kind": "conversation_screenshot"
+}
