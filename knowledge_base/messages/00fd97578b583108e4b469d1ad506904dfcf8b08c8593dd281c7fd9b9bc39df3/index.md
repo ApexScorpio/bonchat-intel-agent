@@ -10020,3 +10020,89 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/874a23f55c4fbeedf4bee75594a9b6578a58afcc4abc510718196d2582f0b6fb.png)
 [Contexto 10](../../assets/originals/189ca05abdcec026450e1c804659529b238474c3b2d9aa7401afbbce0a13237a.png)
 
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/818d0467dbf2d09aa98faf0ced6f2f68e9207db0049e765c03c5357c06db1cd5.png)
+
+```text
+Luís Cardoso, [2026.12.30 10:37]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:37]
+Bom dia a todos a minha equipa recebeu o primeiro membro com equipamento T4
+
+João Olívio, [2026.12.30 10:37]
+bom dia
+
+Fernando Sá, [2026.12.30 10:38]
+bom dia
+
+Luís Cardoso, [2026.12.30 10:38]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 10:41]
+bom dia
+
+Silvestre Bettencourt Huerta, [2026.12.30 10:42]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 10:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/189ca05abdcec026450e1c804659529b238474c3b2d9aa7401afbbce0a13237a.png)
+[Contexto 2](../../assets/originals/447bc6494d4854262e35e3f5bad28c4d2ff0ad3da7e73874e4b041b1024e54be.png)
+[Contexto 3](../../assets/originals/c37455f9d2ed83a7967d4dd835cc984e9b1dd8c75a391847dadbabb2eb91576e.png)
+[Contexto 4](../../assets/originals/dd91c73bb6e3a0c3a8f4e0b18c820ac17cdf74e8a7cc5050a47247116c8f2828.png)
+[Contexto 5](../../assets/originals/14fe71a827de0121f56fca383a69a14137b1e7fef01c184586342d4415eb9656.png)
+[Contexto 6](../../assets/originals/ce4f6020b11989e9e951320a3aa57aa84dc0e12b9c84fb4366388f92a000f238.png)
+[Contexto 7](../../assets/originals/4e2d5ca58d3ac5e5d8b09efb110f4f55a5b6504c284a52e064d9524f9d5062b2.png)
+[Contexto 8](../../assets/originals/818d0467dbf2d09aa98faf0ced6f2f68e9207db0049e765c03c5357c06db1cd5.png)
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/ca1de74e12d9858c713f89c5fe2c1c7a0d78389148d9c968ee032e73f6d510f7.png)
+
+```text
+Manuella Pollo, [2026.12.30 10:33]
+bom dia pessoal
+
+mariocosta, [2026.12.30 10:35]
+⚠️ Atenção especial: ao levantar prioritariamente o pacote de boas-vindas, pode receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, podes trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas, quem chegar primeiro leva. Por favor, apressem-se e garantam o pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Luís Cardoso, [2026.12.30 10:36]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:37]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:37]
+Bom dia a todos a minha equipa recebeu o primeiro membro com equipamento T4
+
+João Olívio, [2026.12.30 10:37]
+bom dia
+
+Fernando Sá, [2026.12.30 10:38]
+bom dia
+
+Luís Cardoso, [2026.12.30 10:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8938d8294b52f7a655c148d03956e2c253e193d11002fde659c886a856d2d180.png)
+[Contexto 2](../../assets/originals/286e974e397068244cda8e632dae3985c7195a0650be3bd11d3f904bc3904a11.png)
+[Contexto 3](../../assets/originals/72bb3041884a31e70980e6e9f9ee93b85f7101d2f3d2ef74d415bb20ae98a31e.png)
+[Contexto 4](../../assets/originals/fca57966f14411e074d50cfb63d2899f16b9c470d105525035e282be00da8ea2.png)
+[Contexto 5](../../assets/originals/db4980f93e4d8371932dd1ae0fe262b13e3e50bb092dde11a2bdd4231ce5e693.png)
+[Contexto 6](../../assets/originals/f91a6e1fbf52815e5fcddcaf820ea7096bc728c293e8b006aa5f6b94ba62aaf6.png)
+[Contexto 7](../../assets/originals/851246810b30defdaca9f818523d203b644c43a9de6aca65b08964dd62033374.png)
+[Contexto 8](../../assets/originals/ca1de74e12d9858c713f89c5fe2c1c7a0d78389148d9c968ee032e73f6d510f7.png)
+
