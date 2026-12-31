@@ -8835,3 +8835,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4534665016a0d180125d720307ac7bb79fa4a0c09bd42804be79d66dfbb73a7.png)
 [Contexto 8](../../assets/originals/177fe47279b725c66224cba214a9e378570f6b7ba3b420b7b021a804dbbfe377.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/f30d8254403dc1120fe3d64f02783ce83899f5f98e08febd4febd32a13e9451f.png)
+
+```text
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+
+Cláudia, [2026.12.30 18:50]
+Sou a Cláudia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 775 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.30 18:53]
+[ Vídeo ]
+
+TIMI, [2026.12.30 18:53]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e401510941cdbb4ec9614703e74eae125aaff56c12cd38d2a64ee9d690f68c1e.png)
+[Contexto 2](../../assets/originals/b209ceaf3077c40a9362bc0c8db55ab5f14a3f6f2b8b647a554b1df37431b4c8.png)
+[Contexto 3](../../assets/originals/c8c0889d6ec555bb4410523ddb71f1bc6fd918bc608b624b14cbb24c596aced4.png)
+[Contexto 4](../../assets/originals/81d9b767df0bf4ccc22e8798ebf7e4b20985f1d282a0981c2faf9396284fd041.png)
+[Contexto 5](../../assets/originals/7516e537a18c6b7975c8e3f198444684de96598c30b6499670fbebf49c53f712.png)
+[Contexto 6](../../assets/originals/0b9b37596ad9c2f51dcc8792987627d6ac5d0d355dddecb48f3966248af4461a.png)
+[Contexto 7](../../assets/originals/8a5d72d46445f61edef32c6ba411bc213076d0a2dc539c73b08214d192d14d19.png)
+[Contexto 8](../../assets/originals/f30d8254403dc1120fe3d64f02783ce83899f5f98e08febd4febd32a13e9451f.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/6662efd631da6432ff7379ccb57810fe9b5c9be53533dd9c2a5bce1ffe4b8101.png)
+
+```text
+Cláudia, [2026.12.30 18:42]
+[ Foto ]
+
+TIMI, [2026.12.30 18:44]
+[ Vídeo ]
+
+TIMI, [2026.12.30 18:44]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Cláudia, [2026.12.30 18:44]
+Consegui ajudar a minha família a experimentar o equipamento T4. Depois de terminar, completaram a diferença e compraram o equipamento T4, tornando-se parceiros TIMI e ganhando rendimentos na TIMI. Eu também recebi a recompensa da comissão de convite. 😊👍
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5966d2df4f23726c72c2c606cde579c96d9601825dd164150ab61d8bb6b9e8a.png)
+[Contexto 2](../../assets/originals/d0ef18b84b81efb682f9aa741ef1961a9680545c2cfa016a9ac75b78e138324b.png)
+[Contexto 3](../../assets/originals/f9ad6b8e50e5445531408a7b89fcb013378750be665e1a468e0c75c0007eb010.png)
+[Contexto 4](../../assets/originals/6e5ec32951467a82af82ff66ad083d11ef22c53c77f29d081c87e09df80900da.png)
+[Contexto 5](../../assets/originals/5bee3e6084fd494ddee219b80e43572857bf76810c3c29afa49afeb2a04e1700.png)
+[Contexto 6](../../assets/originals/029e63b1293542cbb9618e4392b62749fee62ac7ff41b7d232018a863fcc1f30.png)
+[Contexto 7](../../assets/originals/7a0111855b66a7272563a91572072f3df9fb9d97afae70bfedb71eaab19bd905.png)
+[Contexto 8](../../assets/originals/6662efd631da6432ff7379ccb57810fe9b5c9be53533dd9c2a5bce1ffe4b8101.png)
+
