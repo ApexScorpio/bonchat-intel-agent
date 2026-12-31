@@ -10225,3 +10225,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/664519e19e8a3b952dfd91a27eac5dcdcec06eecf5528f4227438f63b977f5cb.png)
 [Contexto 8](../../assets/originals/d4960c6ae2bd4fb63669711be5cdfe181daa4960d60430f91f3116a3d3a97bed.png)
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/f4d852e0f8c1df7694047f2d7b7b2f8abded618b28cd7c8d9d35593736832197.png)
+
+```text
+Patrícia, [2026.12.30 10:23]
+[ Foto ]
+
+Patrícia, [2026.12.30 10:23]
+[ Foto ]
+
+Patrícia, [2026.12.30 10:24]
+Bom dia. Equipa James Vick, o melhor gestor, apoiamos James Vick. Vai vencer vivaaaa 💃💃💃💃🎊🎊🎊🎉🎉🎉🎉❤️❤️
+
+Denis Cabral, [2026.12.30 10:24]
+[ Foto ]
+
+Mozi, [2026.12.30 10:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4960c6ae2bd4fb63669711be5cdfe181daa4960d60430f91f3116a3d3a97bed.png)
+[Contexto 2](../../assets/originals/592020c20c8a7011e03a8fd3950f4046149b23863a4248dc71e3a3159fd4b416.png)
+[Contexto 3](../../assets/originals/8f81769a8755320f77f7a8d79242833b23008cd7bb692569a4bd07522d6f26c1.png)
+[Contexto 4](../../assets/originals/86764844e436efd327fa8d1a7d3757e8609fc235ece1a177caca98a7b035fe5c.png)
+[Contexto 5](../../assets/originals/aa7cde7bbb606fdbe081f1e8f116f6f04a8cf6b07a6d12cea559ec92a4630bd4.png)
+[Contexto 6](../../assets/originals/2da93b9aa85794a97fb223d4fb268c82c43311508161b1f125fc7691ee90b00a.png)
+[Contexto 7](../../assets/originals/918d06cb48ad0acf2a6158171dd73f3d57db5909b943d5b674c6e3603f392106.png)
+[Contexto 8](../../assets/originals/f4d852e0f8c1df7694047f2d7b7b2f8abded618b28cd7c8d9d35593736832197.png)
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/32a9d5b2ee74bcc2346a1ebcabcb7dce28fb47ed7b40343870746e670eabb175.png)
+
+```text
+Nata, [2026.12.30 10:19]
+[ Foto ]
+
+FerMatos, [2026.12.30 10:20]
+@Bom día James por favor no me privado 🤗
+
+Gelci, [2026.12.30 10:20]
+Olá a todos! Sou a Gelciane.
+
+Anteriormente, a minha equipa tinha apenas dois membros. Hoje, consegui recrutar mais três membros e fui promovida a S Elite de nível 1.
+
+Comissões de recrutamento: 168 USDT
+Prémio de promoção a agente júnior: 80 USDT
+Prémio de promoção a agente de nível 1: 120 USDT
+Prémio S Elite júnior: 150 USDT
+Prémio S Elite de nível 1: 150 USDT
+
+💰 Total de prémios recebidos: 668 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+sotte, [2026.12.30 10:23]
+a que horas vai ser a reunião com o james hoje?
+
+Patrícia, [2026.12.30 10:23]
+[ Foto ]
+
+Patrícia, [2026.12.30 10:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/051ce4fcf31992e07ad84d4e9e5154581570630fac3cc836bc1a3ace90a9db6b.png)
+[Contexto 2](../../assets/originals/3dcf353e6f8850a842c349b40d8934bc23741db023720fe8b5c586196b3affb9.png)
+[Contexto 3](../../assets/originals/8b4a9715dc7b86807370bf3dd05054cfd658bffbfac8ac5e69e7b13918419738.png)
+[Contexto 4](../../assets/originals/9be67254d7f7b259728f799278e3bcd50f1d13844bbf2aa3f92a0069abe0d400.png)
+[Contexto 5](../../assets/originals/b7f0cd419cbbc5b6787a8dbe332b1d2f3a41e1a9cb114c08f43ae756fd9e45fb.png)
+[Contexto 6](../../assets/originals/8dc19af8463f1efffef515d1069813535b72f9ac53846eee9745a2dda6e41433.png)
+[Contexto 7](../../assets/originals/30c994d840916f78778a1e8b801c6b0fdd58c67225390ff35dcca2d98d78fd9f.png)
+[Contexto 8](../../assets/originals/4160eb00c2bcea5251eef1a6c00af9196149b6c24db1afea5c85e42fe914f42a.png)
+[Contexto 9](../../assets/originals/32a9d5b2ee74bcc2346a1ebcabcb7dce28fb47ed7b40343870746e670eabb175.png)
+
