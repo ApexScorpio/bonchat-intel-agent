@@ -349,3 +349,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64eb8e7373c747aad1d8ced1e9378d278ae7dc56e06c6d710dc2ee8bca6b660b.png)
 [Contexto 8](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+
+```text
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 Parabéns ao parceiro Fernando, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Podem assistir ao conteúdo do vídeo para aprender a gerir melhor a equipa e ajudar-se a promover a níveis de agente mais elevados.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉🎉🎉O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+[Contexto 2](../../assets/originals/d000dcd11cca60877fc851cb9296a1f93bb2bcead44c47e6cf46feae62c63e1a.png)
+[Contexto 3](../../assets/originals/0c7b90999697d322d09923b257a662d92002c0d42963dad49434a82ee52983cb.png)
+[Contexto 4](../../assets/originals/842b53288b3ac91d8bdfe4b05e2998bcb745f10e746876c5b0243c3e54d308da.png)
+[Contexto 5](../../assets/originals/989f38f4339bdb39ef0ecd529cc511a937ad2f4c80d5fdc6914e7d2b1dc28366.png)
+[Contexto 6](../../assets/originals/85eec683068f839215cf737d12439eba778725f8daeaa99ff76a7e007d2a1a92.png)
+[Contexto 7](../../assets/originals/7d03fb7e6abcc7c584355e36d7ecdc8b2dd5702b7997fcd225645993190c61e1.png)
+[Contexto 8](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/93dbd88955f4e89b349271c8e4c4aabc21b3e1f3acdb695b8a155ce4a6cd3ec2.png)
+
+```text
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Francisca, [2026.12.30 22:29]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 Parabéns ao parceiro Fernando, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Podem assistir ao conteúdo do vídeo para aprender a gerir melhor a equipa e ajudar-se a promover a níveis de agente mais elevados.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52a521a059abee973e7b3896dcabb9090c1a50bbed3a4ef69a2fe4cd158ba669.png)
+[Contexto 2](../../assets/originals/d3cc85a51af47912827f96f5fc19b2993df307eaa322ee9eeae688e8a480eed2.png)
+[Contexto 3](../../assets/originals/ebb67ec93784e84fe2c19a3ff29d1c42a19a7274a5c5d13f791ee05b5d161484.png)
+[Contexto 4](../../assets/originals/98da35167c2db5c8f3bc82ac38da11bb82a58255bbb76ab3b80042f69bb6036a.png)
+[Contexto 5](../../assets/originals/838dc5d0b19b1f8c51ad1c1f1131c203abf79218fcfb9803dc1600cda5168286.png)
+[Contexto 6](../../assets/originals/26c562b6f46cf16c71d11970ad178543c459b115c916131740144408978d8544.png)
+[Contexto 7](../../assets/originals/c6847da7a521f2cd2d64bd48966574cf69f3854579c648e51893667aaa770eb8.png)
+[Contexto 8](../../assets/originals/93dbd88955f4e89b349271c8e4c4aabc21b3e1f3acdb695b8a155ce4a6cd3ec2.png)
+
