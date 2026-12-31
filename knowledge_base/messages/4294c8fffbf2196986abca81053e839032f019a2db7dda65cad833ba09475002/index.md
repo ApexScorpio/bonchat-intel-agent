@@ -10728,3 +10728,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/287d3e3c12211fb7d4271beec75fc75f36d2854279006915164a84d12a1922cc.png)
 [Contexto 8](../../assets/originals/91fba22174addf163249af502272d86e88ebb6f3126b004a1e7c270c53d1345a.png)
 
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/e547b72044607913c9b0e302d75b8ba339db595d174b164dd44ea59e78e11f32.png)
+
+```text
+Hisa, [2026.12.30 13:38]
+[ Foto ]
+
+Hisa, [2026.12.30 13:38]
+Ajudei o meu amigo a preparar a experiência do equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Paula Ferreira, [2026.12.30 13:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 13:40]
+♥️
+
+TIMI, [2026.12.30 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.30 13:42]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+lopes, [2026.12.30 13:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91fba22174addf163249af502272d86e88ebb6f3126b004a1e7c270c53d1345a.png)
+[Contexto 2](../../assets/originals/18c683c797d50dbc1324acce634c31cd91b863accb19f2602aa4fb6f0dd59480.png)
+[Contexto 3](../../assets/originals/7bf031c5e978eda2977df1220d0d4ccc63dc4587d1bb63e90b93d89d53619287.png)
+[Contexto 4](../../assets/originals/7e1d6557be57c5fe7cbb07702fb1a5dad1459e49fed33804c31d4e32b88da68a.png)
+[Contexto 5](../../assets/originals/2c911853076e22d32ff9939670256d6a1e66e667b3ca54d6553fb67147c839df.png)
+[Contexto 6](../../assets/originals/9d740121efc96205f545ab6349132555b434185d18d503ca37ffdf0b6838f595.png)
+[Contexto 7](../../assets/originals/d5d2cbd1d4fd2da3c68fa3d405550ce7ed18df302be292e0f897b78f2f1311e8.png)
+[Contexto 8](../../assets/originals/e547b72044607913c9b0e302d75b8ba339db595d174b164dd44ea59e78e11f32.png)
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/5f31de3b53acb573fd9277c932a166904ab7d5636892293cd733a669313ee526.png)
+
+```text
+bruno silva, [2026.12.30 13:34]
+Olá
+
+Diego, [2026.12.30 13:34]
+olá
+
+Bob, [2026.12.30 13:34]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+Bob, [2026.12.30 13:35]
+🔥 Caros parceiros, atenção: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e voltar a participar na compra hoje às 20:00.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+🚨 Atenção especial: resta apenas a última sessão de compra destes produtos de benefício hoje. Por favor, avisem-se uns aos outros.
+
+Hisa, [2026.12.30 13:38]
+[ Foto ]
+
+Hisa, [2026.12.30 13:38]
+Ajudei o meu amigo a preparar a experiência do equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Paula Ferreira, [2026.12.30 13:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/437a4d96aba85138e6a916657544381d089650cf04520c72f01483e0a93144ac.png)
+[Contexto 2](../../assets/originals/aca88f6f941c4f762f2dce781f99c2704b6f46d733b575d93e470a3743b59410.png)
+[Contexto 3](../../assets/originals/7402d1c707be5386a40eefe296efc1916e5e4bc94def185741f8b4b50a3ccdcb.png)
+[Contexto 4](../../assets/originals/a1cad0d677e5053a0c5b39ba2ee48da88512525518dded899107348282094f98.png)
+[Contexto 5](../../assets/originals/07c4a18da38f0a82349da362a8dcbda1853c2ab191b18b20ddd46230169462e0.png)
+[Contexto 6](../../assets/originals/0979c711e0764553825dcc5db5d495e71ee7838667534e0241ffcffae99a5358.png)
+[Contexto 7](../../assets/originals/c6219036067d109e11fde79f957341b1d8580c8f4b3e5037aa3c1b14bac24747.png)
+[Contexto 8](../../assets/originals/5f31de3b53acb573fd9277c932a166904ab7d5636892293cd733a669313ee526.png)
+
