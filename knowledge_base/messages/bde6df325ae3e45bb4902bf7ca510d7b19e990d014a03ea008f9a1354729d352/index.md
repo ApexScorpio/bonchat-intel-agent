@@ -4453,3 +4453,122 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/ed658878685ac6d0c4bcc3622888b05d7251387c2f0b8a592aa9245114a5c969.png)
 [Contexto 9](../../assets/originals/2b955c4524b269b110bbec63f5bad1c7243fed2c11dd7b04eae0f56a279970f7.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/ea8a955ff0f2979a721ec01992c58e549467bf4549f402c888f9ea0a6e6c2c57.png)
+
+```text
+augusto, [2026.12.30 21:38]
+qual o código da bicicleta?
+
+Jeda, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elisa, [2026.12.30 21:38]
+facoparte da equipa do Alexey.  Ao despedir-me do ano de 2026, entrarei no ano de 2027 com mais determinação  para juntos crescer a equipa e todos aqueles que fazem parte dela.Bom ano para toda familia TIMI.
+
+Ferreira, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sergio Santos, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Soares, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Aliona, [2026.12.30 21:38]
+Feliz Ano Novo á TIMI! O Theodore O Melhor Gestor, têm de dar tudo pôr tudo é conquistar às recompensas dê fim dê Ano
+
+antonio sousa, [2026.12.30 21:38]
+Faço parte da equipa de James A Vick o despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ana Silva, [2026.12.30 21:38]
+[ Foto ]
+
+João Morrão, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Thais, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.😍
+
+Cris, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b955c4524b269b110bbec63f5bad1c7243fed2c11dd7b04eae0f56a279970f7.png)
+[Contexto 2](../../assets/originals/9ad34c9d155a972d3dcec269f44028debb39f2be4cba938043d350bc34e8c509.png)
+[Contexto 3](../../assets/originals/ebbc5c5095b3c17ca5ac4ee633f41ce4cfa563f664586bc8c2a9708c0568b3bb.png)
+[Contexto 4](../../assets/originals/c958a7067f356e571223119b9d3ca094e5f2b787411ed45aded20e75c018c1e9.png)
+[Contexto 5](../../assets/originals/db9bc799b4cd46cdb6c694b71aef0a113f372203e95987de4d3c9d5e5e49564b.png)
+[Contexto 6](../../assets/originals/5b3c4b76b2359ab21da96c88d77b1963a614bf46bf5a4f1bbf948b9776c33f14.png)
+[Contexto 7](../../assets/originals/e8ae6545a7756414d4e5b2506c3c32af1edb8a4807ace36d3b618e7a21bb5347.png)
+[Contexto 8](../../assets/originals/ea8a955ff0f2979a721ec01992c58e549467bf4549f402c888f9ea0a6e6c2c57.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/57470f4ae713a0ae4441b7db277ff93ef9dc35ae0cb57f3a3d22de38a67d5582.png)
+
+```text
+Bete, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Levi, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernandes, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:38]
+Feliz ano para todos tudo de bom
+
+mariocosta, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gabriel, [2026.12.30 21:38]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 💪👏👏👏
+
+Hermes, [2026.12.30 21:38]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Npinha, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafa, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+augusto, [2026.12.30 21:38]
+qual o código da bicicleta?
+
+Jeda, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elisa, [2026.12.30 21:38]
+facoparte da equipa do Alexey.  Ao despedir-me do ano de 2026, entrarei no ano de 2027 com mais determinação  para juntos crescer a equipa e todos aqueles que fazem parte dela.Bom ano para toda familia TIMI.
+
+Ferreira, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sergio Santos, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Soares, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Aliona, [2026.12.30 21:38]
+Feliz Ano Novo á TIMI! O Theodore O Melhor Gestor, têm de dar tudo pôr tudo é conquistar às recompensas dê fim dê Ano
+
+antonio sousa, [2026.12.30 21:38]
+Faço parte da equipa de James A Vick o despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea8a955ff0f2979a721ec01992c58e549467bf4549f402c888f9ea0a6e6c2c57.png)
+[Contexto 2](../../assets/originals/0d9038915731ed9e889e8e3b44b0fda1fab68b417a592915936e0ce01754051b.png)
+[Contexto 3](../../assets/originals/db2b0e5fbf8c92fef55bced0c256071d9ec62e4f9f52c827e8d5c073eade2ba3.png)
+[Contexto 4](../../assets/originals/d56cee4d73512bfbf4ea92f30402769245290e573d83fde1ec5d453e65f22d17.png)
+[Contexto 5](../../assets/originals/fb6312c43d0b4855a30ce89f80baf5aa2b80647eeced6f92688d3d8a65639f57.png)
+[Contexto 6](../../assets/originals/afbd3953c6fb5758e9df07c4e0c702183ef89d9f897688a961f270ef01de041a.png)
+[Contexto 7](../../assets/originals/654e7dd1185f669b79569fedb6f540e12888a1846eedd1224bbd6412a08a3057.png)
+[Contexto 8](../../assets/originals/57470f4ae713a0ae4441b7db277ff93ef9dc35ae0cb57f3a3d22de38a67d5582.png)
+
