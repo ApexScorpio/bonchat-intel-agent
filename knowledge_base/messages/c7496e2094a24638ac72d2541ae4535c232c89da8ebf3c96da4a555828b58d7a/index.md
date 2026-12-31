@@ -2570,3 +2570,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f165951105749a5f483ac184cce0d925e2c791ac93e709b3faf9165f9bdd8a5.png)
 [Contexto 8](../../assets/originals/631dfcd943e4c2c876e82c68a3d6cb8316e8e43504ab926b23eaee8f6b7482ce.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7ab09964dc019b865080354ba51d6241549aa77a64f431524a6572505fa0fe19.png)
+
+```text
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:26]
+[ Foto ]
+
+Fernanda, [2026.12.30 21:26]
+💪
+
+Silvia, [2026.12.30 21:26]
+obrigada Theodore
+
+Lana, [2026.12.30 21:26]
+Parfume 50$👏
+
+Andrei Marjineanu, [2026.12.30 21:26]
+[ Foto ]
+
+AntonioBarreto, [2026.12.30 21:26]
+Bom fim de ano
+
+João Neto, [2026.12.30 21:26]
+parabéns 👏🎈🎈
+
+Nilza Batista, [2026.12.30 21:26]
+esgotado
+
+Richar, [2026.12.30 21:26]
+🥂🍾🥂🍾🥂🍾
+
+Rafael, [2026.12.30 21:26]
+Obrigado, feliz ano novo
+
+serifo Keita, [2026.12.30 21:26]
+consegue 0,3
+
+empty, [2026.12.30 21:26]
+Obrigado pela reunião. Feliz ano novo!!!
+
+Fernanda, [2026.12.30 21:26]
+obgada  Theodore
+
+YARA VARELA, [2026.12.30 21:27]
+Obrigada pelas tuas palavras Theodore,  feliz 2027 pra ti tua família
+
+Lucas, [2026.12.30 21:27]
+👍🏾
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a261fe17be13fc41ae1d90c766027b5b05c02cd23ce1acbcd63b79d4ff78fa0b.png)
+[Contexto 2](../../assets/originals/e1e41a993bc3746f9789edb026b9c69bca309c7521c69cde888d4bc3e458c4df.png)
+[Contexto 3](../../assets/originals/225183c37a20f814fb2e4c05a9b1a20697f8fb585a3b1f2c0250d2c1b1b02839.png)
+[Contexto 4](../../assets/originals/91920131ff412d9e152fbba091c4bd7c65f77c7102deece9e719e2bd13d6c884.png)
+[Contexto 5](../../assets/originals/3ce2185acefd79cc44f48cfc3348da62d351c1cdc011c6e957f69c6312ee962c.png)
+[Contexto 6](../../assets/originals/1c9aa6f373c54f4ebba78ca9683cef943a18c8aa1b4696bdc7f630ec07fd87c8.png)
+[Contexto 7](../../assets/originals/563cd4fed1330889e2f43013af801120e6cd8a56fdfa60592e448556decd5404.png)
+[Contexto 8](../../assets/originals/7ab09964dc019b865080354ba51d6241549aa77a64f431524a6572505fa0fe19.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/05ea7256a884e2051725dfc6b4b2d5619baf866992d991d32907aaa03096fef8.png)
+
+```text
+empty, [2026.12.30 21:26]
+[ Foto ]
+
+Ana Mar, [2026.12.30 21:26]
+[ Foto ]
+
+Fernanda, [2026.12.30 21:26]
+Obrigada.
+
+empty, [2026.12.30 21:26]
+obrigada theodoro um bom ano
+
+empty, [2026.12.30 21:26]
+obrigado Theodore pela reunião
+
+empty, [2026.12.30 21:26]
+Obrigado Theodore pelas felicitações. 
+Feliz Ano novo a todos.
+
+Armando, [2026.12.30 21:26]
+Boas festas e Prosperidade para o ano de 2027
+
+Fernanda, [2026.12.30 21:26]
+este código  resgaste para benefícios menbros
+
+Olinda, [2026.12.30 21:26]
+Obrigada Sr Theodore, um feliz ano novo
+
+empty, [2026.12.30 21:26]
+obrigado
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:26]
+[ Foto ]
+
+Fernanda, [2026.12.30 21:26]
+💪
+
+Silvia, [2026.12.30 21:26]
+obrigada Theodore
+
+Lana, [2026.12.30 21:26]
+Parfume 50$👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4279937b08d3a7268ee57cccb584adee51ed6051bc38b198c020a56947392c29.png)
+[Contexto 2](../../assets/originals/d6f287660628ca52e722a5be819e2b9b0e4895f4454a2c3b67885bdbfe2f0815.png)
+[Contexto 3](../../assets/originals/4c7661a0c2ede49f017e315002ea856cac4cc573cd843e1602e383fc221c3588.png)
+[Contexto 4](../../assets/originals/7e5c23f5cb41bde5efa7fe379a86777ad293ad24c5f61acde2d35f13718e6d8a.png)
+[Contexto 5](../../assets/originals/d82c92f10ce7efaba9f12980f3ec526cf183aaa18ad6699a1d57bebb7b7471f6.png)
+[Contexto 6](../../assets/originals/95d8ba11f990451b9d7339a4a547b022efb3f13adbe8b7f416ce49b4efbe32b9.png)
+[Contexto 7](../../assets/originals/80a50a694f34d2f6a3f63a74a883987e2e11e91bd48a6b9a69a28f4921964dca.png)
+[Contexto 8](../../assets/originals/25ace13e961cfb6f101a3d1aa733cc96a2d98ac8009d14ee19071c82a9b23184.png)
+[Contexto 9](../../assets/originals/05ea7256a884e2051725dfc6b4b2d5619baf866992d991d32907aaa03096fef8.png)
+
