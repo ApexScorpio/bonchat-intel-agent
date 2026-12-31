@@ -7680,3 +7680,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ae319044c0382e3bf4479d957c74836a3b8e62d056c0bad2f3e554778b69e8e.png)
 [Contexto 8](../../assets/originals/d4e095dedf29e3e439f610e94c7afaa7d143c2a1fc96560e079cc98bd293ab5d.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/82aebb022e42df3390b13f90dc35dab99d512f5ce9e5dddc92bb82dc76689690.png)
+
+```text
+gela, [2026.12.30 12:08]
+[ Foto ]
+
+TIMI, [2026.12.30 12:09]
+[ Vídeo ]
+
+Iulian ghet, [2026.12.30 12:09]
+[ Foto ]
+
+TIMI, [2026.12.30 12:09]
+❤️❤️❤️Através do conteúdo deste vídeo, todos podem aprender como ajudar-se a ganhar 2175 USDT num curto período de tempo. Depois de receberem a recompensa de 2175 USDT, o vosso rendimento mensal ficará estável em 2400 euros.
+
+Jessé, [2026.12.30 12:10]
+[ Vídeo ]
+
+Jessé, [2026.12.30 12:10]
+[ Vídeo ]
+
+gela, [2026.12.30 12:11]
+Já ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4e095dedf29e3e439f610e94c7afaa7d143c2a1fc96560e079cc98bd293ab5d.png)
+[Contexto 2](../../assets/originals/2d3c75907213ecc01d0b0a6f7ad8cc90a64766fbf62b301d0acab623a8293cb0.png)
+[Contexto 3](../../assets/originals/b95c81d04ae8697343576d965e66091c13f11c1dcca1d480b2ff27696c39eec8.png)
+[Contexto 4](../../assets/originals/c476c6d0c203cf699e812a9e3c9a10622ca5963e69eb143a88b50a5a985dfdf0.png)
+[Contexto 5](../../assets/originals/943b59dd688d6c9bc79c5f0f8d8242cb21902f790172b2d9d8f726c994d8611b.png)
+[Contexto 6](../../assets/originals/61bda0f0fe1cab41e61b811b74facd9a15f76f53f6c7a1d839e02b4f9eeb2e62.png)
+[Contexto 7](../../assets/originals/56fbd6e55366ee6fcf49e009f75bac36ddaf289cb0ad3869ab88d62002470619.png)
+[Contexto 8](../../assets/originals/82aebb022e42df3390b13f90dc35dab99d512f5ce9e5dddc92bb82dc76689690.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/0893f6362fac6f57a5d4596b60f023f48c4b08ec0e49f3ae66812bde78f3cf55.png)
+
+```text
+Silvestre Bettencourt Huerta, [2026.12.30 12:08]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.30 12:08]
+[ Foto ]
+
+gela, [2026.12.30 12:08]
+[ Foto ]
+
+TIMI, [2026.12.30 12:09]
+[ Vídeo ]
+
+Iulian ghet, [2026.12.30 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd021bae6855a91b00e05c082310fc03c0829972b92dede88241c0904ffd87c1.png)
+[Contexto 2](../../assets/originals/b1acdac3c293a2013c911219941f234cd0863729fcc7d4e85659a7baef757939.png)
+[Contexto 3](../../assets/originals/fdc24fb1f2ece4b5941246fad69168a26317b72caf6f076efb885bb623c3c289.png)
+[Contexto 4](../../assets/originals/91ffcb33b43fe1da63c4374a870a67d0356bf09598a6ec27f633cf78cdce7ee9.png)
+[Contexto 5](../../assets/originals/c3370a1f76e875aeec3a4439d225ff73224b7baad6a9a4cb248c9270130ab304.png)
+[Contexto 6](../../assets/originals/37401fab87fbe41e73726134b56f5bd9c25f3c58b2abfe4f33117f7db28e1388.png)
+[Contexto 7](../../assets/originals/16ebf9a10f9dcc7a64e93be2c636ae8d34679d23c20496b65510790e7b30270b.png)
+[Contexto 8](../../assets/originals/0893f6362fac6f57a5d4596b60f023f48c4b08ec0e49f3ae66812bde78f3cf55.png)
+
