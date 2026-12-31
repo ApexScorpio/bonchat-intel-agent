@@ -2807,3 +2807,69 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/af1d70aeac647d219f1cbd948fb4810214fcba5e8abf6e0e3b27be79a258a932.png)
 [Contexto 9](../../assets/originals/0063a9bdbce55ffaa177b7f133520ee4df5ccff909b3204e501cc5c111e8ea47.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+
+```text
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Eduardo, [2026.12.30 21:48]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0063a9bdbce55ffaa177b7f133520ee4df5ccff909b3204e501cc5c111e8ea47.png)
+[Contexto 2](../../assets/originals/9b7accbe87b6be2db9dbf30315f938956cf64796feb4802c576f243ac3301e0b.png)
+[Contexto 3](../../assets/originals/f42de8d0fc376fed32fce733c18fdc5fac7eaa270e374bdf8b8fdade1b99274a.png)
+[Contexto 4](../../assets/originals/d8839bf4263eb2654106c21085e8d9333ec37826002b67ff9a4a3070b069bbe1.png)
+[Contexto 5](../../assets/originals/50c1416031b7cf3c094e09bdf23cbf2fa298b3e10f369d68f8b4eaaa7fc8423c.png)
+[Contexto 6](../../assets/originals/02145c0677119c1f5ec12b441260be2239957e40e04080d945475976e9756c5f.png)
+[Contexto 7](../../assets/originals/e876e5e8f648f1b43902a1dd138dd67e1112e7a5b0b32edd7bff799e2485e80b.png)
+[Contexto 8](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+
+```text
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+Angela, [2026.12.30 21:48]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:48]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+
+Eduardo, [2026.12.30 21:48]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2b4f5f12654701e52cccbf1455820f915ba9df5b3cf389a276428c7b96d3333.png)
+[Contexto 2](../../assets/originals/ab0985d899773085013bd8f3ecfa47ed6fbe0f1b684b7186e718105ec08355a1.png)
+[Contexto 3](../../assets/originals/010dba5ceae0268bd9326c3c5ad94ae2e9d24518e73a9e38b61c165bd8a145af.png)
+[Contexto 4](../../assets/originals/122eadde3457f55334b248107dc256a0c894084a0558168a5def83ebb399eebc.png)
+[Contexto 5](../../assets/originals/b6c9a563a9d5f07921317f35c188fc18bcd63fab3b7a3ad5fa2a7b82028481a9.png)
+[Contexto 6](../../assets/originals/5a6dbafaa00f10f624d2a237cd6285170d8d9c453c070d63001201c2635b9d1d.png)
+[Contexto 7](../../assets/originals/43ddbf56978d51d3dc3288015d7e183219f1b011f5bac2d4bf69880068de8633.png)
+[Contexto 8](../../assets/originals/b09e43129fd0d19fbb2379cb83560db45c5f0c312848da9aaba881519a3fa1e1.png)
+[Contexto 9](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+
