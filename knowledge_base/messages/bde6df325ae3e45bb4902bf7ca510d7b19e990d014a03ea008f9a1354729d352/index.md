@@ -8091,3 +8091,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e573ac1d2459ab0adc6cb398dddfe5f4fe13ccce946b69bb0a7826d25ad6e6f.png)
 [Contexto 8](../../assets/originals/0b1c522dbb87ec7fd37968e607fb1c3b479aface2aaccf9b63d68de7697e0a8d.png)
 
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/e815d97286a00f2b2e2833ed03d60cb77feb50fee87bbe876971b5de4b60d875.png)
+
+```text
+Ferr.:, [2026.12.30 11:51]
+[ Foto ]
+
+So, [2026.12.30 11:52]
+A recompensa da comissão de convite já está na minha conta TIMI. Obrigado à TIMI e ao meu gestor. Vou ao sorteio.
+
+Tomás, [2026.12.30 11:52]
+[ Foto ]
+
+Tomás, [2026.12.30 11:52]
+Obrigado TIMI e ao meu gerente Alexey ganhei 100 USDT através do sorteio
+
+Joaodelrei, [2026.12.30 11:53]
+bom dia
+
+LuisMagalhaes, [2026.12.30 11:53]
+Mais um saque realizado com sucesso.
+Obrigado ao James Vick e a TIMI MALL
+
+LuisMagalhaes, [2026.12.30 11:53]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24e583452df225f01dbceea96e9fddcc29247c2aec33fea8337dabcd56cba5b1.png)
+[Contexto 2](../../assets/originals/173c240323f2b3129e252413333f5ef7ebb2ce21985951003e179c32db1cb950.png)
+[Contexto 3](../../assets/originals/b4ad98e66ba1887611fd866882d37a4adbd445eb341d3210671048982549bdb8.png)
+[Contexto 4](../../assets/originals/3224ae1b25f0ad97d7c5e4e3c6dab3795bba4a345bdfd1e118e91d5c8159a0c0.png)
+[Contexto 5](../../assets/originals/07a0efc34afe59329afd29319389cea62bea42d8eb75549edead49f02e278573.png)
+[Contexto 6](../../assets/originals/405ea1718400e3e10271c03c394e28383656e271a4f110793fc4195660f8b52d.png)
+[Contexto 7](../../assets/originals/cc9ab0c892490901c25283f2e94045dd35aba1066de05acffd3d75835ca19792.png)
+[Contexto 8](../../assets/originals/e815d97286a00f2b2e2833ed03d60cb77feb50fee87bbe876971b5de4b60d875.png)
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/fd60864d078ce51e6819ec8c541cadab664508c700c5a7ed68e2f642bc6da1fd.png)
+
+```text
+cleo Oliveira, [2026.12.30 11:50]
+Olá a todos! Sou a Cleoneide.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 724 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+So, [2026.12.30 11:51]
+[ Foto ]
+
+joceliatimi, [2026.12.30 11:51]
+[ Foto ]
+
+Ferr.:, [2026.12.30 11:51]
+[ Foto ]
+
+So, [2026.12.30 11:52]
+A recompensa da comissão de convite já está na minha conta TIMI. Obrigado à TIMI e ao meu gestor. Vou ao sorteio.
+
+Tomás, [2026.12.30 11:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/328f6192b06802a93de7ce4c1da9edc4f4cdcb9ddb79900bb00e3ab068c92c4a.png)
+[Contexto 2](../../assets/originals/a215211886c8e753d3065b045f2410e21166bafcaebb05bae23054cb67d94a4e.png)
+[Contexto 3](../../assets/originals/131a43a0d970fa2839ad2bde27c362a29774b6dc396a50f6747535c4ffbbaa2d.png)
+[Contexto 4](../../assets/originals/1926a026cea421f279203903b53aef5edd789b4166cbb321a3c41bb505f527a3.png)
+[Contexto 5](../../assets/originals/bec2d6909efc80c4b7fad54639b5a1c67a7afd15aa850b8e8eee2b532fc081cf.png)
+[Contexto 6](../../assets/originals/fe0725d7865457ba498a8a730e767e0cfc63ef4a6e61df3af64fa8cf03c874e5.png)
+[Contexto 7](../../assets/originals/d6985910f5e4d3d310407ad88cb0d914246ac375c1d55f2c2c95336e17d74f2a.png)
+[Contexto 8](../../assets/originals/fd60864d078ce51e6819ec8c541cadab664508c700c5a7ed68e2f642bc6da1fd.png)
+
