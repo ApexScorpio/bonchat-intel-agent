@@ -1101,3 +1101,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f74dc398a25b590ace20796387e00f31b3988fd8a5de6e6458895ea31f7cec24.png)
 [Contexto 8](../../assets/originals/4e0076a1aeec278054bf380f9be21ea0b1dbc12ddc92c897c8986032bc564439.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/317412ab6909f7ed9d6e9dc657d4695b55d6ae7986f8d8d220359ee7c384f516.png)
+
+```text
+Evaldo, [2026.12.30 19:08]
+[ Foto ]
+
+Evaldo, [2026.12.30 19:08]
+Saque da TIMI MALL recebido. 
+Obrigado James, TIMI MALL e TIMI.
+
+empty, [2026.12.30 19:12]
+[ Foto ]
+
+empty, [2026.12.30 19:12]
+[ Foto ]
+
+Joaquim Jose, [2026.12.30 19:25]
+Fiz o pedido de levantamento na Mall e claro está com sucesso.
+Agradeço desde já a Timi, timi Mall e ao meu gestor James Vick
+
+Joaquim Jose, [2026.12.30 19:25]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 19:28]
+[ Foto ]
+
+empty, [2026.12.30 19:31]
+[ Foto ]
+
+empty, [2026.12.30 19:32]
+Acabei de receber meus fundos da TIMI MALL. Obrigado a TIMI por nunca faltar com o compromisso.
+
+Anabela, [2026.12.30 19:35]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.30 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e0076a1aeec278054bf380f9be21ea0b1dbc12ddc92c897c8986032bc564439.png)
+[Contexto 2](../../assets/originals/c9d5ba4f8e9696f0f4782fb269d94e08ecd24649e9c3798af834bf7eca364712.png)
+[Contexto 3](../../assets/originals/7ce3ed71f94ddc0dae31c19d9a4899c08560e7867cecc119a5ec8319bafe2c26.png)
+[Contexto 4](../../assets/originals/c2107ecd0e8944a460c9e62427963f2b9543bf86b441019c824f0a25fcee7bb2.png)
+[Contexto 5](../../assets/originals/35082a744bb06a214fe44808d8bd9b6ce76d11ea540274df1ff90a3a81554978.png)
+[Contexto 6](../../assets/originals/94970b669de4529da65dbd3c8ff17a014e22c95c135ff274c481c783f6d9ea13.png)
+[Contexto 7](../../assets/originals/d7d2f4949b0924caa6c1c386c8bc9c87bf7976abb6f894c253baa5dc18aba848.png)
+[Contexto 8](../../assets/originals/317412ab6909f7ed9d6e9dc657d4695b55d6ae7986f8d8d220359ee7c384f516.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/35e8bffbd79000d03fab2f4f3f3beae92a51e366d2269a8b902a8be80b82b214.png)
+
+```text
+empty, [2026.12.30 18:57]
+[ Foto ]
+
+empty, [2026.12.30 18:57]
+Saque da TIMI MALL recebido hoje.
+Obrigada James, TIMI MALL e TIMI.
+
+TIMI Mall — Administrador, [2026.12.30 19:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 19:03]
+🚨🚨🚨 Caros parceiros, atenção: falta 1 hora para o início da última compra por tempo limitado dos produtos promocionais da TIMI Mall.
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+empty, [2026.12.30 19:08]
+como faço para alterar a minha senha de transação da timi mall mas só que eu esqueci a senha antiga
+
+Evaldo, [2026.12.30 19:08]
+[ Foto ]
+
+Evaldo, [2026.12.30 19:08]
+[ Foto ]
+
+Evaldo, [2026.12.30 19:08]
+Saque da TIMI MALL recebido. 
+Obrigado James, TIMI MALL e TIMI.
+
+empty, [2026.12.30 19:12]
+[ Foto ]
+
+empty, [2026.12.30 19:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/317412ab6909f7ed9d6e9dc657d4695b55d6ae7986f8d8d220359ee7c384f516.png)
+[Contexto 2](../../assets/originals/50114af0a36ec7f5d6dca028d529083edbc2902d3f9454c9500b2f52ad7b5d51.png)
+[Contexto 3](../../assets/originals/db224baa29b759d7c06ea398b4ece1b0acd99ebcb803cb62e68f59861e36adb6.png)
+[Contexto 4](../../assets/originals/9fe1a238b42053f957a94fdb33320b85d5ad72826832bf15a5513b4edbc82fe1.png)
+[Contexto 5](../../assets/originals/b76750f442db1381f6bcabad969d337d5c001fb516dab06275a275211c8ebe65.png)
+[Contexto 6](../../assets/originals/7903ed45bdb947a8520e3b256c76c8374fa5b16d64c77f7aa5fec3819e32b2e8.png)
+[Contexto 7](../../assets/originals/1b04bae7b5f781bd0b7882b2a35fc0f85d283c703a4c41322be389a97d9dbe9e.png)
+[Contexto 8](../../assets/originals/35e8bffbd79000d03fab2f4f3f3beae92a51e366d2269a8b902a8be80b82b214.png)
+
