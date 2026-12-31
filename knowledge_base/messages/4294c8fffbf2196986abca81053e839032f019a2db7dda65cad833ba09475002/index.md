@@ -11089,3 +11089,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7422164fa10cd93a9fc28b4413c63fa53e5f1152534238431b028c5d9d329d16.png)
 [Contexto 8](../../assets/originals/bf3f7a81945268c2323a5ad7898b10dcacd167f377aaa3ffc56bf6b4ee098679.png)
 
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/727a66a185caebee64f37e1bece29a2ecd9ce077d9d1354ccb8653b00b1d9226.png)
+
+```text
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Vídeo ]
+
+Dora, [2026.12.30 12:39]
+Olá tudo bem bom dia
+
+Dora, [2026.12.30 12:39]
+grupo
+
+thays maya, [2026.12.30 12:41]
+[ Vídeo ]
+
+thays maya, [2026.12.30 12:41]
+Só entrei ontem e já estou muito satisfeita👏
+
+Tiago, [2026.12.30 12:49]
+Ajudei o meu amigo a experimentar o equipamento T4. Depois de terminada a experiência de 3 dias, ele completa a diferença e compra o equipamento T4 para se tornar parceiro TIMI. A experiência de 3 dias serve para o meu amigo se familiarizar primeiro com a operação.
+
+Tiago, [2026.12.30 12:50]
+[ Foto ]
+
+TIMI, [2026.12.30 12:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf3f7a81945268c2323a5ad7898b10dcacd167f377aaa3ffc56bf6b4ee098679.png)
+[Contexto 2](../../assets/originals/7c59fb2ca4a17dcc1a40b3aba961d825a0d063e1bf553177f8d7df2572d4c255.png)
+[Contexto 3](../../assets/originals/5b7c85baa1dcc0ce64260a1bd64f76b89974dd0bada25fdb1f05cd7c25ad59da.png)
+[Contexto 4](../../assets/originals/117ab5cabf7fd80233f8880e83e5095479549ef1b4b7e257c8d16d73ac9c7fa9.png)
+[Contexto 5](../../assets/originals/7bf2273ec67e9cd07d52a8de65c958a99f9795526327edaec9d59c371a23320f.png)
+[Contexto 6](../../assets/originals/58c5b9e5e9c23f762cca29dc0f2e8fa35458a04c2a4bdf273e8ed4c24b8cc7cf.png)
+[Contexto 7](../../assets/originals/be26680f44fabd6fb9024c44f21d82b1583299122c405501a7b8772f54950a74.png)
+[Contexto 8](../../assets/originals/727a66a185caebee64f37e1bece29a2ecd9ce077d9d1354ccb8653b00b1d9226.png)
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/22c396c3d40557ef474026ecb36bc35d26c2eb1bf7e60b8a147934555e7dc4a9.png)
+
+```text
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Vídeo ]
+
+Dora, [2026.12.30 12:39]
+Olá tudo bem bom dia
+
+Dora, [2026.12.30 12:39]
+grupo
+
+thays maya, [2026.12.30 12:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2058589f822eccae4ff0466310224b78bfe45775ecc4c139ed3e5f87101db2c4.png)
+[Contexto 2](../../assets/originals/c02659f1df9e662569b949ec064d6da4fe10e12c7f4451fff1e304f110400968.png)
+[Contexto 3](../../assets/originals/b3f15c43bab796a94e9df6bc5dfa7c868a751ccfe5b838605b1d953b9ba3fbea.png)
+[Contexto 4](../../assets/originals/9223d68e8fc96fa50949b7c0862aa833b6956fa1b10d56b2e50e34a29a1348bb.png)
+[Contexto 5](../../assets/originals/8aab604b765be49685de0bababe8caa1a5e6f63e9a91c628919c62f98c256a5c.png)
+[Contexto 6](../../assets/originals/66892837b0525586554d564c9d1091fc543c61c3341e9635bad5dc9d8a4aa1f8.png)
+[Contexto 7](../../assets/originals/a1f74990b6bfd4fe2e126dda83a228bfe2b3515cde4499983082bf6b39074115.png)
+[Contexto 8](../../assets/originals/22c396c3d40557ef474026ecb36bc35d26c2eb1bf7e60b8a147934555e7dc4a9.png)
+
