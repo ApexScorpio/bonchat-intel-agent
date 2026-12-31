@@ -1381,3 +1381,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8a034019ef3bee97726213dbfad243c93bfcb15d42486f7050895b1dc05385d2.png)
 [Contexto 8](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/9327cbb76ae86e0bbbfb11e2aff16f18eeadaba991e19c7a7dd72aa5f91085f2.png)
+
+```text
+Elaine, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Apoiado! O melhor!! 💪
+
+Fernando, [2026.12.30 22:14]
+😎👍👍👍👍👏👏👏
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Bué armado. Txiii
+
+Monica Monteiro, [2026.12.30 22:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+[Contexto 2](../../assets/originals/586197ccb838f52bf5ae906118a4b65721c64528ebc13cbcd4adb98e9736dec8.png)
+[Contexto 3](../../assets/originals/60e1e106ae5a16e91060188fa89565a8d938079df26f200a47a9043c0914bef3.png)
+[Contexto 4](../../assets/originals/7bed0a77f07f14fa9bd3d06f4fb200203c6b11e94aabc0173027bcda159b2b14.png)
+[Contexto 5](../../assets/originals/f1c2dc14b66fcbc30bfcc1ada5d8cfcabb6cb527d082ebbffbdc5ba50272f1d5.png)
+[Contexto 6](../../assets/originals/c54ca27a60ebb09df13e3b0c530ecf0ab5f5937b56e308ba8f86e0c615f0eceb.png)
+[Contexto 7](../../assets/originals/f799f6fe67f3ee7a7fa2133f6f5f52a47548452473d57a577f466ec31853b48a.png)
+[Contexto 8](../../assets/originals/364fdc63cec7ed56e7572564cdce81ea3d8e05abb210a8729dbe0661fe5f3032.png)
+[Contexto 9](../../assets/originals/9327cbb76ae86e0bbbfb11e2aff16f18eeadaba991e19c7a7dd72aa5f91085f2.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/863e13d83be0da8fcfaaac7e670eefc1a36eab613cce71e670def149ea548070.png)
+
+```text
+Aline, [2026.12.30 22:13]
+💪💪💪💪💪🙏🙏🙏🙏🙏
+
+Yolanda, [2026.12.30 22:13]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Cláudia, [2026.12.30 22:13]
+[ Foto ]
+
+Fernando, [2026.12.30 22:14]
+alguém sensato 😂😂😂😂
+
+Tiago.L, [2026.12.30 22:14]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Apoiado! O melhor!! 💪
+
+Fernando, [2026.12.30 22:14]
+😎👍👍👍👍👏👏👏
+
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d513510323da3ff7d3c466e98af3a000856a0d0a65f9a42e0b74a1967e5b979.png)
+[Contexto 2](../../assets/originals/565a970008cb0e61cb58fb944cfdcdf84038542e6ef4ce8d33c57c1f3402e323.png)
+[Contexto 3](../../assets/originals/7ca68a8c0422b1ee6da5e729a2d0a0b2ba7da346d5ea7861d53adecc83c28a68.png)
+[Contexto 4](../../assets/originals/9fe52c12e0fa7bad95ce9d23246e558dde69fa0322ded30721dac36973c55f16.png)
+[Contexto 5](../../assets/originals/c31e2b5cb34b470b58a0417831a1c061fb2ecc7a29a1847c22654a096cf86c7b.png)
+[Contexto 6](../../assets/originals/3ff9817c2aed048e51ed1be27e91a3e1f2548cff68a69f26e12439ba19d33517.png)
+[Contexto 7](../../assets/originals/c26ed67f68ff3fd3b2920bae76b9117b922edbd60c829bc4790a5e707bc33301.png)
+[Contexto 8](../../assets/originals/863e13d83be0da8fcfaaac7e670eefc1a36eab613cce71e670def149ea548070.png)
+
