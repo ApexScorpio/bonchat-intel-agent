@@ -3319,3 +3319,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/350859292a16a5e011f055802c667b977a8ccfc7a73bbf38b2df88a3082cd52e.png)
 [Contexto 8](../../assets/originals/2841b6ea14ec36633dfeb779eac5b143ac633fb02281ce83d8ea657cb106488b.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/f892839ef4272958311daf9c0eba00dad77ae1f464ce5440c80f27a6a1241d71.png)
+
+```text
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+FELIZ ANO NOVO A TODOS E PRINCIPALMENTE AO MELHOR GESTOR E FUTURO DIRETOR DE TODA EMPRESA TIMI…
+MEU AMIGO E SEMPRE COMPANHEIRO THEODORO 🍺
+
+sandrafelix, [2026.12.30 21:25]
+0.16
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+[ Foto ]
+
+Edgar Afonso, [2026.12.30 21:25]
+[ Foto ]
+
+Richar, [2026.12.30 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ad08918599da58b783d851d1e14a17081c51bb8e60c6b794240f17d479af2cc.png)
+[Contexto 2](../../assets/originals/beb94cffd54f7f269cf89cc5bf3b9a07414e494681f71bbd0b8619fa2c10c0c2.png)
+[Contexto 3](../../assets/originals/10f9180c13e595f5556bd972035caafa41059fc6270a73211f7948a284f7cf4a.png)
+[Contexto 4](../../assets/originals/16ad50a89a74d0145d206716521ceb2ae1156051d6e92ae2f03533b13af73637.png)
+[Contexto 5](../../assets/originals/65d406137d46189bc56b0b5d5e76ecff77326f473aa25d98e99bd7190ba1a146.png)
+[Contexto 6](../../assets/originals/09ec7074b08ff174e7532b8d1beaff5529e9cb1066afd68153d534b6bf4d31b8.png)
+[Contexto 7](../../assets/originals/15613eaf23454192bd8273cf07710b2e25fee839356bff190cfa9160132cc071.png)
+[Contexto 8](../../assets/originals/025ea84db22922ce4b419d030e9fa643d5bd52df33981ff6dc5ac803e4decb96.png)
+[Contexto 9](../../assets/originals/f892839ef4272958311daf9c0eba00dad77ae1f464ce5440c80f27a6a1241d71.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/650b4f006a57cdfe0a2ac442464c97fa033d162489ad080359f918ee51d87c75.png)
+
+```text
+Ligia, [2026.12.30 21:24]
+0.9
+
+Ana Pardal, [2026.12.30 21:25]
+0.47
+
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+silvia marcelino, [2026.12.30 21:25]
+0.19
+
+Maria Anjos, [2026.12.30 21:25]
+obrigada Theodore , 0,97
+
+Aliona, [2026.12.30 21:25]
+0.17
+
+empty, [2026.12.30 21:25]
+0.29
+
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+FELIZ ANO NOVO A TODOS E PRINCIPALMENTE AO MELHOR GESTOR E FUTURO DIRETOR DE TODA EMPRESA TIMI…
+MEU AMIGO E SEMPRE COMPANHEIRO THEODORO 🍺
+
+sandrafelix, [2026.12.30 21:25]
+0.16
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c594de3480575d22ee6df8a50c55c93a753f3114f90389f3230b3bce9690b343.png)
+[Contexto 2](../../assets/originals/35c26a6b461ae063934418a0994d228eb9b889c2046962efc319b1b902d58367.png)
+[Contexto 3](../../assets/originals/f4b82a6b49b59a2bc2d252319254dcb67f07fa861ef3f775b8bec3ab261a6a52.png)
+[Contexto 4](../../assets/originals/b44afa3c2f6834aae4b0c89903b59e658c7da734f2e038de60de14a00e5c1b87.png)
+[Contexto 5](../../assets/originals/d9737cceb5f8f30ec62911cec2f5f2dc1fcf4d109c97fd5f7238f08e46f78a05.png)
+[Contexto 6](../../assets/originals/3d38e164668588ae2fcb95498c8a016c84d3659c9b727c330380a197472e2ada.png)
+[Contexto 7](../../assets/originals/cb02c351da364dffb0e7335b08a0f625638ef2f6f08fbd3a16f69ed565751914.png)
+[Contexto 8](../../assets/originals/650b4f006a57cdfe0a2ac442464c97fa033d162489ad080359f918ee51d87c75.png)
+
