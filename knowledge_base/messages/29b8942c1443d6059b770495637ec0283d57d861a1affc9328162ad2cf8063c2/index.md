@@ -1517,3 +1517,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/29152abc507a715fbd2274cdb03f615dc7068b10948660bfc07e129cd6e48a25.png)
 [Contexto 8](../../assets/originals/1e6b25d5820576d21536502cedd34d0e04a3911a7b34b79bbf89b15bc1044adf.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b0a561ea455aab448e3305bbb0d942b72f1f24a2acdad90e28b3475eb26d4f2d.png)
+
+```text
+Miguel, [2026.12.30 15:06]
+[ Foto ]
+
+Miguel, [2026.12.30 15:06]
+ontem recebi com sucesso um levantamento da timi mall e queria agradecer há timi e ao meu gestor James por tudo que tem feito por mim 🫂
+
+empty, [2026.12.30 15:06]
+👏👏👏👏
+
+larissa, [2026.12.30 15:15]
+O meu nome é Larissa e hoje inscrevi-me num desafio de equipa proposto pelo meu gestor.
+
+Acredito que, com um objetivo e ação, posso definitivamente alcançá-lo.
+
+Tamanho da Equipa: 16 pessoas
+Objetivo do Desafio: Aumentar a equipa para 40 pessoas
+Duração do Desafio: 20 dias
+Recompensa do Desafio: 2000 USDT
+Desafio Bónus: Recompensa de 500 USDT ao atingir 50% do tamanho da equipa em compras no TIMI-MALL, recompensa de 1000 USDT ao atingir 100%
+
+Espero concluir o desafio e receber a recompensa através das minhas ações, e espero também liderar a equipa para que progridamos e cresçamos juntos.
+
+Paulo formiga, [2026.12.30 15:19]
+alguem m ajuda a entrar na timi mal
+
+Rui Lopes, [2026.12.30 15:29]
+Podes tentar usar estes três links
+timiykq.com
+timicsn.com
+timidsw.com
+
+Hernâni, [2026.12.30 15:41]
+[ Foto ]
+
+empty, [2026.12.30 15:42]
+Sou a Bárbara.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 12 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 38 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+
+Salvador, [2026.12.30 15:45]
+[ Foto ]
+
+Paulo formiga, [2026.12.30 15:51]
+nao tem app
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e6b25d5820576d21536502cedd34d0e04a3911a7b34b79bbf89b15bc1044adf.png)
+[Contexto 2](../../assets/originals/31e4dc69abd3040535d6b8aacdfb55bf7c1b1e136783a7ca414011a5519d628c.png)
+[Contexto 3](../../assets/originals/144d6981a8349cf0e2dfc5bb3a35442430d02a23da954bea289212956cac6bb4.png)
+[Contexto 4](../../assets/originals/983a37cbe1b930d2d49a5d57b8688e74deed35aac664212ef0c44018708c910c.png)
+[Contexto 5](../../assets/originals/947b661c598a459a8e2e243ae913cb988bedec0cc1290335ef295bde1f4b6785.png)
+[Contexto 6](../../assets/originals/d459fc5e6a24e036c005139e2020ab2b8acb4c4d06388e40addb31c26e14c955.png)
+[Contexto 7](../../assets/originals/eb29cc24b0eb452d785eb516b75e56dc84a14db3288be7a8d11fc8e537d6d736.png)
+[Contexto 8](../../assets/originals/b0a561ea455aab448e3305bbb0d942b72f1f24a2acdad90e28b3475eb26d4f2d.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c158a7d37e9873854c9ff3d49a50cef3467c9ddf4f3edfd6df644a0984342eae.png)
+
+```text
+empty, [2026.12.30 14:52]
+[ Vídeo ]
+
+empty, [2026.12.30 14:52]
+[ Foto ]
+
+empty, [2026.12.30 14:52]
+Olá sou o Hugo Valério 
+Hoje quero partilhar convosco mais um comprovativo de levantamento, no valor de 616,52 €, realizado no dia 29/12/2026.
+Desde que entrei na TIMI, tenho acompanhado os meus resultados e os meus levantamentos. Quero partilhar convosco a minha experiência: até hoje, não tive nenhum pagamento em falta.
+No meu caso, depois de solicitar um levantamento na TIMI, o dinheiro tem entrado na minha conta bancária dentro de um prazo de até 72 horas. É esta a experiência que tenho tido e que posso testemunhar através dos meus comprovativos.
+Não partilho isto para convencer ninguém apenas com palavras, mas para mostrar a minha experiência através de registos concretos.
+Sei que muitos parceiros novos chegam com dúvidas, receios e perguntas. É perfeitamente normal! Ninguém deve avançar sem primeiro compreender como funciona, conhecer as condições e esclarecer todas as suas dúvidas.
+Mas também vos digo uma coisa: não fiquem apenas pelas dúvidas. Procurem informação, participem nas reuniões, façam perguntas, acompanhem os vossos colegas e analisem os resultados com espírito crítico.
+Eu próprio comecei com receios e fui aprendendo passo a passo. Hoje sou Agente Nível 2, tenho mais de 30 parceiros na minha equipa e continuo a trabalhar para alcançar o nível seguinte.
+Quero que todos tenham oportunidade de aprender, evoluir e alcançar os seus próprios objetivos, sempre com responsabilidade e sem dar passos maiores do que as suas possibilidades.
+Uma equipa forte constrói-se com transparência, entreajuda, responsabilidade e trabalho.
+Não quero que acreditem apenas naquilo que digo. Quero que procurem conhecer, confirmar e tirar as vossas próprias conclusões
+Vamos continuar a crescer, aprender e trabalhar juntos!
+
+Salvador, [2026.12.30 15:06]
+[ Foto ]
+
+Miguel, [2026.12.30 15:06]
+[ Foto ]
+
+Miguel, [2026.12.30 15:06]
+ontem recebi com sucesso um levantamento da timi mall e queria agradecer há timi e ao meu gestor James por tudo que tem feito por mim 🫂
+
+empty, [2026.12.30 15:06]
+👏👏👏👏
+
+larissa, [2026.12.30 15:15]
+O meu nome é Larissa e hoje inscrevi-me num desafio de equipa proposto pelo meu gestor.
+
+Acredito que, com um objetivo e ação, posso definitivamente alcançá-lo.
+
+Tamanho da Equipa: 16 pessoas
+Objetivo do Desafio: Aumentar a equipa para 40 pessoas
+Duração do Desafio: 20 dias
+Recompensa do Desafio: 2000 USDT
+Desafio Bónus: Recompensa de 500 USDT ao atingir 50% do tamanho da equipa em compras no TIMI-MALL, recompensa de 1000 USDT ao atingir 100%
+
+Espero concluir o desafio e receber a recompensa através das minhas ações, e espero também liderar a equipa para que progridamos e cresçamos juntos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9e3201d007d65378ee29345f05d6a0767cb8a1939a7aacbc7f0f8f6763c3cf8.png)
+[Contexto 2](../../assets/originals/44e55b8f6276d001e82c122a168bd4113a38bc9d043784dd4970bc358e2af81e.png)
+[Contexto 3](../../assets/originals/9802c9bcdac044d721fd2e6b059b05786754f9f2ca1a9104febfe571d2140976.png)
+[Contexto 4](../../assets/originals/f202883967d24d9fa2fb143d2950b76b8bbc8fefd8810b36af2da5bcaa6b526f.png)
+[Contexto 5](../../assets/originals/99e741b2d8cf9ecc872bf9933d03e789852417dde3384debd2907cbca5055ad3.png)
+[Contexto 6](../../assets/originals/062f140b3f8a69b722e5e8226ab61502a22f027cad29f2ff9d91d41586d994a5.png)
+[Contexto 7](../../assets/originals/caba63c8b3b5874a9e2d7321d356c9339048c97aff1910280ca849265c3e8b6a.png)
+[Contexto 8](../../assets/originals/c158a7d37e9873854c9ff3d49a50cef3467c9ddf4f3edfd6df644a0984342eae.png)
+
