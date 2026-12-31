@@ -1908,3 +1908,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2361a5ed28cf02aad96be9aee3135ec68e9f1669f8d245de9bedff563c1360e.png)
 [Contexto 8](../../assets/originals/a8560a473e4950088e3c464573492ee9cafd421407896481ecbfdd4954d4ef6b.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/9b48b3b2f9af21ed63d621caed62c0064b04ba2c20b5ff77d69a0e2b50aca3cd.png)
+
+```text
+empty, [2026.12.30 16:29]
+[ Arquivo : 20261227_203101.mp4 ]
+
+Raquel Raimundo, [2026.12.30 16:31]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.30 16:31]
+[ Foto ]
+
+TIMI, [2026.12.30 16:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:38]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+Raquel Raimundo, [2026.12.30 16:53]
+Hoje 30 de Dezembro, mais um dia em outro povoado de Moçambique 🇲🇿, foi realizado mais uma refeição para as crianças, gratidão a empresa TIMI por ter me ajudado nessa missão humanitária e solidária na África.
+Obrigado ao Diretor Jonathan e meu Gestor Alexey por todo apoio.
+Juntos somos mais forte família TIMI 🤝
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c66d143660863f134007bfd964da6234a2079934f4baf5fc7becb69d3908edd7.png)
+[Contexto 2](../../assets/originals/39590701a3184d0cf1af97ce997116706122770ccadf9012150ea7f12e2d506c.png)
+[Contexto 3](../../assets/originals/6999e72aa243f7c714863363903d92ba25294719bf556034b663206ad2f739b1.png)
+[Contexto 4](../../assets/originals/fd7fe0e6f898095190247da1b6c6f3d59c58786609995aee03cecb5968ec84a1.png)
+[Contexto 5](../../assets/originals/04c71082cd1362b333eaf7205ce133748a0e6865f935042c166d2ccfdcd0fcfd.png)
+[Contexto 6](../../assets/originals/5ec132c08f85fe614b6c43e69387382a1efc5ba5bbd0ffecff7b8cda6a05e70c.png)
+[Contexto 7](../../assets/originals/98db3f5d1b75bbccac4c2f330e644103dbbf84120cc09ac2fb832d90ca326665.png)
+[Contexto 8](../../assets/originals/9b48b3b2f9af21ed63d621caed62c0064b04ba2c20b5ff77d69a0e2b50aca3cd.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/9f4d4d162c2e23ce837069b394af3293058dfc5f1a15171534d00d3a4a22845b.png)
+
+```text
+empty, [2026.12.30 16:21]
+[ Foto ]
+
+empty, [2026.12.30 16:23]
+Sou a Sirlene.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 8 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 42 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+
+TIMI, [2026.12.30 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:25]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+empty, [2026.12.30 16:25]
+[ Foto ]
+
+empty, [2026.12.30 16:26]
+James Vick o grande vencedor!
+
+empty, [2026.12.30 16:26]
+[ Foto ]
+
+empty, [2026.12.30 16:29]
+[ Arquivo : 20261227_203101.mp4 ]
+
+empty, [2026.12.30 16:29]
+[ Arquivo : 20261227_203101.mp4 ]
+
+Raquel Raimundo, [2026.12.30 16:31]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.30 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b48b3b2f9af21ed63d621caed62c0064b04ba2c20b5ff77d69a0e2b50aca3cd.png)
+[Contexto 2](../../assets/originals/ad0f928f9b152af8fcf3f6a5d788b2b5f037a559f885e039bf5b25804a5f75f4.png)
+[Contexto 3](../../assets/originals/f89588f6e297a42c966f954daaef0a1916d9557dbbd0f04870a9cd46f096658b.png)
+[Contexto 4](../../assets/originals/c878de02230482994b7acbfff8027e7464e323ef197b955bff39bb98e728ca88.png)
+[Contexto 5](../../assets/originals/e41b9c70ce9f04bce46c89233561b6e1402bc789b826fc261c59aa48b4ff5e3d.png)
+[Contexto 6](../../assets/originals/1b751480ce5ab6a7f3c796a7fa8b930bb41809b65d6914da9c8008cdf11e0ce0.png)
+[Contexto 7](../../assets/originals/8466ac3696bbc9c4549bcb0c33254e4b92f87e31e701f3e331d97cf21ad0d905.png)
+[Contexto 8](../../assets/originals/9f4d4d162c2e23ce837069b394af3293058dfc5f1a15171534d00d3a4a22845b.png)
+
