@@ -295,3 +295,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5fcfd9514eb96c92075200fef5a1e5ee2f79bd41c2884dccc2227e5bfc7dbb6.png)
 [Contexto 8](../../assets/originals/6a2fc2f768a0230603723f9ca2bb3c687b5298b4110e448324ce39c4be27b992.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/c91e292b6ec1b1e5038e67f4b053dd5d3457acd7a64531077197b0db7fe24890.png)
+
+```text
+Sandra sousa, [2026.12.30 20:39]
+Olá a todos! Sou a Sandra.
+
+Consegui recrutar o meu quinto membro e fui promovida a Elite S de nível 1! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Elite S de nível 1.
+
+🎁 As recompensas incluem a comissão de recrutamento, o prémio de promoção a agente e o prémio de equipa Elite S.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gestor Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.30 20:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:39]
+⏰⏰⏰ Caros parceiros, atenção: esta ronda de compras tinha um total de 100 vagas e já está esgotada.
+
+Os produtos de benefícios de rebuçados de leite desta edição tinham um total de 1200 vagas e, até hoje, já foram todos esgotados.
+
+Fátima, [2026.12.30 20:41]
+Isto não é justo: os meus fundos já foram depositados na conta da loja TIMI e agora não consigo comprar. Estou muito triste; pode ajudar-me a comprar?
+
+Natasha, [2026.12.30 20:42]
+Não pode culpar os outros por este problema, porque este grupo lembra todos os dias que é preciso preparar os fundos com antecedência para não perder o período de compra. Será que o seu líder de equipa não lhe disse isso?
+
+Arnaud, [2026.12.30 20:43]
+Boa noite a todos
+Sou o José Carlos Agente nível 1
+Ontem recebi mais saque na minha conta com sucesso.
+Agradeço a TIMI e ao meu gestor James Vick
+
+Arnaud, [2026.12.30 20:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:45]
+Não fique triste; compreendo os seus sentimentos. Mas, neste momento, as vagas da compra por tempo limitado já terminaram e também não posso ajudá-lo. Agora só precisa de acompanhar as informações do grupo e aguardar; quando houver novos benefícios, irei notificar todos. Ou também pode consultar outros produtos atuais da loja TIMI: depois de comprar, começará a receber rendimentos a partir de amanhã e, no final do ciclo, poderá levantar os fundos livremente.
+
+diogo.31, [2026.12.30 20:46]
+Alguém me pode ajudar a 3 dias que tento sacar o meu dinheiro na timi mall e não consigo
+
+empty, [2026.12.30 20:46]
+[ Foto ]
+
+empty, [2026.12.30 20:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb363b3c805699571c78c471cbf01a9cb8f2b233e8c71dc07300075c9b88e395.png)
+[Contexto 2](../../assets/originals/2e7b164d864d3b5af2ef0e4f6942a73eb3468dde52be9c012cbd67883961141f.png)
+[Contexto 3](../../assets/originals/b542f6991de6fd28f40b7e16d8002d32007207dab4632e84e83708529f4b138e.png)
+[Contexto 4](../../assets/originals/b7a243b09d505b17d5dd71b8359db605af1efb49abebd22c6e3f672938365f9b.png)
+[Contexto 5](../../assets/originals/7b35b534258a2699c41bc700a56a6c1797157a5c8a178940ee80f3ab23d1c496.png)
+[Contexto 6](../../assets/originals/7bc5e952d24dd25a77a7fa6460afe1afc423da0d6d58f5a3d82767bd45dba670.png)
+[Contexto 7](../../assets/originals/b784ab097b6425e80cdea50cacbf05f4dfaeb36800e879f7ff567ce39ceebbab.png)
+[Contexto 8](../../assets/originals/c91e292b6ec1b1e5038e67f4b053dd5d3457acd7a64531077197b0db7fe24890.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/b4176806ea927482bf26ddc115f6a6936be19c145a8c9e402c6cfd3f12e64dee.png)
+
+```text
+empty, [2026.12.30 20:29]
+[ Foto ]
+
+empty, [2026.12.30 20:29]
+Deu certo
+
+Manuel, [2026.12.30 20:31]
+[ Foto ]
+
+Manuel, [2026.12.30 20:31]
+Agradeço a ajuda do administrador; consegui ajudar com sucesso 3 parceiros a comprar o pacote de boas-vindas para novos membros.
+
+empty, [2026.12.30 20:35]
+[ Foto ]
+
+empty, [2026.12.30 20:35]
+[ Foto ]
+
+empty, [2026.12.30 20:35]
+Mais um saque concluído com sucesso.
+Obrigada TIMI 🙏🏻❤️
+Obrigada James 🙏🏻❤️
+
+Camila, [2026.12.30 20:36]
+Peço ao administrador que me diga por que razão não consigo comprar.
+
+Fátima, [2026.12.30 20:37]
+Introduzi a palavra-passe de transação, mas não consegui concluir a compra. Haverá algum problema?
+
+Sandra sousa, [2026.12.30 20:39]
+Olá a todos! Sou a Sandra.
+
+Consegui recrutar o meu quinto membro e fui promovida a Elite S de nível 1! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Elite S de nível 1.
+
+🎁 As recompensas incluem a comissão de recrutamento, o prémio de promoção a agente e o prémio de equipa Elite S.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gestor Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.30 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c91e292b6ec1b1e5038e67f4b053dd5d3457acd7a64531077197b0db7fe24890.png)
+[Contexto 2](../../assets/originals/320789df19eb2250395baeeb2d9fcc6f7e3b15b209916f35f903e71fa26fc9cb.png)
+[Contexto 3](../../assets/originals/6a5f3b2068bdea8fb532a8adf23db0ef87c57b515cabe5378c54e7c77a5916d8.png)
+[Contexto 4](../../assets/originals/b01b9f48a7e3edf684dfb354b9b762f31d8f9a035f2ee21cd26d3bccabb96e4b.png)
+[Contexto 5](../../assets/originals/6381624c8a9f72aef4dc24348ee8cc8a7d435425c8a0bae21d26a7c0c1b3c589.png)
+[Contexto 6](../../assets/originals/7be71b369b80ee50552574320d08001a493cb80b4cb20d3893fdd854bfc23701.png)
+[Contexto 7](../../assets/originals/605f052d4847b04375e930ca468c0aad5b1885e6c682f73204fbbf860d2581cb.png)
+[Contexto 8](../../assets/originals/b4176806ea927482bf26ddc115f6a6936be19c145a8c9e402c6cfd3f12e64dee.png)
+
