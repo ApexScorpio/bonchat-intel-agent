@@ -4344,3 +4344,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ce8303c02e8f3f30999e0fbe209fec289b197301fa59fc2b66af9c9488709c7a.png)
 [Contexto 8](../../assets/originals/bf3f1a25ef33b414f2ccea39f92243d0ef0b9e181630d99f96850832e3a27cf4.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/32f0474a3d96e195aa9d8c00684a0b6ce5f412412f68e51b4f0fa414d73e24c0.png)
+
+```text
+Ribeiro, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Arthur, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adrianamaria, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+criptomilionario, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gabriel, [2026.12.30 21:39]
+[ Foto ]
+
+CZ, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Lucineide, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Leonor, [2026.12.30 21:39]
+Bom ano  2027 seja  de conhecimento  e conquistas
+
+mariocosta, [2026.12.30 21:39]
+FELIZ ANO DE 2027
+
+Pereira, [2026.12.30 21:39]
+faço parte da equipe do Alexey. 
+ao despedir -me de 2026,entrarei em 2027 com força , alegria, confiança e determinação para alcançar o sucesso. obrigada Timi
+
+IA, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+nelson, [2026.12.30 21:39]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 💪👏👏👏
+
+Thailla, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf3f1a25ef33b414f2ccea39f92243d0ef0b9e181630d99f96850832e3a27cf4.png)
+[Contexto 2](../../assets/originals/1157ae85a8678abfe439e9657cd77dd29b1c548c7a2e2089de8e9c6c7829a536.png)
+[Contexto 3](../../assets/originals/0d229e37dd374c5daa8112df3065a90d3a94696331b5e42a40c744f1cb7332cc.png)
+[Contexto 4](../../assets/originals/887cc047b2be6dae007d9d46c205e3bb7fbe61270d0f6f2149271f9301dfc694.png)
+[Contexto 5](../../assets/originals/358b9c5f316548cc7ec36dfc08f62b78317406a8bf84f1eee718be6d844a6eb7.png)
+[Contexto 6](../../assets/originals/907062d2b462b4dd99a36d7b0dea26d9318c8c15d6bb1bfcb7bd2e5a992a6843.png)
+[Contexto 7](../../assets/originals/a7b11cac404644512281153263f4f4100ccaad3ded082784dad607c69aa97997.png)
+[Contexto 8](../../assets/originals/32f0474a3d96e195aa9d8c00684a0b6ce5f412412f68e51b4f0fa414d73e24c0.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/2b955c4524b269b110bbec63f5bad1c7243fed2c11dd7b04eae0f56a279970f7.png)
+
+```text
+Ana Silva, [2026.12.30 21:38]
+[ Foto ]
+
+João Morrão, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Thais, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.😍
+
+Cris, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marco, [2026.12.30 21:38]
+Faço parte da equipa de James Vick 💪💪
+
+Netinho, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ribeiro, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Arthur, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adrianamaria, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+criptomilionario, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gabriel, [2026.12.30 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32f0474a3d96e195aa9d8c00684a0b6ce5f412412f68e51b4f0fa414d73e24c0.png)
+[Contexto 2](../../assets/originals/737445f3144a62abeda8908ffbde281daf706c8f071b14a58cb6d57f5775a593.png)
+[Contexto 3](../../assets/originals/f70df109991726bfc7a588dca3d425b3ef8dd3674764a9ad2ede3bf2cb9c61bd.png)
+[Contexto 4](../../assets/originals/1ccae685f6ba77f5cc7b664e6a88f3f7c7e25259e34f0173a556343eccc12d66.png)
+[Contexto 5](../../assets/originals/8a2442a0433620c1cd483bb7e10add5d8480d3591c3828a12ea4a1d7cd398e84.png)
+[Contexto 6](../../assets/originals/85d207b14e7f5b04572ba661df6d5081399666f712e1d2820effe6b53d2faafd.png)
+[Contexto 7](../../assets/originals/ce3fe6664fdb65380e6ad855b5815cc5adbe723c336b9a51e829b3086276f4e8.png)
+[Contexto 8](../../assets/originals/ed658878685ac6d0c4bcc3622888b05d7251387c2f0b8a592aa9245114a5c969.png)
+[Contexto 9](../../assets/originals/2b955c4524b269b110bbec63f5bad1c7243fed2c11dd7b04eae0f56a279970f7.png)
+
