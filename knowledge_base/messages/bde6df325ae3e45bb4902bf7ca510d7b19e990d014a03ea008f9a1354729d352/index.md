@@ -9063,3 +9063,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9a4503fcaf2a1bbff1fafe651e5f41025c9ac3aa9cc3999e8ad713655197abc.png)
 [Contexto 8](../../assets/originals/464b0e0d1b6c7eccc02ebda19e408d9fbf828186864d201e2f26379d0ec4349e.png)
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/0f3c438a4c0907786a97adf64f61ce3379977327dcec9ea65dfa5fd942a8f176.png)
+
+```text
+Natalia, [2026.12.30 11:26]
+[ Foto ]
+
+Isabel, [2026.12.30 11:26]
+Bom dia alguém pode enviar o código de pass de hoje??
+
+Natalia, [2026.12.30 11:26]
+Se alguém estava preocupado com os feriados e com a possibilidade do dinheiro não ser sacado, aqui está a prova de que o dinheiro chegou.
+
+Alex Novais, [2026.12.30 11:27]
+684654
+
+Silva, [2026.12.30 11:27]
+[ Foto ]
+
+Edgar, [2026.12.30 11:27]
+684654
+
+Rosi Soares, [2026.12.30 11:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a1b48905415e455e08bf9adb6d4b1bbf7f904c58c9902d98a71978eef1d7c98.png)
+[Contexto 2](../../assets/originals/a1987fbc7a0c0e989e27f8e602c12c88de47e9ba3f77d6e4934fe7ad633095d2.png)
+[Contexto 3](../../assets/originals/d319624b1fecc6f16de018ca803c04e2da6400b39b4f365928254870220496f2.png)
+[Contexto 4](../../assets/originals/ecd4e2b0e75eb2ee9a5ef131bd3f31d93b7d448e440b11bd290f5cde78998a58.png)
+[Contexto 5](../../assets/originals/92911689bc40d1636052313cca63200e336b1dcf3753d17169032fd3a0377365.png)
+[Contexto 6](../../assets/originals/7bf2ee83ee2de820cb7b4fe6a581ee949b14cbe4dc9352a9aee683248dff676c.png)
+[Contexto 7](../../assets/originals/158baba08358ade166ffdd186a69443ddc2742a94789004fdc7d9ff62d156a8b.png)
+[Contexto 8](../../assets/originals/0f3c438a4c0907786a97adf64f61ce3379977327dcec9ea65dfa5fd942a8f176.png)
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/d5e4302e54fe89d3d7d50832d3fc7c8c40c1673dcbc4a67ebccd19cc047afc3a.png)
+
+```text
+elsacosta, [2026.12.30 11:25]
+[ Foto ]
+
+Alda Tomaz, [2026.12.30 11:25]
+👌
+
+Natalia, [2026.12.30 11:26]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 11:26]
+obrigado pelo reunião
+
+Natalia, [2026.12.30 11:26]
+[ Foto ]
+
+Isabel, [2026.12.30 11:26]
+Bom dia alguém pode enviar o código de pass de hoje??
+
+Natalia, [2026.12.30 11:26]
+Se alguém estava preocupado com os feriados e com a possibilidade do dinheiro não ser sacado, aqui está a prova de que o dinheiro chegou.
+
+Alex Novais, [2026.12.30 11:27]
+684654
+
+Silva, [2026.12.30 11:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f3c438a4c0907786a97adf64f61ce3379977327dcec9ea65dfa5fd942a8f176.png)
+[Contexto 2](../../assets/originals/0e07902b8a7c663df736eb13391c9f3d1ba06e749653b90a6cb423fd4d546598.png)
+[Contexto 3](../../assets/originals/09163b9289f154ea6c424ff923a3a49bcf227fed94698c783b347cf45a75f425.png)
+[Contexto 4](../../assets/originals/09b1168b8ae3db9959e71f3ea3e6f00500e3df46cd16ca1f1d955569ffd26de7.png)
+[Contexto 5](../../assets/originals/a17ebabae3c474466e7b99123092ef75b111bf8bba2d0c5d7c3248c19a56ac84.png)
+[Contexto 6](../../assets/originals/6bf7d5362e4a5d2325db54f38a9044f22295953588da8fc700d3979b04e38ae4.png)
+[Contexto 7](../../assets/originals/0528ccc5e64407aea535c2939364b4ce69096133841e77c70e3964635a35ddac.png)
+[Contexto 8](../../assets/originals/d5e4302e54fe89d3d7d50832d3fc7c8c40c1673dcbc4a67ebccd19cc047afc3a.png)
+
