@@ -12215,3 +12215,55 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ab9c8c73f750c351411c65e2171bfbc0e36577f6edeb4f41b2f33d742a14f817.png)
 [Contexto 8](../../assets/originals/27a5497b3894cc84f3bac7d78270a101c09a2f5bf7be806c5502f33e5823131c.png)
 
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/e96938d0ee994eed3ed8f0053f777e031c1474e8ef4b88afc629e3fc1f352abd.png)
+
+```text
+Denis Cabral, [2026.12.30 11:14]
+A seguir, a empresa também vai fazer um balanço e distinguir os melhores desempenhos deste ano. Quer seja na gestão de equipas, na expansão de mercado ou no desempenho individual, esperamos que todos se esforcem por conquistar o seu próprio reconhecimento.
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+Prémio anual de Melhor Gestor: 400.000 USDT (número de vagas a definir)
+Prémio anual de Melhor Iniciativa: 20.000 USDT (3 lugares, recomendação do gestor)
+Prémio anual de Melhor Equipa: 8.000 USDT (5 lugares, recomendação do gestor)
+Prémio anual de Melhor Agente: 2.000 USDT (20 lugares, recomendação do gestor)
+Prémio anual de Melhor Líder MALL: 1.000 USDT (30 lugares, recomendação do gestor)
+
+Denis Cabral, [2026.12.30 11:14]
+O ano novo está quase a chegar. Espero que todos definam os objetivos com antecedência e não fiquem só à espera de oportunidades criem-nas vocês mesmos
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+Mais uma coisa: não se esqueçam da atual campanha de experiência do equipamento T4. É uma boa oportunidade para os novos amigos conhecerem a TIMI, experimentarem o equipamento e ficarem a par do modelo de cooperação.
+
+Denis Cabral, [2026.12.30 11:14]
+Podem aproveitar esta campanha para convidar amigos próximos a participar e, através da experiência prática, dar-lhes a conhecer melhor a TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Não fiquem sempre a lamentar só depois de a campanha acabar. A oportunidade está à frente de todos, o que conta é se estão dispostos a agir
+
+Marques, [2026.12.30 11:14]
+👍
+
+Denis Cabral, [2026.12.30 11:14]
+Da última vez, o benefício de experiência T4 que a empresa ofereceu ajudou muitos amigos a agarrar esta oportunidade, e aproveitaram-na para entrar na TIMI e também para ganhar um rendimento extra e comprar presentes para a família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27a5497b3894cc84f3bac7d78270a101c09a2f5bf7be806c5502f33e5823131c.png)
+[Contexto 2](../../assets/originals/3ed5aae6d66c00c5d154db5df518d18dd217bdc89fa1c3bf58b9943a0d1bbe9b.png)
+[Contexto 3](../../assets/originals/3372dd6f8e0ae3203d56726e4ce17276fc02819752f860aa4f02fbc888641d57.png)
+[Contexto 4](../../assets/originals/de11ad55febd90a96956a238d5ab05c14c164b859b3169a509cb92f3905e12db.png)
+[Contexto 5](../../assets/originals/a0a276979aad38f25420b27dc6cf9e8bebd7891f382c7f87259a06c1bf17428a.png)
+[Contexto 6](../../assets/originals/9fc1ff3f0f85eb33e92c3b4ba43afadd4fedca82682e94964c32403ffdb9b5f2.png)
+[Contexto 7](../../assets/originals/d1c7097db25b6a93f9b72d9f955a3e85f4ef6be5eecca1846002a34294780ed9.png)
+[Contexto 8](../../assets/originals/f84eaeeff5f874ba195c43b62f0c615c1a4cc560beb9f5d9aa0948907d60b7ee.png)
+[Contexto 9](../../assets/originals/149597b41a920fcf67b868582a68b37f1ac0faf54c0aee2e6cc0368168fbebfe.png)
+[Contexto 10](../../assets/originals/e96938d0ee994eed3ed8f0053f777e031c1474e8ef4b88afc629e3fc1f352abd.png)
+
