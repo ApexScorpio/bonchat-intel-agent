@@ -8220,3 +8220,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e61f38c0b467113f9ddcfea85f5b8bb6d26ece4596791ebab0637bf1da0472d.png)
 [Contexto 8](../../assets/originals/3a99c353a181748be078e1e7f0d49515ea9bcbc12a34fbed0cc60bfa222dd723.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/cb5ab2bf40c09c861ac9141f0ffc1f79215058b77abb0f56d830fe4f353fba8d.png)
+
+```text
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+
+ana martins, [2026.12.30 19:35]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos fantásticos sobre a TIMI Na minha live vais poder aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI
+
+📌 Horário da live: 30 de dezembro de 2026 (quarta-feira) 19h30 - 20h30
+
+Link da live: https://www.youtube.com/live/mCpx6gMxwsY?is=68bobMfcBIwp3YIn
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.30 19:35]
+2026 está quase a chegar ao fim. Vamos levar connosco as experiências e as conquistas deste ano e receber um 2027 ainda mais cheio de esperança! Obrigado a todos.
+
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+
+Amadeu, [2026.12.30 19:36]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.30 19:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 19:39]
+🚨🚨🚨 Caros parceiros, atenção: faltam 20 minutos para o início da última compra por tempo limitado dos produtos promocionais da TIMI Mall.
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a99c353a181748be078e1e7f0d49515ea9bcbc12a34fbed0cc60bfa222dd723.png)
+[Contexto 2](../../assets/originals/88efc30dcac5997ab2b5d0bcc6839e27cbaa2688981e19c0fd73c0f33b6062dc.png)
+[Contexto 3](../../assets/originals/0a3f754ba4ddb456fd31e3fbf7851eb537dd2ea368dada840f7ac4a3260dfa70.png)
+[Contexto 4](../../assets/originals/a924dafe551d1d24d96861c95105e2123e05485036a145c4b72a67741a247949.png)
+[Contexto 5](../../assets/originals/2f2a20acf2068b3eb6527f740ac55992a7961ba00bf1fd75361c522f78b649b9.png)
+[Contexto 6](../../assets/originals/6cdf59015b7edb5fefa29d8fc6355cd1646d8f3d95b321641ac427e9a2c738e3.png)
+[Contexto 7](../../assets/originals/5a2523d39b3c3f9d6a0e2183c5d1d1f1b54fd95dc3015557dfdb1396c0647cab.png)
+[Contexto 8](../../assets/originals/cb5ab2bf40c09c861ac9141f0ffc1f79215058b77abb0f56d830fe4f353fba8d.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/b8396af9de710c3502cbeaba3ccc51a0398b913f5add99dea8292787305f1606.png)
+
+```text
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+
+ana martins, [2026.12.30 19:35]
+Mais um lembrete: amanhã à noite, às 20:00 (hora de Portugal), o Jonathan vai realizar a reunião de fim de ano no grupo NO.08
+
+ana martins, [2026.12.30 19:35]
+Espero que todos organizem bem o tempo e participem a horas. Na reunião vamos falar da orientação para o novo ano, dos objetivos de rendimento e do crescimento futuro da equipa. Espero que participem com atenção e encontrem aí a orientação que se adequa a vocês.
+
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+
+ana martins, [2026.12.30 19:35]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos fantásticos sobre a TIMI Na minha live vais poder aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI
+
+📌 Horário da live: 30 de dezembro de 2026 (quarta-feira) 19h30 - 20h30
+
+Link da live: https://www.youtube.com/live/mCpx6gMxwsY?is=68bobMfcBIwp3YIn
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.30 19:35]
+2026 está quase a chegar ao fim. Vamos levar connosco as experiências e as conquistas deste ano e receber um 2027 ainda mais cheio de esperança! Obrigado a todos.
+
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb5ab2bf40c09c861ac9141f0ffc1f79215058b77abb0f56d830fe4f353fba8d.png)
+[Contexto 2](../../assets/originals/715ed931e8268d00f34d95296a73d6a59545276ffca74740cc8526cc73dec9e6.png)
+[Contexto 3](../../assets/originals/ab7074404a3d2993f4b614512e2dafbe1364efd160412fe3e8587db5c8125854.png)
+[Contexto 4](../../assets/originals/4793ff73ee81cc3e1d94ec624842334b36341646b3d6b9a7ba6b6b6ff34fa1ca.png)
+[Contexto 5](../../assets/originals/8527cd9791507a04790f59a2fd60868dc9351ea40abfd426ce8fc87513c94892.png)
+[Contexto 6](../../assets/originals/0195a2568f6052d30c3af3c4f59d68ef6d20537e401a8430a7b07dd65cc30dc5.png)
+[Contexto 7](../../assets/originals/93b13fa716a4338f9d43fe15bb48a0ec23a750ff8fb74dce4cc25f9e9119f05f.png)
+[Contexto 8](../../assets/originals/2ce0f60ea99f653392fb83e79c7d3e567c0ac7a62e85f26f8fb1d5575939b7b9.png)
+[Contexto 9](../../assets/originals/b8396af9de710c3502cbeaba3ccc51a0398b913f5add99dea8292787305f1606.png)
+
