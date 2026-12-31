@@ -1820,3 +1820,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c524f024c91d48772bf1315ed4e10b70d13ab133442d86a667b65277af1c944f.png)
 [Contexto 8](../../assets/originals/81f9ed63014cd329ddfa2be8cb11bf2f7a87d66a9e4f2f2b73559db62b2e2c1e.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/59557c56bcbe597f0148c16aa891ee03d3dd410f1fcddc3305a0b25e9ea3f472.png)
+
+```text
+Nilza Batista, [2026.12.30 21:29]
+Meu desejo para 2027 e ter meu filho ao meu lado estamos muitos anos sem si ver
+
+empty, [2026.12.30 21:29]
+bom ano para todas
+
+ligiapaulo, [2026.12.30 21:29]
+Feliz Ano Novo 🎆🎉
+
+Paula, [2026.12.30 21:29]
+olá a todos
+
+João Neto, [2026.12.30 21:29]
+feliz ano novo para todos vocês !! obrigado Theodore !!
+
+Arlete, [2026.12.30 21:29]
+Meu desejo para 2027 e ter meu filho ao meu lado estamos muitos anos sem si ver
+
+Gonçalo, [2026.12.30 21:30]
+, bom dia ao
+
+Getúlio Pescada, [2026.12.30 21:30]
+Feliz Ano Novo
+
+Paula, [2026.12.30 21:30]
+Feliz ano novo 2027
+
+Luisa, [2026.12.30 21:30]
+feliz ano a tudos
+
+empty, [2026.12.30 21:30]
+feliz ano novo a TIMI
+
+Aliona, [2026.12.30 21:30]
+Por fim, desejo a todos os parceiros da TIMI e às suas famílias paz, saúde e felicidade em 2027, harmonia familiar, amor no coração e esperança na vida!
+
+Bruna Mendes, [2026.12.30 21:30]
+Feliz ano novo
+
+empty, [2026.12.30 21:30]
+meu desejo é comprar minha casa própria,é meu arrependimento é não ter terminado a minha faculdade.
+
+Paula, [2026.12.30 21:30]
+olá
+
+Tatss, [2026.12.30 21:30]
+Feliz ano novo!
+
+Lopes, [2026.12.30 21:30]
+feliz ano novo
+
+empty, [2026.12.30 21:30]
+obrigado pela reunião
+
+empty, [2026.12.30 21:30]
+feliz ano novo
+
+jesus, [2026.12.30 21:31]
+em que grupo
+
+empty, [2026.12.30 21:31]
+No menu principal, onde diz “código de resgate”
+
+Neusa, [2026.12.30 21:31]
+meu desejo è ter uma casa propia e dar melhor conforto ao meu filho e ter uma vida saudavel com meus
+
+Jose Balbino, [2026.12.30 21:31]
+Um BIG 2027 para todos!
+
+nuñez, [2026.12.30 21:31]
+Feliz Ano novo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81f9ed63014cd329ddfa2be8cb11bf2f7a87d66a9e4f2f2b73559db62b2e2c1e.png)
+[Contexto 2](../../assets/originals/8f81eec784cf58cd93a9e77f6c7461928724f4295c6b19363bb8636f17da62f4.png)
+[Contexto 3](../../assets/originals/f3287d5052359e25c1548dc17b2fff57e592fd423f8863fee3d77b1b7ab015eb.png)
+[Contexto 4](../../assets/originals/f159f9a87e031f60c41a907971f33e1b4e670e761f1757d7d9a3038ca1d3b329.png)
+[Contexto 5](../../assets/originals/ed414243a113938d1eab9cad26bfae83073fdfb4539a155024aff2d80e14e090.png)
+[Contexto 6](../../assets/originals/720a821c63b8d9bcfcb4f719d4824fb296aaba5f4c63a3f9bb403c2224d99852.png)
+[Contexto 7](../../assets/originals/030c4b135999ad8c37db07eacf778ffd45dbb9586944a0e3d91872fa601b8436.png)
+[Contexto 8](../../assets/originals/59557c56bcbe597f0148c16aa891ee03d3dd410f1fcddc3305a0b25e9ea3f472.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/e533aee2073d1c24fc2ca74e29594f76fc9c9ecbca25cd1187851fac58fe165f.png)
+
+```text
+empty, [2026.12.30 21:29]
+[ Foto ]
+
+Lana, [2026.12.30 21:29]
+🥰
+
+jesus, [2026.12.30 21:29]
+boa noite qual é o código?
+
+empty, [2026.12.30 21:29]
+[ Foto ]
+
+Avelina Cobn8, [2026.12.30 21:29]
+🙏🙏🙏🙏🙏
+
+Nilza Batista, [2026.12.30 21:29]
+Meu desejo para 2027 e ter meu filho ao meu lado estamos muitos anos sem si ver
+
+empty, [2026.12.30 21:29]
+bom ano para todas
+
+ligiapaulo, [2026.12.30 21:29]
+Feliz Ano Novo 🎆🎉
+
+Paula, [2026.12.30 21:29]
+olá a todos
+
+João Neto, [2026.12.30 21:29]
+feliz ano novo para todos vocês !! obrigado Theodore !!
+
+Arlete, [2026.12.30 21:29]
+Meu desejo para 2027 e ter meu filho ao meu lado estamos muitos anos sem si ver
+
+Gonçalo, [2026.12.30 21:30]
+, bom dia ao
+
+Getúlio Pescada, [2026.12.30 21:30]
+Feliz Ano Novo
+
+Paula, [2026.12.30 21:30]
+Feliz ano novo 2027
+
+Luisa, [2026.12.30 21:30]
+feliz ano a tudos
+
+empty, [2026.12.30 21:30]
+feliz ano novo a TIMI
+
+Aliona, [2026.12.30 21:30]
+Por fim, desejo a todos os parceiros da TIMI e às suas famílias paz, saúde e felicidade em 2027, harmonia familiar, amor no coração e esperança na vida!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59557c56bcbe597f0148c16aa891ee03d3dd410f1fcddc3305a0b25e9ea3f472.png)
+[Contexto 2](../../assets/originals/4bf0832c2b4f2de148dcefde0142ceb2880afda468cd7cc8212941cc7001042a.png)
+[Contexto 3](../../assets/originals/842f9c185287e8402a4995ddec0ab8458ea76815784d8007eeadc66b233e22b2.png)
+[Contexto 4](../../assets/originals/84bade307e3bf89d6c2b9750670f22d9eeba985901b8bf368342d6f3446b3f4e.png)
+[Contexto 5](../../assets/originals/f9c9e9ea995f1974e03c7cca2f358abc5c55510a2e2229bc1ea6ffeb6a854eac.png)
+[Contexto 6](../../assets/originals/2588663d57481b728b991965a2eba478d43f5e817c2b8a26ad18d9a61c2a56ec.png)
+[Contexto 7](../../assets/originals/5753b90097a4e8eaf966b77a0db5ff7537aba7b4211058e9af51ba1cdd142c8d.png)
+[Contexto 8](../../assets/originals/e533aee2073d1c24fc2ca74e29594f76fc9c9ecbca25cd1187851fac58fe165f.png)
+
