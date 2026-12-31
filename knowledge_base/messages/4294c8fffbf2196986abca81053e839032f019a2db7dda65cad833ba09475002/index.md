@@ -12267,3 +12267,134 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/149597b41a920fcf67b868582a68b37f1ac0faf54c0aee2e6cc0368168fbebfe.png)
 [Contexto 10](../../assets/originals/e96938d0ee994eed3ed8f0053f777e031c1474e8ef4b88afc629e3fc1f352abd.png)
 
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/b50c5c8f8dce03d13d9c9bec368cda89d1d42fcfd8ecbe341df9a0489c1e22d0.png)
+
+```text
+Mário costa, [2026.12.30 11:12]
+primeiro tem uma pequena intenção e logo após vem o código
+
+Mário costa, [2026.12.30 11:12]
+ok
+
+Carolina, [2026.12.30 11:12]
+bom dia qual é o codigo de hoje?
+
+thays maya, [2026.12.30 11:13]
+A TIMI é uma empresa incentivadora, que me motiva a crescer, a aprender e a ajudar outras pessoas a acreditarem nelas também.
+Já recebi recompensas e prémios 🥰
+
+Mário costa, [2026.12.30 11:14]
+aq ninguém lê as mensagens não, fogo
+
+João Olívio, [2026.12.30 11:14]
+bom dia amigo
+
+Emanuel Q, [2026.12.30 11:14]
+Bom dia família TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Bom dia a todos os parceiros!
+
+Denis Cabral, [2026.12.30 11:14]
+2026 está quase a acabar e, olhando para trás, foi um ano em que a TIMI fez bastantes progressos tanto em Portugal como no Brasil
+
+Denis Cabral, [2026.12.30 11:14]
+Desde o início do marketing até aos parceiros que não param de crescer, passando pelos centros de experiência e pelos eventos presenciais que foram arrancando aos poucos, tudo isto só foi possível graças ao esforço e à persistência de cada parceiro
+
+Denis Cabral, [2026.12.30 11:14]
+A seguir, a empresa também vai fazer um balanço e distinguir os melhores desempenhos deste ano. Quer seja na gestão de equipas, na expansão de mercado ou no desempenho individual, esperamos que todos se esforcem por conquistar o seu próprio reconhecimento.
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+Prémio anual de Melhor Gestor: 400.000 USDT (número de vagas a definir)
+Prémio anual de Melhor Iniciativa: 20.000 USDT (3 lugares, recomendação do gestor)
+Prémio anual de Melhor Equipa: 8.000 USDT (5 lugares, recomendação do gestor)
+Prémio anual de Melhor Agente: 2.000 USDT (20 lugares, recomendação do gestor)
+Prémio anual de Melhor Líder MALL: 1.000 USDT (30 lugares, recomendação do gestor)
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e96938d0ee994eed3ed8f0053f777e031c1474e8ef4b88afc629e3fc1f352abd.png)
+[Contexto 2](../../assets/originals/9444f34dc01dac89b4ac9dbbea7983d2aef245e7b4571d63cbce5ff4738895b6.png)
+[Contexto 3](../../assets/originals/951d8b9c895eb568a71093e50a879d66c193d5deb8e0d4b8f6196060cbea7ca6.png)
+[Contexto 4](../../assets/originals/a56302ad80b151ad60e5d61ef1a2c31b6ea61f2b7bfa8f133dc43900fc46c618.png)
+[Contexto 5](../../assets/originals/9cd2f5f4df96efe4072a6ad855732e37d1fe6ff695f724b9fc99916f007e7c0b.png)
+[Contexto 6](../../assets/originals/802edd1da434afd46bb2228e3f20b437d1ea9d150841fcca6ac6edb47d199903.png)
+[Contexto 7](../../assets/originals/2abafe5235b734ca74eec12017f70c720b6032a33390fb107686d044d63a11b0.png)
+[Contexto 8](../../assets/originals/b50c5c8f8dce03d13d9c9bec368cda89d1d42fcfd8ecbe341df9a0489c1e22d0.png)
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/96c44bbc9e997f0987a7f4ac9a0dc38f1f5e7094b4d60f803fe69c43b9759f03.png)
+
+```text
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+rosa, [2026.12.30 11:08]
+bom dia
+
+Adrielle, [2026.12.30 11:08]
+Bom dia
+
+Mário costa, [2026.12.30 11:08]
+aff
+
+lucio, [2026.12.30 11:09]
+bom dia
+
+Marques, [2026.12.30 11:11]
+Bom dia, o código para rolar é às 11h? ainda ninguém colocou aqui certo?
+
+Mário costa, [2026.12.30 11:11]
+nao
+
+Mário costa, [2026.12.30 11:12]
+primeiro tem uma pequena intenção e logo após vem o código
+
+Mário costa, [2026.12.30 11:12]
+ok
+
+Carolina, [2026.12.30 11:12]
+bom dia qual é o codigo de hoje?
+
+thays maya, [2026.12.30 11:13]
+A TIMI é uma empresa incentivadora, que me motiva a crescer, a aprender e a ajudar outras pessoas a acreditarem nelas também.
+Já recebi recompensas e prémios 🥰
+
+Mário costa, [2026.12.30 11:14]
+aq ninguém lê as mensagens não, fogo
+
+João Olívio, [2026.12.30 11:14]
+bom dia amigo
+
+Emanuel Q, [2026.12.30 11:14]
+Bom dia família TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Bom dia a todos os parceiros!
+
+Denis Cabral, [2026.12.30 11:14]
+2026 está quase a acabar e, olhando para trás, foi um ano em que a TIMI fez bastantes progressos tanto em Portugal como no Brasil
+
+Denis Cabral, [2026.12.30 11:14]
+Desde o início do marketing até aos parceiros que não param de crescer, passando pelos centros de experiência e pelos eventos presenciais que foram arrancando aos poucos, tudo isto só foi possível graças ao esforço e à persistência de cada parceiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b50c5c8f8dce03d13d9c9bec368cda89d1d42fcfd8ecbe341df9a0489c1e22d0.png)
+[Contexto 2](../../assets/originals/ccccf0e50a8b380ac9770f5606e3d8cdd223245d04daf14c7dc12f4f96c4a260.png)
+[Contexto 3](../../assets/originals/52e0b97f0fc2b18637e060e2f3ecbaae310a733ce4312cf8dcb14e4c661df65d.png)
+[Contexto 4](../../assets/originals/a2f56989c4123f35fab010ad920362a8eab3339c64128711ddf607ec84ed268e.png)
+[Contexto 5](../../assets/originals/afcc6719217128b8ebbc9aff9e1360303d9c5b960383a72c10058c0790ea2ccd.png)
+[Contexto 6](../../assets/originals/56ac5c8eeabb304b09be13aff31b45f5fa244ec24eeb0f6fd947fa551a8683ea.png)
+[Contexto 7](../../assets/originals/97e46a8b66eb8bef94e85c0ba12d7bd88d64cbf5b695b723a180ab5a58dac547.png)
+[Contexto 8](../../assets/originals/96c44bbc9e997f0987a7f4ac9a0dc38f1f5e7094b4d60f803fe69c43b9759f03.png)
+
