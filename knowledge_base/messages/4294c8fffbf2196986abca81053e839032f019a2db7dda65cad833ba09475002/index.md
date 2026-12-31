@@ -11510,3 +11510,97 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6454d884019da6b05376df5d2d9a2abc27f3414c26a83ff1a6209a7d24b84612.png)
 [Contexto 9](../../assets/originals/a7ce01dadd8e5c095f009bb33073f561824edb50bfb782ce95c4cc9e0f3a8314.png)
 
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/d4e847a6e858f2b0ecb7f03a845cfd290d303dc23664f6bb7313089c8f715059.png)
+
+```text
+Ferr.:, [2026.12.30 11:51]
+[ Foto ]
+
+Ferr.:, [2026.12.30 11:51]
+[ Vídeo ]
+
+So, [2026.12.30 11:51]
+[ Foto ]
+
+So, [2026.12.30 11:52]
+A recompensa da comissão de convite já está na minha conta TIMI. Obrigado à TIMI e ao meu gestor. Vou ao sorteio.
+
+TIMI, [2026.12.30 11:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:55]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+So, [2026.12.30 11:58]
+[ Vídeo ]
+
+So, [2026.12.30 11:58]
+Sou a So e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7ce01dadd8e5c095f009bb33073f561824edb50bfb782ce95c4cc9e0f3a8314.png)
+[Contexto 2](../../assets/originals/f8ac86b9412c672be800637e6b0b1e50930c5c99b60334f831d9b0b7f2d36b22.png)
+[Contexto 3](../../assets/originals/b50911cad28ab2d5c27b3cf22b5340644d96c8744a3d104fee8f7a2d1cb09423.png)
+[Contexto 4](../../assets/originals/7458a634de76964dc34687f9ffab9224e6fb846d66e0e68ad86e47295228ca5e.png)
+[Contexto 5](../../assets/originals/0a4f5d72774cfddad64292f78a3fb905d039113de9ad46624d4824a17d7a3fc4.png)
+[Contexto 6](../../assets/originals/0b182345336c8e293a17c9cfc7470ee5f4a85b3a7a89ba79bd373a63c1fb3580.png)
+[Contexto 7](../../assets/originals/c21abe79fb73bb9833ba23a31dc71975d29fe82b7cdf4d59d66249a4967b9a24.png)
+[Contexto 8](../../assets/originals/d4e847a6e858f2b0ecb7f03a845cfd290d303dc23664f6bb7313089c8f715059.png)
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/f97f247493e287407a1074e184c58a060acdbe9cc0a8e310da96d96e11fe6320.png)
+
+```text
+Mikael, [2026.12.30 11:46]
+[ Arquivo : 20261230_114557.jpg ]
+
+Mikael, [2026.12.30 11:47]
+partilho a minha retirada com a devida entrada na conta, depois das ferias. Obrigado Theodore 🙏💪
+
+bruno silva, [2026.12.30 11:48]
+Olá
+
+Ediney007, [2026.12.30 11:48]
+bom dia
+
+So, [2026.12.30 11:49]
+[ Foto ]
+
+MORETTO, [2026.12.30 11:50]
+Oi pessoal qual código de viagem de hoje?
+
+Ferr.:, [2026.12.30 11:51]
+[ Foto ]
+
+Ferr.:, [2026.12.30 11:51]
+[ Vídeo ]
+
+So, [2026.12.30 11:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfe501a0905bfe4ad0d3e7d18823fff3f124a9c974a8130ddea9c7419c98a0bb.png)
+[Contexto 2](../../assets/originals/2f14dcca6bae806b59c53946b840f19c8a22d1570d841e4ca20e8c0b49592301.png)
+[Contexto 3](../../assets/originals/3ddafb1810a7edbd0037d0dc8d778b5f7c00fd9463f0452fcfabdeb79d43fae3.png)
+[Contexto 4](../../assets/originals/e2f97545426d0cd278f961cfa833854b7362b80bf21d5edfb424bd004181cf46.png)
+[Contexto 5](../../assets/originals/a0456f196a45c5e5ac9e9c242dbf509afab8ccfdbe3717889e8ddfdc2f01676f.png)
+[Contexto 6](../../assets/originals/dea1e7cbd3403aaf1393a56f6702b6b270f144560e195608755069bd7e434d84.png)
+[Contexto 7](../../assets/originals/9c8f7f9f7532f4ab18643f2c658e1394f16fc0d5abe40de21e61e9be105ad404.png)
+[Contexto 8](../../assets/originals/f97f247493e287407a1074e184c58a060acdbe9cc0a8e310da96d96e11fe6320.png)
+
