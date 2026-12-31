@@ -9665,3 +9665,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/abcfc629664a2a3f5e4b6107443babc3491b1775b29b452bd04722f0724e094f.png)
 [Contexto 8](../../assets/originals/0bccfe8d03159ea1803e99b6752d050dcf641e941296720d4ddf1464b43679ee.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/c5488dd18b6084bba47235fbd4235042bccfa0b7f243aa0bde9e72b406c387ad.png)
+
+```text
+Teresa, [2026.12.30 16:29]
+O meu amigo está quase a começar a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. 😊
+
+TIMI, [2026.12.30 16:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:38]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+Algarve, [2026.12.30 16:44]
+[ Foto ]
+
+TIMI, [2026.12.30 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:57]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+bruno silva, [2026.12.30 16:58]
+Olá
+
+Carla, [2026.12.30 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bccfe8d03159ea1803e99b6752d050dcf641e941296720d4ddf1464b43679ee.png)
+[Contexto 2](../../assets/originals/17a3e6ba247a03cd9ac10c6d8ceb391974c54117acba192b9490a9b564235da7.png)
+[Contexto 3](../../assets/originals/f2a3b17ae88a6c21d89c5782828ff5f57656e36e4851dce74709ad4a020cf7a6.png)
+[Contexto 4](../../assets/originals/ebfb8b42abcab485467c879785142faa93af469072eb0afcd27cb2d6f481391b.png)
+[Contexto 5](../../assets/originals/870676824fd4989ba5e40825d39049376654c6690e7f7daabb52fd933e13924b.png)
+[Contexto 6](../../assets/originals/7b78167900d0c325db0ed85e4cf553009a4a9dfaeb134bd44f2201d67d0238fa.png)
+[Contexto 7](../../assets/originals/71e03ced34f58df3452888e0c07ea42b1907e62a30b9250b819989a0956ccf39.png)
+[Contexto 8](../../assets/originals/c5488dd18b6084bba47235fbd4235042bccfa0b7f243aa0bde9e72b406c387ad.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/5790eec3b15bde05e965d69abee71c3a138bae854fcfece860331fdf3d55f3c3.png)
+
+```text
+Ferr.:, [2026.12.30 16:27]
+[ Foto ]
+
+Teresa, [2026.12.30 16:28]
+[ Foto ]
+
+Teresa, [2026.12.30 16:29]
+O meu amigo está quase a começar a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. 😊
+
+TIMI, [2026.12.30 16:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:38]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+Algarve, [2026.12.30 16:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5488dd18b6084bba47235fbd4235042bccfa0b7f243aa0bde9e72b406c387ad.png)
+[Contexto 2](../../assets/originals/ba057bbe58380b35e6fee5a5d7298df2164ae55da1549b989e72a65d9c8c6d3b.png)
+[Contexto 3](../../assets/originals/6b4f493fa285ecafa41afbb557b1cb48070790700a8a52a937fd73eac2b7e2e2.png)
+[Contexto 4](../../assets/originals/6f79e251ab15db4835439fde5ad7af911ece0577cfed5afed8d0bf1a11b59f6b.png)
+[Contexto 5](../../assets/originals/6bfba0611dc21a75e1329591a4655bb0da79755a9b057e9a62441850dffb9718.png)
+[Contexto 6](../../assets/originals/50349b29cd774be09ce2dfe3c5817d7e1777783f8567d94cc55170fb285b6bd3.png)
+[Contexto 7](../../assets/originals/fce4c41dd8fce62db2b126205fbab5a1cd7981e00fe5aaa83446d5c56caeb25a.png)
+[Contexto 8](../../assets/originals/5790eec3b15bde05e965d69abee71c3a138bae854fcfece860331fdf3d55f3c3.png)
+
