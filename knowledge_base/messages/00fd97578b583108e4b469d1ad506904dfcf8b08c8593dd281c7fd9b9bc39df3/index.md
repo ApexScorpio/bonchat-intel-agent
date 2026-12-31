@@ -9884,3 +9884,78 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/98916b0c636259da8bfe2e1c4e30e9f53437a038ce1ca3e94d87ae6386419d85.png)
 [Contexto 9](../../assets/originals/32aa589d4d8df4db8653b1674bc1c549b8342aa5e086ca97744200f9aff9d868.png)
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/7f9c0e57dcc4d05ce0e0a3e878a0338668d46bba2d34d71c314987adffad8bbd.png)
+
+```text
+Denis Cabral, [2026.12.30 10:45]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:45]
+Obrigado TIMI ganhei um cupão de desconto de 10% através do sorteio
+
+Inacio, [2026.12.30 10:45]
+bom dia e boas entradas 2027
+
+TIMI, [2026.12.30 10:47]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 10:47]
+[ Foto ]
+
+TIMI, [2026.12.30 10:47]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32aa589d4d8df4db8653b1674bc1c549b8342aa5e086ca97744200f9aff9d868.png)
+[Contexto 2](../../assets/originals/0e5b8da0164a8f4100f7d179ba82c8743c30e54966e7e5fde6344d59a597aa23.png)
+[Contexto 3](../../assets/originals/41f1e690d1159ad43f2bb00bf9c5a1ecfd1a94e0443e03b805700eaa75da6c06.png)
+[Contexto 4](../../assets/originals/97ac63b52fc5df92883dab0dc01f0024bda26199e86c7e99c698ae351278516a.png)
+[Contexto 5](../../assets/originals/a2cb2c630acd5ef561dcec577554e7288e339d9e8c764982bfe24fad72e0101e.png)
+[Contexto 6](../../assets/originals/5ef11819548a481a9cb9a4bdefbb844b1fad722ec664f62398f52e0e88099ae3.png)
+[Contexto 7](../../assets/originals/d315534a072a69a5c56711b0d4477812876bdbf7ae1d858bb08ca757ae271359.png)
+[Contexto 8](../../assets/originals/7f9c0e57dcc4d05ce0e0a3e878a0338668d46bba2d34d71c314987adffad8bbd.png)
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/486ba9207ee8e4a744ced143f71130e64e8f726a2e3f9fdea71148e5cbd86245.png)
+
+```text
+Gênero da Cruz, [2026.12.30 10:44]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:44]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 10:45]
+[ Foto ]
+
+Luís Cardoso, [2026.12.30 10:45]
+Obrigado TIMI ganhei um cupão de desconto de 10% através do sorteio
+
+Inacio, [2026.12.30 10:45]
+bom dia e boas entradas 2027
+
+TIMI, [2026.12.30 10:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b6857ec474390aad33a5e7feeaf0721fa4cc876614dc8cf736b5d8647a77847.png)
+[Contexto 2](../../assets/originals/2bb8533a727087b8a24061df140b12d0b4d3ae748e43c7c7fc9339cb21d7b96a.png)
+[Contexto 3](../../assets/originals/4706e63cb011f3ea375109e44f0e05fcf0c383fcfd98ffc9ea4cd6a30fecafd6.png)
+[Contexto 4](../../assets/originals/2d3a604f5b92a5e874e5616739ded3484fe81e390f603ffa39eef4aae8f21ba1.png)
+[Contexto 5](../../assets/originals/2540b11006a23659c90373e2e5b4d82d545440255e338bbaf3b41302e7ad21dc.png)
+[Contexto 6](../../assets/originals/f5d3cf33b9d2e0ece6c4646a2fec7886a17e872e6a4ac2a582301de70247ff3c.png)
+[Contexto 7](../../assets/originals/f242c41eba9c5e4ef37c9859ae57848bb03fbaf8521990d8150a69d73a06360b.png)
+[Contexto 8](../../assets/originals/486ba9207ee8e4a744ced143f71130e64e8f726a2e3f9fdea71148e5cbd86245.png)
+
