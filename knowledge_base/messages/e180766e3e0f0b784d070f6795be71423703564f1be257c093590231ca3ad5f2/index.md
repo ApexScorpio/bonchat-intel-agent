@@ -750,3 +750,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2c1458b2811b80592f843c2b743149e809be92c35dffbc9852c109c42f632acf.png)
 [Contexto 8](../../assets/originals/6c4f87493ea39b8f7f66e21dbcf158f88e01f4e7eb2c6720447f611189083dda.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6bd7267b3c3e3a79553c000a94975a5c2a22117fc6d779c48dbac04d46085cf5.png)
+
+```text
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+frances, [2026.12.30 22:23]
+[ Foto ]
+
+Aline, [2026.12.30 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd76612cae5dcfec998b241200ec6e9f977da6525d3c42f4214b8cbc8291f324.png)
+[Contexto 2](../../assets/originals/d0aab516bf214f52408e088de853c4ac25d2bfbac46f409ab9d3bda71dc7b3a4.png)
+[Contexto 3](../../assets/originals/e7ad459d98bfc9674c663a61334901231f3d3ef865c85a9ce950b3787d23a1a8.png)
+[Contexto 4](../../assets/originals/7fb5d57d6c8a387d55d0d7b1bbfed9a48e0767d8fdc577d77b5a358ccd60eeee.png)
+[Contexto 5](../../assets/originals/acbdeb87e74b10de15934f6f8e32056f4f5239bc4aa3490afa33030a85b8bb87.png)
+[Contexto 6](../../assets/originals/ff26945be2f6ee2cc95ccf4df81755ff4c93621cc6d7b010860b72862bb03346.png)
+[Contexto 7](../../assets/originals/95e09c5bcda5b33b284971aadd9747e5d65704d77344cf53fb6c3951b5873c05.png)
+[Contexto 8](../../assets/originals/6bd7267b3c3e3a79553c000a94975a5c2a22117fc6d779c48dbac04d46085cf5.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+
+```text
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+[ Foto ]
+
+Rivane, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8da4332dc66cf8afd4bfc64365c5223615598bbde7081d272854ffe5adc79c96.png)
+[Contexto 2](../../assets/originals/b911a697713e05fad41c07f6431022ffb00c2ec2e6da27a828ca410c6bd0badc.png)
+[Contexto 3](../../assets/originals/56c24ed5ce950087c6b861d1086cbf7fcfb8afd037abbab6cc6972e2ec1df2ca.png)
+[Contexto 4](../../assets/originals/602316e3ebc649df98f5828f5dd205bd92691a08e061ce9089d6f3ca20b9ff4f.png)
+[Contexto 5](../../assets/originals/7bc53761bfacada51f414419ad8dabf544620492cb64b14a372a30fa92a09346.png)
+[Contexto 6](../../assets/originals/84adb10652804056140b0d1061aa805457e53f79ec007b96c01c6cbdf2fb7d83.png)
+[Contexto 7](../../assets/originals/8f802e52b6d99361066f141380ba55cf8a53f8e3b5fd0e200c6a8765a0f62b2d.png)
+[Contexto 8](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+
