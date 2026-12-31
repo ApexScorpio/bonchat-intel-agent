@@ -420,3 +420,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/605f052d4847b04375e930ca468c0aad5b1885e6c682f73204fbbf860d2581cb.png)
 [Contexto 8](../../assets/originals/b4176806ea927482bf26ddc115f6a6936be19c145a8c9e402c6cfd3f12e64dee.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f151a33db404926320b1265ac2841a3ec6db3e22b4cc016f9bcece96b9dd94f0.png)
+
+```text
+empty, [2026.12.30 20:25]
+[ Foto ]
+
+empty, [2026.12.30 20:25]
+Não dá
+
+TIMI Mall — Administrador, [2026.12.30 20:25]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+empty, [2026.12.30 20:26]
+Ok
+
+TIMI Mall — Administrador, [2026.12.30 20:26]
+É realmente um excelente líder de equipa.
+
+empty, [2026.12.30 20:27]
+Eli não responde
+
+empty, [2026.12.30 20:27]
+Eu quero muito comprar
+
+empty, [2026.12.30 20:27]
+Ajuda eu pfv gente
+
+empty, [2026.12.30 20:27]
+Pfv
+
+empty, [2026.12.30 20:28]
+[ Foto ]
+
+empty, [2026.12.30 20:28]
+Pfv gente
+
+TIMI Mall — Administrador, [2026.12.30 20:28]
+Por favor, verifique o assistente da loja do seu gerente e as suas mensagens.
+
+empty, [2026.12.30 20:28]
+Ajuda eu pfv
+
+TIMI Mall — Administrador, [2026.12.30 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:28]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 92 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+empty, [2026.12.30 20:29]
+[ Foto ]
+
+empty, [2026.12.30 20:29]
+Deu certo
+
+Manuel, [2026.12.30 20:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c01191afe40a9b7234cbfa381741281002b2196b8c0f922d6c75e90472f6494c.png)
+[Contexto 2](../../assets/originals/382f275ee1477aee032b734689b00d7d88aab1470aec52927ce0c7a2b1229ab6.png)
+[Contexto 3](../../assets/originals/ac712a1a3694c3a65bc485c82d8fe4e3e12c98c91318703193f9091766996f02.png)
+[Contexto 4](../../assets/originals/7da339c3845e3d345537c70535c2fe145c1aec0c307e374750eb05d72f0bc4ce.png)
+[Contexto 5](../../assets/originals/7faf401be42346261dacfc8906306940b9cf15be0f15f2f8f04c66a164de2f81.png)
+[Contexto 6](../../assets/originals/d0a27f8a3110f5402a748bcdad8c3653a3ddc3de849b2275a43e84a6f47a00a0.png)
+[Contexto 7](../../assets/originals/e55cca6589da7ac0ad070017463888dfcf083bbef4f15e8201b2d8b2047ad320.png)
+[Contexto 8](../../assets/originals/f151a33db404926320b1265ac2841a3ec6db3e22b4cc016f9bcece96b9dd94f0.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8da9a95b67b352ee17e26bf8a92950ec703f3813a6b2bbe8f3682f318f7900fc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 20:22]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 80 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+empty, [2026.12.30 20:23]
+Eu não consigo
+
+empty, [2026.12.30 20:23]
+[ Foto ]
+
+empty, [2026.12.30 20:24]
+[ Foto ]
+
+empty, [2026.12.30 20:24]
+Ajuda eu pfv
+
+Manuel, [2026.12.30 20:24]
+[ Foto ]
+
+Manuel, [2026.12.30 20:24]
+Ajudou o segundo membro da equipa a comprar; há ainda um parceiro que se esqueceu da palavra-passe de transação e estou a contactar o gerente para o ajudar a resolver a palavra-passe.
+
+empty, [2026.12.30 20:24]
+À senha
+
+empty, [2026.12.30 20:24]
+Pfv ajuda eu
+
+empty, [2026.12.30 20:25]
+[ Foto ]
+
+empty, [2026.12.30 20:25]
+Não dá
+
+TIMI Mall — Administrador, [2026.12.30 20:25]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+empty, [2026.12.30 20:26]
+Ok
+
+TIMI Mall — Administrador, [2026.12.30 20:26]
+É realmente um excelente líder de equipa.
+
+empty, [2026.12.30 20:27]
+Eli não responde
+
+empty, [2026.12.30 20:27]
+Eu quero muito comprar
+
+empty, [2026.12.30 20:27]
+Ajuda eu pfv gente
+
+empty, [2026.12.30 20:27]
+Pfv
+
+empty, [2026.12.30 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f151a33db404926320b1265ac2841a3ec6db3e22b4cc016f9bcece96b9dd94f0.png)
+[Contexto 2](../../assets/originals/290759b2d9bf5a8e221e5fb542ced799686a4081d076b0b08a0f65e430a73d80.png)
+[Contexto 3](../../assets/originals/85d00e18b1b5658ae3a78b06f6f23d4d4d719f124ee113e4886ac1b67a7cd303.png)
+[Contexto 4](../../assets/originals/56d7b01938b266af5a2d4dcda1fa7e316eb93a8bec92c67b0ef2db7f6afe1c60.png)
+[Contexto 5](../../assets/originals/d989ed377d9c408cbfc4e35718123a8885759d12ce59d42e85e97317f5e8345f.png)
+[Contexto 6](../../assets/originals/66d8e694d144886420e8b32392e0f76c915cd40909e689435b52feb163646e9b.png)
+[Contexto 7](../../assets/originals/74666b9c481f3e7eac20ac939d31d9d4791b0aa34c48a0d3933ecfbab74ade1e.png)
+[Contexto 8](../../assets/originals/8da9a95b67b352ee17e26bf8a92950ec703f3813a6b2bbe8f3682f318f7900fc.png)
+
