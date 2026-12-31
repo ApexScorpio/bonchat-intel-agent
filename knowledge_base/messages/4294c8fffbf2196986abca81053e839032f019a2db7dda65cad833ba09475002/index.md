@@ -6877,3 +6877,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfbe11edd7ef1fb028936111e0e75a7343d478b7b3bac0cd7977f1c53012695b.png)
 [Contexto 8](../../assets/originals/ecd029bbaeba9d328759774c70c61c67d0d41ee5bafd72e6e385dc95deaaeaca.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/2ea5a15e06da2263c8b23ad6b71b59308504d2e452c7c54b69b64711df354e9e.png)
+
+```text
+Anikk, [2026.12.30 20:49]
+[ Foto ]
+
+rego, [2026.12.30 20:49]
+Boa noite , cá estou
+
+Alexandra, [2026.12.30 20:49]
+Vou estar presente ma Reunião
+
+Rogéria mendes, [2026.12.30 20:50]
+boa noite
+
+marinho, [2026.12.30 20:50]
+[ Foto ]
+
+FabioPires, [2026.12.30 20:50]
+Boa noite
+
+valderci, [2026.12.30 20:50]
+Olá a Todos ❤️
+
+Paulo Ramalho, [2026.12.30 20:50]
+presente
+
+Fatima Carvalho, [2026.12.30 20:50]
+[ Arquivo : PHOTO-2026-12-30-13-35-20.jpg ]
+
+Vady, [2026.12.30 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecd029bbaeba9d328759774c70c61c67d0d41ee5bafd72e6e385dc95deaaeaca.png)
+[Contexto 2](../../assets/originals/1a8132bd125bbee7d70240075ee602a81e15d35822414d59a0e1372d666f9537.png)
+[Contexto 3](../../assets/originals/f3d2eef8d0a3db64858ec9b0c805a5fbcf5b0bf723d7626cec0a4bc24eab6e17.png)
+[Contexto 4](../../assets/originals/49fdddcfadb9544a8f575ebcfda20fc0abd4d250e2734410186c0bc7e4ff5b31.png)
+[Contexto 5](../../assets/originals/0b151993e044e5c28b198f0d3b6e3478cf3e70d47abf88e8af16014ed855cbc6.png)
+[Contexto 6](../../assets/originals/3212522ac6870e2fe2bf6c5a9af063b2ff289cb303864627b3fa0d9de57f66a6.png)
+[Contexto 7](../../assets/originals/5415cc35ea6bc15cb4fa5223d227cd57f970111d55e1f57b737787ad777ba729.png)
+[Contexto 8](../../assets/originals/2ea5a15e06da2263c8b23ad6b71b59308504d2e452c7c54b69b64711df354e9e.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/80cb361d0e5a86cd37241926eab91811bb57451c30744c9b893603baf63ba982.png)
+
+```text
+Duarte, [2026.12.30 20:49]
+[ Vídeo ]
+
+Almas, [2026.12.30 20:49]
+[ Foto ]
+
+Joel ferros, [2026.12.30 20:49]
+boa noite
+
+Adib Junior, [2026.12.30 20:49]
+Olá boa noite
+
+Denis Cabral, [2026.12.30 20:49]
+👏👏
+
+Anikk, [2026.12.30 20:49]
+[ Foto ]
+
+rego, [2026.12.30 20:49]
+Boa noite , cá estou
+
+Alexandra, [2026.12.30 20:49]
+Vou estar presente ma Reunião
+
+Rogéria mendes, [2026.12.30 20:50]
+boa noite
+
+marinho, [2026.12.30 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67c88331018b8607635365370973856f262214c3b36e7ba3906a38c3825a6e3b.png)
+[Contexto 2](../../assets/originals/275b54f0e63723dcea3e6e6c68b2c044b08ac5b3486dafdb5ee64a092f98bf2c.png)
+[Contexto 3](../../assets/originals/48991eca73097cee615eddac557e50ae0fb54a3e2173b3544e57f91c93c9c07a.png)
+[Contexto 4](../../assets/originals/ea55473ba690e6a34bd329421b107b82c7793e3bdf9284ecdcbb1291872a37ec.png)
+[Contexto 5](../../assets/originals/62caf0e374cebb5bbe41c49f8e9049f85a630b9400eebf3048777f65fb864d09.png)
+[Contexto 6](../../assets/originals/909fbd22e0f6cca3764d3c0d0f3ccc1aeeb6b90292da3af8c32c80b0e3529727.png)
+[Contexto 7](../../assets/originals/f7c1e303e470256d2864513e078b60a91cc4a6c50c2e4b976d1da55aafe575eb.png)
+[Contexto 8](../../assets/originals/80cb361d0e5a86cd37241926eab91811bb57451c30744c9b893603baf63ba982.png)
+
