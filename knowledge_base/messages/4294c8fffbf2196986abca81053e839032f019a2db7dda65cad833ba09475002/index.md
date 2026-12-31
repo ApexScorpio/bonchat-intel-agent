@@ -5225,3 +5225,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ec3642ba7e85ce8c9f39247574c533d70317e073513c8901c1089006be18188.png)
 [Contexto 8](../../assets/originals/2aa8dd2e30df6fba22153817007bc3a2cf489778f53bb4e00797c994be254274.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/0c1f59efb6542a789efae146118a7e87a4da8cdfd66fefd32bf3d94d74dbb69d.png)
+
+```text
+Brandao, [2026.12.30 20:59]
+Boa noite
+
+Domingos Sardinha, [2026.12.30 20:59]
+boa noite
+
+Martins, [2026.12.30 20:59]
+boa noite
+
+alan, [2026.12.30 20:59]
+pronto para a reunião
+
+Dias, [2026.12.30 20:59]
+boa noite
+
+Jacqueline, [2026.12.30 20:59]
+Boa noite!
+
+Frederica, [2026.12.30 20:59]
+oi oi oi
+
+Andrei Marjineanu, [2026.12.30 20:59]
+[ Foto ]
+
+MGouveia, [2026.12.30 20:59]
+Presente
+
+Aliona, [2026.12.30 21:00]
+Presente para reunião
+
+Frederica, [2026.12.30 21:00]
+boa noite a todos
+
+Lopes, [2026.12.30 21:00]
+Boa noite
+
+alan, [2026.12.30 21:00]
+[ Foto ]
+
+Carolina, [2026.12.30 21:00]
+[ Vídeo ]
+
+Neusa, [2026.12.30 21:00]
+boa moite malta
+
+claudio, [2026.12.30 21:00]
+boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2393563f696649406cb71bc5b817bc5e313a6039d1b59edb6f29a9e01e772d12.png)
+[Contexto 2](../../assets/originals/46477936c1f4db5982ce05d7f32e3a024d9e02739d3e312e5e5cda5774650ce6.png)
+[Contexto 3](../../assets/originals/d413548010ba903b870b7d4d4d841fea56f237c11b29b5e9571aacff8505604e.png)
+[Contexto 4](../../assets/originals/b32662329a3aad5fb3dd5b1a547903ef420fda0284d9e38d233ccc27579caa54.png)
+[Contexto 5](../../assets/originals/5cfcde24a31700c33cf66906a3524a28239503529dca9ac63162ac6a755b65a3.png)
+[Contexto 6](../../assets/originals/0ba5629d3ddf45fbc6990f16a4d60c51f8e022d4797870934124a6039e177d54.png)
+[Contexto 7](../../assets/originals/c71af3b1c4a5e4c4c26cb3701a0164b919e7a5f10467fa6eb44aa4baa9c8935d.png)
+[Contexto 8](../../assets/originals/0c1f59efb6542a789efae146118a7e87a4da8cdfd66fefd32bf3d94d74dbb69d.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/1e026d5a6c56e36437131234db53b1d0b143d1e5a3b716725319d3e02efbd6d8.png)
+
+```text
+Ana Mar, [2026.12.30 20:59]
+[ Foto ]
+
+Santana, [2026.12.30 20:59]
+Boa noitw
+
+Andreia, [2026.12.30 20:59]
+[ Foto ]
+
+Landeiro, [2026.12.30 20:59]
+Presente
+
+Ivonice, [2026.12.30 20:59]
+presente
+
+Brandao, [2026.12.30 20:59]
+Boa noite
+
+Domingos Sardinha, [2026.12.30 20:59]
+boa noite
+
+Martins, [2026.12.30 20:59]
+boa noite
+
+alan, [2026.12.30 20:59]
+pronto para a reunião
+
+Dias, [2026.12.30 20:59]
+boa noite
+
+Jacqueline, [2026.12.30 20:59]
+Boa noite!
+
+Frederica, [2026.12.30 20:59]
+oi oi oi
+
+Andrei Marjineanu, [2026.12.30 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c1f59efb6542a789efae146118a7e87a4da8cdfd66fefd32bf3d94d74dbb69d.png)
+[Contexto 2](../../assets/originals/35a858f85b1e81a54182ac11b2443fe4301d2b33f6ce00b768b69bc658ef8fc4.png)
+[Contexto 3](../../assets/originals/b0e3920bcc8f7943cace88287bef4da9eed466a4f84c44c38d0dfe3bf285df39.png)
+[Contexto 4](../../assets/originals/8d2549d39dbef30a67e655c4c8d354159e3eca10268ebba7ac0cc40138c0be50.png)
+[Contexto 5](../../assets/originals/9022bda42633f3d01a0978a548ed02dc904e42e2eefe3ade2d18df2331252941.png)
+[Contexto 6](../../assets/originals/9f4e4b5f67f1f1390c456d99497d9bb3636a3a752e3ae1e26fb80923b8d2eb77.png)
+[Contexto 7](../../assets/originals/f1caa73bbaf207854eddd8ab62888b8e13117fa86167edcd30e8be2788039a41.png)
+[Contexto 8](../../assets/originals/1e026d5a6c56e36437131234db53b1d0b143d1e5a3b716725319d3e02efbd6d8.png)
+
