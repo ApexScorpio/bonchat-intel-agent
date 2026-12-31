@@ -11332,3 +11332,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d73e8b3be9e6f5db54cbf1bfee9ef5cbe776acf67e8d2f3164c9819b6855d8a.png)
 [Contexto 8](../../assets/originals/291308d0b2d4f74ca525c423b56d79de961b78c22713d5adc20abe642617236b.png)
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/c28b39f3281522b509f13ae6930da52aa6ac84f049669d85e5c382cb12d81374.png)
+
+```text
+TIMI, [2026.12.30 12:09]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:09]
+❤️❤️❤️Através do conteúdo deste vídeo, todos podem aprender como ajudar-se a ganhar 2175 USDT num curto período de tempo. Depois de receberem a recompensa de 2175 USDT, o vosso rendimento mensal ficará estável em 2400 euros.
+
+Bica, [2026.12.30 12:11]
+[ Foto ]
+
+gela, [2026.12.30 12:12]
+Já ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Bica, [2026.12.30 12:12]
+Mais um levantamento com sucesso.
+Muito obrigado Timi.
+
+Anaisa Clementina, [2026.12.30 12:15]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 12:15]
+mais um levantamento com sucesso e segurança
+
+Elisa, [2026.12.30 12:22]
+Sou o Javier e hoje solicitei ao meu gestor um desafio de equipa.
+Acredito que, desde que haja objetivo e ação, é certamente possível concretizá-lo.
+
+Número de elementos da equipa: 15 pessoas
+Objetivo do desafio: desenvolver a equipa até 30 pessoas
+Duração do desafio: 7 dias
+Recompensa do desafio: 2000 USDT
+
+Espero concluir o desafio e receber a recompensa através das minhas próprias ações, e também desejo motivar a equipa a progredir e a crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/291308d0b2d4f74ca525c423b56d79de961b78c22713d5adc20abe642617236b.png)
+[Contexto 2](../../assets/originals/27af1c431210e2382fdf93d644302a0565a247e3eaaa6e5c29728c2b8bb3ca2c.png)
+[Contexto 3](../../assets/originals/7df84553955bfa61b883afc4fb480f4742b91eed4378d2db7e599428df4d0ae0.png)
+[Contexto 4](../../assets/originals/76a472b32c3ae30c304f47ed9665f35920d53f7ea58fd463b6ef6513bf868833.png)
+[Contexto 5](../../assets/originals/509777ceba61ba90b6a267912d98630fa531055de85816b9e610219d412b2fc2.png)
+[Contexto 6](../../assets/originals/7975da578fddca8022ff0705a3ccaae5495046270e6fef22169d3a1c5ca9b55b.png)
+[Contexto 7](../../assets/originals/080df8e5a0990fc8b650d073ad43f296cd089c9db38b0b543e5b0bf460e36c0f.png)
+[Contexto 8](../../assets/originals/cf5b37ea91828b8bf16440bec856c1fc06f3a127092cb0e8bfa3f2e8e461502d.png)
+[Contexto 9](../../assets/originals/c28b39f3281522b509f13ae6930da52aa6ac84f049669d85e5c382cb12d81374.png)
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/d60da2539e847f370940a655238682dd5c259fabfed5d7025ebc922ed255f1f7.png)
+
+```text
+Ferr.:, [2026.12.30 12:08]
+[ Foto ]
+
+gela, [2026.12.30 12:09]
+[ Foto ]
+
+TIMI, [2026.12.30 12:09]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:09]
+❤️❤️❤️Através do conteúdo deste vídeo, todos podem aprender como ajudar-se a ganhar 2175 USDT num curto período de tempo. Depois de receberem a recompensa de 2175 USDT, o vosso rendimento mensal ficará estável em 2400 euros.
+
+Bica, [2026.12.30 12:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c28b39f3281522b509f13ae6930da52aa6ac84f049669d85e5c382cb12d81374.png)
+[Contexto 2](../../assets/originals/2d930d9a6d6be0581d10265f20acff30413ca7273c943768a867f5233ead7ad2.png)
+[Contexto 3](../../assets/originals/a58d71bf57eac77ef77244ef93f07f1eb677400a66376221d0a6918341af53b8.png)
+[Contexto 4](../../assets/originals/2c1c1ad39126ae447be1b76185d9b4bebd207ce6eb0015b08cf5ebc647f86291.png)
+[Contexto 5](../../assets/originals/3de96de4619980c3ea1f42be972ae54af8def1699ab123972d450fab1af39b62.png)
+[Contexto 6](../../assets/originals/2e6869423902be79b6010332a83d8006ad433d3ecbd02c970c84dda338f96bd5.png)
+[Contexto 7](../../assets/originals/791aa08d5ae15597a03639ea39c566b95e51877c960ca34522930835c75739bc.png)
+[Contexto 8](../../assets/originals/d60da2539e847f370940a655238682dd5c259fabfed5d7025ebc922ed255f1f7.png)
+
