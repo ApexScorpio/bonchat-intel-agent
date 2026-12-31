@@ -1301,3 +1301,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a080476d69eeec7811ac3460846111f7fd587e852b3da0810f50aec22a041fd5.png)
 [Contexto 8](../../assets/originals/b3d882bc33669a2b02b7e4e57738d91588cfdab13d39dfa92ba72a6be90e13c6.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/bd5c994a51504a18d5a83d3c5ac45f819fae944756e1fdb175fd18da9cecfe6b.png)
+
+```text
+Túlio Vaz, [2026.12.30 16:34]
+[ Foto ]
+
+empty, [2026.12.30 16:47]
+[ Foto ]
+
+empty, [2026.12.30 16:47]
+Por confiar na Timi, comprei mais dois produtos na Timi-Mall
+
+João Dias, [2026.12.30 16:56]
+[ Foto ]
+
+empty, [2026.12.30 16:58]
+Olá
+
+empty, [2026.12.30 17:06]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 17:09]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 17:10]
+[ Vídeo ]
+
+empty, [2026.12.30 17:10]
+[ Foto ]
+
+Bermudo, [2026.12.30 17:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6ba5b1b972253d03e0c27f7e117cf4f98e540f2e635c837306aa605ca9197bb.png)
+[Contexto 2](../../assets/originals/2c6ce360580983f4900641f830ac17aeb7316efe91c82b1a444d2e18d77cfbb7.png)
+[Contexto 3](../../assets/originals/2f79303c66e336d4c838ad68ce67b552861ed76948c22a021749be2851814ae1.png)
+[Contexto 4](../../assets/originals/82cbff27b3323791f4bc6446999674917a96dac4b112568dc6bcad791b151b28.png)
+[Contexto 5](../../assets/originals/8dde581e3c29ea8ecbfa77a1d5e3e3eddfaba36c42175cf6d205e0970ffb8fa7.png)
+[Contexto 6](../../assets/originals/4ecb4b8f05b6d02969418c68654fcde5992c6033db88cb0a9c5afb21aa30814a.png)
+[Contexto 7](../../assets/originals/a551905044062dc2e73f9bdaf908d41f14f22c22a2c672949c6f07c1392f8572.png)
+[Contexto 8](../../assets/originals/bd5c994a51504a18d5a83d3c5ac45f819fae944756e1fdb175fd18da9cecfe6b.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/d76bc7dbaa3789dee06a308e2f845f55530740b47c6ca2a082b621b7fa1c69b5.png)
+
+```text
+empty, [2026.12.30 16:18]
+[ Foto ]
+
+Fernanda Cavalcante, [2026.12.30 16:23]
+[ Foto ]
+
+empty, [2026.12.30 16:24]
+Sou a Sirlene.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 8 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 42 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+
+empty, [2026.12.30 16:24]
+[ Foto ]
+
+empty, [2026.12.30 16:24]
+todos os saques realizados com sucesso
+
+Ricardo, [2026.12.30 16:27]
+como faço para ter o cartão vip?
+
+TIMI Mall — Administrador, [2026.12.30 16:29]
+Se já compraste o pacote de boas-vindas, agora só precisas de aguardar com paciência e acompanhar as informações do grupo; quando for possível receber o cartão VIP, irei notificar todos.
+
+empty, [2026.12.30 16:30]
+[ Arquivo : 20261227_203101.mp4 ]
+
+Ricardo, [2026.12.30 16:31]
+ok
+
+Túlio Vaz, [2026.12.30 16:34]
+[ Foto ]
+
+empty, [2026.12.30 16:47]
+[ Foto ]
+
+empty, [2026.12.30 16:47]
+Por confiar na Timi, comprei mais dois produtos na Timi-Mall
+
+João Dias, [2026.12.30 16:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd5c994a51504a18d5a83d3c5ac45f819fae944756e1fdb175fd18da9cecfe6b.png)
+[Contexto 2](../../assets/originals/3c5fd5f4e8cf465b62ef9f33f2b21472fe3cc1add03358e698a091a6c8f17b8f.png)
+[Contexto 3](../../assets/originals/45fadae28c383b51cc4bf12417f8c05ad9d8ace8e7a2eacf5eb8e7a643635697.png)
+[Contexto 4](../../assets/originals/79d03dde126cff5d69960825f83b35b88d048149c5ca1cdbcc28d6f37627de6b.png)
+[Contexto 5](../../assets/originals/92fd9ec5dbc4d08291c98dfc160e37c96101279cf8764aa7f06c42ab00399c98.png)
+[Contexto 6](../../assets/originals/fd032e6ec4cba93764b0feac4b124628f4a2f2b7a1c2eab296bf9e3b08042273.png)
+[Contexto 7](../../assets/originals/e1100c40b8b3eaa9e7f4fdf9d848bc222f61cb3dc9120a62ffebc8b5c67c1707.png)
+[Contexto 8](../../assets/originals/d76bc7dbaa3789dee06a308e2f845f55530740b47c6ca2a082b621b7fa1c69b5.png)
+
