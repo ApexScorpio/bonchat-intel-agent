@@ -2691,3 +2691,102 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/25ace13e961cfb6f101a3d1aa733cc96a2d98ac8009d14ee19071c82a9b23184.png)
 [Contexto 9](../../assets/originals/05ea7256a884e2051725dfc6b4b2d5619baf866992d991d32907aaa03096fef8.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/c2b0b73d0b0a9d8e81e71dcd925467161c96af324cb727c5905b9525cfc383af.png)
+
+```text
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:26]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:26]
+🤣🤣👌
+
+empty, [2026.12.30 21:26]
+já se encontra esgotado 😔
+
+empty, [2026.12.30 21:26]
+👍👍👍👍👍
+
+empty, [2026.12.30 21:26]
+Eu tenho vários arrependimentos mas graças a Deus o ano vai acabar bem conheci a timi e entrei nela a uma semana!
+Já me sinto família timi e o meu desejo para 2027 e crescer junto com a timi
+
+empty, [2026.12.30 21:26]
+[ Foto ]
+
+Ana Mar, [2026.12.30 21:26]
+[ Foto ]
+
+Fernanda, [2026.12.30 21:26]
+Obrigada.
+
+empty, [2026.12.30 21:26]
+obrigada theodoro um bom ano
+
+empty, [2026.12.30 21:26]
+obrigado Theodore pela reunião
+
+empty, [2026.12.30 21:26]
+Obrigado Theodore pelas felicitações. 
+Feliz Ano novo a todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc381307fb8fd409e44d93cf6b93333c17f7c9458ccecff6ce3b0ffa1616f064.png)
+[Contexto 2](../../assets/originals/b9125ad47b9ec2a77635c6af4b1fd3266b70c51205a55513c4b47d3375add8ef.png)
+[Contexto 3](../../assets/originals/9ea148941ea5c2d2b3adc677f5ca8cd9f36ccbb736c29292fb78f28de2bbda7c.png)
+[Contexto 4](../../assets/originals/655ac1b0d76720c33fb2c487edd062e946802aae26b3bf51f64e41b2ac07f664.png)
+[Contexto 5](../../assets/originals/ee7912f9191bb59e87cfc36b393fbb58e69e70504627e5f5f35321ff32e9913b.png)
+[Contexto 6](../../assets/originals/56ba386aa13919451ac7a83f829d2acbfe7e6a9aff683a295a27f65fe03b64f1.png)
+[Contexto 7](../../assets/originals/d23fc504bff8ed86789cbaf1ff84e79d42292cfe545d80141a71d8d270776818.png)
+[Contexto 8](../../assets/originals/c2b0b73d0b0a9d8e81e71dcd925467161c96af324cb727c5905b9525cfc383af.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/a012a7425a6b19807e4cffa09c775b86e368a06af0a199f0fb25b04c026d772a.png)
+
+```text
+Pedro Valente, [2026.12.30 21:26]
+[ Foto ]
+
+Amaral, [2026.12.30 21:26]
+obrigado Theodore, espero que seja vitorioso na escolha do melhor gestor de 2026
+
+Eliete, [2026.12.30 21:26]
+muito obrigado Teodoro
+
+empty, [2026.12.30 21:26]
+[ Foto ]
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:26]
+0.22
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:26]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:26]
+🤣🤣👌
+
+empty, [2026.12.30 21:26]
+já se encontra esgotado 😔
+
+empty, [2026.12.30 21:26]
+👍👍👍👍👍
+
+empty, [2026.12.30 21:26]
+Eu tenho vários arrependimentos mas graças a Deus o ano vai acabar bem conheci a timi e entrei nela a uma semana!
+Já me sinto família timi e o meu desejo para 2027 e crescer junto com a timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2b0b73d0b0a9d8e81e71dcd925467161c96af324cb727c5905b9525cfc383af.png)
+[Contexto 2](../../assets/originals/831dafc545bf9c81835238407c2abd36e8f7df4b62da8f45939bf2829f3e9692.png)
+[Contexto 3](../../assets/originals/a83075c8828824d955d9948d781776ca35773e197a00a7900cc9c41d6e26e27f.png)
+[Contexto 4](../../assets/originals/202777cd94f39a9a64ebdf3f6b298149bf768e7f4fee9f6826cda097c7e390e0.png)
+[Contexto 5](../../assets/originals/4b8b1e46af61a0883e9cab547f9ac1a66840b733536d551daa5cd5ee9ebbc9e1.png)
+[Contexto 6](../../assets/originals/478f2aa28d61fc83cbd9919d90dee6ac5cf9c38de8240f37cf0cb323b7970694.png)
+[Contexto 7](../../assets/originals/a3e8d1808508d358aba6d636ea91c188b467dbf06fbe69bbc2bb2c8d17520597.png)
+[Contexto 8](../../assets/originals/d248e7a7de441c093d8f62b8c4e1a1ecccec15abf307cb6c5768c35c0dc051ec.png)
+[Contexto 9](../../assets/originals/a012a7425a6b19807e4cffa09c775b86e368a06af0a199f0fb25b04c026d772a.png)
+
