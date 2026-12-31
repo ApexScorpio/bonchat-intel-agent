@@ -3661,3 +3661,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/885417bf34675a2385c25168e4b9968fc4007135a858635d84142c6a1304301c.png)
 [Contexto 8](../../assets/originals/f38ca4ce31422cc02984b1cd3dae204493f4b0c87a224440182b15a2a4f7d194.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/03233218b5778d4560e6ae371002003d93fb7a00d21ae04fd74c8a34ccbe9d0d.png)
+
+```text
+Fénix Infinity, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+👍🏻😉😘
+
+Adrianamaria, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Renata Garcia, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+costa, [2026.12.30 21:42]
+👏👏👏
+
+Raquel Raimundo, [2026.12.30 21:42]
+[ Foto ]
+
+Felipos, [2026.12.30 21:42]
+Faço parte da equipe do James Vick. Ao desperdir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Campos, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Lucas, [2026.12.30 21:42]
+melhor gestor do Ano : 
+Theodore
+
+PROSPERA, [2026.12.30 21:42]
+[ Foto ]
+
+Tortosa, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f38ca4ce31422cc02984b1cd3dae204493f4b0c87a224440182b15a2a4f7d194.png)
+[Contexto 2](../../assets/originals/4d734e8df843ef335a3a65c177c0bbb33c8f685126b248161ad9afe15a12dd5c.png)
+[Contexto 3](../../assets/originals/fc470f2a3561809d052e35e0c1ee7d23f7b96ab57588f2176f57eba9f908cac5.png)
+[Contexto 4](../../assets/originals/de416442e57cd992a6bcc45a38977fd71b10ffa327a538b8f1cce96dbbcbebbf.png)
+[Contexto 5](../../assets/originals/fc056dc662935d22d9e5fbb015a5582e70e61b73f1da6e1698b883512b37fde8.png)
+[Contexto 6](../../assets/originals/5fb115989056eb9cfdfdce94fc773fa1b3a6d4c29c30b84cd784ba3544a2a55d.png)
+[Contexto 7](../../assets/originals/b04bcff6c12a8007555830061833886bae4c6153a7012e76e0c46c6d1e27701b.png)
+[Contexto 8](../../assets/originals/03233218b5778d4560e6ae371002003d93fb7a00d21ae04fd74c8a34ccbe9d0d.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/cf8db0c02fca3806518ef61e064b78f727af40a5660342d508e5e649888008a0.png)
+
+```text
+Joelma, [2026.12.30 21:41]
+[ Foto ]
+
+Victor Dos Santos, [2026.12.30 21:41]
+boa noite
+
+Thailla, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Ana Paula, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Tamires Lorrany, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sonia, [2026.12.30 21:41]
+Força Theodore. ☺️
+
+debora almada, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fénix Infinity, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+👍🏻😉😘
+
+Adrianamaria, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Renata Garcia, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+costa, [2026.12.30 21:42]
+👏👏👏
+
+Raquel Raimundo, [2026.12.30 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03233218b5778d4560e6ae371002003d93fb7a00d21ae04fd74c8a34ccbe9d0d.png)
+[Contexto 2](../../assets/originals/d8b440861dbd8eed9599831ea530c256b3657507aab7850893a28a6e5fcd5c3d.png)
+[Contexto 3](../../assets/originals/c0f1a81ed92dea80f570ce1da90cd424a01f60d746f40ee0ef8b366cb375bed6.png)
+[Contexto 4](../../assets/originals/03e39493e3a931a80fc27f7bc89b48e11d2e854b0da7513d8e94fd0d4fca2839.png)
+[Contexto 5](../../assets/originals/72b278a54d722c91d318e105f2f4f61daa0960ca9d4132fecbbcf9a9b35ad910.png)
+[Contexto 6](../../assets/originals/8c81395b7a3444daa28ea210e7b7e27a7df6a0212f756063980ea6f0045ff53c.png)
+[Contexto 7](../../assets/originals/57c81543fa23a1b8eb66fbe85ebd41db575ed21a915cef7dc49f158dc201a82a.png)
+[Contexto 8](../../assets/originals/cf8db0c02fca3806518ef61e064b78f727af40a5660342d508e5e649888008a0.png)
+
