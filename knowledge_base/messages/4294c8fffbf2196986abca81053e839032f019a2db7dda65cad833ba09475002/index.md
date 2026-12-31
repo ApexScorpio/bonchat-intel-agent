@@ -12584,3 +12584,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca2d9e6e03137e2074bf02e3654a4ec6ee1895f23f9a3026718d90b6e940376b.png)
 [Contexto 8](../../assets/originals/9ddb8429d98b0f28b8ea76fc3ee145fe3f7597a6c33ab1b954d552499ff9fba9.png)
 
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/f24d38962a9c8dae3860478124323cf193d6527f1e63b658a49119d90741c078.png)
+
+```text
+Carolina, [2026.12.30 10:54]
+[ Foto ]
+
+Carolina, [2026.12.30 10:54]
+[ Foto ]
+
+Carolina, [2026.12.30 10:55]
+Sou a Carolina e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 955 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Carolina, [2026.12.30 10:55]
+[ Foto ]
+
+Rayan, [2026.12.30 10:56]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ddb8429d98b0f28b8ea76fc3ee145fe3f7597a6c33ab1b954d552499ff9fba9.png)
+[Contexto 2](../../assets/originals/63ebfeed3089a005726413dfa1b9d0ae02803cded6e1ab7a0f35da67460386dd.png)
+[Contexto 3](../../assets/originals/f114d50d6785084b8d92e79ad7c99c7731ee7fd47f68002059d77ea50c508a1c.png)
+[Contexto 4](../../assets/originals/31bc4aa9b64731b41b17f2a6c25ca3dcb5b64b97e3fa98b827ca761b0033d2c6.png)
+[Contexto 5](../../assets/originals/f1cb004de0314735d5bcacac71df1e81e9e823edc4918240245acaf712de38d0.png)
+[Contexto 6](../../assets/originals/d00d57920b026e83770090faa7516317a869f8b30b2fe1aac739267353c3c463.png)
+[Contexto 7](../../assets/originals/07684124775ca2643d98816b37f8ebc6e59f55581629228ed6eef4f03f1eb384.png)
+[Contexto 8](../../assets/originals/f24d38962a9c8dae3860478124323cf193d6527f1e63b658a49119d90741c078.png)
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/808d119a9567db0929379667bfa900040a7ad57ab0f70208f221fed33a45779c.png)
+
+```text
+Carolina, [2026.12.30 10:50]
+[ Foto ]
+
+TIMI, [2026.12.30 10:54]
+[ Foto ]
+
+TIMI, [2026.12.30 10:54]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Carolina, [2026.12.30 10:54]
+[ Foto ]
+
+Carolina, [2026.12.30 10:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/200016eae57f6f505fdd52b3771333e06a4e548d65ab2e97d68e2a26af51c0e6.png)
+[Contexto 2](../../assets/originals/f7f458e7abb73954caa01dab8b2f2ba3721d5d451e941fd958a6949a26c9126c.png)
+[Contexto 3](../../assets/originals/f78f128effbb1a131f6943d02f01c125ca099576202bab5f066e0df66df7a135.png)
+[Contexto 4](../../assets/originals/f512a1b0e00de22541fa428a710f0e52e363ed384abdd2e2d5a1f8f995fb135d.png)
+[Contexto 5](../../assets/originals/f9f53b748be462080f66088e9a238874a906df65f6c60f950a729065915aef18.png)
+[Contexto 6](../../assets/originals/66c8e12a4d20b936c9071c8e971509a9bff2ada28f8af2d4bfa342df534c3613.png)
+[Contexto 7](../../assets/originals/633b71437359894c97c0cb1a2ba4199b15db62e3dd1ed2a208cc749a154f1c3a.png)
+[Contexto 8](../../assets/originals/808d119a9567db0929379667bfa900040a7ad57ab0f70208f221fed33a45779c.png)
+
