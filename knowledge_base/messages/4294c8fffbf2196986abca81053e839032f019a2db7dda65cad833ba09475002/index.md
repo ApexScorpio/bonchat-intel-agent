@@ -6440,3 +6440,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f5cfed8c86b6da52e7091984883bb6be503e430b1716a470c24f72f27b5154a.png)
 [Contexto 8](../../assets/originals/09985e92b9eb6bdf5f4542c1de009488f6946f977d5f6ff50ab2272e3b89a5d2.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/26b6a11b72f10af10463c4f8e31ec8feddf98cfe27230f41245b72e30fe8c575.png)
+
+```text
+TIMI, [2026.12.30 20:54]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Zezinho, [2026.12.30 20:54]
+opa
+
+Regina Marcelo, [2026.12.30 20:54]
+[ Foto ]
+
+silva, [2026.12.30 20:54]
+[ Foto ]
+
+Lucinda, [2026.12.30 20:54]
+[ Foto ]
+
+Rick, [2026.12.30 20:54]
+boa noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c31e0d229ea7cf094f3722657c77dcda897e2465b78a9278db4ef6c324842be9.png)
+[Contexto 2](../../assets/originals/ad18def68a24f7a5a4e3d3058b19acf4592eca2ef0ae69c2f7b00ccc6427451c.png)
+[Contexto 3](../../assets/originals/b0249f2b39c762cca14758fa39d207e46b34a15f196b21c9ab0d9fc50a3bcc8a.png)
+[Contexto 4](../../assets/originals/0b69dd247b6979eb67a68bd49e67913da933ed56fe7ac1846712505a1665c648.png)
+[Contexto 5](../../assets/originals/04947928bf7fb7208af20a18e3c81609db32911bce8ee9de2ea6c9bce8680fbd.png)
+[Contexto 6](../../assets/originals/9e38576d18f6bef5a67dee6fe2ffc5e248ecd885d3a672b1e6aeb8c88ab8b7f9.png)
+[Contexto 7](../../assets/originals/28b8b3b26716e278c111dd6c959891e3ad906c645e58442eef4b04c9d83f64c5.png)
+[Contexto 8](../../assets/originals/26b6a11b72f10af10463c4f8e31ec8feddf98cfe27230f41245b72e30fe8c575.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/8c4cc1d5d09d4368e9253807b7fd19e0b16b767016fd5b79167275e29f83437c.png)
+
+```text
+jonatas silva, [2026.12.30 20:53]
+[ Foto ]
+
+jbezerra, [2026.12.30 20:53]
+Boa
+
+Enver, [2026.12.30 20:53]
+Boas para todos!!!
+
+Jorgedias, [2026.12.30 20:54]
+boa noite
+
+Sandra Pires, [2026.12.30 20:54]
+Bom dia presente
+
+natalia, [2026.12.30 20:54]
+Boa noite
+
+Marcelino, [2026.12.30 20:54]
+boa noite
+
+TIMI, [2026.12.30 20:54]
+[ Vídeo ]
+
+TIMI, [2026.12.30 20:54]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Zezinho, [2026.12.30 20:54]
+opa
+
+Regina Marcelo, [2026.12.30 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68e4de8ddbc974d3dd1c9eac8d9c929f7a37fb215c9369bca22c3257ef953e64.png)
+[Contexto 2](../../assets/originals/395eceebb283ce190936853443b6a0724eee974b589575044871673d937a97e5.png)
+[Contexto 3](../../assets/originals/d0336a70c27396a5f64791254b1b57bbf046ae9dae1652a0e9ec7ad1bbf96cf6.png)
+[Contexto 4](../../assets/originals/3566122d7e3759cb681b4eeecd63035aaabdab377ad700756c5e483877ff2512.png)
+[Contexto 5](../../assets/originals/15ac5743c86b849fa06bd086e44402a803d7d475c7fe76f49b092f11a860b5ff.png)
+[Contexto 6](../../assets/originals/f954e687aeaafcd71eec43acd65586094c37c6049e26ef8d3139626467913afe.png)
+[Contexto 7](../../assets/originals/27454c6d1cd6569f4659a1cef5eb7e585531319b8cb8fb81d70c97fb74ad114b.png)
+[Contexto 8](../../assets/originals/8c4cc1d5d09d4368e9253807b7fd19e0b16b767016fd5b79167275e29f83437c.png)
+
