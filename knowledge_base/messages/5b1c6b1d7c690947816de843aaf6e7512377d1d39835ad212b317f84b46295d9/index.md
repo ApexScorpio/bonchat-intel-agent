@@ -4065,3 +4065,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8028fac0f20775763c95fb0fbfeaf288a10ff647c201f33e2af41fa78b6cd941.png)
 [Contexto 8](../../assets/originals/48c013ed15ea42e55653235fff20a8b5dc67ce96f269abe7eab2524c167810f0.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/780b897c16908a9df08ff3ff797dbc4e2dbf5233b9add267325f87b3cccb9f10.png)
+
+```text
+alan, [2026.12.30 21:24]
+0.86 obrigado
+
+Ivonice, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+Bom Ano
+
+Agnalda, [2026.12.30 21:24]
+0,37
+
+empty, [2026.12.30 21:24]
+foi um flash
+
+Ivonice, [2026.12.30 21:24]
+22
+
+empty, [2026.12.30 21:24]
+0.44
+
+empty, [2026.12.30 21:24]
+0,06
+
+Faria, [2026.12.30 21:24]
+0.82
+
+amandaruana, [2026.12.30 21:24]
+0,38
+
+empty, [2026.12.30 21:24]
+0.01
+
+empty, [2026.12.30 21:24]
+obrigado
+
+Susana, [2026.12.30 21:24]
+o,23
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e40ae32b4f643de889eed326e5c6d1388bfb3e88f9448abf4c59b30136f1142.png)
+[Contexto 2](../../assets/originals/20de200d2131354f00a4f8b65dcb7a86b6ce5b246ce20936d6467329c6abada3.png)
+[Contexto 3](../../assets/originals/9d0215089ff38830aa8da67149e9bd16b73221f78f34df075a3a77fb2eb29d7a.png)
+[Contexto 4](../../assets/originals/e03301b5942021ae2f539d3dcbf5f6ce3d016801187c91da1478a3a0190a96b5.png)
+[Contexto 5](../../assets/originals/267b39216ef6632abdb92abef08cf0cfb6e7d41d3fe6a903350aab6214a8d40c.png)
+[Contexto 6](../../assets/originals/4d7446a355dd3467ffc440d2181a9e2828b8688ee2a29dcdcc2f594c34cca445.png)
+[Contexto 7](../../assets/originals/bf8756f247f36b38a2fb6576763b06936683c590cd76ede6a064a95133978a74.png)
+[Contexto 8](../../assets/originals/780b897c16908a9df08ff3ff797dbc4e2dbf5233b9add267325f87b3cccb9f10.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/18ea006a78e834d5ce1d75c076d7a304e1054d0b944690d5234fc8f755babfb3.png)
+
+```text
+empty, [2026.12.30 21:23]
+0,67
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:24]
+0.22
+
+Lopes, [2026.12.30 21:24]
+0.25
+
+empty, [2026.12.30 21:24]
+0.67
+
+Laura, [2026.12.30 21:24]
+0,04
+
+LenaMoreira, [2026.12.30 21:24]
+1.02
+
+empty, [2026.12.30 21:24]
+0,39 quase lá
+
+Ana Silva, [2026.12.30 21:24]
+0.39
+
+Alexandra Salvador, [2026.12.30 21:24]
+0.42
+
+empty, [2026.12.30 21:24]
+Bom ano família
+
+Dayana Soares, [2026.12.30 21:24]
+0,93
+
+iara isidro, [2026.12.30 21:24]
+0.68
+
+Fernanda Melo, [2026.12.30 21:24]
+0,45
+
+empty, [2026.12.30 21:24]
+0,82
+
+alan, [2026.12.30 21:24]
+0.86 obrigado
+
+Ivonice, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/780b897c16908a9df08ff3ff797dbc4e2dbf5233b9add267325f87b3cccb9f10.png)
+[Contexto 2](../../assets/originals/c982b006426a94b7e9a8c07c106dcab29b001f2fb4c4d73d7bc22fd9484a282a.png)
+[Contexto 3](../../assets/originals/c0e21facb603b77e62c4ad73ebb83bd3a310013038d2f814bcf545db202a58bd.png)
+[Contexto 4](../../assets/originals/2b92c2077b3bf3ae3e9ea7ead0efdec808d997a76da50820faf0b558fa9bd99d.png)
+[Contexto 5](../../assets/originals/3ac744ac94c0e7c27924c8864ac8941dc486ee0eda50029ac974ec3cd06650b6.png)
+[Contexto 6](../../assets/originals/398c60ca18dae5fae0dc590c5fc3e8d10f90c16e5f0e30a862f416e9226a7db6.png)
+[Contexto 7](../../assets/originals/2a0f464abe5d08eea67e8f138948fede3332b41fadea66fc6fe8dd1ae957fa7f.png)
+[Contexto 8](../../assets/originals/18ea006a78e834d5ce1d75c076d7a304e1054d0b944690d5234fc8f755babfb3.png)
+
