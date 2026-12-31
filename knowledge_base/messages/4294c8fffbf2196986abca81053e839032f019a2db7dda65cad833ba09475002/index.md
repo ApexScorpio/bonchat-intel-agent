@@ -6720,3 +6720,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41ae0b247012a6247bc6c00250a733bd821c9184192377a62b60fa55f82e0de5.png)
 [Contexto 8](../../assets/originals/48dab515471697a1eda78c3daf76386a3c762eb1008b74e8815813e950f6f3c1.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/49fe3ebec77877caa99f52f9d21b6ad2fe11539b2481a55c5f888d94cd08951f.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/575715a01334acf010d827119d19d345c4e406dcb5c0ca811d99430460208674.png)
+[Contexto 2](../../assets/originals/7491e5b587478f3665d466c947dfe411cf8402ffcb5cc3e1ed576bba6456503b.png)
+[Contexto 3](../../assets/originals/917ded0683d0ae544140b1b32db5a9503e80149a27b93e49bc2cd90bca4c15c6.png)
+[Contexto 4](../../assets/originals/ba1102a2f8a6d02bd06149a56ef28413a9423c7e75a021cc8d0ba621c2647b5e.png)
+[Contexto 5](../../assets/originals/cb88949c66aee7404c686857a787b3cf4855224ed211b130746a40a7d11140af.png)
+[Contexto 6](../../assets/originals/cc2149ad235ee03bc16e49490ec9a22e80ee1fa2ebf56f0020798d0cf77a3933.png)
+[Contexto 7](../../assets/originals/7f08ecf1bec08207969d28a87ba529b3e146a85ed489c18e27a6a4b4fe098bce.png)
+[Contexto 8](../../assets/originals/49fe3ebec77877caa99f52f9d21b6ad2fe11539b2481a55c5f888d94cd08951f.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/563d43aabfd3ab70b2ee3016f389f6a8dfec71f2aacdb74097f91f3792129262.png)
+
+```text
+Anikk, [2026.12.30 20:51]
+Convidei um amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI. A recompensa de convite já está na minha conta TIMI.
+
+Miguel, [2026.12.30 20:51]
+Boa noite a todos prontos para mais uma reunião
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3b11995296c64556ec62a712cdffb847c579b64a7f0509755f211a5282a893f.png)
+[Contexto 2](../../assets/originals/19f44fc5210ee21d3af6174176bb948a38e6e9576d17b0384e4f94784b8f50d6.png)
+[Contexto 3](../../assets/originals/e6719e38743dc34d7dbee1c2c816846a9af9ead3955c41df1dd1db2870a6e6d7.png)
+[Contexto 4](../../assets/originals/c207d82b172d69c5572bb7e8b9a6e4ce957cb3efcbf21538f0646b75f0221362.png)
+[Contexto 5](../../assets/originals/358f720d09d7bf18d483e6551f8870276a0b5c32d8085851b4e171df9d9c298d.png)
+[Contexto 6](../../assets/originals/dd76b83fa9a51849abf570548e615edd63ae16828ab1bea250e15c346e325195.png)
+[Contexto 7](../../assets/originals/fa6bff003031f9ef28921589d8087cd207e828e8162e3398a79991315487305f.png)
+[Contexto 8](../../assets/originals/563d43aabfd3ab70b2ee3016f389f6a8dfec71f2aacdb74097f91f3792129262.png)
+
