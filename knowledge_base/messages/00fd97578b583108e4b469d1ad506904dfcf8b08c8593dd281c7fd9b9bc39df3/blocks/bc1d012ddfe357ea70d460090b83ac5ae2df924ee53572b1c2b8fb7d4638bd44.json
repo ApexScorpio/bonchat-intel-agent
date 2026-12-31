@@ -1,0 +1,73 @@
+{
+  "raw_text": "TIMI, [2026.12.29 22:53]\r\n🎄 TIMI | Sorteio de sorte de Natal 🎁\r\n\r\nDurante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, pode ainda obter oportunidades adicionais de sorteio!\r\n\r\nAo recrutar um equipamento T3, podes obter 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T4, podes obter 3 oportunidades de sorteio;\r\nO novo amigo pode obter 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T5, podes obter 3 oportunidades de sorteio;\r\nO novo amigo pode obter 2 oportunidades de sorteio;\r\n\r\nPeríodo da atividade: de 24 de dezembro a 3 de janeiro.\r\n\r\nEsperamos ver mais parceiros a receber os presentes que desejam.\r\n\r\nDélia Álvares, [2026.12.30 10:08]\r\n[ Foto ]",
+  "raw_sha256": "ac4a22db4aaf21ccfe4227c71bc5660282a739342d067515be3d5fc5ca8bd9c7",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-29",
+      "time": "22:53",
+      "offset": 0
+    },
+    {
+      "author": "Délia Álvares",
+      "date": "2026-12-30",
+      "time": "10:08",
+      "offset": 676
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    649,
+    194
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-31T08:06:06.405173",
+  "clipboard_owner_pid": 32348,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.1383358000020962,
+      "frame_hash": "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.5539935999986483,
+  "elapsed_seconds": 5.059024400005001,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "a705571531f3266479d7e16dab93403d4a39abee208db8512609f8577201696f",
+    "after_sha256": "a705571531f3266479d7e16dab93403d4a39abee208db8512609f8577201696f"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab",
+      "original_sha256": "736c1316accf8457fab2d06a7623244b2228eeb58ba5fdaadaa42942edabcac5"
+    }
+  ],
+  "frame_hash": "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab",
+  "original_sha256": "736c1316accf8457fab2d06a7623244b2228eeb58ba5fdaadaa42942edabcac5",
+  "scan_key": "00fd97578b583108e4b469d1ad506904dfcf8b08c8593dd281c7fd9b9bc39df3",
+  "block_id": "bc1d012ddfe357ea70d460090b83ac5ae2df924ee53572b1c2b8fb7d4638bd44",
+  "context_images": [
+    {
+      "frame_hash": "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab",
+      "original_sha256": "736c1316accf8457fab2d06a7623244b2228eeb58ba5fdaadaa42942edabcac5",
+      "image": "knowledge_base/assets/originals/736c1316accf8457fab2d06a7623244b2228eeb58ba5fdaadaa42942edabcac5.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/736c1316accf8457fab2d06a7623244b2228eeb58ba5fdaadaa42942edabcac5.png",
+  "context_image_kind": "conversation_screenshot"
+}
