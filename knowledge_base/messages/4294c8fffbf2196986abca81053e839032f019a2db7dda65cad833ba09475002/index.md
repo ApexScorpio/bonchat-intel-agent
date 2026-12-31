@@ -5692,3 +5692,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef50c4865baa5d40ee7162344209c7a055fa8b1335c26c4f19a6661cd746dab5.png)
 [Contexto 8](../../assets/originals/c46b211ed23673f2df1cac97fc8d5cb2ec1c45abbe8414a100cda483403e48fb.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/8baa9f349fe2a25339737da5176402694e08fc275acf12943b050a9aa3c7320e.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+
+Lenia, [2026.12.30 20:58]
+presente
+
+Luís, [2026.12.30 20:58]
+Boa noite
+
+alan, [2026.12.30 20:58]
+boa noite a todos
+
+FabioPires, [2026.12.30 20:58]
+Oi oi
+
+Costa, [2026.12.30 20:58]
+presente
+
+bruxinha, [2026.12.30 20:58]
+boa noite.
+
+Avelina Cobn8, [2026.12.30 20:58]
+Boa noite a todos
+
+Hugo, [2026.12.30 20:58]
+presente
+
+priscilla, [2026.12.30 20:58]
+Boa noite
+
+Adrielle, [2026.12.30 20:58]
+Boa noite
+
+Anikk, [2026.12.30 20:58]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Rendimento acumulado: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c46b211ed23673f2df1cac97fc8d5cb2ec1c45abbe8414a100cda483403e48fb.png)
+[Contexto 2](../../assets/originals/92135a9998a903142bdb41a40a8a04a55b1f8d6c97b14197879684eea6ef4563.png)
+[Contexto 3](../../assets/originals/f61a32ce9c68dc67716028b75a0ee744c33eaa399c274c311fb3ed3175c111e1.png)
+[Contexto 4](../../assets/originals/4f1c453aeb74226a2676e3898da95d78a6d7f42ab50f2195497dc6796d89e7c0.png)
+[Contexto 5](../../assets/originals/15ee0aa9af710e4229fd55ac87e97e813f62c511490e49248a9fb14aa0cb08ef.png)
+[Contexto 6](../../assets/originals/825b876e365d803b4129c1b94a280d6ab580310951749397b2baaaf682b0112a.png)
+[Contexto 7](../../assets/originals/9826e9e8b1a1417ac79bb1c18642da2edacbc02dd0a4279983a6f7f3c36e143b.png)
+[Contexto 8](../../assets/originals/8baa9f349fe2a25339737da5176402694e08fc275acf12943b050a9aa3c7320e.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/9b5f2d40ef7e05d5b43e96399bce3af970bedc05d17019c535900efda8d8c573.png)
+
+```text
+Elena Marjineanu, [2026.12.30 20:57]
+[ Foto ]
+
+Nabiça, [2026.12.30 20:58]
+presente
+
+Igor, [2026.12.30 20:58]
+Boa noite
+
+Vicente, [2026.12.30 20:58]
+Boa noite
+
+thays maya, [2026.12.30 20:58]
+Hj já tive mais presente 🎁
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/452138727c0456b86a5630e343da38ac9875b2eda47ea22f0deaa56acbe38857.png)
+[Contexto 2](../../assets/originals/7832079af85e09171042162f4e5d299ccac7c9813d29df498d3b1776a2ede51c.png)
+[Contexto 3](../../assets/originals/e8db43b22ba6c0501c78c5ed34b1681ee0f922e9cca1a85b5a1bf266912accec.png)
+[Contexto 4](../../assets/originals/cdef9761f091441f9719798f61416c69fbc2f326eb4b79fee0737e028b242305.png)
+[Contexto 5](../../assets/originals/9101c0482ac8131d7422a427b0953010968dfa87b2ab70495bcc7e6ad25e9c88.png)
+[Contexto 6](../../assets/originals/c62b378069715f9e608c07f94a3d10541fea837443e5763b392dfa9610c08828.png)
+[Contexto 7](../../assets/originals/003e2478d53840b360ffa62319f00c62f83190dc0132ec0d19f52846b1029505.png)
+[Contexto 8](../../assets/originals/9b5f2d40ef7e05d5b43e96399bce3af970bedc05d17019c535900efda8d8c573.png)
+
