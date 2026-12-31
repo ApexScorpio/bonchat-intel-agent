@@ -12748,3 +12748,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/474961593e4bd086fd365a13737b6a006bb8812a56efab0828d178b4910e736d.png)
 [Contexto 8](../../assets/originals/a910b0c348222ea4e95f45ccc09f00c1cf98b54e62d34799ff6b8a9aaaf71bc9.png)
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/6b1dbc33f7e0cb010737c8d6a323d4ed6fb7744e8cf1816f012b34a9d5e60f6c.png)
+
+```text
+Denis Cabral, [2026.12.30 10:44]
+[ Foto ]
+
+Marques, [2026.12.30 10:46]
+então e quem não ativar às 11h depois não consegue ativar mais nesse dia?
+
+Denis Cabral, [2026.12.30 10:47]
+[ Foto ]
+
+Marques, [2026.12.30 10:47]
+desculpem as perguntas, mas é a minha 1° Vez aqui
+
+JE Castanheira, [2026.12.30 10:47]
+das 11h às 13h e das 19h às 21h. apenas uma vez por dia
+
+TIMI, [2026.12.30 10:47]
+[ Foto ]
+
+TIMI, [2026.12.30 10:47]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a910b0c348222ea4e95f45ccc09f00c1cf98b54e62d34799ff6b8a9aaaf71bc9.png)
+[Contexto 2](../../assets/originals/de95ad66162f30a50a29e30f508921418146baafc3b5b66d11dc915dcbd7cf9e.png)
+[Contexto 3](../../assets/originals/fad075f5f4c40b22340f57f8770d3e522f3f270f8c4b39c4226cfabf83726e25.png)
+[Contexto 4](../../assets/originals/8daccfb117a375088d315116bf7af2ab69cb6ba5fd5ce81017a4e0288cce6559.png)
+[Contexto 5](../../assets/originals/c45927fad0fea0f4b027bb18d47724804925c242b199bf661b7eddaddcbce99e.png)
+[Contexto 6](../../assets/originals/3336daa5d1d56415bc8a9e459e0cc9edad883b8d686adf02b8203f3588e537f0.png)
+[Contexto 7](../../assets/originals/c897e90e5094496f016882bf21920af42d64d2ee89b7bf864677c9bdd8484585.png)
+[Contexto 8](../../assets/originals/6b1dbc33f7e0cb010737c8d6a323d4ed6fb7744e8cf1816f012b34a9d5e60f6c.png)
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/cd88104cdac9008e140f5546175b44c0bb19839721b752b629ff094e22ea9f44.png)
+
+```text
+Denis Cabral, [2026.12.30 10:41]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 10:42]
+bom dia
+
+Denis Cabral, [2026.12.30 10:42]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 10:44]
+[ Foto ]
+
+Marques, [2026.12.30 10:46]
+então e quem não ativar às 11h depois não consegue ativar mais nesse dia?
+
+Denis Cabral, [2026.12.30 10:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c8a49fbcd027b85ff6298ebb584f8b65df11683b5a9a694a458bcc46b2f9a1a.png)
+[Contexto 2](../../assets/originals/95ef56e456fac923406f9318898c97280408bfd487ed7d7a1c1abbcbaf208aed.png)
+[Contexto 3](../../assets/originals/de3e307d0a0c6f9cedfcadab2de41a76ef4bf48cae119d11680377232a58e2e6.png)
+[Contexto 4](../../assets/originals/c1a19461335e6d916dc98520ec8e3d82b2020a4660cb0c32ec6ca9f9853cafcc.png)
+[Contexto 5](../../assets/originals/09cc1e54164e0538989d8f917da09def9ea5e6ff5663bf016ea97d53826f562d.png)
+[Contexto 6](../../assets/originals/048d4830867d9613d8e6f647d338804bdb750ee49b38d26d53e3cf29a2854766.png)
+[Contexto 7](../../assets/originals/15d6a8670642963b8c2e75ce64d032ce3f91fc778e0c1f51f0d6910cfbb67cdc.png)
+[Contexto 8](../../assets/originals/cd88104cdac9008e140f5546175b44c0bb19839721b752b629ff094e22ea9f44.png)
+
