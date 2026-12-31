@@ -450,3 +450,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6847da7a521f2cd2d64bd48966574cf69f3854579c648e51893667aaa770eb8.png)
 [Contexto 8](../../assets/originals/93dbd88955f4e89b349271c8e4c4aabc21b3e1f3acdb695b8a155ce4a6cd3ec2.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a9d471836cd60f1e8b88080086e805b21c8f397864d9742bc5467068342649e5.png)
+
+```text
+Elaine, [2026.12.30 22:28]
+[ Foto ]
+
+Divina, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Francisca, [2026.12.30 22:29]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+🎉 TIMI — A primeira loja da região do Porto está prestes a abrir oficialmente!
+
+Localizada na bela cidade costeira da Póvoa de Varzim, aqui não só há paisagens encantadoras, como também carregamos a nossa expectativa em relação ao futuro!
+
+🚀 Nova loja, novo ponto de partida, novas oportunidades! Esperamos unir-nos a você para criar juntos ainda mais momentos extraordinários!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ade2517631092b23124abeefdba3607412c84e7ccecb85f3498dd20a23ea33ce.png)
+[Contexto 2](../../assets/originals/f6b6ba5ef36698702fae90e77b6e1255eb2e1fc9b08894250d47fdef037b1504.png)
+[Contexto 3](../../assets/originals/b6c3f91bfd520b2b0c1ac31eac1c91daaef83f203c774fa855555cd8cdf18cdd.png)
+[Contexto 4](../../assets/originals/293c14b090e5d71c9fd6bc991131ccae5689632338c84a18d5037529d5db3e47.png)
+[Contexto 5](../../assets/originals/432ab5e7d41cade1b3dc2778eae86ca19041b4f22411baf3a3178dceb84bfbf8.png)
+[Contexto 6](../../assets/originals/f1632a8ff5b0ff2796c592e58303a9d31beb4e33a13461019f58552436e5794d.png)
+[Contexto 7](../../assets/originals/3a9599c3962eb9c9586790c309491851531bfb4f5c17f0bfb7a46033953de689.png)
+[Contexto 8](../../assets/originals/a9d471836cd60f1e8b88080086e805b21c8f397864d9742bc5467068342649e5.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/197a2048fe272d4522d4f8727e10abd9a3d3956b5ad1cfba64fd17037155a0f3.png)
+
+```text
+Carlos, [2026.12.30 22:27]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.vou e com toda
+
+Vasco Correia, [2026.12.30 22:27]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rosa, [2026.12.30 22:28]
+[ Foto ]
+
+Elaine, [2026.12.30 22:28]
+[ Foto ]
+
+Divina, [2026.12.30 22:29]
+[ Foto ]
+
+Lisa, [2026.12.30 22:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/131c891f45b31a1e88a70b0482865d1653da96349d02094334137f8489c49cf4.png)
+[Contexto 2](../../assets/originals/d4e49e8932d4c4baa6fbf617c395e5f3360a0a269d0bcbae592226d299307646.png)
+[Contexto 3](../../assets/originals/ccb3a0bd52928545c30966659afe1c4ef0f5d45bb754e64d033ab3807a78b336.png)
+[Contexto 4](../../assets/originals/e757562210e7c9d17f44dca12ca913ab617af6291eeb59a43977a07f4ed6fd07.png)
+[Contexto 5](../../assets/originals/426f5b22a23600cc8182f606a29e92d707ae447ba7feb153a032cfe767ab469b.png)
+[Contexto 6](../../assets/originals/d384cab0617129100e28c9b9c6d50c834a21cf1fdeefc77bdfe6085fdf4eab73.png)
+[Contexto 7](../../assets/originals/ea59a2a3207034fb27455d98da36e97047dfd0e42b14fba164bbe3d2084f89cf.png)
+[Contexto 8](../../assets/originals/197a2048fe272d4522d4f8727e10abd9a3d3956b5ad1cfba64fd17037155a0f3.png)
+
