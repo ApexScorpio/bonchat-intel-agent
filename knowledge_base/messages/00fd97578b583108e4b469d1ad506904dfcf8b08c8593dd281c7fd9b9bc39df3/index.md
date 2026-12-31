@@ -9290,3 +9290,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f85bde8e371657c5d97fcd6497f442c3824c3af68d1c035ac983003a049ca88d.png)
 [Contexto 8](../../assets/originals/fccdff914bcb0efce4eec5aa3777cbb4c3f8424317f8bb775ca0f4d2196853fd.png)
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/fe8bbfc45dbb59f876a675d735450c7054aca25f3bb882fbc7072873fba91c09.png)
+
+```text
+TIMI--NO.08, [2026.12.30 11:03]
+Prémio anual de Melhor Gestor: 400.000 USDT (número de vagas a definir)
+Prémio anual de Melhor Iniciativa: 20.000 USDT (3 lugares, recomendação do gestor)
+Prémio anual de Melhor Equipa: 8.000 USDT (5 lugares, recomendação do gestor)
+Prémio anual de Melhor Agente: 2.000 USDT (20 lugares, recomendação do gestor)
+Prémio anual de Melhor Líder MALL: 1.000 USDT (30 lugares, recomendação do gestor)
+
+TIMI--NO.08, [2026.12.30 11:04]
+O ano novo está quase a chegar. Espero que todos definam os objetivos com antecedência e não fiquem só à espera de oportunidades criem-nas vocês mesmos
+
+TIMI--NO.08, [2026.12.30 11:05]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:05]
+Mais uma coisa: não se esqueçam da atual campanha de experiência do equipamento T4. É uma boa oportunidade para os novos amigos conhecerem a TIMI, experimentarem o equipamento e ficarem a par do modelo de cooperação.
+
+TIMI--NO.08, [2026.12.30 11:05]
+Podem aproveitar esta campanha para convidar amigos próximos a participar e, através da experiência prática, dar-lhes a conhecer melhor a TIMI
+
+TIMI--NO.08, [2026.12.30 11:06]
+Não fiquem sempre a lamentar só depois de a campanha acabar. A oportunidade está à frente de todos, o que conta é se estão dispostos a agir
+
+TIMI--NO.08, [2026.12.30 11:07]
+Da última vez, o benefício de experiência T4 que a empresa ofereceu ajudou muitos amigos a agarrar esta oportunidade, e aproveitaram-na para entrar na TIMI e também para ganhar um rendimento extra e comprar presentes para a família
+
+TIMI--NO.08, [2026.12.30 11:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fccdff914bcb0efce4eec5aa3777cbb4c3f8424317f8bb775ca0f4d2196853fd.png)
+[Contexto 2](../../assets/originals/89fd7917e85a7a0ae97cb2452b92c2d95f37b6b8653d6e14a43fdf836dced4b9.png)
+[Contexto 3](../../assets/originals/16411c25a9178cdb64ae43314a0ad753e1e36a5ccb3ba112d64eaae54a8c76de.png)
+[Contexto 4](../../assets/originals/1b17e3282dc778e4651b23ee1ef3779b239728ae6139a4ffdcb33c5c239e09a4.png)
+[Contexto 5](../../assets/originals/0a88eddd7b8edc6a87811a915fb6e7c1e09b1fb425673936b90427e1a8efa60c.png)
+[Contexto 6](../../assets/originals/f75cca065e3c479ce7e29149f1ee418f0068e632c31d63c6b635cd3798127933.png)
+[Contexto 7](../../assets/originals/cf2925b4a535edf9d9b17b732ed38e9903c4433b8c8434fb4bf70451b7abc82c.png)
+[Contexto 8](../../assets/originals/fe8bbfc45dbb59f876a675d735450c7054aca25f3bb882fbc7072873fba91c09.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/e8d0a3799c1989df7134495d2074861fcc8de65050759271889b879b66d8fa71.png)
+
+```text
+TIMI, [2026.12.30 11:00]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+TIMI--NO.08, [2026.12.30 11:01]
+2026 está quase a acabar e, olhando para trás, foi um ano em que a TIMI fez bastantes progressos tanto em Portugal como no Brasil
+
+TIMI--NO.08, [2026.12.30 11:02]
+Desde o início do marketing até aos parceiros que não param de crescer, passando pelos centros de experiência e pelos eventos presenciais que foram arrancando aos poucos, tudo isto só foi possível graças ao esforço e à persistência de cada parceiro
+
+TIMI--NO.08, [2026.12.30 11:03]
+A seguir, a empresa também vai fazer um balanço e distinguir os melhores desempenhos deste ano. Quer seja na gestão de equipas, na expansão de mercado ou no desempenho individual, esperamos que todos se esforcem por conquistar o seu próprio reconhecimento.
+
+TIMI--NO.08, [2026.12.30 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:03]
+Prémio anual de Melhor Gestor: 400.000 USDT (número de vagas a definir)
+Prémio anual de Melhor Iniciativa: 20.000 USDT (3 lugares, recomendação do gestor)
+Prémio anual de Melhor Equipa: 8.000 USDT (5 lugares, recomendação do gestor)
+Prémio anual de Melhor Agente: 2.000 USDT (20 lugares, recomendação do gestor)
+Prémio anual de Melhor Líder MALL: 1.000 USDT (30 lugares, recomendação do gestor)
+
+TIMI--NO.08, [2026.12.30 11:04]
+O ano novo está quase a chegar. Espero que todos definam os objetivos com antecedência e não fiquem só à espera de oportunidades criem-nas vocês mesmos
+
+TIMI--NO.08, [2026.12.30 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe8bbfc45dbb59f876a675d735450c7054aca25f3bb882fbc7072873fba91c09.png)
+[Contexto 2](../../assets/originals/ff93cf19accde80dc14e59f476fd93f9f37c94a9373f5cc6293935db32fe260d.png)
+[Contexto 3](../../assets/originals/aaa903c0f9d1bfe82352ff9921a81407ad1cd64c6d60908f6a2651ef6a03284d.png)
+[Contexto 4](../../assets/originals/b005913c9d37a18e495c72cd16a9152d46334ea5c0d10613c99c40633512a348.png)
+[Contexto 5](../../assets/originals/5eb0e28ee1e9f0fde71339d6e0a8293cf542bac1054c124a75fe55d6c3e4d0f4.png)
+[Contexto 6](../../assets/originals/c25967ba38bb7668ccd4c7ed6e20714f19fdbd7f31167fd2fff34f486e9c873b.png)
+[Contexto 7](../../assets/originals/127515f8cd438eaca06c023e41c966a892d6d99cbe403ac845d266adb45a370f.png)
+[Contexto 8](../../assets/originals/e8d0a3799c1989df7134495d2074861fcc8de65050759271889b879b66d8fa71.png)
+
