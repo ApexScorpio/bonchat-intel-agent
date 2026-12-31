@@ -3554,3 +3554,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c3acbd2313dbefa3e77ae0a1fc624e58ec823d5d05ca99dfa7b5d37d6ba35dd9.png)
 [Contexto 8](../../assets/originals/f337d81fbea4a0ccac7e48455a55172cbce6879fce213fcd5403c3f96f4da038.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/b36242606c2121849c7d55bc8383119bdb5f3c3c524f38888fb5c6a72c2e6e30.png)
+
+```text
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+Rosana Julio, [2026.12.30 21:24]
+0.12
+
+coelho, [2026.12.30 21:24]
+Boa noite
+
+empty, [2026.12.30 21:24]
+🎉🥳🤑 0,38 🤑🎉🥳
+Tks!
+
+empty, [2026.12.30 21:24]
+Já está esgotado
+
+empty, [2026.12.30 21:24]
+Obrigado Theodore
+
+Dias, [2026.12.30 21:24]
+O meu desejo é fazer o melhor para a minha família.
+
+empty, [2026.12.30 21:24]
+Sortuda boa
+
+armelys, [2026.12.30 21:24]
+A terceira pergunta
+
+Lana, [2026.12.30 21:24]
+👏
+
+empty, [2026.12.30 21:24]
+na aplicaçao onde diz código de resgate
+
+empty, [2026.12.30 21:24]
+😓
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f337d81fbea4a0ccac7e48455a55172cbce6879fce213fcd5403c3f96f4da038.png)
+[Contexto 2](../../assets/originals/07cccf1c11f071496cb179a220cae115e958a7e32f231fdc82f85399aeab1cac.png)
+[Contexto 3](../../assets/originals/e4ada7aaae932ec5f03678ad5a40f164b463e797957fdd2a8e386583bebe6218.png)
+[Contexto 4](../../assets/originals/dabd961615f769bbe7e5cb4cde21e96b8fc012c575778055009bac8549db4105.png)
+[Contexto 5](../../assets/originals/10f2abc51b75fce51398be462d0d9b5f1bce7d76685f69a48771bb09f2896fbc.png)
+[Contexto 6](../../assets/originals/5a67bd5ab77dc60dbf331b587e784c1deaf1a0fa54f74d036c85f8e3a584130e.png)
+[Contexto 7](../../assets/originals/66b540ea61ee6da3703cbbf4c96de2311aa39d18319db1174b18086ab0098334.png)
+[Contexto 8](../../assets/originals/b36242606c2121849c7d55bc8383119bdb5f3c3c524f38888fb5c6a72c2e6e30.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/55de3a592851272ab3218cec4d74d88de47e318b7defedcb9c79c5ff1ee5c76e.png)
+
+```text
+Getúlio Pescada, [2026.12.30 21:24]
+0.82
+
+empty, [2026.12.30 21:24]
+0,09
+
+empty, [2026.12.30 21:24]
+obrigada!
+
+donell, [2026.12.30 21:24]
+0,07
+
+empty, [2026.12.30 21:24]
+0.83
+
+nunes, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+0,08
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+Rosana Julio, [2026.12.30 21:24]
+0.12
+
+coelho, [2026.12.30 21:24]
+Boa noite
+
+empty, [2026.12.30 21:24]
+🎉🥳🤑 0,38 🤑🎉🥳
+Tks!
+
+empty, [2026.12.30 21:24]
+Já está esgotado
+
+empty, [2026.12.30 21:24]
+Obrigado Theodore
+
+Dias, [2026.12.30 21:24]
+O meu desejo é fazer o melhor para a minha família.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c03dac18f09d6bfb256853160f9b7c972faf3cfeace191963ad53a073432fab2.png)
+[Contexto 2](../../assets/originals/2c570cf96b81871face81ae94dc2ea00247c7071f9e428d298a6ff54bfc2b972.png)
+[Contexto 3](../../assets/originals/9a8413fbcb636f345af6ee0192d05ecc42c402a5e3cf17cdef019324827da746.png)
+[Contexto 4](../../assets/originals/2fca2dec52cd3478933a1731773d14fa5930c65d22bb3735340b3edac031b313.png)
+[Contexto 5](../../assets/originals/d38685cddb40b1d3f696b9db664b119105363c7fc3525b73c40b62909a5a31c2.png)
+[Contexto 6](../../assets/originals/e521b562317f627ddd5188ed124c1cf2153951a6e061dc530aec4d5745a511ff.png)
+[Contexto 7](../../assets/originals/b2975515fd0f7e462ef0e34be1b71dc1f7f73c1a54e2f32a4a0c50a6bd06173b.png)
+[Contexto 8](../../assets/originals/55de3a592851272ab3218cec4d74d88de47e318b7defedcb9c79c5ff1ee5c76e.png)
+
