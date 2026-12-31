@@ -2211,3 +2211,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/120a5ded3d98359558711b30b057e6a959d7c6f25d04e0f14d40460e248024d2.png)
 [Contexto 8](../../assets/originals/de75c46e772709246e630af1b5500550c4e98e7f3962247570c9a31d10df60ee.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/aa399e6b5089aad5ba45ad8756177eef2e8f566181b32870bf87c12ed11a89c0.png)
+
+```text
+empty, [2026.12.30 21:27]
+Muito obrigada pela reunião, Theodore
+
+empty, [2026.12.30 21:27]
+Feliz ano novo Para vc e td equipe Theodore
+
+empty, [2026.12.30 21:27]
+boa noite a todos
+
+empty, [2026.12.30 21:27]
+Não consegui resgatar o código 😞
+
+empty, [2026.12.30 21:28]
+boa noite
+
+Bruna Mendes, [2026.12.30 21:28]
+Top
+
+Neuza Alexandra, [2026.12.30 21:28]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:28]
+boa noite para todos
+
+alves, [2026.12.30 21:28]
+um excelente ano novo ao Theodore e todos os membros da família timi
+
+Fernanda, [2026.12.30 21:28]
+boas entradas  do Ano novo
+
+Bruno Silva, [2026.12.30 21:28]
+olá
+
+tiagoleal, [2026.12.30 21:28]
+Obrigado pela reunião
+
+Gabriela Fernandes, [2026.12.30 21:28]
+Obrigada  Theodore  pela reunião
+
+cala gamito, [2026.12.30 21:28]
+Obrigada theodore pela reunião
+
+Neusa, [2026.12.30 21:28]
+meu arrependimento è n ter formado e tem um bom emprego pra ajudar os meus
+
+Fátima, [2026.12.30 21:28]
+Bom Ano Novo a todos
+
+seven, [2026.12.30 21:28]
+bom ano pra todos
+
+Faria, [2026.12.30 21:28]
+Feliz ano novo para todos.
+Obrigado theodore.
+
+empty, [2026.12.30 21:28]
+Boa noite Theodore e a todos da Timi
+
+empty, [2026.12.30 21:28]
+Depois de entrar na TIMI tenho ajudado mais meus pais com maior tranquilidade financeira para as despesas deles com remédios e consultas médicas. 🙏 Gratidão eterna a TIMI e ao Theodore 🙏
+
+miguel silva, [2026.12.30 21:28]
+boa ano a todos
+
+empty, [2026.12.30 21:28]
+Feliz ano novo a todos os parceiros da TIMI
+
+Gonçalo, [2026.12.30 21:28]
+Muito obrigado p
+
+Rodrigues, [2026.12.30 21:28]
+forsa.theodore
+
+Aline, [2026.12.30 21:28]
+💪💪💪💪💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de75c46e772709246e630af1b5500550c4e98e7f3962247570c9a31d10df60ee.png)
+[Contexto 2](../../assets/originals/ccba3f2578928c0d3079bffb90a032643013f330452cbcbc008b2b5371706948.png)
+[Contexto 3](../../assets/originals/f7af8c08a6293a28041f5af0d42201c517f25d1e2d316517b02c03edc5b9e3ce.png)
+[Contexto 4](../../assets/originals/6db7aecaf2e4441f0cb8b52aa55318f40892c0eaa9e12c3f6fa172065efbb773.png)
+[Contexto 5](../../assets/originals/1c8ba6f85bc045b2b6e58c256cadbb7e24c7112aef1e3dfcbf52f481db09dc74.png)
+[Contexto 6](../../assets/originals/6732afa57a6154e9b0d44daa67818abc93acbb831093fb8ae4aa8a893d427723.png)
+[Contexto 7](../../assets/originals/98412977b6c9bfa9fab13e8ba2edfb299c8caf3c667071890f5990e29c1ca16d.png)
+[Contexto 8](../../assets/originals/aa399e6b5089aad5ba45ad8756177eef2e8f566181b32870bf87c12ed11a89c0.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/5c2eec34cebd5c350a57d121e93a3bd0405eb7d87445474a33ebfa755a8c86e8.png)
+
+```text
+Dias, [2026.12.30 21:27]
+O meu arrependimento é não ter mais para ajudar a família.
+
+Lana, [2026.12.30 21:27]
+50$ parfum
+
+empty, [2026.12.30 21:27]
+.meu desejo está junto dos meus filhos,arrependimento estar longe da família
+
+empty, [2026.12.30 21:27]
+obrigado
+
+empty, [2026.12.30 21:27]
+feliz ano a tudos
+
+Diana, [2026.12.30 21:27]
+presente
+
+empty, [2026.12.30 21:27]
+obrigada
+
+Ligia, [2026.12.30 21:27]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:27]
+Theodor, só tenho uma palavra para lhe dizer.
+PARABÉNS.
+
+Luisa, [2026.12.30 21:27]
+0.87 obrigado theodore
+
+Samuel jr, [2026.12.30 21:27]
+Presente
+
+empty, [2026.12.30 21:27]
+Nom ano
+
+empty, [2026.12.30 21:27]
+Muito obrigada pela reunião, Theodore
+
+empty, [2026.12.30 21:27]
+Feliz ano novo Para vc e td equipe Theodore
+
+empty, [2026.12.30 21:27]
+boa noite a todos
+
+empty, [2026.12.30 21:27]
+Não consegui resgatar o código 😞
+
+empty, [2026.12.30 21:28]
+boa noite
+
+Bruna Mendes, [2026.12.30 21:28]
+Top
+
+Neuza Alexandra, [2026.12.30 21:28]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:28]
+boa noite para todos
+
+alves, [2026.12.30 21:28]
+um excelente ano novo ao Theodore e todos os membros da família timi
+
+Fernanda, [2026.12.30 21:28]
+boas entradas  do Ano novo
+
+Bruno Silva, [2026.12.30 21:28]
+olá
+
+tiagoleal, [2026.12.30 21:28]
+Obrigado pela reunião
+
+Gabriela Fernandes, [2026.12.30 21:28]
+Obrigada  Theodore  pela reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa399e6b5089aad5ba45ad8756177eef2e8f566181b32870bf87c12ed11a89c0.png)
+[Contexto 2](../../assets/originals/97e42697df6bec9dddbf3dd50a607faa5acc15aad826e1fda495c7eeb34fbc32.png)
+[Contexto 3](../../assets/originals/ab200aed891bb04631e781239983977ac8cb5b4c838497cdbc3d55076f5b3d9e.png)
+[Contexto 4](../../assets/originals/d1e986aedd1fbb42061dff06efdc1ce0bf6e177161bcd7454ae27f49d0d66c7c.png)
+[Contexto 5](../../assets/originals/86c6bcd943c1bc39f93012f066c291627769a619f7888ca3fb4899c91ec93006.png)
+[Contexto 6](../../assets/originals/8100835b24478b861a608fea92eec993255c6f244ca557ae9c960992a5bc92ff.png)
+[Contexto 7](../../assets/originals/971aa341359a6c42c5df37f62df11e6fbd94a5fc76cc2c6bba8479cf67ee8cbb.png)
+[Contexto 8](../../assets/originals/5c2eec34cebd5c350a57d121e93a3bd0405eb7d87445474a33ebfa755a8c86e8.png)
+
