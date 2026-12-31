@@ -548,3 +548,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6f2d57b112d73b4356c54166f31cbf8664c7ab7c0e86aca7d0c5c571a05e3c1.png)
 [Contexto 8](../../assets/originals/3bf1cb9757126c8afd16d82d5da8b7f1389b8882a7c22be9e1af1e8348070928.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/324e81d4a4b2ed95e2096d32aec7e357ef60eb30387249a0a29a465937f2377e.png)
+
+```text
+Anderson, [2026.12.30 22:17]
+[ Foto ]
+
+Anderson, [2026.12.30 22:17]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷🥳🥳
+
+Jennifer, [2026.12.30 22:18]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 22:19]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Jessé, [2026.12.30 22:22]
+[ Foto ]
+
+Jessé, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+empty, [2026.12.30 22:23]
+[ Foto ]
+
+empty, [2026.12.30 22:23]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Eliana, [2026.12.30 22:24]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bf1cb9757126c8afd16d82d5da8b7f1389b8882a7c22be9e1af1e8348070928.png)
+[Contexto 2](../../assets/originals/bf5248d3ff453aabf5f8417ba7fb0af5171258bb8b06f21c79ef3cf339d214e3.png)
+[Contexto 3](../../assets/originals/8fd442e5f9c6f4b99fccc7c66bf4856eadab4ab52bd3b1dbb6d5120cc0228af4.png)
+[Contexto 4](../../assets/originals/3658a8887250d24411894ca9a59d74e8bf9c85f375be86e3118f656fad1de9e3.png)
+[Contexto 5](../../assets/originals/8cbfdc3a4f701a06f164f14f54e43a806552a0cdc392dacce33d77c68f02f3dd.png)
+[Contexto 6](../../assets/originals/4edfb73e320403271d5fd0b1d7684a42eaebd5e08ffedaa1f52b6db30c4d9903.png)
+[Contexto 7](../../assets/originals/a7dd24dc3fea7124da0a338554e9764fe43d3143e20c17d48b0b5a5faf2be5a3.png)
+[Contexto 8](../../assets/originals/324e81d4a4b2ed95e2096d32aec7e357ef60eb30387249a0a29a465937f2377e.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/5ecdcff7c32fa8aa53de37bc44a34c3f311fc936483b9a516fc9dd5761a16cf1.png)
+
+```text
+empty, [2026.12.30 22:15]
+[ Foto ]
+
+empty, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 22:16]
+[ Foto ]
+
+empty, [2026.12.30 22:16]
+[ Foto ]
+
+empty, [2026.12.30 22:16]
+[ Foto ]
+
+Wellington, [2026.12.30 22:16]
+[ Foto ]
+
+Wellington, [2026.12.30 22:16]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Léu, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Anderson, [2026.12.30 22:17]
+[ Foto ]
+
+Anderson, [2026.12.30 22:17]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷🥳🥳
+
+Jennifer, [2026.12.30 22:18]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/324e81d4a4b2ed95e2096d32aec7e357ef60eb30387249a0a29a465937f2377e.png)
+[Contexto 2](../../assets/originals/10fb2f36593962227e9862ab6dfdba767d9ba8eee244bfd9ff08ef89a94d354c.png)
+[Contexto 3](../../assets/originals/8ccecf7f83a1e0987041e7dd3c795c197a9a99f02032e06894801d9049320e0a.png)
+[Contexto 4](../../assets/originals/25e7eebe4ee1ade11e485748f304bd807f87e539f607c3eae528adf6f26d30b2.png)
+[Contexto 5](../../assets/originals/badb40b7db56f88820fbb69c7e1ca1b01dc76755b76ac64e4cbd74b25927bbf7.png)
+[Contexto 6](../../assets/originals/f3eec26814eb4b59af9429dd46c6d8933cd26d9acc38c44c90dee10469f9630d.png)
+[Contexto 7](../../assets/originals/5ff60e7145d21b322bee91b946a3a82aeafc630b28e177d43a7393c881d729ca.png)
+[Contexto 8](../../assets/originals/d87dfb8693ad212f85b87627bfa1f15a992b95b9fb7fd653339d9f4e6e4cbcec.png)
+[Contexto 9](../../assets/originals/5ecdcff7c32fa8aa53de37bc44a34c3f311fc936483b9a516fc9dd5761a16cf1.png)
+
