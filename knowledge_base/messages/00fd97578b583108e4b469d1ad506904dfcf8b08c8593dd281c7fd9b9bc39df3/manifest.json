@@ -14,7 +14,7 @@
   "captured_at": "2026-12-31T05:00:53.845614",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "dia percorrido; mensagens conhecidas ausentes: 879951, 330405",
     "hashes": [],
     "native_dates": [
       "2026-12-29",
@@ -23,7 +23,16 @@
     ],
     "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-30",
+      "boundary_date": "2026-12-29",
+      "boundary_time": "22:53",
+      "boundary_author": "TIMI",
+      "raw_sha256": "fa17945a169b6f773b23879fb6880e6f924d8c38111315fdea658850ac176faa",
+      "source": "bonchat_native_copy"
+    },
+    "known_message_gap": true
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
