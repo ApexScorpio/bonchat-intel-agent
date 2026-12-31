@@ -8417,3 +8417,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b901606ffdb51b968db2c3e98c1973bd2a5f51894635d10741c4cdc41a079930.png)
 [Contexto 8](../../assets/originals/0ba29b5362cd8a6475244bc42db5272361d5b770f843310128363fbc6e69e3c3.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/c4e3d23a1f6557b6b2222f4a11b18b187e84b9a92a0a849b75dc2339ffcaf0a5.png)
+
+```text
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+Ao longo deste ano, vi muitos parceiros a agir com proatividade, a conseguir rendimentos com o próprio esforço, a comprar presentes à família e a melhorar a vida.
+
+ana martins, [2026.12.30 19:34]
+Ver que, com o vosso esforço, conseguem melhorar a vida de vocês e da vossa família. É isto que dá mais sentido ao nosso trabalho e ao dinheiro que ganhamos.
+
+ana martins, [2026.12.30 19:34]
+Espero que no novo ano todos consigamos subir mais um degrau e alcançar mais objetivos.
+
+ana martins, [2026.12.30 19:34]
+Claro que, seja qual for o nosso objetivo, não se consegue sem esforço prolongado e ação concreta.
+
+ana martins, [2026.12.30 19:34]
+Espero que todos pensem bem numa questão: como conseguir um rendimento mais estável e contínuo na TIMI?
+
+ana martins, [2026.12.30 19:34]
+Como o Jonathan mencionou antes na reunião, alcançar o objetivo de um rendimento de 2500 euros por mês.
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+Podem consegui-lo de várias formas, como subir a agente, fazer upgrade para o equipamento T6 e desenvolver o TIMI MALL
+
+ana martins, [2026.12.30 19:34]
+Ao mesmo tempo, através do trabalho em equipa e de passar a experiência aos outros, ajudando mais parceiros a crescer, também consegues aumentar ainda mais o teu rendimento.
+
+ana martins, [2026.12.30 19:34]
+Ao longo deste ano, muitos parceiros alcançaram este objetivo, e até houve bastantes parceiros a chegar a rendimentos de mais de 10000 euros por mês
+
+ana martins, [2026.12.30 19:34]
+Isto também é uma forma de progresso dentro desta empresa e uma garantia de melhorar a qualidade de vida da família.
+
+ana martins, [2026.12.30 19:34]
+Para a TIMI, o desenvolvimento da empresa não se faz sem a participação de cada parceiro. O verdadeiro valor de uma equipa não está só em juntar-se, mas sobretudo em permitir que cada pessoa aprenda, cresça e vá melhorando as suas capacidades ao longo deste processo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ba29b5362cd8a6475244bc42db5272361d5b770f843310128363fbc6e69e3c3.png)
+[Contexto 2](../../assets/originals/f7ef9f6bfdf45f8b88eea77e5b894656a5a055d6316713c6f8d067dc5f118b6e.png)
+[Contexto 3](../../assets/originals/9164f483652f83ef4222d61ca2644ee396688f280216919d693c914f2cb73068.png)
+[Contexto 4](../../assets/originals/d64d4c1573240083f519b7c460a9ab6a085c1fb6635ab3f38efe585bc379b48b.png)
+[Contexto 5](../../assets/originals/12146bdba2142bdf529c811522a250f21137644768d3f3e29f8e5f0e06d8aa3a.png)
+[Contexto 6](../../assets/originals/3accf008e9cc9f5056b56201dac79536d36762d84a14b7ccd8eea2d3f3d68216.png)
+[Contexto 7](../../assets/originals/82f4cba1bb2abeb6166441fdd9f8246c949b5d8266f0989815a5e8c201e398e4.png)
+[Contexto 8](../../assets/originals/c4e3d23a1f6557b6b2222f4a11b18b187e84b9a92a0a849b75dc2339ffcaf0a5.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/49e13c821959e1d87fcfff7cd983d2229078ceaae5125c56ed4212cec3424019.png)
+
+```text
+MORETTO, [2026.12.30 19:32]
+Começooooou
+
+Henriques, [2026.12.30 19:34]
+Boa noite, hoje não há código?
+
+ana martins, [2026.12.30 19:34]
+Boa noite a todos os parceiros da TIMI!
+
+ana martins, [2026.12.30 19:34]
+Falta só um dia para 2026 acabar. Antes de mais, quero agradecer a todos pelo esforço e pela perseverança ao longo deste ano, e também aos parceiros que já passaram dois Natais com a empresa. Obrigado pela vossa perseverança e dedicação.
+
+ana martins, [2026.12.30 19:34]
+Neste período, passámos o Natal e estamos quase a entrar no ano novo. Podem aproveitar as férias para estar bem com a família, passar momentos calorosos com os pais, o companheiro, os filhos e os amigos.
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+Ao longo deste ano, vi muitos parceiros a agir com proatividade, a conseguir rendimentos com o próprio esforço, a comprar presentes à família e a melhorar a vida.
+
+ana martins, [2026.12.30 19:34]
+Ver que, com o vosso esforço, conseguem melhorar a vida de vocês e da vossa família. É isto que dá mais sentido ao nosso trabalho e ao dinheiro que ganhamos.
+
+ana martins, [2026.12.30 19:34]
+Espero que no novo ano todos consigamos subir mais um degrau e alcançar mais objetivos.
+
+ana martins, [2026.12.30 19:34]
+Claro que, seja qual for o nosso objetivo, não se consegue sem esforço prolongado e ação concreta.
+
+ana martins, [2026.12.30 19:34]
+Espero que todos pensem bem numa questão: como conseguir um rendimento mais estável e contínuo na TIMI?
+
+ana martins, [2026.12.30 19:34]
+Como o Jonathan mencionou antes na reunião, alcançar o objetivo de um rendimento de 2500 euros por mês.
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4e3d23a1f6557b6b2222f4a11b18b187e84b9a92a0a849b75dc2339ffcaf0a5.png)
+[Contexto 2](../../assets/originals/a92a088df31e880054fa59c13ea7d5f9937316a535178ee345dcf24ec27c3a78.png)
+[Contexto 3](../../assets/originals/e8e23518da9027a88d4897bd38703eff2024da4075dfa8ea1d2548f374c57263.png)
+[Contexto 4](../../assets/originals/fae637c483a3dd8e9b78eb97e427eefdcd68f472a96f236f76386b7c1fc284f3.png)
+[Contexto 5](../../assets/originals/72120c494af4477cb3e7ababf3d7feee46a74c8f9d40ed0a5f8008126afc3977.png)
+[Contexto 6](../../assets/originals/041d8f1fd091fca4f8c1498f9ac15dae61552fb4370f9e3a34e3491f7af559bd.png)
+[Contexto 7](../../assets/originals/4f9822db7da8890ad696eb182a3d45a728153eee1d3f0f4fcbf99bdc76ff0106.png)
+[Contexto 8](../../assets/originals/49e13c821959e1d87fcfff7cd983d2229078ceaae5125c56ed4212cec3424019.png)
+
