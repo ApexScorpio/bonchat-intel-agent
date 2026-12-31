@@ -7662,3 +7662,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/557f112572c44136ed95a3fb8aa2a34e443b656c1106e0e145179f0f1a67fcdb.png)
 [Contexto 8](../../assets/originals/89866f6e4ea507b5568f69a44c7475a89e0f42e7994a41067bfe641f81226ae5.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/d9e19936bee42fb3732c31953989f3a7e87b4ef08658aaca36ea03c7a38d4648.png)
+
+```text
+Aliona, [2026.12.30 20:07]
+[ Foto ]
+
+LenaMoreira, [2026.12.30 20:08]
+presente
+
+olga pitel, [2026.12.30 20:08]
+presente
+
+pedrini, [2026.12.30 20:09]
+😎
+
+vitorino, [2026.12.30 20:09]
+prese
+
+vitorino, [2026.12.30 20:09]
+presente
+
+Gustavo henrique, [2026.12.30 20:09]
+Boa noite
+
+Gênero da Cruz, [2026.12.30 20:10]
+boa noite
+
+Relíquia Tioló, [2026.12.30 20:10]
+Olá boa noite!
+
+Simon Gerard, [2026.12.30 20:10]
+boa noite
+
+silva, [2026.12.30 20:11]
+Boa noite
+
+sandrafelix, [2026.12.30 20:11]
+presente
+
+Amaral, [2026.12.30 20:11]
+Boa noite
+
+erick, [2026.12.30 20:12]
+Opa
+
+eduarda, [2026.12.30 20:13]
+boa noite
+
+Dennis Adones, [2026.12.30 20:14]
+🙌🏾
+
+bruno silva, [2026.12.30 20:15]
+Olá
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:16]
+🎁presente
+
+Aguiar, [2026.12.30 20:17]
+Boa noite equipa
+
+Nuno Ferreira TIMI, [2026.12.30 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89866f6e4ea507b5568f69a44c7475a89e0f42e7994a41067bfe641f81226ae5.png)
+[Contexto 2](../../assets/originals/8309fe06d22b9f32bc20f0e5512a4185944dd230231b2896a7992dd2ca3cef0a.png)
+[Contexto 3](../../assets/originals/9557d2e612bdf9b10a2fdec331bd2a11ed954f83e2fdde0028a574a3ad29cf4e.png)
+[Contexto 4](../../assets/originals/4b9555ddf908f11ce40cb826267d1ebc758d89a3143b02f2c3b6ec43d9ac846d.png)
+[Contexto 5](../../assets/originals/083f605ad7f2b0dc5dbad4af5ca1f88b48fea06bc2fb9d4818303acd83452925.png)
+[Contexto 6](../../assets/originals/69e803e915ed162867ab4b196d9c931068d244967f083765ec40c80b9dfa4e0f.png)
+[Contexto 7](../../assets/originals/4316f31b1d1fca6fe65478b52abcae03aba0e9b6472f0e53a7384df98b5e723c.png)
+[Contexto 8](../../assets/originals/d9e19936bee42fb3732c31953989f3a7e87b4ef08658aaca36ea03c7a38d4648.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/a3b9c9a7fae1b023c322c165be90f0c934aaaa82d324fc65f7ef8e5a274a1ddd.png)
+
+```text
+…., [2026.12.30 20:05]
+Boa noite
+
+Marisa, [2026.12.30 20:05]
+Boa Noite!
+
+Mariana Santos, [2026.12.30 20:05]
+Boa noite
+
+Jamily Silva, [2026.12.30 20:06]
+Boa noite
+
+Pedro Santos, [2026.12.30 20:06]
+Bonne nuit
+
+Aliona, [2026.12.30 20:06]
+Boa noite,á reunião só às 21 horas pessoal, sê vamos começar á escrever presente até às 21 horas vai ser tudo cheio
+
+Ferr.:, [2026.12.30 20:06]
+Presente
+
+Radu, [2026.12.30 20:07]
+👍
+
+Carina Matias, [2026.12.30 20:07]
+Boa noite 😉
+
+Emanuel Q, [2026.12.30 20:07]
+boa noite equipa TIMI
+
+Aliona, [2026.12.30 20:07]
+[ Foto ]
+
+LenaMoreira, [2026.12.30 20:08]
+presente
+
+olga pitel, [2026.12.30 20:08]
+presente
+
+pedrini, [2026.12.30 20:09]
+😎
+
+vitorino, [2026.12.30 20:09]
+prese
+
+vitorino, [2026.12.30 20:09]
+presente
+
+Gustavo henrique, [2026.12.30 20:09]
+Boa noite
+
+Gênero da Cruz, [2026.12.30 20:10]
+boa noite
+
+Relíquia Tioló, [2026.12.30 20:10]
+Olá boa noite!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/224a5a6b6dc7207727496f55c15a1e8b16e6e08e0275999e165ee0249fafeb52.png)
+[Contexto 2](../../assets/originals/0275d358582eb81900f62fc298d3d40f80366d7cdca968cf1853de06e551df66.png)
+[Contexto 3](../../assets/originals/52fa051d4ab43a4320b3372c34812cc07c5ff106f4e6040d45bf56abb519c8b7.png)
+[Contexto 4](../../assets/originals/f7d3c56b9c56166c8ccbbf06603abf245c433155b3fbd36a151b06cbaa903e0e.png)
+[Contexto 5](../../assets/originals/19d54f86e7b6a204737e597756c54991dc980226a0fab8be68fb664f42f50c33.png)
+[Contexto 6](../../assets/originals/08d90f17831a2b522cebfcd9b7f81a4748944814071f94b8f1d69a0417230345.png)
+[Contexto 7](../../assets/originals/173139496bc51f0b4a4a13e6a50ec9144a3a85553e1239c437a21f6571821a85.png)
+[Contexto 8](../../assets/originals/a3b9c9a7fae1b023c322c165be90f0c934aaaa82d324fc65f7ef8e5a274a1ddd.png)
+
