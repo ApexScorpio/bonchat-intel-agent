@@ -890,3 +890,85 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/f34c9bfbd6fae3d0944ac4d2e86c3fc806555f6d72c9f0ff68589850507119e5.png)
 [Contexto 9](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+
+```text
+Yolanda, [2026.12.30 22:20]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Jennifer, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Nivaldo, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:21]
+Caramba! Que maravilhoso ouvir isso. Gratidão a todos! Meu maior prémio são ver todos vocês evoluir e felizes com a nossa TIMI.😍😎
+
+Vinicius, [2026.12.30 22:21]
+[ Foto ]
+
+Justino, [2026.12.30 22:21]
+[ Foto ]
+
+Vinicius, [2026.12.30 22:21]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Fernando, [2026.12.30 22:21]
+Respect
+
+Aline, [2026.12.30 22:22]
+Todos juntos 💪🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+[Contexto 2](../../assets/originals/f9f0e21c587af2d5be608f29b75a35f27b72b723648525a478e725d8d83111f9.png)
+[Contexto 3](../../assets/originals/d5efcfc90b9ba15ab12fcae3b242cbb645e5b70c9e4c113cae08b2200794965c.png)
+[Contexto 4](../../assets/originals/8efe81fbc2a34c815e288fb0ffc5a511ef46c1629637f43fb0268f706db63c1d.png)
+[Contexto 5](../../assets/originals/0d879ace8098d874a99a78ff36d51fdd96ab4d443234c354d619e93683a6dfc2.png)
+[Contexto 6](../../assets/originals/99b41113674a435e1344874ad0a72ee8d4a148570191a587bacc6d2f49dbd2a1.png)
+[Contexto 7](../../assets/originals/ad82169bd753a1beb553e6b40c56d95229874f8b4b63281130eeaf2d9d5ee45e.png)
+[Contexto 8](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0cca232ceffe67623c87e2f31c3e792f0dd484794ceb31214fd0e4f6de8ae887.png)
+
+```text
+Marcia, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Jennifer, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Nivaldo, [2026.12.30 22:20]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:21]
+Caramba! Que maravilhoso ouvir isso. Gratidão a todos! Meu maior prémio são ver todos vocês evoluir e felizes com a nossa TIMI.😍😎
+
+Vinicius, [2026.12.30 22:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f3a07a9778c5c52653d0fabdc16859f769561f856ce8dc5d5146ae2b6392b19.png)
+[Contexto 2](../../assets/originals/4786a139739a45efea47f6458ccda5b3f49d49e35cdfd545cbd00a9e2c95e99a.png)
+[Contexto 3](../../assets/originals/ab8291667521c4e6778d020adc6e5825b5a25381cd76a544768c9f93adf6a47e.png)
+[Contexto 4](../../assets/originals/34c26702c3ee6d6c0c2608d52473994b1a8faa93aa4ce5acb8b431db7e8bee6d.png)
+[Contexto 5](../../assets/originals/932de43d548f7b70d0c0ebb297eed2578fc37b1c0e1ad28f6c52bd60be465b36.png)
+[Contexto 6](../../assets/originals/786be0465b0c38f3b9f28ec674894f1b95cf842920b79f7c8b719a7c3973a296.png)
+[Contexto 7](../../assets/originals/c4c2aa3d265788a34c21657d0363d21ca4a90e26029559d05f4dca01ec9ed558.png)
+[Contexto 8](../../assets/originals/0cca232ceffe67623c87e2f31c3e792f0dd484794ceb31214fd0e4f6de8ae887.png)
+
