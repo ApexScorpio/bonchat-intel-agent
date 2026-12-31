@@ -1888,3 +1888,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a261800e555692aa967a50ef32b18f276a4e6629d1a20f1410ed1818c70accde.png)
 [Contexto 8](../../assets/originals/d1d3024b308a4f1a348f6f4b0e418b4d41ca3f7f219d7434f1281118d57c9f96.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f4ff66d7c09b825f1ca6eed2ab55cbd8196729c757960b2d5b159501ee431254.png)
+
+```text
+Túlio Vaz, [2026.12.30 12:25]
+[ Foto ]
+
+SN, [2026.12.30 12:26]
+Bom dia a todos ontem fiz o convite a 2 membros da minha equipe para adquirirem o Pack de Boas Vindas com sucesso.
+Ganhei 10+10 USDT 💴 
+Muito grata 😊
+
+Túlio Vaz, [2026.12.30 12:26]
+[ Foto ]
+
+SN, [2026.12.30 12:27]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.30 12:32]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:32]
+🔥 Caros parceiros, atenção: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e voltar a participar na compra hoje às 20:00.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+🚨 Atenção especial: resta apenas a última sessão de compra destes produtos de benefício hoje. Por favor, avisem-se uns aos outros.
+
+Julio, [2026.12.30 12:43]
+[ Foto ]
+
+empty, [2026.12.30 12:44]
+[ Arquivo : IMG_0039.PNG ]
+
+empty, [2026.12.30 12:45]
+[ Arquivo : 6001e272-fe30-4ebb-a15d-999600aac01c.JPG ]
+
+empty, [2026.12.30 12:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1d3024b308a4f1a348f6f4b0e418b4d41ca3f7f219d7434f1281118d57c9f96.png)
+[Contexto 2](../../assets/originals/6f3a829f6d409eac36e33f70dfbd05e35c1a6315ee6185f1e71479456ccfebbf.png)
+[Contexto 3](../../assets/originals/63d54eb234b94735e660b4164a62cc0997b99106aa3b47f96b6f1c2d06de46d0.png)
+[Contexto 4](../../assets/originals/c6717280262cf5418d262e5ab3bfd9d05e66b038160bce48b1935ae8e5229dac.png)
+[Contexto 5](../../assets/originals/01d44d54badac194f860aa63ed0b2eeaa325052fd1971aea01567d5f9e716ef0.png)
+[Contexto 6](../../assets/originals/232e764aab1e69e7309765dbb1e260ee95ad39b66e194630acf21a29163da22c.png)
+[Contexto 7](../../assets/originals/af4278fb2bcce619fee954c8ee7758fdff4204cf59dd2c511ba19b325f9be133.png)
+[Contexto 8](../../assets/originals/f4ff66d7c09b825f1ca6eed2ab55cbd8196729c757960b2d5b159501ee431254.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/6d8df3f38b4e7d7989f51f6f6b3dcab51e86a3e96711cf0ebbf2003630bcf7b1.png)
+
+```text
+empty, [2026.12.30 12:21]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 12:23]
+[ Foto ]
+
+Mário, [2026.12.30 12:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:24]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 91.36 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Rui Lopes, [2026.12.30 12:24]
+[ Foto ]
+
+Túlio Vaz, [2026.12.30 12:25]
+[ Foto ]
+
+SN, [2026.12.30 12:26]
+Bom dia a todos ontem fiz o convite a 2 membros da minha equipe para adquirirem o Pack de Boas Vindas com sucesso.
+Ganhei 10+10 USDT 💴 
+Muito grata 😊
+
+Túlio Vaz, [2026.12.30 12:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea93430a5391f570a4c6a615cfff726412d98a4687c1789bf0172745055da0ee.png)
+[Contexto 2](../../assets/originals/a07cb1a39badd2dce40b21ab85d82b5c1a42a862d556c15bed9389bb10151848.png)
+[Contexto 3](../../assets/originals/3692276c2125a5076164223abaa1364ebc8444353d46d8692b9e0ea0020ef238.png)
+[Contexto 4](../../assets/originals/c57060cb5b57f411e3284dee3980d7058be9834b602b4da132bc528dffccb984.png)
+[Contexto 5](../../assets/originals/eccda2ace3926a4c08dea444e1df8821f924e9e7c89ad5e06504db2a1532b8a4.png)
+[Contexto 6](../../assets/originals/770aeae75b6f0fdeab67beb5c7725a85a156d5885c7873f80e83f1531415ce95.png)
+[Contexto 7](../../assets/originals/c84d4c1563a1818cc502cee246c8f69dda528bc356a36a46a232beb5d90d52f8.png)
+[Contexto 8](../../assets/originals/6d8df3f38b4e7d7989f51f6f6b3dcab51e86a3e96711cf0ebbf2003630bcf7b1.png)
+
