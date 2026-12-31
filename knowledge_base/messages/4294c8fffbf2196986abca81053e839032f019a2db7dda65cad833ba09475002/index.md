@@ -11019,3 +11019,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ecd8987dddfcd2311e550f08a1ed8e06e4335e6941e564fa38764cd3a4af6df.png)
 [Contexto 8](../../assets/originals/70a85ebaf60d1b5bd5d95fec4d529e11781d9c1ccb4d13970d6af068878ae0bf.png)
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/180fa287806b6f71b83285b7ee8900ffd4725c1144a1ab9a0aeda1d8ff31e564.png)
+
+```text
+Denis Cabral, [2026.12.30 12:59]
+[ Foto ]
+
+Ciso, [2026.12.30 12:59]
+boa tarde
+
+Denis Cabral, [2026.12.30 12:59]
+[ Foto ]
+
+Fernando, [2026.12.30 13:02]
+[ Foto ]
+
+Ana Petrucci, [2026.12.30 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07dbc97b61a1dee59ca1ece51f3205948cefc95d7e1300a8c054e2235e442d80.png)
+[Contexto 2](../../assets/originals/aed72f50d4ff288b7f5d7e62f69d5024d0bc258c7acba2ff01455283b71cf085.png)
+[Contexto 3](../../assets/originals/dd5a0bb08f31d991762cb4edff982216d5cdfb94ed5d0153022c3bffcd40da68.png)
+[Contexto 4](../../assets/originals/04a31e780bae66cfad370548b470be5be977c754329c49c85e6cc7ab7ac36837.png)
+[Contexto 5](../../assets/originals/c8b46c754775bdf7993e61390b5eb99895c347292a32b8f9f95f109668a5689c.png)
+[Contexto 6](../../assets/originals/0a798a0942e62cbee4d44034eff1f6399341ac76d33b1863575a991a65e463cc.png)
+[Contexto 7](../../assets/originals/a7070a71f42e151d1e0f73ef1100eeba9483d0f8e6535933535e725735cd2676.png)
+[Contexto 8](../../assets/originals/180fa287806b6f71b83285b7ee8900ffd4725c1144a1ab9a0aeda1d8ff31e564.png)
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/bf3f7a81945268c2323a5ad7898b10dcacd167f377aaa3ffc56bf6b4ee098679.png)
+
+```text
+Tiago, [2026.12.30 12:49]
+Ajudei o meu amigo a experimentar o equipamento T4. Depois de terminada a experiência de 3 dias, ele completa a diferença e compra o equipamento T4 para se tornar parceiro TIMI. A experiência de 3 dias serve para o meu amigo se familiarizar primeiro com a operação.
+
+Tiago, [2026.12.30 12:50]
+[ Foto ]
+
+TIMI, [2026.12.30 12:58]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:58]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+Denis Cabral, [2026.12.30 12:59]
+[ Foto ]
+
+Ciso, [2026.12.30 12:59]
+boa tarde
+
+Denis Cabral, [2026.12.30 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0459c010a0156435068e74163a9203d20dda44450ab30ae0afea18302090882.png)
+[Contexto 2](../../assets/originals/55d22f80d431ef9354716a638e67713dbf565327b4737a52e4476b2d89d22a82.png)
+[Contexto 3](../../assets/originals/721880255c95ff54cac705b131b8b8597f778f3591827467a464f76ddeaab0e3.png)
+[Contexto 4](../../assets/originals/ad1947ecfe6d48ccfaead209e1cc3c6ebbfbefd2da5fed361c98a6f830a99046.png)
+[Contexto 5](../../assets/originals/a4a7ec51c405579a6747caeb0865a9c9a4b77078b20b12024b336e18c7482dbe.png)
+[Contexto 6](../../assets/originals/d34782a4224ea30b59782f86a94c03c73c6143798656dcb8f96255974fedf6bc.png)
+[Contexto 7](../../assets/originals/7422164fa10cd93a9fc28b4413c63fa53e5f1152534238431b028c5d9d329d16.png)
+[Contexto 8](../../assets/originals/bf3f7a81945268c2323a5ad7898b10dcacd167f377aaa3ffc56bf6b4ee098679.png)
+
