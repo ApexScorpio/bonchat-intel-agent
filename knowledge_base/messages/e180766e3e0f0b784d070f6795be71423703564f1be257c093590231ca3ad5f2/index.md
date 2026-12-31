@@ -1652,3 +1652,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3964db75c6d4c5abe902cdf880d9986c9d80d8c303b620225a195868879c7be4.png)
 [Contexto 8](../../assets/originals/02cc691a38782c8fd2ee08ed61b772b397eb89fcffe53857d15cf39191be2a42.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/7d54aa9b9abd9865df37d3149b2d92ade4586156ae3ca211e057032eb81d0213.png)
+
+```text
+nei, [2026.12.30 22:06]
+[ Foto ]
+
+Eduardo, [2026.12.30 22:06]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+nei, [2026.12.30 22:06]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+José Carlos, [2026.12.30 22:07]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paulo Pereira, [2026.12.30 22:07]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/278936f47b9c1325540d97bdeb953e8b81a01ea1d110ad7236537ebf8b6bfe95.png)
+[Contexto 2](../../assets/originals/5695b5f00b960f9ee62b00c43302c285f47f308db6d3fa897be1362180ed2f59.png)
+[Contexto 3](../../assets/originals/76daa898ea3d336d73330ea9e8be19cd6508a56a8bdf317d86f897f7355593fd.png)
+[Contexto 4](../../assets/originals/edc5a9db69fc2e3fe11dc8f777bd7d28d91117271bc7a10f13c9de03864b4637.png)
+[Contexto 5](../../assets/originals/2ce017d299afb7a785a1b0677114c0f34827221f6f8fb05e6ca31fcdec347a23.png)
+[Contexto 6](../../assets/originals/a1f4d47c5b873fb28f61c82a294abefc4aed8dd4118fa78ceaa04e0c2d993cd5.png)
+[Contexto 7](../../assets/originals/edeb9eec069d7045797cb57c7e714e0110002e61334a2546c2ae0916246801db.png)
+[Contexto 8](../../assets/originals/7d54aa9b9abd9865df37d3149b2d92ade4586156ae3ca211e057032eb81d0213.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/2fac2ab141f3954975cd0531190873d62ad709ff114bb4c4333baac57bac23be.png)
+
+```text
+Preciosa Correia, [2026.12.30 22:05]
+[ Foto ]
+
+Aline, [2026.12.30 22:05]
+[ Foto ]
+
+nei, [2026.12.30 22:06]
+[ Foto ]
+
+Eduardo, [2026.12.30 22:06]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+nei, [2026.12.30 22:06]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+José Carlos, [2026.12.30 22:07]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paulo Pereira, [2026.12.30 22:07]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61c4860961b4bb32592f962e4cbbb899d82d8b47a92647409d99bad36a4fa982.png)
+[Contexto 2](../../assets/originals/290b435654dba7f6ff819114f29e2b6b3dccc6c2cdc2c7da8142323041396129.png)
+[Contexto 3](../../assets/originals/eb935fe5dcb64f3873c3e2751b9ef88e4fc8bb238136c6698e3f0bc2d530e951.png)
+[Contexto 4](../../assets/originals/fc3b1f5a6925b0aaba4a4677f1856c56540a269a84e0c0cd6b442921d67bb2e9.png)
+[Contexto 5](../../assets/originals/98af327649c3454442b9ca5e0229aabf771473df91dcdf2b482c2bc12f77dec6.png)
+[Contexto 6](../../assets/originals/25b7b80e975dea3963c6944a92fc986b4cc2ef3d8c681e72e1ed0897335bc732.png)
+[Contexto 7](../../assets/originals/cb3ab759bef55be0dc88aac3a0670c1ee6ac200bea9addde86870b075a843d61.png)
+[Contexto 8](../../assets/originals/2fac2ab141f3954975cd0531190873d62ad709ff114bb4c4333baac57bac23be.png)
+
