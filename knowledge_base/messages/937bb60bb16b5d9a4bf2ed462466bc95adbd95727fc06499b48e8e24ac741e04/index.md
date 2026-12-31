@@ -447,3 +447,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a6fad4fd4221d69400b20fe6f1e721fac0da468eef2cb25c38e4fb6c27462454.png)
 [Contexto 8](../../assets/originals/8e8dc3e8703204bb111252a5e04bdc7c1cc1ece75cd0826ddc7725065436578a.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/26b3927562c6554a7ec8d7c0bc25466e4d8ee10764ebaeaf738f204f691227fe.png)
+
+```text
+empty, [2026.12.30 22:29]
+[ Foto ]
+
+Elaine, [2026.12.30 22:31]
+[ Foto ]
+
+Cris, [2026.12.30 22:32]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Cris, [2026.12.30 22:32]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fatima Carvalho, [2026.12.30 22:33]
+[ Arquivo : PHOTO-2026-12-30-22-21-47.jpg ]
+
+Cris, [2026.12.30 22:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 22:37]
+[ Foto ]
+
+Gustavo Loureiro, [2026.12.30 22:38]
+é isso aí meu amigo quando ganhar divida comigo 😃😃😃😃
+
+empty, [2026.12.30 22:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:45]
+[ Foto ]
+
+Elaine, [2026.12.30 22:45]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 22:46]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 22:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e8dc3e8703204bb111252a5e04bdc7c1cc1ece75cd0826ddc7725065436578a.png)
+[Contexto 2](../../assets/originals/d8bc44843840e81af81fc8dda092c558b532678809ce4f6a49b67f8b41d29f87.png)
+[Contexto 3](../../assets/originals/79c85fa0497e728a9bf6a389719b20aeab0a4d784fbb252bde854bd70f3ce399.png)
+[Contexto 4](../../assets/originals/0ec22b74b047f9ed260d45bc7bd40fca0a8187134430222c02f1d496bc5f906e.png)
+[Contexto 5](../../assets/originals/37e81a9df514b7ff044c8fdd3edfa864af9eb239a5208dfe72e142479b0399a3.png)
+[Contexto 6](../../assets/originals/93b45cd4f2218b61998e135971f094a4db382a86c2f7282fce2ea16fe1617dc1.png)
+[Contexto 7](../../assets/originals/277e9981fb9ac78048554086530ae4e5a6eae9c2675a82ce8bac16ac1da1cf38.png)
+[Contexto 8](../../assets/originals/26b3927562c6554a7ec8d7c0bc25466e4d8ee10764ebaeaf738f204f691227fe.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/3bf1cb9757126c8afd16d82d5da8b7f1389b8882a7c22be9e1af1e8348070928.png)
+
+```text
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+
+empty, [2026.12.30 22:23]
+[ Foto ]
+
+empty, [2026.12.30 22:23]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Eliana, [2026.12.30 22:24]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafael Reis, [2026.12.30 22:24]
+[ Foto ]
+
+Rafael Reis, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Cláudio da silva, [2026.12.30 22:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Cláudio da silva, [2026.12.30 22:26]
+[ Foto ]
+
+empty, [2026.12.30 22:29]
+[ Foto ]
+
+Elaine, [2026.12.30 22:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad4e10b5588ab57f9cf8d8feabe8d8a688a3342ebbd7ddde19d672eeadbea9e3.png)
+[Contexto 2](../../assets/originals/e53308337e0d6c44cdca50045896c734e08f1807e1dbc99e5fc4f24d8fd645ec.png)
+[Contexto 3](../../assets/originals/e5eedcabca04c19127c8d292f7b3550002f0e22c7306b6f53681e500b53d5369.png)
+[Contexto 4](../../assets/originals/b761d60805d7a8d98d1ca14baa08d3cf318156b4abf7ab0f564efbd9ce01e0ff.png)
+[Contexto 5](../../assets/originals/a9692dd6301ed7f8ab40a166d10532db466941fb21ff99fe91ad70b3c3892852.png)
+[Contexto 6](../../assets/originals/2d2a466ec2c76ed6f8b3f6879a6645cf000212e4efd18c81d057431e349375e6.png)
+[Contexto 7](../../assets/originals/c6f2d57b112d73b4356c54166f31cbf8664c7ab7c0e86aca7d0c5c571a05e3c1.png)
+[Contexto 8](../../assets/originals/3bf1cb9757126c8afd16d82d5da8b7f1389b8882a7c22be9e1af1e8348070928.png)
+
