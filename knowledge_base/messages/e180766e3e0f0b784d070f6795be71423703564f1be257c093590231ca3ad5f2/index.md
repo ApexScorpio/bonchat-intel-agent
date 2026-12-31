@@ -1189,3 +1189,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6df934d933a32d4129aa69528dd9ba1ff436025365216ed3c2884c57de80ef5.png)
 [Contexto 8](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/917602272a6b1b027d9f419d244619f97d72a2eb9249c01d8a63edb4844df45d.png)
+
+```text
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+
+Wellington, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Jorge Santos, [2026.12.30 22:16]
+👏
+
+Nuno, [2026.12.30 22:16]
+obrigado Timi
+
+Neves, [2026.12.30 22:16]
+[ Foto ]
+
+Neves, [2026.12.30 22:16]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aline, [2026.12.30 22:16]
+😂😂
+
+Lurdes, [2026.12.30 22:16]
+🔥 JAMES VICK — RUMO AO TOPO! 🔥
+🏆 MELHOR GESTOR DO ANO 2026!
+Determinação, liderança, visão e resultados! O sucesso é fruto de trabalho, dedicação e ambição.
+O topo é o destino! 💚🚀
+#JamesVick #RumoAoTopo #MelhorGestor2026 #Liderança 💚
+
+Elaine, [2026.12.30 22:16]
+Fernando, você é o cara!!!! bjnhos
+
+Fernando, [2026.12.30 22:16]
+Gratidão minha amiga
+
+Léu, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+[Contexto 2](../../assets/originals/fa83d647a5250d01e9b4d59e0c02f8fc4e90b9bd7caa0f132828827b3729fe93.png)
+[Contexto 3](../../assets/originals/2f3b4d161c1c5c77a7abeb8023fe1ca0502b5964a8526b9a8802679f99b76861.png)
+[Contexto 4](../../assets/originals/07bf6688c91d6c54570b3a739351b86c1a87a43a14f42f5b0bad9421e375f8c4.png)
+[Contexto 5](../../assets/originals/98661ef3922b801d42750ebbc7eddd49b64731377294ed4560fd33d53d5462c2.png)
+[Contexto 6](../../assets/originals/b91effb1e9e307f53c466550c1b233ede64d62b2bf22b026b5fdf6e9eb4ba484.png)
+[Contexto 7](../../assets/originals/0b6741cb9b29c74f55da6469a3c283b2a7d3aa2f2ff770b45a587f1a33221196.png)
+[Contexto 8](../../assets/originals/917602272a6b1b027d9f419d244619f97d72a2eb9249c01d8a63edb4844df45d.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/d16a7c806250782fb9b191b1f81e01e22260e6a886d9b64f66cd9d5386505284.png)
+
+```text
+Aline, [2026.12.30 22:15]
+Já sabes, na torcida por ti! 🙏
+
+Cláudia, [2026.12.30 22:15]
+Já tratei do carregamento. O meu amigo começou a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. Depois de terminar a experiência, se o meu amigo quiser juntar-se à TIMI e comprar o equipamento, eu também o ajudo. 👍👍👍
+
+Nuno, [2026.12.30 22:15]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:15]
+Até o Gestor Alexey já sabe quem é o melhor 😎😂😂😂😂😂😂😂😂
+
+Nuno, [2026.12.30 22:15]
+[ Arquivo : Screenshot_20261230_221405_Revolut.jpg ]
+
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+
+Wellington, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Jorge Santos, [2026.12.30 22:16]
+👏
+
+Nuno, [2026.12.30 22:16]
+obrigado Timi
+
+Neves, [2026.12.30 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02f92e33037405b532357e7adfadd7a267c14fcf1749a2608c540b7a72de4173.png)
+[Contexto 2](../../assets/originals/ced66b8b0afa1ff0caf5233eae5ddb83a051a0078990d39e51e02f7f704fd1b9.png)
+[Contexto 3](../../assets/originals/a5ed720a6d85e5af78ec09be809c0911e5489071f7e14bdfe57a1e20410a1109.png)
+[Contexto 4](../../assets/originals/7587e998d78faab6aade8d45d897f8effb9c506e3920b9d2eb1bdfb29f0d435a.png)
+[Contexto 5](../../assets/originals/191352a2ba88ff1ee78eb47ff5bdd5e36bb013dfee308bc7cc38cbeb70877386.png)
+[Contexto 6](../../assets/originals/f2dbd597105822993e99ccb95274007ddf6262b1f83938bf5127d0221587f4af.png)
+[Contexto 7](../../assets/originals/b203e69b02b0adf8801708016df6e91504f518538beda4dc237b92d3025b2e1d.png)
+[Contexto 8](../../assets/originals/d16a7c806250782fb9b191b1f81e01e22260e6a886d9b64f66cd9d5386505284.png)
+
