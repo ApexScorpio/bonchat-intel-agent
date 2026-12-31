@@ -2241,3 +2241,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/38e732db7b8bafc7f58379a0a5c23c7b7a2f685cffec1ed4dbb3272fe842b21f.png)
 [Contexto 8](../../assets/originals/eb5fa7d0a2747d22a1ad268ca55f96878622ddc0658885f28bdc14522ba36118.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/780a4dce47823100ff3fc5d161eac55c0522ba679c1545120f57372cf2156590.png)
+
+```text
+empty, [2026.12.30 14:49]
+[ Foto ]
+
+empty, [2026.12.30 14:49]
+Olá sou o Hugo Valério 
+Hoje quero partilhar convosco mais um comprovativo de levantamento, no valor de 616,52 €, realizado no dia 29/12/2026.
+Desde que entrei na TIMI, tenho acompanhado os meus resultados e os meus levantamentos. Quero partilhar convosco a minha experiência: até hoje, não tive nenhum pagamento em falta.
+No meu caso, depois de solicitar um levantamento na TIMI, o dinheiro tem entrado na minha conta bancária dentro de um prazo de até 72 horas. É esta a experiência que tenho tido e que posso testemunhar através dos meus comprovativos.
+Não partilho isto para convencer ninguém apenas com palavras, mas para mostrar a minha experiência através de registos concretos.
+Sei que muitos parceiros novos chegam com dúvidas, receios e perguntas. É perfeitamente normal! Ninguém deve avançar sem primeiro compreender como funciona, conhecer as condições e esclarecer todas as suas dúvidas.
+Mas também vos digo uma coisa: não fiquem apenas pelas dúvidas. Procurem informação, participem nas reuniões, façam perguntas, acompanhem os vossos colegas e analisem os resultados com espírito crítico.
+Eu próprio comecei com receios e fui aprendendo passo a passo. Hoje sou Agente Nível 2, tenho mais de 30 parceiros na minha equipa e continuo a trabalhar para alcançar o nível seguinte.
+Quero que todos tenham oportunidade de aprender, evoluir e alcançar os seus próprios objetivos, sempre com responsabilidade e sem dar passos maiores do que as suas possibilidades.
+Uma equipa forte constrói-se com transparência, entreajuda, responsabilidade e trabalho.
+Não quero que acreditem apenas naquilo que digo. Quero que procurem conhecer, confirmar e tirar as vossas próprias conclusões
+Vamos continuar a crescer, aprender e trabalhar juntos!
+
+TIMI, [2026.12.30 14:53]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.30 14:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.30 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:55]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb5fa7d0a2747d22a1ad268ca55f96878622ddc0658885f28bdc14522ba36118.png)
+[Contexto 2](../../assets/originals/8011b3f25fe2569117f9e5ae57e4d6d8f0dcdb024fae04399611e2b1e50c4d96.png)
+[Contexto 3](../../assets/originals/813ba8b1e985ebdc8a9a5fce38ffc34a77d775e235581f2042671afdac62251c.png)
+[Contexto 4](../../assets/originals/8bb6b22dc1b48242fea67f28197a3ae6d3525ca97d3d547772edc34b7876eeb1.png)
+[Contexto 5](../../assets/originals/8fb1ee2f356c70cd62dd2e3efcb2ce3d2faa0a9983d4e1e1d67cefc9c97d6c91.png)
+[Contexto 6](../../assets/originals/1043d9237d254b7e4f0accda8f28eb998249082a849a8aa5982c77a24a318b42.png)
+[Contexto 7](../../assets/originals/914a4c199cdd9adc075de8a02e18cd44b3d54c52a322754b7741e43fdb706723.png)
+[Contexto 8](../../assets/originals/780a4dce47823100ff3fc5d161eac55c0522ba679c1545120f57372cf2156590.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6e3f74e48314a8d8f9ca84a7f4f655febe419f8c3b1c5054af52c2fb3185fcfb.png)
+
+```text
+Márcio, [2026.12.30 14:26]
+[ Foto ]
+
+Elaine, [2026.12.30 14:42]
+VOCÊ SABIA QUE NA TIMI O SEU CRESCIMENTO TAMBÉM PODE GERAR RECOMPENSAS PARA VOCÊ E SUA EQUIPE?
+
+A TIMI apresenta um novo plano de crescimento com duas categorias: Elite S e Elite SS!
+
+Para alcançar o Elite S, você precisa desenvolver uma equipe com 5 membros L1, cada um adquirindo um equipamento T3 ou superior. A promoção apresenta uma recompensa total de 780 USDT!
+
+Já no Elite SS, com 5 parceiros L1 adquirindo equipamentos T4 ou superiores, o total apresentado chega a 2.175 USDT!
+
+E tem mais: existem bônus adicionais de apoio quando você ajuda seus parceiros a desenvolverem suas próprias equipes!
+
+Isso significa que o crescimento não precisa ser individual. Você pode crescer ajudando outras pessoas a crescer também!
+
+Vamos conhecer juntos as oportunidades da TIMI!
+
+Elaine, [2026.12.30 14:42]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+
+Elaine, [2026.12.30 14:42]
+[ Vídeo ]
+
+Elaine, [2026.12.30 14:42]
+[ Foto ]
+
+empty, [2026.12.30 14:49]
+[ Vídeo ]
+
+empty, [2026.12.30 14:49]
+[ Foto ]
+
+empty, [2026.12.30 14:49]
+Olá sou o Hugo Valério 
+Hoje quero partilhar convosco mais um comprovativo de levantamento, no valor de 616,52 €, realizado no dia 29/12/2026.
+Desde que entrei na TIMI, tenho acompanhado os meus resultados e os meus levantamentos. Quero partilhar convosco a minha experiência: até hoje, não tive nenhum pagamento em falta.
+No meu caso, depois de solicitar um levantamento na TIMI, o dinheiro tem entrado na minha conta bancária dentro de um prazo de até 72 horas. É esta a experiência que tenho tido e que posso testemunhar através dos meus comprovativos.
+Não partilho isto para convencer ninguém apenas com palavras, mas para mostrar a minha experiência através de registos concretos.
+Sei que muitos parceiros novos chegam com dúvidas, receios e perguntas. É perfeitamente normal! Ninguém deve avançar sem primeiro compreender como funciona, conhecer as condições e esclarecer todas as suas dúvidas.
+Mas também vos digo uma coisa: não fiquem apenas pelas dúvidas. Procurem informação, participem nas reuniões, façam perguntas, acompanhem os vossos colegas e analisem os resultados com espírito crítico.
+Eu próprio comecei com receios e fui aprendendo passo a passo. Hoje sou Agente Nível 2, tenho mais de 30 parceiros na minha equipa e continuo a trabalhar para alcançar o nível seguinte.
+Quero que todos tenham oportunidade de aprender, evoluir e alcançar os seus próprios objetivos, sempre com responsabilidade e sem dar passos maiores do que as suas possibilidades.
+Uma equipa forte constrói-se com transparência, entreajuda, responsabilidade e trabalho.
+Não quero que acreditem apenas naquilo que digo. Quero que procurem conhecer, confirmar e tirar as vossas próprias conclusões
+Vamos continuar a crescer, aprender e trabalhar juntos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/780a4dce47823100ff3fc5d161eac55c0522ba679c1545120f57372cf2156590.png)
+[Contexto 2](../../assets/originals/051053d3927b49f0a6d3f0ac20d42677c1ef293b8c2e18b0992a1987150c0139.png)
+[Contexto 3](../../assets/originals/7dd6d6c7b495438198b5e6c6ea976f365a633614943e5c6bd83390a7b74fd94b.png)
+[Contexto 4](../../assets/originals/c014b04384546c35661849a4a165d295c19fb655856e1eaf0988b700da39ea62.png)
+[Contexto 5](../../assets/originals/088a7dfb3ec09056f054a63849119323da2d3e183966c8b0742438240786a44c.png)
+[Contexto 6](../../assets/originals/d86c7ba99f26bca1de60708d7a8fd3c1367d3ade16eaddc25436a94b6c20a9c1.png)
+[Contexto 7](../../assets/originals/3fb346244cd066ebb3ddd6d2fde84bf9a22889810b3c6cf94cfbb1785f8966f7.png)
+[Contexto 8](../../assets/originals/6e3f74e48314a8d8f9ca84a7f4f655febe419f8c3b1c5054af52c2fb3185fcfb.png)
+
