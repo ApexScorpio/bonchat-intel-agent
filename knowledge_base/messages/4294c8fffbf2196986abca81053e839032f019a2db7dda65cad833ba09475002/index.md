@@ -6008,3 +6008,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a5b03cc751053d4a7b884157c1c0f2c979e3bca0874037b80961b63eea46387.png)
 [Contexto 8](../../assets/originals/51e3284de3c45728d323c22a71af0e5160c8c7a43b8ff87adfa368cafdcd8a79.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/4d4be571adcb6cd6f6968188bf72550181917e1461b65d20110ed49e72811cba.png)
+
+```text
+Ivanete, [2026.12.30 20:56]
+presente na reunião
+
+Miguel, [2026.12.30 20:56]
+Boa noite
+
+Faria, [2026.12.30 20:56]
+boa noite.💪
+
+Sónia Santos, [2026.12.30 20:56]
+presente
+
+Said Ali, [2026.12.30 20:56]
+Boa noite 🙋😊🚴 Presente
+
+Maria, [2026.12.30 20:56]
+boa noite
+
+Tatarovska, [2026.12.30 20:56]
+❤️
+
+Vitor Fonseca, [2026.12.30 20:56]
+edtou presente
+
+Eva Horta, [2026.12.30 20:56]
+boa noite
+
+Natércia, [2026.12.30 20:56]
+Boa noite
+
+kaue, [2026.12.30 20:56]
+Boa noite
+
+Maria, [2026.12.30 20:57]
+presente
+
+Zânia, [2026.12.30 20:57]
+boa noite
+
+silva, [2026.12.30 20:57]
+boa noite
+
+Israel ribeiro, [2026.12.30 20:57]
+boa noite
+
+Marco, [2026.12.30 20:57]
+Boa noite
+
+costa, [2026.12.30 20:57]
+Olá boa noite.
+
+Diogo, [2026.12.30 20:57]
+boa noite
+
+Goncalves, [2026.12.30 20:57]
+Bora people, já cá estou!
+
+Luiz, [2026.12.30 20:57]
+boa noite
+
+António Matias, [2026.12.30 20:57]
+presente
+
+Emanuel Bastos, [2026.12.30 20:57]
+boa noite
+
+Josiana, [2026.12.30 20:57]
+boa noite presente
+
+Sirlei Aparecida Silva, [2026.12.30 20:57]
+boa noite
+
+Agnalda, [2026.12.30 20:57]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51e3284de3c45728d323c22a71af0e5160c8c7a43b8ff87adfa368cafdcd8a79.png)
+[Contexto 2](../../assets/originals/3fea127ad0dd1bfd4997876358a1c0a01c16fc43a2d55879ae53a771bb0e5a36.png)
+[Contexto 3](../../assets/originals/7399e01762e9f9913e0e8f31a19211aea48fa9cf54955e250074e84dea9adc5a.png)
+[Contexto 4](../../assets/originals/b146896b4c0f6ddd7d95116d08715f70ba4f566b9713d463dc87b845af87df02.png)
+[Contexto 5](../../assets/originals/9dccafe04ad38335cacd233fe441ffd57f0b9606376bf008f786afc791ddd6dc.png)
+[Contexto 6](../../assets/originals/c61da88f97537cb86f2b664104b15e7f3773648ec452fa1b9dc59ac3dfe5efec.png)
+[Contexto 7](../../assets/originals/23960e4623c14f89b879f55216a790e0fce0d42fea1f97ecf6bebc7ce28e9428.png)
+[Contexto 8](../../assets/originals/4d4be571adcb6cd6f6968188bf72550181917e1461b65d20110ed49e72811cba.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/756aec8aa4f25de581bb9128048d1198c2c60f60fb1d70ef80f84f19616fe2cb.png)
+
+```text
+silva, [2026.12.30 20:56]
+[ Foto ]
+
+Elisângela Gonçalves, [2026.12.30 20:56]
+boa noite
+
+Angela Sousa, [2026.12.30 20:56]
+[ Foto ]
+
+Patrício, [2026.12.30 20:56]
+Boa noite
+
+pereiraI, [2026.12.30 20:56]
+presente
+
+renato, [2026.12.30 20:56]
+Presente
+
+silvia marcelino, [2026.12.30 20:56]
+Boa noite
+
+Bruna Mendes, [2026.12.30 20:56]
+Presente
+
+Gustavo, [2026.12.30 20:56]
+Boa noite
+
+Ivanete, [2026.12.30 20:56]
+presente na reunião
+
+Miguel, [2026.12.30 20:56]
+Boa noite
+
+Faria, [2026.12.30 20:56]
+boa noite.💪
+
+Sónia Santos, [2026.12.30 20:56]
+presente
+
+Said Ali, [2026.12.30 20:56]
+Boa noite 🙋😊🚴 Presente
+
+Maria, [2026.12.30 20:56]
+boa noite
+
+Tatarovska, [2026.12.30 20:56]
+❤️
+
+Vitor Fonseca, [2026.12.30 20:56]
+edtou presente
+
+Eva Horta, [2026.12.30 20:56]
+boa noite
+
+Natércia, [2026.12.30 20:56]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78a176d8d50e63936ad7329eb2268983fa0cf25021d8d61dc6c9e0ebdb3e57c1.png)
+[Contexto 2](../../assets/originals/57b02520b9a98ee64eb0afb4fde1dd9f818ed375c3c52f75f42434b75c9937e6.png)
+[Contexto 3](../../assets/originals/8076ec0588970a8c1bebb726f67044e92c0ebf88f40bea6deaba9271450f5c87.png)
+[Contexto 4](../../assets/originals/b8e48b230830f24f430a91738979e7847378af253438da9ea7da91110ac7aa4c.png)
+[Contexto 5](../../assets/originals/b3a3c52b25c5b9c08db20d30cc91dd9797b465dc5aef9c632fcaab6f9896bdef.png)
+[Contexto 6](../../assets/originals/c4522d5a0b529dcb791a6560d85fbeec351f57f51e16a57305984e7879031bf2.png)
+[Contexto 7](../../assets/originals/6c195f0f32c2f287dc4ce103095720ddb633aff40df9c183267d7725d05fb73f.png)
+[Contexto 8](../../assets/originals/756aec8aa4f25de581bb9128048d1198c2c60f60fb1d70ef80f84f19616fe2cb.png)
+
