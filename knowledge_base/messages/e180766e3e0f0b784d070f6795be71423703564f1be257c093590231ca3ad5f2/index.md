@@ -2469,3 +2469,69 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d5c61786e43bbcbe152eaa9ea7e91d7d855878ae698ba9e84af7a06984d4ac8e.png)
 [Contexto 8](../../assets/originals/58a9a5477ec1abeae00e11cadb9d71e3a2c38ef201857c6c9209fb4ec6954c1b.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/acb7254c682a77eb8d2f47282b19b25801fbead2e360c34af0d2bd1c5f1e3e36.png)
+
+```text
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+TM, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferr.:, [2026.12.30 21:51]
+[ Foto ]
+
+Graziele, [2026.12.30 21:51]
+[ Foto ]
+
+elsa, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1430bf9941e024a5ac5a0d74879d79bdb2cc34bd6d41ba8673940fbe3b30b8b.png)
+[Contexto 2](../../assets/originals/8c115e01fcf2d73db1bdae00dfcfa40887a555d017a3b6411031128704fe5e13.png)
+[Contexto 3](../../assets/originals/8451abda80ae5700714964e1b559896e8bd8e347b9332a8d0f3fb2db0d9cc54c.png)
+[Contexto 4](../../assets/originals/fb6eda4fe7d5302ea44ffbc71be4bf58b4c46fafe259f6f97f2652f665b058ae.png)
+[Contexto 5](../../assets/originals/85d842bf3bbba9cf0cdbe732eb7dafc49fb6dc5efcea7bdd5fd1b7b05710a121.png)
+[Contexto 6](../../assets/originals/a98a778dffd88ecfaead1b9471e9f17f18cc9552c14b05566d93c409c3f4d431.png)
+[Contexto 7](../../assets/originals/7c012d32cc44f4b290286247c3e3420bc275b9aa87d8f20891492d4c9327d03f.png)
+[Contexto 8](../../assets/originals/acb7254c682a77eb8d2f47282b19b25801fbead2e360c34af0d2bd1c5f1e3e36.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/1842172cecf265ae7d78f0e58cb84a7bbb6a9917a9736bce36cc8a333dee3407.png)
+
+```text
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+Miguel Silva, [2026.12.30 21:50]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+TM, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferr.:, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abd7b2f0767670c8d29d12f675a79d8e6544f4aec11cd9268ee07752b6336255.png)
+[Contexto 2](../../assets/originals/e921911a5819eaaedfabf66a1cfd0a536bff3fa17f0b5ae95475b04b207aed13.png)
+[Contexto 3](../../assets/originals/3ed287cb38c9d62c1bc9ecff5c46c620de91b777df1db4071ab94753ad9819be.png)
+[Contexto 4](../../assets/originals/35564e169354363194abcacf588201376c2f803d15b5e9caeab6ebafa5e54fc5.png)
+[Contexto 5](../../assets/originals/6ab8f807b7e2227c2d1e5e6798791a5c3d6554676997b74143b8111f8a1e2d54.png)
+[Contexto 6](../../assets/originals/52f5582f759b3d879d3c54448d357ec5a5babdadced8864ef67e513ad72eb977.png)
+[Contexto 7](../../assets/originals/b729ae1d1f739d0c6e9df816c595868d71094c2bd68e112cd3e4f06a4428ae66.png)
+[Contexto 8](../../assets/originals/9dc366756d189827e3d30068114e332512f0ee984e4e02230bfc6807bbedb0ea.png)
+[Contexto 9](../../assets/originals/1842172cecf265ae7d78f0e58cb84a7bbb6a9917a9736bce36cc8a333dee3407.png)
+
