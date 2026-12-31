@@ -12476,3 +12476,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90cb858073b1c43bc5425ba121d42a57ce00306076b03899598e3950434f6e3f.png)
 [Contexto 8](../../assets/originals/405b6b0fedbe1cf3c78a600b59f8e3df5fdd3836831318b28e12497d48132e6c.png)
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/5d63a9a252d2062624a5c808fda3c191e619b370cf80e7251b17778d1acefe6c.png)
+
+```text
+TIMI, [2026.12.30 11:00]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:00]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Marques, [2026.12.30 11:00]
+Ok Obrigado pelas dicas, então o código das 11h está já a sair certo?
+
+bruno silva, [2026.12.30 11:01]
+presente
+
+Carol rocha, [2026.12.30 11:01]
+bom dia
+
+TIMI, [2026.12.30 11:02]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:03]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Said Ali, [2026.12.30 11:03]
+[ Foto ]
+
+Josiana, [2026.12.30 11:03]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb8b9c71cca97a8727b12a2e637576dc2473ae37b9431ecc7a086e5a9df3c65a.png)
+[Contexto 2](../../assets/originals/944369c97e04f9ee40be72ba35f4494bd229a0ec3387091203a8d3328c0a2dc2.png)
+[Contexto 3](../../assets/originals/bf8f2e19c085c35aa9eb7f33bd6fb8dee653b282a29c757126b6a0a1ae9f8c19.png)
+[Contexto 4](../../assets/originals/a506db81c73cc202beeac963b62a845b7237ae09d88ad2dd906d36de39211228.png)
+[Contexto 5](../../assets/originals/29ae726a2bc89cf5d541d51ff8359c7a5de0e093b5dbb231873640b042a7c51e.png)
+[Contexto 6](../../assets/originals/81d5da342a9d8a76727ee8f86d132586e7a244dfa5a5503436c83a6f9a796631.png)
+[Contexto 7](../../assets/originals/063f1f72dca967dd06a80cec8a6aff202bf0eb72d451b89f168b65bbb991476b.png)
+[Contexto 8](../../assets/originals/5d63a9a252d2062624a5c808fda3c191e619b370cf80e7251b17778d1acefe6c.png)
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/9ddb8429d98b0f28b8ea76fc3ee145fe3f7597a6c33ab1b954d552499ff9fba9.png)
+
+```text
+Carolina, [2026.12.30 10:55]
+Sou a Carolina e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 955 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Carolina, [2026.12.30 10:55]
+[ Foto ]
+
+Rayan, [2026.12.30 10:56]
+bom dia
+
+Denis Cabral, [2026.12.30 10:59]
+Consegue sim, mas só a partir das 19hs.
+Grave bem: das 11 às 13hs. 
+ou das 19 às 22hs. 
+De segunda a sexta, exceto sábados, domingos e feriados.
+HÁ SEMPRE CONTEÚDO antes da divulgacão do Código para ativar sua bike. 🙌
+
+TIMI, [2026.12.30 11:00]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:00]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Marques, [2026.12.30 11:00]
+Ok Obrigado pelas dicas, então o código das 11h está já a sair certo?
+
+bruno silva, [2026.12.30 11:01]
+presente
+
+Carol rocha, [2026.12.30 11:01]
+bom dia
+
+TIMI, [2026.12.30 11:02]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d63a9a252d2062624a5c808fda3c191e619b370cf80e7251b17778d1acefe6c.png)
+[Contexto 2](../../assets/originals/fc168c2e81eee9d658032d25a6a0c9fe0634264b55bf434d1af12b48d8d876fc.png)
+[Contexto 3](../../assets/originals/c6505476ed5eb8ada83c473b122ac642ec90123ea7f43eb92e8b321454d70672.png)
+[Contexto 4](../../assets/originals/cedc2e6b2bc6ee6b9d638e42ac85970a71fbdc9f4134ec8958520081b9b035a0.png)
+[Contexto 5](../../assets/originals/c6e345316e9d390024ecfe15d06a2c262d059613fdcb705713d61208a3a2be50.png)
+[Contexto 6](../../assets/originals/cbe737706125fe72aecf4269c14515492bae7e6a0c6ec3ba2d23905960032516.png)
+[Contexto 7](../../assets/originals/ca2d9e6e03137e2074bf02e3654a4ec6ee1895f23f9a3026718d90b6e940376b.png)
+[Contexto 8](../../assets/originals/9ddb8429d98b0f28b8ea76fc3ee145fe3f7597a6c33ab1b954d552499ff9fba9.png)
+
