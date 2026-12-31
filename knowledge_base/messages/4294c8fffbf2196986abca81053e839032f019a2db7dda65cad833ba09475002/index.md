@@ -10047,3 +10047,69 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/920f3c1728dd259bf51aec1408f1cc32223f88e1681b919e2a4c3b3c54434fd1.png)
 [Contexto 9](../../assets/originals/80adf8e4111e84f671760253ae1ccb5b0c989b87eb3bee792c417412cbfe6bbc.png)
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/2ef19f739a67ff9b47300c78620747a5228842626267c70f7b8412abbc138fb0.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+TIMI, [2026.12.30 15:54]
+[ Vídeo ]
+
+TIMI, [2026.12.30 15:54]
+🌟 Juntou-se à TIMI e em menos de 30 dias promoveu a agente, e ao fim de três meses acumulou ganhos superiores a 8.000 USDT!
+
+Bárbara partilha o seu percurso de crescimento: com ação, alcançou a superação pessoal; com o trabalho em equipa, criou mais possibilidades!
+
+Vamos seguir o exemplo dos nossos parceiros de excelência, participar ativamente no Plano de Crescimento Elite, ajudar os membros da equipa a alcançar a promoção e desenvolver-nos em conjunto! 💪❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80adf8e4111e84f671760253ae1ccb5b0c989b87eb3bee792c417412cbfe6bbc.png)
+[Contexto 2](../../assets/originals/617d1e754d726c225fb579e6377b7452663db849e27a1565355835d3e739ca6d.png)
+[Contexto 3](../../assets/originals/8757a5a1bc308fd2c798543600b64a93115be660fbd5c787f6b74ae3b602f222.png)
+[Contexto 4](../../assets/originals/ae61b73ebf4960e701ea3f0b2a90b1063b3cdb56b2dc5e9d79ab677229a3afb2.png)
+[Contexto 5](../../assets/originals/9d74c4f0ca148d3ad081618f3c8ef44efc7bd846cf41fc08d78df79f2dd09bb2.png)
+[Contexto 6](../../assets/originals/aea2c5fa4bb5a5d0cd1a03fe14686d6c24cb19828ddc1898c1632a0680d44b37.png)
+[Contexto 7](../../assets/originals/157063e3e285b067d02ca9a33d7409ce55b9d036a9011fae40387b8429f5b766.png)
+[Contexto 8](../../assets/originals/2ef19f739a67ff9b47300c78620747a5228842626267c70f7b8412abbc138fb0.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/96e1b077dc7845b2246526066fe5a093bf85dad02cab17877aa6c7a2987057a6.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6205bf0712ce8b6d8eaaf27ffbb516f4ad34e3d81077191219b9a76dc160093.png)
+[Contexto 2](../../assets/originals/0bf5629ad29ab8b6adc25a98048ece6f4fd8d8d31082c47b4c6df8c74a339794.png)
+[Contexto 3](../../assets/originals/230b99858b81f03730abe56828fd6e22628efb6163d640fc85e9fda6a9eaec7c.png)
+[Contexto 4](../../assets/originals/6bbefba20b51cb0d0b9b1459c37cad36d501c2c59f080f1b558434e15d042ffc.png)
+[Contexto 5](../../assets/originals/600f1b04c42e24e210af9c7846d34851bf02e78b2de300eff2f78c753022c0bb.png)
+[Contexto 6](../../assets/originals/ca2fa9f4ecac9ee3f8ee184a46f9bb0e8374c8b291f4812fe2375ab8cb13470d.png)
+[Contexto 7](../../assets/originals/8f3d457443d06e1ffb60df3f44801108b42d21302a317ba9a374e1f4156840e1.png)
+[Contexto 8](../../assets/originals/96e1b077dc7845b2246526066fe5a093bf85dad02cab17877aa6c7a2987057a6.png)
+
