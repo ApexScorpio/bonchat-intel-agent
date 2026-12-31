@@ -2117,3 +2117,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a59dae24df25f448d47c8ecfd4c0ce6e4d0eea2bcb6a66b8a4ff15b1ae3029e.png)
 [Contexto 8](../../assets/originals/d849978b15edafa9f55c3f716fc9b08d6e9236fe2f85557d443c8b965aef8cf6.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/d1bd3f93d3f13ba4113a532bd460f3a69ff26d575a455c7627c92bdf0c691105.png)
+
+```text
+Fernandes, [2026.12.30 21:55]
+[ Foto ]
+
+Hugo, [2026.12.30 21:55]
+Faço parte dê equipa dê Theodore, Feliz Ano Novo TIMI,!Apoiamos ou nosso Gestor Theodore
+
+IvoneMaria, [2026.12.30 21:56]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pedrosuker, [2026.12.30 21:56]
+tive ontem mas falei com o Theodore e o assunto resolveu se
+
+Raquel Raimundo, [2026.12.30 21:56]
+[ Foto ]
+
+sandro, [2026.12.30 21:56]
+boa noite amigos
+
+Diego, [2026.12.30 21:57]
+Feliz Ano Novo TIMI Apoiamos ou Theodore ou melhor gestor
+
+Anderson Felipe, [2026.12.30 21:57]
+Qual código da bike
+
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ac05b67a2a944cd057ca9e8315bf47df762e407534d6ebca05041e45d3aefcd.png)
+[Contexto 2](../../assets/originals/bcd8f3bf1627bcc5d1dad637c031238d906a38799d376097f9e0a19e02a03145.png)
+[Contexto 3](../../assets/originals/2d76bdd89c937202aeb9589537e33e27b7c144591c3f5b0cff2fdc2f41954726.png)
+[Contexto 4](../../assets/originals/685ff4f41575f3c3f214e7d0186eb50b54090526a7d3f59b5f1d7b0477e6da8c.png)
+[Contexto 5](../../assets/originals/1c28a2f41c5f149a8a55ef8979c9ed73e06c4dd00f535cf166b5157bd5b99c4d.png)
+[Contexto 6](../../assets/originals/a0d66cadbf5829c22769cbb3ca6885fa070c159a1d56dff65b89a9f71820a8de.png)
+[Contexto 7](../../assets/originals/fd3b39a491a3308ef538189c4ee878e28fe3cb22ce1d52195621b5a180de57e8.png)
+[Contexto 8](../../assets/originals/d1bd3f93d3f13ba4113a532bd460f3a69ff26d575a455c7627c92bdf0c691105.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+
+```text
+bernardo, [2026.12.30 21:54]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+Adrianamaria, [2026.12.30 21:54]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+maria quintinhas, [2026.12.30 21:54]
+.
+
+Pedrosuker, [2026.12.30 21:55]
+[ Foto ]
+
+Fernandes, [2026.12.30 21:55]
+alguns de vocês têm  alguém na experiência que não consegui colocar a bicicleta rodar?
+
+Dora, [2026.12.30 21:55]
+boas festas boa entrada de ano pra toda equipa timiiiii
+
+Fernandes, [2026.12.30 21:55]
+[ Foto ]
+
+Hugo, [2026.12.30 21:55]
+Faço parte dê equipa dê Theodore, Feliz Ano Novo TIMI,!Apoiamos ou nosso Gestor Theodore
+
+IvoneMaria, [2026.12.30 21:56]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pedrosuker, [2026.12.30 21:56]
+tive ontem mas falei com o Theodore e o assunto resolveu se
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de0c1039f6168800b94ad8d9f4854530eb7289d41998b57c2f96ff7e69b6dc74.png)
+[Contexto 2](../../assets/originals/8b0b825a763a8f10352c75688e6c5318f1cdf435153941cdb5f31637e3e44fb1.png)
+[Contexto 3](../../assets/originals/23d624862aa79dc28a8966ac69dbe723fcf2bf88c6b71cf30af38684c8ad5e48.png)
+[Contexto 4](../../assets/originals/ce56ab4540b0d4980eaabedfef8a9187d37b3835614858ca4ad0bc0a9446299e.png)
+[Contexto 5](../../assets/originals/0e7f5b9e6033767080e31596209d5e49a482d28de76edb0318167740fb285321.png)
+[Contexto 6](../../assets/originals/84ed8118aa24f0f015979887100b3b3a9e6b20087d6874e2e6566b5d7010cad5.png)
+[Contexto 7](../../assets/originals/fd42a4606b49a7ba7fee83b191d2852f2ac6d727cb14a58618ca639e2d531905.png)
+[Contexto 8](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+
