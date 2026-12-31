@@ -9082,3 +9082,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/10b582452ddf0d51992b36ed39a556a3931026e1afd0f67f7fe4ee70381c34d8.png)
 [Contexto 8](../../assets/originals/5148b69eee135c06ff69936a3c1c44a904a31b23fb0c370d7340b55d72a4d70b.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/74d89ea3c4875b30b77b996635ffa49cd1de68d3e1b1c3e112215cf3d51a4d21.png)
+
+```text
+Theodore, [2026.12.30 18:15]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+pedrini, [2026.12.30 18:16]
+[ Arquivo : Screenshot_20261230_181556_TIMI.jpg ]
+
+pedrini, [2026.12.30 18:17]
+[ Foto ]
+
+Juliano Alvarenga, [2026.12.30 18:17]
+[ Foto ]
+
+Issac Velozo, [2026.12.30 18:19]
+[ Foto ]
+
+Issac Velozo, [2026.12.30 18:19]
+Obrigado Theodore
+
+Issac Velozo, [2026.12.30 18:19]
+Presentes de Natal da TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5148b69eee135c06ff69936a3c1c44a904a31b23fb0c370d7340b55d72a4d70b.png)
+[Contexto 2](../../assets/originals/d50d508d50cb8206bec2cf89c1bbb93f7c4c5d6045f3a483b0cc1b18dbe50aed.png)
+[Contexto 3](../../assets/originals/481fb6bb291a7a4de4d71ae2923c6e6027032f56bf5018e516a5642c622968ba.png)
+[Contexto 4](../../assets/originals/edb61b0b7dec712b0c74f9c6ca666f1cce42fbf476d85b13e2692787a4d6caa8.png)
+[Contexto 5](../../assets/originals/11f218417714627f987b9f94ffe8cd8e684332ba3a6637e985412293cf87adae.png)
+[Contexto 6](../../assets/originals/3fd93337ff23a1ec61a047b2c492ccab3beed294e38d2af81e1eab85834d2d87.png)
+[Contexto 7](../../assets/originals/6260d2e0a052924905046b00107c939f1fe037fb7eeb8e917a5740f8bac58564.png)
+[Contexto 8](../../assets/originals/74d89ea3c4875b30b77b996635ffa49cd1de68d3e1b1c3e112215cf3d51a4d21.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/8172b9dc79a375579b9be41f00fd346bfc586e3f463fac269aeb583d1c381458.png)
+
+```text
+Shima, [2026.12.30 18:09]
+[ Foto ]
+
+natalia, [2026.12.30 18:10]
+[ Foto ]
+
+Theodore, [2026.12.30 18:15]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+pedrini, [2026.12.30 18:16]
+[ Arquivo : Screenshot_20261230_181556_TIMI.jpg ]
+
+pedrini, [2026.12.30 18:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74d89ea3c4875b30b77b996635ffa49cd1de68d3e1b1c3e112215cf3d51a4d21.png)
+[Contexto 2](../../assets/originals/42f42ab53e767db732cfbd7de47c35ad981a3cc34692dc30fd99ff29e6735a7a.png)
+[Contexto 3](../../assets/originals/3dba6dba5d01637d71e59f3fdc414c3cad2afa70695d401f5ff9dad3a88684f8.png)
+[Contexto 4](../../assets/originals/1c7228960736481cae83de8ca2b7854d9a43154b8b33db5f7f6fb5fcbb952f81.png)
+[Contexto 5](../../assets/originals/b7c579eba91063e0552475aaee69c2b81720c707a7d5f8703baa758dc770cab4.png)
+[Contexto 6](../../assets/originals/14f1522e5674e1deb77de671a843c3535882b57493452950ed835e5a7045dfef.png)
+[Contexto 7](../../assets/originals/e3a218d4dd497a28adc2725364b92d0b84b23a6a30503b9ec65d7544d43baa00.png)
+[Contexto 8](../../assets/originals/8172b9dc79a375579b9be41f00fd346bfc586e3f463fac269aeb583d1c381458.png)
+
