@@ -2681,3 +2681,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1540071e13986d2eb0d15a8e083578ced392913af9d3c89f134bb69042fbdd3a.png)
 [Contexto 8](../../assets/originals/30ccfb4a55b9ea7bb2ccf12c7663458cf7cb64808fdded5e839f25ab10751f5d.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/3e2cec0dfc5ccad3e54fe7fdd49c1521fb3957be0fd51ac8a0f98d673cd1bf3d.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Oliveira, [2026.12.30 21:49]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!
+
+Fernandes, [2026.12.30 21:49]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7b68f718caaeecd975b2bf7b7a308837855b8e5bc36f885c3fabfd93ae0d987.png)
+[Contexto 2](../../assets/originals/b33f78052d75fcd269ebc0d41e8df3682860f369e69c13acbda43172b0732bee.png)
+[Contexto 3](../../assets/originals/60e90f4ffa078ed4efc7386a3b6b5c528f5039c25a623f5d8c90db9712bc8d10.png)
+[Contexto 4](../../assets/originals/4e47f2a3df4f8d662cd31981d3d28e35b556cc117cfbc0c1d8a07863a1b630c2.png)
+[Contexto 5](../../assets/originals/74c4bd0cd32adbb586dd241b84910452404787a50441bde60175d0281fd325f4.png)
+[Contexto 6](../../assets/originals/f231ae43edc57d9bf9f00a9355966accac6387913d79d4dd0026d9b827127985.png)
+[Contexto 7](../../assets/originals/76a9b1087fc7ccbb0f732fe5b44f277b846d84f9c9d9c151111650df552ca1a3.png)
+[Contexto 8](../../assets/originals/3e2cec0dfc5ccad3e54fe7fdd49c1521fb3957be0fd51ac8a0f98d673cd1bf3d.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/9fad0dd7f474092bc9216bb44ed478d3ac4900e9662d30e81b1bbc81e7338113.png)
+
+```text
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:48]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:48]
+[ Foto ]
+
+Oliveira, [2026.12.30 21:49]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bd4df1c604d8c84e20bdbad6a5cbfcd29daa87eea1f3c193e0b03cd16cf79c3.png)
+[Contexto 2](../../assets/originals/30b7096774abb7b0c9e5d5bfa39ba91e187cc602dca9b42f7d0ef3d52132de6e.png)
+[Contexto 3](../../assets/originals/0d6cdc27e24de025029dd728f3b8b9002d6073492cd6121393b79571afb3709e.png)
+[Contexto 4](../../assets/originals/8411423fefadfe217d7b45fe06ed7c8f19e515208db0eebdecc5dd52e16298de.png)
+[Contexto 5](../../assets/originals/57bcd825093acce157f26356c6cfeefc7926dcd78f5d8f307d5778870d9715af.png)
+[Contexto 6](../../assets/originals/0c205444f5b69a076559041bc2f8cb1e34244ac7ccd780c3c464d7267a2f7a59.png)
+[Contexto 7](../../assets/originals/84f88b5e16dc5a438a0f071309968178445e7b12bfbcf93e9ebd31edf8a28b25.png)
+[Contexto 8](../../assets/originals/9fad0dd7f474092bc9216bb44ed478d3ac4900e9662d30e81b1bbc81e7338113.png)
+
