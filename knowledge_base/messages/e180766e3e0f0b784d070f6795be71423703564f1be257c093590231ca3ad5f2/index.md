@@ -2873,3 +2873,88 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/b09e43129fd0d19fbb2379cb83560db45c5f0c312848da9aaba881519a3fa1e1.png)
 [Contexto 9](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+
+```text
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:47]
+[ Foto ]
+
+Elena, [2026.12.30 21:48]
+Feliz Ano Novo TIMI !Faço parte da equipa dê Theodore.Ao despedir- me dê 2026 ,entrarei em 2027 com confiança é força, é alcançar com sucesso.Apoiamos o nosso Gestor Theodore
+
+Eduardo, [2026.12.30 21:48]
+obrigado meu gestor James Vick por me ensinar muito sobre esse trabalho magnífico da TIMI estaremos em 2027 com mais força ainda
+
+Miguel Silva, [2026.12.30 21:48]
+[ Foto ]
+
+Angela, [2026.12.30 21:48]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:48]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd21501f30b87c5b08a5be3d897844e7fe6d609b38ffc0ac7aa7d52445011935.png)
+[Contexto 2](../../assets/originals/882e42aba93d0f166dc6202ab3c47c6d4775139de80d0019a9692869c058146e.png)
+[Contexto 3](../../assets/originals/8f39267385b2aa14eac572e775116de225e83958db34fae300c5636272235511.png)
+[Contexto 4](../../assets/originals/68910bd414a483598429a1b7b497ec817b152bde20aa524a234a168c02e1b6c0.png)
+[Contexto 5](../../assets/originals/b00ec966b72e0a5d19230a36c863b5825e897f7b0ac621801a6932ce1a28f7c1.png)
+[Contexto 6](../../assets/originals/1b15df768d1cd2973db77eada4ec927e49d0b68eb1c64d77462cd7b4d18bc9b7.png)
+[Contexto 7](../../assets/originals/cb593254384986b46f0dc732f8a6bc231f418034b1583027a1ceb4fb86767b5e.png)
+[Contexto 8](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+
+Telma, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+ci, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adaisa, [2026.12.30 21:47]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano.
+
+Rodrigo, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+gratidão por essa oportunidade
+
+Everson Nascimento, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:47]
+[ Foto ]
+
+Elena, [2026.12.30 21:48]
+Feliz Ano Novo TIMI !Faço parte da equipa dê Theodore.Ao despedir- me dê 2026 ,entrarei em 2027 com confiança é força, é alcançar com sucesso.Apoiamos o nosso Gestor Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f7bf9805230f76cfb2e71ba2a76fa49bb7730ea3224208f55a274cd12ea2cd3.png)
+[Contexto 2](../../assets/originals/0f16c2ecfeb0204d8df92b2aa809dbccaae22cbaeb0344dc51e48f0a82b89aa7.png)
+[Contexto 3](../../assets/originals/bad7f76182fd5b89bda61b750ee0ce67ec661f99ae54c8d3c6c2d6c8ff26b45e.png)
+[Contexto 4](../../assets/originals/34ad1e597f846b246280609f381cd71af14d4392ae166cfe1d44edd37a52aa22.png)
+[Contexto 5](../../assets/originals/fdbd0c1727256460200588d39b1bbefaed815039ce6981c22d8f43860b139ecb.png)
+[Contexto 6](../../assets/originals/40e4d407bfd1707b92f7104e072a291ed8cd3811f1967a07c1901d8c40656b9c.png)
+[Contexto 7](../../assets/originals/2cae5ff0aec529807c94ef3c8599efe2e1891b81713ec1e5a75d353059165906.png)
+[Contexto 8](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+
