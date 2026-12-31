@@ -676,3 +676,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/40e94a72f0c7d10c6ff06c2d4cef49c13b13f5caaed270a6ad80e880dd544270.png)
 [Contexto 8](../../assets/originals/47501a9c95f7805c81c89af56e70c67f1aef881bfed07497740e6a60bf4f2a9e.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/c603783a659a2325ac63012e1f56360647422b068e7254e28aee39762bcec68f.png)
+
+```text
+Teresa, [2026.12.30 20:14]
+[ Foto ]
+
+Teresa, [2026.12.30 20:14]
+Conseguiu concluir 2 compras por tempo limitado com sucesso; agradeço a ajuda do administrador.
+
+Lucy MArie, [2026.12.30 20:15]
+[ Foto ]
+
+empty, [2026.12.30 20:15]
+Olá
+
+Manuel, [2026.12.30 20:16]
+Estou a ajudar os membros da minha equipa a depositar fundos; vou ajudar 3 parceiros a comprar e espero que ainda vá a tempo.
+
+TIMI Mall — Administrador, [2026.12.30 20:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:16]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 68 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+empty, [2026.12.30 20:16]
+presente
+
+Vicente, [2026.12.30 20:17]
+[ Foto ]
+
+Vicente, [2026.12.30 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:17]
+Não sei se ainda haverá tempo, mas as vagas já estão quase esgotadas. Se precisar de alguma ajuda, pode contactar o assistente da loja do seu gerente o mais depressa possível.
+
+Vicente, [2026.12.30 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47501a9c95f7805c81c89af56e70c67f1aef881bfed07497740e6a60bf4f2a9e.png)
+[Contexto 2](../../assets/originals/9e90d71ce4bed32399d41068e7d75bf3513caf87d25f3981f261f604848ec369.png)
+[Contexto 3](../../assets/originals/e9810a36e12be6a3323a6d909d25e04c551741feba43940b4a8845f1a64ec739.png)
+[Contexto 4](../../assets/originals/a5ef8ed66d239ef8acef04be1e38e10854717cff68ba486fc8144a47fcb3692c.png)
+[Contexto 5](../../assets/originals/c1b2c318ea899c7bdda5c55c24434f3e9660b69231b0e3a5264559716a090762.png)
+[Contexto 6](../../assets/originals/2701e9f3a15da630e8f076ed9bc573458eadaddf5107681cc452c430eb714bf8.png)
+[Contexto 7](../../assets/originals/86f78759707678ab96e71775fe1ac6208f50b82eb3f6c8b722b39903998a9b63.png)
+[Contexto 8](../../assets/originals/c603783a659a2325ac63012e1f56360647422b068e7254e28aee39762bcec68f.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/97680168a43d377f1e66263db4e42441828378b30dfba4648bedd8bed05e0ac3.png)
+
+```text
+empty, [2026.12.30 20:12]
+[ Foto ]
+
+empty, [2026.12.30 20:13]
+[ Foto ]
+
+empty, [2026.12.30 20:13]
+[ Foto ]
+
+pardal, [2026.12.30 20:13]
+Mas eu não tenho o link
+
+TIMI Mall — Administrador, [2026.12.30 20:14]
+Pode contactar o assistente da loja do seu gerente; ele irá ajudá-lo.
+
+Gervásio, [2026.12.30 20:14]
+[ Foto ]
+
+Teresa, [2026.12.30 20:14]
+[ Foto ]
+
+Teresa, [2026.12.30 20:14]
+Conseguiu concluir 2 compras por tempo limitado com sucesso; agradeço a ajuda do administrador.
+
+Lucy MArie, [2026.12.30 20:15]
+[ Foto ]
+
+empty, [2026.12.30 20:15]
+Olá
+
+Manuel, [2026.12.30 20:16]
+Estou a ajudar os membros da minha equipa a depositar fundos; vou ajudar 3 parceiros a comprar e espero que ainda vá a tempo.
+
+TIMI Mall — Administrador, [2026.12.30 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c603783a659a2325ac63012e1f56360647422b068e7254e28aee39762bcec68f.png)
+[Contexto 2](../../assets/originals/3e4c4bfce71df50c5441bab9ebff8ed07ac8a45f2ef09bd8df54802b45419b40.png)
+[Contexto 3](../../assets/originals/9bb8ad5cc44289a730472be2bcd6848b479fef6349905333bb229e01cc5f1f7b.png)
+[Contexto 4](../../assets/originals/7f58ead6899d6b2eb10d9bec614256ec2da66f97d1386e558c0317df173a3fbb.png)
+[Contexto 5](../../assets/originals/c0e795e3dd91fb2beadfeeec2e1039ceebf6b2cc50c4067b08f61f11e22d7647.png)
+[Contexto 6](../../assets/originals/7322ed9db6e8986d1ec635ca3e966b52498b4d0d368bf4976585bfbf4848db1a.png)
+[Contexto 7](../../assets/originals/248726f1daa6dc6dfd6150aa26127ff285b57bf69de1a6da39e86a84d937bb24.png)
+[Contexto 8](../../assets/originals/97680168a43d377f1e66263db4e42441828378b30dfba4648bedd8bed05e0ac3.png)
+
