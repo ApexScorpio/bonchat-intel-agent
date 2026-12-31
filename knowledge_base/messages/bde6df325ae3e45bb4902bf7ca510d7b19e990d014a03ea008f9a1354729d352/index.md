@@ -8711,3 +8711,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3a02ff786d3a094315b38513856950a78cabfa96495616f7988a7d49d46eee34.png)
 [Contexto 8](../../assets/originals/53550080a713b1b79515a673a60886d92c7c36bae9cdcf3dd1c2150c08aa5d7d.png)
 
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/a7761fa9a8a157a4d77da4cec9726b32bd3a0bc326ffc491597166a69017b5e5.png)
+
+```text
+Cris, [2026.12.30 11:34]
+Bom dia!!!
+
+Deija, [2026.12.30 11:34]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:34]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:34]
+saque realizado com sucesso
+
+izael de paula, [2026.12.30 11:35]
+Bom dia
+
+Stéphanie, [2026.12.30 11:35]
+Eu Stephanie apresento a minha candidatura a este desafio.
+
+Número atual de membros da equipa: 6 pessoas.
+
+Período do desafio: de 30 de dezembro a 31 de janeiro.
+
+Objetivo: aumentar a equipa em 44 parceiros no prazo de 30 dias, atingindo um total de 50 membros.
+
+Recompensa solicitada: um iPhone 18.
+
+Délia Álvares, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53550080a713b1b79515a673a60886d92c7c36bae9cdcf3dd1c2150c08aa5d7d.png)
+[Contexto 2](../../assets/originals/1d035a1dc0065ee9c7a91ec1f20d0c9a374ba59c91780ae49f7df82d5ea8a6e8.png)
+[Contexto 3](../../assets/originals/5c8bc949dcb832a56e7cba827d212c7728544e8de731190f9d44ead808082a9a.png)
+[Contexto 4](../../assets/originals/6c3eae018573b74a68460e9f3c94272fe4cb30e6ffc459fcc2685287d1a25d36.png)
+[Contexto 5](../../assets/originals/dbe4f3f0fd8492891824b4bff6c87f4105db46e84c4cb7ac0f37758fccfc599a.png)
+[Contexto 6](../../assets/originals/5a8a02b463f7b0d4931d5ebedd1dd780db5474abea77a27c7585c2edb873e0cf.png)
+[Contexto 7](../../assets/originals/a8c38433b8e51b989954f190bd35ae941c7dcfaa4f9a2a20b5e31bafc459dbd6.png)
+[Contexto 8](../../assets/originals/a7761fa9a8a157a4d77da4cec9726b32bd3a0bc326ffc491597166a69017b5e5.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/333243c3fb8343a95406cce7ae74677d8c942c0943c73543f018fe13027dbd04.png)
+
+```text
+Marcelo Santos, [2026.12.30 11:33]
+Olá a todos
+
+Josi, [2026.12.30 11:33]
+Boa tarde
+
+Jeca, [2026.12.30 11:33]
+bom dia.
+
+Fraldas, [2026.12.30 11:33]
+Bom dia
+
+Alverio Vilanova, [2026.12.30 11:33]
+Bom dia
+
+Lucas Passos, [2026.12.30 11:33]
+[ Foto ]
+
+Luziene Araújo, [2026.12.30 11:33]
+uma ótima quarta feira pra todos nós
+
+Cris, [2026.12.30 11:34]
+Bom dia!!!
+
+Deija, [2026.12.30 11:34]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:34]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:34]
+saque realizado com sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31a56fa29e28721418208366a4369bd44ce05815877d1bf960938cbcde0b2440.png)
+[Contexto 2](../../assets/originals/88538f99709d1a2ffb47ec90bc3e9b11c8e87aa5cf189bb3730a42b2928b7d13.png)
+[Contexto 3](../../assets/originals/51535757c1801f195b9ec9c0ec39aacef9dc3d5fc64ba31dedd1ee775008a70e.png)
+[Contexto 4](../../assets/originals/c3865b0ebd6b241be8c90e50526029c3d3abcf07a7a0c8804b81a6496ea76c2e.png)
+[Contexto 5](../../assets/originals/4a5792ff254c2b5454d8e36d527827f7d881056cb3c62ff96f81a97f98e8a5b9.png)
+[Contexto 6](../../assets/originals/1643f72c2e702ef9a442f55a7ff1f284e1c4b09a307143e949826761f0c6edcb.png)
+[Contexto 7](../../assets/originals/8df19087c2344eb7c99f4fa554aedfd6d8133f493ba2b062152c01af527b83a8.png)
+[Contexto 8](../../assets/originals/333243c3fb8343a95406cce7ae74677d8c942c0943c73543f018fe13027dbd04.png)
+
