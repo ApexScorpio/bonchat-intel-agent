@@ -11852,3 +11852,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43b4c6a385b7010346dc989d281c1f09aa01f84bac5564fba0c4924e35352853.png)
 [Contexto 8](../../assets/originals/215d67c27bc2c8c4061ff5dd088a754c45e107040e5e11c808bbb51e1597cbe9.png)
 
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/ad8de8b5cb09ed03cc3db19bc80913c74407b51b0e93258454c8a699b638ffe8.png)
+
+```text
+Carlos Brandão, [2026.12.30 11:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 11:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 11:30]
+🚀🚀🚀 Caros parceiros, atenção: faltam 30 minutos para o início do período de compra por tempo limitado dos produtos promocionais da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+🚨🚨🚨Atenção: restam apenas as últimas 2 compras de hoje.🚨🚨🚨
+
+Boni, [2026.12.30 11:30]
+Bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:31]
+Gestor Theodore, solicito por sua ajuda, por favor.
+
+Fernando, [2026.12.30 11:32]
+Bom dia, Família Timi, um dia de sucesso.
+
+Fernando, [2026.12.30 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/215d67c27bc2c8c4061ff5dd088a754c45e107040e5e11c808bbb51e1597cbe9.png)
+[Contexto 2](../../assets/originals/410e315294c820662206749d59c751443e256402763c1c90c5386e9e53c5713d.png)
+[Contexto 3](../../assets/originals/962a8df635b299c5878a89745963fbe913e74c27b233312b692464a6185af3d6.png)
+[Contexto 4](../../assets/originals/f87f24f6f19f4ad95525401e513c9d27f85fdbbbdc308168387e539fe1be875d.png)
+[Contexto 5](../../assets/originals/947b1e9ed948d6a919fa8c69a4ef3aeb8df75096eed6c630d86a13989bf6259e.png)
+[Contexto 6](../../assets/originals/72ab48f38f3bb304873f7f542570ebba67e0e0645f2f6718156328193e5315ad.png)
+[Contexto 7](../../assets/originals/86e0a69c5845c7d94da0589bb314985ced3ef22285622186b5245e5e579314d6.png)
+[Contexto 8](../../assets/originals/ad8de8b5cb09ed03cc3db19bc80913c74407b51b0e93258454c8a699b638ffe8.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/57e7994aa7607115f4a9784abfec41aed86ef23ae2dc356ebd28c65c108b1b36.png)
+
+```text
+Xinha, [2026.12.30 11:22]
+[ Foto ]
+
+Martins, [2026.12.30 11:23]
+684654
+
+Marlon BRASIL, [2026.12.30 11:24]
+Bom dia a todos
+
+Jeferson, [2026.12.30 11:24]
+[ Foto ]
+
+Jeferson, [2026.12.30 11:24]
+mais um levantamento feito com segurança e sucesso timi gratidão!!!!
+
+Simon Gerard, [2026.12.30 11:24]
+bom dia
+
+Neusa, [2026.12.30 11:24]
+bom dia grupo
+
+rute, [2026.12.30 11:24]
+Código
+
+Joana, [2026.12.30 11:26]
+684654
+
+Carlos Brandão, [2026.12.30 11:28]
+Olá, bom dia
+
+Carlos Brandão, [2026.12.30 11:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a836f87903d7482fcad380c8470291a3ee8d8241149ee8aced852da90f97776.png)
+[Contexto 2](../../assets/originals/14682a5812161c016bb992bb3d18d75611f6ad00ec53129ac1d07d9a856cae3a.png)
+[Contexto 3](../../assets/originals/3597b2ceb4e89b40d5967548ca417e96b783e6b8cfc1f58613a249b7ac95e317.png)
+[Contexto 4](../../assets/originals/1aafa19b048cf2892a234acf0533758813d5c0b55c3934e0c0df3bb421ea5e07.png)
+[Contexto 5](../../assets/originals/802b40f7d2d84b07509e55a7c658baa21f1b9e53ff9ae1ef5b556638b13c67a8.png)
+[Contexto 6](../../assets/originals/254362323b6f782b5d85f3c76caaa676a36edf0c94192edeea30c5207206679e.png)
+[Contexto 7](../../assets/originals/5652f4f2985b9e87b1a9634e3763e16e14b86b83fbc18a9e89e243dafc67e48d.png)
+[Contexto 8](../../assets/originals/57e7994aa7607115f4a9784abfec41aed86ef23ae2dc356ebd28c65c108b1b36.png)
+
