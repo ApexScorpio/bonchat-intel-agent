@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T02:29:41.944913",
+  "at": "2026-12-31T02:30:26.484176",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-30",
@@ -149,12 +149,18 @@
       "frames": 542,
       "native_blocks": 76,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED"
+      "native_text_complete": true,
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9/index.md",
+      "remote_commit": "c8912809422bf4d5525e19246eb905bd66b2ca9e",
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": false
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
@@ -168,7 +174,8 @@
     "fb31b5e27cfcde8b9ad15251803842290c526baef6e690409ee1c4834a5a46f5",
     "e6e135aaf3e2c5e4b0a922a2816712f0a111087917c4cf67f515cc01c03730e7",
     "a7d0dce97108788c66db922539bd2d6554d50b544f1ced4ad9c83d3a8cecbc7d",
-    "937bb60bb16b5d9a4bf2ed462466bc95adbd95727fc06499b48e8e24ac741e04"
+    "937bb60bb16b5d9a4bf2ed462466bc95adbd95727fc06499b48e8e24ac741e04",
+    "5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -177,7 +184,7 @@
     "native_copy_seconds": 548.689,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 8852.297,
+    "elapsed_seconds": 8896.828,
     "native_batch_elapsed_seconds": 5955.293,
     "native_batch_views": 1546,
     "native_batch_messages": 2201
@@ -3656,13 +3663,7 @@
       "channel": "TIMI-68",
       "frames": 518,
       "captured_at": "2026-12-31T01:34:54.659715"
-    },
-    {
-      "scan_key": "5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9",
-      "channel": "TIMI-68",
-      "frames": 542,
-      "captured_at": "2026-12-31T01:34:54.659715"
     }
   ],
-  "latest_native_commit": "15b722ccd077d7aeb9146ff60fea94a33115d1f5"
+  "latest_native_commit": "c8912809422bf4d5525e19246eb905bd66b2ca9e"
 }
