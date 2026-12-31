@@ -13098,3 +13098,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2581cf56d2e8d2a3e16b27ea05e271a6ea38c87deaaf7d50c9665dc62559ea41.png)
 [Contexto 8](../../assets/originals/a327f9c2d4cfab2c7f68f425f0f1bf60fbf0c7fbebabd50979e9ab621d0c5ac9.png)
 
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/d1c4a6add5e453a7bcd7f421f2b818d3333716541771ab97856ac44ffce4d1d7.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.30 10:17]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:17]
+Mais um recebimento concluído com êxito
+
+Daniel, [2026.12.30 10:20]
+Sou o Daniel e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+Obteve 3 sorteios: 50 USDT, 500 USDT, 100 USDT
+
+Recompensa acumulada de hoje: 845 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Daniel, [2026.12.30 10:21]
+[ Foto ]
+
+Daniel, [2026.12.30 10:21]
+[ Foto ]
+
+Daniel, [2026.12.30 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a327f9c2d4cfab2c7f68f425f0f1bf60fbf0c7fbebabd50979e9ab621d0c5ac9.png)
+[Contexto 2](../../assets/originals/41b1b2588ce860531c33c208c457bac147c4cae4e1eaf1f6510d6e248d627b42.png)
+[Contexto 3](../../assets/originals/993b09eeaa1e62d43421f283c24aad69a66f8e8dc434e9437a2927f17c140910.png)
+[Contexto 4](../../assets/originals/9dc902c121d99aff80c9aa32b65ee980aaa75ab9da96fd7ca1a76d818029dde6.png)
+[Contexto 5](../../assets/originals/9ad9460f339369810d63f6286a1a1084dcf6f20e4d657749df6b3b9200ba544a.png)
+[Contexto 6](../../assets/originals/69ee7db5f8a3bfea3c85124707e6b9ef8eaee35ac54fc83d844c51157e6d905f.png)
+[Contexto 7](../../assets/originals/409963d00ead2bfa065b2859a677cacdc0976fd1a7aa6587de9abfb9a0254163.png)
+[Contexto 8](../../assets/originals/d1c4a6add5e453a7bcd7f421f2b818d3333716541771ab97856ac44ffce4d1d7.png)
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/be19c8a6fb1c3b11a9f35ad9b129983e0eb8ed09f74bb4b15fd737fa00887dbe.png)
+
+```text
+Licínio Carvalho, [2026.12.30 10:15]
+bom dia
+
+Mozi, [2026.12.30 10:16]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:17]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:17]
+Mais um recebimento concluído com êxito
+
+Daniel, [2026.12.30 10:20]
+Sou o Daniel e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+Obteve 3 sorteios: 50 USDT, 500 USDT, 100 USDT
+
+Recompensa acumulada de hoje: 845 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Daniel, [2026.12.30 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1c4a6add5e453a7bcd7f421f2b818d3333716541771ab97856ac44ffce4d1d7.png)
+[Contexto 2](../../assets/originals/04f848b6f2d550dc9638bb104f8ded53bc0d45fae43a4bc06001a458da234942.png)
+[Contexto 3](../../assets/originals/73bb6ec190f955bcacdeb7aa810fcea62ff876b1d050f057fda584bf3695a4cb.png)
+[Contexto 4](../../assets/originals/c7cdfe0371b97679533747b57b573a58ec7deba31dffb34d01748f9f0fa95f70.png)
+[Contexto 5](../../assets/originals/6177444569036b21fd4ea26355f5393440588a3dff867797484c675422becb58.png)
+[Contexto 6](../../assets/originals/8ca5484b15fc4351941f7375baafc9cef8b5daf928f0830f38a9da12985aed21.png)
+[Contexto 7](../../assets/originals/92b04ad396af56321d3fc01bb3254940b0cd4798bd97d8335db723db20569a0f.png)
+[Contexto 8](../../assets/originals/be19c8a6fb1c3b11a9f35ad9b129983e0eb8ed09f74bb4b15fd737fa00887dbe.png)
+
