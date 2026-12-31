@@ -11240,3 +11240,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baf7c66050372d3855720a47b7ead338306803aadfe780e3ec0825c3791542f5.png)
 [Contexto 8](../../assets/originals/62e59ceeda49e5a0423ebb8110db8cd488566bc84913a6bb1a91e7a2cc45e339.png)
 
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/69783033f66f4c91afdb5a5f4dad0e2fd2677072780c4051164303737707d7cf.png)
+
+```text
+Elisa, [2026.12.30 12:22]
+Sou o Javier e hoje solicitei ao meu gestor um desafio de equipa.
+Acredito que, desde que haja objetivo e ação, é certamente possível concretizá-lo.
+
+Número de elementos da equipa: 15 pessoas
+Objetivo do desafio: desenvolver a equipa até 30 pessoas
+Duração do desafio: 7 dias
+Recompensa do desafio: 2000 USDT
+
+Espero concluir o desafio e receber a recompensa através das minhas próprias ações, e também desejo motivar a equipa a progredir e a crescer em conjunto.
+
+Frederica, [2026.12.30 12:22]
+[ Foto ]
+
+Frederica, [2026.12.30 12:22]
+mais um levantamento com sucesso e segurança
+
+Andreza Nascimento, [2026.12.30 12:24]
+[ Vídeo ]
+
+Andreza Nascimento, [2026.12.30 12:26]
+Levantamento obtido com sucesso
+
+Andreza Nascimento, [2026.12.30 12:26]
+[ Foto ]
+
+Marcus, [2026.12.30 12:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9993c27a419ec9d62ee485ba5f8bbb6a51da82949ff67edb3dcc01cbf254503.png)
+[Contexto 2](../../assets/originals/d8b3bd5f89260bed4e4f7d58a9e52bb1490a30ecf704b4c746e838e0f9d115b9.png)
+[Contexto 3](../../assets/originals/12636570554129b186e63006094cb8003e1197c8031042297d341566e2c8065a.png)
+[Contexto 4](../../assets/originals/9623f9bd97aefa137fa27fc9b97292435843d739339ff4719833c89fefe00527.png)
+[Contexto 5](../../assets/originals/6bbd055b2c647f87e9fe029863e3edb6e66ca43bb0dbb13467db60d4257d50a4.png)
+[Contexto 6](../../assets/originals/fcc349d50761e33145cb0859a4cd174190c25a72642a783ef58bb3a92da93e82.png)
+[Contexto 7](../../assets/originals/9a4ea39b792cc2ef51f179df8c36aacdc689f9b6f3c8681aab219b44e923a00d.png)
+[Contexto 8](../../assets/originals/446016196c2177e16443a523d703917959bf2b0773f26ddc32fa34c96f6e87cb.png)
+[Contexto 9](../../assets/originals/69783033f66f4c91afdb5a5f4dad0e2fd2677072780c4051164303737707d7cf.png)
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/291308d0b2d4f74ca525c423b56d79de961b78c22713d5adc20abe642617236b.png)
+
+```text
+Bica, [2026.12.30 12:12]
+Mais um levantamento com sucesso.
+Muito obrigado Timi.
+
+Anaisa Clementina, [2026.12.30 12:15]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 12:15]
+mais um levantamento com sucesso e segurança
+
+Elisa, [2026.12.30 12:22]
+Sou o Javier e hoje solicitei ao meu gestor um desafio de equipa.
+Acredito que, desde que haja objetivo e ação, é certamente possível concretizá-lo.
+
+Número de elementos da equipa: 15 pessoas
+Objetivo do desafio: desenvolver a equipa até 30 pessoas
+Duração do desafio: 7 dias
+Recompensa do desafio: 2000 USDT
+
+Espero concluir o desafio e receber a recompensa através das minhas próprias ações, e também desejo motivar a equipa a progredir e a crescer em conjunto.
+
+Frederica, [2026.12.30 12:22]
+[ Foto ]
+
+Frederica, [2026.12.30 12:22]
+mais um levantamento com sucesso e segurança
+
+Andreza Nascimento, [2026.12.30 12:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69783033f66f4c91afdb5a5f4dad0e2fd2677072780c4051164303737707d7cf.png)
+[Contexto 2](../../assets/originals/b7a33d1d28a2bf36e9cfb6551386b54a55c95cf5ffe3ee26a984bc3af2d4e025.png)
+[Contexto 3](../../assets/originals/26d28d8f7800552c83c19482c15550957a5dbc5306f524f88b7775af85e28bb4.png)
+[Contexto 4](../../assets/originals/90cfbc1184cd4e165f83f49ad2b637eb0f04b8987039e3892bb08d4179295d1f.png)
+[Contexto 5](../../assets/originals/4bc09f9fd6abb514ca26fdc8afdf4d2a665d87b279e808ada5761d0bfcb5c7f1.png)
+[Contexto 6](../../assets/originals/0733f47a2c8e33a0eab43d268763f19ff664d6cf7e4698cc39ca40b3be25cb5a.png)
+[Contexto 7](../../assets/originals/8d73e8b3be9e6f5db54cbf1bfee9ef5cbe776acf67e8d2f3164c9819b6855d8a.png)
+[Contexto 8](../../assets/originals/291308d0b2d4f74ca525c423b56d79de961b78c22713d5adc20abe642617236b.png)
+
