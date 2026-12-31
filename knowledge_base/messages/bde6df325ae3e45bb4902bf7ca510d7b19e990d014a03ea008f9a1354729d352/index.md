@@ -7902,3 +7902,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7a8c9794ce5d8828794a0ccae9bf5a3f600343e6f2b88fbb74841401094b596.png)
 [Contexto 8](../../assets/originals/efe5de8e48c7b036892dac77dce4c3d75b84ac94dc90dff9ef9cd56b41cd7c8d.png)
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/ac649b25850608913a81c68d2a81fa9831b9814962f30b8339f1f4aae7925230.png)
+
+```text
+Jean Farias, [2026.12.30 11:56]
+Obrigado James vick
+
+Jean Farias, [2026.12.30 11:56]
+Levantamento feito com sucesso
+
+So, [2026.12.30 11:57]
+[ Vídeo ]
+
+Jerónimo, [2026.12.30 11:58]
+[ Foto ]
+
+Jerónimo, [2026.12.30 11:58]
+Muito obrigado James e Timi , como sempre não falha
+
+So, [2026.12.30 11:58]
+Sou a So e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Barbosa, [2026.12.30 11:59]
+Bom dia
+
+Emanuel Q, [2026.12.30 12:01]
+Bom dia família TIMI
+
+Sidnei Magalhães, [2026.12.30 12:01]
+bom dia a todos
+
+Divina, [2026.12.30 12:03]
+Bom dia família Timi
+
+Filipe, [2026.12.30 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efe5de8e48c7b036892dac77dce4c3d75b84ac94dc90dff9ef9cd56b41cd7c8d.png)
+[Contexto 2](../../assets/originals/84528ca598994da9c19801b9d9761a7d570de92a5d923f0990b3cbb696689d5d.png)
+[Contexto 3](../../assets/originals/0d5943e6b57ff93bfbb73f94000767731df3f9807176fa86acd199928e29f66e.png)
+[Contexto 4](../../assets/originals/77bd58679a515c1033444202a61522b71284ffb61948c732f40ba4b9b36df82d.png)
+[Contexto 5](../../assets/originals/fc2f57473db3d8945be1c48e700984259cba76debe77c7687c093a95b4a67114.png)
+[Contexto 6](../../assets/originals/7cdecd565fef07fb495b48952947e8a569f6c6a465a4548277961a76250bf392.png)
+[Contexto 7](../../assets/originals/eea76ef64eaa28ff738f1b8c60a7a8b16b3a10e801be91922c1df154b3e0bbe3.png)
+[Contexto 8](../../assets/originals/ac649b25850608913a81c68d2a81fa9831b9814962f30b8339f1f4aae7925230.png)
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/0410fc51d775ec2784dbdf1e1585e953973a618422306e363170d23fd66941c3.png)
+
+```text
+taisa, [2026.12.30 11:56]
+como investir no timi mall pessoal?
+
+Sol, [2026.12.30 11:56]
+[ Foto ]
+
+Jean Farias, [2026.12.30 11:56]
+[ Foto ]
+
+Jean Farias, [2026.12.30 11:56]
+Obrigado TIMI
+
+Jean Farias, [2026.12.30 11:56]
+Obrigado James vick
+
+Jean Farias, [2026.12.30 11:56]
+Levantamento feito com sucesso
+
+So, [2026.12.30 11:57]
+[ Vídeo ]
+
+Jerónimo, [2026.12.30 11:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac649b25850608913a81c68d2a81fa9831b9814962f30b8339f1f4aae7925230.png)
+[Contexto 2](../../assets/originals/377b66e1ef8dafc4945c54a3fabab33447fefff6f39f9e1a2259aeb3a4c5ac57.png)
+[Contexto 3](../../assets/originals/4a2d20e17d534307710aa7430b40228d1ff4844b9bb9be99e5bfe246c9ac6189.png)
+[Contexto 4](../../assets/originals/73eebcbec5a0f0a6c62561a2218b5c99e8a8d2302a0674eff7c5029deaf3c136.png)
+[Contexto 5](../../assets/originals/c1b64a9ce59dc5268fe69ab3452e3884bd072be701ae4d407d5673124c282ab2.png)
+[Contexto 6](../../assets/originals/e8da931642847c6a8d7be1a1750427bd0c4a70abbc8cb5db3cb5af22ac13d5aa.png)
+[Contexto 7](../../assets/originals/1323d1c3dbdb89cbf97792f91ad964ba6383275429726838a5331f26b9fa9789.png)
+[Contexto 8](../../assets/originals/87c9937b2b95fcc3df091e76c2550cc704c1f2fbd22fd3ca008374144276bac4.png)
+[Contexto 9](../../assets/originals/0410fc51d775ec2784dbdf1e1585e953973a618422306e363170d23fd66941c3.png)
+
