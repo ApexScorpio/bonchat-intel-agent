@@ -11952,3 +11952,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5652f4f2985b9e87b1a9634e3763e16e14b86b83fbc18a9e89e243dafc67e48d.png)
 [Contexto 8](../../assets/originals/57e7994aa7607115f4a9784abfec41aed86ef23ae2dc356ebd28c65c108b1b36.png)
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/e8f06456b2b85f0099fe1ac90640efdd8d0ad6ca20a203bbc2b962049e970fb6.png)
+
+```text
+Guerreiro, [2026.12.30 11:20]
+[ Foto ]
+
+Carolina, [2026.12.30 11:20]
+obg
+
+Missicley Oliveira, [2026.12.30 11:21]
+Bom dia!!☀️
+
+Xinha, [2026.12.30 11:22]
+[ Foto ]
+
+Xinha, [2026.12.30 11:22]
+[ Foto ]
+
+Martins, [2026.12.30 11:23]
+684654
+
+Marlon BRASIL, [2026.12.30 11:24]
+Bom dia a todos
+
+Jeferson, [2026.12.30 11:24]
+[ Foto ]
+
+Jeferson, [2026.12.30 11:24]
+mais um levantamento feito com segurança e sucesso timi gratidão!!!!
+
+Simon Gerard, [2026.12.30 11:24]
+bom dia
+
+Neusa, [2026.12.30 11:24]
+bom dia grupo
+
+rute, [2026.12.30 11:24]
+Código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57e7994aa7607115f4a9784abfec41aed86ef23ae2dc356ebd28c65c108b1b36.png)
+[Contexto 2](../../assets/originals/d5558f7ec73e4526d68fdfda25723009fae0493656e31b2c489374fe954b1b53.png)
+[Contexto 3](../../assets/originals/34c6594da3a216b97e50bf1ec3d954d564e250ce15ef0ae35b835c11791f82aa.png)
+[Contexto 4](../../assets/originals/c7b901aae624221334e72d76f4ed3b70039d11c4469b03d7bdc2cd07d7d45f28.png)
+[Contexto 5](../../assets/originals/a676ea79c6ad10154bad60b9ac8778aa3f5cb87d2a554e48ba7c21c1f416233c.png)
+[Contexto 6](../../assets/originals/d08ac105e8cf6229a7b7315a172e099df361bcbba7b103260e64614b06601ae0.png)
+[Contexto 7](../../assets/originals/91c8dfa082b88463a1d01e2194575e788087f1c2a9f47f9239768a4802f5151a.png)
+[Contexto 8](../../assets/originals/e8f06456b2b85f0099fe1ac90640efdd8d0ad6ca20a203bbc2b962049e970fb6.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/30484e2f47c2449f4824df5ee20739e0a8798c1b2ebb0d1802b5eb3e20d627e3.png)
+
+```text
+Gênero da Cruz, [2026.12.30 11:15]
+[ Foto ]
+
+TIMI, [2026.12.30 11:16]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:16]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+
+Reinaldo, [2026.12.30 11:16]
+Bom dia
+
+Isabel FN😍, [2026.12.30 11:18]
+684654
+
+Guerreiro, [2026.12.30 11:20]
+[ Foto ]
+
+Carolina, [2026.12.30 11:20]
+obg
+
+Missicley Oliveira, [2026.12.30 11:21]
+Bom dia!!☀️
+
+Xinha, [2026.12.30 11:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b890e8abff97094b6c17d264334aa3b69e153a1d8434bb3d851860c025919736.png)
+[Contexto 2](../../assets/originals/620df38e1649867f63edf46f2235c346923b52cf1ce5c3716d208897b8fe99ce.png)
+[Contexto 3](../../assets/originals/b96222a16d094b6a3486fd7529e09fdcebaf68de9c55d09fcc39d97f31a0b9bf.png)
+[Contexto 4](../../assets/originals/0aa1bd27b4e192f6dfca85a3b8b1b43609174faacc2efc0f3a44cf552adee26e.png)
+[Contexto 5](../../assets/originals/8f817c884b2453a5b8ff7ced4f76c88172784afc3c7a0aabd23bde739377bf84.png)
+[Contexto 6](../../assets/originals/90240fbb69544c105ac91692e256fc64bf21b4cc4bf2fd6c44987c595c84c7f3.png)
+[Contexto 7](../../assets/originals/7f93d4dc1f28a0f27bdef131b9f92d035596ebf3668bc7a857ee0431021920ee.png)
+[Contexto 8](../../assets/originals/30484e2f47c2449f4824df5ee20739e0a8798c1b2ebb0d1802b5eb3e20d627e3.png)
+
