@@ -5103,3 +5103,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/959b93618fafd39e4ed5eb04ac236ff86d5beb35b92d8c11a1156e967bf03241.png)
 [Contexto 8](../../assets/originals/ba45cd14b48846a83815eb0b051d17fb5596046bcee840d81af2edde12d32fcd.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/0cd6751288b2088685258b63c23da877e477336122b50e04b709f069109b4050.png)
+
+```text
+Joana Assistente, [2026.12.30 21:36]
+[ Foto ]
+
+Cris, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marta, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso. 🥳
+
+Ricardo, [2026.12.30 21:36]
+[ Foto ]
+
+César Pereira, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+PapaiRafa, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sônia, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+edmar, [2026.12.30 21:36]
+feliz ano novo nossa  Equipe completo 
+gestor TEODORO 
+FELIPI 
+MARQUINHO ME LIDER
+
+Pedro Azevedo, [2026.12.30 21:36]
+🥂 Feliz Ano Novo, equipa TIMI! 🎉
+
+Quero desejar a todos uma excelente passagem de ano, cheia de alegria, saúde, sucesso e boas conquistas!
+
+Que 2027 seja um ano de crescimento, união, ambição e grandes resultados para toda a equipa TIMI. Que nunca nos falte motivação, espírito de equipa e vontade de chegar mais longe.
+
+E há uma coisa que quero deixar bem clara: acredito firmemente que o Theodore será o gestor número 1! Não tenho dúvidas de que, com dedicação, visão, liderança e determinação, vai alcançar grandes objetivos e marcar a diferença dentro da TIMI.
+
+Que este novo ano seja o início de uma etapa ainda maior, com muitas vitórias e motivos para celebrar!
+
+Um brinde à TIMI, ao Theodore e ao sucesso que está por vir! 🚀🥂
+
+Feliz 2027 a todos! 💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba45cd14b48846a83815eb0b051d17fb5596046bcee840d81af2edde12d32fcd.png)
+[Contexto 2](../../assets/originals/ad7661ffcc1835a48564b088672663acb21b1ae291e3dd74afb2fb6b77b05524.png)
+[Contexto 3](../../assets/originals/5d144d7d4d64c9891be13b03a5d6bf32f569f77ae75717ab4060cefc9b13c719.png)
+[Contexto 4](../../assets/originals/cc8add176956d37c402ee1515826cd07d6dd9d4b3370a5b78c99491911a93e81.png)
+[Contexto 5](../../assets/originals/a32da0bbef8c901deab7f22baee322746fc1073826d193545dc8fdb4129b6b0e.png)
+[Contexto 6](../../assets/originals/57dd88f86c021b1d40585abd7edd06d081ee66277421dc969654fb6bb35877e4.png)
+[Contexto 7](../../assets/originals/ba242bb55cb55d438f745ddcf214a96b71e7e7a606bf405890007ac31e989f09.png)
+[Contexto 8](../../assets/originals/0cd6751288b2088685258b63c23da877e477336122b50e04b709f069109b4050.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/7e5b5ed7f02bc86c043ebf50805b5c391c112c96be22fe10ba0297cc6ded7a1d.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:36]
+[ Foto ]
+
+Joelma, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Domingos Sardinha, [2026.12.30 21:36]
+feliz ano novo timi
+
+PapaiRafa, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ricardo, [2026.12.30 21:36]
+[ Foto ]
+
+Íris Fernandes, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Joana Assistente, [2026.12.30 21:36]
+[ Foto ]
+
+Cris, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marta, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso. 🥳
+
+Ricardo, [2026.12.30 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cd6751288b2088685258b63c23da877e477336122b50e04b709f069109b4050.png)
+[Contexto 2](../../assets/originals/ae13b36fc79abecfc9911e29c62905a37698f68fa618400c5c433c6fd3ed4dee.png)
+[Contexto 3](../../assets/originals/30e327f0b90048a4597ea30b1ea9e975cff25c7af7e1f09beb6f4a58acab5aec.png)
+[Contexto 4](../../assets/originals/90cdea8a2fd1bf4c6c533f680d06abc5b447a6c1e46cb8ea056945f74fd1cccb.png)
+[Contexto 5](../../assets/originals/9be53be33ff36ed076a503c9965c8e56140dc4f17400e5ffe8b388d837323d46.png)
+[Contexto 6](../../assets/originals/7b333a88dea43d841cf7d107368b8ebc08bead8e157bb3723cabdee1d201db31.png)
+[Contexto 7](../../assets/originals/ef8a756db9c9cdf12afff29eac499f251580df57dae9e668e88ed6d304703ff7.png)
+[Contexto 8](../../assets/originals/7e5b5ed7f02bc86c043ebf50805b5c391c112c96be22fe10ba0297cc6ded7a1d.png)
+
