@@ -972,3 +972,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4c2aa3d265788a34c21657d0363d21ca4a90e26029559d05f4dca01ec9ed558.png)
 [Contexto 8](../../assets/originals/0cca232ceffe67623c87e2f31c3e792f0dd484794ceb31214fd0e4f6de8ae887.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+
+```text
+Aline, [2026.12.30 22:18]
+Fernando é isto : uma pessoa que não mede esforços para ajudar alguém.
+O bem que ele quer para ele, ele quer para os outros.
+Não é ganancioso, não é invejoso, tem o coração puro e merece reconhecimento por ser incansável no seu crescimento pessoal e no crescimento de todos à sua volta. Meu voto é teu! E da minha Manu! 💚
+
+Fernando, [2026.12.30 22:19]
+😎👏👏👏👏👏👏👏  ela merece
+
+Túlio Vaz, [2026.12.30 22:19]
+Exatamente é isso 👏🏻👏🏻
+
+Marilia, [2026.12.30 22:19]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:19]
+Não tiro uma palavra da Aline! Fernando, o cara do bem!
+
+Aynara, [2026.12.30 22:20]
+vão mandar código
+
+Aline, [2026.12.30 22:20]
+Desculpa amiga, live you, torcendo para o 2° lugar por você, batalhou Muuuuitooo! 💪
+
+Marcia, [2026.12.30 22:20]
+[ Foto ]
+
+Yolanda, [2026.12.30 22:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba0dcf19b1a56ce9a0aaa9bbe34ad8bc8aa1246f1242b6729802ec09050df167.png)
+[Contexto 2](../../assets/originals/553c83b09d879cd45b0e3891db21570111156365bc1f1f4b3270aab5224d76d8.png)
+[Contexto 3](../../assets/originals/2adf5818e10b3fd32b8aaf06d0522c3835c6e771f61af316f803ae5a91718f83.png)
+[Contexto 4](../../assets/originals/7fcd9a9a730b6a5da3ab2ec105f5277602638377508a0eb2a765ad8a14193c35.png)
+[Contexto 5](../../assets/originals/76d63dc285cf778aedc17b763a9e70a34f0d79c3beb5bf961b19dd791276de7f.png)
+[Contexto 6](../../assets/originals/3f61c544af146f07ca54aa7e786137ab4e9e576c850a2103cca151d7b6fb2839.png)
+[Contexto 7](../../assets/originals/b2c9cf98e4a4b1a69e476a5cbd89aa2fb4a7f7670e161f8b544b50658a72152a.png)
+[Contexto 8](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+
+```text
+Neves, [2026.12.30 22:17]
+qual é o teu gestor?
+
+Luise, [2026.12.30 22:17]
+[ Arquivo : Screenshot_20261230_191642_OKX.jpg ]
+
+Luise, [2026.12.30 22:17]
+mais uma retirada com sucesso
+
+Catarino seita, [2026.12.30 22:17]
+não desanima não Alexey, para o ano será a sua vês
+
+Olinda, [2026.12.30 22:18]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Aline, [2026.12.30 22:18]
+Fernando é isto : uma pessoa que não mede esforços para ajudar alguém.
+O bem que ele quer para ele, ele quer para os outros.
+Não é ganancioso, não é invejoso, tem o coração puro e merece reconhecimento por ser incansável no seu crescimento pessoal e no crescimento de todos à sua volta. Meu voto é teu! E da minha Manu! 💚
+
+Fernando, [2026.12.30 22:19]
+😎👏👏👏👏👏👏👏  ela merece
+
+Túlio Vaz, [2026.12.30 22:19]
+Exatamente é isso 👏🏻👏🏻
+
+Marilia, [2026.12.30 22:19]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:19]
+Não tiro uma palavra da Aline! Fernando, o cara do bem!
+
+Aynara, [2026.12.30 22:20]
+vão mandar código
+
+Aline, [2026.12.30 22:20]
+Desculpa amiga, live you, torcendo para o 2° lugar por você, batalhou Muuuuitooo! 💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/916e9721ac5bacdf99aa185f5bd17a4f573da0439a96f058914acfff87a6c1e0.png)
+[Contexto 2](../../assets/originals/08cc0c95a4d3ae1bcd6ebda61800d8797aebbc282db50678577cb8a52b2af943.png)
+[Contexto 3](../../assets/originals/851235add3371e939d886a0c6b7b3b42a8e242e18da07cca076c3091e01a653f.png)
+[Contexto 4](../../assets/originals/fd87405076b5b1106ea04638b94d52980121a97093fbf81958aff62b5603d35c.png)
+[Contexto 5](../../assets/originals/095e4470033365b9c2c05d50fe1ad7a2588a9e98ddfe8d42a68c3a19b37853ea.png)
+[Contexto 6](../../assets/originals/c261edec9c8a908a6cdde6220ab578912abd28fbfc2fd6a8cf41b19a9767704e.png)
+[Contexto 7](../../assets/originals/7120d88493deea734fa020978f886690143d0895ebf0c8870111c328a42fd488.png)
+[Contexto 8](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+
