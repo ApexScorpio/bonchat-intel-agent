@@ -874,3 +874,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa385360456bd29faa4c19696fe14e9e44ed34592fee595ed04703a20ced14b2.png)
 [Contexto 8](../../assets/originals/a029987b48c6441082f1aa8f790145c921339cdbcffd85dbf52304837694db5b.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/589ff90560cec061b2d30facc861eb0febd4cb0370c400cf2de1663439a9a205.png)
+
+```text
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+empty, [2026.12.30 21:48]
+eu ainda quero confirmar amanhã uma L1 e um lojista hiper ocupado nesses dias de Natal. 🤷‍♂️🤦‍♂️
+
+jesus, [2026.12.30 21:48]
+é isso mesmo, obrigada pelo conselho vou tentar estar sempre presente
+
+empty, [2026.12.30 21:48]
+[ Foto ]
+
+Aline, [2026.12.30 21:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a029987b48c6441082f1aa8f790145c921339cdbcffd85dbf52304837694db5b.png)
+[Contexto 2](../../assets/originals/eba85b9b7fd1097f5fab7976904d70d9af212d3476408008e2f4538b5539a6d7.png)
+[Contexto 3](../../assets/originals/b1a64bcf3d109bbc3cf17538ce56388a94035a24eaf3418bc454c8ca8a5b922d.png)
+[Contexto 4](../../assets/originals/294592ca157d854f2a73bbf9a62f16bb9426726a0615e189998298312090d131.png)
+[Contexto 5](../../assets/originals/08d60d6a577888314bd547c24aed8cd8cbba17cb356f3d042a7870792868e0d2.png)
+[Contexto 6](../../assets/originals/c4bd11a8d8b607589f46a425d83c207675d4781ca4ff623e5503f37fa888729e.png)
+[Contexto 7](../../assets/originals/e289ff9be70015dcd320759f306aa401234e49c1586b099a7dc6e2087f5bafa1.png)
+[Contexto 8](../../assets/originals/589ff90560cec061b2d30facc861eb0febd4cb0370c400cf2de1663439a9a205.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/304404b6856cee1c9f9e68dbdef860c4f0a3e5a15ffadab6a85ae9ac88f31525.png)
+
+```text
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/589ff90560cec061b2d30facc861eb0febd4cb0370c400cf2de1663439a9a205.png)
+[Contexto 2](../../assets/originals/7ccb64dc9019b03405239a1026563ba9f5d3317d1ab06e0dfd033dfd7596f178.png)
+[Contexto 3](../../assets/originals/c6903254e955e9e72af5bed8cacc531574f889c909914c3743393c5330cdd658.png)
+[Contexto 4](../../assets/originals/f3f1bf83195ef13012f238dbf1119bba3048526c5c0c17eedff14d1e842d0cbc.png)
+[Contexto 5](../../assets/originals/31adcbab5b8ec052f2bab6ac618c702fddb738433dfa95c7d85b9e94193df79e.png)
+[Contexto 6](../../assets/originals/221bff7887663517fb5dc222168a457a0a1b94ce76f14f1f59833b77ee27240a.png)
+[Contexto 7](../../assets/originals/14007d0129cc03420eb5ca6cfdf933a7e4f7a77d9f7deb4ed09eeffc40704912.png)
+[Contexto 8](../../assets/originals/304404b6856cee1c9f9e68dbdef860c4f0a3e5a15ffadab6a85ae9ac88f31525.png)
+
