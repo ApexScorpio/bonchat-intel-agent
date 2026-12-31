@@ -2014,3 +2014,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8466ac3696bbc9c4549bcb0c33254e4b92f87e31e701f3e331d97cf21ad0d905.png)
 [Contexto 8](../../assets/originals/9f4d4d162c2e23ce837069b394af3293058dfc5f1a15171534d00d3a4a22845b.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/10e562e45ff958a345bfccbc6b4a0c03a0133b360da66f8334d318e2ba723bc3.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+empty, [2026.12.30 16:09]
+[ Arquivo : VID-20261229-WA0314.mp4 ]
+
+vivi, [2026.12.30 16:18]
+[ Foto ]
+
+empty, [2026.12.30 16:21]
+[ Foto ]
+
+empty, [2026.12.30 16:23]
+Sou a Sirlene.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 8 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 42 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef6fd6f303538a98da8d1f12a198af276765d6e2c18dd860e6e6ba5e9d09a06a.png)
+[Contexto 2](../../assets/originals/25c80b1fba4a7296f904ab29456eea789207c2858e6424dde46e77a5b06f21f8.png)
+[Contexto 3](../../assets/originals/ad3f35e7ca934ed28fdee2b612eae63f0df2167a7abaecc0e1f635bae90c7498.png)
+[Contexto 4](../../assets/originals/09efa2c3af639235044c21a1ba91fe0ac01e77fdc72fcf2f2f5aa1034a38fc5b.png)
+[Contexto 5](../../assets/originals/f76927701beeef089de489a8d1fe64271a0249f1b6efcdc80b4b2307460b50ad.png)
+[Contexto 6](../../assets/originals/c84ea2801f3b77b58c2b3e29d754822f284f056eec13d6ad1a73affdae7decbc.png)
+[Contexto 7](../../assets/originals/c9a49116231186af133d6cf4d574148a71990a9d24127005df312c5ce9d9603a.png)
+[Contexto 8](../../assets/originals/10e562e45ff958a345bfccbc6b4a0c03a0133b360da66f8334d318e2ba723bc3.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/9e22e630590e1ed4c958221c5b7daa9e5163eda4a5954804d7af7fdff7fabcb1.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10e562e45ff958a345bfccbc6b4a0c03a0133b360da66f8334d318e2ba723bc3.png)
+[Contexto 2](../../assets/originals/4924549c51bed46039f7cd417d519b4825057bfcd0baf4ffeeaf81fb02dab3cc.png)
+[Contexto 3](../../assets/originals/4beaf3569c8a0ee93d899312d874ab34d81a776b73d82a97aefb5631b8fad7e7.png)
+[Contexto 4](../../assets/originals/d6a751067814b98c962cc281599abb63ba0ddcbf48629285ea3f79f94f88c7a5.png)
+[Contexto 5](../../assets/originals/71a3bc3fb39ea4c3bb4c169ba2ea5df4f1502cc25c1275b38cbcb232534c173c.png)
+[Contexto 6](../../assets/originals/25cec7cce6d5f30e2aa8f204b31ae67a4dc5aa7a5eded076cf3b80c96ab9023d.png)
+[Contexto 7](../../assets/originals/27d01b0d2c05553062905ac0ad8de2448a6f8ceb52070bfa9bf4dc59cc0eb33a.png)
+[Contexto 8](../../assets/originals/9e22e630590e1ed4c958221c5b7daa9e5163eda4a5954804d7af7fdff7fabcb1.png)
+
