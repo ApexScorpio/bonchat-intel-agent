@@ -10589,3 +10589,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b83f8aaa1590497b197f0df65aa0d507e632e6d2e87062b0cdca63cac4979813.png)
 [Contexto 8](../../assets/originals/926f5428ebc3c8572600b21af6404211e72e2651a9fd446c3e42427982ccf198.png)
 
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/dde50fe264ef0d1afbd347614e1cdd7a054db6aa481b1f497cfccf4862269ac6.png)
+
+```text
+nunes, [2026.12.30 10:08]
+[ Foto ]
+
+Iacuba, [2026.12.30 10:09]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+obrigado timi, mais um levantamento🙏
+
+Max, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+obrigado timi, mais um levantamento🙏
+
+Soares, [2026.12.30 10:13]
+ola timi
+
+Lopes, [2026.12.30 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/926f5428ebc3c8572600b21af6404211e72e2651a9fd446c3e42427982ccf198.png)
+[Contexto 2](../../assets/originals/4459b39744b6e37ba415000fa73222d9198385b4898005c63f5f6add67295900.png)
+[Contexto 3](../../assets/originals/31cadd0484fcd44b8d7b8629cef662c86ee0d69b074b4c885166795404b67991.png)
+[Contexto 4](../../assets/originals/e99a8e0cd5d073031387885cdc8b363b00003bb7bc5526d6eedca74ac5647cf2.png)
+[Contexto 5](../../assets/originals/616dc924c623b920e20eb65f27f20bac54de6b69609b252ec33d5e75e657ea5a.png)
+[Contexto 6](../../assets/originals/2c4cf175ec9daf9ee8cabe5db86982bc288344f8f07ff44dd8c753151c8029a7.png)
+[Contexto 7](../../assets/originals/41a5801f8c39718f71406bd11163396a68fa3a40c70ff1bcfee61b1195207f3d.png)
+[Contexto 8](../../assets/originals/dde50fe264ef0d1afbd347614e1cdd7a054db6aa481b1f497cfccf4862269ac6.png)
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/14e1fdd67a5696c10364f415087f3f6b40f70412c423e44b5137f77844bcd4e0.png)
+
+```text
+TIMI, [2026.12.29 22:53]
+🎄 TIMI | Sorteio de sorte de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, pode ainda obter oportunidades adicionais de sorteio!
+
+Ao recrutar um equipamento T3, podes obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Délia Álvares, [2026.12.30 10:08]
+[ Foto ]
+
+nunes, [2026.12.30 10:08]
+[ Foto ]
+
+Iacuba, [2026.12.30 10:09]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dde50fe264ef0d1afbd347614e1cdd7a054db6aa481b1f497cfccf4862269ac6.png)
+[Contexto 2](../../assets/originals/6039a8e71929fc15e02ad972c763471d93b900732dcc10df5eea5591828d2d41.png)
+[Contexto 3](../../assets/originals/d7a5541fdb339ab92d5f411aa8ffa1609a920c922bf43f8334e5f9e3823516cc.png)
+[Contexto 4](../../assets/originals/de43c6b0480d185bb602146b44db16f744598b6426e79931d2e66d9187f5ffc5.png)
+[Contexto 5](../../assets/originals/cd1eed795fdc07c6f1b1b5b11c5989403c695522bffa9015f96b9b7214cc1945.png)
+[Contexto 6](../../assets/originals/aecb8ce747a57e2a3478968d8803885d690c2b8f92dae1f158bc6ec093ccad59.png)
+[Contexto 7](../../assets/originals/c250664a3b5d3308a32968cf29e6c50608edb7c1c4f806535e39bf3e4770bbb3.png)
+[Contexto 8](../../assets/originals/14e1fdd67a5696c10364f415087f3f6b40f70412c423e44b5137f77844bcd4e0.png)
+
