@@ -13266,3 +13266,93 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/305e821647eb77168f34c4efed538f8b59087d7db7a1626b173de7aafefd1687.png)
 [Contexto 9](../../assets/originals/b55c59379c1217f8d905ca7e5b924dace4a16b57bb94d975f5ff9d6b4e78027a.png)
 
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/81735d3ff78e821f73ee30ee4986f3a3199c4eafd7ecb37eaf0a4de0d7659410.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 10:09]
+🚀🚀🚀 Caros parceiros, atenção: faltam 1 hora e 50 minutos para o início do período de compra por tempo limitado dos produtos promocionais da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: Este pacote de boas-vindas destina-se apenas a novos parceiros que nunca efetuaram qualquer compra.
+
+Dália Da Silva, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+obrigado timi, mais um levantamento🙏
+
+Max, [2026.12.30 10:11]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+obrigado timi, mais um levantamento🙏
+
+Dália Da Silva, [2026.12.30 10:11]
+Ja recebi os meus usdt, a timi é uma realidae.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b55c59379c1217f8d905ca7e5b924dace4a16b57bb94d975f5ff9d6b4e78027a.png)
+[Contexto 2](../../assets/originals/da2968f1f96b3d0bfbfb68a01a8c50682e72a2a6650d2db4791647cfd30a9782.png)
+[Contexto 3](../../assets/originals/702ed6ca4fddd5b0a2cc5bc9f71abb0623791380b95e6d93fb341c6f1364f0fe.png)
+[Contexto 4](../../assets/originals/4220248ae4a8e5a965ef65bfd7600c1c31d94cab9b504c5517246f1e6d901964.png)
+[Contexto 5](../../assets/originals/6ccb267ffc245b327c46bdd9945d1b171e28ca50d6929f550aeab1712e7c7d5b.png)
+[Contexto 6](../../assets/originals/bdbe78c2baf79a791f915df8b189bdf0f2ae65485b75a2dd791da513c564b3c1.png)
+[Contexto 7](../../assets/originals/4e8e518761de1611373bb96cb6f2ab476ef8657f312c754f88ef110e71af82b3.png)
+[Contexto 8](../../assets/originals/81735d3ff78e821f73ee30ee4986f3a3199c4eafd7ecb37eaf0a4de0d7659410.png)
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/1a5ac639bfc79fc1f96a05065038015feece3804611b2f5b1273a3fc2cb4735b.png)
+
+```text
+Theodore, [2026.12.29 23:15]
+Novo ano, além do desenvolvimento da equipa, também podem definir uma meta desafiadora que vos dê mais motivação! Seja carro, telemóvel, relógio ou ouro, digam-me. Com base na situação atual da vossa equipa, vou criar uma meta personalizada para vos ajudar a conquistar o prémio que desejam. Não fiquem só com inveja dos outros — dêem também a vocês próprios a oportunidade de lutar por aquilo que querem! 🎁
+
+TIMI Mall — Administrador, [2026.12.30 10:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 10:09]
+🚀🚀🚀 Caros parceiros, atenção: faltam 1 hora e 50 minutos para o início do período de compra por tempo limitado dos produtos promocionais da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: Este pacote de boas-vindas destina-se apenas a novos parceiros que nunca efetuaram qualquer compra.
+
+Dália Da Silva, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81735d3ff78e821f73ee30ee4986f3a3199c4eafd7ecb37eaf0a4de0d7659410.png)
+[Contexto 2](../../assets/originals/4b8a80796382823a639a16ee680bd7421a1ba6711f2944a084b36f6eb3279ef1.png)
+[Contexto 3](../../assets/originals/066334d0744be15772fedc9145812bff74fb7e47183d84fc93a6bea78b727c06.png)
+[Contexto 4](../../assets/originals/70aafe04447982fe7c2e64edd3726c5b2e3e2a7663e34d42bb0041ed766eef03.png)
+[Contexto 5](../../assets/originals/cdffd4bb80de642ff3235f1ef8f9cc3b9a901680764686fa0052be64bcae09de.png)
+[Contexto 6](../../assets/originals/42acfc32595cee60e95767e7e4f3260b63f42c4f5931c3c4c5bf9595cd9e865d.png)
+[Contexto 7](../../assets/originals/7ad880907cfe378ed5152074d629fee5928d8508424bf7246822a1a95bd90fcc.png)
+[Contexto 8](../../assets/originals/1a5ac639bfc79fc1f96a05065038015feece3804611b2f5b1273a3fc2cb4735b.png)
+
