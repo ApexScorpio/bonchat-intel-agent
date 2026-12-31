@@ -10486,3 +10486,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06580e93a9d8f029c759f08c8b352c5949812c706cdf302be1a653d166a78438.png)
 [Contexto 8](../../assets/originals/e1252f2ac673b3b68eed20facdd0594dd9c4cf9be7fe2b67c4e8fd70fe8db551.png)
 
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/89e72a8f5e4c3304fd4cf209728a723f93567df34bef67bff42758a1a2523a70.png)
+
+```text
+ana martins, [2026.12.30 14:35]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+ana martins, [2026.12.30 14:35]
+[ Foto ]
+
+ana martins, [2026.12.30 14:35]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+ana martins, [2026.12.30 14:35]
+[ Vídeo ]
+
+ana martins, [2026.12.30 14:35]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+TIMI, [2026.12.30 14:36]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:36]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1252f2ac673b3b68eed20facdd0594dd9c4cf9be7fe2b67c4e8fd70fe8db551.png)
+[Contexto 2](../../assets/originals/7ef31b77db9fbe573a93ba2f36c9d91e5f2236a899bacb56ca5e9bf7e808b307.png)
+[Contexto 3](../../assets/originals/a30c9523009b481bc8fa0cdb51e97b35ccf746df92b8caf631bd87b8c066242a.png)
+[Contexto 4](../../assets/originals/bef72e751b99b23df057e7fe8ba62eb70945f78c14c8211ae8ff10107aa657ae.png)
+[Contexto 5](../../assets/originals/6f6b047421b67c087fd9937f32f5a8683a9200425877c5121e9fde089d88a0f8.png)
+[Contexto 6](../../assets/originals/6e7bc791c2624b565a8d97f39df3ec52ddaecba8c54805823a30bc48c83c2523.png)
+[Contexto 7](../../assets/originals/12305925fbac9d4f4188c849d25678a76cdc04a3ce052f78d4e67de5e35d4749.png)
+[Contexto 8](../../assets/originals/89e72a8f5e4c3304fd4cf209728a723f93567df34bef67bff42758a1a2523a70.png)
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/a4d32370189971a580fd740c7cd21aa587e4fc02e3b9bc1afde54626ef772455.png)
+
+```text
+Gustavo, [2026.12.30 14:09]
+[ Foto ]
+
+Gustavo, [2026.12.30 14:09]
+[ Foto ]
+
+Gustavo, [2026.12.30 14:10]
+Bom dia a todos,mais um dia com levantamento semanal bem sucedido
+
+Jessica, [2026.12.30 14:17]
+Os vossos pedidos de retirada foram feitos em que dia?
+
+ana martins, [2026.12.30 14:35]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+ana martins, [2026.12.30 14:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89e72a8f5e4c3304fd4cf209728a723f93567df34bef67bff42758a1a2523a70.png)
+[Contexto 2](../../assets/originals/8b1a24c8102e5cd77672b64c68dfd3b2ff43df2700cc17d9dca0c802998ac200.png)
+[Contexto 3](../../assets/originals/caef9d0ca3b3747a5c08b8218ce662dcca55b4212b6742ffe76464cc2f5fdf4b.png)
+[Contexto 4](../../assets/originals/83b69f5122e81056ce2844fc0a3daa48f570b8e9d2175a8b4a634b235da0c990.png)
+[Contexto 5](../../assets/originals/7d299bbac9b94125cf135d164640aa6bd11af18dd81d94523852138606344250.png)
+[Contexto 6](../../assets/originals/611c69861b4f6bdde533f25b0b886920a99dc6111fdbe78bc007ee2a91b0080d.png)
+[Contexto 7](../../assets/originals/00be738bdf3a252d1fc69c280bd3e98912c7bce24150a03a9bc37effcac79e38.png)
+[Contexto 8](../../assets/originals/a4d32370189971a580fd740c7cd21aa587e4fc02e3b9bc1afde54626ef772455.png)
+
