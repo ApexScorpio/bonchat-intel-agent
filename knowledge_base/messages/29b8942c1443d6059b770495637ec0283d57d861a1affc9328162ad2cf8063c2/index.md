@@ -1412,3 +1412,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e1100c40b8b3eaa9e7f4fdf9d848bc222f61cb3dc9120a62ffebc8b5c67c1707.png)
 [Contexto 8](../../assets/originals/d76bc7dbaa3789dee06a308e2f845f55530740b47c6ca2a082b621b7fa1c69b5.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/49feb2bc0af7bee26468a87ff392d5d07e1bbd74eb41cba3e69d0a80b1492140.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Paulo formiga, [2026.12.30 15:56]
+preciso codigo convite
+
+empty, [2026.12.30 16:04]
+tem de pedir para seu agente ou gestor.  nós estamos proibido de passar o nosso
+
+Paulo formiga, [2026.12.30 16:07]
+nao respond
+
+empty, [2026.12.30 16:12]
+esperar por eles... era bem fácil se a gente pudesse ajudar, leva menos de 1 minuto.  mas infelizmente não dá.
+
+Ricardo, [2026.12.30 16:14]
+Já fiz o pacote de boas vindas , tenho direito ao cartão vip?
+
+empty, [2026.12.30 16:18]
+[ Foto ]
+
+Fernanda Cavalcante, [2026.12.30 16:23]
+[ Foto ]
+
+empty, [2026.12.30 16:24]
+Sou a Sirlene.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 8 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 42 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 50 pessoas.
+
+Recompensa solicitada: um iPhone 18.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d76bc7dbaa3789dee06a308e2f845f55530740b47c6ca2a082b621b7fa1c69b5.png)
+[Contexto 2](../../assets/originals/39bf27e1fd403196d70bdea559bf1e5eca58ce4c655ed0e3f42c886cd24bf0ab.png)
+[Contexto 3](../../assets/originals/64cfe803a72a87126c4bfbe33e7ad695cd61412031d858a400c48821d28de813.png)
+[Contexto 4](../../assets/originals/8c3e794070bcf5555c65bf8a923e6816a89553ad48d7f96d253bf53cc858a463.png)
+[Contexto 5](../../assets/originals/74b762afc33f48ff2601808f22a9795dec340adc332f30538553c934272c5412.png)
+[Contexto 6](../../assets/originals/f87ff7551053017fe592e3fa348e4d438bde94850f988c52a6a2495f01bef394.png)
+[Contexto 7](../../assets/originals/31ad3ede78495d3af92fd22ecdf0e092177415c0354051a7b9525855691806a6.png)
+[Contexto 8](../../assets/originals/49feb2bc0af7bee26468a87ff392d5d07e1bbd74eb41cba3e69d0a80b1492140.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/1e6b25d5820576d21536502cedd34d0e04a3911a7b34b79bbf89b15bc1044adf.png)
+
+```text
+Salvador, [2026.12.30 15:45]
+[ Foto ]
+
+Paulo formiga, [2026.12.30 15:51]
+nao tem app
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49feb2bc0af7bee26468a87ff392d5d07e1bbd74eb41cba3e69d0a80b1492140.png)
+[Contexto 2](../../assets/originals/559ee802d801a287ea4629f04221e0369cdc6e2c6d4e7f1270de6cf08ad8f8a3.png)
+[Contexto 3](../../assets/originals/e3c80327b2df0df7bcd8ec9c8feb037bdd248c0a9a458725992dd8bab8a1429d.png)
+[Contexto 4](../../assets/originals/418230fe90927e32016b1cb1be3cfd0856f2f23ef10eaf86e2cf4060e590c62e.png)
+[Contexto 5](../../assets/originals/02d9e7074041ad0ea4276e5d728070137538220ad640e2c9a24e1e4eddebfdf2.png)
+[Contexto 6](../../assets/originals/7efcd62e422d39eacb28e2e6350ff03337803ca830895222b03177c7e3dddf68.png)
+[Contexto 7](../../assets/originals/29152abc507a715fbd2274cdb03f615dc7068b10948660bfc07e129cd6e48a25.png)
+[Contexto 8](../../assets/originals/1e6b25d5820576d21536502cedd34d0e04a3911a7b34b79bbf89b15bc1044adf.png)
+
