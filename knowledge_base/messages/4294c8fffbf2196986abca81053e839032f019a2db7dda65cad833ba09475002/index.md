@@ -12826,3 +12826,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/15d6a8670642963b8c2e75ce64d032ce3f91fc778e0c1f51f0d6910cfbb67cdc.png)
 [Contexto 8](../../assets/originals/cd88104cdac9008e140f5546175b44c0bb19839721b752b629ff094e22ea9f44.png)
 
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/5c84da1af16423bf2d18dbc3340b6259fa4ce4d4749ddc1f88c00ccde77a96bc.png)
+
+```text
+Marques, [2026.12.30 10:38]
+bom dia, sou novo aderi ontem a uma T5
+
+Marques, [2026.12.30 10:38]
+aque horas se pode colocar a moto ativa?
+
+Marques, [2026.12.30 10:39]
+E quem gera o código para colocar a mesma ativa?
+
+Denis Cabral, [2026.12.30 10:39]
+a partir das 11hs.
+
+Marques, [2026.12.30 10:40]
+ok, só se pode colocar uma vez por dia 2° me informaram certo?
+
+Denis Cabral, [2026.12.30 10:41]
+Nos Grupos 08 e aqui no 68
+
+Denis Cabral, [2026.12.30 10:41]
+Exato!
+
+Denis Cabral, [2026.12.30 10:41]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 10:42]
+bom dia
+
+Denis Cabral, [2026.12.30 10:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9050eefda87e986b8218f1ee8de835f68d8c86bb033854918c69076eb124142.png)
+[Contexto 2](../../assets/originals/40a12619537f91427628ed54c7ca454c8d9dd188f69a24eb37ea3f55be21664a.png)
+[Contexto 3](../../assets/originals/56196c5abf70f199fb58c31df9e6f02dd49a8c7f1ac813639b0ae0287fccd23f.png)
+[Contexto 4](../../assets/originals/27bdb90432f1384ffd970378cdf22b29434059695e9f75583b87d8d576e9b595.png)
+[Contexto 5](../../assets/originals/b910443594d4833e7bd4aecdc20cf711732f8e6d98b0632c0339a688ee484cdd.png)
+[Contexto 6](../../assets/originals/e2cbb9be5fba29dd0a2698408f1d61ce1b8b100609d8a47e06d3b418e5cc6dec.png)
+[Contexto 7](../../assets/originals/362ec9925ef9bdb9112b696abead6da7e15f59f58f9eb87dae77e389a9988954.png)
+[Contexto 8](../../assets/originals/5c84da1af16423bf2d18dbc3340b6259fa4ce4d4749ddc1f88c00ccde77a96bc.png)
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/e7d4c851dd67e3f076181794d8fe7ef59c05e66560704742b7ed41659c327b49.png)
+
+```text
+JE Castanheira, [2026.12.30 10:32]
+[ Foto ]
+
+JE Castanheira, [2026.12.30 10:32]
+Levantamento realizado com sucesso 👍
+
+João Olívio, [2026.12.30 10:37]
+bom dia a todos
+
+Denis Cabral, [2026.12.30 10:37]
+[ Foto ]
+
+Fernando Sá, [2026.12.30 10:38]
+bom dia
+
+Marques, [2026.12.30 10:38]
+bom dia, sou novo aderi ontem a uma T5
+
+Marques, [2026.12.30 10:38]
+aque horas se pode colocar a moto ativa?
+
+Marques, [2026.12.30 10:39]
+E quem gera o código para colocar a mesma ativa?
+
+Denis Cabral, [2026.12.30 10:39]
+a partir das 11hs.
+
+Marques, [2026.12.30 10:40]
+ok, só se pode colocar uma vez por dia 2° me informaram certo?
+
+Denis Cabral, [2026.12.30 10:41]
+Nos Grupos 08 e aqui no 68
+
+Denis Cabral, [2026.12.30 10:41]
+Exato!
+
+Denis Cabral, [2026.12.30 10:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c84da1af16423bf2d18dbc3340b6259fa4ce4d4749ddc1f88c00ccde77a96bc.png)
+[Contexto 2](../../assets/originals/0c39cbb1d9fb7d6ceed166729d4369ca31096c61c81d17918fb74ce27cb3d962.png)
+[Contexto 3](../../assets/originals/ea328ab9924b66765e636e0de0aebc32cd010ea6d9932379aa10c4b699bb9464.png)
+[Contexto 4](../../assets/originals/b1b42655e867e0a195cdc931b72085ab773afbe4c6d3a693029d6d40bf8e3961.png)
+[Contexto 5](../../assets/originals/8613824fcd397e653125aeb2982e1e72f0f02ee0b5fb80112bf9a5856081e67f.png)
+[Contexto 6](../../assets/originals/4e39b201e060468e9a4714dd085185ae8254264a7ee18d30b6e95268c3224da0.png)
+[Contexto 7](../../assets/originals/dbe5343a9cb97e871c5de7c8b8e2c6f58a1e048d155e681088f07655e5bcbea3.png)
+[Contexto 8](../../assets/originals/e7d4c851dd67e3f076181794d8fe7ef59c05e66560704742b7ed41659c327b49.png)
+
