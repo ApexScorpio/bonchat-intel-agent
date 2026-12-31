@@ -3032,3 +3032,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/634f374701209f804cea3f5968b51318b62188ea19c2639f71b7b60da65bba29.png)
 [Contexto 8](../../assets/originals/56b010ec1aa134ad54261b300d96dde4faf1b0c32fea14af7a2f15bba7e37e14.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/22fe3667d68aff8418d3f92ea0402ef431b5ecaf6074c735f03c6144a1e9c99f.png)
+
+```text
+empty, [2026.12.30 00:54]
+[ Foto ]
+
+empty, [2026.12.30 00:54]
+primeiro saque concluído com sucesso. obrigada querido gestor 🙏🏽🙏🏽🙏🏽💚🚀 James
+
+Elaine, [2026.12.30 00:57]
+[ Foto ]
+
+Rafael Reis, [2026.12.30 01:13]
+[ Foto ]
+
+Rafael Reis, [2026.12.30 01:13]
+Mais um saque concluído! 
+Obrigado, TIMI e ALEXEY! 💪
+
+Jessé, [2026.12.30 01:24]
+[ Foto ]
+
+Jessé, [2026.12.30 01:24]
+recompensa de atividade do nosso melhor gestor Alexey.
+
+Jean Farias, [2026.12.30 01:27]
+Boa noite.
+Mais um levantamento feito com sucesso.
+
+Jean Farias, [2026.12.30 01:27]
+[ Foto ]
+
+Wellington, [2026.12.30 01:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3596c3090a433f33113f9c01fecf6ea19c8ff749da9db3747d404ad777268d7.png)
+[Contexto 2](../../assets/originals/61b381ffbe60fee37fc215b20bc6535355eb69830b7591f4191ff6a6d328a87c.png)
+[Contexto 3](../../assets/originals/596777898f93c7436b4443665ffec97831f1963cb4b7c91d5d9ffb92fe0f0066.png)
+[Contexto 4](../../assets/originals/cd3395d3a0f6ebea938da552a72840c375c516d07c010ae4ec23bf8887ff5eca.png)
+[Contexto 5](../../assets/originals/3aff151a887cae3f2c0bf159340e9dd082ce71388ba3a1d82e0ad50e9cdd41a9.png)
+[Contexto 6](../../assets/originals/a702ee395fc50217d989fe74467566773f8209baf8f0bfebc9c9de8398fdae73.png)
+[Contexto 7](../../assets/originals/edf1341833eb588035258393ba482ed4fd8859d043632cbd5cfeb6ef3d6af5dd.png)
+[Contexto 8](../../assets/originals/22fe3667d68aff8418d3f92ea0402ef431b5ecaf6074c735f03c6144a1e9c99f.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/fd0533842188b5283a19ad28882a9f187cb60543bcb902d0d3d526aeefc6d72a.png)
+
+```text
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:53]
+[ Foto ]
+
+empty, [2026.12.30 00:54]
+[ Foto ]
+
+empty, [2026.12.30 00:54]
+primeiro saque concluído com sucesso. obrigada querido gestor 🙏🏽🙏🏽🙏🏽💚🚀 James
+
+Elaine, [2026.12.30 00:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22fe3667d68aff8418d3f92ea0402ef431b5ecaf6074c735f03c6144a1e9c99f.png)
+[Contexto 2](../../assets/originals/e14d8f7d538a419a269c98c60e0c11149dfaa6a268d65379ef94ec3f31ebd426.png)
+[Contexto 3](../../assets/originals/eb77dddfea43687320a3ee99b25bf3eced3225b4ad5eb8152c1597fe177fc5e2.png)
+[Contexto 4](../../assets/originals/836c4554939fbb9ba18f23c820e0850af97c82e9dcfdf563545b64924ed31e9c.png)
+[Contexto 5](../../assets/originals/a302d15b191d5be4ee27e8598b8c8f5c1d22613bba721af0d6b47b20b4fa108d.png)
+[Contexto 6](../../assets/originals/1befe4fec0927f061012cf6ae0d774f2c2d5cd0c9f622d368d1f02e3aa5540c0.png)
+[Contexto 7](../../assets/originals/1b889d0ed7f7fb50d6dad419189a6ba51ae42735981fc7568ee25c15d2aa71e2.png)
+[Contexto 8](../../assets/originals/fd0533842188b5283a19ad28882a9f187cb60543bcb902d0d3d526aeefc6d72a.png)
+
