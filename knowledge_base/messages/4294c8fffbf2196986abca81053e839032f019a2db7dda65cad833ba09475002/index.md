@@ -7204,3 +7204,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/827489f913e7ee31a903798a0d0a94331cad45d25311d00b0e410e5d0ec72b7a.png)
 [Contexto 8](../../assets/originals/de35b85d0236b23dc9e41d7cadc9bf3dc8ff6cc68a0b00b227b9951eecc1c455.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/7f5944a4bcd47fc2013273ff1fe343407215f94f10e1e03ec6a4baae173b0797.png)
+
+```text
+susana, [2026.12.30 20:46]
+[ Foto ]
+
+TIMI, [2026.12.30 20:46]
+[ Foto ]
+
+TIMI, [2026.12.30 20:46]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+pereiraI, [2026.12.30 20:46]
+boa noite, estou presente
+
+Laura, [2026.12.30 20:47]
+presente
+
+silva, [2026.12.30 20:47]
+presente!
+
+Marques, [2026.12.30 20:47]
+presente
+
+Santos, [2026.12.30 20:47]
+boa noite
+
+Fátima, [2026.12.30 20:47]
+presente
+
+Rodrigo Carvalho, [2026.12.30 20:47]
+Estou por cá
+
+Laenamalaquias_oficial, [2026.12.30 20:48]
+Boa noite
+
+carla, [2026.12.30 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de35b85d0236b23dc9e41d7cadc9bf3dc8ff6cc68a0b00b227b9951eecc1c455.png)
+[Contexto 2](../../assets/originals/4f5e81e038e4685da84a427009c553f7c1876e7c10d016719cb80f80cde91361.png)
+[Contexto 3](../../assets/originals/7b56e3add5de2d86af6bc2099b0e8d386e7a3f63529ea61b01dc95c3ac3bf87a.png)
+[Contexto 4](../../assets/originals/ce6b428533b75b7e6b16c91963f1e729a2d712d89319704529e472b079b3be39.png)
+[Contexto 5](../../assets/originals/40ea88eb2ad5fe60a1ad07bb7173f2c839fcf7d70989ac7a8d7941a06bb300aa.png)
+[Contexto 6](../../assets/originals/a6182f7ebfc4fdb0e5b02504e3f13df4b705beb42c66e9fd53fc4694c40e5314.png)
+[Contexto 7](../../assets/originals/898ee71f5a31667b28a2fa3ece94a6ae40f4789af0685f879c964ae0319642ff.png)
+[Contexto 8](../../assets/originals/7f5944a4bcd47fc2013273ff1fe343407215f94f10e1e03ec6a4baae173b0797.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/d14fa77585647d52c94a4e92569dbd45c74ea6b94c9bd9d20476df599c47ae15.png)
+
+```text
+silva, [2026.12.30 20:40]
+Boa noite
+
+Theodore, [2026.12.30 20:41]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Roque, [2026.12.30 20:41]
+boa noite
+
+Nadisonc7, [2026.12.30 20:42]
+👏
+
+Joana, [2026.12.30 20:42]
+ok
+
+Gilm12ferreira, [2026.12.30 20:44]
+👏🏼
+
+Cunha, [2026.12.30 20:44]
+Boa noite TIMI Family 🙏🎆
+
+susana, [2026.12.30 20:46]
+[ Foto ]
+
+TIMI, [2026.12.30 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c394e7eb48fa57801afc69f2bc44fbf7f033055799bceb40a79b7f4523939a08.png)
+[Contexto 2](../../assets/originals/a05aaf033641c6299e5d1fd3f20ed5180a56ed9731d2f7aebd8cac7dfa9f4215.png)
+[Contexto 3](../../assets/originals/12256b2bec26592f98b41a90c46594cd48ae5c4c1972d597a85d2ea601780ab8.png)
+[Contexto 4](../../assets/originals/1a907ff0e715aa05b7117fc2af92962329392e0dc0ee65be43841d749bb768b9.png)
+[Contexto 5](../../assets/originals/ccb185b460a488f12d00fee2febe23af83f6d8f4e3ecbb0975427e548819e42a.png)
+[Contexto 6](../../assets/originals/f3d107ae2dcd9c1043d6f72634581d70bef549240a97173c84752d6eff4db6f7.png)
+[Contexto 7](../../assets/originals/bc963f3751fbe23d7fec5e94ce9969cbb0dd4752a78a97c121f63a8e611eb00c.png)
+[Contexto 8](../../assets/originals/d14fa77585647d52c94a4e92569dbd45c74ea6b94c9bd9d20476df599c47ae15.png)
+
