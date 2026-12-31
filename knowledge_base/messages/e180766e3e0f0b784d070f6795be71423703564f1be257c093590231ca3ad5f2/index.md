@@ -815,3 +815,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f802e52b6d99361066f141380ba55cf8a53f8e3b5fd0e200c6a8765a0f62b2d.png)
 [Contexto 8](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d4041d61c042fcec71faa2e9c674a8f5d76be23feb9ebfff1e11dd40123bb292.png)
+
+```text
+Patrícia, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+Gratidão
+
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+[ Foto ]
+
+Rivane, [2026.12.30 22:22]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Marcia, [2026.12.30 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3728dd3ba7e65c3f45d7af3cad32d2638054b103c0f0380bf6bd552e4e687f9.png)
+[Contexto 2](../../assets/originals/c378fc00c5ac1ac6e9bb6146699de39c7df49c8794646e705e599ba9f650a8cb.png)
+[Contexto 3](../../assets/originals/67e504e004d20da2313d9517fe0377c35ad648a9d19c3954228080a35d30ce12.png)
+[Contexto 4](../../assets/originals/d803d3368336374b4350a6320b95bb8755aafe6ea5244f2c8b8ba208ba719fc5.png)
+[Contexto 5](../../assets/originals/68b98a38cb46c2359b6feb42f210968f0dc70deab9492056de71a781fbf6d798.png)
+[Contexto 6](../../assets/originals/d9da2eab96572bfbe3168628b30bcdf85f78ab8f306c525ed6f2967d46af7411.png)
+[Contexto 7](../../assets/originals/b79836e7351bc887217d4d1a327f179d284087a0a5cc48cdd164092b677de22e.png)
+[Contexto 8](../../assets/originals/d4041d61c042fcec71faa2e9c674a8f5d76be23feb9ebfff1e11dd40123bb292.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+
+```text
+Justino, [2026.12.30 22:21]
+[ Foto ]
+
+Vinicius, [2026.12.30 22:21]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Fernando, [2026.12.30 22:21]
+Respect
+
+Aline, [2026.12.30 22:22]
+Todos juntos 💪🙏
+
+Justino, [2026.12.30 22:22]
+Ajudei um novo membro a participar no período de experiência da TIMI
+
+Patrícia, [2026.12.30 22:22]
+[ Foto ]
+
+Fernando, [2026.12.30 22:22]
+Gratidão
+
+Rivane, [2026.12.30 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f555b0b9e10cf9e13762e117057ccc6f1f6549f0301d4f93918a80fa408beeb.png)
+[Contexto 2](../../assets/originals/0252d99cf0dff109230bd497529108b4166747267161f584dc8291bba5e32e88.png)
+[Contexto 3](../../assets/originals/60bfc5c8d2c96212e9360a1a72ed7635f8c8b2bcf5ea00b678191aa0fd0b7cd5.png)
+[Contexto 4](../../assets/originals/d35ac7aee9bdfee0d15c82211515ddeefce676dd8e981f6ec4ebd4a13e31d25e.png)
+[Contexto 5](../../assets/originals/7fa9968410e0fe7b288977f5f2f2a96d657254c2487aa86e81f308adf9eb078e.png)
+[Contexto 6](../../assets/originals/973262ea3f60587cf1e277788afbd6e9a5ad5bb3f9b2262d5a8beee9df9bd13e.png)
+[Contexto 7](../../assets/originals/f586523b23f6e99cf4248ff95f07f01e28b25b632f43ae2af65e46cfc0a14518.png)
+[Contexto 8](../../assets/originals/f34c9bfbd6fae3d0944ac4d2e86c3fc806555f6d72c9f0ff68589850507119e5.png)
+[Contexto 9](../../assets/originals/5ab633f82f16b0cf77a2de31ee59087ea50d4f62a85f237f3225e5d2f13803a5.png)
+
