@@ -2888,3 +2888,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd82dbb421fa5c6e51f1d416e86e4e46704f61ba3ab08956ef5f569e69c40107.png)
 [Contexto 8](../../assets/originals/c8c12129d709d178075f043588441663c59f56d588033c7756546bd5575688ae.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/34d4076cfb88ffa70845160e4520ea084dcc1147c3d4207790f1a78518ae5074.png)
+
+```text
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+empty, [2026.12.30 21:25]
+0,52
+
+empty, [2026.12.30 21:25]
+obrigado Theodore
+
+Olga, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:26]
+esgotado
+
+Diogo, [2026.12.30 21:26]
+obrigado e bom fim ano
+
+J.Victor, [2026.12.30 21:26]
+Meu arrependimento: Não ter conhecido a TIMI mais cedo!
+Meu desejo: se tornar um bom gestor algum dia!
+
+empty, [2026.12.30 21:26]
+Agora todos podem ir ao grupo 08 enviar uma mensagem de feliz Ano Novo: “Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!” Vamos transmitir juntos os votos de boas-festas e dar força para o sprint final pelas recompensas de fim de ano de amanhã!
+
+empty, [2026.12.30 21:26]
+obrigado theodore pela ótima reunião...e pelas palavras de apoio no fim deste ano ... foi cativante
+
+Gicu, [2026.12.30 21:26]
+[ Foto ]
+
+Theodore, [2026.12.30 21:26]
+Amanhã à noite, quando a reunião do Jonathan começar, todos também podem enviar esta mensagem. Hahaha.😄😄
+
+Anna Sofia, [2026.12.30 21:26]
+[ Foto ]
+
+Ludovino, [2026.12.30 21:26]
+Obrigado pela excelente reunião Theodore
+
+Silvia, [2026.12.30 21:26]
+desejos para 2027: trocar para um trabalho com horário diurno e ter mais tempo e energia para os pequeninos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca5fd794b668aa0e17ba44fa6bde1a4c865ab8666fa52d8e94a4a1ab446c1dc7.png)
+[Contexto 2](../../assets/originals/1bb4da3eb75ca844666614e95d508e2689f71578d120e0b87034dfceb8b81a1a.png)
+[Contexto 3](../../assets/originals/8566ddbaec6751719a79e1f7fd41e2310438b61ff31846245f6f83968edcf5bd.png)
+[Contexto 4](../../assets/originals/90d2581aa1836bd19113e661a665120f0c56d45d5a320b62506b25d76b853cbc.png)
+[Contexto 5](../../assets/originals/7dd9c4abc2e6d0e27b7e374ce10fe3b7f02d29ea5a087089ad3f27ac7c214e16.png)
+[Contexto 6](../../assets/originals/722481e59189d4205ebacbb26b6be632fbbcc59ce059b95b9acda7d5ba51fd56.png)
+[Contexto 7](../../assets/originals/35efd18ad92a688227a3acd4261d5a16bbd283a6e2d4a31e89a5e30956ce6795.png)
+[Contexto 8](../../assets/originals/19741c347230be8831d9076a88b18a8b38971df92811a0b2262a762f089c22f6.png)
+[Contexto 9](../../assets/originals/34d4076cfb88ffa70845160e4520ea084dcc1147c3d4207790f1a78518ae5074.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/79e0f553861ebd91d0dae0156000bd346ab1ca5c1a9e95af2a3df47f8ba83347.png)
+
+```text
+Tania Martins, [2026.12.30 21:25]
+[ Foto ]
+
+renato, [2026.12.30 21:25]
+Obrigado 🙏
+
+empty, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:25]
+0.52
+
+Elena Marjineanu, [2026.12.30 21:25]
+obrigada
+
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+empty, [2026.12.30 21:25]
+0,52
+
+empty, [2026.12.30 21:25]
+obrigado Theodore
+
+Olga, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:26]
+esgotado
+
+Diogo, [2026.12.30 21:26]
+obrigado e bom fim ano
+
+J.Victor, [2026.12.30 21:26]
+Meu arrependimento: Não ter conhecido a TIMI mais cedo!
+Meu desejo: se tornar um bom gestor algum dia!
+
+empty, [2026.12.30 21:26]
+Agora todos podem ir ao grupo 08 enviar uma mensagem de feliz Ano Novo: “Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!” Vamos transmitir juntos os votos de boas-festas e dar força para o sprint final pelas recompensas de fim de ano de amanhã!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75770703f23f455d2ded1c9080148c0e82d7c882e72c87ca15621fd09f7ae0f0.png)
+[Contexto 2](../../assets/originals/8b222a7255b5d88e9c74bdfb553fcfe81fa9d3f34e3aa7df9ed4a1e39bfdf519.png)
+[Contexto 3](../../assets/originals/e6ec9a60801c33a532a1027844ce2f4c8d3680e13a72c857e05ffe421f89cc38.png)
+[Contexto 4](../../assets/originals/daf5f340a9bd117ae5f4d3078b6a994d433e2ec4cc9c3a5c55e5b5323cdbf345.png)
+[Contexto 5](../../assets/originals/52e07b55e4fddc237f660f0756f41310358ecb517dd626709435ed5588faf124.png)
+[Contexto 6](../../assets/originals/ec5bd8ff0afb74920a7dea6ae7649815dc5c879f4ac77a655a939ded61c948cb.png)
+[Contexto 7](../../assets/originals/8f5a23971c8808915926f0770e2b31ef0009266124cdc8a3eff68ccea08e3cf4.png)
+[Contexto 8](../../assets/originals/79e0f553861ebd91d0dae0156000bd346ab1ca5c1a9e95af2a3df47f8ba83347.png)
+
