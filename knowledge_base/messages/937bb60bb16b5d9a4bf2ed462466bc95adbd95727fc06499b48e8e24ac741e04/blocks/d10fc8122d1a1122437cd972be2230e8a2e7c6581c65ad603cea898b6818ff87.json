@@ -1,0 +1,73 @@
+{
+  "raw_text": "empty, [2026.12.30 23:56]\r\n[ Vídeo ]\r\n\r\nempty, [2026.12.30 23:56]\r\n[ Foto ]",
+  "raw_sha256": "31ac6a6dcd865f5369d24c53057f9ad19c96430cb8ffb0a3a8223bc711e2bebd",
+  "native_headers": [
+    {
+      "author": "empty",
+      "date": "2026-12-30",
+      "time": "23:56",
+      "offset": 0
+    },
+    {
+      "author": "empty",
+      "date": "2026-12-30",
+      "time": "23:56",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    622,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-31T01:00:13.788043",
+  "clipboard_owner_pid": 29780,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.03438019999885,
+      "frame_hash": "5c6b071665e92d54046665f3498b583075ecbf439f45a8c5f364aa5f1281474e"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8437902999976359,
+  "elapsed_seconds": 5.011796800001321,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b4411d4f6c6b6cfe85a5945a8766705f67142a4ead5b9a1417ab7bd361ad430f",
+    "after_sha256": "b4411d4f6c6b6cfe85a5945a8766705f67142a4ead5b9a1417ab7bd361ad430f"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "5c6b071665e92d54046665f3498b583075ecbf439f45a8c5f364aa5f1281474e",
+      "original_sha256": "ec599700098ae3f3a40e2e00e62f55d0668b537dd958448630478a4bf86155f6"
+    }
+  ],
+  "frame_hash": "5c6b071665e92d54046665f3498b583075ecbf439f45a8c5f364aa5f1281474e",
+  "original_sha256": "ec599700098ae3f3a40e2e00e62f55d0668b537dd958448630478a4bf86155f6",
+  "scan_key": "937bb60bb16b5d9a4bf2ed462466bc95adbd95727fc06499b48e8e24ac741e04",
+  "block_id": "d10fc8122d1a1122437cd972be2230e8a2e7c6581c65ad603cea898b6818ff87",
+  "context_images": [
+    {
+      "frame_hash": "5c6b071665e92d54046665f3498b583075ecbf439f45a8c5f364aa5f1281474e",
+      "original_sha256": "ec599700098ae3f3a40e2e00e62f55d0668b537dd958448630478a4bf86155f6",
+      "image": "knowledge_base/assets/originals/ec599700098ae3f3a40e2e00e62f55d0668b537dd958448630478a4bf86155f6.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/ec599700098ae3f3a40e2e00e62f55d0668b537dd958448630478a4bf86155f6.png",
+  "context_image_kind": "conversation_screenshot"
+}
