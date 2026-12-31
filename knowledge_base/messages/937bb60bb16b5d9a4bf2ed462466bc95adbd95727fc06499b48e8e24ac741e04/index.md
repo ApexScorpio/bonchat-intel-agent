@@ -1153,3 +1153,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/116b18cd6e552e68a4286dada6bac08c6ba3c57d5935000c228101b42620748a.png)
 [Contexto 8](../../assets/originals/9e22c4972d40714ec86f024ca0385431c39177cce7fdbb22a6ab5dc16b4e9dec.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/9f12f2ae2901c883336f8cfb8592a7817e898b7125448ad648e2e5291f241168.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:35]
+[ Foto ]
+
+Paulo Vitor, [2026.12.30 21:35]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+
+empty, [2026.12.30 21:36]
+Faço parte da equipa de Theodore. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+sousa, [2026.12.30 21:36]
+Faço parte da equipa de James vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:36]
+[ Foto ]
+
+empty, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pedro Tiago, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:37]
+[ Foto ]
+
+Danny, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+sousa, [2026.12.30 21:37]
+Faço parte da equipa de James vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Márcio, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+criptomilionario, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e22c4972d40714ec86f024ca0385431c39177cce7fdbb22a6ab5dc16b4e9dec.png)
+[Contexto 2](../../assets/originals/0f13f9c93644a17646ca7d53c54609440c0ec416b4b35286cdef2e55d24e64ba.png)
+[Contexto 3](../../assets/originals/c2a1366e197bf40a85eb48fd20b38872eb3f5f587c176dd0d9178ef137a8c5a0.png)
+[Contexto 4](../../assets/originals/0a68094d99ada0032d4b9b0ffda29b3ecf579960b83f7d29fdf6d74bcae043e2.png)
+[Contexto 5](../../assets/originals/a4ca2b005e2ba3373b4d5f69d013a31a6608a5c5e6618050cc59a331be4fb860.png)
+[Contexto 6](../../assets/originals/3e9af94f1563ac5d7c86955356c5262b124b1699272d6883be1123afe82b3622.png)
+[Contexto 7](../../assets/originals/246f930c459014388002a97947ede992add1a3a03f604315ca80c69caf9128b5.png)
+[Contexto 8](../../assets/originals/9f12f2ae2901c883336f8cfb8592a7817e898b7125448ad648e2e5291f241168.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/5392a811ec9a67d1f1308b94f4b2065034d2f8646f8a3c3704d8a2c86b4b811f.png)
+
+```text
+empty, [2026.12.30 21:35]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Lurdes, [2026.12.30 21:35]
+[ Foto ]
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:35]
+[ Foto ]
+
+Paulo Vitor, [2026.12.30 21:35]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f12f2ae2901c883336f8cfb8592a7817e898b7125448ad648e2e5291f241168.png)
+[Contexto 2](../../assets/originals/bb8f623a0d5b7fb490dfadc109abdd64cb5b24bcde97d2708c72e3fd6871bb90.png)
+[Contexto 3](../../assets/originals/b54e245e370950892bddc3bd52c8f194af31361addae90373fb4121fb98971c0.png)
+[Contexto 4](../../assets/originals/8b065395fc0138ee216da5e400000bd91810472e83b32297118dd545b0cf0f8b.png)
+[Contexto 5](../../assets/originals/a0569951b9f04ce6d77428590c786d2edbb1f7dd171b47b188e4d66f5ec63346.png)
+[Contexto 6](../../assets/originals/9bc8f9adbec3b25f5dd9c72e78a075e429b81fd1d1c42f0846ec6fe80e1110ec.png)
+[Contexto 7](../../assets/originals/7071f9dcb89b29a6f50e329323c1b85194741cf8837f8b6f87a44ebcaa02dd1b.png)
+[Contexto 8](../../assets/originals/5392a811ec9a67d1f1308b94f4b2065034d2f8646f8a3c3704d8a2c86b4b811f.png)
+
