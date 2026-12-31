@@ -12131,3 +12131,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c6149a0662dec35a99bac4a497802e6e01655fdafd79238a9de28f866b60042.png)
 [Contexto 8](../../assets/originals/e58ebd83290b215db7f63271eca14794191f4a49680e491ebeba1fc1bcee71f1.png)
 
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/33129440ef3b3f928247fe47175945f3f860b45c531b59e8cf87f8142d3a5348.png)
+
+```text
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+O Ano Novo também está a chegar, por isso podem aproveitar este tempo livre para organizar alguns jantares presenciais e encontros com amigos
+
+Denis Cabral, [2026.12.30 11:14]
+O Natal acabou de passar e o Ano Novo está quase a chegar. É uma boa altura para conviver. Podem convidar amigos, colegas ou pessoas próximas que tenham interesse para uma refeição, falar do que tem corrido bem e partilhar como está a evoluir a TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Estas refeições também podem ser combinadas antecipadamente com o gestor, para envolver mais parceiros
+
+Denis Cabral, [2026.12.30 11:14]
+Uma equipa não precisa só de crescer, precisa também de confiança e de convívio entre as pessoas
+
+Denis Cabral, [2026.12.30 11:14]
+Por fim, peço que avisem uns aos outros: amanhã à noite há a reunião de fim de ano de 2026 com o diretor-geral Jonathan. Preparem-se com antecedência
+
+Denis Cabral, [2026.12.30 11:14]
+A reunião não serve só para ouvir o que a empresa tem para dizer. O mais importante é perceber para onde vamos na próxima fase e pôr em prática, com ações concretas, os objetivos definidos na reunião.
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e58ebd83290b215db7f63271eca14794191f4a49680e491ebeba1fc1bcee71f1.png)
+[Contexto 2](../../assets/originals/72088d54b9e70ef9e7a976b4f4427f03164df7c5480650ec19a53089857cec2c.png)
+[Contexto 3](../../assets/originals/8c990a55fecc14ed1feb882111072cb159964c874195c5be6f146ef9535b8785.png)
+[Contexto 4](../../assets/originals/6f432683308cfa864090cdebe9b4ece1c92891b77c33dfb59c9dffa3f513b08e.png)
+[Contexto 5](../../assets/originals/0b702fae6ed44eefb9a608d6b172ca7a0a93d9080fa89c20343bda7109ec137e.png)
+[Contexto 6](../../assets/originals/33daafebdc3a76f7659cbdf177236d648efd8c026b4a17b00cc7b5aa984b1cad.png)
+[Contexto 7](../../assets/originals/1eb20e0484897e801574bab670fa049a5d11e43e45108d01b04d4bc285f405fa.png)
+[Contexto 8](../../assets/originals/4bb8c10eed80425d982272d23c491e661a299ed5a21cb038f20c7759ac23abb8.png)
+[Contexto 9](../../assets/originals/33129440ef3b3f928247fe47175945f3f860b45c531b59e8cf87f8142d3a5348.png)
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/27a5497b3894cc84f3bac7d78270a101c09a2f5bf7be806c5502f33e5823131c.png)
+
+```text
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+Mais uma coisa: não se esqueçam da atual campanha de experiência do equipamento T4. É uma boa oportunidade para os novos amigos conhecerem a TIMI, experimentarem o equipamento e ficarem a par do modelo de cooperação.
+
+Denis Cabral, [2026.12.30 11:14]
+Podem aproveitar esta campanha para convidar amigos próximos a participar e, através da experiência prática, dar-lhes a conhecer melhor a TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Não fiquem sempre a lamentar só depois de a campanha acabar. A oportunidade está à frente de todos, o que conta é se estão dispostos a agir
+
+Marques, [2026.12.30 11:14]
+👍
+
+Denis Cabral, [2026.12.30 11:14]
+Da última vez, o benefício de experiência T4 que a empresa ofereceu ajudou muitos amigos a agarrar esta oportunidade, e aproveitaram-na para entrar na TIMI e também para ganhar um rendimento extra e comprar presentes para a família
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33129440ef3b3f928247fe47175945f3f860b45c531b59e8cf87f8142d3a5348.png)
+[Contexto 2](../../assets/originals/c275d9e7d24ba7d77f338e1f2ce465877efce645fd05dd4de6d936301bb35951.png)
+[Contexto 3](../../assets/originals/e91fb97055e2d49080b2a118953228eaa7ce520d568677bf0f0424c8ed582821.png)
+[Contexto 4](../../assets/originals/dc00357f5a0bbeef2a342b7fc3ff58c61a947c98f3c3e683c1ea3091c5baf73c.png)
+[Contexto 5](../../assets/originals/708ff781dc5bffd41bb520dff59a6e95d45735fe40e667d55577086e93d89dfc.png)
+[Contexto 6](../../assets/originals/350bce1074336c4d6f4be6bdc1657384b7dd20e9e2e7e281af2f0edda7c75b08.png)
+[Contexto 7](../../assets/originals/ab9c8c73f750c351411c65e2171bfbc0e36577f6edeb4f41b2f33d742a14f817.png)
+[Contexto 8](../../assets/originals/27a5497b3894cc84f3bac7d78270a101c09a2f5bf7be806c5502f33e5823131c.png)
+
