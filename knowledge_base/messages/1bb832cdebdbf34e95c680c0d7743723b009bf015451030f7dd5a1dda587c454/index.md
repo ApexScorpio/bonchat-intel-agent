@@ -495,3 +495,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48bc8af72d9a148614158b3d7ef2f1663e945d046f8b64d803d757f963e4b441.png)
 [Contexto 8](../../assets/originals/c03086753ba9ee8f7ea8bf14cdefb5dbaf0fc36ffd66a513a0f35e13275d4817.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/3d1cedc42f5638723b4c87b298d3dea8343207eff5747f3ab1d418352a4050bc.png)
+
+```text
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+Odália, [2026.12.30 22:08]
+Sou nova aqui também estou aprendendo
+
+Aline, [2026.12.30 22:09]
+Bem vinda. Pode contar com a nossa ajuda.
+
+Alessandra, [2026.12.30 22:09]
+❤️
+
+empty, [2026.12.30 22:11]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 605 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Odália, [2026.12.30 22:11]
+Aline Ainda não sei nada, só pó a bicicleta para andar so o que eu sei
+
+Andrea Bispo, [2026.12.30 22:11]
+♥️♥️♥️
+
+empty, [2026.12.30 22:11]
+Top
+
+MD, [2026.12.30 22:11]
+presente
+
+Andrea Bispo, [2026.12.30 22:11]
+♥️♥️♥️
+
+Odália, [2026.12.30 22:12]
+Eu não sei nada disto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c03086753ba9ee8f7ea8bf14cdefb5dbaf0fc36ffd66a513a0f35e13275d4817.png)
+[Contexto 2](../../assets/originals/7526a5c330b82a5e92cf02b815fab893f69add52889c46ba6c493ca2c0c84120.png)
+[Contexto 3](../../assets/originals/55136bbdf27b2d155f63ad6c4b4ec869bd831914a7c3a8f5c99435eaecd98ebc.png)
+[Contexto 4](../../assets/originals/09ff5897e311ed35ec948f6b9754ba5c12bb7443f8c1fb2af739d232cc74e295.png)
+[Contexto 5](../../assets/originals/4283f2708591768a8804c760e72b03696226c472e7d5456486c08ea6391abfef.png)
+[Contexto 6](../../assets/originals/557fd80d0d5eddae1a11b55e635fc2bd637b4f87e2eb6e440eb4a9f3eb0c7502.png)
+[Contexto 7](../../assets/originals/7a6f9abd994376c530ff8f3719b1dcea99063bc90d7fced8a17fef4578f20e72.png)
+[Contexto 8](../../assets/originals/3d1cedc42f5638723b4c87b298d3dea8343207eff5747f3ab1d418352a4050bc.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7af697d2cad0ed332e4c5a6b3ef18bc8f53946f9f0c128036132f5655501d846.png)
+
+```text
+empty, [2026.12.30 22:06]
+[ Foto ]
+
+sandro, [2026.12.30 22:07]
+boa noite amigos o bom ano para todos
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+Odália, [2026.12.30 22:08]
+Sou nova aqui também estou aprendendo
+
+Aline, [2026.12.30 22:09]
+Bem vinda. Pode contar com a nossa ajuda.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6559d12f10784ade2c995e33029c0f4fd6f6cf5d5115a7aa256c528910123535.png)
+[Contexto 2](../../assets/originals/6781bf7585359cab61937da0a3fa0b894005df331a4b74468174c27a196dd018.png)
+[Contexto 3](../../assets/originals/00b0d09a451bc18a4ff40a91cf64b650c3dea55e98f0107d5a0f524beb937bcf.png)
+[Contexto 4](../../assets/originals/f493ae4c1a9786cecab572873af351d20cc41bbe53ca4c0949b80c67bb4f7e2d.png)
+[Contexto 5](../../assets/originals/1f4590620edc3cd7b3dbb3fbae0f8b06ae6b1f62838924d117ee7093d0bf5a9e.png)
+[Contexto 6](../../assets/originals/d1c1ae267f496a6c09ed2ca9ba3c59d00722dc63e4d84e5a09600150da1953a0.png)
+[Contexto 7](../../assets/originals/a9c5fbb97f2a16582d462b62ddb5b9fe6606e78d446a15b7cf2ff2d185052fe7.png)
+[Contexto 8](../../assets/originals/7af697d2cad0ed332e4c5a6b3ef18bc8f53946f9f0c128036132f5655501d846.png)
+
