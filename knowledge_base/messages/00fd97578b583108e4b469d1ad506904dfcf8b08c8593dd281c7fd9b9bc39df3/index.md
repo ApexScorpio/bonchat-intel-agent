@@ -10403,3 +10403,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c23dadfa56c468d794e73500bf4b6afb04c5652f8c6e11aae8eede902a867048.png)
 [Contexto 8](../../assets/originals/c0aec4e4a0459321d49e377a05cfdbb3ed1e7c9a985a9f39c957a1de1f9b85c1.png)
 
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/4b78c7f2d4613d685fda86927cfaeb0440f9fe606cf84178f64588b5c983f133.png)
+
+```text
+Rui Lopes, [2026.12.30 10:15]
+[ Foto ]
+
+Mozi, [2026.12.30 10:16]
+[ Foto ]
+
+Neia, [2026.12.30 10:16]
+ola  bom dia o cod  da bicicleta
+
+Flávio, [2026.12.30 10:17]
+Ainda é cedo… temos a interação e só depois sai o código…. Não sai antes das 11
+
+sotte, [2026.12.30 10:17]
+Bom dia a todos
+
+Rui Lopes, [2026.12.30 10:17]
+[ Foto ]
+
+Vitorino, [2026.12.30 10:17]
+[ Foto ]
+
+Anna, [2026.12.30 10:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/065c379aba9e0632535733352686f5608c477de042df07ecdeba596da7ff9a60.png)
+[Contexto 2](../../assets/originals/cb8e1a74fff5fc7b2b2151c333e38bce92a2a411eda232909d758e3af27a9b3b.png)
+[Contexto 3](../../assets/originals/786b61508c8960981d47b670d5708a4317b27d3edf83eb0ddc58fc88833b32d3.png)
+[Contexto 4](../../assets/originals/07db4faf8114e9df3ba7eafaac9f4a23eccdbcb2e803c575376c3cd8f458df54.png)
+[Contexto 5](../../assets/originals/7f25cabaaab058c9bbb91248c48019d30a3550b1685baf90d0d6ffb89eb1dbdf.png)
+[Contexto 6](../../assets/originals/0ee26d6fd2ca1f128fbac351139b79f8258229ca2ebfe10f7d117d91b8b45ec0.png)
+[Contexto 7](../../assets/originals/9cf084df0cf916f00b0b9481a5cff64e4a001177ca0727e9e3ac21b19f43b976.png)
+[Contexto 8](../../assets/originals/c7b0592fa8336d3b143516da61262dcb51478adb9ebc1f6890ef2221091af259.png)
+[Contexto 9](../../assets/originals/4b78c7f2d4613d685fda86927cfaeb0440f9fe606cf84178f64588b5c983f133.png)
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/aae49fbdb72cb89225deb2469358263720bec589b9d1f1eed6b83ea2ce94b1d5.png)
+
+```text
+CostaIvo, [2026.12.30 10:15]
+[ Foto ]
+
+Yolanda, [2026.12.30 10:15]
+Muito obrigada a Timi
+pelo valor do levantamento 
+muito obrigada 🙏
+
+CostaIvo, [2026.12.30 10:15]
+Mais um levantamento com sucesso . Feliz Ano 🎊
+
+Tuany, [2026.12.30 10:15]
+bom dia
+
+Flávio, [2026.12.30 10:15]
+Parabéns ! Que app usa ? OKX ?
+
+Rui Lopes, [2026.12.30 10:15]
+[ Foto ]
+
+Mozi, [2026.12.30 10:16]
+[ Foto ]
+
+Neia, [2026.12.30 10:16]
+ola  bom dia o cod  da bicicleta
+
+Flávio, [2026.12.30 10:17]
+Ainda é cedo… temos a interação e só depois sai o código…. Não sai antes das 11
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae9ba8f9089e5ea2e43a9b2c21a5fbb1dbc25a8e47113a615fb761b070b7ab3b.png)
+[Contexto 2](../../assets/originals/f7daf298cf9a5c03e1d2224f91c2413e0d0b06ec46fccd349c730d5a1273ba26.png)
+[Contexto 3](../../assets/originals/32d839ed86e1ff2ac141411f8997e408484824dabce8ca5a5edfc9f3c14399df.png)
+[Contexto 4](../../assets/originals/808e824c07c3bd733a43ec94b92f1f462aead73ad1926b20d06b0c517b7337c2.png)
+[Contexto 5](../../assets/originals/036a8527b3b943a09db4faea36bcad0e5c41e1b9188331472f122ff4356430c9.png)
+[Contexto 6](../../assets/originals/87435c5fe297c42bcd939b46ef75be50c7da3ac6fb0212fc63687cfa1a08bc01.png)
+[Contexto 7](../../assets/originals/4385de37dca832d8add1d769a765815435395640dd7bf2b791bc6af4082dbddd.png)
+[Contexto 8](../../assets/originals/aae49fbdb72cb89225deb2469358263720bec589b9d1f1eed6b83ea2ce94b1d5.png)
+
