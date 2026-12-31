@@ -2497,3 +2497,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2bf9b25b3ae22c6786b5b68a79c3086638f177ce5379ff27be5b70611a6ce8b3.png)
 [Contexto 8](../../assets/originals/2ad7581ef243860ac33de7de2fcf9add8583c8a137b9f4798343efa331782c4e.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/d1115709beda56539d3c5f67f638af244516d05db5a13fbd91a375d1f814032c.png)
+
+```text
+Julio, [2026.12.30 12:43]
+[ Foto ]
+
+Ostilio, [2026.12.30 12:56]
+Olá a todos! Sou a Ostilio.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Horta, [2026.12.30 12:58]
+[ Foto ]
+
+Horta, [2026.12.30 12:58]
+obrigada James e Timi por mais um saque
+
+TIMI, [2026.12.30 12:59]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:59]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+empty, [2026.12.30 13:03]
+[ Arquivo : VID-20261229-WA0314.mp4 ]
+
+Jéssica Ramos, [2026.12.30 13:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.30 13:11]
+Fiz o saque no dia 21 e o valor já está na minha conta, obrigada Theodore.
+
+João Dias, [2026.12.30 13:19]
+[ Foto ]
+
+empty, [2026.12.30 13:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ad7581ef243860ac33de7de2fcf9add8583c8a137b9f4798343efa331782c4e.png)
+[Contexto 2](../../assets/originals/c816a53cf9ebf06bbce3700565d02b37ddf873689e41c949c4b99e82260dcd69.png)
+[Contexto 3](../../assets/originals/b1024114486934d84ee94070c814f813dd6fe9a6f165114003aa288a36c13b69.png)
+[Contexto 4](../../assets/originals/55f8532b0d82e0ac9b14f9879527c8e38f1eb34e2d97ce3997cd5623ba4f736c.png)
+[Contexto 5](../../assets/originals/18e76122985723f6fec9c71d133c0c2ed455bcce64c3de62fb91bbc3611dd878.png)
+[Contexto 6](../../assets/originals/a6200cb71cdd7e753bf46a6b1a22e9f582ac5c4083f15aa20f77e210bce8cf1c.png)
+[Contexto 7](../../assets/originals/04ee72bb3c657d00ac6318cc0e1e5b6903e49cf970ce4cd048872d6b71474c4b.png)
+[Contexto 8](../../assets/originals/d1115709beda56539d3c5f67f638af244516d05db5a13fbd91a375d1f814032c.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/ac94ed21605e62d2d26c7e54044ecd7c6b951abe69cb672ff23d48e1b8553949.png)
+
+```text
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+TIMI, [2026.12.30 11:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:55]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+Jessé, [2026.12.30 12:11]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:37]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:37]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+Julio, [2026.12.30 12:43]
+[ Foto ]
+
+Ostilio, [2026.12.30 12:56]
+Olá a todos! Sou a Ostilio.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ed01defd6a05ad6e581b33c7c3588c517a9a07512d524d8be207f3c5fb0eb71.png)
+[Contexto 2](../../assets/originals/c1f3f335d1d8db42bb6be76db455411d065f05099ecb25b3e428a7077a227518.png)
+[Contexto 3](../../assets/originals/6f94f3eb3cc0ff7415c1ef87fad51b5e6f486f32743c6fa77fde59f5d7f2f021.png)
+[Contexto 4](../../assets/originals/52fd92b00e9f333eb014ce40cbc3f3e51fa706a1ee1475eb300b74f650048f19.png)
+[Contexto 5](../../assets/originals/a4ebdefd2ae1c99a0fbf4f152feb956a71e60af4ee4f498c177d535f5e5684a0.png)
+[Contexto 6](../../assets/originals/f89ddd9ead2c838a5c206ac4f58bfa13ca59e18dd7c15a948a28f87bb87331b9.png)
+[Contexto 7](../../assets/originals/0c785321cd2dd6f1af531b87ccc12e63ae4a586a116b43564b4d96dfb54dc0c2.png)
+[Contexto 8](../../assets/originals/ac94ed21605e62d2d26c7e54044ecd7c6b951abe69cb672ff23d48e1b8553949.png)
+
