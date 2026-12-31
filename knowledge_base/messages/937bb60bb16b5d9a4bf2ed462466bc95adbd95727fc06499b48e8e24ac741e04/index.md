@@ -2725,3 +2725,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/786c94ac04f5f2c4e01ff2d75d044de651d176e48f1100c14333be2ca84087c1.png)
 [Contexto 8](../../assets/originals/a4a548978f1b84bc9f59ccf71c18ce3e558cf73af8e7486c03510e58ee6a1229.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/f6b67927ffca72b3a7716a64b7a24319186645cc629addff7291c9052544bc70.png)
+
+```text
+Mariana Mónica Silva, [2026.12.30 10:29]
+Candidato-me para participar neste desafio.
+
+Número atual de membros da equipa: 31 pessoas
+
+Período do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo: aumentar 69 parceiros em 30 dias, fazendo com que o total de membros da equipa atinja 100 pessoas
+
+Recompensa solicitada: 4000 USDT
+
+empty, [2026.12.30 11:01]
+[ Foto ]
+
+empty, [2026.12.30 11:01]
+Obrigado TIMI. Mais um saque recebido com sucesso!
+
+empty, [2026.12.30 11:02]
+[ Foto ]
+
+Leandro, [2026.12.30 11:05]
+Bom dia ☀️
+
+Arnaud, [2026.12.30 11:12]
+[ Foto ]
+
+Arnaud, [2026.12.30 11:12]
+Saque de ontem com sucesso
+Obrigado ao meu gestor James e a TIMI
+
+empty, [2026.12.30 11:13]
+[ Foto ]
+
+empty, [2026.12.30 11:14]
+Levantamento com sucesso obrigada TIMI
+
+empty, [2026.12.30 11:14]
+Nunca Falha!
+
+TIMI, [2026.12.30 11:15]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81ec2ec6d8473b288ff67f0d4f2e3c078b35dc9754366dced20597e0d26671d5.png)
+[Contexto 2](../../assets/originals/660a42fdb3991da9e57297a551e7766725bedfffec05628c37e8e01a54a84c53.png)
+[Contexto 3](../../assets/originals/9cc223957afcd2514566765618d5471974687346a3068bd82442ca60c58bd1f8.png)
+[Contexto 4](../../assets/originals/b04e5fc422ecd15304f6d47fcf0ca1854f7676dc67f86d83017d6d105954bb35.png)
+[Contexto 5](../../assets/originals/2ca38e49063d70ee4104413ebf9f69ed273c3f7c3f7a0e7d3c46066aa073e51d.png)
+[Contexto 6](../../assets/originals/527460ae35444cefcd137bce216a34ecc5846f2d6f2c54d49ee25e9f993174b5.png)
+[Contexto 7](../../assets/originals/5d70ccad6a0b3d666a44ec82fe63a1cf6ec80e501958b718f8ba7c80a2724aa4.png)
+[Contexto 8](../../assets/originals/f6b67927ffca72b3a7716a64b7a24319186645cc629addff7291c9052544bc70.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/49930c01efa08bc52571b4fe4f15f1589332cd363a138fcd48f8f82b9a419b8a.png)
+
+```text
+empty, [2026.12.30 09:18]
+Obrigado TIMI. Mais um saque recebido com sucesso!
+
+Max, [2026.12.30 09:46]
+[ Foto ]
+
+empty, [2026.12.30 09:46]
+Muito obrigada Timi
+por mais um levantamento recebido com muitas bênçãos 🙏
+
+Max, [2026.12.30 09:46]
+obrigado timi, mais um levantamento🙏
+
+Max, [2026.12.30 09:46]
+[ Foto ]
+
+Max, [2026.12.30 09:46]
+obrigado timi, mais um levantamento🙏
+
+Paula Silva, [2026.12.30 09:50]
+[ Foto ]
+
+luis dias, [2026.12.30 10:27]
+[ Foto ]
+
+luis dias, [2026.12.30 10:28]
+👏👏💪
+
+Mariana Mónica Silva, [2026.12.30 10:29]
+Candidato-me para participar neste desafio.
+
+Número atual de membros da equipa: 31 pessoas
+
+Período do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo: aumentar 69 parceiros em 30 dias, fazendo com que o total de membros da equipa atinja 100 pessoas
+
+Recompensa solicitada: 4000 USDT
+
+empty, [2026.12.30 11:01]
+[ Foto ]
+
+empty, [2026.12.30 11:01]
+Obrigado TIMI. Mais um saque recebido com sucesso!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6b67927ffca72b3a7716a64b7a24319186645cc629addff7291c9052544bc70.png)
+[Contexto 2](../../assets/originals/f38cb873cf1aabf3c404d0d4661f0d81ddc63f41a93e5922620b329a06143ef4.png)
+[Contexto 3](../../assets/originals/990ce22857e70216d99e9e02562474edd0b10fd29d0079d99e8983cac58858a3.png)
+[Contexto 4](../../assets/originals/f1a76cc0c4c7da0830ddf1481f4b7bdc28e7dd2fdd11a208f3c425009384f20c.png)
+[Contexto 5](../../assets/originals/31f66ab4173d0e8d231593f8a2a6063a182024f339b74f4b055dc4edbc57547d.png)
+[Contexto 6](../../assets/originals/9e19b9ccfcad540617826b38a637d5c9dc9ee8cf213428ddc59b8b57643768a0.png)
+[Contexto 7](../../assets/originals/677693ec05d2388741404824a0ea3d9d62b4e7f288a33785c14c72e86f4abaca.png)
+[Contexto 8](../../assets/originals/49930c01efa08bc52571b4fe4f15f1589332cd363a138fcd48f8f82b9a419b8a.png)
+
