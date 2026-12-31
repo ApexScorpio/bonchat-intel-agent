@@ -14,16 +14,25 @@
   "captured_at": "2026-12-31T05:00:53.845614",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "dia percorrido; mensagens conhecidas ausentes: 879951, 330405",
     "hashes": [],
     "native_dates": [
       "2026-12-29",
       "2026-12-30",
       "2026-12-31"
     ],
-    "continuity_confirmed_pairs": 276,
+    "continuity_confirmed_pairs": 278,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-30",
+      "boundary_date": "2026-12-29",
+      "boundary_time": "22:53",
+      "boundary_author": "TIMI",
+      "raw_sha256": "bf55e4376bda4c209f7c7a637be37f3e110336e6e29b920262fd815cb62b008f",
+      "source": "bonchat_native_copy"
+    },
+    "known_message_gap": true
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
