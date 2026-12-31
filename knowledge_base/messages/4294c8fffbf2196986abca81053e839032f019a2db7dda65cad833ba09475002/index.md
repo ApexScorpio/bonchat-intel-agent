@@ -10270,3 +10270,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5555854330c570eb8e908aac6d4b63454738ddfb053ce0a4cc379283024e3492.png)
 [Contexto 8](../../assets/originals/a54f5d842740a9db94c0ef60e8d1044991518729b6337ef1dfc664897339b57f.png)
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/51b211399ea67d6c1ae86ffd33ee1e789274f47bde0ef757f3042dde75eb6003.png)
+
+```text
+Laura, [2026.12.30 14:54]
+Ajudei o meu amigo a experimentar o equipamento T4 durante 3 dias. Depois de terminar a experiência, ele completa a diferença e compra o equipamento T4 para se juntar à TIMI como parceiro.
+
+TIMI, [2026.12.30 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:55]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Carla, [2026.12.30 14:56]
+[ Foto ]
+
+TIMI, [2026.12.30 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.30 15:03]
+🌟 Juntou-se à TIMI e em menos de 30 dias promoveu a agente, e ao fim de três meses acumulou ganhos superiores a 8.000 USDT!
+
+Bárbara partilha o seu percurso de crescimento: com ação, alcançou a superação pessoal; com o trabalho em equipa, criou mais possibilidades!
+
+Vamos seguir o exemplo dos nossos parceiros de excelência, participar ativamente no Plano de Crescimento Elite, ajudar os membros da equipa a alcançar a promoção e desenvolver-nos em conjunto! 💪❤️
+
+Gabriela Fernandes, [2026.12.30 15:16]
+⁸
+
+mari, [2026.12.30 15:29]
+Bom dia
+
+Nayane, [2026.12.30 15:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a54f5d842740a9db94c0ef60e8d1044991518729b6337ef1dfc664897339b57f.png)
+[Contexto 2](../../assets/originals/b42c3fd8e072706508a0c62278b0ce725b333863983fcce58aa23f1628ae4299.png)
+[Contexto 3](../../assets/originals/052410fb86d7085a377af75ce31faf21bc2c6f635d77a5ce9b27951028b490b4.png)
+[Contexto 4](../../assets/originals/0514ca16e7d89860e5efe962f915bc6082ae0e78d45e2b9589641e5ca1df29ab.png)
+[Contexto 5](../../assets/originals/530c3087aad5837a5605880d74e892fafa584fc4c8b2e1af561640ff0afbc0e7.png)
+[Contexto 6](../../assets/originals/2b33c60199242fbc6fe7d86b05788c58d9c3102e5d27f6fb421e534565325639.png)
+[Contexto 7](../../assets/originals/589d5f17b10eaa2924a4db2e0ea9b627bd1cf2f52f3194aaf3ba1cae5043db89.png)
+[Contexto 8](../../assets/originals/51b211399ea67d6c1ae86ffd33ee1e789274f47bde0ef757f3042dde75eb6003.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/0f904a697dbf550b1c2c9eeddab47a59371ccfc268037b7b39d5d367edb57131.png)
+
+```text
+Dayana Soares, [2026.12.30 14:48]
+olá enviei mensagem para te e não respondeste desde manhã
+
+Maria, [2026.12.30 14:51]
+[ Vídeo ]
+
+Maria, [2026.12.30 14:52]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Laura, [2026.12.30 14:54]
+[ Foto ]
+
+Laura, [2026.12.30 14:54]
+Ajudei o meu amigo a experimentar o equipamento T4 durante 3 dias. Depois de terminar a experiência, ele completa a diferença e compra o equipamento T4 para se juntar à TIMI como parceiro.
+
+TIMI, [2026.12.30 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:55]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+
+Carla, [2026.12.30 14:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51b211399ea67d6c1ae86ffd33ee1e789274f47bde0ef757f3042dde75eb6003.png)
+[Contexto 2](../../assets/originals/aa0fcb2b6d62759d7d09ff209a29c8714ff654f37b5a5518c3596780c3e661f8.png)
+[Contexto 3](../../assets/originals/334956b1f00570ef877f0594529e295c3df9eb917662f7b361d51a527a0ee6b1.png)
+[Contexto 4](../../assets/originals/864b0c4e25f1b9e65878934cdd12bcc035b07e72f5da8d76ccfed6207cdd266c.png)
+[Contexto 5](../../assets/originals/182e75349c03664e5663c60e9e01408a7684ee84d03afb0f2c2f1d486b660de6.png)
+[Contexto 6](../../assets/originals/53ee76d80047e55386eafd2f4b44076b2e7c7edbf2608ea09717c1531ef1a3fe.png)
+[Contexto 7](../../assets/originals/2703448d30eac4a7fa94de4a144a4dcfd03444a814c6270b7d6bd8d75c61ebff.png)
+[Contexto 8](../../assets/originals/62f02f44e3dcc945e4cf141bfbb88cb8e9e608b2a736f659480d14ddbcebbaef.png)
+[Contexto 9](../../assets/originals/0f904a697dbf550b1c2c9eeddab47a59371ccfc268037b7b39d5d367edb57131.png)
+
