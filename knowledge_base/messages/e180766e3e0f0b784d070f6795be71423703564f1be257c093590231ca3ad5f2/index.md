@@ -681,3 +681,72 @@ ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determina
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e7fdfa38fb840705ac78a78af3503383aa8c5a8d10c988320ad0410ce693201d.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/592f1cbe982850f9b1c76b52b7b6665479abedd3bb78ccfda0e1011418fbcb53.png)
+
+```text
+Maylon Diniz, [2026.12.30 22:24]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rafael Reis, [2026.12.30 22:24]
+[ Foto ]
+
+Rafael Reis, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Raquel Raimundo, [2026.12.30 22:24]
+[ Foto ]
+
+Aguilar, [2026.12.30 22:25]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Adriana, [2026.12.30 22:25]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7fdfa38fb840705ac78a78af3503383aa8c5a8d10c988320ad0410ce693201d.png)
+[Contexto 2](../../assets/originals/c798a33ab80defb189d9ef5fa64df0e0fc709f57c1246c54584d5fb93788f937.png)
+[Contexto 3](../../assets/originals/095d65a2e92f11361ea0f95e05731fa7d6954dbebc53d701dbe159ed95eebb14.png)
+[Contexto 4](../../assets/originals/42243d9a2af3533ea4584af784ab437d71bbb2a2b3e7a21521e54c80084402bc.png)
+[Contexto 5](../../assets/originals/26c1dbd85f2864f63cd52f95569cc05ab15aec4bbc76feb9c5e342ec62880c5b.png)
+[Contexto 6](../../assets/originals/834effd631302abc6bff175c2da41da665b33ec93df3ec2d2fc506671fab47f5.png)
+[Contexto 7](../../assets/originals/f627a23a461ef2ab4bebf507c1bb50c81de5c7ed4087c44f6c28da9f68aec60f.png)
+[Contexto 8](../../assets/originals/592f1cbe982850f9b1c76b52b7b6665479abedd3bb78ccfda0e1011418fbcb53.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/6c4f87493ea39b8f7f66e21dbcf158f88e01f4e7eb2c6720447f611189083dda.png)
+
+```text
+frances, [2026.12.30 22:23]
+[ Foto ]
+
+Aline, [2026.12.30 22:23]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+[ Foto ]
+
+Maylon Diniz, [2026.12.30 22:24]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Rafael Reis, [2026.12.30 22:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49675b1dbd8029f879c67af95263404a45cf7b4beb914c7f636eb88bad3f2961.png)
+[Contexto 2](../../assets/originals/121a05bc652b917d3a7092ae1b89e05c6b066755558af552883dcdd6f0182460.png)
+[Contexto 3](../../assets/originals/34f7ba8ec8df557bb48d8a55a7548df9dafea18d5c0d120d8e44c13a974f519d.png)
+[Contexto 4](../../assets/originals/4e845c53b54eb6d344407fc01f9c5f6d124ca094a93ea32a8ae92969ddf845a0.png)
+[Contexto 5](../../assets/originals/48bb3d48b5c95d328212e5082930f6f6a3b45919fac3ff4fa7a802803c16fb23.png)
+[Contexto 6](../../assets/originals/2d9631962838dff8cc912a62e4171003482ea13e689aec41867f3a41aef91509.png)
+[Contexto 7](../../assets/originals/2c1458b2811b80592f843c2b743149e809be92c35dffbc9852c109c42f632acf.png)
+[Contexto 8](../../assets/originals/6c4f87493ea39b8f7f66e21dbcf158f88e01f4e7eb2c6720447f611189083dda.png)
+
