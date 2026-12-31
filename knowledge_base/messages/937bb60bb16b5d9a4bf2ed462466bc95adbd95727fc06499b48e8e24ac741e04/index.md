@@ -1814,3 +1814,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2336916fa3bdcad5ef7d9b92ec8769ddf7f96bf85bb66bb5e2f4d0f144b01c1e.png)
 [Contexto 8](../../assets/originals/de4139183e5fc963858d32af90f93a4882a5453f2194d4fc3d273619fa7fe579.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/b3988cf1f2dc039c85d96cc7e35b59c45c7c5b11a38648af44c8088f2511e79c.png)
+
+```text
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Adelta Castro💪🏾🧠, [2026.12.30 16:53]
+Que bom Raquel
+
+Raquel Raimundo, [2026.12.30 16:55]
+[ Vídeo ]
+
+João Dias, [2026.12.30 16:56]
+[ Foto ]
+
+João Dias, [2026.12.30 16:56]
+[ Foto ]
+
+TIMI, [2026.12.30 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:57]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+Raquel Raimundo, [2026.12.30 17:10]
+[ Vídeo ]
+
+empty, [2026.12.30 17:18]
+Muitos parabéns Raquel Raimundo 
+
+O mundo seria muito melhor se houvesse mais pessoas como tu!!!
+
+És a única da TIMI a promover ajudas humanitárias deste género, isso vale ouro!!
+
+Muitos parabéns outra vez e que Deus te possa dar em dobro
+
+Emilia Verão, [2026.12.30 17:20]
+Lindoooo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de4139183e5fc963858d32af90f93a4882a5453f2194d4fc3d273619fa7fe579.png)
+[Contexto 2](../../assets/originals/c08f5187088027f2aba96191cc023b33cdae3d5c141058d6ce65055543f6fb47.png)
+[Contexto 3](../../assets/originals/37e157ba2f696adbe09d77f907e94505805cce5c94d56ef5a36e147bdb932004.png)
+[Contexto 4](../../assets/originals/ad91015be1fe22e1fd289ec9757761919a399385f94fc5e5e0c7f20e1a5bd3c8.png)
+[Contexto 5](../../assets/originals/911eba9dd09aaf71dfc9afc276c5f9b9c9c129986774a32538e96168a97f4eef.png)
+[Contexto 6](../../assets/originals/e834add5fe88c9d2c973c969f9a22377e80341f66b2fc95ee7075f3a090f41b3.png)
+[Contexto 7](../../assets/originals/ceb3b24581456a689c1ed486813af7c39576b8b4a1d4491e6fbff187fa8d71d4.png)
+[Contexto 8](../../assets/originals/b3988cf1f2dc039c85d96cc7e35b59c45c7c5b11a38648af44c8088f2511e79c.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a8560a473e4950088e3c464573492ee9cafd421407896481ecbfdd4954d4ef6b.png)
+
+```text
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.30 16:53]
+[ Foto ]
+
+Adelta Castro💪🏾🧠, [2026.12.30 16:53]
+Que bom Raquel
+
+Raquel Raimundo, [2026.12.30 16:55]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3988cf1f2dc039c85d96cc7e35b59c45c7c5b11a38648af44c8088f2511e79c.png)
+[Contexto 2](../../assets/originals/7bc9763a0f74176475cd68addca1fde18c5b1ffd7c30d295a91440c92200a1f7.png)
+[Contexto 3](../../assets/originals/0a69abce70e4ee5445053dc63e2c197764c2e9652ffb10ecbc229d690936ebf5.png)
+[Contexto 4](../../assets/originals/d2a691f43387014baa6a7687a7496454c4e03d91cbe361cbd3f35756e6a4ffbc.png)
+[Contexto 5](../../assets/originals/6642441ae90a70b0d855c531c5a190d8b1485b1e1328137f3a94758df0a69e00.png)
+[Contexto 6](../../assets/originals/7b7f8307fdd1eec13ea67483023b4f237d59d9ca6549ffe7c7b234e8c128cdc3.png)
+[Contexto 7](../../assets/originals/e2361a5ed28cf02aad96be9aee3135ec68e9f1669f8d245de9bedff563c1360e.png)
+[Contexto 8](../../assets/originals/a8560a473e4950088e3c464573492ee9cafd421407896481ecbfdd4954d4ef6b.png)
+
