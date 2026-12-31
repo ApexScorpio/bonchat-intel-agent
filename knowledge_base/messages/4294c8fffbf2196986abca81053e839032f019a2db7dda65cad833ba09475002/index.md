@@ -9817,3 +9817,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/34a292bdd9e178acaee184ed4c976f590f0c9e2a62a8f83cf96ba22668afda48.png)
 [Contexto 8](../../assets/originals/eeb1abc79841fbf33622653e4c5299f2228099149101e6e2da41403a676c2f84.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/41d983c817f370d355c984cfedfd0155e0b75326fd7b1438d0653a43a07f21f3.png)
+
+```text
+Madalena, [2026.12.30 16:05]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 805 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+AmáliA, [2026.12.30 16:06]
+[ Foto ]
+
+AmáliA, [2026.12.30 16:06]
+Ajudei a minha família a experimentar o equipamento T4 durante 3 dias. Depois de terminar, vou comprar o equipamento para a minha família se juntar à TIMI como parceira TIMI.
+
+Denis Cabral, [2026.12.30 16:08]
+[ Foto ]
+
+TIMI, [2026.12.30 16:12]
+[ Foto ]
+
+TIMI, [2026.12.30 16:12]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/229457c8b4c67762760cd55852bb6eed59fd12bcfdbe660c13b76bb1482638e4.png)
+[Contexto 2](../../assets/originals/0f3470f3c6bb8fda19da492919d909d1c0e924dfc25faac292fdb63b180701d7.png)
+[Contexto 3](../../assets/originals/791a8335149baaac1c415a7efca732adbb3232b33d8192add4aa152ff197f74d.png)
+[Contexto 4](../../assets/originals/beb6de4d7b4906e1f6dce9cce868af3a0fad9a65e51f4c8fc2e3d73f5e7741e8.png)
+[Contexto 5](../../assets/originals/d17e80a3861b05fb8823237c1867b413c6cfd3363b894445e68e6e7498284acf.png)
+[Contexto 6](../../assets/originals/f3fe4c5617563a43b6168417cfc459c1cd05627224a8befdba78ea7958648b07.png)
+[Contexto 7](../../assets/originals/6bcc498e597586285fecee8d63dc305b691b01a40078916376c2d4a354c992db.png)
+[Contexto 8](../../assets/originals/41d983c817f370d355c984cfedfd0155e0b75326fd7b1438d0653a43a07f21f3.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/b4469d002d169bab834144a199e39653287c718816d75c6785a0e3cd91291b4f.png)
+
+```text
+Madalena, [2026.12.30 16:03]
+[ Foto ]
+
+Sam, [2026.12.30 16:04]
+[ Foto ]
+
+Sam, [2026.12.30 16:04]
+Retirada com sucesso. Muito obrigado á Timi.
+
+Madalena, [2026.12.30 16:05]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 805 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+AmáliA, [2026.12.30 16:06]
+[ Foto ]
+
+AmáliA, [2026.12.30 16:06]
+Ajudei a minha família a experimentar o equipamento T4 durante 3 dias. Depois de terminar, vou comprar o equipamento para a minha família se juntar à TIMI como parceira TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41d983c817f370d355c984cfedfd0155e0b75326fd7b1438d0653a43a07f21f3.png)
+[Contexto 2](../../assets/originals/b300572f05bc7e0307e7b91603c49267bc0c63dd588a86d262dea6588d18ce78.png)
+[Contexto 3](../../assets/originals/b7fea2fcae4f3231446eac9e2a9ece1301bbb4242faa65de9651028086f98e5e.png)
+[Contexto 4](../../assets/originals/1bd80efe18e1629015e85da333236560b22938b56b1dae5038227903eaa3b945.png)
+[Contexto 5](../../assets/originals/6277e7ac1276ba88c6931a210e6eb6f837d2fd558a09b768db519a85c3e254b7.png)
+[Contexto 6](../../assets/originals/82dc6b77194210d178df117a36c1af8ae8cf4090d4fe5109eb70d11311535745.png)
+[Contexto 7](../../assets/originals/9bd320a49aa9d16c72ad00263ade8927d02d20c81be19e9e9f1d8c7d6c1f91f5.png)
+[Contexto 8](../../assets/originals/b4469d002d169bab834144a199e39653287c718816d75c6785a0e3cd91291b4f.png)
+
