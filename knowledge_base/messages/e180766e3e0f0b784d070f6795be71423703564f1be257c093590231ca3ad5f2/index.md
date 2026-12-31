@@ -2034,3 +2034,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/72575ef1f0c02448ec26acc5aaba021256bf42504e481d14cb95c037c38bf3a0.png)
 [Contexto 8](../../assets/originals/1cda1c81bdb74a7bf22c860286be76c19e6eb019ae6f5d8582f8fdd300220fa2.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+
+```text
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.30 21:58]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Odália, [2026.12.30 21:58]
+Feliz ano novo a todos
+
+Gilm12ferreira, [2026.12.30 21:58]
+746756
+
+Elaine, [2026.12.30 21:58]
+[ Foto ]
+
+Carol, [2026.12.30 21:58]
+[ Foto ]
+
+Elaine, [2026.12.30 21:59]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Elaine, [2026.12.30 21:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c11a53b5fc10b1c1d360c6254b9a35bfc562f4794d4109986b3710027cedc1fd.png)
+[Contexto 2](../../assets/originals/140a41b06282fb614721e295c1cef119b052e813ee415b5ab5e8e2e1f16f098a.png)
+[Contexto 3](../../assets/originals/4830b5604d435801bf418fe0cd1497d0899d11aaf7affcff25cc8cce126b703c.png)
+[Contexto 4](../../assets/originals/00f59e3adb5a41a5b7b436c94c4bc53fe032213dda2934c17604239bfeecaaa9.png)
+[Contexto 5](../../assets/originals/b2a87b1a002e4705a8b697ef6c3070aa124a857615ed5513d633ced3a94d5208.png)
+[Contexto 6](../../assets/originals/1f0df54bd557f07c0c89d4f0fdf05619dc3a88a0f7cd6c5ab0f5bbcf2a37c0f3.png)
+[Contexto 7](../../assets/originals/18d567945a90cdb077df7cf53c6cfbc7dd781c2c32643cfebd4f6ce3aaf8b048.png)
+[Contexto 8](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/d849978b15edafa9f55c3f716fc9b08d6e9236fe2f85557d443c8b965aef8cf6.png)
+
+```text
+Raquel Raimundo, [2026.12.30 21:56]
+[ Foto ]
+
+sandro, [2026.12.30 21:56]
+boa noite amigos
+
+Diego, [2026.12.30 21:57]
+Feliz Ano Novo TIMI Apoiamos ou Theodore ou melhor gestor
+
+Anderson Felipe, [2026.12.30 21:57]
+Qual código da bike
+
+Elisabete Fernanda, [2026.12.30 21:58]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.30 21:58]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Odália, [2026.12.30 21:58]
+Feliz ano novo a todos
+
+Gilm12ferreira, [2026.12.30 21:58]
+746756
+
+Elaine, [2026.12.30 21:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a5023a10066a41c09f26d9222faa4b02d0e3ce0cc916818ba0891adb5b4a621.png)
+[Contexto 2](../../assets/originals/f447a2d10b1bd84a5f7b6490225752f1b9f871fe013e38fb79ac29ce9833ea9a.png)
+[Contexto 3](../../assets/originals/501edf74d7515c8c2eb71c351fdf001fd0b19bfcc332d4657bf20c5e7ba5963f.png)
+[Contexto 4](../../assets/originals/04d29e4ed22ecf717ecd9d27eddf8ac9173734677e6b38ce9073a2df0e709d31.png)
+[Contexto 5](../../assets/originals/325d4718730db6a12be3621c48e4bd451a16ed8adbd35e6d71d874ba7ef422da.png)
+[Contexto 6](../../assets/originals/17bc2b6164003013098af10901ce95b9e9b6c3cbd70207677ca71be1c35714ab.png)
+[Contexto 7](../../assets/originals/7a59dae24df25f448d47c8ecfd4c0ce6e4d0eea2bcb6a66b8a4ff15b1ae3029e.png)
+[Contexto 8](../../assets/originals/d849978b15edafa9f55c3f716fc9b08d6e9236fe2f85557d443c8b965aef8cf6.png)
+
