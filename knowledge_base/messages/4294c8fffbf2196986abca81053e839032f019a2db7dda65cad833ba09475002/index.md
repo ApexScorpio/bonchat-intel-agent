@@ -7537,3 +7537,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/617bcc31a010fe26ee3ddc73be67a8746a19efcdf23154cd6fb6837a77a9a377.png)
 [Contexto 8](../../assets/originals/b8462c11768b3b42b6992df47d149cfbc8d6d863d161bc4adf99c753c0e46803.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/288861efc88213d4fdb46c8e7e75ca5864d46cdb80c773d78487627a6678618e.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.30 20:18]
+Presente
+
+maria quintinhas, [2026.12.30 20:18]
+.
+
+Rui, [2026.12.30 20:18]
+Boa noite, presente
+
+Amadeu, [2026.12.30 20:18]
+??
+
+T.A, [2026.12.30 20:19]
+[ Foto ]
+
+T.A, [2026.12.30 20:19]
+Presente
+
+Bruno Ferreira, [2026.12.30 20:20]
+https://youtube.com/live/mCpx6gMxwsY?is=bwYJnVSol28jfygW
+
+Cunha, [2026.12.30 20:21]
+presente ✨
+
+eduarda, [2026.12.30 20:21]
+presente
+
+William, [2026.12.30 20:23]
+presente
+
+Tuanny, [2026.12.30 20:23]
+Presente boa noite para todos
+
+seven, [2026.12.30 20:23]
+Olá langores
+
+João Batista, [2026.12.30 20:24]
+Presente
+
+costa, [2026.12.30 20:24]
+Olá boa noite.
+
+Diego, [2026.12.30 20:24]
+presente
+
+Marcia, [2026.12.30 20:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8462c11768b3b42b6992df47d149cfbc8d6d863d161bc4adf99c753c0e46803.png)
+[Contexto 2](../../assets/originals/0a5a6214c298362158718e943cb17f4b9e6e35ce39cb23ce7e2d0ee285267faf.png)
+[Contexto 3](../../assets/originals/9ecaeb283a91636e871550305f2626b7f35c7cca2775466f6494ce115aabb86c.png)
+[Contexto 4](../../assets/originals/8cc97732daa7b41034f90a8abccc97ba9e304cdf3619f1bf5701e6d5041a7b2e.png)
+[Contexto 5](../../assets/originals/0233a40524ad0bf624ee2fa8a96820214e8a8cd8b0eff338461c3fb803743225.png)
+[Contexto 6](../../assets/originals/c97cb9b5bddabd0ba242e5baaee82e36a6d9d4acf5b84fa13d8b17a585f9fd26.png)
+[Contexto 7](../../assets/originals/4d41036e81776cd854b07291c2a551d0c1b3234b1c417a1bc5f16268e762b822.png)
+[Contexto 8](../../assets/originals/288861efc88213d4fdb46c8e7e75ca5864d46cdb80c773d78487627a6678618e.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/89866f6e4ea507b5568f69a44c7475a89e0f42e7994a41067bfe641f81226ae5.png)
+
+```text
+sandrafelix, [2026.12.30 20:11]
+presente
+
+Amaral, [2026.12.30 20:11]
+Boa noite
+
+erick, [2026.12.30 20:12]
+Opa
+
+eduarda, [2026.12.30 20:13]
+boa noite
+
+Dennis Adones, [2026.12.30 20:14]
+🙌🏾
+
+bruno silva, [2026.12.30 20:15]
+Olá
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:16]
+🎁presente
+
+Aguiar, [2026.12.30 20:17]
+Boa noite equipa
+
+Nuno Ferreira TIMI, [2026.12.30 20:18]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 20:18]
+Presente
+
+maria quintinhas, [2026.12.30 20:18]
+.
+
+Rui, [2026.12.30 20:18]
+Boa noite, presente
+
+Amadeu, [2026.12.30 20:18]
+??
+
+T.A, [2026.12.30 20:19]
+[ Foto ]
+
+T.A, [2026.12.30 20:19]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/288861efc88213d4fdb46c8e7e75ca5864d46cdb80c773d78487627a6678618e.png)
+[Contexto 2](../../assets/originals/8d33557e749f2ea96d7151667bc17c954778e1f328a4b1890a762ce4afc690d8.png)
+[Contexto 3](../../assets/originals/2e60cb37c17402d8b8596889b68e2f0649f543e8b9dc6950fa23d7aa4079ad97.png)
+[Contexto 4](../../assets/originals/f822ed1b56b9317f3ca12e8017a17cc8f6597daebfdd6dfe59f9f17acccc3ae2.png)
+[Contexto 5](../../assets/originals/93500ddf2fde87375e733d549b045b71417eb922ef6a211878d2b18b3bc0f1b4.png)
+[Contexto 6](../../assets/originals/e3ce1d40cd4bdac118cfc180cafab9c347fcc7ccd0b9494ea82aac3db25a5f44.png)
+[Contexto 7](../../assets/originals/557f112572c44136ed95a3fb8aa2a34e443b656c1106e0e145179f0f1a67fcdb.png)
+[Contexto 8](../../assets/originals/89866f6e4ea507b5568f69a44c7475a89e0f42e7994a41067bfe641f81226ae5.png)
+
