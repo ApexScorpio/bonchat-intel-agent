@@ -590,3 +590,72 @@ frances, [2026.12.30 22:27]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7be70a98ca6335232993d969ea16c1fb617fc60fa8e3a183ee0e27f9ef0c6f86.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b2d0ee3dd3dd0aafd6845435678dda1d9dac63451b8e8dcb1de097cb4f727baf.png)
+
+```text
+Almeida, [2026.12.30 22:25]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aguilar, [2026.12.30 22:26]
+[ Foto ]
+
+Eliana, [2026.12.30 22:26]
+Faço parte da equipa do Alexey. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+frances, [2026.12.30 22:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7be70a98ca6335232993d969ea16c1fb617fc60fa8e3a183ee0e27f9ef0c6f86.png)
+[Contexto 2](../../assets/originals/f652ba908b4513d9b67aed38dba04b6a03b80fde7e25dde3007cb02c447c2587.png)
+[Contexto 3](../../assets/originals/9972e8e1d552d11f52eefb45610c29689bebf66e9f47c0e94da99ff7838ae690.png)
+[Contexto 4](../../assets/originals/ed31ba0da6121efd6f8c3007ca0443b32a16c5a06ec0fdcb4d48d7407d195dd7.png)
+[Contexto 5](../../assets/originals/cfd35c47755193760c8f6a1aba8cd845dbd1d6bbe884e5199e18ef3885aeecab.png)
+[Contexto 6](../../assets/originals/feebc4da90a6caa1faf5716060c4facca0020ad78a85f8531f9a59295718c8ee.png)
+[Contexto 7](../../assets/originals/6a185ad16e955542aed3681807b7edfb64756799947107e86d2d4690cb68043d.png)
+[Contexto 8](../../assets/originals/b2d0ee3dd3dd0aafd6845435678dda1d9dac63451b8e8dcb1de097cb4f727baf.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b8e72e637e9575a510875173a47fcfc40b0ff7aa93217f9aebd8079c68dbba51.png)
+
+```text
+Raquel Raimundo, [2026.12.30 22:24]
+[ Foto ]
+
+Aguilar, [2026.12.30 22:25]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Adriana, [2026.12.30 22:25]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Fernando, [2026.12.30 22:25]
+[ Foto ]
+
+Almeida, [2026.12.30 22:25]
+[ Foto ]
+
+Cláudio da silva, [2026.12.30 22:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58ba86f5c317551cde9c10c41327337458285e8ad3fdca191803a22e3689bfd5.png)
+[Contexto 2](../../assets/originals/505ccdbdd6ddb0e776c326c69df4861ff220bd595fb121b7a3329c3b50405404.png)
+[Contexto 3](../../assets/originals/c8c4087504a023d112a15cc1d8a96671f51f3f30023981a6b54de209cb0f3264.png)
+[Contexto 4](../../assets/originals/854b5b3f8cb7ee9e4501cc907192cf693cb592e648e9637aed9d72d1d25c3d66.png)
+[Contexto 5](../../assets/originals/01729614246c0f83e2c98169ba018da00f7b6ef6373efd363f30d67e8f0d094e.png)
+[Contexto 6](../../assets/originals/f25d8114ab19969661561363f0594455b6d0b7ce2b7b4dd5cdb94378d42975fd.png)
+[Contexto 7](../../assets/originals/caa195bcb2511114731d4fb2496cff1856a3736539349844e2f5606e8c4bc144.png)
+[Contexto 8](../../assets/originals/b8e72e637e9575a510875173a47fcfc40b0ff7aa93217f9aebd8079c68dbba51.png)
+
