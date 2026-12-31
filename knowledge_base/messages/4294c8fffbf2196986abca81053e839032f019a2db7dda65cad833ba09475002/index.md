@@ -8536,3 +8536,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f9822db7da8890ad696eb182a3d45a728153eee1d3f0f4fcbf99bdc76ff0106.png)
 [Contexto 8](../../assets/originals/49e13c821959e1d87fcfff7cd983d2229078ceaae5125c56ed4212cec3424019.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/bdd91843628760eafa0085d73379a587036ac70b1166bda97170bf2ec478dcb5.png)
+
+```text
+Raiane Schlickmann, [2026.12.30 19:20]
+[ Foto ]
+
+vitorino, [2026.12.30 19:26]
+boa noite
+
+MORETTO, [2026.12.30 19:32]
+[ Foto ]
+
+MORETTO, [2026.12.30 19:32]
+Começooooou
+
+Henriques, [2026.12.30 19:34]
+Boa noite, hoje não há código?
+
+ana martins, [2026.12.30 19:34]
+Boa noite a todos os parceiros da TIMI!
+
+ana martins, [2026.12.30 19:34]
+Falta só um dia para 2026 acabar. Antes de mais, quero agradecer a todos pelo esforço e pela perseverança ao longo deste ano, e também aos parceiros que já passaram dois Natais com a empresa. Obrigado pela vossa perseverança e dedicação.
+
+ana martins, [2026.12.30 19:34]
+Neste período, passámos o Natal e estamos quase a entrar no ano novo. Podem aproveitar as férias para estar bem com a família, passar momentos calorosos com os pais, o companheiro, os filhos e os amigos.
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49e13c821959e1d87fcfff7cd983d2229078ceaae5125c56ed4212cec3424019.png)
+[Contexto 2](../../assets/originals/ea18b85021e51dfddb61ade83a9f728bae05fc056cec55debab348206a3e14c6.png)
+[Contexto 3](../../assets/originals/c1b71510aa0064525029215a565ec5fea90d3af3397766465edecf84e71187eb.png)
+[Contexto 4](../../assets/originals/35dc9e4e348b59207aa19348a0476a483e1308f1ab95c2480782d35442b636fa.png)
+[Contexto 5](../../assets/originals/95fee04677f6973d7fe7196a57bbf1314d86732485e0500805478a8f560c5039.png)
+[Contexto 6](../../assets/originals/b404c8bf4039008e5c32ed1466375328fddc908a1baf53d18fd836921611db88.png)
+[Contexto 7](../../assets/originals/0d5461207b305d78a9bcb108bb9f2e4b3b03b046d72b1547f7d6c6fce7daa299.png)
+[Contexto 8](../../assets/originals/bdd91843628760eafa0085d73379a587036ac70b1166bda97170bf2ec478dcb5.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/708a71b3d23e0faa87d197df522ee239edd1a25f42b0f2c1276405f54a2f7398.png)
+
+```text
+Carlos H Seixas, [2026.12.30 19:18]
+Boa Noite
+
+pereira, [2026.12.30 19:18]
+Mais um levantamento semanal recebido com sucesso! 😊
+
+450 USDC recebidos na minha conta, no dia 29/12.
+
+A terminar o ano com mais um levantamento concluído. Feliz Ano Novo a todos! 🎉🥂
+
+pereira, [2026.12.30 19:18]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.30 19:20]
+[ Foto ]
+
+vitorino, [2026.12.30 19:26]
+boa noite
+
+MORETTO, [2026.12.30 19:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05abceeb3305bdeffc4e34437833fdc7b2eff77c3e361f16328df21e404c5b3e.png)
+[Contexto 2](../../assets/originals/05f6650c717f932264587c7fcb8c5ca014e6c16d040fcf4e403da9941565b222.png)
+[Contexto 3](../../assets/originals/173a209c04880c314bee19d6eacd9b786fbd71ff34227ae0a893a9dbe700ad28.png)
+[Contexto 4](../../assets/originals/1ada04443f44f6f07d41264304cc1c7c5210dcc9692613584b43bd0f6c2d0348.png)
+[Contexto 5](../../assets/originals/8b0a4a668fa71d71a4f23fff585e36c76d624ffcfd9f05554ab5e860f7bf8971.png)
+[Contexto 6](../../assets/originals/fec6829a51f903328605ed849e09901b0b52e4eb2a79fb288c2aa44adc380f99.png)
+[Contexto 7](../../assets/originals/2626d6e0059b13bd76f27eef01d030cf14c897db91a7c1b3d7c74210be85189a.png)
+[Contexto 8](../../assets/originals/708a71b3d23e0faa87d197df522ee239edd1a25f42b0f2c1276405f54a2f7398.png)
+
