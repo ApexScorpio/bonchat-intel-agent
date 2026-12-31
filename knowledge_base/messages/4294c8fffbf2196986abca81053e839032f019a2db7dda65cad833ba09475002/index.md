@@ -5572,3 +5572,123 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/cf88bccea2694080ca0fc78b58f1f93cdbf51486a5c4c0368b5ac855ad03b5d6.png)
 [Contexto 9](../../assets/originals/8e8f817968d2ebfcfc21aac77b36a31fa8baa2b2ac99d6b635beaa2667b62915.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/f180c0e71de99479e8285545871db3d21acc244f6eec27f533b4139052883141.png)
+
+```text
+Lucas, [2026.12.30 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.30 20:58]
+[ Foto ]
+
+Patrícia, [2026.12.30 20:58]
+presente
+
+Getúlio Pescada, [2026.12.30 20:58]
+Boa noite
+
+Diego, [2026.12.30 20:58]
+Presente
+
+thays maya, [2026.12.30 20:58]
+O theodore é um excelente chefe 🙏🏻
+
+Alexandra Salvador, [2026.12.30 20:59]
+[ Foto ]
+
+Alexandre, [2026.12.30 20:59]
+boa noite
+
+João, [2026.12.30 20:59]
+presente
+
+Aguiar, [2026.12.30 20:59]
+Boa noite
+
+Albertino Costa, [2026.12.30 20:59]
+Boa noite
+
+Teixeira, [2026.12.30 20:59]
+Presente 💪
+
+agomedes, [2026.12.30 20:59]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3493964475722328228e99347caaaca498c76df554bf92cadb911076db02282f.png)
+[Contexto 2](../../assets/originals/3f8e0c06109e7da661f8b348352b1fe8e7e765f907f8a656bf299e87c445bebe.png)
+[Contexto 3](../../assets/originals/aa64708a1ec344072caee40cc5f1de5eb80e2fec3ea7581ee3ca314ac2976042.png)
+[Contexto 4](../../assets/originals/88fdb0842cdfbb3c6ab48e6cf5f40a55aaaaadba108ed2114755cb1c20633f1f.png)
+[Contexto 5](../../assets/originals/1302f72d25c6a062648e79f0f81b859b8f5eeeb06cf816faec9e2035ab3f5d67.png)
+[Contexto 6](../../assets/originals/893a68c8e53711c217d299ec841f417be7587505fbcdc43b29fff642f7902c81.png)
+[Contexto 7](../../assets/originals/b9cc7ffce27077ca7ff62674984964b530b81c9cdac947174fa70950df1949f1.png)
+[Contexto 8](../../assets/originals/f180c0e71de99479e8285545871db3d21acc244f6eec27f533b4139052883141.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c46b211ed23673f2df1cac97fc8d5cb2ec1c45abbe8414a100cda483403e48fb.png)
+
+```text
+alan, [2026.12.30 20:58]
+boa noite a todos
+
+FabioPires, [2026.12.30 20:58]
+Oi oi
+
+Costa, [2026.12.30 20:58]
+presente
+
+bruxinha, [2026.12.30 20:58]
+boa noite.
+
+Avelina Cobn8, [2026.12.30 20:58]
+Boa noite a todos
+
+Hugo, [2026.12.30 20:58]
+presente
+
+priscilla, [2026.12.30 20:58]
+Boa noite
+
+Adrielle, [2026.12.30 20:58]
+Boa noite
+
+Anikk, [2026.12.30 20:58]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Rendimento acumulado: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Lucas, [2026.12.30 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.30 20:58]
+[ Foto ]
+
+Patrícia, [2026.12.30 20:58]
+presente
+
+Getúlio Pescada, [2026.12.30 20:58]
+Boa noite
+
+Diego, [2026.12.30 20:58]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8100142f682683b9bc535d0f824c921f7727c41386f8725cea09c712b19209d.png)
+[Contexto 2](../../assets/originals/732f118e4fc817717d8f2d3b3bb28be202c90578584e3e457353a66a60eeb62a.png)
+[Contexto 3](../../assets/originals/6fca4a9db5198eb275bb4165b7ce11d565191113a3b87d3ec2727adf4a0372c7.png)
+[Contexto 4](../../assets/originals/16c0fffc14d05c313e5d4b754953a7a56fa8791a63783db8d61228605712a552.png)
+[Contexto 5](../../assets/originals/92a8fc69081d4775e012c28552772204da6a8b120bee7582159204f6956389a5.png)
+[Contexto 6](../../assets/originals/453ecc456211733974f3ac90271a70f0252d87f8ee2e0bce8b5f3e253757afc0.png)
+[Contexto 7](../../assets/originals/ef50c4865baa5d40ee7162344209c7a055fa8b1335c26c4f19a6661cd746dab5.png)
+[Contexto 8](../../assets/originals/c46b211ed23673f2df1cac97fc8d5cb2ec1c45abbe8414a100cda483403e48fb.png)
+
