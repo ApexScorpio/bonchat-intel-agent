@@ -1549,3 +1549,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a71eff98d906893b08249658ffbb60d399d4c7024642cfaa32e80a816bddbf1.png)
 [Contexto 8](../../assets/originals/e81503cf3a5501e09d7f9011cd24d03b1c0d5296dd9b10405f12799400fb63e9.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/9385551addd4ef24b32c88efa555813224880b85c1a7e130a980dd03ecf74e8d.png)
+
+```text
+Ahrens-Teixeira, [2026.12.30 19:57]
+[ Vídeo ]
+
+Ahrens-Teixeira, [2026.12.30 19:58]
+Olá a todos! Sou a Filipa.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Nível 1 S Elite.
+
+Comissão de recrutamento: 56 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa S Elite de Nível 1: 150 USDT
+
+💰 Total de recompensas desta vez: 326 USDT!
+
+Agradeço ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+empty, [2026.12.30 20:08]
+Obrigado meu gestor TheodoreObrigado meu gestor Theodore
+
+empty, [2026.12.30 20:08]
+[ Foto ]
+
+empty, [2026.12.30 20:16]
+boa noite
+
+empty, [2026.12.30 20:21]
+[ Foto ]
+
+empty, [2026.12.30 20:21]
+[ Foto ]
+
+empty, [2026.12.30 20:21]
+Boa noite, mais um saque bem su.
+Obrigado James e a TIMI.
+
+empty, [2026.12.30 20:22]
+Boa noite, mais um saque bem sucedido 
+Obrigado James e a TIMI.
+
+Sandra sousa, [2026.12.30 20:39]
+Olá a todos! Sou a Sandra.
+
+Consegui recrutar o meu quinto membro e fui promovida a Elite S de nível 1! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Elite S de nível 1.
+
+🎁 As recompensas incluem a comissão de recrutamento, o prémio de promoção a agente e o prémio de equipa Elite S.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gestor Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Arnaud, [2026.12.30 20:42]
+Boa noite a todos
+Sou o José Carlos Agente nível 1
+Ontem recebi mais saque na minha conta com sucesso.
+Agradeço a TIMI e ao meu gestor James Vick
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e81503cf3a5501e09d7f9011cd24d03b1c0d5296dd9b10405f12799400fb63e9.png)
+[Contexto 2](../../assets/originals/e53891f0bd32a39bcd52eb54eae45c84309f0d7547b7c3c83b1ab67689e0f263.png)
+[Contexto 3](../../assets/originals/20e196d8115da8e8474546a2c391c0fd86376e83137c23b597bc15206f289bae.png)
+[Contexto 4](../../assets/originals/286b11b8513ab0d011e825d0beac10bec8b128958a8e39f1d704a5c4cf415888.png)
+[Contexto 5](../../assets/originals/271137bf3a7450ca43c2e5ce1b23f6c0b54d727211831f8d966be48dff4272ff.png)
+[Contexto 6](../../assets/originals/f15a5b57646046c70a686be0d22f87238d6a5db0405868e5758f36ad13f348d5.png)
+[Contexto 7](../../assets/originals/b75b4bb84e240665d03b85516636efeaaeb654af22044007f0513c0e3d8c899e.png)
+[Contexto 8](../../assets/originals/9385551addd4ef24b32c88efa555813224880b85c1a7e130a980dd03ecf74e8d.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/498cff2011b116a68c4e078335e9f47146889242cf7c5502197745fc153ccf97.png)
+
+```text
+Elaine, [2026.12.30 19:12]
+[ Foto ]
+
+empty, [2026.12.30 19:33]
+[ Foto ]
+
+Cristina, [2026.12.30 19:33]
+https://www.youtube.com/live/mCpx6gMxwsY?si=xpmB52a1UKkLM2Bo
+
+empty, [2026.12.30 19:33]
+Acabei de receber meus fundos da TIMI MALL. Obrigado a TIMI por nunca faltar com o compromisso.
+
+Iolanda Gomes, [2026.12.30 19:35]
+[ Foto ]
+
+empty, [2026.12.30 19:43]
+Sou a Maria.
+
+Quero candidatar-me a este desafio.
+
+Número atual de membros da equipa: 61 pessoas
+
+Prazo do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo do desafio: recrutar mais 89 parceiros no prazo de 30 dias, aumentando o número total de membros da equipa para 150 pessoas.
+
+Recompensa solicitada: 6000 USDT
+
+empty, [2026.12.30 19:54]
+[ Vídeo ]
+
+Ahrens-Teixeira, [2026.12.30 19:57]
+[ Vídeo ]
+
+Ahrens-Teixeira, [2026.12.30 19:58]
+Olá a todos! Sou a Filipa.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a Agente de Nível 1 S Elite.
+
+Comissão de recrutamento: 56 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa S Elite de Nível 1: 150 USDT
+
+💰 Total de recompensas desta vez: 326 USDT!
+
+Agradeço ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+empty, [2026.12.30 20:08]
+Obrigado meu gestor TheodoreObrigado meu gestor Theodore
+
+empty, [2026.12.30 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9385551addd4ef24b32c88efa555813224880b85c1a7e130a980dd03ecf74e8d.png)
+[Contexto 2](../../assets/originals/03434612c0e261983761f002683f073798bba6a577ec49e0c0201b6cefbacec9.png)
+[Contexto 3](../../assets/originals/b1f45119edec6ed99521bf2536922fd5d781acb831f3672d1cb4abc79c019c44.png)
+[Contexto 4](../../assets/originals/5e95dd56e2ffafbf5ff20b8cc3c1c0b7618a0585b5bdc305248dd76947f41b58.png)
+[Contexto 5](../../assets/originals/2907e483557cb5490ffbb063b2b0c39a935de541c81752959d82c1bcf5158f2a.png)
+[Contexto 6](../../assets/originals/735075c8bf3f6a59357d872722e2d708735b5bd62da487bb345b8ef228f348a0.png)
+[Contexto 7](../../assets/originals/632a0d2a5e7ab0e46c51afe31692827770dba6b8aa68d39bdc2d4b4c02da2a8f.png)
+[Contexto 8](../../assets/originals/498cff2011b116a68c4e078335e9f47146889242cf7c5502197745fc153ccf97.png)
+
