@@ -3043,3 +3043,67 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9340f32b25a4752583132868b0779a9e1ecd5d8e7aa1b4e7965e1ea759aeefdd.png)
 [Contexto 8](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+
+```text
+Monteiro, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+
+leoncio, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+RRego, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:46]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Marcelo Rocha, [2026.12.30 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+[Contexto 2](../../assets/originals/482a703ee2c869c2954dc6195d77faf83900a1a5d1b120bf1aab3da807fc5654.png)
+[Contexto 3](../../assets/originals/1043bcdc109d120f0b71a357fe6bdbab205084e24d0e150e21b8eab987ffe6f3.png)
+[Contexto 4](../../assets/originals/af4da090e005ad7ead9581b0972894feb2604d7241278c350125f7f5a0fcbdf2.png)
+[Contexto 5](../../assets/originals/a8638db4adcfcdc753458929c59b787dc9c84364883a977064b021fb016f2154.png)
+[Contexto 6](../../assets/originals/63a531f306454984c2620d8cfcdcf4477f4094309b9c03a4e0273bae72a1f7a8.png)
+[Contexto 7](../../assets/originals/8c2c566ccece8fbcda580860f5043f02d003b87280e587b3823b3d06c30b5186.png)
+[Contexto 8](../../assets/originals/cbf1c39faed988529c50da6b1dc392a12077d69c671146bd0d284767b6f33495.png)
+[Contexto 9](../../assets/originals/cd1388314b1795f76b05545e9bd1f2297fc39cfe79cd618129b3ed96a8a074ea.png)
+[Contexto 10](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/66b7151ad5dba4b7b2390282d8400ca97892e77523b0fcf51afb717bc4fd40a5.png)
+
+```text
+Aline, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+
+Monteiro, [2026.12.30 21:46]
+[ Foto ]
+
+RICKI PIRI, [2026.12.30 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa097ac7e6e76411eaf9bf1d9df32aaa635491115c6fed595bb0b7d17de063b4.png)
+[Contexto 2](../../assets/originals/aee79ad7a8a189daec72a5e65c29312c120b82bbced02b248389ff34b37b93ce.png)
+[Contexto 3](../../assets/originals/24403f9fd27d7a78c60afa7d7d6beac7ac48bcf4ab5277a6bab51614cf5fdb6e.png)
+[Contexto 4](../../assets/originals/e080c4223aacb3033e2465c139e5925069215866da3b3cbdf88ccd0e962fb6cb.png)
+[Contexto 5](../../assets/originals/e942c086b1952cbd2a8ae36de0874b51ffe123c6c90a92b1750defb1ea2bab0a.png)
+[Contexto 6](../../assets/originals/b9e3ad16ba75cccae56a74da0562786a39995e7ccd3fcc9793cb98b25993181d.png)
+[Contexto 7](../../assets/originals/30ac3f3966a9147f3a32fc4881ec83f00ef1a418044ce20db1740e3ce3598c16.png)
+[Contexto 8](../../assets/originals/66b7151ad5dba4b7b2390282d8400ca97892e77523b0fcf51afb717bc4fd40a5.png)
+
