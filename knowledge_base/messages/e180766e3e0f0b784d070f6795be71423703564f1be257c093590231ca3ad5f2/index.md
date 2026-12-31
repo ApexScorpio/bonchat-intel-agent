@@ -2206,3 +2206,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd42a4606b49a7ba7fee83b191d2852f2ac6d727cb14a58618ca639e2d531905.png)
 [Contexto 8](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/87d4d8710be61511958fab661f650978cf8d5806eee57258c6bfe61cbdb21058.png)
+
+```text
+Alicia, [2026.12.30 21:53]
+[ Foto ]
+
+Aline, [2026.12.30 21:53]
+[ Foto ]
+
+vieira, [2026.12.30 21:54]
+Faço parte de equipa James Vick
+
+bernardo, [2026.12.30 21:54]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+Adrianamaria, [2026.12.30 21:54]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+maria quintinhas, [2026.12.30 21:54]
+.
+
+Pedrosuker, [2026.12.30 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/431eeb04da1361991be0f45dde081ba6aa93eb5d9c87c5b6e4181fd2faa811fe.png)
+[Contexto 2](../../assets/originals/1fdefe2bfd653888b614c3c7070f89c5d5532e4bf4c2aee1398a3a44c3a32697.png)
+[Contexto 3](../../assets/originals/e7e21089b23a70cf1cfb7e695bc0dc1408f02681aa423826b9d499f5be5cf882.png)
+[Contexto 4](../../assets/originals/7ac8ea1d267b6e16a22c48969f6f0146a122b7d2c882b52879fdbcc5005cefbf.png)
+[Contexto 5](../../assets/originals/e294db89fc5989b6352d6d110b9511d9849aa7ad12510a187309c1a13dcbf744.png)
+[Contexto 6](../../assets/originals/a2d61f5cd5b0ddcd1b6fa171189d8e2fec80865579f90fc7703015177e20843f.png)
+[Contexto 7](../../assets/originals/32c6834b69e87db9a268982a69ecb5f899746240c85f2ea74b5065e9cd4c3da1.png)
+[Contexto 8](../../assets/originals/87d4d8710be61511958fab661f650978cf8d5806eee57258c6bfe61cbdb21058.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+
+```text
+Monteiro, [2026.12.30 21:52]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+luis, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Luís, [2026.12.30 21:52]
+Feliz Ano Novo TIMI, Apoiamos ou Theodore ou melhor gestor
+
+taism, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:53]
+[ Foto ]
+
+Alicia, [2026.12.30 21:53]
+[ Foto ]
+
+Aline, [2026.12.30 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68a411c254bb6bbbc48851781a5c60ac26c4e42ae1a4b9e718f04ee92d7f9e36.png)
+[Contexto 2](../../assets/originals/27d2d9f27f4cbbf598dce4b82cf545a910143e70a502b13613be8087140f6a7d.png)
+[Contexto 3](../../assets/originals/4af021dbe8459d68daf6aee2239d4118b6919d838eab33f3e65d7d2a59237166.png)
+[Contexto 4](../../assets/originals/18678804df4b3f0aa9556ea609c5e52ae3542384d647523e1d0afcfd523932ee.png)
+[Contexto 5](../../assets/originals/f731575b65c348bfe4ebeee87d1a47b7c34ae02b8f1de6138fb5b6c1eb189e68.png)
+[Contexto 6](../../assets/originals/b68cd97b5355897b7e439bc98d6ab47bacbda3aca492a20c2693f8c2d4fc49b1.png)
+[Contexto 7](../../assets/originals/a65985b767c231c880c9fae0f7ee0c25bfe8a62bb7f12718595ede1738ec3de9.png)
+[Contexto 8](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+
