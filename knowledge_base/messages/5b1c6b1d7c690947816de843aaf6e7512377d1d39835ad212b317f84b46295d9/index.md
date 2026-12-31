@@ -4190,3 +4190,42 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a0f464abe5d08eea67e8f138948fede3332b41fadea66fc6fe8dd1ae957fa7f.png)
 [Contexto 8](../../assets/originals/18ea006a78e834d5ce1d75c076d7a304e1054d0b944690d5234fc8f755babfb3.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4.png)
+
+```text
+Marlon BRASIL, [2026.12.30 21:24]
+0,39 quase lá
+
+Ana Silva, [2026.12.30 21:24]
+0.39
+
+Alexandra Salvador, [2026.12.30 21:24]
+0.42
+
+Tiago, [2026.12.30 21:24]
+Bom ano família
+
+Dayana Soares, [2026.12.30 21:24]
+0,93
+
+iara isidro, [2026.12.30 21:24]
+0.68
+
+melo, [2026.12.30 21:24]
+0,45
+
+laudylene, [2026.12.30 21:24]
+0,82
+
+alan, [2026.12.30 21:24]
+0.86 obrigado
+
+Ivonice, [2026.12.30 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4.png)
+

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T02:46:51.932719",
+  "at": "2026-12-31T02:59:58.657186",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-30",
@@ -143,14 +143,13 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9",
-      "frames": 542,
-      "native_blocks": 76,
+      "frames": 543,
+      "native_blocks": 77,
       "native_error_count": 0,
-      "native_text_complete": true,
-      "error_code": "BONCHAT_HISTORY_GROUP_NOT_CONFIRMED",
+      "native_text_complete": false,
       "draft_exported": true,
       "native_published": true,
       "archive": "knowledge_base/messages/5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9/index.md",
@@ -160,14 +159,11 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "NATIVE_BATCH_SURFACE_MISSING",
-      "scan_key": "26e768fe400bcf2bc200cec110a4973b802bbbc79dd75b5b4a8b87c91ad2585b",
-      "frames": 0
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "57b66c1d85788120282f6fe5b53ea455bcc90ee96c8251eb792e7d605e7dbb3a",
@@ -182,11 +178,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.276,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 205.672
+    "elapsed_seconds": 459.641,
+    "native_batch_elapsed_seconds": 4.987,
+    "native_batch_views": 1,
+    "native_batch_messages": 10
   },
   "purpose": null,
   "scope_id": null,
@@ -3666,7 +3665,7 @@
     {
       "scan_key": "5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9",
       "channel": "TIMI-68",
-      "frames": 542,
+      "frames": 543,
       "captured_at": "2026-12-31T01:34:54.659715"
     },
     {
