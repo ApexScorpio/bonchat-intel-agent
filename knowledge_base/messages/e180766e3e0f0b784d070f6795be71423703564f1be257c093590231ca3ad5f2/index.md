@@ -2280,3 +2280,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a65985b767c231c880c9fae0f7ee0c25bfe8a62bb7f12718595ede1738ec3de9.png)
 [Contexto 8](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+
+```text
+Miguel Silva, [2026.12.30 21:51]
+[ Foto ]
+
+Telmo, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 21:51]
+[ Foto ]
+
+Maria, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marcelino, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Luís
+
+Monteiro, [2026.12.30 21:52]
+Apoiamos o Gestor Alexey  a conquistar o prêmio de melhor gestor do ano.
+
+luis, [2026.12.30 21:52]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Luís, [2026.12.30 21:52]
+Feliz Ano Novo TIMI, Apoiamos ou Theodore ou melhor gestor
+
+taism, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df0ee02fa93c0a8540379ff44fbdb66e5f0a8295784d61421a7490486e0524b4.png)
+[Contexto 2](../../assets/originals/4cda93c04ea7e9054249404845c67295aaf1087c17965e73495f281a7efc9468.png)
+[Contexto 3](../../assets/originals/3312a3cb24bd7a2ba6dfbb30635952ebd26e1423489514410e28cb487944d013.png)
+[Contexto 4](../../assets/originals/4bfaeb29a2bfcc5402f8a7ce730c19594b6fcbfa46dcc2071cc1a51d76712de9.png)
+[Contexto 5](../../assets/originals/10a72278d8da56bb91bc161635c95d595049d57780603f76a042744347101367.png)
+[Contexto 6](../../assets/originals/bb63f2589630c98e47d9ab6fac47453557f976c55b73a28097d2cbf6069870ec.png)
+[Contexto 7](../../assets/originals/7ac1de9ef6d2ab800f604ad286e3d0341eb08e4ccee94d57059cb3ae83eed9b1.png)
+[Contexto 8](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/cdb82e116b8cff29e059966f86b1f0df1cd16860460841297675477056198088.png)
+
+```text
+Rui, [2026.12.30 21:51]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+
+Miguel Silva, [2026.12.30 21:51]
+APROVEITO PARA DAR,  BOA NOITE A TODOS OS MEMBROS DE TODOS OS GESTORES. 💪💪💪
+
+FAMÍLIA TIMI TODA JUNTA NO GRUPO 8.
+
+Filipe Mealha, [2026.12.30 21:51]
+746756
+
+Miguel Silva, [2026.12.30 21:51]
+[ Foto ]
+
+Telmo, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7469cde15fe643e7aa0ff8371bb3607054723ed45346d107c3ef6d7cec26135d.png)
+[Contexto 2](../../assets/originals/18a5f84f23e75b1bd8fdc5dbf931613c0213261f7808b6f6d6e0d6fa2aef91b1.png)
+[Contexto 3](../../assets/originals/0a4496c08daa4592549b4642b4a7cec1a432a836f6efca37e887a81a160e69d9.png)
+[Contexto 4](../../assets/originals/f9347cce78eae535bfc99d1dfe3bfb41ecdec3cbbed837417262bb7653a254a8.png)
+[Contexto 5](../../assets/originals/a6ca47eb9661f4f292c7ac9e45b8b3bc6b6bb98fe96719d80bc7775bdc95244f.png)
+[Contexto 6](../../assets/originals/1d3b5314b1e862b40f65b2d3be173c836ae3c2a69c5b86626be1c9859b7a35c2.png)
+[Contexto 7](../../assets/originals/7abfde2062750dc0bae595151b1957fabc9423d90a3945dbd2fc3177e75a28d4.png)
+[Contexto 8](../../assets/originals/cdb82e116b8cff29e059966f86b1f0df1cd16860460841297675477056198088.png)
+
