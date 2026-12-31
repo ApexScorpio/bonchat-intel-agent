@@ -160,3 +160,91 @@ Região: Brasil
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/4708413c9d9e6d2543cda6d7e414c644781ea45f0c21d53dc7462f39c40dc32f.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/9268dd0adcb341d5526347d5266bfac3fe1cdb23acdeaa29208ea399d3e7b68d.png)
+
+```text
+TIMI, [2026.12.30 22:38]
+[ Foto ]
+
+TIMI, [2026.12.30 22:38]
+Loja do Allan
+
+Nome: Loja do Allan TIMI N.º 1229
+
+Link do Google: https://maps.app.goo.gl/Vw8Swv4j1DaiF44X7?g_st=ic
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:39]
+Barbearia do Matheusinho
+
+Nome: Barbearia do Matheusinho - TIMI 1129
+
+Link do Google: https://maps.app.goo.gl/EnjghxPoV7mqJwSb8?g_st=ac
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:39]
+[ Foto ]
+
+TIMI, [2026.12.30 22:39]
+Lotaria
+
+Nome: Timi-No 1131 banca de todos
+
+Endereço Google: https://maps.app.goo.gl/uVAAWYs6SxfyqF987?g_st=iw
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:40]
+[ Foto ]
+
+TIMI, [2026.12.30 22:40]
+Oficina do Pneu
+
+Nome: Oficina do Pneu / TIMI-NO.1281 Piraí
+
+Link do Google: https://share.google/N6qqVVjuWtUGXuXg7
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:40]
+[ Foto ]
+
+TIMI, [2026.12.30 22:40]
+Padaria
+
+Nome: TIMI-NO.1248 Panificadora
+
+Endereço Google: https://maps.app.goo.gl/MCFvPF1Up1SKwYuu5?g_st=aw
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:41]
+Doppie Ateliê
+
+Nome: Doppie Ateliê - TIMI-NO.1207
+
+Endereço Google: https://maps.app.goo.gl/o2hDpxPA6JHZVPmw9?g_st=iwb
+
+Região: Brasil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4708413c9d9e6d2543cda6d7e414c644781ea45f0c21d53dc7462f39c40dc32f.png)
+[Contexto 2](../../assets/originals/e94bffce509aa1133751d3a944a0582c0151608002fdc2ddd74ee387964f67c4.png)
+[Contexto 3](../../assets/originals/58a7bde7f57edb38301d41cfb156ef5d8d8f5f54d281625a8a969156ccbafe52.png)
+[Contexto 4](../../assets/originals/d07f0edbabc191e01716caf060bdd9470810f2b45529fd9bf06a5ee4d58f97eb.png)
+[Contexto 5](../../assets/originals/077b0d7fcdcf822c1d97e40211333246254d21980264a97a63217ad76207400d.png)
+[Contexto 6](../../assets/originals/709b984154df7ef6f2cd370aa50b38fba7419daa3ef11fa7de0c431013f05385.png)
+[Contexto 7](../../assets/originals/7d7c6c531fa337a9a40f8a3b3165d6b405a765b7bed90f244ffb2b1fa4ac61e3.png)
+[Contexto 8](../../assets/originals/9268dd0adcb341d5526347d5266bfac3fe1cdb23acdeaa29208ea399d3e7b68d.png)
+
