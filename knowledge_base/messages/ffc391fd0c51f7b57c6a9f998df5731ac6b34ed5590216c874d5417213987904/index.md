@@ -38,3 +38,92 @@ TIMI, [2026.12.30 22:41]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/aeb9424fd689fd76e41ea2442a0133a459cb48663f4ab00d92a3314b218eaa2b.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/709b984154df7ef6f2cd370aa50b38fba7419daa3ef11fa7de0c431013f05385.png)
+
+```text
+TIMI, [2026.12.30 22:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:39]
+Barbearia do Matheusinho
+
+Nome: Barbearia do Matheusinho - TIMI 1129
+
+Link do Google: https://maps.app.goo.gl/EnjghxPoV7mqJwSb8?g_st=ac
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:39]
+[ Foto ]
+
+TIMI, [2026.12.30 22:39]
+Lotaria
+
+Nome: Timi-No 1131 banca de todos
+
+Endereço Google: https://maps.app.goo.gl/uVAAWYs6SxfyqF987?g_st=iw
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:40]
+[ Foto ]
+
+TIMI, [2026.12.30 22:40]
+Oficina do Pneu
+
+Nome: Oficina do Pneu / TIMI-NO.1281 Piraí
+
+Link do Google: https://share.google/N6qqVVjuWtUGXuXg7
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:40]
+[ Foto ]
+
+TIMI, [2026.12.30 22:40]
+Padaria
+
+Nome: TIMI-NO.1248 Panificadora
+
+Endereço Google: https://maps.app.goo.gl/MCFvPF1Up1SKwYuu5?g_st=aw
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:41]
+Doppie Ateliê
+
+Nome: Doppie Ateliê - TIMI-NO.1207
+
+Endereço Google: https://maps.app.goo.gl/o2hDpxPA6JHZVPmw9?g_st=iwb
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:41]
+🔥TIMI — Rua Comercial do Brasil
+
+📸 Convidamos mais parceiros a irem ao local com familiares e amigos para tirar fotografias e registar momentos especiais, partilhando esta alegria e orgulho!
+
+📍 João Pessoa – Paraíba
+📍 Mercado Público de Mangabeira
+
+❤️ Vamos mostrar a imagem da marca TIMI a mais pessoas através de fotografias e vídeos, e testemunhar juntos o crescimento e desenvolvimento da TIMI no mercado brasileiro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aeb9424fd689fd76e41ea2442a0133a459cb48663f4ab00d92a3314b218eaa2b.png)
+[Contexto 2](../../assets/originals/b01e68f8b0fc76f764f0a567e137099f4e32b9a3c188d08d62cd9a6c2aaf5f99.png)
+[Contexto 3](../../assets/originals/4708413c9d9e6d2543cda6d7e414c644781ea45f0c21d53dc7462f39c40dc32f.png)
+[Contexto 4](../../assets/originals/e94bffce509aa1133751d3a944a0582c0151608002fdc2ddd74ee387964f67c4.png)
+[Contexto 5](../../assets/originals/58a7bde7f57edb38301d41cfb156ef5d8d8f5f54d281625a8a969156ccbafe52.png)
+[Contexto 6](../../assets/originals/12db2cdec15f1b22a6621c48f19e3aff9d51b9184841eb397745a112a230b5ad.png)
+[Contexto 7](../../assets/originals/63e0f12d6d86ae8c9780598d1e5cf8bc9ce2faf342d2de8a7a82e16ad9ce8907.png)
+[Contexto 8](../../assets/originals/709b984154df7ef6f2cd370aa50b38fba7419daa3ef11fa7de0c431013f05385.png)
+
