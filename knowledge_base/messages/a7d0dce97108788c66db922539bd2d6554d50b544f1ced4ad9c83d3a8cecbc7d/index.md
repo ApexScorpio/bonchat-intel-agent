@@ -2603,3 +2603,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b8ebd5a3c346a6f56eb83c0d483f05e5053f219a506b7c9dc4229890f0c68854.png)
 [Contexto 8](../../assets/originals/43b3ca83004b7f781ba684d1be77adde360a2dd14b058d5da18cc613c4d95361.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/a6bf93cce56b21b19e0e30632ee2729fe98e9ef57f288dfa7a3124471200f34b.png)
+
+```text
+empty, [2026.12.30 11:02]
+Bom dia
+
+Costa, [2026.12.30 11:04]
+[ Foto ]
+
+Costa, [2026.12.30 11:04]
+[ Foto ]
+
+Costa, [2026.12.30 11:04]
+Saque da TIMI MALL recebido ontem, à noite. 
+Obrigado James, TIMI MALL e TIMI.
+
+Nadisonc7, [2026.12.30 11:04]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:04]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:04]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+Gostaria de compartilhar com todos, o meu segundo levantamento com a empresa Timi, gostaria de dizer que à empresa é 100% segura e os ganhos são todos confiáveis!!
+
+empty, [2026.12.30 11:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43b3ca83004b7f781ba684d1be77adde360a2dd14b058d5da18cc613c4d95361.png)
+[Contexto 2](../../assets/originals/074a60f0482bd269bd9de8e5230bdfe12c822b982144be0dfdf3fa92dbf4f04d.png)
+[Contexto 3](../../assets/originals/fe216e81b88d3ebb927f0cd9e40640f55dbc510dc29f0c32525a490c6742c5e6.png)
+[Contexto 4](../../assets/originals/da3957faf2c3c30c8abc090a7430d41986703eccc5661d4536f83919081dd9ce.png)
+[Contexto 5](../../assets/originals/bb1c7cf67a4f4013d257d173977618a399fa31651df00772b37892858c4e5763.png)
+[Contexto 6](../../assets/originals/3befe77b45248fe0e7c9a7edef7945d10b4101f2ed42fa735439832db0816fca.png)
+[Contexto 7](../../assets/originals/c5b355dff73bc6a1274e65fd7326c42f46bdfc77805a7b0a082c7f127beddb22.png)
+[Contexto 8](../../assets/originals/a6bf93cce56b21b19e0e30632ee2729fe98e9ef57f288dfa7a3124471200f34b.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/16b5227fe5a72432940d31df99edca62b0118d58d2ef5554360405ec6d3582e5.png)
+
+```text
+empty, [2026.12.30 10:46]
+[ Foto ]
+
+empty, [2026.12.30 10:48]
+[ Foto ]
+
+empty, [2026.12.30 10:48]
+[ Foto ]
+
+empty, [2026.12.30 10:59]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 11:01]
+[ Foto ]
+
+empty, [2026.12.30 11:02]
+Bom dia
+
+Costa, [2026.12.30 11:04]
+[ Foto ]
+
+Costa, [2026.12.30 11:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6bf93cce56b21b19e0e30632ee2729fe98e9ef57f288dfa7a3124471200f34b.png)
+[Contexto 2](../../assets/originals/00ac797baa7670ad4400c5223f37762167d58297d8f2c3002207691b85c3a5ae.png)
+[Contexto 3](../../assets/originals/50f6670d0f9c091d80f924da25e097a588d17a1b8da7d16edaed71f8ece8c741.png)
+[Contexto 4](../../assets/originals/81dfdcb9de6cff2704bb9926f00f056c1bbbffb676a21f864cfb74c2e343de65.png)
+[Contexto 5](../../assets/originals/0513c298dfffecc49b3d226b00d155e1cff810e18d4e1edb09d77b9f54c2ac23.png)
+[Contexto 6](../../assets/originals/0fc4a997fe9cf2557d567e25072db7f3cb278045df2249f5df13c189c129497f.png)
+[Contexto 7](../../assets/originals/e103e8418b248effaa7bd3f55339d3b9ef1dc3964e0eee8f8bf68eca0ee383ff.png)
+[Contexto 8](../../assets/originals/16b5227fe5a72432940d31df99edca62b0118d58d2ef5554360405ec6d3582e5.png)
+
