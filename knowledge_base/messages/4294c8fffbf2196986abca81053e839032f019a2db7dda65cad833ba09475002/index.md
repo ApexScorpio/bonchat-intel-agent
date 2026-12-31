@@ -8316,3 +8316,104 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/2ce0f60ea99f653392fb83e79c7d3e567c0ac7a62e85f26f8fb1d5575939b7b9.png)
 [Contexto 9](../../assets/originals/b8396af9de710c3502cbeaba3ccc51a0398b913f5add99dea8292787305f1606.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/45713dcdec831a76dd23e9c5b0bc59c79aada088309105bae2ca0ed02b64e1e6.png)
+
+```text
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+A empresa pode dar-vos os recursos, a formação e a orientação de desenvolvimento correspondentes, e a equipa de gestão também vai fazer os possíveis para vos ajudar a resolver os problemas que surgirem no trabalho.
+
+ana martins, [2026.12.30 19:34]
+Mas, ao mesmo tempo, cada um de nós também tem de aprender por iniciativa própria, executar com seriedade e ser responsável pelos seus objetivos.
+
+ana martins, [2026.12.30 19:35]
+Ajuda os amigos e a família que tens à tua volta a criar uma fonte de rendimento extra.
+
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+
+ana martins, [2026.12.30 19:35]
+Mais um lembrete: amanhã à noite, às 20:00 (hora de Portugal), o Jonathan vai realizar a reunião de fim de ano no grupo NO.08
+
+ana martins, [2026.12.30 19:35]
+Espero que todos organizem bem o tempo e participem a horas. Na reunião vamos falar da orientação para o novo ano, dos objetivos de rendimento e do crescimento futuro da equipa. Espero que participem com atenção e encontrem aí a orientação que se adequa a vocês.
+
+ana martins, [2026.12.30 19:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8396af9de710c3502cbeaba3ccc51a0398b913f5add99dea8292787305f1606.png)
+[Contexto 2](../../assets/originals/425e31b20a603e99d4102571276b7e4dec5ac775834a2741065c79da7debe361.png)
+[Contexto 3](../../assets/originals/d0e15f3cc5944854b09cf10692bcc3438112409a5c656ff81d79ef628d27813f.png)
+[Contexto 4](../../assets/originals/0666e98dd0af643edce560b8d0502b31640718b8b9513b44e465b9d2f9b559e3.png)
+[Contexto 5](../../assets/originals/a941153e8764e8f9c61b9b109c1c34565af61851992d5edd07c0ddc84e8659d4.png)
+[Contexto 6](../../assets/originals/9141430154dcf022bda097870dec7943ce708678c6b6b32381a2018b1f6b87ec.png)
+[Contexto 7](../../assets/originals/33404d8b005eecb10f1cec650a56e6ae1739470f21ffa3ebc7ce33234257f500.png)
+[Contexto 8](../../assets/originals/45713dcdec831a76dd23e9c5b0bc59c79aada088309105bae2ca0ed02b64e1e6.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/0ba29b5362cd8a6475244bc42db5272361d5b770f843310128363fbc6e69e3c3.png)
+
+```text
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+Podem consegui-lo de várias formas, como subir a agente, fazer upgrade para o equipamento T6 e desenvolver o TIMI MALL
+
+ana martins, [2026.12.30 19:34]
+Ao mesmo tempo, através do trabalho em equipa e de passar a experiência aos outros, ajudando mais parceiros a crescer, também consegues aumentar ainda mais o teu rendimento.
+
+ana martins, [2026.12.30 19:34]
+Ao longo deste ano, muitos parceiros alcançaram este objetivo, e até houve bastantes parceiros a chegar a rendimentos de mais de 10000 euros por mês
+
+ana martins, [2026.12.30 19:34]
+Isto também é uma forma de progresso dentro desta empresa e uma garantia de melhorar a qualidade de vida da família.
+
+ana martins, [2026.12.30 19:34]
+Para a TIMI, o desenvolvimento da empresa não se faz sem a participação de cada parceiro. O verdadeiro valor de uma equipa não está só em juntar-se, mas sobretudo em permitir que cada pessoa aprenda, cresça e vá melhorando as suas capacidades ao longo deste processo.
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+[ Vídeo ]
+
+ana martins, [2026.12.30 19:34]
+A empresa pode dar-vos os recursos, a formação e a orientação de desenvolvimento correspondentes, e a equipa de gestão também vai fazer os possíveis para vos ajudar a resolver os problemas que surgirem no trabalho.
+
+ana martins, [2026.12.30 19:34]
+Mas, ao mesmo tempo, cada um de nós também tem de aprender por iniciativa própria, executar com seriedade e ser responsável pelos seus objetivos.
+
+ana martins, [2026.12.30 19:35]
+Ajuda os amigos e a família que tens à tua volta a criar uma fonte de rendimento extra.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45713dcdec831a76dd23e9c5b0bc59c79aada088309105bae2ca0ed02b64e1e6.png)
+[Contexto 2](../../assets/originals/bab0aac009721cf501c6e177d41b1f717fed989660441146818a3a72fb3b4e82.png)
+[Contexto 3](../../assets/originals/7f70136125ce183bbf596c6635944baec829d79d92025fcca2d319f910671d45.png)
+[Contexto 4](../../assets/originals/3b05ad9e3dda254bd51b670d2e6528a75977694b81bbc47c0c56abb89766eeb8.png)
+[Contexto 5](../../assets/originals/9fa6458143676d166897217997b5f5a343cfc6d17b8a9f67be19ea79004d7c57.png)
+[Contexto 6](../../assets/originals/a75179ef4c10dc982594f55f0fd7f30007de6b383b6e3e38436ff17943951e36.png)
+[Contexto 7](../../assets/originals/b901606ffdb51b968db2c3e98c1973bd2a5f51894635d10741c4cdc41a079930.png)
+[Contexto 8](../../assets/originals/0ba29b5362cd8a6475244bc42db5272361d5b770f843310128363fbc6e69e3c3.png)
+
