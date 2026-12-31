@@ -6782,3 +6782,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa6bff003031f9ef28921589d8087cd207e828e8162e3398a79991315487305f.png)
 [Contexto 8](../../assets/originals/563d43aabfd3ab70b2ee3016f389f6a8dfec71f2aacdb74097f91f3792129262.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/adad4153c73e950b7f6a975edaaca2fb81f3b122356f044f54757ae59971ce78.png)
+
+```text
+santos, [2026.12.30 20:50]
+presente
+
+Anabela Maria, [2026.12.30 20:50]
+Olá boa noite
+
+Paulo, [2026.12.30 20:51]
+Boa noite, pessoal
+
+Ferr.:, [2026.12.30 20:51]
+[ Foto ]
+
+Eliete, [2026.12.30 20:51]
+boa noite timi
+
+Anikk, [2026.12.30 20:51]
+[ Foto ]
+
+Anikk, [2026.12.30 20:51]
+Convidei um amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI. A recompensa de convite já está na minha conta TIMI.
+
+Miguel, [2026.12.30 20:51]
+Boa noite a todos prontos para mais uma reunião
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/563d43aabfd3ab70b2ee3016f389f6a8dfec71f2aacdb74097f91f3792129262.png)
+[Contexto 2](../../assets/originals/deef6695d564cb1221561938b0ecfda9aa052a60bb2d8526184e1f790642b1cc.png)
+[Contexto 3](../../assets/originals/d26f0a87abc784e102080239c2360ef0d159f5af0ed7fb210923124ad4a3a838.png)
+[Contexto 4](../../assets/originals/7386625e10de7b5c81bc06a8b21e65ec1dec84eb89e2c9604286232128230c1b.png)
+[Contexto 5](../../assets/originals/12b82b83539aa20e3610b770f3aa015c07653f32753f909c3efdcea270a36b25.png)
+[Contexto 6](../../assets/originals/a1ae23795e6db60e9e94d90e5c2adc85d5d2d76433de6eef10a3f35b277a46a3.png)
+[Contexto 7](../../assets/originals/3143f38fed8982e2e485d8303d14018d6d0205d808d54f184f9466fe0d74686b.png)
+[Contexto 8](../../assets/originals/adad4153c73e950b7f6a975edaaca2fb81f3b122356f044f54757ae59971ce78.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/ecd029bbaeba9d328759774c70c61c67d0d41ee5bafd72e6e385dc95deaaeaca.png)
+
+```text
+marinho, [2026.12.30 20:50]
+[ Foto ]
+
+FabioPires, [2026.12.30 20:50]
+Boa noite
+
+valderci, [2026.12.30 20:50]
+Olá a Todos ❤️
+
+Paulo Ramalho, [2026.12.30 20:50]
+presente
+
+Fatima Carvalho, [2026.12.30 20:50]
+[ Arquivo : PHOTO-2026-12-30-13-35-20.jpg ]
+
+Vady, [2026.12.30 20:50]
+[ Foto ]
+
+santos, [2026.12.30 20:50]
+presente
+
+Anabela Maria, [2026.12.30 20:50]
+Olá boa noite
+
+Paulo, [2026.12.30 20:51]
+Boa noite, pessoal
+
+Ferr.:, [2026.12.30 20:51]
+[ Foto ]
+
+Eliete, [2026.12.30 20:51]
+boa noite timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adad4153c73e950b7f6a975edaaca2fb81f3b122356f044f54757ae59971ce78.png)
+[Contexto 2](../../assets/originals/fe0eddb250a710f1dd04ef0434f47ac98da06e84396bc2ca30ae731a335f909b.png)
+[Contexto 3](../../assets/originals/8bb8716454d4fbace9d0705220854686e9d85c7171ce4c2f20d486717c0bede9.png)
+[Contexto 4](../../assets/originals/3bf72c0bce766dfb3c3c2b6427b85944dedd3d419cd4c98b8a6089a3873ff271.png)
+[Contexto 5](../../assets/originals/c4149e87165229683d03442a4d8c64a8030014f4b521b85547ff75461be205e8.png)
+[Contexto 6](../../assets/originals/4ea37b047445b528056e3fa541753be9484e1c191d1343166bfecf61d8a1fe6a.png)
+[Contexto 7](../../assets/originals/dfbe11edd7ef1fb028936111e0e75a7343d478b7b3bac0cd7977f1c53012695b.png)
+[Contexto 8](../../assets/originals/ecd029bbaeba9d328759774c70c61c67d0d41ee5bafd72e6e385dc95deaaeaca.png)
+
