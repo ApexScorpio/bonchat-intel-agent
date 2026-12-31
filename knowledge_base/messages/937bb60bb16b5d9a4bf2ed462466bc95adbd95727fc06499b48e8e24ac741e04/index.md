@@ -2618,3 +2618,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0c785321cd2dd6f1af531b87ccc12e63ae4a586a116b43564b4d96dfb54dc0c2.png)
 [Contexto 8](../../assets/originals/ac94ed21605e62d2d26c7e54044ecd7c6b951abe69cb672ff23d48e1b8553949.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/6155d7fbadfb300e71954f7e9bdcf77446a161243b85db07bb52b983cabf6bec.png)
+
+```text
+luckmorais, [2026.12.30 11:30]
+Levantamento com Sucesso, obrigado TIMi e meu Gestor James!!!
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+empty, [2026.12.30 11:42]
+EU FERNANDA OLIVEIRA Apresento a minha candidatura a este desafio.
+
+Número atual de membros da equipa: 10 pessoas.
+
+Período do desafio: de 30 de dezembro a 31 de janeiro.
+
+Objetivo: aumentar a equipa em 40 parceiros no prazo de 30 dias, atingindo um total de 50 membros.
+
+Recompensa solicitada: 2.200 dólares.
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+
+empty, [2026.12.30 11:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac94ed21605e62d2d26c7e54044ecd7c6b951abe69cb672ff23d48e1b8553949.png)
+[Contexto 2](../../assets/originals/b6be549b1cd74c1dfa99b6e501164e17913c611c74519072846d996ef2b53140.png)
+[Contexto 3](../../assets/originals/6980175f596a4efdf990d4ecc0a1701bfeb0a6037901b46d26b696ce8c6b0e69.png)
+[Contexto 4](../../assets/originals/78d527b2f7c5c8d77d3ab0e2117b1e94f24c99405c2477cb6bd1cde946c2d69c.png)
+[Contexto 5](../../assets/originals/1da3a0ed76c641a62c2e2b852fa1cfe1e293b782855bca099122c1412f4c617b.png)
+[Contexto 6](../../assets/originals/439861496c7a6e7e9a1f80811c36fba928a736a5ae280999259a54b045deca76.png)
+[Contexto 7](../../assets/originals/c45c5b510ee4d5382f8be867308b0ba8a64501f0c702754242754502f4f0311d.png)
+[Contexto 8](../../assets/originals/6155d7fbadfb300e71954f7e9bdcf77446a161243b85db07bb52b983cabf6bec.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/a4a548978f1b84bc9f59ccf71c18ce3e558cf73af8e7486c03510e58ee6a1229.png)
+
+```text
+empty, [2026.12.30 11:13]
+[ Foto ]
+
+empty, [2026.12.30 11:14]
+Levantamento com sucesso obrigada TIMI
+
+empty, [2026.12.30 11:14]
+Nunca Falha!
+
+TIMI, [2026.12.30 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:15]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+
+empty, [2026.12.30 11:16]
+[ Arquivo : VID-20261229-WA0003.mp4 ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 11:28]
+[ Foto ]
+
+luckmorais, [2026.12.30 11:30]
+[ Foto ]
+
+luckmorais, [2026.12.30 11:30]
+Levantamento com Sucesso, obrigado TIMi e meu Gestor James!!!
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6155d7fbadfb300e71954f7e9bdcf77446a161243b85db07bb52b983cabf6bec.png)
+[Contexto 2](../../assets/originals/2172def6c008fe9fde47a614f8e913506e716a059048d4f7d7667564d269e837.png)
+[Contexto 3](../../assets/originals/f1d450b2fc0e20d289c3265d863e5442abf4b9f41ca31c0aa186e490c5bd9e8d.png)
+[Contexto 4](../../assets/originals/926147310852106d58253b3961590f9c7ba0a50e430ffc20de57f9a1cb65b8a3.png)
+[Contexto 5](../../assets/originals/05389decb9385f1c45d1ddc7d8b698cc82533c9199e3e4af07a903fbd339679d.png)
+[Contexto 6](../../assets/originals/ecdbefeb2939b9f49db47c305e01e44e6e9bba8970588d3710cacfc0b2f89d02.png)
+[Contexto 7](../../assets/originals/786c94ac04f5f2c4e01ff2d75d044de651d176e48f1100c14333be2ca84087c1.png)
+[Contexto 8](../../assets/originals/a4a548978f1b84bc9f59ccf71c18ce3e558cf73af8e7486c03510e58ee6a1229.png)
+
