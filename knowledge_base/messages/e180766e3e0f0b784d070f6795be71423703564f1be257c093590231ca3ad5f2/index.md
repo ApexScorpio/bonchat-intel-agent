@@ -2958,3 +2958,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2cae5ff0aec529807c94ef3c8599efe2e1891b81713ec1e5a75d353059165906.png)
 [Contexto 8](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/d90790ea8f219b4d97f16551042b7e4aee426e3a8b322c401aebe2b9c41bc160.png)
+
+```text
+Luciana Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Sandra Santos, [2026.12.30 21:46]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafaela Gonçalves, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+
+Telma, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+ci, [2026.12.30 21:47]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Adaisa, [2026.12.30 21:47]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano.
+
+Rodrigo, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+gratidão por essa oportunidade
+
+Everson Nascimento, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rodrigo, [2026.12.30 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d3d1791b3959a6a9322a15bfd695f03e4dbb96662fab4fe14ba68e3d84189ca.png)
+[Contexto 2](../../assets/originals/b001aa22f321c84555ecf1e0c3b1dd15348b74a9894cae52ea2a9ac150941fe4.png)
+[Contexto 3](../../assets/originals/02afe03375823625d826ce22b7a260b2b1ff1be9f8c6b5081980eeb78585f4dd.png)
+[Contexto 4](../../assets/originals/32ac5c6f8fb9b03a45c7374a0acaf51f26a1393f56047bc59315fa3695c31e86.png)
+[Contexto 5](../../assets/originals/93c6c74396a6c0062996af91b518f18113eb55663ab633e62f91c32f6e62647b.png)
+[Contexto 6](../../assets/originals/df9c34ecdc963dc37f04e9361690d108ebdec97f24b4bbff1b5644e461fe3f18.png)
+[Contexto 7](../../assets/originals/3a82c43be7ce664c5724b8180b3237c022aadfaf978e9bfb03c9a3e9f28da4c3.png)
+[Contexto 8](../../assets/originals/d90790ea8f219b4d97f16551042b7e4aee426e3a8b322c401aebe2b9c41bc160.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+
+```text
+RRego, [2026.12.30 21:46]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:46]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Marcelo Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Luciana Rocha, [2026.12.30 21:46]
+[ Foto ]
+
+Sandra Santos, [2026.12.30 21:46]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rafaela Gonçalves, [2026.12.30 21:47]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc50711226a72fd8878cb0df82cea4b37d118bc3efad430ceebc719851b1233e.png)
+[Contexto 2](../../assets/originals/a1a6a23fd919acd275716a21708665974a42d02ea1a22e57819cdacb639a93c3.png)
+[Contexto 3](../../assets/originals/0538113a2a6431054110b156eacd04c4b6a29f8b4d7adcde0969818e7e2b904c.png)
+[Contexto 4](../../assets/originals/364bc76a9e504df916556f362c18e88ca427d9993684f643a9de0f9edfb18dd1.png)
+[Contexto 5](../../assets/originals/99ba4601143856ba24a38e2b6b8dab5e8fc035335fee4b1d90463e00ce7c5009.png)
+[Contexto 6](../../assets/originals/16bafeea7894da23522ffafb771d75a9f6dea4e406e180fff6ad538073758885.png)
+[Contexto 7](../../assets/originals/9340f32b25a4752583132868b0779a9e1ecd5d8e7aa1b4e7965e1ea759aeefdd.png)
+[Contexto 8](../../assets/originals/2294cdb7bd43e5e9a00bb0d2fff31929839b205b7ee13d4b7073a827dbb432aa.png)
+
