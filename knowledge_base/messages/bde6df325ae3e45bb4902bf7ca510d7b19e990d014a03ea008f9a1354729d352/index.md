@@ -8808,3 +8808,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8df19087c2344eb7c99f4fa554aedfd6d8133f493ba2b062152c01af527b83a8.png)
 [Contexto 8](../../assets/originals/333243c3fb8343a95406cce7ae74677d8c942c0943c73543f018fe13027dbd04.png)
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/f574d96ed5f694923570c52b51864c5853d6e0badceb3e0fb891e1da3891989d.png)
+
+```text
+luckmorais, [2026.12.30 11:30]
+Saque recebido, obrigado TIMi. E obrigado James
+
+Violeta, [2026.12.30 11:30]
+[ Foto ]
+
+Violeta, [2026.12.30 11:30]
+retirada bem sucedida
+
+luckmorais, [2026.12.30 11:31]
+Levantamento com Sucesso, obrigado TIMi e meu Gestor James!!!
+
+Mona, [2026.12.30 11:31]
+Bom dia
+
+Silva, [2026.12.30 11:31]
+bom dia
+
+Isabel, [2026.12.30 11:32]
+muito obrigada
+
+Marcelo Santos, [2026.12.30 11:33]
+Olá a todos
+
+Josi, [2026.12.30 11:33]
+Boa tarde
+
+Jeca, [2026.12.30 11:33]
+bom dia.
+
+Fraldas, [2026.12.30 11:33]
+Bom dia
+
+Alverio Vilanova, [2026.12.30 11:33]
+Bom dia
+
+Lucas Passos, [2026.12.30 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/333243c3fb8343a95406cce7ae74677d8c942c0943c73543f018fe13027dbd04.png)
+[Contexto 2](../../assets/originals/ff7f87973e789834e658e01e8c9e534061a4eac86e93358c4345cf8e5fac740b.png)
+[Contexto 3](../../assets/originals/6897499238a6fb95dbc4a9e2ff570f437bd4be20d5841b0516162f7b1be45bd7.png)
+[Contexto 4](../../assets/originals/a3466ac4c95d46dac8aa6ed100b3370187b4e00aa2b7c206168d2db2b7178378.png)
+[Contexto 5](../../assets/originals/69d9c71f783dc9959b0d1bcfc519ce0dee28c55d871a9e50de12350bc308dc8b.png)
+[Contexto 6](../../assets/originals/6dc5be63783c73f1a2f57c692ef2b8c23c50bdf39bbb3a7f3d5dfa7fea1b1fa1.png)
+[Contexto 7](../../assets/originals/3784e74131e6a4cca023f75e4af1d94b8d0514273a3e1719003083df71bdc9d0.png)
+[Contexto 8](../../assets/originals/f574d96ed5f694923570c52b51864c5853d6e0badceb3e0fb891e1da3891989d.png)
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/393ab097c10f0fa670594ef38523574aab7c9620b08bf51042db793e19102cd2.png)
+
+```text
+Numi, [2026.12.30 11:28]
+Olá a todos, sou o Nuno e hoje consegui recrutar com sucesso o meu 2.º novo membro.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência do convite: 10
+Comissão de convite obtida desta vez: 56 dólares
+Recompensa do sorteio: 100 dólares
+
+Rendimento total: 56 + 10 + 100 = 166 USDT
+
+Obrigado à minha convidadora Mónica, ao meu gestor Theodore e à empresa TIMI.
+
+Joelma, [2026.12.30 11:28]
+Bom dia!
+
+Wilson, [2026.12.30 11:29]
+Bom dia!
+
+luckmorais, [2026.12.30 11:29]
+[ Foto ]
+
+Joelma, [2026.12.30 11:30]
+👏🏻👏🏻👏🏻
+
+luckmorais, [2026.12.30 11:30]
+Saque recebido, obrigado TIMi. E obrigado James
+
+Violeta, [2026.12.30 11:30]
+[ Foto ]
+
+Violeta, [2026.12.30 11:30]
+retirada bem sucedida
+
+luckmorais, [2026.12.30 11:31]
+Levantamento com Sucesso, obrigado TIMi e meu Gestor James!!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f574d96ed5f694923570c52b51864c5853d6e0badceb3e0fb891e1da3891989d.png)
+[Contexto 2](../../assets/originals/4793493d4ff2b0e80d34504422098c51bc69865fe42a3a9dc02e73eb860c2764.png)
+[Contexto 3](../../assets/originals/6ab73bd62a80a3b89dfaa6953f0834a346af2c35f8e3bc42cb179cdddcbc95fa.png)
+[Contexto 4](../../assets/originals/618d98dc8c298c3986da93eda220915c0a42348c2c29adf3b59052489695a971.png)
+[Contexto 5](../../assets/originals/eebdccaa58dc82e7c68a0c8e1aa403aee7420930940b76dcf536dbaa9d9a53b7.png)
+[Contexto 6](../../assets/originals/0707d4da69af2573f6af7f580cd72f12ffd97f2feab3c60139156aef617fb61e.png)
+[Contexto 7](../../assets/originals/db6a4b05517be98c56e125dd459fad54901210a8513ccb3b694e9c8ce25b23aa.png)
+[Contexto 8](../../assets/originals/393ab097c10f0fa670594ef38523574aab7c9620b08bf51042db793e19102cd2.png)
+
