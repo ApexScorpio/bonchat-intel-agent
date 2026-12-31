@@ -127,3 +127,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/63e0f12d6d86ae8c9780598d1e5cf8bc9ce2faf342d2de8a7a82e16ad9ce8907.png)
 [Contexto 8](../../assets/originals/709b984154df7ef6f2cd370aa50b38fba7419daa3ef11fa7de0c431013f05385.png)
 
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/95a06bcea13126815d401fa199beacd2c0db4fb10392c9a90de4368b02433665.png)
+
+```text
+TIMI, [2026.12.30 17:58]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+TIMI, [2026.12.30 21:10]
+[ Vídeo ]
+
+TIMI, [2026.12.30 21:10]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:37]
+[ Foto ]
+
+TIMI, [2026.12.30 22:38]
+Restaurante El Shaday
+
+Nome: Restaurante El Shaday / TIMI N.º 1271
+
+Link do Google: https://share.google/4M2DOnS15qMjTmYXL
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+Restaurante El Shaday
+
+Nome: Restaurante El Shaday / TIMI N.º 1271
+
+Link do Google: https://share.google/4M2DOnS15qMjTmYXL
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+[ Foto ]
+
+TIMI, [2026.12.30 22:38]
+Loja do Allan
+
+Nome: Loja do Allan TIMI N.º 1229
+
+Link do Google: https://maps.app.goo.gl/Vw8Swv4j1DaiF44X7?g_st=ic
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:39]
+Barbearia do Matheusinho
+
+Nome: Barbearia do Matheusinho - TIMI 1129
+
+Link do Google: https://maps.app.goo.gl/EnjghxPoV7mqJwSb8?g_st=ac
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:39]
+[ Foto ]
+
+TIMI, [2026.12.30 22:39]
+Lotaria
+
+Nome: Timi-No 1131 banca de todos
+
+Endereço Google: https://maps.app.goo.gl/uVAAWYs6SxfyqF987?g_st=iw
+
+Região: Brasil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/709b984154df7ef6f2cd370aa50b38fba7419daa3ef11fa7de0c431013f05385.png)
+[Contexto 2](../../assets/originals/7d7c6c531fa337a9a40f8a3b3165d6b405a765b7bed90f244ffb2b1fa4ac61e3.png)
+[Contexto 3](../../assets/originals/9268dd0adcb341d5526347d5266bfac3fe1cdb23acdeaa29208ea399d3e7b68d.png)
+[Contexto 4](../../assets/originals/236e3f848079878c80a0753298169f878cce81a0b7abc5e16b51c30cb817dceb.png)
+[Contexto 5](../../assets/originals/5f8ca1ccd317091ef5a11e54d81d5819f598cb16cfa806d0b99c8d42d5d494b2.png)
+[Contexto 6](../../assets/originals/d2ae75681aeba88d9689fc1f95b2613e0ab1e563dae2759eb62ac853fd89e700.png)
+[Contexto 7](../../assets/originals/c6525a78d05d088aa7c1c14310b60dd563c3e253030774f705bf7bbf34e91050.png)
+[Contexto 8](../../assets/originals/95a06bcea13126815d401fa199beacd2c0db4fb10392c9a90de4368b02433665.png)
+
