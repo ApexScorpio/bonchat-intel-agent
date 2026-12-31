@@ -3765,3 +3765,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57c81543fa23a1b8eb66fbe85ebd41db575ed21a915cef7dc49f158dc201a82a.png)
 [Contexto 8](../../assets/originals/cf8db0c02fca3806518ef61e064b78f727af40a5660342d508e5e649888008a0.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/82eaad01dcb9c2239c39460b896fbba976e38ff1c4eb5e672d4563ac5545dcaa.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:41]
+🏆 JUNTOS PELO RECONHECIMENTO DE ALEXEY — MELHOR GESTOR DO ANO! 🏆
+
+Caros parceiros,
+
+Hoje queremos unir as nossas vozes para apoiar alguém que merece todo o nosso reconhecimento: Alexey! ✨
+
+Uma grande liderança constrói-se com dedicação, responsabilidade, compromisso, perseverança e, acima de tudo, com a capacidade de motivar e caminhar ao lado de uma equipa. É por isso que acreditamos que o trabalho, a determinação e o empenho de Alexey merecem ser reconhecidos.
+
+Mais do que um prémio, esta conquista representa o valor de uma caminhada, o esforço colocado em cada desafio e a importância de nunca desistir dos objetivos. Cada passo dado, cada dificuldade ultrapassada e cada conquista alcançada fazem parte de uma história que merece ser valorizada.
+
+Hoje, queremos demonstrar que o reconhecimento também se constrói através da união. Somos parceiros, somos equipa e acreditamos que, quando trabalhamos juntos e apoiamos aqueles que fazem a diferença, conseguimos alcançar grandes objetivos.
+
+Alexey, tens o nosso apoio, a nossa confiança e a nossa força! Que esta caminhada seja marcada por ainda mais conquistas e que o teu nome possa brilhar entre os grandes reconhecimentos da TIMI.
+
+Vamos mostrar que uma equipa unida tem uma voz forte!
+
+🌟 Acreditamos em Alexey!
+🏆 Apoiamos Alexey!
+💚 Juntos pelo prémio de Melhor Gestor do Ano!
+
+Porque as grandes conquistas não são construídas sozinhas. São construídas com união, confiança, dedicação e espírito de equipa.
+
+CAROS PARCEIROS, JUNTOS VAMOS DIZER SEMPRE: ALEXEY MERECE O NOSSO APOIO!
+
+💚 TIMI — TOGETHER WE WIN! 💚
+
+Tamires Lorrany, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Joelma, [2026.12.30 21:41]
+[ Foto ]
+
+Victor Dos Santos, [2026.12.30 21:41]
+boa noite
+
+Thailla, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Ana Paula, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Tamires Lorrany, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sonia, [2026.12.30 21:41]
+Força Theodore. ☺️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15aa23d68d111185a357aa0a25ab8f600404e36b097d8abb591a6150ecd8e9aa.png)
+[Contexto 2](../../assets/originals/39eba2401e82e4b8602c924248cedbaa691527d1f812d60cba22e07453a271eb.png)
+[Contexto 3](../../assets/originals/5641781f721d3f7ba7448d1ea17af6e72f7fa65cd6204750d0e992a4b26afc55.png)
+[Contexto 4](../../assets/originals/3d45b1131787be374cd5dc8d8d597e2ad063b68fe8c0f033a7632c6dbc62c378.png)
+[Contexto 5](../../assets/originals/dddaeff187c474aae0ddaeb243a7d5689e19ec20db55fdd2252a022f6e5ed1fb.png)
+[Contexto 6](../../assets/originals/156ed5648fc4669276f23f2d37092f23dbae44c1533410a7deecd063a22e9591.png)
+[Contexto 7](../../assets/originals/f0255024ffe96ab3254dcd83176cdd87d14f9eb89ab7306e6d48d9f2ccd2e9b1.png)
+[Contexto 8](../../assets/originals/82eaad01dcb9c2239c39460b896fbba976e38ff1c4eb5e672d4563ac5545dcaa.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/2f096b4b5cd9fbeac465e03412af8bae8398f73833e397305c2cfec62ff10d9f.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:40]
+[ Foto ]
+
+Rosa, [2026.12.30 21:40]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Heloisa, [2026.12.30 21:40]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Thailla, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Victória Alves ✨, [2026.12.30 21:41]
+🏆 JUNTOS PELO RECONHECIMENTO DE ALEXEY — MELHOR GESTOR DO ANO! 🏆
+
+Caros parceiros,
+
+Hoje queremos unir as nossas vozes para apoiar alguém que merece todo o nosso reconhecimento: Alexey! ✨
+
+Uma grande liderança constrói-se com dedicação, responsabilidade, compromisso, perseverança e, acima de tudo, com a capacidade de motivar e caminhar ao lado de uma equipa. É por isso que acreditamos que o trabalho, a determinação e o empenho de Alexey merecem ser reconhecidos.
+
+Mais do que um prémio, esta conquista representa o valor de uma caminhada, o esforço colocado em cada desafio e a importância de nunca desistir dos objetivos. Cada passo dado, cada dificuldade ultrapassada e cada conquista alcançada fazem parte de uma história que merece ser valorizada.
+
+Hoje, queremos demonstrar que o reconhecimento também se constrói através da união. Somos parceiros, somos equipa e acreditamos que, quando trabalhamos juntos e apoiamos aqueles que fazem a diferença, conseguimos alcançar grandes objetivos.
+
+Alexey, tens o nosso apoio, a nossa confiança e a nossa força! Que esta caminhada seja marcada por ainda mais conquistas e que o teu nome possa brilhar entre os grandes reconhecimentos da TIMI.
+
+Vamos mostrar que uma equipa unida tem uma voz forte!
+
+🌟 Acreditamos em Alexey!
+🏆 Apoiamos Alexey!
+💚 Juntos pelo prémio de Melhor Gestor do Ano!
+
+Porque as grandes conquistas não são construídas sozinhas. São construídas com união, confiança, dedicação e espírito de equipa.
+
+CAROS PARCEIROS, JUNTOS VAMOS DIZER SEMPRE: ALEXEY MERECE O NOSSO APOIO!
+
+💚 TIMI — TOGETHER WE WIN! 💚
+
+Tamires Lorrany, [2026.12.30 21:41]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82eaad01dcb9c2239c39460b896fbba976e38ff1c4eb5e672d4563ac5545dcaa.png)
+[Contexto 2](../../assets/originals/8405747f818ecccaf8e854c438c58ebabf4572cb877fc8a30724e289298617e7.png)
+[Contexto 3](../../assets/originals/c66694f0b494e065161a7c0f130a38d1881d58ea1f2fc93ef7ee6d9e7838bf43.png)
+[Contexto 4](../../assets/originals/6bc7e5712243b862ff76afc9dd1b9d832df4a1b202e05af53d77dffa59a34fa6.png)
+[Contexto 5](../../assets/originals/c6ba0db49d5546f67644754c18bc6cb30c9c3ab9e29d65e9f5c335fe32811c5b.png)
+[Contexto 6](../../assets/originals/95d1d7e2365f40c42d6140d95a0410925a3f5bff0d71b794498efcd71035abf5.png)
+[Contexto 7](../../assets/originals/c013c32ddfb959c459f069f55bbd66ec6fa5861c94ecdcac6e8e135cfa6f9f19.png)
+[Contexto 8](../../assets/originals/3a1639bc3e345bae567879d25754021907fccc13025ad52e1799fa894fd52b7c.png)
+[Contexto 9](../../assets/originals/2f096b4b5cd9fbeac465e03412af8bae8398f73833e397305c2cfec62ff10d9f.png)
+
