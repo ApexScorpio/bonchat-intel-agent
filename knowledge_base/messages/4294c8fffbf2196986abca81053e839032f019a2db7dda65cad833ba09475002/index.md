@@ -6638,3 +6638,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b0265bc99a41801d1a10f7b85fe09a0f09aa13c9ab2b79859a1ddd9d3ad2c2f3.png)
 [Contexto 8](../../assets/originals/daf37a048fc0bc9b2c1182d156ca90eb59d7fc82f304dde6d3eee41e2b6988bc.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/619731c880ced40a51e4f803583670036b421d2337fe4be214882e0734318c1b.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Martins, [2026.12.30 20:51]
+boas
+
+isaque fernandes, [2026.12.30 20:52]
+Olá 
+boa noite
+
+cintia cortes, [2026.12.30 20:52]
+Boa noite
+
+thays maya, [2026.12.30 20:52]
+Olá boa noite
+
+Rodrigo Carvalho, [2026.12.30 20:52]
+Venham visitar e tirar fotos em Mais um outdoor da TIMI
+
+Bruna Mendes, [2026.12.30 20:52]
+Olá
+
+Rafael, [2026.12.30 20:52]
+Boa noite
+
+Nataliya, [2026.12.30 20:52]
+Boa noite!
+Presente
+
+Pedro Azevedo, [2026.12.30 20:52]
+boa noite
+
+Neuza Alexandra, [2026.12.30 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/daf37a048fc0bc9b2c1182d156ca90eb59d7fc82f304dde6d3eee41e2b6988bc.png)
+[Contexto 2](../../assets/originals/899f1cb76c6e20fb925e5c3e8d4381b285a5a13903efaba5af0058ea85a1cabf.png)
+[Contexto 3](../../assets/originals/96893efe5285265e2750d8caa1bb24d7a11461d7d8fe1b681b256db4bbe02076.png)
+[Contexto 4](../../assets/originals/68431cf30271073a13f7e75cc0968ff29da9fa816d17038321f8c694e2aee9f9.png)
+[Contexto 5](../../assets/originals/091c12eaf19a7257f4dec14b894c7a422cf3b3819109a332d810f373567d76dd.png)
+[Contexto 6](../../assets/originals/c78a7c346fea6672d6ee291a3ffa2c835ccf46131523a33c50ef8ba64fff50b9.png)
+[Contexto 7](../../assets/originals/90029a8b94041a512e11374b3031e4f93319d5ef9b054e2e03116e55c4e5e9a2.png)
+[Contexto 8](../../assets/originals/619731c880ced40a51e4f803583670036b421d2337fe4be214882e0734318c1b.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/48dab515471697a1eda78c3daf76386a3c762eb1008b74e8815813e950f6f3c1.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/caf7b79bba3568291dd04fdec4d923bd0344a0c8c2f649975e65f5e9e87cc2cb.png)
+[Contexto 2](../../assets/originals/6277c0ca30f4a47a53f66e989801cbb87554c1282830940734435addf3a4ea1e.png)
+[Contexto 3](../../assets/originals/23c3df6cd6b987c12dc0b8fd67a403749a96e54ebfb8fa7b122750c48389edb5.png)
+[Contexto 4](../../assets/originals/b5d0b7a0a804389e2dfdef732228c66551849748cf8f19461588e16ec82b6a04.png)
+[Contexto 5](../../assets/originals/3998e9be46447b3529e03ab2a502c56d90da7721378d605280ca1b378946a22e.png)
+[Contexto 6](../../assets/originals/57570222b4761acb25005d2ac4d2cd69ba744dff1cac20d49aab089a8739579b.png)
+[Contexto 7](../../assets/originals/41ae0b247012a6247bc6c00250a733bd821c9184192377a62b60fa55f82e0de5.png)
+[Contexto 8](../../assets/originals/48dab515471697a1eda78c3daf76386a3c762eb1008b74e8815813e950f6f3c1.png)
+
