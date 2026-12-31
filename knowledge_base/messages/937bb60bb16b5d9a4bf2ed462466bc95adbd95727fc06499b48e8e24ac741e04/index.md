@@ -1692,3 +1692,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/632a0d2a5e7ab0e46c51afe31692827770dba6b8aa68d39bdc2d4b4c02da2a8f.png)
 [Contexto 8](../../assets/originals/498cff2011b116a68c4e078335e9f47146889242cf7c5502197745fc153ccf97.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/dbda464a53d298446e9ae6926c085947b02980781b14c8e882f45ef66dada4cf.png)
+
+```text
+Aline, [2026.12.30 17:25]
+[ Vídeo ]
+
+Jessé, [2026.12.30 17:35]
+parabéns, tudo muito lindo 👏👏👏
+
+empty, [2026.12.30 17:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:41]
+[ Vídeo ]
+
+empty, [2026.12.30 18:50]
+2027 vai ser melhor
+
+empty, [2026.12.30 18:51]
+amiga🙏🙏🙏 juntos somos mas fortes 💞💞
+
+empty, [2026.12.30 18:56]
+[ Foto ]
+
+empty, [2026.12.30 18:56]
+[ Foto ]
+
+empty, [2026.12.30 18:56]
+Saque da TIMI MALL recebido hoje.
+Obrigada James, TIMI MALL e TIMI.
+
+nei, [2026.12.30 18:59]
+È sério ? África aonde ?
+
+Elaine, [2026.12.30 19:12]
+[ Foto ]
+
+empty, [2026.12.30 19:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/498cff2011b116a68c4e078335e9f47146889242cf7c5502197745fc153ccf97.png)
+[Contexto 2](../../assets/originals/314e1d949a90792777c4018c4c7ea3f62ca571ab7329a0f2baff5beb9d346079.png)
+[Contexto 3](../../assets/originals/7b1f64f46115979fef9161dca13191f3c985dfbc0273eef26d404e7bb36a8f7f.png)
+[Contexto 4](../../assets/originals/1427dfad584ba532e86e8eba88de9d0c810243d0ec2cd035006841d2211f55b7.png)
+[Contexto 5](../../assets/originals/f335e80360eae89c9310bdea675a8990dfe8196df1a0b921e33741f308ece5a8.png)
+[Contexto 6](../../assets/originals/d98fee7500cb7c6e3fce3b7dcc1b8e37d10a15dd64e50d087414fc89ef7f214b.png)
+[Contexto 7](../../assets/originals/ce50976fd4490510c85a4fe7c40763ff2917693169ad333fa09599be6ed4124d.png)
+[Contexto 8](../../assets/originals/dbda464a53d298446e9ae6926c085947b02980781b14c8e882f45ef66dada4cf.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/de4139183e5fc963858d32af90f93a4882a5453f2194d4fc3d273619fa7fe579.png)
+
+```text
+TIMI, [2026.12.30 16:57]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+Raquel Raimundo, [2026.12.30 17:10]
+[ Vídeo ]
+
+empty, [2026.12.30 17:18]
+Muitos parabéns Raquel Raimundo 
+
+O mundo seria muito melhor se houvesse mais pessoas como tu!!!
+
+És a única da TIMI a promover ajudas humanitárias deste género, isso vale ouro!!
+
+Muitos parabéns outra vez e que Deus te possa dar em dobro
+
+Emilia Verão, [2026.12.30 17:20]
+Lindoooo
+
+empty, [2026.12.30 17:21]
+Boa tarde a todos
+
+Aline, [2026.12.30 17:25]
+[ Foto ]
+
+Aline, [2026.12.30 17:25]
+[ Foto ]
+
+Aline, [2026.12.30 17:25]
+[ Vídeo ]
+
+Aline, [2026.12.30 17:25]
+[ Vídeo ]
+
+Aline, [2026.12.30 17:25]
+[ Vídeo ]
+
+Jessé, [2026.12.30 17:35]
+parabéns, tudo muito lindo 👏👏👏
+
+empty, [2026.12.30 17:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:41]
+[ Vídeo ]
+
+empty, [2026.12.30 18:50]
+2027 vai ser melhor
+
+empty, [2026.12.30 18:51]
+amiga🙏🙏🙏 juntos somos mas fortes 💞💞
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbda464a53d298446e9ae6926c085947b02980781b14c8e882f45ef66dada4cf.png)
+[Contexto 2](../../assets/originals/84be8ef53846c72e986bd688e3f6c2daac7be9df904b967de5fd1b87d3ddbdbf.png)
+[Contexto 3](../../assets/originals/94085026e4515ececdc39a22a9fda16d38486659d0cd5d5a6ba3912556430284.png)
+[Contexto 4](../../assets/originals/30f9a064b762b139179c22378107b1f5f3c3085a7f498a60d03892f8d7df08b7.png)
+[Contexto 5](../../assets/originals/1f8232870eaea1fa4d79ff6fa2041757ae38840f62a2e782621bb9faa5ed0ee4.png)
+[Contexto 6](../../assets/originals/fdf816479a19f412b2bf91ebda260e5fdf79da7344708d0298453b63104245e3.png)
+[Contexto 7](../../assets/originals/2336916fa3bdcad5ef7d9b92ec8769ddf7f96bf85bb66bb5e2f4d0f144b01c1e.png)
+[Contexto 8](../../assets/originals/de4139183e5fc963858d32af90f93a4882a5453f2194d4fc3d273619fa7fe579.png)
+
