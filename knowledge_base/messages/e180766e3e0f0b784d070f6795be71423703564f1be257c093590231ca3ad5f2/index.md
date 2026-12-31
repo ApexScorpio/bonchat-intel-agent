@@ -1466,3 +1466,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c26ed67f68ff3fd3b2920bae76b9117b922edbd60c829bc4790a5e707bc33301.png)
 [Contexto 8](../../assets/originals/863e13d83be0da8fcfaaac7e670eefc1a36eab613cce71e670def149ea548070.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+
+```text
+kelsonn, [2026.12.30 22:12]
+[ Foto ]
+
+Francisca, [2026.12.30 22:12]
+[ Foto ]
+
+Fernando, [2026.12.30 22:13]
+😎 Gratidão Francisca!
+
+Aline, [2026.12.30 22:13]
+💪💪💪💪💪🙏🙏🙏🙏🙏
+
+Yolanda, [2026.12.30 22:13]
+sou da equipa do Gestor Theodore 
+ao despedir de 2026entrarei em 2027 com a máxima força, confiança e determinação para alcançar o Sucesso
+
+Cláudia, [2026.12.30 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39b09ab00361b1576b5e6b6f7d3e2acf372931408fca14936f767b53e2a790c1.png)
+[Contexto 2](../../assets/originals/e4707e9891a5c82186c41e65bd0423c86e8dd5a25ca9b7490ddb34e24af5054e.png)
+[Contexto 3](../../assets/originals/c7ea77462fc73dfc7eb8c1d601bccf1c1f33f397818e466d63da4d674e7196db.png)
+[Contexto 4](../../assets/originals/d2977e76c2d63facc03d183a62d940a224846b018903939aef792f2810ebaa78.png)
+[Contexto 5](../../assets/originals/1a08d66b6eba5e507d70f9e966fdb055bbef846083d454de293aa7ff53963efb.png)
+[Contexto 6](../../assets/originals/477b725038a9fa3e8560d7525ef68cb07d52405c0360d9868cacf41cb6b2a504.png)
+[Contexto 7](../../assets/originals/8dd290b5edae0bb71426e215e8cfe9cc353b064274c6cfd756f717e5f484afae.png)
+[Contexto 8](../../assets/originals/00446a1f9a40839f22f8a5e7ae3e55ad0ab10ef8e99e9c5c1463cfe944c6f26e.png)
+[Contexto 9](../../assets/originals/51d5c7852e03958ba5732767628511b28d9b5027089ec912824ada05a5ab3ca8.png)
+[Contexto 10](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+
+```text
+Marcelo C, [2026.12.30 22:11]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Aynara, [2026.12.30 22:11]
+Olá timi
+
+Aynara, [2026.12.30 22:11]
+presente
+
+PMoraes, [2026.12.30 22:12]
+Estas mensagens SPAM é pior que BOM DIA e BOA NOITE! Paciência!!!
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+
+Yolanda, [2026.12.30 22:12]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 22:12]
+Feliz ao
+
+kelsonn, [2026.12.30 22:12]
+[ Foto ]
+
+Francisca, [2026.12.30 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd5a54b7cbd01c823f1f7be3d835f7b59e931cd1eb5c4af38946c3121747fc45.png)
+[Contexto 2](../../assets/originals/f705a1b52cf539cb791757129a1fc5f06503289f09dff1741ab0ed5e9e51e23b.png)
+[Contexto 3](../../assets/originals/932a46ce73725e96ea8d5300d67e3d90e9fa9f9be36a6a222c6a6eac7ae76480.png)
+[Contexto 4](../../assets/originals/15e8672dd2116cbfa6248bee67a4f0c8cd4e778f553068e712937e76edbc85f9.png)
+[Contexto 5](../../assets/originals/f8be0d46f535a9a80605dce14bf44fde2a3ec7c5af02ae9bb797b5dfcd9a950f.png)
+[Contexto 6](../../assets/originals/01dcd2318ab2df4f6082ef61b541461ecf0bb55872638541eaff32f2a3d164c0.png)
+[Contexto 7](../../assets/originals/b43e1d3f027ddb854fc45bfca4a6a3604bc9b22d9476f3759ea080078e818c89.png)
+[Contexto 8](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+
