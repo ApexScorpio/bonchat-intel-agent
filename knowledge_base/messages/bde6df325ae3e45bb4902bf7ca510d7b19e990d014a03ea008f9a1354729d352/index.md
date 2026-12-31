@@ -5207,3 +5207,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef8a756db9c9cdf12afff29eac499f251580df57dae9e668e88ed6d304703ff7.png)
 [Contexto 8](../../assets/originals/7e5b5ed7f02bc86c043ebf50805b5c391c112c96be22fe10ba0297cc6ded7a1d.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/0afc098a23f63ee48105ef01822d687531627e7a67a404b7e93061b8dbacbc07.png)
+
+```text
+Anaisa Clementina, [2026.12.30 21:36]
+[ Foto ]
+
+nunes, [2026.12.30 21:36]
+yo
+
+Victória Alves ✨, [2026.12.30 21:36]
+[ Foto ]
+
+Joelma, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Domingos Sardinha, [2026.12.30 21:36]
+feliz ano novo timi
+
+PapaiRafa, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ricardo, [2026.12.30 21:36]
+[ Foto ]
+
+Íris Fernandes, [2026.12.30 21:36]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Joana Assistente, [2026.12.30 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e5b5ed7f02bc86c043ebf50805b5c391c112c96be22fe10ba0297cc6ded7a1d.png)
+[Contexto 2](../../assets/originals/79aa407ccd8a060901d520db57e6c0bf63e792205b16c53260ed8e100e4cb373.png)
+[Contexto 3](../../assets/originals/57a703840e051206c2648fc8670fd0d3760974219ac250ce949e420b29580d53.png)
+[Contexto 4](../../assets/originals/85560f8b933f8b5017976504f7383d531a7a6d780861327e70057ac3b95d08e8.png)
+[Contexto 5](../../assets/originals/11ef9844882243a8d24908981153e2e290733eb2dfba1abcd978dcda9014d592.png)
+[Contexto 6](../../assets/originals/aaaafcd027c664ba6262b2a5254dbbf752e3cc78abc36c4d36421e959adaa83b.png)
+[Contexto 7](../../assets/originals/8d3d0b023ec98c3ab0567c4710b6a645c9945eae0bf5c3913b13209cc8d9353a.png)
+[Contexto 8](../../assets/originals/0afc098a23f63ee48105ef01822d687531627e7a67a404b7e93061b8dbacbc07.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/78656a9735ce03fd892171c98033e51ccb9e61d1bd4a5cea6e9b562f319cb208.png)
+
+```text
+Anaisa Clementina, [2026.12.30 21:36]
+Faço parte da equipa de Theodore. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Leonardo, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+carla, [2026.12.30 21:36]
+[ Foto ]
+
+Lfranca, [2026.12.30 21:36]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+christiane, [2026.12.30 21:36]
+Faço parte da equipa. Faço parte da equipa de Theodore. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Anaisa Clementina, [2026.12.30 21:36]
+[ Foto ]
+
+nunes, [2026.12.30 21:36]
+yo
+
+Victória Alves ✨, [2026.12.30 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60a3dfbc87ff1629b04315d90465ae32a665cce60af01100db2738573093b983.png)
+[Contexto 2](../../assets/originals/55d2ff6770c736dff3543ccdf9af17af894e0f41ee185d2fe484f8e1f2131c19.png)
+[Contexto 3](../../assets/originals/09003070192d4cdba2d985e34a9db581e6bdcd30286106f9a81205d659c8b291.png)
+[Contexto 4](../../assets/originals/53d34384faf7d54baa73e3764f64a49ac4d37928c28f060b8ae3a718550096ca.png)
+[Contexto 5](../../assets/originals/23240bc9ff0a0d25c2188a6715c706a5fa8f153390330b3c4188c9df499562f6.png)
+[Contexto 6](../../assets/originals/88e398bddf7c5c2f10b8f3f41afb30388d868f41bd0569c34e8433720d83426b.png)
+[Contexto 7](../../assets/originals/a73e58c5a1b5e9cb1807d313add98695f6e053bc18a2a3891e2f792f26192454.png)
+[Contexto 8](../../assets/originals/78656a9735ce03fd892171c98033e51ccb9e61d1bd4a5cea6e9b562f319cb208.png)
+
