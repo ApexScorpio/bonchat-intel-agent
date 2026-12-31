@@ -8603,3 +8603,111 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/18b3a8d227a009050c7ba778f22dd17e5f436b0bd7ea23d5e77695f0cc4385d9.png)
 [Contexto 9](../../assets/originals/efb5b4c0d933a454aa0489dc7fad4a762a37a0522470a8d7d46d5651478a9469.png)
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/93226a8458585c253812a0f6376a2125d4d64e505039687f6ff42dec093259d8.png)
+
+```text
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Silva, [2026.12.30 11:36]
+boas festas
+
+Marco Valente, [2026.12.30 11:37]
+[ Arquivo : Screenshot_20261230_112849_TIMI.jpg ]
+
+Marco Valente, [2026.12.30 11:37]
+[ Arquivo : Screenshot_20261230_113333_OKX.jpg ]
+
+Marco Valente, [2026.12.30 11:37]
+segunda retirada com sucesso 😃
+
+Santiago, [2026.12.30 11:38]
+Bom dia
+
+priscylla, [2026.12.30 11:38]
+[ Foto ]
+
+Erick, [2026.12.30 11:38]
+Obrigado pela reunião
+
+godoi, [2026.12.30 11:38]
+Bom dia
+
+Fraldas, [2026.12.30 11:39]
+bom dia
+
+gabi, [2026.12.30 11:40]
+Bom día
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa8fd8cfd40837d18703ab6d9278b7850efaf76b43e425c68fe90e16e19c1705.png)
+[Contexto 2](../../assets/originals/58f22fae0badbd497159db23808c0d75e2fb45370db74bd3f8156f1a327e3629.png)
+[Contexto 3](../../assets/originals/406c45a053af9edcf22834f43a6b9a60fac8e8624ec7c383d39626bdad19491d.png)
+[Contexto 4](../../assets/originals/8f4ba2994658fed1774d23b0ff4b65bc217193416dfe58656c35a61111de9cb2.png)
+[Contexto 5](../../assets/originals/ebe276bde77f96497ed499998467b295e993e9a264804703bab2f1e8ca6c9565.png)
+[Contexto 6](../../assets/originals/d2b8ac6c1117c608c7ea66934d4b166ed099177a160d25255233e67074cfd4ee.png)
+[Contexto 7](../../assets/originals/ec3ee0a81eb73f181261f924b7d1ca938c98d832916fd7b56fcc31cb59b07a70.png)
+[Contexto 8](../../assets/originals/93226a8458585c253812a0f6376a2125d4d64e505039687f6ff42dec093259d8.png)
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/53550080a713b1b79515a673a60886d92c7c36bae9cdcf3dd1c2150c08aa5d7d.png)
+
+```text
+Stéphanie, [2026.12.30 11:35]
+Eu Stephanie apresento a minha candidatura a este desafio.
+
+Número atual de membros da equipa: 6 pessoas.
+
+Período do desafio: de 30 de dezembro a 31 de janeiro.
+
+Objetivo: aumentar a equipa em 44 parceiros no prazo de 30 dias, atingindo um total de 50 membros.
+
+Recompensa solicitada: um iPhone 18.
+
+Délia Álvares, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Silva, [2026.12.30 11:36]
+boas festas
+
+Marco Valente, [2026.12.30 11:37]
+[ Arquivo : Screenshot_20261230_112849_TIMI.jpg ]
+
+Marco Valente, [2026.12.30 11:37]
+[ Arquivo : Screenshot_20261230_113333_OKX.jpg ]
+
+Marco Valente, [2026.12.30 11:37]
+segunda retirada com sucesso 😃
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93226a8458585c253812a0f6376a2125d4d64e505039687f6ff42dec093259d8.png)
+[Contexto 2](../../assets/originals/b7b97554b208a621e3198e033a385c54a07fbfa9df596b59d18fe4b7c775244c.png)
+[Contexto 3](../../assets/originals/b2830890b86556371469ad6e7e39b5ea215b5e304579163a882752cbb5968c4d.png)
+[Contexto 4](../../assets/originals/1a8b842fb65b8168cc5be22edaa9a04197840977411ef6b7ea14d67861e4fc92.png)
+[Contexto 5](../../assets/originals/d344e2f4efdde989858ba048e19c4ec81d1823cd0a62aca9cf656dded6d46714.png)
+[Contexto 6](../../assets/originals/f8736870b068b27c5752519c278dc0d34e7fdda0ad54367c474d4f1ff764e5f1.png)
+[Contexto 7](../../assets/originals/3a02ff786d3a094315b38513856950a78cabfa96495616f7988a7d49d46eee34.png)
+[Contexto 8](../../assets/originals/53550080a713b1b79515a673a60886d92c7c36bae9cdcf3dd1c2150c08aa5d7d.png)
+
