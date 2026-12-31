@@ -2607,3 +2607,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfb2d1c28b469f902f65344472f8bb487e60a79eb65002fffcfc71a1fee21ba7.png)
 [Contexto 8](../../assets/originals/1ba7fb34c98063540a4021e4a67fcb61070709d0ab218e688f861fd8ec50f3b2.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+
+```text
+Xavier, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Miguel Silva, [2026.12.30 21:49]
+[ Foto ]
+
+Queieoz, [2026.12.30 21:49]
+Faço parte da equipe do Theodore
+
+Tamires Lorrany, [2026.12.30 21:49]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Carlos Coimbra, [2026.12.30 21:49]
+Faço parte da equipa do James Vick. Ao despedir me de 2026 entrarei em 2027 com a máxima força, confiança determinação para alcançar o sucesso.
+
+Eduardo, [2026.12.30 21:49]
+[ Foto ]
+
+Graziele, [2026.12.30 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/958e8f27ddcdc5e8b505019ca60d90b62c9db9ece3a4e9e667161b417dadce94.png)
+[Contexto 2](../../assets/originals/9730346300b3e6bf828ef84928ef67ebb42309e9e6f8541d86f3fba9a0a9fdd1.png)
+[Contexto 3](../../assets/originals/252e5e6a8cc873b4eee45fad5c181c2704615046834cc99fb2382d6eff0c9367.png)
+[Contexto 4](../../assets/originals/8adc1ebd3702dd26d66b93cc3df95795395a8fed54c12ad115aea45f9d27b804.png)
+[Contexto 5](../../assets/originals/a0e92425da9489afeb506c5811a64fe111f4c4434a95db30dd63c6de7a2bee25.png)
+[Contexto 6](../../assets/originals/3e3cabfff469b480b5cfb692081790851ea17a2f015d076780e8620fa1b4011e.png)
+[Contexto 7](../../assets/originals/d162c26cd72a399719a7830f3f6ef8fbf7ea2c397eec716a7eea4ffa60fbb134.png)
+[Contexto 8](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/30ccfb4a55b9ea7bb2ccf12c7663458cf7cb64808fdded5e839f25ab10751f5d.png)
+
+```text
+Fernandes, [2026.12.30 21:49]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.30 21:49]
+[ Foto ]
+
+Matheus, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Xavier, [2026.12.30 21:49]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Miguel Silva, [2026.12.30 21:49]
+[ Foto ]
+
+Queieoz, [2026.12.30 21:49]
+Faço parte da equipe do Theodore
+
+Tamires Lorrany, [2026.12.30 21:49]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eaf735568fbed04442e76b85ef7cbebe0f0181446234945ae0c41ca52119d46.png)
+[Contexto 2](../../assets/originals/0fd6342bcb54d258479ab2571d62fbd3dae333525b68a9b22900aa568bb91366.png)
+[Contexto 3](../../assets/originals/92eb645f861d1224909219e53ec0ac80b07972e52aea22b04c505225f9d59104.png)
+[Contexto 4](../../assets/originals/59a2ee796279e68c8d93d6552fbf8b2f2eb47a1e6dfb87bab4ea5f565f015efb.png)
+[Contexto 5](../../assets/originals/3d82d6cdab039ba304ca133a007b007d3e4b802457984e9bc2219fa824afb36b.png)
+[Contexto 6](../../assets/originals/f2b283180024ce6e5f06c2bf6592150dcf5929903e67e6d9b1bde1cb0cd8c7ed.png)
+[Contexto 7](../../assets/originals/1540071e13986d2eb0d15a8e083578ced392913af9d3c89f134bb69042fbdd3a.png)
+[Contexto 8](../../assets/originals/30ccfb4a55b9ea7bb2ccf12c7663458cf7cb64808fdded5e839f25ab10751f5d.png)
+
