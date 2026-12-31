@@ -10489,3 +10489,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4385de37dca832d8add1d769a765815435395640dd7bf2b791bc6af4082dbddd.png)
 [Contexto 8](../../assets/originals/aae49fbdb72cb89225deb2469358263720bec589b9d1f1eed6b83ea2ce94b1d5.png)
 
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/286dba08566fc393f31abf1ff2f73f491073b828bcce439b19ef346d6b5dbf03.png)
+
+```text
+João Paulo Có, [2026.12.30 10:14]
+[ Foto ]
+
+João Victor, [2026.12.30 10:14]
+ola a todos!!
+
+Juvenal Djú, [2026.12.30 10:14]
+bom dia
+
+João Paulo Có, [2026.12.30 10:15]
+Obrigado timi primeiro levantamento feito com sucesso
+
+CostaIvo, [2026.12.30 10:15]
+[ Foto ]
+
+Yolanda, [2026.12.30 10:15]
+Muito obrigada a Timi
+pelo valor do levantamento 
+muito obrigada 🙏
+
+CostaIvo, [2026.12.30 10:15]
+Mais um levantamento com sucesso . Feliz Ano 🎊
+
+Tuany, [2026.12.30 10:15]
+bom dia
+
+Flávio, [2026.12.30 10:15]
+Parabéns ! Que app usa ? OKX ?
+
+Rui Lopes, [2026.12.30 10:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aae49fbdb72cb89225deb2469358263720bec589b9d1f1eed6b83ea2ce94b1d5.png)
+[Contexto 2](../../assets/originals/5b3e64c55e9c2c726f1c024c9e85cf9b523b69acd224b46759d50d38122aed0d.png)
+[Contexto 3](../../assets/originals/f9ecda8bbb6b8edebd941c4a0b4f1c9e1687438679ceb521db7e7c894c3e607c.png)
+[Contexto 4](../../assets/originals/b6f54a339493d983817fc436833feb1d89e03b652758d1927772effe0bfff4a7.png)
+[Contexto 5](../../assets/originals/b5575243f8d73f08d3295c6c1588846550f280b23d8a6fcde1a006c49515ba8e.png)
+[Contexto 6](../../assets/originals/7761124bdb9f4ed9f5c409aed59e427cb676720f97238eb9e2dc2589b66cbf88.png)
+[Contexto 7](../../assets/originals/96a3554d297d6133a51761765059bcc955b2248618c9aaa25aa953e98ef961c2.png)
+[Contexto 8](../../assets/originals/286dba08566fc393f31abf1ff2f73f491073b828bcce439b19ef346d6b5dbf03.png)
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/926f5428ebc3c8572600b21af6404211e72e2651a9fd446c3e42427982ccf198.png)
+
+```text
+Max, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+obrigado timi, mais um levantamento🙏
+
+Max, [2026.12.30 10:10]
+[ Foto ]
+
+Max, [2026.12.30 10:10]
+obrigado timi, mais um levantamento🙏
+
+Soares, [2026.12.30 10:13]
+ola timi
+
+Lopes, [2026.12.30 10:14]
+[ Foto ]
+
+Lopes, [2026.12.30 10:14]
+Obrigado TIMI ,O MEU GANHO DA SEMANA JA ESTA NA MINHA CONTA
+
+João Paulo Có, [2026.12.30 10:14]
+[ Foto ]
+
+João Victor, [2026.12.30 10:14]
+ola a todos!!
+
+Juvenal Djú, [2026.12.30 10:14]
+bom dia
+
+João Paulo Có, [2026.12.30 10:15]
+Obrigado timi primeiro levantamento feito com sucesso
+
+CostaIvo, [2026.12.30 10:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e0403330087da20e122796f7e26fc50eeccd535c8a9f64bf0adb9fbb6f63061.png)
+[Contexto 2](../../assets/originals/52e8bd8e622c95c50fd7aeb46874c2ae5a026a8f1cf7bbde9af8daee48e41263.png)
+[Contexto 3](../../assets/originals/c3d2e0666c35688d4d2a163c95f2fb0aa8ce2be4117273f4ff1b5e982669e359.png)
+[Contexto 4](../../assets/originals/60164fd249bf458ffffadf9d19ea8c9b577b5624850fa5aa64bc6819c0477acb.png)
+[Contexto 5](../../assets/originals/9bebb4a91d1fc1fff49de5d5a39a8f5ef6b2568ec2fd0b4be66f3add5375996b.png)
+[Contexto 6](../../assets/originals/0c302bfa25afc9537cd816450836742cb9c0c6ba776f012e20708e1b9a5f19c5.png)
+[Contexto 7](../../assets/originals/b83f8aaa1590497b197f0df65aa0d507e632e6d2e87062b0cdca63cac4979813.png)
+[Contexto 8](../../assets/originals/926f5428ebc3c8572600b21af6404211e72e2651a9fd446c3e42427982ccf198.png)
+
