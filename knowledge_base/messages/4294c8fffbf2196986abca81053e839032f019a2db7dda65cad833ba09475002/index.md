@@ -12655,3 +12655,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/633b71437359894c97c0cb1a2ba4199b15db62e3dd1ed2a208cc749a154f1c3a.png)
 [Contexto 8](../../assets/originals/808d119a9567db0929379667bfa900040a7ad57ab0f70208f221fed33a45779c.png)
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/bcba286d8e0ac4df9c4d2c8b4994da47d3325c6cfdb558d5f2d2c949ca2b2698.png)
+
+```text
+TIMI, [2026.12.30 10:47]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Marques, [2026.12.30 10:48]
+ok Obrigado
+
+Gênero da Cruz, [2026.12.30 10:48]
+obrigado
+
+Carolina, [2026.12.30 10:48]
+[ Foto ]
+
+Licínio Carvalho, [2026.12.30 10:49]
+obrigado pela alerta
+
+Carolina, [2026.12.30 10:49]
+Consegui convidar um amigo a comprar o equipamento T4 e a juntar-se à TIMI como parceiro TIMI.
+
+Carolina, [2026.12.30 10:50]
+[ Foto ]
+
+TIMI, [2026.12.30 10:54]
+[ Foto ]
+
+TIMI, [2026.12.30 10:54]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf374c5c78dedf8212270ed60a91bbfbbcf45d467d3a7306c6e3dc29ebaf6a9c.png)
+[Contexto 2](../../assets/originals/7cc2d7ee8b0d203dc867270cfb813c2e815dd94fcea78bc45277a169634c6207.png)
+[Contexto 3](../../assets/originals/5b7991fc239acc88c3110465748ca382b1c7d4778f69f972028c9b86d76a6905.png)
+[Contexto 4](../../assets/originals/1dbbc90dad34b59dbca298553f4b4908ee46c3a27fdb6ec2ed84819063248464.png)
+[Contexto 5](../../assets/originals/da33848cc03c36c64f9a698dfdfb2d6e14276e8c3cbae9e665483d1d47e9bc59.png)
+[Contexto 6](../../assets/originals/c124d18e9721a5cfe5f8a6efc917f3d32992b106f71d95e8c7ef414624267108.png)
+[Contexto 7](../../assets/originals/92849b3033024771e91dea3b339836f2770e4a91fd98375cb1e5ce2fce3fbe16.png)
+[Contexto 8](../../assets/originals/bcba286d8e0ac4df9c4d2c8b4994da47d3325c6cfdb558d5f2d2c949ca2b2698.png)
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/a910b0c348222ea4e95f45ccc09f00c1cf98b54e62d34799ff6b8a9aaaf71bc9.png)
+
+```text
+JE Castanheira, [2026.12.30 10:47]
+das 11h às 13h e das 19h às 21h. apenas uma vez por dia
+
+TIMI, [2026.12.30 10:47]
+[ Foto ]
+
+TIMI, [2026.12.30 10:47]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+Marques, [2026.12.30 10:48]
+ok Obrigado
+
+Gênero da Cruz, [2026.12.30 10:48]
+obrigado
+
+Carolina, [2026.12.30 10:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcba286d8e0ac4df9c4d2c8b4994da47d3325c6cfdb558d5f2d2c949ca2b2698.png)
+[Contexto 2](../../assets/originals/f42c5d23df98206885974075a57f37179ca8d5ef1e20c1ed9957f860311b7083.png)
+[Contexto 3](../../assets/originals/bd214e7ed68eb717643145f558183b681edfe0c94951845c9862a123b831e992.png)
+[Contexto 4](../../assets/originals/2627905765174ced57947c49e88570f13b15c20dadd289a61902dae54df97dd1.png)
+[Contexto 5](../../assets/originals/a1432cc065c06fc8607373d8712357b9d390e3e7b58cc7a5c8994250a243dfc0.png)
+[Contexto 6](../../assets/originals/92274caf441f470e14fec86656b2ac72c5c87fe9d27bd27c68f50d5b224628eb.png)
+[Contexto 7](../../assets/originals/474961593e4bd086fd365a13737b6a006bb8812a56efab0828d178b4910e736d.png)
+[Contexto 8](../../assets/originals/a910b0c348222ea4e95f45ccc09f00c1cf98b54e62d34799ff6b8a9aaaf71bc9.png)
+
