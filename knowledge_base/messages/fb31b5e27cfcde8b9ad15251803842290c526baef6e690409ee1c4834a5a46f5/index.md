@@ -336,3 +336,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c60f8760d99ebd7d4445b3d9270f821393415445a0061762b2be5464f2b6e76.png)
 [Contexto 8](../../assets/originals/7f2ded0a3022cf3a9a33449aa76c164added06e96c42fd01953a2c2bdb998c57.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/646351b43e3e335d9a98bb716d3d2759da9989eed3645967c3ff302e22becc54.png)
+
+```text
+TIMI, [2026.12.29 18:25]
+[ Vídeo ]
+
+TIMI, [2026.12.29 18:25]
+🔔Embora tenha apenas 20 anos, escolheu juntar-se à TIMI e, através da aprendizagem, construiu a sua própria equipa, tendo sido promovido a agente.
+
+TIMI, [2026.12.29 20:16]
+[ Vídeo ]
+
+TIMI, [2026.12.29 20:17]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+TIMI, [2026.12.29 22:12]
+[ Foto ]
+
+TIMI, [2026.12.29 22:12]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+TIMI, [2026.12.30 10:46]
+[ Foto ]
+
+TIMI, [2026.12.30 10:46]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.30 17:58]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed252f2d7706ec93c867492e5f2467c14050c111307d3f2b459cde8cd1a3cfc7.png)
+[Contexto 2](../../assets/originals/0b225315b65d72fc22d248a738d9aff356e3ca0e6adcb2e7a7bdb679f32696b0.png)
+[Contexto 3](../../assets/originals/87c3707ba569bbc6913d45bdfcae9a283d604de8c7a89881f6444312f44835f7.png)
+[Contexto 4](../../assets/originals/b4be37928d18aec620614a8be08fe298c2d5b12054a163d573c46db0eea46b2e.png)
+[Contexto 5](../../assets/originals/8dc0f64404c608bbbca39e44a2c7d265fde9a2af520f4327e35abbb9121577ae.png)
+[Contexto 6](../../assets/originals/00b61fc6fcf26226d9582faf6b36437ede369dc578401981e938028bf76be08a.png)
+[Contexto 7](../../assets/originals/c1c84c7a9754ee38a308ca07918d35ac5b2b6329692be7fb90613d5dd4b618f7.png)
+[Contexto 8](../../assets/originals/646351b43e3e335d9a98bb716d3d2759da9989eed3645967c3ff302e22becc54.png)
+
