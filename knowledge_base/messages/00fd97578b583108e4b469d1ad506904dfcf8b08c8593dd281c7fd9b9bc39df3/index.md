@@ -9201,3 +9201,92 @@ No ano novo, continuamos todos a trabalhar juntos! Obrigado a todos!
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d017eedd8a418e5f2f74f6ee0fd7e76f927ce9726230bfbd1fdd380a64cca5bb.png)
 
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/42e4e14417b496abc16b5002cd8fbc4fdcddeca35d69dbcc12442bc647e3b7c8.png)
+
+```text
+TIMI--NO.08, [2026.12.30 11:07]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:08]
+O Ano Novo também está a chegar, por isso podem aproveitar este tempo livre para organizar alguns jantares presenciais e encontros com amigos
+
+TIMI--NO.08, [2026.12.30 11:08]
+O Natal acabou de passar e o Ano Novo está quase a chegar. É uma boa altura para conviver. Podem convidar amigos, colegas ou pessoas próximas que tenham interesse para uma refeição, falar do que tem corrido bem e partilhar como está a evoluir a TIMI
+
+TIMI--NO.08, [2026.12.30 11:10]
+Estas refeições também podem ser combinadas antecipadamente com o gestor, para envolver mais parceiros
+
+TIMI--NO.08, [2026.12.30 11:10]
+Uma equipa não precisa só de crescer, precisa também de confiança e de convívio entre as pessoas
+
+TIMI--NO.08, [2026.12.30 11:11]
+Por fim, peço que avisem uns aos outros: amanhã à noite há a reunião de fim de ano de 2026 com o diretor-geral Jonathan. Preparem-se com antecedência
+
+TIMI--NO.08, [2026.12.30 11:12]
+A reunião não serve só para ouvir o que a empresa tem para dizer. O mais importante é perceber para onde vamos na próxima fase e pôr em prática, com ações concretas, os objetivos definidos na reunião.
+
+TIMI--NO.08, [2026.12.30 11:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:13]
+2026 está quase a chegar ao fim. Aproveitem bem este último tempo e fechem o ano com um resultado de que se possam orgulhar
+
+TIMI--NO.08, [2026.12.30 11:14]
+No ano novo, continuamos todos a trabalhar juntos! Obrigado a todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d017eedd8a418e5f2f74f6ee0fd7e76f927ce9726230bfbd1fdd380a64cca5bb.png)
+[Contexto 2](../../assets/originals/fe0a39b6cbe1d6656510f3c890144ae17f12e7cd60749a904ff6bc4a9511f5cb.png)
+[Contexto 3](../../assets/originals/102c10474e558c0d05b1b43f76ec88dd1753d629f93df2069e32366f98093d92.png)
+[Contexto 4](../../assets/originals/b309c1a4c27104013b50f14535a66c9dcc44bfa65a356d0939b353a8aa0e7e37.png)
+[Contexto 5](../../assets/originals/5749615d33ccf47b457e6212dc4304a772f92190a81cffd2c57541213382ab5a.png)
+[Contexto 6](../../assets/originals/5806e20de6032d10efd36b2ba9a3464b3d72d91ed56772dd60f8687f2089eb2a.png)
+[Contexto 7](../../assets/originals/c679e05e401cca328d312d67a1dfb6fd17d7ab13bee34310a9882cf4a1b31864.png)
+[Contexto 8](../../assets/originals/42e4e14417b496abc16b5002cd8fbc4fdcddeca35d69dbcc12442bc647e3b7c8.png)
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/fccdff914bcb0efce4eec5aa3777cbb4c3f8424317f8bb775ca0f4d2196853fd.png)
+
+```text
+TIMI--NO.08, [2026.12.30 11:05]
+Podem aproveitar esta campanha para convidar amigos próximos a participar e, através da experiência prática, dar-lhes a conhecer melhor a TIMI
+
+TIMI--NO.08, [2026.12.30 11:06]
+Não fiquem sempre a lamentar só depois de a campanha acabar. A oportunidade está à frente de todos, o que conta é se estão dispostos a agir
+
+TIMI--NO.08, [2026.12.30 11:07]
+Da última vez, o benefício de experiência T4 que a empresa ofereceu ajudou muitos amigos a agarrar esta oportunidade, e aproveitaram-na para entrar na TIMI e também para ganhar um rendimento extra e comprar presentes para a família
+
+TIMI--NO.08, [2026.12.30 11:07]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:07]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:08]
+O Ano Novo também está a chegar, por isso podem aproveitar este tempo livre para organizar alguns jantares presenciais e encontros com amigos
+
+TIMI--NO.08, [2026.12.30 11:08]
+O Natal acabou de passar e o Ano Novo está quase a chegar. É uma boa altura para conviver. Podem convidar amigos, colegas ou pessoas próximas que tenham interesse para uma refeição, falar do que tem corrido bem e partilhar como está a evoluir a TIMI
+
+TIMI--NO.08, [2026.12.30 11:10]
+Estas refeições também podem ser combinadas antecipadamente com o gestor, para envolver mais parceiros
+
+TIMI--NO.08, [2026.12.30 11:10]
+Uma equipa não precisa só de crescer, precisa também de confiança e de convívio entre as pessoas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b0cbdb972b0616497f5ea5a526088b2256643d97ac8ceacff99e58b75323373.png)
+[Contexto 2](../../assets/originals/5d877ac02f8dfe110e1424bb0749e9e5f047a72e8fe15904e5799413c633dead.png)
+[Contexto 3](../../assets/originals/883455bd9d9bf2e7f67671b3800a71e2826c61e96928551325cc697251e8dcdb.png)
+[Contexto 4](../../assets/originals/6bfb12084fa07682014b174000678521cd1f6f7faeafea1db907f40a8a2a6dfa.png)
+[Contexto 5](../../assets/originals/b451ea7298e6eb8cea546baf579c1a77f42ae6a10f50a7f203cd19e89c396315.png)
+[Contexto 6](../../assets/originals/54cf4a6f1f4a0a96a0ffae82d346f7ef471ab4eab0db68b5f9a1e2fa4b74046c.png)
+[Contexto 7](../../assets/originals/f85bde8e371657c5d97fcd6497f442c3824c3af68d1c035ac983003a049ca88d.png)
+[Contexto 8](../../assets/originals/fccdff914bcb0efce4eec5aa3777cbb4c3f8424317f8bb775ca0f4d2196853fd.png)
+
