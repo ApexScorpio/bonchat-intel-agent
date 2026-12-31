@@ -1783,3 +1783,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d46d970d0de76011d7eaa15cbb7aa5ee5b459cde136db0017e4fcf72f1f04d3.png)
 [Contexto 8](../../assets/originals/93b16fc902631265a7f84d02ee5215dd6a28919381668123e2c2314a55b31eb9.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/388624e01a4848506ab74c3e58d1309bea9f722005b5c5af38d5fa5651f2b263.png)
+
+```text
+Rui Lopes, [2026.12.30 13:18]
+[ Foto ]
+
+Aline, [2026.12.30 13:18]
+Mas.... O que é isto? 😵‍💫
+
+João Dias, [2026.12.30 13:18]
+[ Foto ]
+
+empty, [2026.12.30 13:28]
+[ Foto ]
+
+empty, [2026.12.30 13:28]
+Boa tarde.Mais um recebido na minha conta, após 72 horas, sem problema algum. Até à data não tenho motivo algum de queixa da TIMI . Estou muito grata à TIMI e ao meu gestor Theodore.
+
+empty, [2026.12.30 13:35]
+Olá
+
+Joelma, [2026.12.30 13:37]
+[ Arquivo : IMG_6712-5.PNG ]
+
+Joelma, [2026.12.30 13:37]
+Olá no dia 21/12 fiz minha retirada de dinheiro e ontem à noite caiu o valor,mesmo com as nossas mini férias a empresa continua cumprindo com seu papel integro,estou a 5 meses e até hoje não falhou um pagamento obrigada TIMI por essa mudança na minha vida
+
+Paula Ferreira, [2026.12.30 13:39]
+[ Foto ]
+
+Lidi Tavares, [2026.12.30 13:44]
+Bom dia !
+Estou a dias tentando me cadastrar na Timi Mall
+Porém quando vou criar a senha o meu teclado só vai letra minúscula, aí não consigo definir uma senha que seja aceita
+
+Lidi Tavares, [2026.12.30 13:44]
+Alguém pode me ajudar ???
+
+empty, [2026.12.30 13:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93b16fc902631265a7f84d02ee5215dd6a28919381668123e2c2314a55b31eb9.png)
+[Contexto 2](../../assets/originals/6a3cd26b5bd3775562b7f1a85f39600b90351e2277c6f93358741f3016f40745.png)
+[Contexto 3](../../assets/originals/657fe86a80d92d866b363c9aee06c37cd8a77506148cf68e317fb281188799a4.png)
+[Contexto 4](../../assets/originals/9af9e1b43984ffc1c5756950e59931686643c836a274b2997feaf3cbf060390f.png)
+[Contexto 5](../../assets/originals/f67a4dd1acc6fa7b1a3105c7f40ada80c6c8b7f4736be6459032960c9eace031.png)
+[Contexto 6](../../assets/originals/52755547f1b3bf461a39adfd686db97c510aca91051f831e4ecee3a7be5bc628.png)
+[Contexto 7](../../assets/originals/f3613fc4b5339a6f1145e712971d3f46279e8c2e6ba170fde868a4bbc90f2122.png)
+[Contexto 8](../../assets/originals/388624e01a4848506ab74c3e58d1309bea9f722005b5c5af38d5fa5651f2b263.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/d1d3024b308a4f1a348f6f4b0e418b4d41ca3f7f219d7434f1281118d57c9f96.png)
+
+```text
+Julio, [2026.12.30 12:43]
+[ Foto ]
+
+empty, [2026.12.30 12:44]
+[ Arquivo : IMG_0039.PNG ]
+
+empty, [2026.12.30 12:45]
+[ Arquivo : 6001e272-fe30-4ebb-a15d-999600aac01c.JPG ]
+
+empty, [2026.12.30 12:57]
+[ Foto ]
+
+empty, [2026.12.30 13:03]
+[ Arquivo : VID-20261229-WA0314.mp4 ]
+
+Bruno, [2026.12.30 13:03]
+[ Foto ]
+
+Bruno, [2026.12.30 13:03]
+Bom dia 🚴🏼🚴🏼🚴🏼!
+Passado as 72h após solicitado,
+mais um recebimento na minha conta com sucesso. Até ao dia de hoje não tenho nada a apontar a TIMI, o que esta estipulado tem sido cumprido. Obrigado a TIMI e ao Theodore.
+
+Delmira Lima, [2026.12.30 13:14]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 13:18]
+[ Foto ]
+
+Aline, [2026.12.30 13:18]
+Mas.... O que é isto? 😵‍💫
+
+João Dias, [2026.12.30 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/388624e01a4848506ab74c3e58d1309bea9f722005b5c5af38d5fa5651f2b263.png)
+[Contexto 2](../../assets/originals/5cb47844a09ed18287bb8b9d639b6f24e519aaa738760c103a531a3385e0f4a8.png)
+[Contexto 3](../../assets/originals/81687fa35bad23c4425bda9cddfda8ee1c31e79a1f7bf25be293592082d785f3.png)
+[Contexto 4](../../assets/originals/4f3322d2ef892b2557d6b30c2bfcb429b154af58d384927bae223005a10a9312.png)
+[Contexto 5](../../assets/originals/3ddd27195d12791b3d7fe421f3d08e3e52bcf79a418d63418e466ed934415fb0.png)
+[Contexto 6](../../assets/originals/e8f95fb434d001a11feca9cf078eb0c841b11bc7e478047aa8a6c7d9745059d1.png)
+[Contexto 7](../../assets/originals/a261800e555692aa967a50ef32b18f276a4e6629d1a20f1410ed1818c70accde.png)
+[Contexto 8](../../assets/originals/d1d3024b308a4f1a348f6f4b0e418b4d41ca3f7f219d7434f1281118d57c9f96.png)
+
