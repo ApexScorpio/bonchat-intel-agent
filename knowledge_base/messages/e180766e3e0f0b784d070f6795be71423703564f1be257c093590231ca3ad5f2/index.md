@@ -1288,3 +1288,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b203e69b02b0adf8801708016df6e91504f518538beda4dc237b92d3025b2e1d.png)
 [Contexto 8](../../assets/originals/d16a7c806250782fb9b191b1f81e01e22260e6a886d9b64f66cd9d5386505284.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+
+```text
+Monica Monteiro, [2026.12.30 22:14]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Fernando, [2026.12.30 22:15]
+👏👏😂😂😂😂
+
+Fernando, [2026.12.30 22:15]
+[ Foto ]
+
+Aline, [2026.12.30 22:15]
+Já sabes, na torcida por ti! 🙏
+
+Cláudia, [2026.12.30 22:15]
+Já tratei do carregamento. O meu amigo começou a experiência de 3 dias do equipamento T4, com um rendimento de 90 USDT. Depois de terminar a experiência, se o meu amigo quiser juntar-se à TIMI e comprar o equipamento, eu também o ajudo. 👍👍👍
+
+Nuno, [2026.12.30 22:15]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:15]
+Até o Gestor Alexey já sabe quem é o melhor 😎😂😂😂😂😂😂😂😂
+
+Nuno, [2026.12.30 22:15]
+[ Arquivo : Screenshot_20261230_221405_Revolut.jpg ]
+
+Wellington, [2026.12.30 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49e4396fb21873b48d789d9b7b1a79f001976d7f5f3aee7c33151f826a73fac6.png)
+[Contexto 2](../../assets/originals/19b47a168bba9e25da573eb5123a61944f5a060b9ea23816ff94a1a53494098b.png)
+[Contexto 3](../../assets/originals/e96b7c4fcbe4555db805c0ad1c0394c4ef385f02197c17a81b6d7c88741372d0.png)
+[Contexto 4](../../assets/originals/8e247d726fa7b3fab850421907698a8304832d6c34dab4c83091b08fdcbb7b4b.png)
+[Contexto 5](../../assets/originals/26b1d19956c62ee691fd8a843e88bed45acde8c11a3bee95006982c0f564de53.png)
+[Contexto 6](../../assets/originals/61305419662e8165db9e8171efecfab7df72b6bf7a64acf4b9df7c1f43e55ebb.png)
+[Contexto 7](../../assets/originals/b8a3085c842513cd6747ddf3451ece195eddf1bbf47ba2bc2538e8f7262c315a.png)
+[Contexto 8](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+
+```text
+António Gomes, [2026.12.30 22:14]
+[ Foto ]
+
+Aline, [2026.12.30 22:14]
+Bué armado. Txiii
+
+Monica Monteiro, [2026.12.30 22:14]
+[ Foto ]
+
+Monica Monteiro, [2026.12.30 22:14]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+
+Fernando, [2026.12.30 22:15]
+👏👏😂😂😂😂
+
+Fernando, [2026.12.30 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca895bc8a17c49bfe91753ebcdb32647b4c709ddd75b74e322ede94f4c138bec.png)
+[Contexto 2](../../assets/originals/8bd32d209cfa422b9dffe1af1cfc38ef80b5744b6baff9450d40a0678cc428da.png)
+[Contexto 3](../../assets/originals/866cb11aaab3a4e122ca503d04f935b3d9290e06585ccb9624e273fd7e7d7f4a.png)
+[Contexto 4](../../assets/originals/0b37774942ff8b9a53d66f23aa734e1a7b266772a7eeef119f09d61b559eea3f.png)
+[Contexto 5](../../assets/originals/8e5e64297ad7d40d47a0d339de3b0bf136621f3b47c1f40ae64dbfff66bedc13.png)
+[Contexto 6](../../assets/originals/9dfe11ea8f4868db39e132a5205f68e94df7d4b098dca1ffbe4f1e4401a7399b.png)
+[Contexto 7](../../assets/originals/8a034019ef3bee97726213dbfad243c93bfcb15d42486f7050895b1dc05385d2.png)
+[Contexto 8](../../assets/originals/5a65bda0fff23d65cb243edace7bc5b56a6fd93ef5fcfb1149a38a5f004b5abb.png)
+
