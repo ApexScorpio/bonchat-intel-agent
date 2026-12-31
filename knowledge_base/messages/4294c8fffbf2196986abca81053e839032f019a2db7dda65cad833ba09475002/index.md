@@ -9745,3 +9745,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fce4c41dd8fce62db2b126205fbab5a1cd7981e00fe5aaa83446d5c56caeb25a.png)
 [Contexto 8](../../assets/originals/5790eec3b15bde05e965d69abee71c3a138bae854fcfece860331fdf3d55f3c3.png)
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/1e0bfc14600a6a47bb420018c404b9ccee4dd229b0102a17d5affcbfbcc86a31.png)
+
+```text
+Vitor Fonseca, [2026.12.30 16:12]
+muito bem
+
+LenaMoreira, [2026.12.30 16:17]
+[ Foto ]
+
+TIMI, [2026.12.30 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.30 16:25]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Ferr.:, [2026.12.30 16:27]
+[ Foto ]
+
+Teresa, [2026.12.30 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bada8eaa669565f992a5851e1de1a22a9a61f233467ff004c4126387bcc2f2f7.png)
+[Contexto 2](../../assets/originals/b65dd034dbe855c5fe1c57fa0d97d716807f371eec5cdae28947e2025903fcaf.png)
+[Contexto 3](../../assets/originals/af77ea64a827773ad7e6484e8f477756ca728004b495e0a6dee59f5a1f95b4ad.png)
+[Contexto 4](../../assets/originals/9c90f8de61d313120a3b4ce9bc4a1aaa94b2c3f09cc5feaf32a4041fa821ef2d.png)
+[Contexto 5](../../assets/originals/3a758994cfa8cd61274ab00fc32f5ce28ec1feee3a0b7415f8a60ce822c05b08.png)
+[Contexto 6](../../assets/originals/5fbd58e7a6ebac3fdeae9cbfa289e23f8296c6cdb5e0d2b29fbdb21ec5f6d663.png)
+[Contexto 7](../../assets/originals/72f40f80e95c60358770185c24ce7141c122f8262576816d58493cb4d5e78f5b.png)
+[Contexto 8](../../assets/originals/1e0bfc14600a6a47bb420018c404b9ccee4dd229b0102a17d5affcbfbcc86a31.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/eeb1abc79841fbf33622653e4c5299f2228099149101e6e2da41403a676c2f84.png)
+
+```text
+Denis Cabral, [2026.12.30 16:08]
+[ Foto ]
+
+TIMI, [2026.12.30 16:12]
+[ Foto ]
+
+TIMI, [2026.12.30 16:12]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Vitor Fonseca, [2026.12.30 16:12]
+muito bem
+
+LenaMoreira, [2026.12.30 16:17]
+[ Foto ]
+
+TIMI, [2026.12.30 16:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e0bfc14600a6a47bb420018c404b9ccee4dd229b0102a17d5affcbfbcc86a31.png)
+[Contexto 2](../../assets/originals/45b6daaa742a2daf463f244a1a8d344f61ad5d0de03efb4d4a48add25a72dfbd.png)
+[Contexto 3](../../assets/originals/e621bdbafa71c06bc933d507cd5544e42495e8e5c00143c6c017f82cad81e900.png)
+[Contexto 4](../../assets/originals/3e6d8bf790d12aa31f6b10ef1705aacaec63870186422090585f6f71b399bca9.png)
+[Contexto 5](../../assets/originals/cc18c27c3764e7e57de512323171d39a57e55a8f1d4887ce1ab11cc025613b61.png)
+[Contexto 6](../../assets/originals/75351c23870560bdef5af27bd6be798c589a481cb9e781a44006d52c33998532.png)
+[Contexto 7](../../assets/originals/34a292bdd9e178acaee184ed4c976f590f0c9e2a62a8f83cf96ba22668afda48.png)
+[Contexto 8](../../assets/originals/eeb1abc79841fbf33622653e4c5299f2228099149101e6e2da41403a676c2f84.png)
+
