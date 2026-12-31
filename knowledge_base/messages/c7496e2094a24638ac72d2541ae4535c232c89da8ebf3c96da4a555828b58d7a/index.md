@@ -3669,3 +3669,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2975515fd0f7e462ef0e34be1b71dc1f7f73c1a54e2f32a4a0c50a6bd06173b.png)
 [Contexto 8](../../assets/originals/55de3a592851272ab3218cec4d74d88de47e318b7defedcb9c79c5ff1ee5c76e.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/851c9e401e864df18e2abea6bfaf557861b39c51a5504b697d94b017e8a3539a.png)
+
+```text
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:24]
+[ Foto ]
+
+Rosário Matoso, [2026.12.30 21:24]
+0,27
+
+empty, [2026.12.30 21:24]
+0,31 obrigada
+
+Getúlio Pescada, [2026.12.30 21:24]
+0.82
+
+empty, [2026.12.30 21:24]
+0,09
+
+empty, [2026.12.30 21:24]
+obrigada!
+
+donell, [2026.12.30 21:24]
+0,07
+
+empty, [2026.12.30 21:24]
+0.83
+
+nunes, [2026.12.30 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf98d0854d1846cfae2f6b7ea955750111809165309a8e89194f4d3c4dc167ce.png)
+[Contexto 2](../../assets/originals/168e57724eec2cebac4076634c65490862e6ea5bbcdafbcfcd293b99e433374e.png)
+[Contexto 3](../../assets/originals/a2755710a1189a776d67d6562f24e884f0ba7d632e7852cf10884450f043ca9a.png)
+[Contexto 4](../../assets/originals/c71f5fd9ae1ac31a2bddb9bada727f7564dcc20f47b32d886c278dd622bd5541.png)
+[Contexto 5](../../assets/originals/16080b77048ce0b4db9c24e10d4c7657337d818fe88c9525fe1aaa82df052441.png)
+[Contexto 6](../../assets/originals/64f3ece3a5c66c2064f05e64bfbfcd38ad0921657503481415642bdf1f78d05f.png)
+[Contexto 7](../../assets/originals/ddbcbccd7077c6ee913481d9bacc098e222ba5b0c399d69d8275219a7cc29f16.png)
+[Contexto 8](../../assets/originals/851c9e401e864df18e2abea6bfaf557861b39c51a5504b697d94b017e8a3539a.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/5ebc8347168db6bb025bc585f695969d8c86b32b88f5d268261c84fdfca96b7d.png)
+
+```text
+Andy, [2026.12.30 21:24]
+0.96
+
+empty, [2026.12.30 21:24]
+0,45
+
+Rodrigues, [2026.12.30 21:24]
+boa.noite.
+
+empty, [2026.12.30 21:24]
+no app da Timi
+
+simone, [2026.12.30 21:24]
+0.7
+
+mimi, [2026.12.30 21:24]
+Garcias Manger 🥷🏽
+
+J.Victor, [2026.12.30 21:24]
+0,15
+
+Célia, [2026.12.30 21:24]
+0.9
+
+Neusa, [2026.12.30 21:24]
+0,45
+
+empty, [2026.12.30 21:24]
+obrigada 076
+
+caganita, [2026.12.30 21:24]
+0.92
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:24]
+[ Foto ]
+
+Rosário Matoso, [2026.12.30 21:24]
+0,27
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb64a2bba2a549c37ee3e046ac32d69c3cd85c2fff5eb69ebd7c3f015b25c83e.png)
+[Contexto 2](../../assets/originals/b0c3ad4ddc19ef467650e6bab363e2423a80f79f94e1c8801e93aa398b22f7d6.png)
+[Contexto 3](../../assets/originals/36faff91a746629996bd8d28124544de58bd05b0fe24721662d3602b02da699c.png)
+[Contexto 4](../../assets/originals/79fb8749b0bbd73b741f8241f6ba24176cc24a23cc0d6d6954d4a4827f092daf.png)
+[Contexto 5](../../assets/originals/19650d58b9dc01745167521e367ba623f6636096ed186e56cb9c449e8dd26a51.png)
+[Contexto 6](../../assets/originals/e55fb19d79bb5b96404cd4263b53780cc4e59123ae69a11be331f41c0dce06b9.png)
+[Contexto 7](../../assets/originals/5410a20bd9a10e646d92012481767e5f80bb9761c779b65c97667684f7650997.png)
+[Contexto 8](../../assets/originals/5ebc8347168db6bb025bc585f695969d8c86b32b88f5d268261c84fdfca96b7d.png)
+
