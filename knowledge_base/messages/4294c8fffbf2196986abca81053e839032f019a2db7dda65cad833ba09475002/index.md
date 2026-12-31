@@ -4686,3 +4686,80 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/cb65b18415369998e6682a46b94a6c785ed92f97b0cb6634f957c0949deb65c1.png)
 [Contexto 9](../../assets/originals/33af650e4ae48abdabe0273e893e419113926dc56719f55385eb14fab5f57e0e.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/546caae13869b98476a9432af90d13ee29e27222ecc3b4b4bc7240caab0712c5.png)
+
+```text
+Theodore, [2026.12.30 21:10]
+Os presentes não precisam de ser muito caros; pode ser uma pequena lembrança requintada ou uma caixa de chocolates. O importante é expressar o sentimento e fazer com que as pessoas à nossa volta sintam a nossa sinceridade.
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+Esta atividade de oferta de presentes de Ano Novo também espero poder oferecer algum apoio a todos. Se tiverem intenção de comprar presentes, podem dizer-me com antecedência a quem os pretendem oferecer e o que pensam comprar; os custos correspondentes que cumpram os requisitos da atividade serão reembolsados por mim.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72df5a0e1d5547de46d7781098dbd49884f4dd622774a22401802e5142c284b2.png)
+[Contexto 2](../../assets/originals/e8b847f3e4ca5b6803cc6a674c7a5566da9d6e0602cb0f3b94baf3e89db2bdeb.png)
+[Contexto 3](../../assets/originals/72d483219d3706089d177331d7410520a90f612ddd8d81b92816a97d8d230147.png)
+[Contexto 4](../../assets/originals/26837555daaf8dfbf1bbd6c534e3df08c31a4c8168d2eef6c5aa23767e469b07.png)
+[Contexto 5](../../assets/originals/8d4f1a50125ce22c0aab3f69768aeab55dbd4aee6d7f1a6474e0720f73ecf99e.png)
+[Contexto 6](../../assets/originals/7f6ddac77309f7e51224ae2aae183378c453474a0f394ad1918e74de3906dbbc.png)
+[Contexto 7](../../assets/originals/10d2ccb788ff9c27f125f5a7496267e1287b0db188f2eb8042f379daea1163d5.png)
+[Contexto 8](../../assets/originals/546caae13869b98476a9432af90d13ee29e27222ecc3b4b4bc7240caab0712c5.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/e4b28c1a696341e9373457d0955fc4e86109dac3d29e93bb3049053c650ea7c9.png)
+
+```text
+Theodore, [2026.12.30 21:08]
+[ Foto ]
+
+Theodore, [2026.12.30 21:08]
+Isto também é algo que espero que todos pensem com seriedade. Porque é que nos esforçamos por melhorar a vida? Porque é que desejamos ter melhores rendimentos? No fundo, não é apenas para satisfazer desejos pessoais, mas sim para que os pais tenham menos preocupações, o companheiro tenha mais tranquilidade e os filhos tenham um melhor ambiente de crescimento.
+
+Theodore, [2026.12.30 21:08]
+Também espero que a TIMI possa tornar-se uma oportunidade para todos melhorarem a sua vida e realizarem os desejos da família. Esperamos que cada parceiro, depois de obter rendimentos, possa planear de forma razoável e aplicar verdadeiramente uma parte dos resultados em si próprio e na sua família.
+
+Theodore, [2026.12.30 21:09]
+Talvez seja comprar um novo eletrodoméstico aos pais, melhorar o ambiente de habitação em casa, levar os filhos a uma viagem há muito esperada ou guardar uma poupança para a família.
+
+Theodore, [2026.12.30 21:09]
+Estas coisas podem não parecer grandiosas, mas são direções que realmente valem a pena o esforço na vida.
+
+Theodore, [2026.12.30 21:09]
+Claro, além da própria família, também espero que todos passem este amor e esta ternura a mais pessoas à vossa volta.
+
+Theodore, [2026.12.30 21:10]
+O Ano Novo está quase a chegar e é uma boa altura para expressar gratidão e votos de boas-festas. Todos podem preparar antecipadamente alguns presentes de Ano Novo para oferecer aos bons amigos, aos vizinhos ou aos colegas com quem têm uma relação mais próxima.
+
+Theodore, [2026.12.30 21:10]
+Os presentes não precisam de ser muito caros; pode ser uma pequena lembrança requintada ou uma caixa de chocolates. O importante é expressar o sentimento e fazer com que as pessoas à nossa volta sintam a nossa sinceridade.
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/546caae13869b98476a9432af90d13ee29e27222ecc3b4b4bc7240caab0712c5.png)
+[Contexto 2](../../assets/originals/bc37f38a7459a44468cd3d458df69aeadd27476794291e8cbc5527ee36313488.png)
+[Contexto 3](../../assets/originals/3aee374bf387d6511aa406c416bef514902a52f6ef55c69c0fc40f209c858e9c.png)
+[Contexto 4](../../assets/originals/6ba550fc35672dc125f4f83c16d9388e1f1aa41ae487e8142333d1c4ae02a696.png)
+[Contexto 5](../../assets/originals/5fc42f5eb045d521ad376b827c10a5ec9c160e6e1ca9f96c1a8ece1de0335538.png)
+[Contexto 6](../../assets/originals/63f12e5e671b000494fe1987e8987d2a1bc37e39eb81c25e6a9d9c3ba412e1f6.png)
+[Contexto 7](../../assets/originals/bcad2f73b1db3dbaa91a757cbfdbe013fef8bb35dc42f316ecfb6e5335be003f.png)
+[Contexto 8](../../assets/originals/e4b28c1a696341e9373457d0955fc4e86109dac3d29e93bb3049053c650ea7c9.png)
+
