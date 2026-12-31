@@ -7999,3 +7999,95 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/87c9937b2b95fcc3df091e76c2550cc704c1f2fbd22fd3ca008374144276bac4.png)
 [Contexto 9](../../assets/originals/0410fc51d775ec2784dbdf1e1585e953973a618422306e363170d23fd66941c3.png)
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/98a722f20a167209916db6c8927789ab5c139899c7db4c412cf344d50f4258c4.png)
+
+```text
+henrique, [2026.12.30 11:55]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+Muito obrigado James !
+
+TIMI, [2026.12.30 11:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:55]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+
+taisa, [2026.12.30 11:56]
+como investir no timi mall pessoal?
+
+Sol, [2026.12.30 11:56]
+[ Foto ]
+
+Jean Farias, [2026.12.30 11:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0410fc51d775ec2784dbdf1e1585e953973a618422306e363170d23fd66941c3.png)
+[Contexto 2](../../assets/originals/a45afd91e8dafb0fa60b0609e053a1d0f3c052a894b1484869db0a5d69ccc8f1.png)
+[Contexto 3](../../assets/originals/e40056772ce587bcb41c606449020dcd839f73d5fb1113ce605602b07a3e4592.png)
+[Contexto 4](../../assets/originals/ace5634c0f2f1366882fd784868eb03811ce87a2801fb4357875f3917f5dd8e4.png)
+[Contexto 5](../../assets/originals/ec2193edac9a941d3c43a6bf5b147b7f1a66388a739834db533c85df29f932ea.png)
+[Contexto 6](../../assets/originals/d643c7cfa50eed7f9dabad0c266298e9ec29a2bb842d295f510b051a82360ad5.png)
+[Contexto 7](../../assets/originals/f2ab029069fb06c4d0fd61c792c8bbc8f0e27f77c775eb6ca753622269e1d0f2.png)
+[Contexto 8](../../assets/originals/98a722f20a167209916db6c8927789ab5c139899c7db4c412cf344d50f4258c4.png)
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/0b1c522dbb87ec7fd37968e607fb1c3b479aface2aaccf9b63d68de7697e0a8d.png)
+
+```text
+Tomás, [2026.12.30 11:52]
+Obrigado TIMI e ao meu gerente Alexey ganhei 100 USDT através do sorteio
+
+Joaodelrei, [2026.12.30 11:53]
+bom dia
+
+LuisMagalhaes, [2026.12.30 11:53]
+Mais um saque realizado com sucesso.
+Obrigado ao James Vick e a TIMI MALL
+
+LuisMagalhaes, [2026.12.30 11:53]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+[ Foto ]
+
+henrique, [2026.12.30 11:55]
+Muito obrigado James !
+
+TIMI, [2026.12.30 11:55]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:55]
+👏👏👏Juntou-se à TIMI há apenas 6 meses e, num só mês, fez a equipa crescer de 150 para 300 pessoas, concluindo com sucesso o desafio de equipa e recebendo uma recompensa de 8000 USDT! 🏆
+
+👏 Por trás de cada conquista estão sempre a perseverança, o empenho e o esforço conjunto da equipa!
+
+🔥 Vamos aprender com o Rafael, contactar ativamente o nosso gestor e definir um desafio de equipa. Esperamos ver mais parceiros a receber as recompensas que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98a722f20a167209916db6c8927789ab5c139899c7db4c412cf344d50f4258c4.png)
+[Contexto 2](../../assets/originals/a2a1c2a961c0bbec81f3ddd9891fd732a95bfc4c6cc2a2ffea94507f11cc5d6e.png)
+[Contexto 3](../../assets/originals/8d68abe7e9bca4e64ceb3372ad8eb6124e23914108b92ad79514ce402d729dc4.png)
+[Contexto 4](../../assets/originals/5cc58938baed05fcedf6ff84b8193a2ae3ae5fe9a13051a68a71d4bace0045de.png)
+[Contexto 5](../../assets/originals/6e5d8ef85d87a641d039b81c51e6ddd310c1a2096d47eda7c331f7ce8ebc811b.png)
+[Contexto 6](../../assets/originals/c61007b24e99a6958bbc7be843c40af2267e09c6b7f3d1ff3ce6fe163e0ff382.png)
+[Contexto 7](../../assets/originals/0e573ac1d2459ab0adc6cb398dddfe5f4fe13ccce946b69bb0a7826d25ad6e6f.png)
+[Contexto 8](../../assets/originals/0b1c522dbb87ec7fd37968e607fb1c3b479aface2aaccf9b63d68de7697e0a8d.png)
+
