@@ -14,7 +14,7 @@
   "captured_at": "2026-12-31T05:00:53.845614",
   "coverage": {
     "complete": false,
-    "reason": "dia percorrido; mensagens conhecidas ausentes: 879951, 330405",
+    "reason": "leitura por lotes em curso",
     "hashes": [],
     "native_dates": [
       "2026-12-29",
@@ -23,16 +23,7 @@
     ],
     "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1",
-    "daily_boundary": {
-      "target_date": "2026-12-30",
-      "boundary_date": "2026-12-29",
-      "boundary_time": "22:53",
-      "boundary_author": "TIMI",
-      "raw_sha256": "ac4a22db4aaf21ccfe4227c71bc5660282a739342d067515be3d5fc5ca8bd9c7",
-      "source": "bonchat_native_copy"
-    },
-    "known_message_gap": true
+    "acquisition_mode": "native_selection_batch_v1"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -3819,6 +3810,15 @@
       "frame_hash": "e1501c084f69f72b74e828dd5d5a2736d2bd183f474e3501344b6c44e3f08fb7",
       "context_frames": [
         "e1501c084f69f72b74e828dd5d5a2736d2bd183f474e3501344b6c44e3f08fb7"
+      ]
+    },
+    {
+      "block_id": "bc1d012ddfe357ea70d460090b83ac5ae2df924ee53572b1c2b8fb7d4638bd44",
+      "file": "blocks/bc1d012ddfe357ea70d460090b83ac5ae2df924ee53572b1c2b8fb7d4638bd44.json",
+      "raw_sha256": "ac4a22db4aaf21ccfe4227c71bc5660282a739342d067515be3d5fc5ca8bd9c7",
+      "frame_hash": "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab",
+      "context_frames": [
+        "472b908039007d557bbe7bc375bab376f9b21c969ee6a169117cfeee65cd01ab"
       ]
     },
     {
