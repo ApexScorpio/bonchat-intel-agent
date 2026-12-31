@@ -87,3 +87,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01cfc28d705fb9f081251348edd68e509f1717bc1b233b5997101e192bfb3ff3.png)
 [Contexto 8](../../assets/originals/f3db75e9b614927777bfff07e6786b0bd2ae9afd611304ee28edd3bfc189b8b0.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/4147cfdcee8721909709a8c81bbeeccfcca5f9ba3fa9032f202c739d9373526c.png)
+
+```text
+empty, [2026.12.30 23:54]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.30 23:54]
+[ Foto ]
+
+empty, [2026.12.30 23:54]
+[ Foto ]
+
+empty, [2026.12.30 23:54]
+♥️
+
+empty, [2026.12.30 23:56]
+[ Foto ]
+
+empty, [2026.12.30 23:56]
+Levantamento recebido com sucesso
+
+empty, [2026.12.30 23:56]
+[ Foto ]
+
+empty, [2026.12.30 23:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3db75e9b614927777bfff07e6786b0bd2ae9afd611304ee28edd3bfc189b8b0.png)
+[Contexto 2](../../assets/originals/5e15a513b375300fad617c0611ace4d1b2896902178c11b3fd2ea006cdb41213.png)
+[Contexto 3](../../assets/originals/88cfbc57a6ad56dcaff2bb3a1e46358f48e57df93e0f9087094a58e6c6eafd2b.png)
+[Contexto 4](../../assets/originals/dad38bdbb34dbc8b0051eb345d009eb3c8d7f90d0ef110bf82bd96868b807544.png)
+[Contexto 5](../../assets/originals/b022b5f6c117e89ae3e723c331fcb314e36e8e7ed895843471b9b24d6617ca20.png)
+[Contexto 6](../../assets/originals/4de529a859beba30eeab193425ddcbc2dac8300be768e90cd6b29ecd29294bf4.png)
+[Contexto 7](../../assets/originals/9f8360c9e43b87315dde22f27de5f733d8fcbe0865d99ee964b16da9be0de351.png)
+[Contexto 8](../../assets/originals/4147cfdcee8721909709a8c81bbeeccfcca5f9ba3fa9032f202c739d9373526c.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/c792f4b2ac2eeeea360db9974f96f352605d3479382753accd34b504762fdfe4.png)
+
+```text
+empty, [2026.12.30 23:35]
+[ Foto ]
+
+Joelma, [2026.12.30 23:42]
+[ Vídeo ]
+
+Joelma, [2026.12.30 23:42]
+[ Vídeo ]
+
+jihen, [2026.12.30 23:43]
+Olá a todos! Sou a Jihen.
+
+Consegui recrutar o meu 5.º membro da equipa e fui promovida a S Elite de nível 1.
+
+Comissão de recrutamento: 56 USDT
+Prémio pela promoção a agente júnior: 80 USDT
+Prémio pela promoção a agente de nível 1: 120 USDT
+
+Prémio S Elite júnior: 150 USDT
+Prémio S Elite de nível 1: 150 USDT
+
+💰 Total de recompensas desta vez: 556 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+RRego, [2026.12.30 23:44]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+sergio, [2026.12.30 23:50]
+Faço parte da equipa de James Vick . Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 23:53]
+[ Foto ]
+
+Elaine, [2026.12.30 23:54]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 23:54]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.30 23:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f36e50508aff83b3933fabf75dbc86859911cc1942806709494f449a57c97530.png)
+[Contexto 2](../../assets/originals/c3a6fad60faa053eb7860aad1b750002166354a447f23fc73f8e201e5428a923.png)
+[Contexto 3](../../assets/originals/a11eff64ef74397dd397d07dc7435809d4e2144feda24da244a14f39c7553134.png)
+[Contexto 4](../../assets/originals/302766c1b6cf1440c2774fb74727d7da859777bd761b8ad31dea2d0d9468fe6d.png)
+[Contexto 5](../../assets/originals/0ac264d2c0ed3bc8eae4a0965b926ca5afd33da8e049861b59fd88d8734a2d94.png)
+[Contexto 6](../../assets/originals/65100c9ed73eded8e6cdbf905c99c63ed8fa7f11ba023a8966ca1d92f8ec1b75.png)
+[Contexto 7](../../assets/originals/5a1d7bfefe48180693aa56350abc88fdbfaf360e26329e87a00d1af5e7d28572.png)
+[Contexto 8](../../assets/originals/c792f4b2ac2eeeea360db9974f96f352605d3479382753accd34b504762fdfe4.png)
+
