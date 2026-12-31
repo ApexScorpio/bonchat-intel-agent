@@ -10181,3 +10181,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0b3b6bc8bfe4d0dd7db68b1b455c5c8dcf18d5411ad42dbd93c2a49e59539368.png)
 [Contexto 8](../../assets/originals/2568451f69f37b985105a679a3b285afaa1b21c8d9d85038a0625c42cd828fda.png)
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/8959f00ea536bdc8a6342952ec60dd6a5e322ee97be41fd6247e50379df129d0.png)
+
+```text
+Nayane, [2026.12.30 15:29]
+[ Foto ]
+
+Nayane, [2026.12.30 15:30]
+Segunda retirada com apenas 7 dias ÚTEIS de Timi 
+Obrigada Theodore pelo direcionamento e apoio
+
+mari, [2026.12.30 15:30]
+estou amando conhecer a TIMI
+
+Pedro, [2026.12.30 15:30]
+[ Foto ]
+
+Pedro, [2026.12.30 15:31]
+Carreguei 100 USDT para ajudar o meu amigo a experimentar o equipamento T4 durante 3 dias.
+
+thays maya, [2026.12.30 15:51]
+[ Foto ]
+
+thays maya, [2026.12.30 15:51]
+Só de ontem 👏👏👏👏
+
+Rodrigo Carvalho, [2026.12.30 15:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a39763403d584c200e735c1dd1e0ac171973ce05df37b7f337956d440601348.png)
+[Contexto 2](../../assets/originals/cf723fe165b75662b11d6cbe34fb7ab72d69b765fa41ec89b2d25b357657c4b8.png)
+[Contexto 3](../../assets/originals/9158515e2a70f93c10ec89c17d7123ccfedd311c9efddcc0230fdcaf79f0f7f2.png)
+[Contexto 4](../../assets/originals/f056ba8454afb1db7b705df83929794ca37fd9f1048671f691e6b23d16e8e580.png)
+[Contexto 5](../../assets/originals/8dcfc5537c09ea780f6b250e80484670f9d8a5b548fd2585616b500a0a26046a.png)
+[Contexto 6](../../assets/originals/555683b8270dd20f627b8b012dd0c242bc84f15f37000b70737d916bcd9a8c9c.png)
+[Contexto 7](../../assets/originals/f653d31cb873a6b83f7c7781fe9292fab81bfe2a46e6295854e915fa7dd49222.png)
+[Contexto 8](../../assets/originals/8959f00ea536bdc8a6342952ec60dd6a5e322ee97be41fd6247e50379df129d0.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/a54f5d842740a9db94c0ef60e8d1044991518729b6337ef1dfc664897339b57f.png)
+
+```text
+Carla, [2026.12.30 14:56]
+[ Foto ]
+
+TIMI, [2026.12.30 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.30 15:03]
+🌟 Juntou-se à TIMI e em menos de 30 dias promoveu a agente, e ao fim de três meses acumulou ganhos superiores a 8.000 USDT!
+
+Bárbara partilha o seu percurso de crescimento: com ação, alcançou a superação pessoal; com o trabalho em equipa, criou mais possibilidades!
+
+Vamos seguir o exemplo dos nossos parceiros de excelência, participar ativamente no Plano de Crescimento Elite, ajudar os membros da equipa a alcançar a promoção e desenvolver-nos em conjunto! 💪❤️
+
+Gabriela Fernandes, [2026.12.30 15:16]
+⁸
+
+mari, [2026.12.30 15:29]
+Bom dia
+
+Nayane, [2026.12.30 15:29]
+[ Foto ]
+
+Nayane, [2026.12.30 15:30]
+Segunda retirada com apenas 7 dias ÚTEIS de Timi 
+Obrigada Theodore pelo direcionamento e apoio
+
+mari, [2026.12.30 15:30]
+estou amando conhecer a TIMI
+
+Pedro, [2026.12.30 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a717e1408b8c3e3811f672868d4d776ccd955a70296eddbde082271fde15c26.png)
+[Contexto 2](../../assets/originals/03713616e36b8d135cc37ffe715c114f1bb8d893a0b44b24673b2214ec3e2a97.png)
+[Contexto 3](../../assets/originals/9b8ac3ef0d938969a410cd2d6f4578bf22903704d26deccb0aebdb7e3c2e5f4a.png)
+[Contexto 4](../../assets/originals/509f692ae0e3f421dd3652680ed01ca60a86561d1a8a7d6eaecf627656710426.png)
+[Contexto 5](../../assets/originals/a877f828757aa75308c19d4cbaabd4ae0c956363339d7d8b96eb3e0746d417a8.png)
+[Contexto 6](../../assets/originals/fe971c571633f1234623ccaeabc9555a042005ecbf27065728c1ec4764fd6505.png)
+[Contexto 7](../../assets/originals/5555854330c570eb8e908aac6d4b63454738ddfb053ce0a4cc379283024e3492.png)
+[Contexto 8](../../assets/originals/a54f5d842740a9db94c0ef60e8d1044991518729b6337ef1dfc664897339b57f.png)
+
