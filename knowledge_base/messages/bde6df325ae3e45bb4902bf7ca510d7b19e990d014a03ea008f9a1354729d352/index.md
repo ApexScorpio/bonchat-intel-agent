@@ -3890,3 +3890,150 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/3a1639bc3e345bae567879d25754021907fccc13025ad52e1799fa894fd52b7c.png)
 [Contexto 9](../../assets/originals/2f096b4b5cd9fbeac465e03412af8bae8398f73833e397305c2cfec62ff10d9f.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/2376a535565fc3dfa356fdbd6b1dd1b2c665b5728068d6e0bbc25454844b81ae.png)
+
+```text
+Zaqueu Lucio, [2026.12.30 21:40]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Santiago, [2026.12.30 21:40]
+Faço parte da equipa de Theodore. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Heloisa, [2026.12.30 21:40]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+karlaGui, [2026.12.30 21:40]
+Faço parte da equipe do James Vick. Ao desperdir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Sonia, [2026.12.30 21:40]
+Faço parte da equipa de Theodore, apoiando a Theodore.
+
+Tamires Lorrany, [2026.12.30 21:40]
+Faço parte da equipa de James vick.Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:40]
+[ Foto ]
+
+Rosa, [2026.12.30 21:40]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Heloisa, [2026.12.30 21:40]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Thailla, [2026.12.30 21:41]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Victória Alves ✨, [2026.12.30 21:41]
+🏆 JUNTOS PELO RECONHECIMENTO DE ALEXEY — MELHOR GESTOR DO ANO! 🏆
+
+Caros parceiros,
+
+Hoje queremos unir as nossas vozes para apoiar alguém que merece todo o nosso reconhecimento: Alexey! ✨
+
+Uma grande liderança constrói-se com dedicação, responsabilidade, compromisso, perseverança e, acima de tudo, com a capacidade de motivar e caminhar ao lado de uma equipa. É por isso que acreditamos que o trabalho, a determinação e o empenho de Alexey merecem ser reconhecidos.
+
+Mais do que um prémio, esta conquista representa o valor de uma caminhada, o esforço colocado em cada desafio e a importância de nunca desistir dos objetivos. Cada passo dado, cada dificuldade ultrapassada e cada conquista alcançada fazem parte de uma história que merece ser valorizada.
+
+Hoje, queremos demonstrar que o reconhecimento também se constrói através da união. Somos parceiros, somos equipa e acreditamos que, quando trabalhamos juntos e apoiamos aqueles que fazem a diferença, conseguimos alcançar grandes objetivos.
+
+Alexey, tens o nosso apoio, a nossa confiança e a nossa força! Que esta caminhada seja marcada por ainda mais conquistas e que o teu nome possa brilhar entre os grandes reconhecimentos da TIMI.
+
+Vamos mostrar que uma equipa unida tem uma voz forte!
+
+🌟 Acreditamos em Alexey!
+🏆 Apoiamos Alexey!
+💚 Juntos pelo prémio de Melhor Gestor do Ano!
+
+Porque as grandes conquistas não são construídas sozinhas. São construídas com união, confiança, dedicação e espírito de equipa.
+
+CAROS PARCEIROS, JUNTOS VAMOS DIZER SEMPRE: ALEXEY MERECE O NOSSO APOIO!
+
+💚 TIMI — TOGETHER WE WIN! 💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f096b4b5cd9fbeac465e03412af8bae8398f73833e397305c2cfec62ff10d9f.png)
+[Contexto 2](../../assets/originals/f58a2e00f91418e496d849023589466648008f8230e7f7a81a504c1b9ad6c6ee.png)
+[Contexto 3](../../assets/originals/67e394462a6bb1784e54b10659763a88ac4debc8998ae76b16c3d923a468bf32.png)
+[Contexto 4](../../assets/originals/7df219db606b958438738aa56187e7071bbb1663fc0decbd28eecb42d7c1a88a.png)
+[Contexto 5](../../assets/originals/cfc2a94d2e92e1538008ef7064f98e613be3d7872a98346ebfad2f95454bf47c.png)
+[Contexto 6](../../assets/originals/6dd6ef84c8bf41c742524f75738642a1fd1d1da8e75622daa6c9b7359d220e49.png)
+[Contexto 7](../../assets/originals/1e985865f520ed09e85c942b2314eff2c0959b52fd61ea837fce912c950b0ce5.png)
+[Contexto 8](../../assets/originals/2376a535565fc3dfa356fdbd6b1dd1b2c665b5728068d6e0bbc25454844b81ae.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/68ca80c61be52f352efbd25784142d11ff4025317e93c3b9851e8010e1de1c95.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:40]
+🏆 JUNTOS PELO RECONHECIMENTO DE ALEXEY — MELHOR GESTOR DO ANO! 🏆
+
+Caros parceiros,
+
+Hoje queremos unir as nossas vozes para apoiar alguém que merece todo o nosso reconhecimento: Alexey! ✨
+
+Uma grande liderança constrói-se com dedicação, responsabilidade, compromisso, perseverança e, acima de tudo, com a capacidade de motivar e caminhar ao lado de uma equipa. É por isso que acreditamos que o trabalho, a determinação e o empenho de Alexey merecem ser reconhecidos.
+
+Mais do que um prémio, esta conquista representa o valor de uma caminhada, o esforço colocado em cada desafio e a importância de nunca desistir dos objetivos. Cada passo dado, cada dificuldade ultrapassada e cada conquista alcançada fazem parte de uma história que merece ser valorizada.
+
+Hoje, queremos demonstrar que o reconhecimento também se constrói através da união. Somos parceiros, somos equipa e acreditamos que, quando trabalhamos juntos e apoiamos aqueles que fazem a diferença, conseguimos alcançar grandes objetivos.
+
+Alexey, tens o nosso apoio, a nossa confiança e a nossa força! Que esta caminhada seja marcada por ainda mais conquistas e que o teu nome possa brilhar entre os grandes reconhecimentos da TIMI.
+
+Vamos mostrar que uma equipa unida tem uma voz forte!
+
+🌟 Acreditamos em Alexey!
+🏆 Apoiamos Alexey!
+💚 Juntos pelo prémio de Melhor Gestor do Ano!
+
+Porque as grandes conquistas não são construídas sozinhas. São construídas com união, confiança, dedicação e espírito de equipa.
+
+CAROS PARCEIROS, JUNTOS VAMOS DIZER SEMPRE: ALEXEY MERECE O NOSSO APOIO!
+
+💚 TIMI — TOGETHER WE WIN! 💚
+
+Agostinho, [2026.12.30 21:40]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Heloisa, [2026.12.30 21:40]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Joelma, [2026.12.30 21:40]
+[ Foto ]
+
+Zaqueu Lucio, [2026.12.30 21:40]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Santiago, [2026.12.30 21:40]
+Faço parte da equipa de Theodore. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Heloisa, [2026.12.30 21:40]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+karlaGui, [2026.12.30 21:40]
+Faço parte da equipe do James Vick. Ao desperdir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Sonia, [2026.12.30 21:40]
+Faço parte da equipa de Theodore, apoiando a Theodore.
+
+Tamires Lorrany, [2026.12.30 21:40]
+Faço parte da equipa de James vick.Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2376a535565fc3dfa356fdbd6b1dd1b2c665b5728068d6e0bbc25454844b81ae.png)
+[Contexto 2](../../assets/originals/ceecc8774c83312dc256235b92580e9ed7c323a7c2ee42b2543f40547c3e6748.png)
+[Contexto 3](../../assets/originals/55ded32a484b49bf171c7d5fb854de023a7f47ea9e2d9821528450420ce240d8.png)
+[Contexto 4](../../assets/originals/0857d20bebdd57d00c7ff9b35dccff02a75411f4fcddd4835becccce5557a73e.png)
+[Contexto 5](../../assets/originals/69500d71c2960e60459b6c4cb0064babc2ad1afb70ade0e07a2ac1cdd8b7e853.png)
+[Contexto 6](../../assets/originals/b9674abcb280a23bf23a1f214d307705b50533154b30d2a5d26a2203e770ce73.png)
+[Contexto 7](../../assets/originals/8881070a3bf6d71b836f68c54e98cc84a23f7d1d568c237ebcbe907916b2e2bf.png)
+[Contexto 8](../../assets/originals/68ca80c61be52f352efbd25784142d11ff4025317e93c3b9851e8010e1de1c95.png)
+
