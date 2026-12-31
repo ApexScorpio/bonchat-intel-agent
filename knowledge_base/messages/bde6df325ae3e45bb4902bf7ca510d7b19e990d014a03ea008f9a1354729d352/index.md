@@ -8176,3 +8176,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6985910f5e4d3d310407ad88cb0d914246ac375c1d55f2c2c95336e17d74f2a.png)
 [Contexto 8](../../assets/originals/fd60864d078ce51e6819ec8c541cadab664508c700c5a7ed68e2f642bc6da1fd.png)
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/0e27693a0aac1c3a2caba623f49a44bfbbbe7beef4a36e0e889901d451998281.png)
+
+```text
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+
+So, [2026.12.30 11:49]
+[ Foto ]
+
+Tomás, [2026.12.30 11:49]
+Bom dia a todos sou novo acabei de comprar um equipamento T4 e ainda ganhei uma oportunidade de sorteio
+
+cleo Oliveira, [2026.12.30 11:50]
+Olá a todos! Sou a Cleoneide.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 724 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+So, [2026.12.30 11:51]
+[ Foto ]
+
+joceliatimi, [2026.12.30 11:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd60864d078ce51e6819ec8c541cadab664508c700c5a7ed68e2f642bc6da1fd.png)
+[Contexto 2](../../assets/originals/788ab10e37b1184996b3b55d43a73d249564297e95a41b37f839ce0db37ffdab.png)
+[Contexto 3](../../assets/originals/0202afdc01a21af4c935e42f0b500e473cc4f210d6d5adf0c028381f2c0550b5.png)
+[Contexto 4](../../assets/originals/e420df89cb1c29ae17df1591f1eeefe5aa579fcdf0efeb19595edc53392c6853.png)
+[Contexto 5](../../assets/originals/6395e882387be032d3f30619798cb8b409fa423bac1ebf751912eafbf504cfa9.png)
+[Contexto 6](../../assets/originals/aa4be74489acdb9330c01976aba54d25e84a4d36093eaf35ec02f8cb6cdf816b.png)
+[Contexto 7](../../assets/originals/fd74fcbb019d7cf49bf5e6022709052480658ea0ab10011496e5530d8645258b.png)
+[Contexto 8](../../assets/originals/24fd8b02414f06417e8a4e051adc2e4587db9b6342b4a383fb72184cb7a19783.png)
+[Contexto 9](../../assets/originals/0e27693a0aac1c3a2caba623f49a44bfbbbe7beef4a36e0e889901d451998281.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/e486476896365e00a53779a4dd7bc503c2e1cb9ddcfbf33bcee698499884e029.png)
+
+```text
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+
+Gabriel, [2026.12.30 11:48]
+[ Foto ]
+
+bruno silva, [2026.12.30 11:48]
+Olá
+
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+
+So, [2026.12.30 11:49]
+[ Foto ]
+
+Tomás, [2026.12.30 11:49]
+Bom dia a todos sou novo acabei de comprar um equipamento T4 e ainda ganhei uma oportunidade de sorteio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e27693a0aac1c3a2caba623f49a44bfbbbe7beef4a36e0e889901d451998281.png)
+[Contexto 2](../../assets/originals/50ba4b7dffe0527ca8e3ac5fde379c110d14d637a317357a56d6b1e3c2894d3c.png)
+[Contexto 3](../../assets/originals/ab926fd0aea3906eb13e077fe36c7b74a991686b99626720f22393b878f036e6.png)
+[Contexto 4](../../assets/originals/1a14e37914e3944a652fb22563815091e7aca72faf8c833821e02bc6b97bd5a9.png)
+[Contexto 5](../../assets/originals/b209a779c93dfe75e0182eab1772f99fbcfb91ea5c7cb0063fb808efc07d468f.png)
+[Contexto 6](../../assets/originals/4ce6be02d25fb2942f6265d8cd37e8e7403804fc487439ff9e711289402b736f.png)
+[Contexto 7](../../assets/originals/8136e2eda74d6b7e5e0e79e5c324f000a4bdaa02b91dbc47b627766888811881.png)
+[Contexto 8](../../assets/originals/e486476896365e00a53779a4dd7bc503c2e1cb9ddcfbf33bcee698499884e029.png)
+
