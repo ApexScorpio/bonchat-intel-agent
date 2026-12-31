@@ -9317,3 +9317,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7cf709b7f1d63762302f258142ed97842d45e50359c9be195eba277fbe709c73.png)
 [Contexto 8](../../assets/originals/2d244f7327b62562c5df978df1fff757d0c10030d7c95c59262da720517fa94d.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/6da0e967f9a80ae334a5aa31e2f1e6203063fda7b779b4a5ce207f68f760049c.png)
+
+```text
+TIMI, [2026.12.30 17:41]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.30 17:45]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:45]
+❤️Parabéns à Kelly pela promoção a S Elite!
+
+💰 Conseguiu com sucesso um bónus de formação de equipa Elite de 300 USDT! 💰
+
+Edgar Afonso, [2026.12.30 17:50]
+[ Vídeo ]
+
+Aline, [2026.12.30 17:50]
+[ Foto ]
+
+Aline, [2026.12.30 17:50]
+[ Foto ]
+
+Aline, [2026.12.30 17:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5294cff9f4c1e65a79f9c9bdf2d291f34840dc3653af29a41c9812f6ee79568a.png)
+[Contexto 2](../../assets/originals/0d1d1dafa2db2e1909ce5ad470ae5ae15e3494698153ba8167dc15d7bae3c53f.png)
+[Contexto 3](../../assets/originals/de0f3ddb3f0a2b42175240fd8d629523399e6c8d3bfc26447c69d421d5354d0a.png)
+[Contexto 4](../../assets/originals/5f89a04ab1efa1e40f6a9dd14eca14f41ef0a919b2fab4a2a1f0659837255dfb.png)
+[Contexto 5](../../assets/originals/60ec9a3ed6fb769c2ffbd3055c185f7ada7dbed0aede495ae7938a6ec8d3ce05.png)
+[Contexto 6](../../assets/originals/84314645ff8cbfd3926649794ce1904e448ba3c80a968e13ed8f984a1f26b801.png)
+[Contexto 7](../../assets/originals/317f375afced8a7e7b7fe2c0af85c821da5d338d6ddd063a324b293cd851093b.png)
+[Contexto 8](../../assets/originals/6da0e967f9a80ae334a5aa31e2f1e6203063fda7b779b4a5ce207f68f760049c.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/dc1a5ebb4eae10238a2c081d2271c676716de72f789ebcb526b8b3878c28e079.png)
+
+```text
+TIMI, [2026.12.30 17:32]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:32]
+🎉🎉🎉O agente Paulo, do Brasil, partilha contigo que já levantou um total de 10000 USDT desde que se juntou à TIMI.
+
+Benedita, [2026.12.30 17:33]
+Consegui carregar 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias.
+
+Miguel, [2026.12.30 17:38]
+[ Foto ]
+
+Miguel, [2026.12.30 17:38]
+Pagamento da t6 recebido
+
+TIMI, [2026.12.30 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:41]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.30 17:45]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:45]
+❤️Parabéns à Kelly pela promoção a S Elite!
+
+💰 Conseguiu com sucesso um bónus de formação de equipa Elite de 300 USDT! 💰
+
+Edgar Afonso, [2026.12.30 17:50]
+[ Vídeo ]
+
+Aline, [2026.12.30 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6da0e967f9a80ae334a5aa31e2f1e6203063fda7b779b4a5ce207f68f760049c.png)
+[Contexto 2](../../assets/originals/6ac18dbea4dd3cdb4bd3b893d3e73dd62ed4249ee15d81640b8aacf30c143b65.png)
+[Contexto 3](../../assets/originals/57c2cfb376d09594b466ef5e05bf0fc89de170dd53ce3d716500ab742034d220.png)
+[Contexto 4](../../assets/originals/f7aca6ef4d9150067343d91c844f5cfdf5005b47449385faf8b542720e3f1d6f.png)
+[Contexto 5](../../assets/originals/591f6fe665074f9563664481ef8606bb768a6125268989606bc3946f80c36a79.png)
+[Contexto 6](../../assets/originals/c5aa699037362b1d31939be36400b64a3104795db983df9355268878d505659f.png)
+[Contexto 7](../../assets/originals/f31031913ae8f4e245dce34a0b9bab2d0fbb1563adce4390b1c84cd4136f6de7.png)
+[Contexto 8](../../assets/originals/dc1a5ebb4eae10238a2c081d2271c676716de72f789ebcb526b8b3878c28e079.png)
+
