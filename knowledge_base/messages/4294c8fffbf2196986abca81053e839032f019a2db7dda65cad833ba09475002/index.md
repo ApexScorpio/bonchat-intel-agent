@@ -4861,3 +4861,55 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/09cc59787649196578b3e1dcdfafcbbfb192d67f0b1744051529b5da1a696663.png)
 [Contexto 8](../../assets/originals/ba9c9af9b8f0de33339ab8d794de02c285565302ea326b95c9e1cdb136715de6.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/2f733a9a9ad2134843b192cb671992fc847c6767223ca504be6029cebac830ba.png)
+
+```text
+Albertino Costa, [2026.12.30 21:00]
+[ Foto ]
+
+Coelho, [2026.12.30 21:00]
+boas
+
+Theodore, [2026.12.30 21:00]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.30 21:01]
+Daqui a poucos dias, 2026 vai terminar e vamos dar as boas-vindas ao novo ano de 2027.
+
+Theodore, [2026.12.30 21:02]
+Esta noite não houve muita gente na reunião. Podem avisar-se uns aos outros. Depois de a reunião terminar, vou enviar recompensas de sorte.
+
+Theodore, [2026.12.30 21:02]
+
+
+Theodore, [2026.12.30 21:03]
+Todos os anos, no final do ano, olhamos para trás para ver o que ganhámos e o que perdemos. Mas esta noite não quero falar de resultados e objetivos; quero falar com todos sobre a família, os laços afetivos e o verdadeiro sentido de nos esforçarmos por viver.
+
+Theodore, [2026.12.30 21:03]
+Gostaria de pedir a todos que pensem seriamente: quando andamos sempre a procurar uma vida melhor, será que damos realmente valor às pessoas que estão sempre ao nosso lado?
+
+Theodore, [2026.12.30 21:04]
+Os nossos pais vão envelhecendo ano após ano. Em pequenos, esforçavam-se por nos dar a melhor vida; depois de crescermos, habituaram-se a poupar e a assumir tudo sozinhos.
+
+Theodore, [2026.12.30 21:04]
+[ Foto ]
+
+Theodore, [2026.12.30 21:04]
+Perguntamos-lhes do que precisam, e eles dizem sempre: “Não me falta nada, trata bem de ti.”
+
+Theodore, [2026.12.30 21:05]
+Mas será que realmente não lhes falta nada?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba9c9af9b8f0de33339ab8d794de02c285565302ea326b95c9e1cdb136715de6.png)
+[Contexto 2](../../assets/originals/3116e8eb2a401dce53508202b45107047ba8aef3bf59635b7ea6f862c1415046.png)
+[Contexto 3](../../assets/originals/bc2b9deb42d7b59e1e562e315f64630d179f6ff0acfec6b64ebd2795c7a77f82.png)
+[Contexto 4](../../assets/originals/e7f3d6327aab63433bc874334d771dba03fcdfa9f8405714ac6da9c186f8854d.png)
+[Contexto 5](../../assets/originals/94feec2c7802c964491480fe5ebd583b849695c25b58e51c919a7c07c3d1ba76.png)
+[Contexto 6](../../assets/originals/cd461f5f5003f6d748dc1049d79626639d97dc98aefc2268536cf2e65539a4cc.png)
+[Contexto 7](../../assets/originals/7c8ce77e57abcd4ae30b39a6662e36b286dbc2740f02dd2f39e4694d7d4bbf72.png)
+[Contexto 8](../../assets/originals/2f733a9a9ad2134843b192cb671992fc847c6767223ca504be6029cebac830ba.png)
+
