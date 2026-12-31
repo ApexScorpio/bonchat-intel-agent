@@ -4913,3 +4913,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7c8ce77e57abcd4ae30b39a6662e36b286dbc2740f02dd2f39e4694d7d4bbf72.png)
 [Contexto 8](../../assets/originals/2f733a9a9ad2134843b192cb671992fc847c6767223ca504be6029cebac830ba.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/a326ee5766eb078c019fd915f7bd08979964b6497340ac83f993f803f8e890af.png)
+
+```text
+Cristina, [2026.12.30 21:00]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.30 21:00]
+presente
+
+Amadeu, [2026.12.30 21:00]
+presente
+
+Santana Raposo, [2026.12.30 21:00]
+presente
+
+Albertino Costa, [2026.12.30 21:00]
+[ Foto ]
+
+Coelho, [2026.12.30 21:00]
+boas
+
+Theodore, [2026.12.30 21:00]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.30 21:01]
+Daqui a poucos dias, 2026 vai terminar e vamos dar as boas-vindas ao novo ano de 2027.
+
+Theodore, [2026.12.30 21:02]
+Esta noite não houve muita gente na reunião. Podem avisar-se uns aos outros. Depois de a reunião terminar, vou enviar recompensas de sorte.
+
+Theodore, [2026.12.30 21:02]
+
+
+Theodore, [2026.12.30 21:03]
+Todos os anos, no final do ano, olhamos para trás para ver o que ganhámos e o que perdemos. Mas esta noite não quero falar de resultados e objetivos; quero falar com todos sobre a família, os laços afetivos e o verdadeiro sentido de nos esforçarmos por viver.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d6116756f29814738428941496b0d33c62156eb64dd2a8036f2f181807f7893.png)
+[Contexto 2](../../assets/originals/d23cffd0c1b697d4dc3b045fcf831e5ea73d2caa4510cf7d89fcec6c78cfcc8d.png)
+[Contexto 3](../../assets/originals/53f12e30a1c6af6333551e22e1c3e8f90c0fce4c72c6769d49f26106132cfd8a.png)
+[Contexto 4](../../assets/originals/988a86b86abe6c14ae83cb0ca9b428d40d9a72c3a7d271045afa5f735f5c181c.png)
+[Contexto 5](../../assets/originals/5850137238adcf44e64351617b7ce80893b9fd6555293189dbfe82bd9a740106.png)
+[Contexto 6](../../assets/originals/67b72c40c4296cf4dbf7ba8d1df8a638a876d74223ced22021e86295b6544691.png)
+[Contexto 7](../../assets/originals/4c212022423d992ab0402a98f6271704296c2e8ea618997e265f6c8be6f9d786.png)
+[Contexto 8](../../assets/originals/a326ee5766eb078c019fd915f7bd08979964b6497340ac83f993f803f8e890af.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/14679b9b588b743b84446f7b3785ae5206b5a0dff6e437bb8b3a1d1c8b2abd30.png)
+
+```text
+Welington, [2026.12.30 21:00]
+boa noite
+
+Lorenzo Barili, [2026.12.30 21:00]
+presente
+
+maria galopim, [2026.12.30 21:00]
+boa noite presente
+
+Suzi, [2026.12.30 21:00]
+presente
+
+Marlon BRASIL, [2026.12.30 21:00]
+boa noite
+
+Paulo Ramalho, [2026.12.30 21:00]
+presente
+
+Goncalves, [2026.12.30 21:00]
+Miss Borba, estou aqui
+
+Aliona, [2026.12.30 21:00]
+[ Foto ]
+
+Cristina, [2026.12.30 21:00]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.30 21:00]
+presente
+
+Amadeu, [2026.12.30 21:00]
+presente
+
+Santana Raposo, [2026.12.30 21:00]
+presente
+
+Albertino Costa, [2026.12.30 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2126e21fddb369e6782af6c2e251160ea5f180285873c2f66387d9ace3b9016b.png)
+[Contexto 2](../../assets/originals/7cd7b80c14141a00763e2b2fa329eb48a7d7b8510009185e7a42640f1be53aec.png)
+[Contexto 3](../../assets/originals/cefa25f73aa1cb737ddf6e0600c9cd89df3455fb61813548a1c7ffbcff4ceaa5.png)
+[Contexto 4](../../assets/originals/a487ee7a9091eada2af340d3d8ff3201934a7ffb4b8e02d895ef947a3ba2ba73.png)
+[Contexto 5](../../assets/originals/2940ab40de88070ead613ae480fb60b0d79ead473e814ae19a1398356fd4a690.png)
+[Contexto 6](../../assets/originals/bfe5f69805731787dbabf6abfcac1114b660b9dba745db701e22ca89e65b0b56.png)
+[Contexto 7](../../assets/originals/96ac05ab5a4a1a7bcc576041872fb2c07446fe73e8fa9031ec91373eb554e474.png)
+[Contexto 8](../../assets/originals/14679b9b588b743b84446f7b3785ae5206b5a0dff6e437bb8b3a1d1c8b2abd30.png)
+
