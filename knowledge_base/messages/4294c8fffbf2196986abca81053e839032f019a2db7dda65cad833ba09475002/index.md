@@ -7406,3 +7406,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bffc3dc458f332a05030e44a0041d56ce5d752dbe96fdad08eb6cca3519e870b.png)
 [Contexto 8](../../assets/originals/ac6dea340c8789aec938809b459bc1de21145a479e2690bd5517dfe893c1c295.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/1af7a123db10b3a760354a8e9a2451751284fc4fe28078a15105712d57cd3990.png)
+
+```text
+Marcia, [2026.12.30 20:25]
+Parabéns Davison pelas lives
+
+Richar, [2026.12.30 20:25]
+um excelente live parabéns
+
+Juninho, [2026.12.30 20:28]
+presente
+
+Bruno Ferreira, [2026.12.30 20:28]
+Live do Davidson tem sido uma enorme aprendizagem adoro ver e ouvir as lives dele uma excelente pessoa
+
+Machado, [2026.12.30 20:31]
+presente
+
+lucio, [2026.12.30 20:32]
+boa noite pronto para reunião
+
+Gilberto, [2026.12.30 20:32]
+Presente para a reunião
+
+J.Victor, [2026.12.30 20:32]
+boa tarde
+
+J.Victor, [2026.12.30 20:33]
+presente
+
+Richar, [2026.12.30 20:33]
+concordo plenamente com isso ✌️✌️
+
+Jorgedias, [2026.12.30 20:34]
+boa noite
+
+Bruno Ferreira, [2026.12.30 20:35]
+👍👍👍
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:36]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:36]
+live uauuu
+
+Martfil, [2026.12.30 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a52bcf661c5497d76c8b0199562c0d4c8c94e7644e41ed44d1c53b330e3d92c.png)
+[Contexto 2](../../assets/originals/cd49fe7a2aa53316972dc9d82eadd5cedcca2e8c0a08de1c60e372122a7b8cc2.png)
+[Contexto 3](../../assets/originals/c1bf1c17a57e66fbb009f7a47689350b4b108ec766f7ac9c2a93f5830394ba9f.png)
+[Contexto 4](../../assets/originals/f2925277b6e713bbaab3d27c1fbad314173b82c697953a5c52543f53e53039fd.png)
+[Contexto 5](../../assets/originals/8a081ba49684f7ff6832d48b64beb2c42c55a2e5d83fc7e82961fdfc99f6a03d.png)
+[Contexto 6](../../assets/originals/91932218504d6973463459c4b033d3eacc72ff21d25b6ad368c2abc15e005c87.png)
+[Contexto 7](../../assets/originals/79a59e2af6394c097905c0eb91c27ae4e2a3e197901fa3238fbb873fbc6132ac.png)
+[Contexto 8](../../assets/originals/1af7a123db10b3a760354a8e9a2451751284fc4fe28078a15105712d57cd3990.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/b8462c11768b3b42b6992df47d149cfbc8d6d863d161bc4adf99c753c0e46803.png)
+
+```text
+eduarda, [2026.12.30 20:21]
+presente
+
+William, [2026.12.30 20:23]
+presente
+
+Tuanny, [2026.12.30 20:23]
+Presente boa noite para todos
+
+seven, [2026.12.30 20:23]
+Olá langores
+
+João Batista, [2026.12.30 20:24]
+Presente
+
+costa, [2026.12.30 20:24]
+Olá boa noite.
+
+Diego, [2026.12.30 20:24]
+presente
+
+Marcia, [2026.12.30 20:24]
+[ Foto ]
+
+Marcia, [2026.12.30 20:25]
+Parabéns Davison pelas lives
+
+Richar, [2026.12.30 20:25]
+um excelente live parabéns
+
+Juninho, [2026.12.30 20:28]
+presente
+
+Bruno Ferreira, [2026.12.30 20:28]
+Live do Davidson tem sido uma enorme aprendizagem adoro ver e ouvir as lives dele uma excelente pessoa
+
+Machado, [2026.12.30 20:31]
+presente
+
+lucio, [2026.12.30 20:32]
+boa noite pronto para reunião
+
+Gilberto, [2026.12.30 20:32]
+Presente para a reunião
+
+J.Victor, [2026.12.30 20:32]
+boa tarde
+
+J.Victor, [2026.12.30 20:33]
+presente
+
+Richar, [2026.12.30 20:33]
+concordo plenamente com isso ✌️✌️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8970ac8ef344a9675e5bee340b3c368bd7c14bd82c39074cfee0b0233003646.png)
+[Contexto 2](../../assets/originals/3efcd5c11f79ee82d47374a57f8c5cb148e37f75c796b0a36ef567640fd049d1.png)
+[Contexto 3](../../assets/originals/94ee76cbe2deb2a6dbfde2dae0ad9f7e18260c9a85fd3e4d3769528edefcb57f.png)
+[Contexto 4](../../assets/originals/4de6ffb0c562df82562212fc6d7b8f30762e55aa4162900ff900da5e1fe2ed6f.png)
+[Contexto 5](../../assets/originals/b66ac7ed9ae82ce91308e23b03a0e35ed8d95eaa986f66f0ce33cf80f69659ac.png)
+[Contexto 6](../../assets/originals/50831a0d975b450a3f09cb17285b8443d3805970d0168cb7876d50f38f950d2a.png)
+[Contexto 7](../../assets/originals/617bcc31a010fe26ee3ddc73be67a8746a19efcdf23154cd6fb6837a77a9a377.png)
+[Contexto 8](../../assets/originals/b8462c11768b3b42b6992df47d149cfbc8d6d863d161bc4adf99c753c0e46803.png)
+
