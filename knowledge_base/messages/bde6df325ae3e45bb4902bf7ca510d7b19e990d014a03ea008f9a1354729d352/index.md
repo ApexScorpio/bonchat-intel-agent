@@ -8255,3 +8255,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8136e2eda74d6b7e5e0e79e5c324f000a4bdaa02b91dbc47b627766888811881.png)
 [Contexto 8](../../assets/originals/e486476896365e00a53779a4dd7bc503c2e1cb9ddcfbf33bcee698499884e029.png)
 
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/064041e064c5b66178e27742c1f266625997d29048dac7bb9872afed9d1aa113.png)
+
+```text
+mariocosta, [2026.12.30 11:48]
+[ Foto ]
+
+Xisto, [2026.12.30 11:48]
+Estou a candidatar-me para participar neste desafio.
+
+Tamanho atual da equipa: 16 pessoas
+
+Período do desafio: 30 de dezembro a 15 de janeiro
+
+Objetivo do desafio: Adicionar 20 parceiros em 15 dias, elevando o tamanho total da equipa para 36 pessoas.
+
+Recompensa da inscrição: 500 USDT
+
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+
+Gabriel, [2026.12.30 11:48]
+[ Foto ]
+
+bruno silva, [2026.12.30 11:48]
+Olá
+
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e486476896365e00a53779a4dd7bc503c2e1cb9ddcfbf33bcee698499884e029.png)
+[Contexto 2](../../assets/originals/e4bd42fe2c2d628849e87d8fcdcb21e5d4284cf6028f0b707051dfbb7256b655.png)
+[Contexto 3](../../assets/originals/68f0799ec39b5378580cdbef6d70a69b36b52ddd7123057b31d2d59508163e6f.png)
+[Contexto 4](../../assets/originals/f707fab69df9ab0c38f7758592d68c38fb130adefd36f4390f49ca5243256ab3.png)
+[Contexto 5](../../assets/originals/2709d71bba5d34a71304862d431d3106e3daf2cb367ba7fd079d800aa7bb8103.png)
+[Contexto 6](../../assets/originals/aa28843479bfc569c2d503edb78c4805ddea4172f4e826bbeba383947e5a366b.png)
+[Contexto 7](../../assets/originals/95acaae61350bbccc290ec3205a97cc5fa10973c2120094b20d45b0478f9d5f8.png)
+[Contexto 8](../../assets/originals/064041e064c5b66178e27742c1f266625997d29048dac7bb9872afed9d1aa113.png)
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/aa60f7f049a1480fa8158359b60daebc84028048784db05bc604afeb56ae8385.png)
+
+```text
+Monteiro, [2026.12.30 11:45]
+[ Foto ]
+
+Yuli, [2026.12.30 11:45]
+[ Foto ]
+
+sales, [2026.12.30 11:46]
+Parabéns aos parceiros engajados
+
+Meire, [2026.12.30 11:46]
+tem jeito nao  eles nao respeitam a ordens da imprensa
+
+Ediney007, [2026.12.30 11:47]
+bom dia
+
+mariocosta, [2026.12.30 11:48]
+[ Foto ]
+
+Xisto, [2026.12.30 11:48]
+Estou a candidatar-me para participar neste desafio.
+
+Tamanho atual da equipa: 16 pessoas
+
+Período do desafio: 30 de dezembro a 15 de janeiro
+
+Objetivo do desafio: Adicionar 20 parceiros em 15 dias, elevando o tamanho total da equipa para 36 pessoas.
+
+Recompensa da inscrição: 500 USDT
+
+Tomás, [2026.12.30 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1a333a426f7680ad425d5c79750b254465c25bb955a0c74c03ebfa9c83f328c.png)
+[Contexto 2](../../assets/originals/5461570b55095f939d2e7e66a4c1a01aa17eab76b895f3c9f1e671e02be747fe.png)
+[Contexto 3](../../assets/originals/ac0bffdf423ff13ef4ceb61e64a104fd60b0c2710d1f9676883906c642fc5866.png)
+[Contexto 4](../../assets/originals/d908d45eb08caa2ecf0a84fc292f5af8c08bd110251c9e5650b020ee633f5ffc.png)
+[Contexto 5](../../assets/originals/4c4e00c5b8b4b14389f7ff0d66a6d869d99d1f5bfe09cba473b1b36c4a81d6d8.png)
+[Contexto 6](../../assets/originals/766534b05334fa0dac1528600b9f8cf085ae7fa0aafc37a8b5288324529cbfc7.png)
+[Contexto 7](../../assets/originals/2671c02d565f77f6d3135ad5a6e5e62734e16217c121fd1449aea6095a24fa28.png)
+[Contexto 8](../../assets/originals/aa60f7f049a1480fa8158359b60daebc84028048784db05bc604afeb56ae8385.png)
+
