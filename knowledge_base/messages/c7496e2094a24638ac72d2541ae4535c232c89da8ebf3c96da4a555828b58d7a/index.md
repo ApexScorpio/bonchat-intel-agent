@@ -2395,3 +2395,178 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/971aa341359a6c42c5df37f62df11e6fbd94a5fc76cc2c6bba8479cf67ee8cbb.png)
 [Contexto 8](../../assets/originals/5c2eec34cebd5c350a57d121e93a3bd0405eb7d87445474a33ebfa755a8c86e8.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/fe5f17a4f33126e56509a56d8104c6b476b00220ae4e596b29a91d5a8a07f4e6.png)
+
+```text
+Mendes, [2026.12.30 21:27]
+boas festas 
+bom ano para todos
+
+empty, [2026.12.30 21:27]
+feliz ano novo
+
+empty, [2026.12.30 21:27]
+Meu desejo é dar pra minha mãe um jogo de panelas ,e meu maior arrependimento é não ter feito parte da TIMI desde o início.
+
+Andrea Bispo, [2026.12.30 21:27]
+Para receber bonus em usdts. 
+Vai ao perfil  do aplicativo e acessa ao código resgate , e coloca o código.
+
+empty, [2026.12.30 21:27]
+obrigado Theodore ☺️
+
+Marques, [2026.12.30 21:27]
+não percebi
+
+jesus, [2026.12.30 21:27]
+0.4
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:27]
+Feliz Ano Novo à Família TIMI!
+
+Fátima, [2026.12.30 21:27]
+Um Feliz Ano Novo Theodore
+
+Marco, [2026.12.30 21:27]
+Um feliz ano novo para todos
+
+Cunha, [2026.12.30 21:27]
+Obrigado. Desejo de próspero ano com saúde
+
+Liam, [2026.12.30 21:27]
+Boas entradas.
+
+Dias, [2026.12.30 21:27]
+O meu arrependimento é não ter mais para ajudar a família.
+
+Lana, [2026.12.30 21:27]
+50$ parfum
+
+empty, [2026.12.30 21:27]
+.meu desejo está junto dos meus filhos,arrependimento estar longe da família
+
+empty, [2026.12.30 21:27]
+obrigado
+
+empty, [2026.12.30 21:27]
+feliz ano a tudos
+
+Diana, [2026.12.30 21:27]
+presente
+
+empty, [2026.12.30 21:27]
+obrigada
+
+Ligia, [2026.12.30 21:27]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:27]
+Theodor, só tenho uma palavra para lhe dizer.
+PARABÉNS.
+
+Luisa, [2026.12.30 21:27]
+0.87 obrigado theodore
+
+Samuel jr, [2026.12.30 21:27]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c2eec34cebd5c350a57d121e93a3bd0405eb7d87445474a33ebfa755a8c86e8.png)
+[Contexto 2](../../assets/originals/b5907006075230b508d90414eb7ed4f5d4811d3a8af1a92187d3753da0919942.png)
+[Contexto 3](../../assets/originals/36ea16cfc0c6313fd4b357a7821041ecd54b2b9f9deaf6762c078fed74d4a626.png)
+[Contexto 4](../../assets/originals/8a5d097679dcefe6741cb3207cb0149e66aeb33b6cea6344fff3e511b99db29a.png)
+[Contexto 5](../../assets/originals/6e35194da3283b319fc82aa73cd3d4bcb81bb98aaa3f5668310eb2aaa623ca7e.png)
+[Contexto 6](../../assets/originals/9bc41e982c2c79c78ea4d8625f79d97662d8d9b7cec5f2e90239354618dfa617.png)
+[Contexto 7](../../assets/originals/7c1d76a24f1ffe5b2d74987e7a8578f09a059cf34e8b08ebc92900e588beed3d.png)
+[Contexto 8](../../assets/originals/fe5f17a4f33126e56509a56d8104c6b476b00220ae4e596b29a91d5a8a07f4e6.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/631dfcd943e4c2c876e82c68a3d6cb8316e8e43504ab926b23eaee8f6b7482ce.png)
+
+```text
+Andrei Marjineanu, [2026.12.30 21:26]
+[ Foto ]
+
+AntonioBarreto, [2026.12.30 21:26]
+Bom fim de ano
+
+João Neto, [2026.12.30 21:26]
+parabéns 👏🎈🎈
+
+Nilza Batista, [2026.12.30 21:26]
+esgotado
+
+Richar, [2026.12.30 21:26]
+🥂🍾🥂🍾🥂🍾
+
+Rafael, [2026.12.30 21:26]
+Obrigado, feliz ano novo
+
+serifo Keita, [2026.12.30 21:26]
+consegue 0,3
+
+empty, [2026.12.30 21:26]
+Obrigado pela reunião. Feliz ano novo!!!
+
+Fernanda, [2026.12.30 21:26]
+obgada  Theodore
+
+YARA VARELA, [2026.12.30 21:27]
+Obrigada pelas tuas palavras Theodore,  feliz 2027 pra ti tua família
+
+Lucas, [2026.12.30 21:27]
+👍🏾
+
+Adaisa, [2026.12.30 21:27]
+obrigado Theodore
+
+Marques, [2026.12.30 21:27]
+dizme que o código está esgotado
+
+Mendes, [2026.12.30 21:27]
+boas festas 
+bom ano para todos
+
+empty, [2026.12.30 21:27]
+feliz ano novo
+
+empty, [2026.12.30 21:27]
+Meu desejo é dar pra minha mãe um jogo de panelas ,e meu maior arrependimento é não ter feito parte da TIMI desde o início.
+
+Andrea Bispo, [2026.12.30 21:27]
+Para receber bonus em usdts. 
+Vai ao perfil  do aplicativo e acessa ao código resgate , e coloca o código.
+
+empty, [2026.12.30 21:27]
+obrigado Theodore ☺️
+
+Marques, [2026.12.30 21:27]
+não percebi
+
+jesus, [2026.12.30 21:27]
+0.4
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:27]
+Feliz Ano Novo à Família TIMI!
+
+Fátima, [2026.12.30 21:27]
+Um Feliz Ano Novo Theodore
+
+Marco, [2026.12.30 21:27]
+Um feliz ano novo para todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe5f17a4f33126e56509a56d8104c6b476b00220ae4e596b29a91d5a8a07f4e6.png)
+[Contexto 2](../../assets/originals/7d12ce3543267351c42ce63d22a4be6ac6cad060e59e435d8c392c384d7264f1.png)
+[Contexto 3](../../assets/originals/40b66d52bcfd98b7eb5f598c69dc12892e146099721c44b8836ba434277559f5.png)
+[Contexto 4](../../assets/originals/41082d1add3fca4b2c7b8ee53120fe90dd38b0b67b166397cd741b0550b897a5.png)
+[Contexto 5](../../assets/originals/94949bee9286059f7d84c0caa76f45a41404107ac8f7a1de899491635c104287.png)
+[Contexto 6](../../assets/originals/2b5273392fc26d5a6982e1db278f3522c421e30b4d43890d72b46f0d8491e37d.png)
+[Contexto 7](../../assets/originals/1f165951105749a5f483ac184cce0d925e2c791ac93e709b3faf9165f9bdd8a5.png)
+[Contexto 8](../../assets/originals/631dfcd943e4c2c876e82c68a3d6cb8316e8e43504ab926b23eaee8f6b7482ce.png)
+
