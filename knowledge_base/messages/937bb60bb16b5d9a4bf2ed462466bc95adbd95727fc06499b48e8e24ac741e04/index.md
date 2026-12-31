@@ -3117,3 +3117,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b889d0ed7f7fb50d6dad419189a6ba51ae42735981fc7568ee25c15d2aa71e2.png)
 [Contexto 8](../../assets/originals/fd0533842188b5283a19ad28882a9f187cb60543bcb902d0d3d526aeefc6d72a.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/e3fa74589ad33095e2d91d9fc6c83964b53d97451a7dfd39706cee601c046d77.png)
+
+```text
+empty, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+empty, [2026.12.30 00:30]
+[ Foto ]
+
+empty, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+mais um levantamento da TIMI !
+São idênticos todas as semanas e sempre a aumentar.
+
+Elaine, [2026.12.30 00:45]
+Neste vídeo, explico o rendimento que recebi desde que entrei na TIMI, em 13-11 ,e também do aumento do equipamento. O rendimento do meu equipamento  subiu para 78 USDT por dia, quando me tornei agente nível 1, além  da recompensa de agente e da recompensa de elite nível SS.
+
+Elaine, [2026.12.30 00:46]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:50]
+[ Vídeo ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Elaine, [2026.12.30 00:51]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.30 00:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd0533842188b5283a19ad28882a9f187cb60543bcb902d0d3d526aeefc6d72a.png)
+[Contexto 2](../../assets/originals/c5b91ea1539d374acfabbf9e5c5df6c1bf954a707e267ee17e021c9280e4c345.png)
+[Contexto 3](../../assets/originals/bfac98f67805b80b661bec9c102b0c6fae6a1fb2d20fbb8d2c352cb161aa37a4.png)
+[Contexto 4](../../assets/originals/e1031afb2c3886e28ba203b743daf9013fd76943382d562ac4a29b8999018b28.png)
+[Contexto 5](../../assets/originals/f7490bc93959796cd32f9298f079ab752b69019ee8d83567e28021d5ac7f3630.png)
+[Contexto 6](../../assets/originals/d16a1b77a3cd4f40dfd4be022223b212194bcc99d21ef43be611bc4a5f98e627.png)
+[Contexto 7](../../assets/originals/c2e25ba3fa7e187997ff305d45fe4b423a3fc9ceaddd7aa0a40d79aa2e628bd5.png)
+[Contexto 8](../../assets/originals/e3fa74589ad33095e2d91d9fc6c83964b53d97451a7dfd39706cee601c046d77.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/faac411c3a3b4c763bcc4d345811cebb2efb38051335ecf3bb84fadf33566de4.png)
+
+```text
+empty, [2026.12.30 00:03]
+[ Foto ]
+
+empty, [2026.12.30 00:03]
+Obrigada James ❤️
+
+RRego, [2026.12.30 00:16]
+[ Foto ]
+
+empty, [2026.12.30 00:16]
+[ Vídeo ]
+
+empty, [2026.12.30 00:18]
+[ Foto ]
+
+empty, [2026.12.30 00:18]
+Meus levantamentos de hoje💰
+
+empty, [2026.12.30 00:28]
+[ Foto ]
+
+empty, [2026.12.30 00:28]
+mais um levantamento com sucesso 🙌🏼😍
+
+empty, [2026.12.30 00:30]
+[ Foto ]
+
+empty, [2026.12.30 00:30]
+mais um levantamento com sucesso e segurança
+
+Carlos Samuel de Sousa, [2026.12.30 00:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3fa74589ad33095e2d91d9fc6c83964b53d97451a7dfd39706cee601c046d77.png)
+[Contexto 2](../../assets/originals/bcedd628ac92ac65de034676c9308497d44f10757d84090ffe15cdc7ba4e59be.png)
+[Contexto 3](../../assets/originals/a7eef988064976330d6de86961e24b53729707c0ba34e158fe9b6867530ee2f7.png)
+[Contexto 4](../../assets/originals/1a71a6b3ce4c821c0e55bd70e61265c575558ea296ff95382276005bb72b09f6.png)
+[Contexto 5](../../assets/originals/d6aff04811a4c3dff4cfbf022579fa35f07cbb229c3a3a7101907c1e3590c24d.png)
+[Contexto 6](../../assets/originals/b5ce18206fa3323900b5c071d682e7faba1949d942b1cb94990c5d858949a8ea.png)
+[Contexto 7](../../assets/originals/dcf47ad3a14b15809f788c3bb47e7dc344c3fa3b0fb7a56d4f22cc4900bdf121.png)
+[Contexto 8](../../assets/originals/faac411c3a3b4c763bcc4d345811cebb2efb38051335ecf3bb84fadf33566de4.png)
+
