@@ -5897,3 +5897,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e10932d087fd69f761bec608baf5218a1e6bf49cc63d4500f59a42b0207badd.png)
 [Contexto 8](../../assets/originals/9f258096306d23909e58ec142f379f607cbca69d8bd3fd3dd0910b3b46ebc88d.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/79527418ae881afef47d2b0f1cd0ad1c98697d5348bda6069d4cb86501c92243.png)
+
+```text
+Vando, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ka, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:34]
+[ Foto ]
+
+Filipe, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Marcelo Santos, [2026.12.30 21:34]
+boa noite maltinha
+
+João Victor, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Hernani, [2026.12.30 21:34]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ka, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pires, [2026.12.30 21:34]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Joana Assistente, [2026.12.30 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f258096306d23909e58ec142f379f607cbca69d8bd3fd3dd0910b3b46ebc88d.png)
+[Contexto 2](../../assets/originals/c343be64ecd68bc65da26d571487226ee2a2e2148868c4a564f30c1695e7f26f.png)
+[Contexto 3](../../assets/originals/43155945709a34fce1f9d1a9c6839fa1cd95f81ed86e9da42cd823fe79667927.png)
+[Contexto 4](../../assets/originals/7ae0e60220e4ef812357c145e524f1088c7243555210cb2c664eac1fcc4b3c5f.png)
+[Contexto 5](../../assets/originals/2881472defcce0a0ad54a996791d6fad55341714387136e168a1385151b6618a.png)
+[Contexto 6](../../assets/originals/69da6b950b0ffbcfd6c979721912423fbfafb316ee18d138b083af6d5df02784.png)
+[Contexto 7](../../assets/originals/045d907e472319a2c7a677eb8ef2357f26b7f7b6cbb9e9817aaa7a3c4db9b764.png)
+[Contexto 8](../../assets/originals/79527418ae881afef47d2b0f1cd0ad1c98697d5348bda6069d4cb86501c92243.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/818c482ab1675dee274a8f777f904498a421ba29bffe76073b7afe11d8a1a76c.png)
+
+```text
+RBP, [2026.12.30 21:34]
+[ Foto ]
+
+Ana Paula, [2026.12.30 21:34]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernandes, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ka, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Filipe, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Martin Bernardino, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Mara, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Vando, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ka, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:34]
+[ Foto ]
+
+Filipe, [2026.12.30 21:34]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79527418ae881afef47d2b0f1cd0ad1c98697d5348bda6069d4cb86501c92243.png)
+[Contexto 2](../../assets/originals/0c94f48e049b8f30784c754188c4874da01a9c68915c55f4851343452f161fa0.png)
+[Contexto 3](../../assets/originals/1104898511fd971dcdae8d0932d8c2b1ac92fa2e1e75b1c5f09ae5ff67cef3c8.png)
+[Contexto 4](../../assets/originals/62fb89db186bd96cbbab3c316f6dbd4366f7472f0994b2d1ac4bcc915bb21dfd.png)
+[Contexto 5](../../assets/originals/27680c14c4fbd5a7277d6cd9d6aa8c2799c8a3299a99e5213097daa3369d3ed8.png)
+[Contexto 6](../../assets/originals/1280a28bb7b1c7be21ef6588e1d569f9aebe0c8400ff4a73375bddbadc2c02ba.png)
+[Contexto 7](../../assets/originals/a0b1ed7f93e6e53d586ce175bb7bfbb504aca0bfe47106d2202cc875d70e20f8.png)
+[Contexto 8](../../assets/originals/7bbf14a0ba93fddc9b1898ff9a2fa39c52378770d13f4b4e42df18b702a788d5.png)
+[Contexto 9](../../assets/originals/818c482ab1675dee274a8f777f904498a421ba29bffe76073b7afe11d8a1a76c.png)
+
