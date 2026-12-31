@@ -10379,3 +10379,110 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/62f02f44e3dcc945e4cf141bfbb88cb8e9e608b2a736f659480d14ddbcebbaef.png)
 [Contexto 9](../../assets/originals/0f904a697dbf550b1c2c9eeddab47a59371ccfc268037b7b39d5d367edb57131.png)
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/49b07e7c970c401cf189d7c465e84f6ed8b7bd385d090f6ab4f5ef56fdb3053a.png)
+
+```text
+Maria, [2026.12.30 14:41]
+[ Foto ]
+
+Theodore, [2026.12.30 14:41]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Maria, [2026.12.30 14:43]
+[ Foto ]
+
+Dayana Soares, [2026.12.30 14:48]
+olá enviei mensagem para te e não respondeste desde manhã
+
+Maria, [2026.12.30 14:51]
+[ Vídeo ]
+
+Maria, [2026.12.30 14:52]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 645 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Laura, [2026.12.30 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f904a697dbf550b1c2c9eeddab47a59371ccfc268037b7b39d5d367edb57131.png)
+[Contexto 2](../../assets/originals/46972f382e6e1ae9a305773dee7a2da72f517e5ab0803d7375e43f25f1987907.png)
+[Contexto 3](../../assets/originals/28fb36f7f261a67301b5e6a009da7539eab2c8c7f1f5c2b1026f56664ce4e7b9.png)
+[Contexto 4](../../assets/originals/aeb73894ab7ef6d6166b611984ce36adbf46a4e6dea9c6b363a09f41a5a089d2.png)
+[Contexto 5](../../assets/originals/b281eb8e910b41132eed4bb695b625822c1bd7d0c8133190282f01bc075650ae.png)
+[Contexto 6](../../assets/originals/bb870bc8893f3ed7cdbb14b5980d25236c2d0cedad3261255fafc4b91aa7499a.png)
+[Contexto 7](../../assets/originals/207d30eeb1bbc406ae3cf20807b79f0a6f1c06564096877d3ab155fdb8bc4fb5.png)
+[Contexto 8](../../assets/originals/49b07e7c970c401cf189d7c465e84f6ed8b7bd385d090f6ab4f5ef56fdb3053a.png)
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/e1252f2ac673b3b68eed20facdd0594dd9c4cf9be7fe2b67c4e8fd70fe8db551.png)
+
+```text
+ana martins, [2026.12.30 14:35]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+ana martins, [2026.12.30 14:35]
+[ Vídeo ]
+
+ana martins, [2026.12.30 14:35]
+👏👏👏O Lima foi promovido a SS Elite e, no próprio dia, obteve um rendimento de 3270 USDT.
+
+💰Em 5 meses desde que aderiu à TIMI, acumulou 11 000 USDT.
+
+TIMI, [2026.12.30 14:36]
+[ Vídeo ]
+
+TIMI, [2026.12.30 14:36]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+ana martins, [2026.12.30 14:39]
+Em caso de dúvidas, podem colocar aqui que nós respondemos da melhor forma.
+
+ana martins, [2026.12.30 14:40]
+Quem fez levantamentos com sucesso, por favor tire print e envie aqui no chat.
+Obrigada
+
+Maria, [2026.12.30 14:41]
+[ Foto ]
+
+Theodore, [2026.12.30 14:41]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Maria, [2026.12.30 14:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78a2e9aab7ab1ddee336df73917fcdf75b2d07ebb7dbb52fa5bdb485f3897616.png)
+[Contexto 2](../../assets/originals/04400ece63c38ab876cb8cecd8dd4596cdd76eb1f121a3d2c876647e58e2c60d.png)
+[Contexto 3](../../assets/originals/85a7ab4703ad9be25a1e3225ab6d4d859fa2edc4fd9728d888250fee3adadd87.png)
+[Contexto 4](../../assets/originals/d92618ea6214d73c65e9738818622d18fe8ad568c734a5afb84897263669d4fd.png)
+[Contexto 5](../../assets/originals/d8c560e2cff5295a8e58c19188d34c04498a1bbeb814cd2c6a4df645bfd5930a.png)
+[Contexto 6](../../assets/originals/1f8d0c0b468955b03808f698a8ccfece24ec6f70f4bc757272939d4c3a5ded94.png)
+[Contexto 7](../../assets/originals/06580e93a9d8f029c759f08c8b352c5949812c706cdf302be1a653d166a78438.png)
+[Contexto 8](../../assets/originals/e1252f2ac673b3b68eed20facdd0594dd9c4cf9be7fe2b67c4e8fd70fe8db551.png)
+
