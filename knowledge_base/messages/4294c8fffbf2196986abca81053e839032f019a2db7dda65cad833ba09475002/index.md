@@ -10655,3 +10655,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5527ea0b14e0783cc104f80e1da7135b936b7f58493ca5e9ff3ee879c2488b9.png)
 [Contexto 8](../../assets/originals/c20ba485e825f3e05d592c1635ad183c4184df2d3ea7c812b55163b04dcae7f0.png)
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/7feaec1210df28344ab12d63c841f0bab63b3c308e06035476a7d529d4c4a3dc.png)
+
+```text
+lopes, [2026.12.30 13:43]
+[ Foto ]
+
+Ferr.:, [2026.12.30 13:45]
+[ Foto ]
+
+Ferr.:, [2026.12.30 13:45]
+[ Foto ]
+
+costa, [2026.12.30 13:47]
+[ Vídeo ]
+
+costa, [2026.12.30 13:48]
+Obrigado pelo bónus da recompensa, estou muito feliz 😀
+
+Guilherme, [2026.12.30 13:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c20ba485e825f3e05d592c1635ad183c4184df2d3ea7c812b55163b04dcae7f0.png)
+[Contexto 2](../../assets/originals/ae83a0b06763e02f822220b88518bbcc3443bc8ee859f9da61970cc020a875f6.png)
+[Contexto 3](../../assets/originals/f75df356aa119465c4d21c34de7599c1212588ed8e308b10e0f50351ae20e645.png)
+[Contexto 4](../../assets/originals/53ec6cc4f8c8f7c94c274f2986c8d345176ce7f54453d5d0e25638cef5431ef0.png)
+[Contexto 5](../../assets/originals/2604a5c0772e708e90ebaeb858721bb270840aaf957e100ab67d3d6540aeee2c.png)
+[Contexto 6](../../assets/originals/e393e625bbc0a2928f95b7690bd1c57ba16745c30c6aa8e7e8d968f71daf9e27.png)
+[Contexto 7](../../assets/originals/36d4d4135e536d8d2343a53d5358934ea85ebba8263821d58fbb2d779b2294a1.png)
+[Contexto 8](../../assets/originals/7feaec1210df28344ab12d63c841f0bab63b3c308e06035476a7d529d4c4a3dc.png)
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/91fba22174addf163249af502272d86e88ebb6f3126b004a1e7c270c53d1345a.png)
+
+```text
+Paula Ferreira, [2026.12.30 13:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 13:40]
+♥️
+
+TIMI, [2026.12.30 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.30 13:42]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+lopes, [2026.12.30 13:43]
+[ Foto ]
+
+Ferr.:, [2026.12.30 13:45]
+[ Foto ]
+
+Ferr.:, [2026.12.30 13:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7feaec1210df28344ab12d63c841f0bab63b3c308e06035476a7d529d4c4a3dc.png)
+[Contexto 2](../../assets/originals/0dd103b890fe72866946f3c6eed84ce9280e174444257ae414cde83f1464c898.png)
+[Contexto 3](../../assets/originals/3aab63713878f2739e39f505b96ea88fc36e02d2f63eb18f4ad46447cf8763b2.png)
+[Contexto 4](../../assets/originals/f4d3af2f9448629a15f6d9d8221a2d6d2cbe1c367c01078cc90a5134b367c24e.png)
+[Contexto 5](../../assets/originals/0ad5ea4611a004f5a0a527c4a375a63276388555a18646bb2ecda554a6eaea90.png)
+[Contexto 6](../../assets/originals/90fa2486bd45ed58eb7b0fee1d1140c8b02dcd0b1561655a71b8e9bbb4de5b2e.png)
+[Contexto 7](../../assets/originals/287d3e3c12211fb7d4271beec75fc75f36d2854279006915164a84d12a1922cc.png)
+[Contexto 8](../../assets/originals/91fba22174addf163249af502272d86e88ebb6f3126b004a1e7c270c53d1345a.png)
+
