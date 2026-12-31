@@ -1340,3 +1340,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d52eba7cc9d6c39dcf52f79d2a560d0fe4de783e1b6a2cd794e1d2ad7a18ff8c.png)
 [Contexto 8](../../assets/originals/c06cc1b33b001654f7736c5986903600e319cab7bb53cf0fc87bb3ed9a6520e5.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/eeed6202214deb6c8ec45b020dcfc6447f20e461dc6838a1659eb55f01175ed7.png)
+
+```text
+RBP, [2026.12.30 21:35]
+[ Foto ]
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+
+Santos, [2026.12.30 21:35]
+Bom ano
+
+Lilia, [2026.12.30 21:35]
+[ Foto ]
+
+Minda, [2026.12.30 21:35]
+[ Foto ]
+
+Cunha, [2026.12.30 21:35]
+Haja saúde que o resto vai-se conseguir...🙏✨✨🙌
+
+empty, [2026.12.30 21:36]
+mais 1 retirada com sucesso obrigada theodore
+
+Eliete, [2026.12.30 21:36]
+0.27
+
+empty, [2026.12.30 21:36]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c06cc1b33b001654f7736c5986903600e319cab7bb53cf0fc87bb3ed9a6520e5.png)
+[Contexto 2](../../assets/originals/17edb9d939a6649d623389fbe5d78b3af07dacb2b5a56d258919530d9e11b8ab.png)
+[Contexto 3](../../assets/originals/f66229d91158c6c5c01339053427e5f9744242461155785c93e668bfbc2e9392.png)
+[Contexto 4](../../assets/originals/50611fbe1d275cd02f4f692d8b3e27cab1cc90e6f01d6530692a50bb8cddda3f.png)
+[Contexto 5](../../assets/originals/28cc478558a93c17bfd5d757ebb49390e705b131b580ab79fbd77e26cb904b0a.png)
+[Contexto 6](../../assets/originals/a6e0ff23c4dab9e02f552b11134b0d14aabff57a1f4e767ea5be8ec07a708405.png)
+[Contexto 7](../../assets/originals/1dd4ea7158b40feaba8f69b57a7fdda5d8987911b5435af08c53921f8bc8c5db.png)
+[Contexto 8](../../assets/originals/ceaa8e8dda241d797fc99b184e49ee8ced227d6df28d2d7682b3fcaf79b13345.png)
+[Contexto 9](../../assets/originals/eeed6202214deb6c8ec45b020dcfc6447f20e461dc6838a1659eb55f01175ed7.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/735ffdd034dd84a62a959b691106ce4a5beaa5cdf0f2b807d606bc87e94178ff.png)
+
+```text
+Rafael, [2026.12.30 21:35]
+Boas festas!!!
+
+Ivonice, [2026.12.30 21:35]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:35]
+Um excelente 2027 para todos nós 🙋😊🚴👏🎉🎊🙌
+
+RBP, [2026.12.30 21:35]
+[ Foto ]
+
+empty, [2026.12.30 21:35]
+[ Foto ]
+
+Santos, [2026.12.30 21:35]
+Bom ano
+
+Lilia, [2026.12.30 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eeed6202214deb6c8ec45b020dcfc6447f20e461dc6838a1659eb55f01175ed7.png)
+[Contexto 2](../../assets/originals/8e2502d4c0c5cacb42fca48b83af1f0cdcbb8c4cddb90995a230948f54c43277.png)
+[Contexto 3](../../assets/originals/53319b544657b73ac66adb2bcfcc5f655fa0413ac3e67c163c6aaa3e0c382aec.png)
+[Contexto 4](../../assets/originals/92862ba7be3081c193556963431dbf859a8b36e5a57658b27d41a67d05351862.png)
+[Contexto 5](../../assets/originals/86873b45545eb6ce0eaac750f851856356341e3fa18d7d3b0552431f09a1e131.png)
+[Contexto 6](../../assets/originals/d0a1502b0b17fb71ed9ddf3e937e0053bfaffc5b1afd54831187bfc654a68df3.png)
+[Contexto 7](../../assets/originals/d6b7694f250f6c7869a425fde5abf6e5a47c8567ce596d6acec52a6c7d750762.png)
+[Contexto 8](../../assets/originals/735ffdd034dd84a62a959b691106ce4a5beaa5cdf0f2b807d606bc87e94178ff.png)
+
