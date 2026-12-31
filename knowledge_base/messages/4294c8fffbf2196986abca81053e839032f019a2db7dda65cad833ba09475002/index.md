@@ -5136,3 +5136,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b254c5cd68b61cce59f99c3c558d9aa45cf1fdd54dfdebb57003ac2394dd9187.png)
 [Contexto 8](../../assets/originals/4d95fd9e508fffe8cc79e2fc722e64fb6fddf32a9dcbed4c25e03c53a1698937.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/40cdfa5ad6e2b2e2fb481d761b4f708cb8be5342119b18bd4eb96f9e24da79ca.png)
+
+```text
+Silvia Marjineanu, [2026.12.30 21:00]
+[ Foto ]
+
+Suely Domingues, [2026.12.30 21:00]
+Presente
+
+alan, [2026.12.30 21:00]
+[ Foto ]
+
+correia, [2026.12.30 21:00]
+[ Foto ]
+
+Ferr.:, [2026.12.30 21:00]
+[ Foto ]
+
+Valentim, [2026.12.30 21:00]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21bb88475a9e752e1f405a5dbedb1090b5a442d83eac994259b50802c896de0a.png)
+[Contexto 2](../../assets/originals/7ad4db761b9639619a0091c770b827f6aed639b9b26301cb1a0be2076c0b11c0.png)
+[Contexto 3](../../assets/originals/432f50852770dc6d3d0f8898d39059c202443bc43ed116b67ee6331255496565.png)
+[Contexto 4](../../assets/originals/77db98e6bbab376d8cadb4445cedcadc443d1a335aedd7c13f65776f7b4e7185.png)
+[Contexto 5](../../assets/originals/31ba34ac5f4975b3b29b33b17dcef90fc51004c9b86bcbad1d99d1cee9ff9423.png)
+[Contexto 6](../../assets/originals/25f08c45c7b798b57139cc381dfc106205e0e6c2b6b2e9c374a0afe7d6ee4639.png)
+[Contexto 7](../../assets/originals/5ab2855c5b3401e8a1b77efcd36ca0e91ea5324c1ed093fa36824ccf4ae4f2ea.png)
+[Contexto 8](../../assets/originals/40cdfa5ad6e2b2e2fb481d761b4f708cb8be5342119b18bd4eb96f9e24da79ca.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/2aa8dd2e30df6fba22153817007bc3a2cf489778f53bb4e00797c994be254274.png)
+
+```text
+MGouveia, [2026.12.30 20:59]
+Presente
+
+Aliona, [2026.12.30 21:00]
+Presente para reunião
+
+Frederica, [2026.12.30 21:00]
+boa noite a todos
+
+Lopes, [2026.12.30 21:00]
+Boa noite
+
+alan, [2026.12.30 21:00]
+[ Foto ]
+
+Carolina, [2026.12.30 21:00]
+[ Vídeo ]
+
+Neusa, [2026.12.30 21:00]
+boa moite malta
+
+claudio, [2026.12.30 21:00]
+boas
+
+Cremilde, [2026.12.30 21:00]
+boa noite
+
+Silvia Marjineanu, [2026.12.30 21:00]
+[ Foto ]
+
+Suely Domingues, [2026.12.30 21:00]
+Presente
+
+alan, [2026.12.30 21:00]
+[ Foto ]
+
+correia, [2026.12.30 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/542579369ec93c71597cf992c866a186388cb1e594447efca2202d34afa67eb9.png)
+[Contexto 2](../../assets/originals/2228404695a06cb960c9a6e50ac65210c3f1ddf16174d1dff734d398901ab212.png)
+[Contexto 3](../../assets/originals/e9cefbe692e776d302cfcd786cd906c3391ff291cb4844ad32ea7dd2544cc1c9.png)
+[Contexto 4](../../assets/originals/d19bd50e9bab38e6e44e04c5908737fe0660398885c9f85cd286d7ea80c6c70a.png)
+[Contexto 5](../../assets/originals/50563a50489a04c4c2b1ae70107ac60678e803878888ccf2ace1657be6ba4465.png)
+[Contexto 6](../../assets/originals/fb158f5e960ec513181c7b5edcfc75e9ac360008f86ce7ad77ea41068cf3a8ab.png)
+[Contexto 7](../../assets/originals/9ec3642ba7e85ce8c9f39247574c533d70317e073513c8901c1089006be18188.png)
+[Contexto 8](../../assets/originals/2aa8dd2e30df6fba22153817007bc3a2cf489778f53bb4e00797c994be254274.png)
+
