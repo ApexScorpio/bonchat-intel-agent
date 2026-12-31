@@ -12398,3 +12398,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/97e46a8b66eb8bef94e85c0ba12d7bd88d64cbf5b695b723a180ab5a58dac547.png)
 [Contexto 8](../../assets/originals/96c44bbc9e997f0987a7f4ac9a0dc38f1f5e7094b4d60f803fe69c43b9759f03.png)
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/6fd400e6bec348a02b9c65af3ecb2dc9a23f8b0b8ba0a025a63d3ef3e31ab1dd.png)
+
+```text
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+rosa, [2026.12.30 11:08]
+bom dia
+
+Adrielle, [2026.12.30 11:08]
+Bom dia
+
+Mário costa, [2026.12.30 11:08]
+aff
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f791d64ccbb6f0a2d9fc1f6f27be17e176f0da9d5b22ec3b403fb7c8523d8e78.png)
+[Contexto 2](../../assets/originals/7d44807c758a134f6e64d338eab88e4c22a755be44a752be297011c32fcc0419.png)
+[Contexto 3](../../assets/originals/ce35eb8b17fd6b486972651da9fd63007bc495cd9ea9853a7dbc7fbd39db3dd2.png)
+[Contexto 4](../../assets/originals/ec6c496f26d4d4202363f6a606ac27864bb5f7af062f85101f9dc8b2376b541e.png)
+[Contexto 5](../../assets/originals/0764b72aee855320149b73ba7b68e66fa1fd5fc1b1ac6eb7b8f9de587c28be25.png)
+[Contexto 6](../../assets/originals/eba544063a2dcb8d83d5df2240468d75f759fc0954fc44ea464f2872c48c896d.png)
+[Contexto 7](../../assets/originals/3abb0aaf5dcf008218b5ca5fb1db498fbe5864a9beacc2ee2113d211195bf492.png)
+[Contexto 8](../../assets/originals/6fd400e6bec348a02b9c65af3ecb2dc9a23f8b0b8ba0a025a63d3ef3e31ab1dd.png)
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/405b6b0fedbe1cf3c78a600b59f8e3df5fdd3836831318b28e12497d48132e6c.png)
+
+```text
+TIMI, [2026.12.30 11:03]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Said Ali, [2026.12.30 11:03]
+[ Foto ]
+
+Josiana, [2026.12.30 11:03]
+bom dia
+
+Arlete, [2026.12.30 11:04]
+Bom dia
+
+tigerlagoa, [2026.12.30 11:05]
+😄
+
+Nadisonc7, [2026.12.30 11:06]
+Gostaria de compartilhar com todos, o meu segundo levantamento com a empresa Timi, gostaria de dizer que à empresa é 100% segura e os ganhos são todos confiáveis!!
+
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d83485eee3f9a6b0459e8405ce2d2b7e1187a08f533f0f799487cdda7480f423.png)
+[Contexto 2](../../assets/originals/2fa9a6ae7cabe124a4faac2fc2b4f3c6ed9fcca28ad960b9d7e3893b46c255ea.png)
+[Contexto 3](../../assets/originals/d1cd7cccb6a56843f857d01e7ca601076d558a9c865427818fec3903af56c4a1.png)
+[Contexto 4](../../assets/originals/b9206149bf51fa1cd8a01d2fe17beaa2976e687670f8fed2d4eb4bd1c8797401.png)
+[Contexto 5](../../assets/originals/77a03c08a0e8da65539ab2cc400bad7c87b598d47d000d732f84bb1e409729f5.png)
+[Contexto 6](../../assets/originals/847e5dd71871f4a08d54f83e23da524e59b243a2ed237dc37d9b25129436beb3.png)
+[Contexto 7](../../assets/originals/90cb858073b1c43bc5425ba121d42a57ce00306076b03899598e3950434f6e3f.png)
+[Contexto 8](../../assets/originals/405b6b0fedbe1cf3c78a600b59f8e3df5fdd3836831318b28e12497d48132e6c.png)
+
