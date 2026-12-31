@@ -4572,3 +4572,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/654e7dd1185f669b79569fedb6f540e12888a1846eedd1224bbd6412a08a3057.png)
 [Contexto 8](../../assets/originals/57470f4ae713a0ae4441b7db277ff93ef9dc35ae0cb57f3a3d22de38a67d5582.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/c459e98c60549a15552f3bd4bd3ef8fcc3c06adbd3130186e0c15e3553f962e5.png)
+
+```text
+Filipa, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Márcio, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rômulo, [2026.12.30 21:38]
+[ Foto ]
+
+Helder pina, [2026.12.30 21:38]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+fernando mota, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Bete, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Levi, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernandes, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ferreira, [2026.12.30 21:38]
+Feliz ano para todos tudo de bom
+
+mariocosta, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Gabriel, [2026.12.30 21:38]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 💪👏👏👏
+
+Hermes, [2026.12.30 21:38]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Npinha, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57470f4ae713a0ae4441b7db277ff93ef9dc35ae0cb57f3a3d22de38a67d5582.png)
+[Contexto 2](../../assets/originals/4c750a3a9b249a92261fbd204ad8ad753143eacb08f0ecd6367baf55864de887.png)
+[Contexto 3](../../assets/originals/b31db97de8afdfc7b9abf1f0c47f67087afa89aeb80719ab827ac95a25341af2.png)
+[Contexto 4](../../assets/originals/d31192fa09fa7f1835167dd61517b17e1d5ee05fb7c0c58d5f75284ae28cd324.png)
+[Contexto 5](../../assets/originals/f855992b3bd9fba6e51ca4f5df4f2bcfa1c7b0f345d88db0a43eabbec4949a45.png)
+[Contexto 6](../../assets/originals/272c6c52d614f5e9d66f6de0ca103d6859824395c04d66dd0cbd1908eff3aade.png)
+[Contexto 7](../../assets/originals/f7460ad8521d59ae1641fe2adc4013afd1d4ded47e1c7caab3a1cf05a10d5ae5.png)
+[Contexto 8](../../assets/originals/c459e98c60549a15552f3bd4bd3ef8fcc3c06adbd3130186e0c15e3553f962e5.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/00e3a59c11c2d8fe5aa1e13af99331938042b866dd2235d8d7bf4a2e9202f459.png)
+
+```text
+Diane, [2026.12.30 21:37]
+Faço parte da equipa de James A Vick o despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Neydynha, [2026.12.30 21:37]
+presente
+
+Filipe, [2026.12.30 21:37]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+angelo, [2026.12.30 21:37]
+Bom ano para todos que 2027 seja ano muitas  conquistas
+
+Vitor, [2026.12.30 21:37]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Paula Marques, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Santana Raposo, [2026.12.30 21:37]
+feliz ano novo timi
+
+IA, [2026.12.30 21:38]
+Faço parte da equipa de James Vick . Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paula, [2026.12.30 21:38]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Filipa, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Márcio, [2026.12.30 21:38]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Rômulo, [2026.12.30 21:38]
+[ Foto ]
+
+Helder pina, [2026.12.30 21:38]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c459e98c60549a15552f3bd4bd3ef8fcc3c06adbd3130186e0c15e3553f962e5.png)
+[Contexto 2](../../assets/originals/9abb11c5793c80cfdebb020ddac7d9252c59b49461f550901009b72592b394e4.png)
+[Contexto 3](../../assets/originals/43555016ef89111d63ca7664376e053a8e26d8b76271f2d44dbb8d019d789c53.png)
+[Contexto 4](../../assets/originals/4b8b418efd5824d82f013d87d026925c90727baa519cd6de0758b871fe7bc827.png)
+[Contexto 5](../../assets/originals/176cb44539fb3df6b32a20824eb95ddfeaede4da9513b9cab721f69b6a90f75b.png)
+[Contexto 6](../../assets/originals/01cfecdeb89bde50b8cf86746702cbd3614a600ded8c6239accb0a7e111efddc.png)
+[Contexto 7](../../assets/originals/e90a5878b9e05369ddac89612deb0b108e777b5fe9fabf69c26df7d6bfe38619.png)
+[Contexto 8](../../assets/originals/00e3a59c11c2d8fe5aa1e13af99331938042b866dd2235d8d7bf4a2e9202f459.png)
+
