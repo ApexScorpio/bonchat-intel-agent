@@ -9965,3 +9965,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/213eb6c9c451347c3fb2473bebbf1469f240e73466ab6ccaacd59bbc284b8b75.png)
 [Contexto 8](../../assets/originals/e444b96c4ba0e72d5d66be4e3455bc8dec6ab9a98f914cb10da29429a22d1ebf.png)
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/98e3017d12fe40d79d7a0c238d3783719eb237ce47517b2e99e9dadd59139942.png)
+
+```text
+Madalena, [2026.12.30 15:58]
+[ Foto ]
+
+Braz, [2026.12.30 15:59]
+😃
+
+Madalena, [2026.12.30 15:59]
+[ Foto ]
+
+Fernandes, [2026.12.30 16:00]
+[ Foto ]
+
+Fernandes, [2026.12.30 16:00]
+Mais uma retirada!! Muito obrigada por tudo!!
+
+Nayane, [2026.12.30 16:03]
+Carreguei 100 USDT para ajudar o meu amigo a experimentar o equipamento T4 durante 3 dias.
+
+Nayane, [2026.12.30 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e444b96c4ba0e72d5d66be4e3455bc8dec6ab9a98f914cb10da29429a22d1ebf.png)
+[Contexto 2](../../assets/originals/d6e1565c6b00ba076a2e101db380e1340326f4d055c7d12b3fe534ec4f2530f3.png)
+[Contexto 3](../../assets/originals/69a75bb4913365f1ff93a8b3b0a311ed7e83b92db4acef3e3bed9d9b5b63bfc1.png)
+[Contexto 4](../../assets/originals/72e2c303773e8352b6c7d3b44f08c35799b3db12730bcf252f491de97052ab0c.png)
+[Contexto 5](../../assets/originals/427ec88adeb1e22d232290b24fcd735605c9bd950d34666f7f0e98ebe6ef4680.png)
+[Contexto 6](../../assets/originals/1aa2a20f578f956880f025bc451e231ac9c767905da8a34bcec330be0e76100b.png)
+[Contexto 7](../../assets/originals/b926df1c29f93a1e18f553e452a6b55148ce9bd93703c1e0dd6dd78ec7add6e8.png)
+[Contexto 8](../../assets/originals/98e3017d12fe40d79d7a0c238d3783719eb237ce47517b2e99e9dadd59139942.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/80adf8e4111e84f671760253ae1ccb5b0c989b87eb3bee792c417412cbfe6bbc.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+TIMI, [2026.12.30 15:54]
+[ Vídeo ]
+
+TIMI, [2026.12.30 15:54]
+🌟 Juntou-se à TIMI e em menos de 30 dias promoveu a agente, e ao fim de três meses acumulou ganhos superiores a 8.000 USDT!
+
+Bárbara partilha o seu percurso de crescimento: com ação, alcançou a superação pessoal; com o trabalho em equipa, criou mais possibilidades!
+
+Vamos seguir o exemplo dos nossos parceiros de excelência, participar ativamente no Plano de Crescimento Elite, ajudar os membros da equipa a alcançar a promoção e desenvolver-nos em conjunto! 💪❤️
+
+mari, [2026.12.30 15:56]
+✌
+
+Madalena, [2026.12.30 15:58]
+[ Foto ]
+
+Braz, [2026.12.30 15:59]
+😃
+
+Madalena, [2026.12.30 15:59]
+[ Foto ]
+
+Fernandes, [2026.12.30 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ca8f2b4be430284474a1625838b28afee497418a1eebb7756b1e850b7dbdd4c.png)
+[Contexto 2](../../assets/originals/e5372254640109c91bc99f27c273bb845007d15cb76004910aadd681ad9ae6fb.png)
+[Contexto 3](../../assets/originals/6a484a5cffad573eb542c5cb29418014a6b62066fc90b98da0d8d03e63673e72.png)
+[Contexto 4](../../assets/originals/371e2103041bc137b6dec2d355b3d21d308a21bc91cc35cb9b234ea997583803.png)
+[Contexto 5](../../assets/originals/200f0f5cf76cb519c36c54c664821c2cd3414bb02baf80aec1b59c762e4368ef.png)
+[Contexto 6](../../assets/originals/b47b65c615d3c7d78d98474293bedc8b539fc51be7d8e5c8463c99b34b4d045d.png)
+[Contexto 7](../../assets/originals/5ba4e4b00f99f0d2e057535a7dee530a5933d4aa779c162278683c2cc62ff45e.png)
+[Contexto 8](../../assets/originals/920f3c1728dd259bf51aec1408f1cc32223f88e1681b919e2a4c3b3c54434fd1.png)
+[Contexto 9](../../assets/originals/80adf8e4111e84f671760253ae1ccb5b0c989b87eb3bee792c417412cbfe6bbc.png)
+
