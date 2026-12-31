@@ -4763,3 +4763,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bcad2f73b1db3dbaa91a757cbfdbe013fef8bb35dc42f316ecfb6e5335be003f.png)
 [Contexto 8](../../assets/originals/e4b28c1a696341e9373457d0955fc4e86109dac3d29e93bb3049053c650ea7c9.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/4597c137d4a31f3e06e5d92572254fcf40915ef581f0d2de027b936b05f5278b.png)
+
+```text
+Theodore, [2026.12.30 21:05]
+[ Foto ]
+
+Theodore, [2026.12.30 21:06]
+Será que nós também pensamos sempre: quando as condições forem melhores no futuro, compro presentes aos nossos pais; quando tiver tempo no futuro, levo-os a passear?
+
+Theodore, [2026.12.30 21:06]
+Mas os pais não vão ficar sempre na idade de hoje. O tempo não espera que estejamos preparados, e há companhias que, quando se perdem, são muito difíceis de compensar.
+
+Theodore, [2026.12.30 21:07]
+Além dos pais, também não podemos ignorar os nossos companheiros e filhos. A família não precisa apenas de garantias materiais, mas também de compreensão, respeito e companhia. Os filhos precisam de alguém que participe no seu crescimento, e o companheiro também precisa de alguém que compreenda o seu esforço.
+
+Theodore, [2026.12.30 21:07]
+Podemos comprar muitas coisas à família, mas não há nada que possa substituir verdadeiramente a companhia.
+
+Theodore, [2026.12.30 21:08]
+[ Foto ]
+
+Theodore, [2026.12.30 21:08]
+Isto também é algo que espero que todos pensem com seriedade. Porque é que nos esforçamos por melhorar a vida? Porque é que desejamos ter melhores rendimentos? No fundo, não é apenas para satisfazer desejos pessoais, mas sim para que os pais tenham menos preocupações, o companheiro tenha mais tranquilidade e os filhos tenham um melhor ambiente de crescimento.
+
+Theodore, [2026.12.30 21:08]
+Também espero que a TIMI possa tornar-se uma oportunidade para todos melhorarem a sua vida e realizarem os desejos da família. Esperamos que cada parceiro, depois de obter rendimentos, possa planear de forma razoável e aplicar verdadeiramente uma parte dos resultados em si próprio e na sua família.
+
+Theodore, [2026.12.30 21:09]
+Talvez seja comprar um novo eletrodoméstico aos pais, melhorar o ambiente de habitação em casa, levar os filhos a uma viagem há muito esperada ou guardar uma poupança para a família.
+
+Theodore, [2026.12.30 21:09]
+Estas coisas podem não parecer grandiosas, mas são direções que realmente valem a pena o esforço na vida.
+
+Theodore, [2026.12.30 21:09]
+Claro, além da própria família, também espero que todos passem este amor e esta ternura a mais pessoas à vossa volta.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8373c5133c591c94c332bcd9ab25ae18cc0b1e400e45ca9a37c73d79ed0c7599.png)
+[Contexto 2](../../assets/originals/9addd02e79f34ce07d0859b6a93c0eddf55f6c334e4b1ae54426860efb48c13c.png)
+[Contexto 3](../../assets/originals/02457c3cc04b5398eb50b85fcf785ecfe59d3fc6d0da4dd1d701388c02b0ad33.png)
+[Contexto 4](../../assets/originals/118a45818a318cdfe4ec7bdf8417bcc6de3304ed111ea5320bf09a6ed772e8e5.png)
+[Contexto 5](../../assets/originals/bb682ff44b99f38c9ec4c64b9c5d669bd95d9b8dd8038fa764efc73afdec2790.png)
+[Contexto 6](../../assets/originals/ed1edd492f1664d01f082483aede2671c5cd320f789f4d150a37099e2e9dd46c.png)
+[Contexto 7](../../assets/originals/10f4bf8f2b437d6ad55282d281ef644c1050e20c395b7b441e1cd3dba4f24628.png)
+[Contexto 8](../../assets/originals/4597c137d4a31f3e06e5d92572254fcf40915ef581f0d2de027b936b05f5278b.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/ba9c9af9b8f0de33339ab8d794de02c285565302ea326b95c9e1cdb136715de6.png)
+
+```text
+Theodore, [2026.12.30 21:04]
+Os nossos pais vão envelhecendo ano após ano. Em pequenos, esforçavam-se por nos dar a melhor vida; depois de crescermos, habituaram-se a poupar e a assumir tudo sozinhos.
+
+Theodore, [2026.12.30 21:04]
+[ Foto ]
+
+Theodore, [2026.12.30 21:04]
+Perguntamos-lhes do que precisam, e eles dizem sempre: “Não me falta nada, trata bem de ti.”
+
+Theodore, [2026.12.30 21:05]
+Mas será que realmente não lhes falta nada?
+
+Theodore, [2026.12.30 21:05]
+Talvez o frigorífico e a máquina de lavar de casa já estejam usados há muitos anos, e os móveis já devessem ter sido substituídos há muito tempo; é só que eles têm pena de gastar dinheiro. Não é que não precisem de uma vida melhor, mas sim que se habituaram a guardar o que é melhor para os filhos.
+
+Theodore, [2026.12.30 21:05]
+[ Foto ]
+
+Theodore, [2026.12.30 21:06]
+Será que nós também pensamos sempre: quando as condições forem melhores no futuro, compro presentes aos nossos pais; quando tiver tempo no futuro, levo-os a passear?
+
+Theodore, [2026.12.30 21:06]
+Mas os pais não vão ficar sempre na idade de hoje. O tempo não espera que estejamos preparados, e há companhias que, quando se perdem, são muito difíceis de compensar.
+
+Theodore, [2026.12.30 21:07]
+Além dos pais, também não podemos ignorar os nossos companheiros e filhos. A família não precisa apenas de garantias materiais, mas também de compreensão, respeito e companhia. Os filhos precisam de alguém que participe no seu crescimento, e o companheiro também precisa de alguém que compreenda o seu esforço.
+
+Theodore, [2026.12.30 21:07]
+Podemos comprar muitas coisas à família, mas não há nada que possa substituir verdadeiramente a companhia.
+
+Theodore, [2026.12.30 21:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f25f121cf39f4a0d0d94c7cf72e062c5d5f9b4a1dc9bef37fe714cccd9c2f174.png)
+[Contexto 2](../../assets/originals/4c2f5af0e871995440371e695f17955c028489fc5bd14c628d5304743bf243b4.png)
+[Contexto 3](../../assets/originals/07f35c21c0da8faad303a21ddf921ddd7ee4eaa9000534dadd3f0bf3d5361bb9.png)
+[Contexto 4](../../assets/originals/4ffd776fb45257e1bf64f8aabb4e54fe1f0245ec3b2393f20a4b90604288fdbf.png)
+[Contexto 5](../../assets/originals/15215523ded867157d69559c57548b57e47f61b34e6a33edbcd09ba0d7c76b0d.png)
+[Contexto 6](../../assets/originals/ed8e919a196dee01c0723f9b3ac9f9d45a2de0087f35b42e82f283ff4cd38d4c.png)
+[Contexto 7](../../assets/originals/09cc59787649196578b3e1dcdfafcbbfb192d67f0b1744051529b5da1a696663.png)
+[Contexto 8](../../assets/originals/ba9c9af9b8f0de33339ab8d794de02c285565302ea326b95c9e1cdb136715de6.png)
+
