@@ -10106,3 +10106,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/851246810b30defdaca9f818523d203b644c43a9de6aca65b08964dd62033374.png)
 [Contexto 8](../../assets/originals/ca1de74e12d9858c713f89c5fe2c1c7a0d78389148d9c968ee032e73f6d510f7.png)
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/ffca63ab5dc99256f0a24f23b7a4488c04ab3c608304fa8ce05902f0a1fffeae.png)
+
+```text
+Rasaq, [2026.12.30 10:29]
+bom dia
+
+Mariana Mónica Silva, [2026.12.30 10:29]
+Candidato-me para participar neste desafio.
+
+Número atual de membros da equipa: 31 pessoas
+
+Período do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo: aumentar 69 parceiros em 30 dias, fazendo com que o total de membros da equipa atinja 100 pessoas
+
+Recompensa solicitada: 4000 USDT
+
+Mozi, [2026.12.30 10:29]
+[ Vídeo ]
+
+Mozi, [2026.12.30 10:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 200 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 855 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+nunes, [2026.12.30 10:32]
+felicidades top
+
+Manuella Pollo, [2026.12.30 10:33]
+bom dia pessoal
+
+mariocosta, [2026.12.30 10:35]
+⚠️ Atenção especial: ao levantar prioritariamente o pacote de boas-vindas, pode receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, podes trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas, quem chegar primeiro leva. Por favor, apressem-se e garantam o pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Luís Cardoso, [2026.12.30 10:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca1de74e12d9858c713f89c5fe2c1c7a0d78389148d9c968ee032e73f6d510f7.png)
+[Contexto 2](../../assets/originals/979e3bc16cf21fd2e4ca598c56eb51e502ae0bbc223a5fa02f44bba6df1435ca.png)
+[Contexto 3](../../assets/originals/02ef178bf84dc2b3c8f29327779dbf5f3f263ae3ed45bb462f59c70b73bfcc45.png)
+[Contexto 4](../../assets/originals/5c567ac8676dabea6b22972fcfa6876c0610e19789ec41677dabfe2c21d847e4.png)
+[Contexto 5](../../assets/originals/a4eb1de80478ee6f842dc6a9de59d7a6afe13ccf9f830e580e4a8c6016bcb0c9.png)
+[Contexto 6](../../assets/originals/49e55ba1efbb9505b287cdf78d15ae391afe49dbcafb3b71f67aac1651302e12.png)
+[Contexto 7](../../assets/originals/03a60ddd9dca2ad4a8fe07e6f5ff1960eba4293405d902056674a35ee5fd1d00.png)
+[Contexto 8](../../assets/originals/ffca63ab5dc99256f0a24f23b7a4488c04ab3c608304fa8ce05902f0a1fffeae.png)
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/d4960c6ae2bd4fb63669711be5cdfe181daa4960d60430f91f3116a3d3a97bed.png)
+
+```text
+Denis Cabral, [2026.12.30 10:24]
+[ Foto ]
+
+Mozi, [2026.12.30 10:26]
+[ Foto ]
+
+Mozi, [2026.12.30 10:27]
+A comissão de convite já chegou. Vou ao sorteio.
+
+Nadisonc7, [2026.12.30 10:27]
+Bom dia
+
+João silva, [2026.12.30 10:28]
+bom dia
+
+Rasaq, [2026.12.30 10:29]
+bom dia
+
+Mariana Mónica Silva, [2026.12.30 10:29]
+Candidato-me para participar neste desafio.
+
+Número atual de membros da equipa: 31 pessoas
+
+Período do desafio: de 30 de dezembro a 31 de janeiro
+
+Objetivo: aumentar 69 parceiros em 30 dias, fazendo com que o total de membros da equipa atinja 100 pessoas
+
+Recompensa solicitada: 4000 USDT
+
+Mozi, [2026.12.30 10:29]
+[ Vídeo ]
+
+Mozi, [2026.12.30 10:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 200 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 855 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffca63ab5dc99256f0a24f23b7a4488c04ab3c608304fa8ce05902f0a1fffeae.png)
+[Contexto 2](../../assets/originals/f1695183b943bb17d25728b7fc132d4af5b045bc306ab1020a5c100643a55cc1.png)
+[Contexto 3](../../assets/originals/1031db24dc99e21bc1e3e4661dafdfd0e094bbbda5270e00460cdd2105d7330f.png)
+[Contexto 4](../../assets/originals/9fb99a359ad02ff8d3d61f648a0133d784f2078934a5d73193baf53c5b5fa53d.png)
+[Contexto 5](../../assets/originals/174bebc3fdcb116d4e9db33e1474427aa36a542c5d74c030f232dfcd5f4ac8e1.png)
+[Contexto 6](../../assets/originals/5d7157553ea91d317e1a77c29771a564a2a26c7e0a55dbeca2409a2341ebbbe4.png)
+[Contexto 7](../../assets/originals/664519e19e8a3b952dfd91a27eac5dcdcec06eecf5528f4227438f63b977f5cb.png)
+[Contexto 8](../../assets/originals/d4960c6ae2bd4fb63669711be5cdfe181daa4960d60430f91f3116a3d3a97bed.png)
+
