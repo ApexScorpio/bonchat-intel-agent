@@ -11687,3 +11687,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/226c93e423e624661ecf59af89705285bd4ae74b15c4fcecd583ca4709d1a37e.png)
 [Contexto 8](../../assets/originals/2664eff0a5680538bcdf26783f761cdc440b0be6bf64770edbbd620deb7794a2.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/22f0a2fff863664623ac2a7ba13895c9668aeb1a2816685da5396fc127bf9a4d.png)
+
+```text
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Vale, [2026.12.30 11:37]
+[ Foto ]
+
+Vale, [2026.12.30 11:37]
+bom dia
+meu registo de levantamentos dos últimos meses! 
+sempre sem problemas!
+
+elsacosta, [2026.12.30 11:38]
+[ Foto ]
+
+elsacosta, [2026.12.30 11:38]
+Mais um levantamento com sucesso
+
+bruno silva, [2026.12.30 11:40]
+Bom
+
+gela, [2026.12.30 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70f7199ff84d087e9006dc7986beadaae0676e8329ac09cea8ca97a5d50852fd.png)
+[Contexto 2](../../assets/originals/1c2680022e9c9dd58329680b1e65b8da1bf2b07565fba4cca0aaadd7c0dafb0a.png)
+[Contexto 3](../../assets/originals/c89de6c88db05465a63c23b21ab9632b1f37f39c3391abced54ff3d896e20ce6.png)
+[Contexto 4](../../assets/originals/b026d304b87646fecee53bc61a08d0af29dd8be2c05df5a4ac6078a61134cce3.png)
+[Contexto 5](../../assets/originals/b886c97b40f9a03f30e452c2fef9233edcff4b2d18a7705256276a80168fe887.png)
+[Contexto 6](../../assets/originals/5d8d60b044435670a985b68607109ae1e5ee307c094aba0159976e7300dee3c4.png)
+[Contexto 7](../../assets/originals/d24036ddf5df7e34a49ba295ea48f5630f6c40d528aba8c320f09696fc53d4d0.png)
+[Contexto 8](../../assets/originals/22f0a2fff863664623ac2a7ba13895c9668aeb1a2816685da5396fc127bf9a4d.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/a93f751be6c36d9109bb6b99d8184f17031d74b71c2877bf1b1412b21d8a087c.png)
+
+```text
+Fernando, [2026.12.30 11:34]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:34]
+saque realizado com sucesso
+
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Vale, [2026.12.30 11:37]
+[ Foto ]
+
+Vale, [2026.12.30 11:37]
+bom dia
+meu registo de levantamentos dos últimos meses! 
+sempre sem problemas!
+
+elsacosta, [2026.12.30 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22f0a2fff863664623ac2a7ba13895c9668aeb1a2816685da5396fc127bf9a4d.png)
+[Contexto 2](../../assets/originals/85f369c467e96ab3c759604cbc73ffa3ae9f2bcc43aed0fcfa79dd13e998143b.png)
+[Contexto 3](../../assets/originals/b171258b287a9c21daca13100933e630d93b1155b0a1513397ab544d982d1865.png)
+[Contexto 4](../../assets/originals/387e27210be0943558e8cb65791af4f534250c9502903f7e48d7101f365a2ae4.png)
+[Contexto 5](../../assets/originals/c599ac1488d3ce5532e2c52c9229886145eb5feb5aebcb8853cf708900c130c7.png)
+[Contexto 6](../../assets/originals/f9ac825a1d3920a418b412782b30c60e6a79b6d09a5cbffd732158cb5e2faa5f.png)
+[Contexto 7](../../assets/originals/4b347a6aaf90ee99e5a8850b819048e43fd3756538b29adec76f7a185b215998.png)
+[Contexto 8](../../assets/originals/a93f751be6c36d9109bb6b99d8184f17031d74b71c2877bf1b1412b21d8a087c.png)
+
