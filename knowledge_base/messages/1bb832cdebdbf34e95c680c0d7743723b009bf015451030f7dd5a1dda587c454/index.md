@@ -1421,3 +1421,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6b7694f250f6c7869a425fde5abf6e5a47c8567ce596d6acec52a6c7d750762.png)
 [Contexto 8](../../assets/originals/735ffdd034dd84a62a959b691106ce4a5beaa5cdf0f2b807d606bc87e94178ff.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/38c618195df7a931d4f8fa2e11baac4145eccc9c0d1e6c742e25965657a9db72.png)
+
+```text
+Stianeth, [2026.12.30 21:34]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.30 21:34]
+[ Foto ]
+
+Minda, [2026.12.30 21:35]
+[ Arquivo : 20261230_213101.mp4 ]
+
+Minda, [2026.12.30 21:35]
+Boa noite
+
+Rafael, [2026.12.30 21:35]
+Boas festas!!!
+
+Ivonice, [2026.12.30 21:35]
+[ Foto ]
+
+Said Ali, [2026.12.30 21:35]
+Um excelente 2027 para todos nós 🙋😊🚴👏🎉🎊🙌
+
+RBP, [2026.12.30 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/735ffdd034dd84a62a959b691106ce4a5beaa5cdf0f2b807d606bc87e94178ff.png)
+[Contexto 2](../../assets/originals/346ee303d4c52f76e4316878054d571e07dbd4efbee7bbe91e4e5cd93e782a1b.png)
+[Contexto 3](../../assets/originals/847ea93c198565fd3562c925b267b2900def5c8b8d798f06fbf2d1875b2136c6.png)
+[Contexto 4](../../assets/originals/f3d3e12f6f13edefa5b14803ffd6f97d5fb9296b4059dacc91167ed4095d2782.png)
+[Contexto 5](../../assets/originals/5130c8ff6646aa0b4d96792a301d33a85f665b075e62d9d0b1ef0522ffd73496.png)
+[Contexto 6](../../assets/originals/0a4cc6d193a4ae71623e051cefcf399a7dd028a219d1fb0a95b94ab502d80e36.png)
+[Contexto 7](../../assets/originals/95c52dca801c8eba4f5225bea806c445a89deea5173f556c4294c6359d456b1e.png)
+[Contexto 8](../../assets/originals/38c618195df7a931d4f8fa2e11baac4145eccc9c0d1e6c742e25965657a9db72.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/943ed29e3c15935d7517768833c58b6e7e6826c673cf3a408a91a44de6029f99.png)
+
+```text
+empty, [2026.12.30 21:34]
+Conte comigo. 💪🏼💪🏼💪🏼
+
+Neusa, [2026.12.30 21:34]
+obrigada pela reuniao
+
+Regina Marcelo, [2026.12.30 21:34]
+[ Foto ]
+
+jociel soares, [2026.12.30 21:34]
+meu arrependimento foi não rntra na timi desde do ano passado. 
+
+o meu senhor é compra minha casa
+
+Said Ali, [2026.12.30 21:34]
+Obrigada Theodore pelas palavras bonitas e pelo carinho, desejo um excelente 2027 com saúde, paz, amor, felicidade e muito sucesso 👏👏🎉🎊🙋
+
+Dayana Soares, [2026.12.30 21:34]
+Obrigada Theodoro pela belas palavras 
+Bom ano a todos
+
+Stianeth, [2026.12.30 21:34]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.30 21:34]
+[ Foto ]
+
+Minda, [2026.12.30 21:35]
+[ Arquivo : 20261230_213101.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6a803fa2515ab61915d3ca69f9e1f82052fda23e77f5a3931d6591a14033b7a.png)
+[Contexto 2](../../assets/originals/007b1c77596a920c265668e3e421d9a4b3a00828b03fb4148b1f91fc5d87c6cd.png)
+[Contexto 3](../../assets/originals/1b0fdf37547c76a5e3e6094f46cef5463fa2d6d7d8185547136995ff3bf928e9.png)
+[Contexto 4](../../assets/originals/f7da0af019a87c4146e01305907b3c22feca8721ce8103cc501921f9b3d431b6.png)
+[Contexto 5](../../assets/originals/33c5ad38431fcebf663a62835971509be8470865106e25f65bb361551f591c67.png)
+[Contexto 6](../../assets/originals/b7e6aa53e7854743e0a24d819b1de197fa5235a1df338b6ac98c24a6815954ae.png)
+[Contexto 7](../../assets/originals/f1dae37e1e6d1fa7096accb168428daf8b7456a2c5a6bbb10e0ed983d4bc1643.png)
+[Contexto 8](../../assets/originals/943ed29e3c15935d7517768833c58b6e7e6826c673cf3a408a91a44de6029f99.png)
+
