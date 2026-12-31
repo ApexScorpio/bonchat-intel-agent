@@ -7095,3 +7095,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84d7901a2eab46456f64e8cd205fef19084478158650863169286c7bdcdc7dde.png)
 [Contexto 8](../../assets/originals/5e9189c9aa68fae27c0543fe70019ca651b7f2407b18e4f2adc1a99c20877f7f.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/c1493f7ac7475653436822a37e2319d70db2529c557cfde8043dcb21d0cdfd5b.png)
+
+```text
+carla, [2026.12.30 20:48]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:48]
+[ Foto ]
+
+Mendes, [2026.12.30 20:48]
+boa noite gente boa
+
+TIMI, [2026.12.30 20:48]
+[ Vídeo ]
+
+TIMI, [2026.12.30 20:48]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Laenamalaquias_oficial, [2026.12.30 20:48]
+É um ano novo cheio de esperança e amor
+
+Duarte, [2026.12.30 20:48]
+[ Foto ]
+
+Duarte, [2026.12.30 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0f57417233755ffc5a8fcdb611689cd1555dfac6c27fbd38f9a26d99eff1adb.png)
+[Contexto 2](../../assets/originals/2c48401654234a4b5fe31869b78d3426e993458c8c9b311f8fca384ac96f0021.png)
+[Contexto 3](../../assets/originals/14aad094c4121ba74cb3bade70bcd88672209c62f4d646c1c097db5fd0216a1c.png)
+[Contexto 4](../../assets/originals/d4a051d5f720811b838b065fe0dcb01fc6ca0674f2ea02c3ca1c1019c9e43336.png)
+[Contexto 5](../../assets/originals/5d8152fd9ebd57bd0e5a62f142d190dca618bc178eb77a3bb7044ed68256f6e8.png)
+[Contexto 6](../../assets/originals/2e1a15214aaa1c3c531ac3d3ae8f1bb94728fc99946e34dbd6dae92c1c7a7296.png)
+[Contexto 7](../../assets/originals/dcbc9bbb7911fa181fd715727ffef96095d05f1888e5d82b37887bcac1209f46.png)
+[Contexto 8](../../assets/originals/c1493f7ac7475653436822a37e2319d70db2529c557cfde8043dcb21d0cdfd5b.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/de35b85d0236b23dc9e41d7cadc9bf3dc8ff6cc68a0b00b227b9951eecc1c455.png)
+
+```text
+TIMI, [2026.12.30 20:46]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+pereiraI, [2026.12.30 20:46]
+boa noite, estou presente
+
+Laura, [2026.12.30 20:47]
+presente
+
+silva, [2026.12.30 20:47]
+presente!
+
+Marques, [2026.12.30 20:47]
+presente
+
+Santos, [2026.12.30 20:47]
+boa noite
+
+Fátima, [2026.12.30 20:47]
+presente
+
+Rodrigo Carvalho, [2026.12.30 20:47]
+Estou por cá
+
+Laenamalaquias_oficial, [2026.12.30 20:48]
+Boa noite
+
+carla, [2026.12.30 20:48]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 20:48]
+[ Foto ]
+
+Mendes, [2026.12.30 20:48]
+boa noite gente boa
+
+TIMI, [2026.12.30 20:48]
+[ Vídeo ]
+
+TIMI, [2026.12.30 20:48]
+🎉🎉🎉Parabéns ao Vítor, membro da equipa do gestor Theodore, por ter ganho um iPhone Duo no sorteio de sorte.
+
+Cada participação ativa é uma oportunidade de receber surpresas! Esperamos que mais parceiros participem entusiasticamente nas atividades e ajam de forma proativa. Esperamos que o próximo feliz contemplado esteja entre vocês! ❤️
+
+Laenamalaquias_oficial, [2026.12.30 20:48]
+É um ano novo cheio de esperança e amor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22385e20ca37f2c39fd20fcf90ddf0b963ab76a522042536b6b407e7c3b23559.png)
+[Contexto 2](../../assets/originals/8b2026dbe0c188298ff10d231d8c0efc69f1514c917d97f526945b16c6917ad7.png)
+[Contexto 3](../../assets/originals/99fc7ac76b934692e952c8e7fc9caba1b23ba1387a3f3a069c4bc23bcf668d87.png)
+[Contexto 4](../../assets/originals/c9adcf41b1f05602b69b4294772423a2a41f640a9e74b4fa14bc14677a2b821e.png)
+[Contexto 5](../../assets/originals/23e43573990cfab73ae61253b34743a9ecc98907a778d46b60f8abe2936346bd.png)
+[Contexto 6](../../assets/originals/45b539a90006bd5e534b2f818fff1de2f678d96af528b7e68c402203e403cd1c.png)
+[Contexto 7](../../assets/originals/827489f913e7ee31a903798a0d0a94331cad45d25311d00b0e410e5d0ec72b7a.png)
+[Contexto 8](../../assets/originals/de35b85d0236b23dc9e41d7cadc9bf3dc8ff6cc68a0b00b227b9951eecc1c455.png)
+
