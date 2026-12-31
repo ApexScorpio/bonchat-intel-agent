@@ -1546,3 +1546,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b43e1d3f027ddb854fc45bfca4a6a3604bc9b22d9476f3759ea080078e818c89.png)
 [Contexto 8](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/07ab371209a70b589a85276b070144745d3f055920b03b9a61f83ca051efdc30.png)
+
+```text
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+julio, [2026.12.30 22:08]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Mário Machado, [2026.12.30 22:09]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:10]
+Bora lá!!! Vamos publicar o tempo todo! Vamos ajudar nosso gestor Alexey na premiação!!!
+
+marcia, [2026.12.30 22:10]
+eu tbm apoio
+
+Inês, [2026.12.30 22:11]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 605 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Marcelo C, [2026.12.30 22:11]
+Faço parte da equipe de James Vick. Ao me despedir de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso com o apoio do grande gestor que é o James Vick.
+
+Aynara, [2026.12.30 22:11]
+Olá timi
+
+Aynara, [2026.12.30 22:11]
+presente
+
+PMoraes, [2026.12.30 22:12]
+Estas mensagens SPAM é pior que BOM DIA e BOA NOITE! Paciência!!!
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+
+Yolanda, [2026.12.30 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1648fafa81be93af95d6453142852bc41b940ff462fbbd51c8c78a1605f0b2f8.png)
+[Contexto 2](../../assets/originals/d30fe086aa8ebd63f395c06d323f812f8e8e1d60153fb01c44572d90202f9f06.png)
+[Contexto 3](../../assets/originals/50dbeafa6382552a6ed6dede5fdfa891d6a9a35897e8c3235e667a14ad0b05ea.png)
+[Contexto 4](../../assets/originals/8a7adb56a4e7f124cd83e6b94d8c3a628b0ab4c864bc8ad1481ff400c17e9ea8.png)
+[Contexto 5](../../assets/originals/4b3997f1d69b25fad7355246cb3fbf96205e9643e0d7684f565d1124a1015c13.png)
+[Contexto 6](../../assets/originals/a853ff02673d2f9285b4f9cbec476f8665732f1281775203d706d0d677300487.png)
+[Contexto 7](../../assets/originals/c84ee5a436314e8b773c33fdc3d5d5233ee2caffbc13e6549a60124ea908c2e6.png)
+[Contexto 8](../../assets/originals/07ab371209a70b589a85276b070144745d3f055920b03b9a61f83ca051efdc30.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/02cc691a38782c8fd2ee08ed61b772b397eb89fcffe53857d15cf39191be2a42.png)
+
+```text
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+Inês, [2026.12.30 22:08]
+[ Foto ]
+
+julio, [2026.12.30 22:08]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Mário Machado, [2026.12.30 22:09]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 22:10]
+Bora lá!!! Vamos publicar o tempo todo! Vamos ajudar nosso gestor Alexey na premiação!!!
+
+marcia, [2026.12.30 22:10]
+eu tbm apoio
+
+Inês, [2026.12.30 22:11]
+Sou a Inês e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 605 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05e69477b0479816e0d836900c50eaf44267bd662f5e4d889dc7132d11b37b03.png)
+[Contexto 2](../../assets/originals/4e380daa97fdd3bc1d8d7bc454f32654c25c8edfc0aa2afbac13b85455288b7b.png)
+[Contexto 3](../../assets/originals/409f9b88f47ea10894c524f51ab6893f1a12f8c805a45d823c7cfb961311c886.png)
+[Contexto 4](../../assets/originals/0e36b3c908b3e7e65f073481c8c0e6b078755ae4672ce48ed13b97ca6a2afe11.png)
+[Contexto 5](../../assets/originals/ce67593ff26c78564c8bc9115746e3893fc7a4efd01e32902fc8ed69a099628d.png)
+[Contexto 6](../../assets/originals/43fbcec6dba052eac73471f1053bc9396b9b5afe43e5bb712c78b5392e21f724.png)
+[Contexto 7](../../assets/originals/3964db75c6d4c5abe902cdf880d9986c9d80d8c303b620225a195868879c7be4.png)
+[Contexto 8](../../assets/originals/02cc691a38782c8fd2ee08ed61b772b397eb89fcffe53857d15cf39191be2a42.png)
+
