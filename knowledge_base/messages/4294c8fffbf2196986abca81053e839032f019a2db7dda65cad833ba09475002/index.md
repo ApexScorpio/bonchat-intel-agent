@@ -7307,3 +7307,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc963f3751fbe23d7fec5e94ce9969cbb0dd4752a78a97c121f63a8e611eb00c.png)
 [Contexto 8](../../assets/originals/d14fa77585647d52c94a4e92569dbd45c74ea6b94c9bd9d20476df599c47ae15.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/38801a7acca8663259a7fb7817b90fbfa4880a48767ea4f25b5f0e502ddf445a.png)
+
+```text
+Martfil, [2026.12.30 20:39]
+[ Foto ]
+
+Martfil, [2026.12.30 20:39]
+[ Foto ]
+
+Bruna Mendes, [2026.12.30 20:39]
+Boa noite
+
+Martfil, [2026.12.30 20:39]
+peguei 0.41usd✅
+
+Fátima, [2026.12.30 20:39]
+Olá boa noite
+
+Martfil, [2026.12.30 20:39]
+Grande live
+
+Martfil, [2026.12.30 20:40]
+Grande live de facto✅
+
+silva, [2026.12.30 20:40]
+Boa noite
+
+Theodore, [2026.12.30 20:41]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Roque, [2026.12.30 20:41]
+boa noite
+
+Nadisonc7, [2026.12.30 20:42]
+👏
+
+Joana, [2026.12.30 20:42]
+ok
+
+Gilm12ferreira, [2026.12.30 20:44]
+👏🏼
+
+Cunha, [2026.12.30 20:44]
+Boa noite TIMI Family 🙏🎆
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d14fa77585647d52c94a4e92569dbd45c74ea6b94c9bd9d20476df599c47ae15.png)
+[Contexto 2](../../assets/originals/a3850387a1ce4d2b31c3efae2a0f5c265f1a7017b73dd949d74aa9cb8530865a.png)
+[Contexto 3](../../assets/originals/d046b060b892b1ce28e1d3b38ba973af5a1b0026f3e8db65bc23e643582e87d4.png)
+[Contexto 4](../../assets/originals/f3a701bdbd445c87c7ade476559956b9213559792012a50f5e325da40c509892.png)
+[Contexto 5](../../assets/originals/a2a87dcd3f3f80b60edf053c8a4e9f0d4110ca014c3ea9a5ea792da1af739a9d.png)
+[Contexto 6](../../assets/originals/7028255d5321febf72257c0b822dc89912153ca9bfb21a5062850e641038cfde.png)
+[Contexto 7](../../assets/originals/d4ea58cad831fb86eef5663be993bd121158e85e210d065ba96ed76511b4536c.png)
+[Contexto 8](../../assets/originals/38801a7acca8663259a7fb7817b90fbfa4880a48767ea4f25b5f0e502ddf445a.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/ac6dea340c8789aec938809b459bc1de21145a479e2690bd5517dfe893c1c295.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:36]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:36]
+live uauuu
+
+Martfil, [2026.12.30 20:39]
+[ Foto ]
+
+Martfil, [2026.12.30 20:39]
+[ Foto ]
+
+Bruna Mendes, [2026.12.30 20:39]
+Boa noite
+
+Martfil, [2026.12.30 20:39]
+peguei 0.41usd✅
+
+Fátima, [2026.12.30 20:39]
+Olá boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c188a95bea3ab1366f0506d34a773baf40c90b9da29f377d8a11fb760f29fe53.png)
+[Contexto 2](../../assets/originals/88d8caed144faf760b7a092a6e8890c7711997a81258130b54c7909c8fe89f87.png)
+[Contexto 3](../../assets/originals/dfbb9361c83d689db26bafe0bea6f041a2bfd778bc5721816f2e6c4d954dcd91.png)
+[Contexto 4](../../assets/originals/37a1bf320f22bf8ea684a9e4b13f692b045ae1ad5a6aa688e979ccc7e34edb98.png)
+[Contexto 5](../../assets/originals/d13ce1757011fa1e9d16e7a815e8e5bfd18a4e405fb5f8be499bd4ec8e4f1652.png)
+[Contexto 6](../../assets/originals/77fc93150a2fd5461b6563ad3107f147b47cbbbec9fc47275a49e679e55cffa2.png)
+[Contexto 7](../../assets/originals/bffc3dc458f332a05030e44a0041d56ce5d752dbe96fdad08eb6cca3519e870b.png)
+[Contexto 8](../../assets/originals/ac6dea340c8789aec938809b459bc1de21145a479e2690bd5517dfe893c1c295.png)
+
