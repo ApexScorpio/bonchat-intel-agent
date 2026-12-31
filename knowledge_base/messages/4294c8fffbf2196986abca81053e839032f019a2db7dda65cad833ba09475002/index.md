@@ -12927,3 +12927,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dbe5343a9cb97e871c5de7c8b8e2c6f58a1e048d155e681088f07655e5bcbea3.png)
 [Contexto 8](../../assets/originals/e7d4c851dd67e3f076181794d8fe7ef59c05e66560704742b7ed41659c327b49.png)
 
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/fe3d96af014637c18b386227831fbe5a324bad355fada778af99f35f315c4c7c.png)
+
+```text
+Nadisonc7, [2026.12.30 10:27]
+Bom dia
+
+João silva, [2026.12.30 10:27]
+bom dia
+
+Mozi, [2026.12.30 10:28]
+[ Vídeo ]
+
+Xinha, [2026.12.30 10:30]
+[ Foto ]
+
+Mozi, [2026.12.30 10:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 200 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 855 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+JE Castanheira, [2026.12.30 10:32]
+[ Foto ]
+
+JE Castanheira, [2026.12.30 10:32]
+Levantamento realizado com sucesso 👍
+
+João Olívio, [2026.12.30 10:37]
+bom dia a todos
+
+Denis Cabral, [2026.12.30 10:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24b37b871971a0e5c9c211a106c05641c0c200b5a1f8220281a697e2027e632f.png)
+[Contexto 2](../../assets/originals/a956b6ea23489ed5ce8b5042450cfabbc75ed895e4f7f2b4db1e4b3b846ce6ee.png)
+[Contexto 3](../../assets/originals/b2b8903557cc9be75f1a84786ace3d96026be097264f91af2da1b23c1e4dca78.png)
+[Contexto 4](../../assets/originals/eb8081c252e825ffb3537a7de4b5a9e79b4932ee1f7b3288c9374378e2731656.png)
+[Contexto 5](../../assets/originals/457c7600989728b1c5064ee3239b162e523a0655904d93ca3692089c36e5aada.png)
+[Contexto 6](../../assets/originals/213ca0685f4470c696cc95bcbc0939faea1909478caa4b10ff28d07e572ce4e0.png)
+[Contexto 7](../../assets/originals/ad365d89f7a7ea65226d438adfa3dce6aa9d11b59ce17df0fe27c0f61c8eba5a.png)
+[Contexto 8](../../assets/originals/fe3d96af014637c18b386227831fbe5a324bad355fada778af99f35f315c4c7c.png)
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/606e18d5b26b5ac7740428564aa194bd10b9b65659094459bdc21bcf815ad59b.png)
+
+```text
+Denis Cabral, [2026.12.30 10:24]
+[ Foto ]
+
+Preciosa Correia, [2026.12.30 10:25]
+mais um levantamento que chegou á minha conta muito obrigada
+
+Preciosa Correia, [2026.12.30 10:26]
+[ Foto ]
+
+Mozi, [2026.12.30 10:26]
+[ Foto ]
+
+Mozi, [2026.12.30 10:27]
+A comissão de convite já chegou. Vou ao sorteio.
+
+Nadisonc7, [2026.12.30 10:27]
+Bom dia
+
+João silva, [2026.12.30 10:27]
+bom dia
+
+Mozi, [2026.12.30 10:28]
+[ Vídeo ]
+
+Xinha, [2026.12.30 10:30]
+[ Foto ]
+
+Mozi, [2026.12.30 10:31]
+Sou a Aam e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 200 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 855 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+JE Castanheira, [2026.12.30 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe3d96af014637c18b386227831fbe5a324bad355fada778af99f35f315c4c7c.png)
+[Contexto 2](../../assets/originals/3de966eaa551b35938c2817e9021e55577858b155bf15e37c5180d33103a66f9.png)
+[Contexto 3](../../assets/originals/604afade2660e259da7101ffeb334e4b1bbb26bfeb8a4804d253091e3142f0f4.png)
+[Contexto 4](../../assets/originals/ef0994dac9c49fff5489eb368188c173da4acc61c3644d4708f749b728a9d5c8.png)
+[Contexto 5](../../assets/originals/5aca703e491a82665ea84aed1aa3057431643be86daebaf0139de0817bf05b7a.png)
+[Contexto 6](../../assets/originals/b182a93ba149f74fa02e0a5926954940d5eb49e46f0f0950588563d13f222616.png)
+[Contexto 7](../../assets/originals/e05dc303dc3b24534dd231642bde37c3cf731594185e91fbe22e00c966b4675a.png)
+[Contexto 8](../../assets/originals/606e18d5b26b5ac7740428564aa194bd10b9b65659094459bdc21bcf815ad59b.png)
+
