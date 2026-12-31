@@ -1507,3 +1507,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1dae37e1e6d1fa7096accb168428daf8b7456a2c5a6bbb10e0ed983d4bc1643.png)
 [Contexto 8](../../assets/originals/943ed29e3c15935d7517768833c58b6e7e6826c673cf3a408a91a44de6029f99.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/9e5b916d45cc96cab8acea6f39dceb54c4cd083f026b45e638c9d40fbc0fd8b9.png)
+
+```text
+Dayana Soares, [2026.12.30 21:33]
+Não tenho arrependimento, pois tudo que aconteceu na minha vida neste ano foi com a permissão de Deus. 
+Desejo para ano estar melhor em tudo que fracassei ou deixei de fazer.
+Obrigada TIMI e Theodoro pela oportunidade🙏
+
+empty, [2026.12.30 21:33]
+saúde ,paz e descernimento para fazer as melhores escolhas 🥂.
+que 2027 seja um ano de muitas mudanças 🙌🏼✨🍀
+
+empty, [2026.12.30 21:33]
+Um excelente 2027 a todos ✨️✨️✨️✨️
+
+Luiz, [2026.12.30 21:33]
+[ Foto ]
+
+Theodore, [2026.12.30 21:33]
+❤️❤️
+
+Gabriela Fernandes, [2026.12.30 21:33]
+Feliz Ano  novo a todos
+
+empty, [2026.12.30 21:34]
+Conte comigo. 💪🏼💪🏼💪🏼
+
+Neusa, [2026.12.30 21:34]
+obrigada pela reuniao
+
+Regina Marcelo, [2026.12.30 21:34]
+[ Foto ]
+
+jociel soares, [2026.12.30 21:34]
+meu arrependimento foi não rntra na timi desde do ano passado. 
+
+o meu senhor é compra minha casa
+
+Said Ali, [2026.12.30 21:34]
+Obrigada Theodore pelas palavras bonitas e pelo carinho, desejo um excelente 2027 com saúde, paz, amor, felicidade e muito sucesso 👏👏🎉🎊🙋
+
+Dayana Soares, [2026.12.30 21:34]
+Obrigada Theodoro pela belas palavras 
+Bom ano a todos
+
+Stianeth, [2026.12.30 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4588fc7aae5bb915c7e2be18df583db00ce8f20f78a8121a3d8e7da7cdbc82af.png)
+[Contexto 2](../../assets/originals/7fea0b0fd6920c91cc48285133bd7ee6353cd47bd5f06673908e93d7d37759d3.png)
+[Contexto 3](../../assets/originals/90bb5bd3dd2f837f6118c36b5eeafc5f16deff2dd3b93194d736d16d2ef375b3.png)
+[Contexto 4](../../assets/originals/530ca42324a0522ecf927258a9b534447abdf040757683175fcbe10e28f2d10f.png)
+[Contexto 5](../../assets/originals/a8e557edfb48029750ad699ec0ff881811127141fc63ed99025fb6e75fa6e323.png)
+[Contexto 6](../../assets/originals/771dfac4f3bd87e6afb5ac4788e1d4cebe164308c3ed3d743290d7079ad54dfa.png)
+[Contexto 7](../../assets/originals/a26bad2f28c9056c299d98d799c2d0edf97856e5536c19f1289f7351cece7a5d.png)
+[Contexto 8](../../assets/originals/9e5b916d45cc96cab8acea6f39dceb54c4cd083f026b45e638c9d40fbc0fd8b9.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/6f7bd66360d7a7d185b895fe62e34ceed2363641ae4dd955e6a8ded1c1a2f2fa.png)
+
+```text
+Aline, [2026.12.30 21:32]
+[ Foto ]
+
+Angela, [2026.12.30 21:33]
+boa noite !
+
+FELIZ ANO NOVO !
+
+Carlos Sousa, [2026.12.30 21:33]
+Alegrias,Riqueza e Sucesso para toda equipe TIME
+
+jociel soares, [2026.12.30 21:33]
+obrigado  Theodore  pela reunião
+
+Minda, [2026.12.30 21:33]
+[ Foto ]
+
+Paula, [2026.12.30 21:33]
+oh nào consegui
+
+Dayana Soares, [2026.12.30 21:33]
+Não tenho arrependimento, pois tudo que aconteceu na minha vida neste ano foi com a permissão de Deus. 
+Desejo para ano estar melhor em tudo que fracassei ou deixei de fazer.
+Obrigada TIMI e Theodoro pela oportunidade🙏
+
+empty, [2026.12.30 21:33]
+saúde ,paz e descernimento para fazer as melhores escolhas 🥂.
+que 2027 seja um ano de muitas mudanças 🙌🏼✨🍀
+
+empty, [2026.12.30 21:33]
+Um excelente 2027 a todos ✨️✨️✨️✨️
+
+Luiz, [2026.12.30 21:33]
+[ Foto ]
+
+Theodore, [2026.12.30 21:33]
+❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e5b916d45cc96cab8acea6f39dceb54c4cd083f026b45e638c9d40fbc0fd8b9.png)
+[Contexto 2](../../assets/originals/7e3b7b45eae81631d39cdfd50249a1c3ef5f042ff9b9d327c7af71d03c8788d8.png)
+[Contexto 3](../../assets/originals/f057f12bef9179b1b4310cce01ca580b5deb303ea2c1aaf3abed3b30fc0f52b3.png)
+[Contexto 4](../../assets/originals/014a03d60695f5f3936edc44be812484f6a61821205d26120d1eba5c86d43d5c.png)
+[Contexto 5](../../assets/originals/e0fb722389a01d1cfc45107dfa060acfb287f3982673e6d7e5dd1068d09b8aa9.png)
+[Contexto 6](../../assets/originals/dfd4ac4167126d36b02754594613efcb9df9bf178ad9a88fd94ce14d77547085.png)
+[Contexto 7](../../assets/originals/e516258eb8df7fccf7bb8145106b3290a61fe90047c5570eaa5fe2ae9d830f5f.png)
+[Contexto 8](../../assets/originals/6f7bd66360d7a7d185b895fe62e34ceed2363641ae4dd955e6a8ded1c1a2f2fa.png)
+
