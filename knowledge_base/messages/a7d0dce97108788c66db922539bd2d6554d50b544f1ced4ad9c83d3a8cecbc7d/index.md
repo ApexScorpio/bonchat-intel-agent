@@ -1677,3 +1677,109 @@ empty, [2026.12.30 14:52]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/86d2c8a0d2a8f607e09fbc84e038888dd7b853b9a99985eacccb4aa1555980d7.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/45ec3e45156216280639a6a0d711660a376d9bf753207f65cdf65bfdc6d1e1b4.png)
+
+```text
+Lidi Tavares, [2026.12.30 13:54]
+Coloquei número, mas não está aceitando a senha
+
+Esteves, [2026.12.30 13:57]
+Coisa linda 🙌🏽🙌🏽🥳
+
+empty, [2026.12.30 13:57]
+O que diz! Qd vc coloca o código??
+
+Lidi Tavares, [2026.12.30 14:01]
+[ Foto ]
+
+empty, [2026.12.30 14:09]
+[ Foto ]
+
+alice silva, [2026.12.30 14:12]
+[ Foto ]
+
+empty, [2026.12.30 14:15]
+[ Foto ]
+
+empty, [2026.12.30 14:15]
+Saque concluído com sucesso
+
+Bruna, [2026.12.30 14:23]
+bom dia
+
+empty, [2026.12.30 14:29]
+🙏🏽🙏🏽👏🏽👏🏽
+
+empty, [2026.12.30 14:52]
+[ Vídeo ]
+
+empty, [2026.12.30 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86d2c8a0d2a8f607e09fbc84e038888dd7b853b9a99985eacccb4aa1555980d7.png)
+[Contexto 2](../../assets/originals/0a58d04788df98bc9db2b8dc9a97cca7920522805a3af9b3b0dde4dc21f31436.png)
+[Contexto 3](../../assets/originals/b24092235ed0ed77faad0213d4f5075f02854b70d9d1b1c0c80c25ca4efbd995.png)
+[Contexto 4](../../assets/originals/6eaa7064b3093728627a4df110bf4459a76087385b54590050103fa1de50b475.png)
+[Contexto 5](../../assets/originals/faf1498827319a41408e4a201008b04b3dd830e8985d087777664983a474eaaa.png)
+[Contexto 6](../../assets/originals/c680f0920af12ff533dbf39311a2638b365e755f5136cd01a5f03c4a6271e7c0.png)
+[Contexto 7](../../assets/originals/2667a9b8962f503e7526a8b97cfa0066df7385977709209ccc39ea8261f03211.png)
+[Contexto 8](../../assets/originals/45ec3e45156216280639a6a0d711660a376d9bf753207f65cdf65bfdc6d1e1b4.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/93b16fc902631265a7f84d02ee5215dd6a28919381668123e2c2314a55b31eb9.png)
+
+```text
+Paula Ferreira, [2026.12.30 13:39]
+[ Foto ]
+
+Lidi Tavares, [2026.12.30 13:44]
+Bom dia !
+Estou a dias tentando me cadastrar na Timi Mall
+Porém quando vou criar a senha o meu teclado só vai letra minúscula, aí não consigo definir uma senha que seja aceita
+
+Lidi Tavares, [2026.12.30 13:44]
+Alguém pode me ajudar ???
+
+empty, [2026.12.30 13:45]
+[ Foto ]
+
+empty, [2026.12.30 13:45]
+[ Foto ]
+
+Lidi Tavares, [2026.12.30 13:48]
+[ Foto ]
+
+cynthia, [2026.12.30 13:50]
+Põe números tb
+
+Lucas Passos, [2026.12.30 13:54]
+[ Foto ]
+
+Lidi Tavares, [2026.12.30 13:54]
+Coloquei número, mas não está aceitando a senha
+
+Esteves, [2026.12.30 13:57]
+Coisa linda 🙌🏽🙌🏽🥳
+
+empty, [2026.12.30 13:57]
+O que diz! Qd vc coloca o código??
+
+Lidi Tavares, [2026.12.30 14:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45ec3e45156216280639a6a0d711660a376d9bf753207f65cdf65bfdc6d1e1b4.png)
+[Contexto 2](../../assets/originals/e2dd629704ea2c999e8537b5830ce206bf6b0e0eef7e01d207a40a9ec0a0f462.png)
+[Contexto 3](../../assets/originals/c304ea2ddcc75eb12ea2673dc689a83b39a4eb11d73c141ade68c682bd0f3440.png)
+[Contexto 4](../../assets/originals/d798d9184d333244b3ef90a24918e3475d649083a9f9f1bdb6b469baf9a1e0ac.png)
+[Contexto 5](../../assets/originals/0a35bdb3cd6e0181c1792a430155ab356ab22b1c3800884bacdfb710f22f5349.png)
+[Contexto 6](../../assets/originals/20436dadf6b922fd03f468c6a2916c95a4ee5cf7b2b8a015127f28ab8fbac80d.png)
+[Contexto 7](../../assets/originals/2d46d970d0de76011d7eaa15cbb7aa5ee5b459cde136db0017e4fcf72f1f04d3.png)
+[Contexto 8](../../assets/originals/93b16fc902631265a7f84d02ee5215dd6a28919381668123e2c2314a55b31eb9.png)
+
