@@ -186,3 +186,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5a1d7bfefe48180693aa56350abc88fdbfaf360e26329e87a00d1af5e7d28572.png)
 [Contexto 8](../../assets/originals/c792f4b2ac2eeeea360db9974f96f352605d3479382753accd34b504762fdfe4.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/8a45d0e17027a857ada8aaa260c397817e0cce6a906ea68a36cf38b18bd73ae4.png)
+
+```text
+Luciene, [2026.12.30 23:25]
+sou da equipa do Alexey, Arlete, Gisele , minha irmã Eliana.
+estou finalizando 2026 com imensa gratidão a todos que sitei a cima .2027 estamos chegando.... com força total a expandir a TIMI ao mundo. e meu Brasil TO 🚀🚲🏍️
+
+Monica ld, [2026.12.30 23:26]
+[ Foto ]
+
+Monica ld, [2026.12.30 23:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Tatiane, [2026.12.30 23:26]
+[ Vídeo ]
+
+empty, [2026.12.30 23:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+cleo Oliveira, [2026.12.30 23:27]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 23:27]
+[ Foto ]
+
+empty, [2026.12.30 23:34]
+[ Foto ]
+
+empty, [2026.12.30 23:35]
+[ Foto ]
+
+Joelma, [2026.12.30 23:42]
+[ Vídeo ]
+
+Joelma, [2026.12.30 23:42]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61ef722ec08dd81efbecd8630680113674e4e831f17f282d727ed154da1bd1b6.png)
+[Contexto 2](../../assets/originals/cddadb598f2037b9714e8a70495854e907ce0c078a24eb547b68c2b9eba294e2.png)
+[Contexto 3](../../assets/originals/eb211bb8810aa47b7344a94baaa3902284e65c7ff01054effe71d4df48faa9f4.png)
+[Contexto 4](../../assets/originals/b2d3a31203f886852ed8c6950a8d57e061a7f395850638835dc368d0ed672c03.png)
+[Contexto 5](../../assets/originals/6c78eb6e592af0870b4f97e3329a668d5000770ea6aefd2e1b2e7369fd011192.png)
+[Contexto 6](../../assets/originals/2d73b840f0d8df3f5443e9fdcfc69d761eede5a2955aebb3b1e84e40ec7f624d.png)
+[Contexto 7](../../assets/originals/b55dc1190468b69060269ce48ff50bc523c0b6b08a32c9be9c7d8ea6aecb8e8f.png)
+[Contexto 8](../../assets/originals/8a45d0e17027a857ada8aaa260c397817e0cce6a906ea68a36cf38b18bd73ae4.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/9cda476e73e301adcb06b15d2f31e0800fe48afcfc050d989b95c32195b4827d.png)
+
+```text
+jeff, [2026.12.30 23:02]
+[ Foto ]
+
+empty, [2026.12.30 23:03]
+[ Foto ]
+
+empty, [2026.12.30 23:03]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Fortunato, [2026.12.30 23:05]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Raquel Raimundo, [2026.12.30 23:09]
+[ Foto ]
+
+Ana Carolina, [2026.12.30 23:11]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 23:14]
+[ Foto ]
+
+empty, [2026.12.30 23:14]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Luciene, [2026.12.30 23:25]
+sou da equipa do Alexey, Arlete, Gisele , minha irmã Eliana.
+estou finalizando 2026 com imensa gratidão a todos que sitei a cima .2027 estamos chegando.... com força total a expandir a TIMI ao mundo. e meu Brasil TO 🚀🚲🏍️
+
+Monica ld, [2026.12.30 23:26]
+[ Foto ]
+
+Monica ld, [2026.12.30 23:26]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a45d0e17027a857ada8aaa260c397817e0cce6a906ea68a36cf38b18bd73ae4.png)
+[Contexto 2](../../assets/originals/bf44bbe13b1743d6b7c764736888a42c47ec10f9091c69a6cd4ab9a749df4fe5.png)
+[Contexto 3](../../assets/originals/a91cb04d019e9f662f3a3f59a93ee08a47597e159f237a6ea445636a1dfa688a.png)
+[Contexto 4](../../assets/originals/ecfb4d21a7b6ec944b0ca2753c447c969ee4a4f285ad4ed06f12a39809483313.png)
+[Contexto 5](../../assets/originals/39761dea97a8ea96d097a70942e95f45a303836b9aec0c9fbd491b5bb0ccc29b.png)
+[Contexto 6](../../assets/originals/4e405814ab9e1719c1e1ef6dfa15e313ce29862728835b1daed8d881622abdce.png)
+[Contexto 7](../../assets/originals/a365598151214dbabf4c56fefa2297f2394105d8712184a84de95263208a3a9e.png)
+[Contexto 8](../../assets/originals/f4f68f86ef66d54082078e7ceb6a9f0ee822b620a538eda7f988c434bd465322.png)
+[Contexto 9](../../assets/originals/9cda476e73e301adcb06b15d2f31e0800fe48afcfc050d989b95c32195b4827d.png)
+
