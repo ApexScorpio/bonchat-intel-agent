@@ -2166,3 +2166,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c62353021f7f8761ef6d5a93e4bfb11f57b5273ee35646a65c837b48e396d76a.png)
 [Contexto 8](../../assets/originals/f48d4d94ca7ebd697661af390a89f63c506d6045431793d67b326fdb3b475a83.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8d374d034ce51a4782e2cf4dae4a46e8199fee8abb694c9ac1e3d3e7f952cbb6.png)
+
+```text
+Eduardo, [2026.12.30 12:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 12:09]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 12:09]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:10]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 63.58 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Lucas Passos, [2026.12.30 12:10]
+[ Foto ]
+
+Marco, [2026.12.30 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f48d4d94ca7ebd697661af390a89f63c506d6045431793d67b326fdb3b475a83.png)
+[Contexto 2](../../assets/originals/1bb4031654d57ae6160bb43934c2601c842a7cc0fb925366ec87db20227eac58.png)
+[Contexto 3](../../assets/originals/8cbf7bbeff46da03abb214c3ea38f38689d69d153b49b7b5857bcf44ad74fb3d.png)
+[Contexto 4](../../assets/originals/af3cab296558f4177ee871a4d802d9b4a919d322230ffb85b047bdad37096399.png)
+[Contexto 5](../../assets/originals/f3ba73aef8d1e82df15ec99e8f72de742426527023401fe4487298f6a71da8eb.png)
+[Contexto 6](../../assets/originals/7049cf6b1b5aeebfcd14470978edd3ace1cc2db5a442e9afadf91bfddd8697fd.png)
+[Contexto 7](../../assets/originals/d6e650cb3f56b07b40333218ff90ecda5cf4c2568b4189bdba19e516e2a6c064.png)
+[Contexto 8](../../assets/originals/8d374d034ce51a4782e2cf4dae4a46e8199fee8abb694c9ac1e3d3e7f952cbb6.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/f015b6dc75c22e7aeaed6a72a89b4e0486fd21810dab0636caa877367ca02ec4.png)
+
+```text
+Amélia, [2026.12.30 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:07]
+Basta depositar 100 USDT na sua conta da TIMI Mall e depois comprar este pacote de benefícios; após concluir a compra, poderá receber um cartão VIP no valor de 2888 USDT.
+
+empty, [2026.12.30 12:07]
+[ Foto ]
+
+empty, [2026.12.30 12:08]
+[ Foto ]
+
+empty, [2026.12.30 12:08]
+[ Foto ]
+
+Eduardo, [2026.12.30 12:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 12:09]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d374d034ce51a4782e2cf4dae4a46e8199fee8abb694c9ac1e3d3e7f952cbb6.png)
+[Contexto 2](../../assets/originals/8a3e1bb70353b009453114f1a894e688fcf10cdc59a3577432dc146c11a49248.png)
+[Contexto 3](../../assets/originals/ab2805baf83a1935c04d3e0d4b6c2365c0bf6832e2b05e909eeb0856eba9ce19.png)
+[Contexto 4](../../assets/originals/b60ee00321acfbbcf5e7b9c31e621834ac885371dac84619ee3d5f360a19c53a.png)
+[Contexto 5](../../assets/originals/8ba2400bc42500063cc1e391e1721945162398b1a418c2b164d779535be47310.png)
+[Contexto 6](../../assets/originals/d1b8a0f13f88cd0cfd0a6bd3f16d886c52622fe44bebceb152112f95d3af7a24.png)
+[Contexto 7](../../assets/originals/b04a120bfb6ea8e3f4fd40ad1160e942273e20cb8a7df3eb7e8169fd1af18119.png)
+[Contexto 8](../../assets/originals/f015b6dc75c22e7aeaed6a72a89b4e0486fd21810dab0636caa877367ca02ec4.png)
+
