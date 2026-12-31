@@ -9158,3 +9158,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3a218d4dd497a28adc2725364b92d0b84b23a6a30503b9ec65d7544d43baa00.png)
 [Contexto 8](../../assets/originals/8172b9dc79a375579b9be41f00fd346bfc586e3f463fac269aeb583d1c381458.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/2f3cbf99b02dc1c0babee7d7663c4ad7896a947b08e95fbb0e7f96cf984ebd70.png)
+
+```text
+Pedro, [2026.12.30 17:58]
+[ Foto ]
+
+TIMI, [2026.12.30 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:59]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+Pedro, [2026.12.30 17:59]
+Já preparei 100 USDT na conta TIMI MALL da minha família. A compra começa às 20h desta noite.
+
+natalia, [2026.12.30 18:07]
+[ Vídeo ]
+
+Shima, [2026.12.30 18:09]
+[ Foto ]
+
+natalia, [2026.12.30 18:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60fe82bde6b20c940cd6b94804dd595b442a929a0cac08bdf8cee26269c22b88.png)
+[Contexto 2](../../assets/originals/11b0c86b45616c9ca08b41aae8d777e6df839ac74eb7dcedcac970dc56a620d0.png)
+[Contexto 3](../../assets/originals/68c936567b9c60993a81e39399399e842a21b4532293930c99f04ab91c35950b.png)
+[Contexto 4](../../assets/originals/444547093937bc0d0f6677a2e403449c39ad162668f63c319e047525bdd107c9.png)
+[Contexto 5](../../assets/originals/403dbb5ba75e65fa68cd8bb5d41b2fa994751df3ccf86ed72967968ed28ee5a0.png)
+[Contexto 6](../../assets/originals/5df181a33907294fecd87207f7e9888625a3a2919e7937d94a8cfddb99af5ffe.png)
+[Contexto 7](../../assets/originals/98a960b1424416a4c8fd642a02ed6a818c52deca30d16a4de1e8e72a1de07818.png)
+[Contexto 8](../../assets/originals/2f3cbf99b02dc1c0babee7d7663c4ad7896a947b08e95fbb0e7f96cf984ebd70.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/d6061336cfcba29e64c528e5a7755c1618eb99b281a1956a2d3e893732779898.png)
+
+```text
+Edgar Afonso, [2026.12.30 17:53]
+[ Foto ]
+
+Edgar Afonso, [2026.12.30 17:53]
+[ Foto ]
+
+Vitor Fonseca, [2026.12.30 17:53]
+boa noite a todos
+
+Pedro, [2026.12.30 17:58]
+[ Foto ]
+
+TIMI, [2026.12.30 17:59]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:59]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+Pedro, [2026.12.30 17:59]
+Já preparei 100 USDT na conta TIMI MALL da minha família. A compra começa às 20h desta noite.
+
+natalia, [2026.12.30 18:07]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f3cbf99b02dc1c0babee7d7663c4ad7896a947b08e95fbb0e7f96cf984ebd70.png)
+[Contexto 2](../../assets/originals/2fb1f37a2e94bc2447891254345e22de00281c92b72a2dfab766b3264be6909f.png)
+[Contexto 3](../../assets/originals/25f43f9a1dd8b1da7abdd560728d3fceb69f82c53bd82d230f5963e670c8c689.png)
+[Contexto 4](../../assets/originals/5c9697a400ac645cbc37d5e003ac09e1df29b72cf60423611cfd0ba127246616.png)
+[Contexto 5](../../assets/originals/fc9fce12c810b9125104ec835205ea97afa65a5bd550b1b4ddcb8af8f49db4f5.png)
+[Contexto 6](../../assets/originals/5504d2923590973cf96da55c9366b17c4c216def344b8244cecc55225b9af297.png)
+[Contexto 7](../../assets/originals/a7862075d0ad1daf0fad80e68253c2e9a7505c7df589eb8fbe936dcc8f440acd.png)
+[Contexto 8](../../assets/originals/d6061336cfcba29e64c528e5a7755c1618eb99b281a1956a2d3e893732779898.png)
+
