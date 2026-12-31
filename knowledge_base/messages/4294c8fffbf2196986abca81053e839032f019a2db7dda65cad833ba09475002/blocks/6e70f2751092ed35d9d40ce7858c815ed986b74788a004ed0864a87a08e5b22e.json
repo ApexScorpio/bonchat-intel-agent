@@ -1,0 +1,122 @@
+{
+  "raw_text": "Marlon BRASIL, [2026.12.30 21:24]\r\n0,39 quase lá\r\n\r\nAna Silva, [2026.12.30 21:24]\r\n0.39\r\n\r\nAlexandra Salvador, [2026.12.30 21:24]\r\n0.42\r\n\r\nTiago, [2026.12.30 21:24]\r\nBom ano família\r\n\r\nDayana Soares, [2026.12.30 21:24]\r\n0,93\r\n\r\niara isidro, [2026.12.30 21:24]\r\n0.68\r\n\r\nmelo, [2026.12.30 21:24]\r\n0,45\r\n\r\nlaudylene, [2026.12.30 21:24]\r\n0,82\r\n\r\nalan, [2026.12.30 21:24]\r\n0.86 obrigado\r\n\r\nIvonice, [2026.12.30 21:24]\r\n[ Foto ]",
+  "raw_sha256": "a939f3aab30adb98015c0b652c62b4b40248458232cdf51fab3e9ce399d377ab",
+  "native_headers": [
+    {
+      "author": "Marlon BRASIL",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 0
+    },
+    {
+      "author": "Ana Silva",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 52
+    },
+    {
+      "author": "Alexandra Salvador",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 91
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 139
+    },
+    {
+      "author": "Dayana Soares",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 185
+    },
+    {
+      "author": "iara isidro",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 228
+    },
+    {
+      "author": "melo",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 269
+    },
+    {
+      "author": "laudylene",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 303
+    },
+    {
+      "author": "alan",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 342
+    },
+    {
+      "author": "Ivonice",
+      "date": "2026-12-30",
+      "time": "21:24",
+      "offset": 385
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    549,
+    222
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-31T02:59:53.680554",
+  "clipboard_owner_pid": 24156,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.2356228000062401,
+      "frame_hash": "f214ac84c9f28ef43276ef1890067f990d2e64c45180d31d19c578fdc9846b94"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.2755763000022853,
+  "elapsed_seconds": 4.9865026999978,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "90c46d1af681b0bacba9f96ce2dd41cef252849643fc91892144b7992c2fcd70",
+    "after_sha256": "90c46d1af681b0bacba9f96ce2dd41cef252849643fc91892144b7992c2fcd70"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f214ac84c9f28ef43276ef1890067f990d2e64c45180d31d19c578fdc9846b94",
+      "original_sha256": "1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4"
+    }
+  ],
+  "frame_hash": "f214ac84c9f28ef43276ef1890067f990d2e64c45180d31d19c578fdc9846b94",
+  "original_sha256": "1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4",
+  "scan_key": "4294c8fffbf2196986abca81053e839032f019a2db7dda65cad833ba09475002",
+  "block_id": "6e70f2751092ed35d9d40ce7858c815ed986b74788a004ed0864a87a08e5b22e",
+  "inherited_from_scan": "5b1c6b1d7c690947816de843aaf6e7512377d1d39835ad212b317f84b46295d9",
+  "context_images": [
+    {
+      "frame_hash": "f214ac84c9f28ef43276ef1890067f990d2e64c45180d31d19c578fdc9846b94",
+      "original_sha256": "1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4",
+      "image": "knowledge_base/assets/originals/1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/1880e4bbf707fa2a615d976d1450f112e8a4a198b17279696b2476e967d665d4.png",
+  "context_image_kind": "conversation_screenshot"
+}
