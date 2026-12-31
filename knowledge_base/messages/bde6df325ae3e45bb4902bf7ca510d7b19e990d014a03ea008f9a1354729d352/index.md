@@ -8915,3 +8915,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db6a4b05517be98c56e125dd459fad54901210a8513ccb3b694e9c8ce25b23aa.png)
 [Contexto 8](../../assets/originals/393ab097c10f0fa670594ef38523574aab7c9620b08bf51042db793e19102cd2.png)
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/f698dfb18e56ca38caec88e22361c562d306093a80a5bb713df8a79d3cef81d9.png)
+
+```text
+Ana, [2026.12.30 11:28]
+[ Foto ]
+
+Numi, [2026.12.30 11:28]
+[ Foto ]
+
+Numi, [2026.12.30 11:28]
+[ Vídeo ]
+
+Numi, [2026.12.30 11:28]
+Olá a todos, sou o Nuno e hoje consegui recrutar com sucesso o meu 2.º novo membro.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência do convite: 10
+Comissão de convite obtida desta vez: 56 dólares
+Recompensa do sorteio: 100 dólares
+
+Rendimento total: 56 + 10 + 100 = 166 USDT
+
+Obrigado à minha convidadora Mónica, ao meu gestor Theodore e à empresa TIMI.
+
+Joelma, [2026.12.30 11:28]
+Bom dia!
+
+Wilson, [2026.12.30 11:29]
+Bom dia!
+
+luckmorais, [2026.12.30 11:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/393ab097c10f0fa670594ef38523574aab7c9620b08bf51042db793e19102cd2.png)
+[Contexto 2](../../assets/originals/240462129baba5c5a3c4bf0c83c93c07f39981283daf17866a98aecba828eb33.png)
+[Contexto 3](../../assets/originals/a2e06670fcf855a31ba5bb956b0302c2c5be55caecf1bb781c2a523ae9bb5458.png)
+[Contexto 4](../../assets/originals/4736b5e8e811d67facfc891b71f10934c2beec00811179709e37fd4bdf13f86b.png)
+[Contexto 5](../../assets/originals/05543979e655b6e88f9453cb083001b2f529de32b817eb9b1d7319f8de17c145.png)
+[Contexto 6](../../assets/originals/64f29ed8fedca770d36138c7136964fbd8d25036f6a02980af72658460bf666f.png)
+[Contexto 7](../../assets/originals/126e0da08b35157b73c61628732bb71ce96806d621cd2340074db93163943485.png)
+[Contexto 8](../../assets/originals/f698dfb18e56ca38caec88e22361c562d306093a80a5bb713df8a79d3cef81d9.png)
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/1c39f5702dba80486a2bff45317b2964b7dab45b3b68b741bef515430ca309e1.png)
+
+```text
+Filipa Costa, [2026.12.30 11:28]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 11:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:28]
+Solicito por sua ajuda Gestor Theodore.
+
+Ana, [2026.12.30 11:28]
+[ Foto ]
+
+Numi, [2026.12.30 11:28]
+[ Foto ]
+
+Numi, [2026.12.30 11:28]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f698dfb18e56ca38caec88e22361c562d306093a80a5bb713df8a79d3cef81d9.png)
+[Contexto 2](../../assets/originals/38e3830b56afc6938b58d22faea93baaaabac885a0ce7f148079664fdd92501c.png)
+[Contexto 3](../../assets/originals/e24bbbc2a269fa7ea7338c068389316a2dee03b23bc2c13a3fbeeab40f0b2b40.png)
+[Contexto 4](../../assets/originals/cefa821b0a366e4da39734bb47c2f8ebb91fe38e1accb8b391340e188aabcf3e.png)
+[Contexto 5](../../assets/originals/ff9772c993b0511ca3dd24989f361143da42ab7bca9be77d23cce830d8cbda03.png)
+[Contexto 6](../../assets/originals/ca23933d40f85af6c40dfc01b524ab1915519157139af980113742f17bb7f020.png)
+[Contexto 7](../../assets/originals/19691f002cdf1399c306a2898ef358eaba1577ab0ff38d3ddc8244471f0be923.png)
+[Contexto 8](../../assets/originals/1c39f5702dba80486a2bff45317b2964b7dab45b3b68b741bef515430ca309e1.png)
+
