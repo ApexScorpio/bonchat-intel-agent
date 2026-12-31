@@ -10820,3 +10820,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6219036067d109e11fde79f957341b1d8580c8f4b3e5037aa3c1b14bac24747.png)
 [Contexto 8](../../assets/originals/5f31de3b53acb573fd9277c932a166904ab7d5636892293cd733a669313ee526.png)
 
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/a6445e8f2854e77a556b6ca51cc9be21f7da6cdd1feb0926c897e2b45550a9ba.png)
+
+```text
+Mozi, [2026.12.30 13:31]
+[ Vídeo ]
+
+bruno silva, [2026.12.30 13:33]
+Olá
+
+Mozi, [2026.12.30 13:33]
+Sou a Mozi e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 595 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Bob, [2026.12.30 13:34]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+
+bruno silva, [2026.12.30 13:34]
+Olá
+
+Diego, [2026.12.30 13:34]
+olá
+
+Bob, [2026.12.30 13:34]
+📢 Aviso de Reunião de Fim de Ano 2026
+
+Hora de Portugal: quinta-feira, 31 de dezembro, às 20:00, o Diretor-Geral Jonathan realizará a Reunião de Fim de Ano 2026 na TIMI-NO.08.
+
+Haverá recompensas de USDT da sorte durante a reunião.
+
+Atenção: esta reunião é muito importante e todos os parceiros devem participar.
+
+Os parceiros que não participarem sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+
+Se, por motivo de trabalho, família ou outras razões importantes, não puderem participar, informem previamente o vosso gestor.
+
+Bob, [2026.12.30 13:35]
+🔥 Caros parceiros, atenção: as 100 vagas de hoje já estão todas esgotadas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e voltar a participar na compra hoje às 20:00.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌 Ao comprar o pacote de boas-vindas, pode receber um cartão de privilégios VIP no valor de 2888 dólares.
+
+🚨 Atenção especial: resta apenas a última sessão de compra destes produtos de benefício hoje. Por favor, avisem-se uns aos outros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f31de3b53acb573fd9277c932a166904ab7d5636892293cd733a669313ee526.png)
+[Contexto 2](../../assets/originals/7fb72443b93b74fef9d7caab5e6fc1cb834af5e43c0be32bf30ed304f7b7b860.png)
+[Contexto 3](../../assets/originals/62519d42c2b7e52af193cfa4173c61dd0565d84ef17052bfc38b13db1503aec8.png)
+[Contexto 4](../../assets/originals/6fe985fe5d006ab1c7385ecf7db2ce16f4161ddedde89df3c1812cf922454d40.png)
+[Contexto 5](../../assets/originals/3e4a73642aa7206118f433b11a05046aaa9b9dfb8e89fd5aa2bd929f32c65627.png)
+[Contexto 6](../../assets/originals/0c5ecfb877de3a3dcd65e20c742fa0d30bc6533030a1a556aac4872b43f6a602.png)
+[Contexto 7](../../assets/originals/a82fd5fa14eca3937e69d122142a2c08f334a28110444a2c2f11696209e5912b.png)
+[Contexto 8](../../assets/originals/b7afa27d9e525f9a21fcf27850940faa0ee3c0e9d934df8f1d3368460b3ce691.png)
+[Contexto 9](../../assets/originals/a6445e8f2854e77a556b6ca51cc9be21f7da6cdd1feb0926c897e2b45550a9ba.png)
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/80a06e6ac609637a4f965900341c991fdaa6e35c6cc0e6a592467c9f7daf3dfa.png)
+
+```text
+Carolina, [2026.12.30 13:13]
+[ Foto ]
+
+Carolina, [2026.12.30 13:13]
+Ajudei outra vez outro amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Agnalda, [2026.12.30 13:21]
+Bom dia pessoal
+
+Mozi, [2026.12.30 13:29]
+[ Foto ]
+
+Mozi, [2026.12.30 13:29]
+[ Foto ]
+
+Mozi, [2026.12.30 13:31]
+[ Vídeo ]
+
+bruno silva, [2026.12.30 13:33]
+Olá
+
+Mozi, [2026.12.30 13:33]
+Sou a Mozi e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 595 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Bob, [2026.12.30 13:34]
+🚨🚨🚨 Aviso de prevenção contra fraudes: cuidado com falsos gestores! 🚨🚨🚨
+
+Recentemente, há pessoas a fazer-se passar por gestores da TIMI e a contactar membros por mensagem privada para tentar enganar. Pedimos que tenham presente:
+Os funcionários da TIMI nunca contactam ninguém por iniciativa própria!
+A equipa oficial nunca pede a palavra-passe da sua conta, nem nunca solicita transferências!
+Lembrem-se bem e confirmem sempre a conta BonChat que o gestor atual utiliza!
+Se encontrarem situações semelhantes, alterem a palavra-passe o mais rapidamente possível! Se a palavra-passe for demasiado simples, alterem-na também, para garantir a segurança da conta.
+Qualquer contacto por mensagem privada não solicitado, que peça a palavra-passe ou exija transferências, é sempre um burlão — tire uma captura de ecrã e denuncie ao gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6445e8f2854e77a556b6ca51cc9be21f7da6cdd1feb0926c897e2b45550a9ba.png)
+[Contexto 2](../../assets/originals/55fa42203990566722335be5394c42bc6fb48db292cb5420a3760e6f79269b51.png)
+[Contexto 3](../../assets/originals/7d2667711ed84a586aebcf918ce66a9d4ac9e48318ad5a16d6f875e9fd70de53.png)
+[Contexto 4](../../assets/originals/b8a537aeb11253137c28d7d618ccd8d5e83cf0d5f069072156fd944baf8c21df.png)
+[Contexto 5](../../assets/originals/7c22b7afa8c894370d2b2861be3566cfb7d74d7ad12e07d13cc6c5f7d8410d1d.png)
+[Contexto 6](../../assets/originals/86462fe02e38cbd0b053e9517e52ff6125c796d3a7f6e3a63c2818fe5595aab3.png)
+[Contexto 7](../../assets/originals/6ad9a3d8589af47f210f73613626fd0e1d3716fd2e9049b736e5f707a1b51925.png)
+[Contexto 8](../../assets/originals/80a06e6ac609637a4f965900341c991fdaa6e35c6cc0e6a592467c9f7daf3dfa.png)
+
