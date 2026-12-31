@@ -8065,3 +8065,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5bb06465d114475af048079196b4ac7f2a8e9f977a385102a2466b640d27a26f.png)
 [Contexto 8](../../assets/originals/e20f7d44d5fc2f2a5ff9d9cf7d23abccb2542961e3ad9d9bdbe275f17d5194dc.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/f87def326c2987568e54af5095649bf2885baa54d8d4f485aa8daa185c819f65.png)
+
+```text
+luciana, [2026.12.30 19:49]
+[ Foto ]
+
+luciana, [2026.12.30 19:49]
+[ Foto ]
+
+luciana, [2026.12.30 19:49]
+Mais um levantamento com sucesso
+
+Flor, [2026.12.30 19:49]
+Sou a Flor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 50 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Rendimento acumulado: 345 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Josephine Finney, [2026.12.30 19:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e20f7d44d5fc2f2a5ff9d9cf7d23abccb2542961e3ad9d9bdbe275f17d5194dc.png)
+[Contexto 2](../../assets/originals/bc01b4a6554aeff8a2a349852c6ffbe4b52434a275a5bb5f1039bf91c19c29ed.png)
+[Contexto 3](../../assets/originals/25a8dcae6a306a18c0f9b4c0f3a5f1566cde69746149b7b54a6b57302ca1e010.png)
+[Contexto 4](../../assets/originals/833e1b4d95b2c15bd2cc15ad70049c81e6ee5915c6e7b6425a44164b9f0cbd80.png)
+[Contexto 5](../../assets/originals/b07516ba466e6bec5c8fd58cc94826eba3f5f5148c1d076d361de790f538da49.png)
+[Contexto 6](../../assets/originals/435e136acc20901d6a7a5621d4ae250876335b2e0b18ff7a513f7b33f5c3acca.png)
+[Contexto 7](../../assets/originals/48c90b0398a5308c7a25f275c289ea417670c79d25efb394f4fb110bee3c7c80.png)
+[Contexto 8](../../assets/originals/f87def326c2987568e54af5095649bf2885baa54d8d4f485aa8daa185c819f65.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/ce4196d244e1153d381607c7313984f216e69c1db049c47f46563549e80c508f.png)
+
+```text
+Ferreira, [2026.12.30 19:42]
+[ Foto ]
+
+Flor, [2026.12.30 19:42]
+[ Foto ]
+
+Flor, [2026.12.30 19:48]
+[ Vídeo ]
+
+SiriusBar, [2026.12.30 19:48]
+[ Foto ]
+
+luciana, [2026.12.30 19:49]
+[ Foto ]
+
+luciana, [2026.12.30 19:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d330bdcfec8b3ec9a09fc63802d09950832ce58708c53a5289643425886fb7e5.png)
+[Contexto 2](../../assets/originals/b446ae01844e76303cd156f044715eacad6b8fa9254d932b55431ad982101320.png)
+[Contexto 3](../../assets/originals/557c6ef2b5988c1c9faccc64d94df613c9eda77f8aeab6a36190cb75647c925b.png)
+[Contexto 4](../../assets/originals/b1e821550a85899076615be2ec469a56cfa9ea0661f898dcf9d2887f879ec4fc.png)
+[Contexto 5](../../assets/originals/e434b3a039ef49ffb618f4d78709c51c14787b34df84e6ed7db0c5fd4a6106b8.png)
+[Contexto 6](../../assets/originals/ca2d6b1ebf68534c50cc8439bba26610a1ab4dc8db052511a6564652e9c2a90e.png)
+[Contexto 7](../../assets/originals/e66b767af44cc575dc1c9b24759e1f6a0866bc7c667a1b808c602d66330762e2.png)
+[Contexto 8](../../assets/originals/ce4196d244e1153d381607c7313984f216e69c1db049c47f46563549e80c508f.png)
+
