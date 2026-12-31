@@ -5017,3 +5017,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96ac05ab5a4a1a7bcc576041872fb2c07446fe73e8fa9031ec91373eb554e474.png)
 [Contexto 8](../../assets/originals/14679b9b588b743b84446f7b3785ae5206b5a0dff6e437bb8b3a1d1c8b2abd30.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/152ed7288455c137e844456e179c99b5e278b65b30383d7385c1ea939c8158e6.png)
+
+```text
+claudio, [2026.12.30 21:00]
+presente
+
+Tatarovska, [2026.12.30 21:00]
+presente 🎁
+
+Nadisonc7, [2026.12.30 21:00]
+Presente ✅
+
+Rosamila, [2026.12.30 21:00]
+Boa noite
+
+Jhonatan, [2026.12.30 21:00]
+vamos
+
+donell, [2026.12.30 21:00]
+Boas
+
+Neuza Alexandra, [2026.12.30 21:00]
+[ Foto ]
+
+Carolina, [2026.12.30 21:00]
+Obrigado ao meu convidante por me ter ajudado a comprar o equipamento e ainda posso participar no sorteio
+
+Welington, [2026.12.30 21:00]
+boa noite
+
+Lorenzo Barili, [2026.12.30 21:00]
+presente
+
+maria galopim, [2026.12.30 21:00]
+boa noite presente
+
+Suzi, [2026.12.30 21:00]
+presente
+
+Marlon BRASIL, [2026.12.30 21:00]
+boa noite
+
+Paulo Ramalho, [2026.12.30 21:00]
+presente
+
+Goncalves, [2026.12.30 21:00]
+Miss Borba, estou aqui
+
+Aliona, [2026.12.30 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14679b9b588b743b84446f7b3785ae5206b5a0dff6e437bb8b3a1d1c8b2abd30.png)
+[Contexto 2](../../assets/originals/1ed6e0e3f1134e13806fe0c588e27451ad28de855b29fe671c8283c4ed34091e.png)
+[Contexto 3](../../assets/originals/9b07597dca71aa739b9ce033e2e2f59c3f35ff7911bfc1c47445a5c810bcb2a7.png)
+[Contexto 4](../../assets/originals/190fbe91be4519f31d679eb048955a56475c2c3e2ae34abdc2657654618a2be7.png)
+[Contexto 5](../../assets/originals/42f10ae6a286976e8cbfe83756924a16e0b2b01a9356f051de7daf8ed323a36d.png)
+[Contexto 6](../../assets/originals/fc1ea3c0bcb09db042336a5c103ed34bd7c49c6f3eb81e3cd339ef6219642968.png)
+[Contexto 7](../../assets/originals/bb69fa6e24bd86b918900682942c50c41e44a0b9ce1d634731f336f65ff32d18.png)
+[Contexto 8](../../assets/originals/152ed7288455c137e844456e179c99b5e278b65b30383d7385c1ea939c8158e6.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/4d95fd9e508fffe8cc79e2fc722e64fb6fddf32a9dcbed4c25e03c53a1698937.png)
+
+```text
+correia, [2026.12.30 21:00]
+[ Foto ]
+
+Ferr.:, [2026.12.30 21:00]
+[ Foto ]
+
+Valentim, [2026.12.30 21:00]
+Boa noite
+
+Diego Lopes, [2026.12.30 21:00]
+boa noite
+
+Baron, [2026.12.30 21:00]
+Boas pessoal
+
+Jose Balbino, [2026.12.30 21:00]
+presente
+
+claudio, [2026.12.30 21:00]
+presente
+
+Tatarovska, [2026.12.30 21:00]
+presente 🎁
+
+Nadisonc7, [2026.12.30 21:00]
+Presente ✅
+
+Rosamila, [2026.12.30 21:00]
+Boa noite
+
+Jhonatan, [2026.12.30 21:00]
+vamos
+
+donell, [2026.12.30 21:00]
+Boas
+
+Neuza Alexandra, [2026.12.30 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/152ed7288455c137e844456e179c99b5e278b65b30383d7385c1ea939c8158e6.png)
+[Contexto 2](../../assets/originals/f7a54327043f66590700ecba0e334dfc34c8af6ecf70114f79d5a355cdd4b1b7.png)
+[Contexto 3](../../assets/originals/6e20381058893a848ae2ecd94ee27e279ffeace21258720cc57f6d735cec807a.png)
+[Contexto 4](../../assets/originals/ea8e71f1d71cd2f3e2db4bb9ef75f1a0003844d4f033a6838d4533b2fda3d9ba.png)
+[Contexto 5](../../assets/originals/b36d652b6991d1ead689c8daa0e92dd464570ff5454ee985c0fcc035efb446aa.png)
+[Contexto 6](../../assets/originals/8d39b4e4fc561bfe0a3805da7d42c1d98632fcbf0dc8e80ed797844201309eed.png)
+[Contexto 7](../../assets/originals/b254c5cd68b61cce59f99c3c558d9aa45cf1fdd54dfdebb57003ac2394dd9187.png)
+[Contexto 8](../../assets/originals/4d95fd9e508fffe8cc79e2fc722e64fb6fddf32a9dcbed4c25e03c53a1698937.png)
+
