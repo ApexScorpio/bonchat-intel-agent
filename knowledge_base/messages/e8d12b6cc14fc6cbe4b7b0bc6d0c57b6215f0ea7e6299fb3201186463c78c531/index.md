@@ -262,3 +262,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3be6f18f55573d9959df1968c3e9c8957f4bbd11d237b67db6996b8759d4007.png)
 [Contexto 8](../../assets/originals/ab645b8bd52d3824f8390f29831ca620b949680a7a362df3a998bd9b4d418847.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f639a31d5a1a62150918a858c6a9471a502678a93cac190b0567441be1797ed2.png)
+
+```text
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+🎄 TIMI——Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um gesto de carinho e encurtar distâncias com um encontro. Convida os amigos à tua volta para se reunirem, partilhando cara a cara a verdadeira experiência da TIMI, para que mais pessoas conheçam a TIMI e se juntem à TIMI!
+
+Cada partilha sincera é o melhor presente de Natal para os amigos; cada companhia atenta é a memória mais calorosa deste inverno. Passa à ação e torna este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.30 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:34]
+🌟 Da ação contínua ao rendimento mensal superior a 6.000 dólares! A Raquel partilha a sua experiência de crescimento: definir objetivos claros, manter o foco e agir com coragem, rumo ao novo objetivo de um rendimento mensal de 10.000 dólares!
+
+Espero que todos possam aprender com a Raquel, melhorar-se ativamente e criar com ação o seu próprio brilho! 💪❤️
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:35]
+🎉 Parabéns ao agente Sanley, da equipa do gestor Theodore, por ter concluído o desafio de equipa! Passou de 30 para 100 pessoas em apenas 25 dias! O Theodore recompensou-o com um iPhone 18 e 1000 USDT como bónus de equipa.
+
+👏 Cada pessoa pode definir um plano de desafio com o seu gestor. Esperamos que mais parceiros superem-se e alcancem novos êxitos! 🚀
+
+TIMI, [2026.12.30 22:35]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab645b8bd52d3824f8390f29831ca620b949680a7a362df3a998bd9b4d418847.png)
+[Contexto 2](../../assets/originals/cc09bdc9617323a7b443e22aab06d3a3078b5b8b8478f678c2dcdd2f09c54bbd.png)
+[Contexto 3](../../assets/originals/c24a86451163506ea91d2c63e720ff59ff723f9efcea80872a82f9f7f836a6c7.png)
+[Contexto 4](../../assets/originals/d3745ee8abb99acc79b63898a6ac5f9f624a35db76622a5e362ebe8c07d32aea.png)
+[Contexto 5](../../assets/originals/2832310072f9563f97f9b3d789c241f74499a852ad239aca7bd83d620b7005dd.png)
+[Contexto 6](../../assets/originals/1d7b9f410224eade796577bef9026828040e92fd2a0c0e88f545da443a62bc34.png)
+[Contexto 7](../../assets/originals/e8bde018eeeef25d3353176d0857c747be7f5a5fc079e667bffd4bb4fe7293bb.png)
+[Contexto 8](../../assets/originals/f639a31d5a1a62150918a858c6a9471a502678a93cac190b0567441be1797ed2.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+
+```text
+TIMI, [2026.12.30 22:30]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:30]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+[ Foto ]
+
+TIMI, [2026.12.30 22:31]
+🎄 TIMI——Feliz Natal a todos!
+
+Neste Natal, vamos transmitir calor com um gesto de carinho e encurtar distâncias com um encontro. Convida os amigos à tua volta para se reunirem, partilhando cara a cara a verdadeira experiência da TIMI, para que mais pessoas conheçam a TIMI e se juntem à TIMI!
+
+Cada partilha sincera é o melhor presente de Natal para os amigos; cada companhia atenta é a memória mais calorosa deste inverno. Passa à ação e torna este Natal ainda mais significativo! 🎁✨
+
+TIMI, [2026.12.30 22:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0a5cac3421d367e409ff2fea2aba0be089adebace9df8f3b931d3f077d2af93.png)
+[Contexto 2](../../assets/originals/333032f705b003fb40980db45806fc8c61d00aa71b5fbf6b189adb581b2f0c2d.png)
+[Contexto 3](../../assets/originals/025068eeb935880232d7a9cdf2c7946989abef41b8732507a933d921652b4103.png)
+[Contexto 4](../../assets/originals/ce36a4830ebe915836a8a562f85a26e95e3637b2006504e06a8052b994750999.png)
+[Contexto 5](../../assets/originals/8f4fb21fb0c725ce10773e7db83b5a983fad228a7d4f8a1754b84ad1de144c20.png)
+[Contexto 6](../../assets/originals/acb9a9f29909074889d9ea3bd103d18b8caa739d5471a7603b5be9fdb772b57b.png)
+[Contexto 7](../../assets/originals/64eb8e7373c747aad1d8ced1e9378d278ae7dc56e06c6d710dc2ee8bca6b660b.png)
+[Contexto 8](../../assets/originals/49b71c55fb7b3d6f3412d8d990868e80a1207f3dbcb95301c0c3b00ea5557c27.png)
+
