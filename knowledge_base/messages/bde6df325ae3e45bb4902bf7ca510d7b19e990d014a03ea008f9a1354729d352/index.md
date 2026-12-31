@@ -7609,3 +7609,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b74aa0a829c7d18c4e8b1cad6dd668ac41c79a4a9602c7090ce960b59803a27.png)
 [Contexto 8](../../assets/originals/ee1277fc650cccd61b7946ae8f30c8445062990be3382155214f069acfb46148.png)
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/097ba08038dcace7a905bb75a42bf22c558e3c5b9f8320a8e2da9b88665cbb59.png)
+
+```text
+Monteiro, [2026.12.30 12:12]
+[ Foto ]
+
+Wanderson, [2026.12.30 12:13]
+bom dia pessoal
+
+Mário, [2026.12.30 12:15]
+[ Foto ]
+
+Mário, [2026.12.30 12:16]
+[ Foto ]
+
+Anaisa Clementina, [2026.12.30 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90aa6caa8952db323b4881d0a97d238de1920a9bc0ce58ad7d982d22df8e1424.png)
+[Contexto 2](../../assets/originals/6bff56123998c26f44112a105de76d81938e979af379b5595f9c88441974875e.png)
+[Contexto 3](../../assets/originals/ab30b6e6e8a852eb7a74261da2f08b375643e07ad8d007543d4e08d0e2ec6e5c.png)
+[Contexto 4](../../assets/originals/96dbd4b19a2e1d0e7466e2094f9b873cafcc5ff8fb0507979148e636d0c6f246.png)
+[Contexto 5](../../assets/originals/abab7ea5c29fe1d551c4f6073bd583413caa97440a247a2a75560cdfe41ecc3c.png)
+[Contexto 6](../../assets/originals/168ba265bf85d50d32eb76ad3b2a2d58ced4ccde4a2dc68d2b2fcfa5ca8265f0.png)
+[Contexto 7](../../assets/originals/41de4c9a7722909b5132b8e796bffc86dfc27045c7433f81445d59aff8e956b1.png)
+[Contexto 8](../../assets/originals/097ba08038dcace7a905bb75a42bf22c558e3c5b9f8320a8e2da9b88665cbb59.png)
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/d4e095dedf29e3e439f610e94c7afaa7d143c2a1fc96560e079cc98bd293ab5d.png)
+
+```text
+Iulian ghet, [2026.12.30 12:09]
+[ Foto ]
+
+TIMI, [2026.12.30 12:09]
+❤️❤️❤️Através do conteúdo deste vídeo, todos podem aprender como ajudar-se a ganhar 2175 USDT num curto período de tempo. Depois de receberem a recompensa de 2175 USDT, o vosso rendimento mensal ficará estável em 2400 euros.
+
+Jessé, [2026.12.30 12:10]
+[ Vídeo ]
+
+Jessé, [2026.12.30 12:10]
+[ Vídeo ]
+
+gela, [2026.12.30 12:11]
+Já ajudei o meu amigo a carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Monteiro, [2026.12.30 12:12]
+[ Foto ]
+
+Wanderson, [2026.12.30 12:13]
+bom dia pessoal
+
+Mário, [2026.12.30 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44a3dcc4eca581c2fe7f5f837a246466b27344e073cad50d0bdff55f1e31ce85.png)
+[Contexto 2](../../assets/originals/854389da34aebb55079179a3ef5e84c211751c0acb274f002bbed06450e820f7.png)
+[Contexto 3](../../assets/originals/80b20500d96d30504203075ea57c286afe3f7e5f75e3a27a132cefce59174b20.png)
+[Contexto 4](../../assets/originals/d24604dc27cac4a5b48eb5fec6073d687d4ccaae3cefa17064421cd17f07f510.png)
+[Contexto 5](../../assets/originals/e5735c9b4482321c67a6dc7f9b20a4ede6af90244972350681f8e02158bcd7b3.png)
+[Contexto 6](../../assets/originals/5aab1fed1c3f1a93961a9c1ca74d8ec6240b7f00b52d8619e8547cc5ff2bf248.png)
+[Contexto 7](../../assets/originals/1ae319044c0382e3bf4479d957c74836a3b8e62d056c0bad2f3e554778b69e8e.png)
+[Contexto 8](../../assets/originals/d4e095dedf29e3e439f610e94c7afaa7d143c2a1fc96560e079cc98bd293ab5d.png)
+
