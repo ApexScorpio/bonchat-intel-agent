@@ -10113,3 +10113,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f3d457443d06e1ffb60df3f44801108b42d21302a317ba9a374e1f4156840e1.png)
 [Contexto 8](../../assets/originals/96e1b077dc7845b2246526066fe5a093bf85dad02cab17877aa6c7a2987057a6.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/bd6911bc8cc1013823e186767259d74dbf4ce8b7a6c92ed30541500826c0a2dc.png)
+
+```text
+Rodrigo Carvalho, [2026.12.30 15:52]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:52]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02caf7dd80857f444513ab8428c6ca8ad756398de4b83527fd2d13457b3f5962.png)
+[Contexto 2](../../assets/originals/07603c2873a504a03ef4913b816689da75dcc194a759ebce3e2131f2cab72335.png)
+[Contexto 3](../../assets/originals/3e3e5a9390e1eb5257c6b21d17e8b85e7b5e41dba1ef0d1b8649b42198482cb3.png)
+[Contexto 4](../../assets/originals/29281252b710ae4ced324fc4ddf5a81e81362e69f51970f7adec51a36c5de7f4.png)
+[Contexto 5](../../assets/originals/c7acbc86b40353934c32f0154020ffa4e1e53f610bb4a018a85bc2f8a5d40b72.png)
+[Contexto 6](../../assets/originals/66d0480bdc01961d8e56266f7d7dffd3d37e4f97967bbb3bd9cf61d470031d2b.png)
+[Contexto 7](../../assets/originals/7246b77fe7d019de7891f45e9437a61adf427670e3616e0aae7cce0c320e6537.png)
+[Contexto 8](../../assets/originals/bd6911bc8cc1013823e186767259d74dbf4ce8b7a6c92ed30541500826c0a2dc.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/2568451f69f37b985105a679a3b285afaa1b21c8d9d85038a0625c42cd828fda.png)
+
+```text
+thays maya, [2026.12.30 15:51]
+[ Foto ]
+
+thays maya, [2026.12.30 15:51]
+Só de ontem 👏👏👏👏
+
+Rodrigo Carvalho, [2026.12.30 15:52]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:52]
+Rua dos Limites, 237 ao lado do McDonald's e o continente SÃO FELIX DA MARINHA
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.30 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd6911bc8cc1013823e186767259d74dbf4ce8b7a6c92ed30541500826c0a2dc.png)
+[Contexto 2](../../assets/originals/6e736e730bb6b5aea02e0edfea1c36bfbcc4411805f154488d47d48cb24ab8f8.png)
+[Contexto 3](../../assets/originals/1b5a27513d9f43a49c70d945d2a72ea8f9b7a9ef84b3012070a7f9b94141bd05.png)
+[Contexto 4](../../assets/originals/18c65dd5123dba28c8c358f33a1de786d0bcbac4f9bc834973fce00236c90762.png)
+[Contexto 5](../../assets/originals/c3de6066b348b25f306284088552bef4a3a66400d176f205eda666dfbf63479e.png)
+[Contexto 6](../../assets/originals/ea4369dcb2b712ce3c2dc94be48adbf9813783c875cf0a4278600de29ca210dd.png)
+[Contexto 7](../../assets/originals/0b3b6bc8bfe4d0dd7db68b1b455c5c8dcf18d5411ad42dbd93c2a49e59539368.png)
+[Contexto 8](../../assets/originals/2568451f69f37b985105a679a3b285afaa1b21c8d9d85038a0625c42cd828fda.png)
+
