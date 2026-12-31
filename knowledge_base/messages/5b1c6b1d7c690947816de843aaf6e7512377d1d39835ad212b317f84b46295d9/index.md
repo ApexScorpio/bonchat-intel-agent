@@ -3910,3 +3910,158 @@ Jose Balbino, [2026.12.30 21:24]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d21b75157f454e594625cc0a5f7f8162cd44f843ce4cb9ef331ca1619c0bea0f.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/f4a0675cada93d6b66553f132a81f01b78ec921cbb5e8dc794e20f9fcc0e362d.png)
+
+```text
+Loução, [2026.12.30 21:24]
+0,62
+
+empty, [2026.12.30 21:24]
+0,08
+
+Bruno, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+0.66
+
+empty, [2026.12.30 21:24]
+0.57
+
+Ketiene, [2026.12.30 21:24]
+0.38
+
+Maria, [2026.12.30 21:24]
+eu tenho o 0,22😁
+
+rui abel, [2026.12.30 21:24]
+0,25
+
+empty, [2026.12.30 21:24]
+pra esse ano desejo que seja mais tranquilo, cheio de saúde e muitos motivos para agradecer e comemorar 🙏
+
+empty, [2026.12.30 21:24]
+1,57
+
+Costa, [2026.12.30 21:24]
+0.8
+
+jesus, [2026.12.30 21:24]
+obrigada
+
+mimi, [2026.12.30 21:24]
+0,56🥷🏽
+
+Silvia, [2026.12.30 21:24]
+na APP timi em código de resgate
+
+Stianeth, [2026.12.30 21:24]
+0.68
+
+Pedro Azevedo, [2026.12.30 21:24]
+obrigado
+
+Arnoldo Tito, [2026.12.30 21:24]
+0.63
+
+miguel silva, [2026.12.30 21:24]
+0.80
+
+Alexandra, [2026.12.30 21:24]
+0.91
+
+Jose Balbino, [2026.12.30 21:24]
+0.48 obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d21b75157f454e594625cc0a5f7f8162cd44f843ce4cb9ef331ca1619c0bea0f.png)
+[Contexto 2](../../assets/originals/81f93240cbed927a2cf4e57fb1b45ffc6c468551bd60d4e49fc84390ecd9d470.png)
+[Contexto 3](../../assets/originals/fd9ba5312bf3be57165f878f98593653b947eb642541ead06f84050f7aa7511f.png)
+[Contexto 4](../../assets/originals/7e655e3ea1c65d04b50b5c329667ed2daa18146635128b5c9fce482f19cc6a53.png)
+[Contexto 5](../../assets/originals/562a08cd88c548b223dc2d9b3dd76f69d8d08c73ce42135449ee49013248024f.png)
+[Contexto 6](../../assets/originals/27790a012364f794cb19ba6a1d3dcc5fbdd725c5eae0087bed78b83a41ecfbc2.png)
+[Contexto 7](../../assets/originals/935983b232aadbeca10b0307cddc2d4fa7fa07ff86add60567002ed7d1acc421.png)
+[Contexto 8](../../assets/originals/f4a0675cada93d6b66553f132a81f01b78ec921cbb5e8dc794e20f9fcc0e362d.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/48c013ed15ea42e55653235fff20a8b5dc67ce96f269abe7eab2524c167810f0.png)
+
+```text
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+Bom Ano
+
+Agnalda, [2026.12.30 21:24]
+0,37
+
+empty, [2026.12.30 21:24]
+foi um flash
+
+Ivonice, [2026.12.30 21:24]
+22
+
+empty, [2026.12.30 21:24]
+0.44
+
+empty, [2026.12.30 21:24]
+0,06
+
+Faria, [2026.12.30 21:24]
+0.82
+
+amandaruana, [2026.12.30 21:24]
+0,38
+
+empty, [2026.12.30 21:24]
+0.01
+
+empty, [2026.12.30 21:24]
+obrigado
+
+Susana, [2026.12.30 21:24]
+o,23
+
+empty, [2026.12.30 21:24]
+0,86
+
+heliodoro, [2026.12.30 21:24]
+0.40
+
+Loução, [2026.12.30 21:24]
+0,62
+
+empty, [2026.12.30 21:24]
+0,08
+
+Bruno, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+0.66
+
+empty, [2026.12.30 21:24]
+0.57
+
+Ketiene, [2026.12.30 21:24]
+0.38
+
+Maria, [2026.12.30 21:24]
+eu tenho o 0,22😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4a0675cada93d6b66553f132a81f01b78ec921cbb5e8dc794e20f9fcc0e362d.png)
+[Contexto 2](../../assets/originals/6152cef100a1a0bac9333ed9337bd2a583e9aef2bb749a7a5533ec5481ff31b5.png)
+[Contexto 3](../../assets/originals/4cbbfd3498613279cf053fbe3a2ca47a6f719b2d6006b2975d44e8835af4038f.png)
+[Contexto 4](../../assets/originals/5a69979f362667e4cf55707c0a2491e7f8fd27bc26367b8fc3ca6e4349750d8a.png)
+[Contexto 5](../../assets/originals/ee016606419fac6bbeae061ec467e70f54ed9a0a5918b53e002b419c38030801.png)
+[Contexto 6](../../assets/originals/5fbe43f73492e5681866b43ca20b47a5345d2049c85ac998d2d1e63bad92bb8d.png)
+[Contexto 7](../../assets/originals/8028fac0f20775763c95fb0fbfeaf288a10ff647c201f33e2af41fa78b6cd941.png)
+[Contexto 8](../../assets/originals/48c013ed15ea42e55653235fff20a8b5dc67ce96f269abe7eab2524c167810f0.png)
+
