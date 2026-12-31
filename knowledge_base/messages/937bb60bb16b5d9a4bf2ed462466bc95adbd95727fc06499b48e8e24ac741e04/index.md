@@ -660,3 +660,95 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/d87dfb8693ad212f85b87627bfa1f15a992b95b9fb7fd653339d9f4e6e4cbcec.png)
 [Contexto 9](../../assets/originals/5ecdcff7c32fa8aa53de37bc44a34c3f311fc936483b9a516fc9dd5761a16cf1.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/8dc43f00cb6c256aa4d0eaa84167801b2eae02fb4fa6bf374717c95ac8446119.png)
+
+```text
+empty, [2026.12.30 22:10]
+[ Foto ]
+
+Lurdes, [2026.12.30 22:10]
+[ Foto ]
+
+empty, [2026.12.30 22:11]
+Estás a manifestar Fernando?
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+
+RBP, [2026.12.30 22:12]
+[ Foto ]
+
+Elaine, [2026.12.30 22:14]
+[ Foto ]
+
+empty, [2026.12.30 22:15]
+[ Foto ]
+
+empty, [2026.12.30 22:15]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 22:16]
+[ Foto ]
+
+empty, [2026.12.30 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f17a418ec6a1e0e9a631872471ae9bd9a77dc9bcc7bd44b6bbbecd91ea8f598.png)
+[Contexto 2](../../assets/originals/2b7bfee76cce6b881801cdcc8316e62ae02567fc01d6c723c44204e235b047fd.png)
+[Contexto 3](../../assets/originals/4889e21aa085e88f54f3b9e5efe8f3ff4a3a12f21296b86c4e296a9b3438d44b.png)
+[Contexto 4](../../assets/originals/6cf486987a2c6c1a7f46143b71f4fc941cf843e734d3386768eb71891c29b335.png)
+[Contexto 5](../../assets/originals/bcf03fdaeec1d90d179a0d60ebc942b63fc375e72f02c086c44a5c99f115f0cd.png)
+[Contexto 6](../../assets/originals/32260c07c77d052def03f62b00eb82c1434a3d721ea9b246a30a4bfbddc1a732.png)
+[Contexto 7](../../assets/originals/6a9ec558225d00ec26b2372f951c5875fe4272bc6d5aec97a013ad22611db9a3.png)
+[Contexto 8](../../assets/originals/8dc43f00cb6c256aa4d0eaa84167801b2eae02fb4fa6bf374717c95ac8446119.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/532b649eefffe4587aa7ebe5195413ef5aff00ebd900bc0fb89bb8299ef6553c.png)
+
+```text
+empty, [2026.12.30 22:01]
+[ Foto ]
+
+empty, [2026.12.30 22:05]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 22:06]
+meu gestor ALEXEY e o maximo
+
+empty, [2026.12.30 22:09]
+[ Foto ]
+
+empty, [2026.12.30 22:09]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aline, [2026.12.30 22:09]
+[ Foto ]
+
+empty, [2026.12.30 22:10]
+[ Foto ]
+
+Lurdes, [2026.12.30 22:10]
+[ Foto ]
+
+empty, [2026.12.30 22:11]
+Estás a manifestar Fernando?
+
+Lurdes, [2026.12.30 22:12]
+JAMES VICK rumo ao topo. 🍀🤞🤞
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dc43f00cb6c256aa4d0eaa84167801b2eae02fb4fa6bf374717c95ac8446119.png)
+[Contexto 2](../../assets/originals/783da7d4efe27459acd47097ab1bd1f2d01909d4960a08785eab3f4c4b19e457.png)
+[Contexto 3](../../assets/originals/96f3df8720cdaf2da8b07b12bdebf58fcfe93c43c57351f0d4b2b8ef401f97d7.png)
+[Contexto 4](../../assets/originals/064563c0f5322012a510af9b4f3a442457aa154142fbfc66089f662a57e99f71.png)
+[Contexto 5](../../assets/originals/afce6c1c06ab1be3aa62fc770b64d84a31f73c0c29bb556bbec73100e29088a7.png)
+[Contexto 6](../../assets/originals/4cebc337073d4b9c426b45ffc0499d9835b7469ae8cf359dd8719c019e0f19c5.png)
+[Contexto 7](../../assets/originals/d20f5b2cab04a6bba1dbe38106e3eba73f14d97d94d94706c7ed5484685a262a.png)
+[Contexto 8](../../assets/originals/532b649eefffe4587aa7ebe5195413ef5aff00ebd900bc0fb89bb8299ef6553c.png)
+
