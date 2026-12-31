@@ -3265,3 +3265,100 @@ Carla
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ce25dff9e12e847255f577f511b10f3ac63aa59055b9804648ab9a8d26ff4164.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/2d7005c9ccd376f88600c4cec649563d97ccd8f4f4112733a0a2a13985f49d26.png)
+
+```text
+Jorginho, [2026.12.30 21:44]
+[ Foto ]
+
+REM, [2026.12.30 21:44]
+feliz ano novo a todos!
+
+Anderson, [2026.12.30 21:44]
+[ Foto ]
+
+Junior Almeida, [2026.12.30 21:44]
+Agora todos podem ir ao grupo 08 enviar uma mensagem de feliz Ano Novo: “Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!” Vamos transmitir juntos os votos de boas-festas e dar força para o sprint final pelas recompensas de fim de ano de amanhã!
+
+rosangela, [2026.12.30 21:45]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Pri, [2026.12.30 21:45]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Thais, [2026.12.30 21:45]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Laura, [2026.12.30 21:45]
+Feliz Ano novo
+
+Silvia, [2026.12.30 21:45]
+Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano
+
+costa, [2026.12.30 21:45]
+Olá Theodore,
+
+Neste fim de ano, quero agradecer-te pela confiança, pelo apoio e por tudo o que tenho aprendido contigo na TIMI.
+
+2026 foi um ano de novos desafios e de crescimento, e sou grata por fazer parte deste projeto e desta equipa.
+
+Que 2027 nos traga saúde, paz, coragem e grandes vitórias — e que continuemos a avançar juntos, com a mesma energia e visão.
+
+Feliz Ano Novo para ti e para a tua família! ✨🚲💚
+
+Um abraço,
+Carla
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce25dff9e12e847255f577f511b10f3ac63aa59055b9804648ab9a8d26ff4164.png)
+[Contexto 2](../../assets/originals/8101d6102fb5d057905e88a4889b0adabe4b0f6f1437bdd0f2c1aa27d0d4607e.png)
+[Contexto 3](../../assets/originals/712a68f552d4c4b63ad8ad1c3c09b89c45ccc52b833cbbc0501dd8eec6231a3d.png)
+[Contexto 4](../../assets/originals/2509307e660e5bb6e13b3fd6cc4297e45cbe088e9e2a95cb400544907abc871a.png)
+[Contexto 5](../../assets/originals/696d70fe9762fa92e833afc43d8a9a0a34ec516848d86ff2d6cb9e9b9db8fcf1.png)
+[Contexto 6](../../assets/originals/8decbbc9d5d122beb074d8d358831da0fb5af931701c0cceac11a28abc19353e.png)
+[Contexto 7](../../assets/originals/221b3b3075f9671b24b720e7199f118691e088649479241c2a3d2b7c70fabac8.png)
+[Contexto 8](../../assets/originals/2d7005c9ccd376f88600c4cec649563d97ccd8f4f4112733a0a2a13985f49d26.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/b69cd0ca5e8e760e7b40f049cdabbdf6c470be2a21cdb0ec50f85722d28c95fe.png)
+
+```text
+PROSPERA, [2026.12.30 21:44]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+PROSPERA, [2026.12.30 21:44]
+[ Foto ]
+
+Dora, [2026.12.30 21:44]
+querida
+
+Ângela, [2026.12.30 21:44]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sonia, [2026.12.30 21:44]
+Feliz ano 2027.🙏
+
+Jorginho, [2026.12.30 21:44]
+[ Foto ]
+
+REM, [2026.12.30 21:44]
+feliz ano novo a todos!
+
+Anderson, [2026.12.30 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/246f967888933b555a0d296daf9d0a29d59ecf40fef47b4fd56a8a76f4b17ad1.png)
+[Contexto 2](../../assets/originals/6bf36a14f72116357446c8e55b51b613354433e5ec4e4861cbd052c8b32cf0bc.png)
+[Contexto 3](../../assets/originals/ebdaf1f5a3cda459be2e214477b21b8fe3e3e6e0967d5a9da753898f5c1fd9c3.png)
+[Contexto 4](../../assets/originals/95e6d2549ec0425ee81423a0195dc8045659fc778f9dab6213bfb0b6112ef92a.png)
+[Contexto 5](../../assets/originals/cf541a290f784b86dd181ebaf18a970728628eb18b9519aa18e36c55889363b4.png)
+[Contexto 6](../../assets/originals/3740da1f898820a4e86676090771fb81fcaaa06d09f83f0de11f6e982ffd02eb.png)
+[Contexto 7](../../assets/originals/3d50e9a4d497b0c2424ce5f0e934c513ecbbbc55a41992113ff996cdf6e9f2da.png)
+[Contexto 8](../../assets/originals/b69cd0ca5e8e760e7b40f049cdabbdf6c470be2a21cdb0ec50f85722d28c95fe.png)
+
