@@ -1214,3 +1214,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e7ee82ad05076093266df9443a33c2bdd6d853a9fe10977347fe652f0bb7db4.png)
 [Contexto 8](../../assets/originals/a4109d007cda49888e1c26b12e89b8bf89bff70abdfa591c81ef4c6bf53be3f7.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/cb20bd154c600d648dda61b4abe3fbd3f7f962b8eb9010cca8c1c82d7776c778.png)
+
+```text
+empty, [2026.12.30 21:36]
+[ Foto ]
+
+Muniz, [2026.12.30 21:36]
+retirada com mto sucesso!
+
+empty, [2026.12.30 21:36]
+feliz ano novo
+
+jesus, [2026.12.30 21:37]
+alguém pôr gentileza pode me dizer o código
+
+Alberto negrita, [2026.12.30 21:37]
+Boa noite
+
+Cido, [2026.12.30 21:37]
+já foiii
+
+Cido, [2026.12.30 21:37]
+esgotou
+
+jesus, [2026.12.30 21:37]
+obrigada na mesma
+
+Ivonice, [2026.12.30 21:37]
+Código da sorte: 141556
+Mas não deve estar valendo mais
+
+empty, [2026.12.30 21:38]
+O meu também esgotou
+
+empty, [2026.12.30 21:38]
+[ Foto ]
+
+empty, [2026.12.30 21:38]
+amigo o código já expirou à 15 minutos
+
+jesus, [2026.12.30 21:38]
+Ivonice obrigada
+
+Alberto negrita, [2026.12.30 21:38]
+Peço imensa desculpa não estar da reunião
+
+empty, [2026.12.30 21:38]
+🙄🤔 FIQUEI COM A IMPRESSÃO DE QUE HOJE JÁ É DIA 31 OU QUE ESSE GRANDE NR. DE PESSOAS NÃO APARECERÁ AQUI NO GRUPO AMANHÃ. 🤷‍♂️🙄🤔 SERÁ QUE SÓ EU? 🫤🫢🤭
+
+Ivonice, [2026.12.30 21:38]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4109d007cda49888e1c26b12e89b8bf89bff70abdfa591c81ef4c6bf53be3f7.png)
+[Contexto 2](../../assets/originals/2499859357d9307b35c9e9f60bab2f205c088c0115ed8def073711b522b87280.png)
+[Contexto 3](../../assets/originals/c44a5ba6871ef1a0334867ec9157e232c8650f5e4f7440d4c827e400e2a75c1c.png)
+[Contexto 4](../../assets/originals/7bd5b5046d02d1890d8ca316e63965296a9b1d292a845a4ac2c7b665a1099508.png)
+[Contexto 5](../../assets/originals/e77151ab0a07d184ef178e010307d978217c6031dc5b8b0cc267fb1e62f67d5f.png)
+[Contexto 6](../../assets/originals/e470b06d32c15565664f6c2b33fb9f535401dda01c32d2cf001845383e6bec21.png)
+[Contexto 7](../../assets/originals/e24d58ed222082edf3830ae2b349f7982d48b1dbee2dd465601ab3329c3917b1.png)
+[Contexto 8](../../assets/originals/cb20bd154c600d648dda61b4abe3fbd3f7f962b8eb9010cca8c1c82d7776c778.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/c06cc1b33b001654f7736c5986903600e319cab7bb53cf0fc87bb3ed9a6520e5.png)
+
+```text
+Lilia, [2026.12.30 21:35]
+[ Foto ]
+
+Minda, [2026.12.30 21:35]
+[ Foto ]
+
+Cunha, [2026.12.30 21:35]
+Haja saúde que o resto vai-se conseguir...🙏✨✨🙌
+
+empty, [2026.12.30 21:36]
+mais 1 retirada com sucesso obrigada theodore
+
+Eliete, [2026.12.30 21:36]
+0.27
+
+empty, [2026.12.30 21:36]
+boa noite
+
+jorge ssntos, [2026.12.30 21:36]
+Feliz ano novo para toda a equipa TIMI
+
+empty, [2026.12.30 21:36]
+[ Foto ]
+
+Muniz, [2026.12.30 21:36]
+retirada com mto sucesso!
+
+empty, [2026.12.30 21:36]
+feliz ano novo
+
+jesus, [2026.12.30 21:37]
+alguém pôr gentileza pode me dizer o código
+
+Alberto negrita, [2026.12.30 21:37]
+Boa noite
+
+Cido, [2026.12.30 21:37]
+já foiii
+
+Cido, [2026.12.30 21:37]
+esgotou
+
+jesus, [2026.12.30 21:37]
+obrigada na mesma
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb20bd154c600d648dda61b4abe3fbd3f7f962b8eb9010cca8c1c82d7776c778.png)
+[Contexto 2](../../assets/originals/4b0a335910bfbe41f7147293088f2a23365f907b3a7427ea0881f4ec29b0bfd9.png)
+[Contexto 3](../../assets/originals/e343f82c4d8e6a6d9d13b461853be4f2c0cd3a6254dc37cd39e021af4ee784e6.png)
+[Contexto 4](../../assets/originals/89893ef707766f8810e3c658489a0635093c0c0a04f05e3a01e95b6fbb862d94.png)
+[Contexto 5](../../assets/originals/a8bd663d524166cd955ca31ce4e61bca948b244897e5a21f8d652000a2d13827.png)
+[Contexto 6](../../assets/originals/696944e41528f7aa6803f90cae992a3e1b6eede07ac00716da50bcb27a5d1dc2.png)
+[Contexto 7](../../assets/originals/d52eba7cc9d6c39dcf52f79d2a560d0fe4de783e1b6a2cd794e1d2ad7a18ff8c.png)
+[Contexto 8](../../assets/originals/c06cc1b33b001654f7736c5986903600e319cab7bb53cf0fc87bb3ed9a6520e5.png)
+
