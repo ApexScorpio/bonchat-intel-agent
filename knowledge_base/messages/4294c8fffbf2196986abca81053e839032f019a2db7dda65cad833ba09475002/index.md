@@ -8137,3 +8137,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e66b767af44cc575dc1c9b24759e1f6a0866bc7c667a1b808c602d66330762e2.png)
 [Contexto 8](../../assets/originals/ce4196d244e1153d381607c7313984f216e69c1db049c47f46563549e80c508f.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/e410a6fda4f2037bee5a4ddc5c6973866086d4f6fde9db50a6d60e5b38c75db9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 19:39]
+🚨🚨🚨 Caros parceiros, atenção: faltam 20 minutos para o início da última compra por tempo limitado dos produtos promocionais da TIMI Mall.
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+Flor, [2026.12.30 19:42]
+[ Foto ]
+
+Ferreira, [2026.12.30 19:42]
+[ Foto ]
+
+Flor, [2026.12.30 19:42]
+[ Foto ]
+
+Flor, [2026.12.30 19:48]
+[ Vídeo ]
+
+SiriusBar, [2026.12.30 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce4196d244e1153d381607c7313984f216e69c1db049c47f46563549e80c508f.png)
+[Contexto 2](../../assets/originals/cd5d8e2220ec4b56c99be47468eaa4468f7711fd49d94c447ec981cf0256854b.png)
+[Contexto 3](../../assets/originals/702f73ee0f713a5b2641e7b6c2a1d077ed6f72ff064b7e7c33ff5b3b58548629.png)
+[Contexto 4](../../assets/originals/3a25f755de31587bac0979f594be3df95831b694b63928056649f86c1386f279.png)
+[Contexto 5](../../assets/originals/5cf24ff7257a4ba559d62337717fc1a8c22f0c81e8f121beafa51fe11119c53f.png)
+[Contexto 6](../../assets/originals/e953f7ccc0297612e1dfab7ef9928aff3b5fcc4130b7558a09e43af42ea8d139.png)
+[Contexto 7](../../assets/originals/ddb16da207c5c149fc66867ea55df1517e79aacbde905bb221e976c806d19880.png)
+[Contexto 8](../../assets/originals/e410a6fda4f2037bee5a4ddc5c6973866086d4f6fde9db50a6d60e5b38c75db9.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/3a99c353a181748be078e1e7f0d49515ea9bcbc12a34fbed0cc60bfa222dd723.png)
+
+```text
+Amadeu, [2026.12.30 19:36]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.30 19:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 19:39]
+🚨🚨🚨 Caros parceiros, atenção: faltam 20 minutos para o início da última compra por tempo limitado dos produtos promocionais da TIMI Mall.
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+Flor, [2026.12.30 19:42]
+[ Foto ]
+
+Ferreira, [2026.12.30 19:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e410a6fda4f2037bee5a4ddc5c6973866086d4f6fde9db50a6d60e5b38c75db9.png)
+[Contexto 2](../../assets/originals/3c8203490f2cb1bd799ffe1a9e6e549ac715490dfa1d57f94becc4c5bfa6a3f9.png)
+[Contexto 3](../../assets/originals/96a85668be0e0a1591a451d709272f3780c1bd8af25da64c78ec44196d347999.png)
+[Contexto 4](../../assets/originals/fe89cf666d3111bb2632eb1205ed488a0935fda1678d6746dec87e273f8fb256.png)
+[Contexto 5](../../assets/originals/3e0f066f8014b16add79f1b7484b90d054b06c2b5af2e5b121757f9e74d23826.png)
+[Contexto 6](../../assets/originals/02076de260d55b580712bbfa6edfa614ab9efa2bcc09f3bbaf9a8b27f223d6b8.png)
+[Contexto 7](../../assets/originals/0e61f38c0b467113f9ddcfea85f5b8bb6d26ece4596791ebab0637bf1da0472d.png)
+[Contexto 8](../../assets/originals/3a99c353a181748be078e1e7f0d49515ea9bcbc12a34fbed0cc60bfa222dd723.png)
+
