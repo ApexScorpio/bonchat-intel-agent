@@ -8414,3 +8414,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/100b937a7fd1092803bfa9ae06d694ffbd65d9d42ebbb9f9d3293d3475dff40b.png)
 [Contexto 8](../../assets/originals/417adf855df76a32135365c997cae713f8379bb84c0c6199f620c75edd52b032.png)
 
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/a45f4c40daa79a183b550b0dc1fea7d200d67c55f627501af3585bf472241ba3.png)
+
+```text
+Marisa Sousa, [2026.12.30 11:42]
+[ Foto ]
+
+Marisa Sousa, [2026.12.30 11:42]
+Mais um recebimento na minha conta, obrigado TIMI, obrigado Alexey, toda a minha equipa de ❤️
+
+Andre, [2026.12.30 11:43]
+[ Foto ]
+
+Andre, [2026.12.30 11:43]
+Já minha conta
+Obrigado Alexey
+
+Monteiro, [2026.12.30 11:44]
+[ Foto ]
+
+Monteiro, [2026.12.30 11:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/417adf855df76a32135365c997cae713f8379bb84c0c6199f620c75edd52b032.png)
+[Contexto 2](../../assets/originals/266e7ef854d5623ac3faf8f58308308c9c8d933ffbb85629b6b9ac28417c6f40.png)
+[Contexto 3](../../assets/originals/d2ed68fb423a767e6be2ea72ccb7fb1fec39e855493232ce5dcc511f347fc25e.png)
+[Contexto 4](../../assets/originals/2d46c97ecd0557b46678c2c105b5c6e729af8155042053b015f26b7d4f01f5e1.png)
+[Contexto 5](../../assets/originals/1ca1d9ae664627644bee81aea892abbcf1a9533a98d5415ffa71e7c83edc9a4b.png)
+[Contexto 6](../../assets/originals/8919b4478a5481ef92f726a5be197e8baf675f68024d585dceb833e23bfd0cfb.png)
+[Contexto 7](../../assets/originals/da9d804ec83999ece0fff95339b967e7496cdf1138d22a74476076d69c1ba3b2.png)
+[Contexto 8](../../assets/originals/a45f4c40daa79a183b550b0dc1fea7d200d67c55f627501af3585bf472241ba3.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/a2b0a2ca5e794f4d9f8aa842b2ce9911619d67d58ea0b87c0741ae85ce3d2f2e.png)
+
+```text
+gela, [2026.12.30 11:41]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:41]
+Evitem bom dia, boa tarde e boa noite.
+
+maria quintinhas, [2026.12.30 11:41]
+.
+
+Fernanda, [2026.12.30 11:41]
+EU FERNANDA OLIVEIRA Apresento a minha candidatura a este desafio.
+
+Número atual de membros da equipa: 10 pessoas.
+
+Período do desafio: de 30 de dezembro a 31 de janeiro.
+
+Objetivo: aumentar a equipa em 40 parceiros no prazo de 30 dias, atingindo um total de 50 membros.
+
+Recompensa solicitada: 2.200 dólares.
+
+gu7762, [2026.12.30 11:42]
+Bom dia
+
+Marisa Sousa, [2026.12.30 11:42]
+[ Foto ]
+
+Marisa Sousa, [2026.12.30 11:42]
+Mais um recebimento na minha conta, obrigado TIMI, obrigado Alexey, toda a minha equipa de ❤️
+
+Andre, [2026.12.30 11:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e92a98f54fcb85fe0fb9d9dd2141ca6edfda9ceaf84102f25144f3468cd7cc9b.png)
+[Contexto 2](../../assets/originals/d3bac0618c0abc0ee92f1390cf25f8c21cce693787dfb3cb1a17651afa253184.png)
+[Contexto 3](../../assets/originals/5726c1acb3cb4473428768a5a20fc01e119a341d41927cc7c22829ab3769580c.png)
+[Contexto 4](../../assets/originals/e0c12b346fb7479e480f3af80248417f1950972a241f5dc3ba3835e2b163f073.png)
+[Contexto 5](../../assets/originals/5b805e35a4bbeb42d5fb00e3cb162f691fabd916502dea35af05a99b8369a994.png)
+[Contexto 6](../../assets/originals/532d311855e3754d2c140a2b212333704c398efc282df64657a4b58f5dfd3110.png)
+[Contexto 7](../../assets/originals/70c84e431f8754c9ad38e55663cb40da7152d81ffd9c90446124fd9dfa239623.png)
+[Contexto 8](../../assets/originals/9230147e86c7eaf8f42134f2761f945f73c8f80bebac3c3d8ca9ce57613fe7c3.png)
+[Contexto 9](../../assets/originals/ca43839d846fac53cce7e406c451bed7f1aadddaa89e74e7f2020a3eaecc4575.png)
+[Contexto 10](../../assets/originals/a2b0a2ca5e794f4d9f8aa842b2ce9911619d67d58ea0b87c0741ae85ce3d2f2e.png)
+
