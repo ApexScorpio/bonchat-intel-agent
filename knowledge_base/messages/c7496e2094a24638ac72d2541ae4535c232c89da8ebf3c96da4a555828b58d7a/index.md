@@ -1676,3 +1676,147 @@ Alegrias,Riqueza e Sucesso para toda equipe TIME
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/747b44268d1a18bc8c7e0a2f4e19e693ae3e3eced051d46c0d6dd40824cd8866.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/890b2e37958acbe0e5f8e721663273a3e62596c9efa0a80b845942d7261ab62a.png)
+
+```text
+jesus, [2026.12.30 21:31]
+mas qual é o código?
+
+empty, [2026.12.30 21:31]
+Obrigada pela reunião
+
+Stianeth, [2026.12.30 21:31]
+Meu desejo e comprar minha casa e garantir uma vida mais estável para meus filhos
+
+empty, [2026.12.30 21:31]
+A última mensagem que o Theodore enviou
+
+Ivonice, [2026.12.30 21:31]
+Código da sorte: 141556
+
+MORETTO, [2026.12.30 21:32]
+No Seu app da TIMI na aba Código de resgate
+
+Joel ferros, [2026.12.30 21:32]
+bom ano que 2027 seja para ganhar a pedalar
+
+empty, [2026.12.30 21:32]
+que deus de muita próspero ano novo com muito amor e prosperidade e saude pra todos e pra o noso theodore deus abencoe a todos da timi🙏🙏🙏
+
+Aliona, [2026.12.30 21:32]
+Gostei muito às palavras dê Theodore, Obrigada Theodore Um Feliz Ano Novo,
+
+empty, [2026.12.30 21:32]
+Bom ano
+
+Andrea Bispo, [2026.12.30 21:32]
+Eu estou emocionada,  para mim foi a melhor Reunião de sempre. ♥️
+Parabéns Theodore! 👏 🏆 💪 
+Desejo amor, paz, saúde, sucesso, alegria,  boa sorte,  felicidades hoje e eternamente. 🥂🍾🙏⌛️pa
+
+empty, [2026.12.30 21:32]
+Feliz ano novo a todos!!!
+
+Aline, [2026.12.30 21:32]
+[ Foto ]
+
+Angela, [2026.12.30 21:33]
+boa noite !
+
+FELIZ ANO NOVO !
+
+Carlos Sousa, [2026.12.30 21:33]
+Alegrias,Riqueza e Sucesso para toda equipe TIME
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/747b44268d1a18bc8c7e0a2f4e19e693ae3e3eced051d46c0d6dd40824cd8866.png)
+[Contexto 2](../../assets/originals/96aa1ff4ebe9401122193e6407ee61f19fd10713f53860ab7cc6f8f329b12535.png)
+[Contexto 3](../../assets/originals/df44d3d527b322a2811c1b37a9af7d776585d6824176bf94ba3cf51e146b948e.png)
+[Contexto 4](../../assets/originals/4d237131ba2f746647ec92a8d2401f463468780fa3ad2991a96fc5d723c6f8a3.png)
+[Contexto 5](../../assets/originals/731897df443cdf60a297b2b5d866dd73bf5ca338724a3102a810eea9ee4919b7.png)
+[Contexto 6](../../assets/originals/eada7301b773501c4c7a4ca4257b0532f05590c720c86841efb070fd3cef7c70.png)
+[Contexto 7](../../assets/originals/6199570dd8e8c182670b454fb4c9691c0ae3f5f0619bfb9a2b7d367a7f8156cd.png)
+[Contexto 8](../../assets/originals/890b2e37958acbe0e5f8e721663273a3e62596c9efa0a80b845942d7261ab62a.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/81f9ed63014cd329ddfa2be8cb11bf2f7a87d66a9e4f2f2b73559db62b2e2c1e.png)
+
+```text
+empty, [2026.12.30 21:30]
+meu desejo é comprar minha casa própria,é meu arrependimento é não ter terminado a minha faculdade.
+
+Paula, [2026.12.30 21:30]
+olá
+
+Tatss, [2026.12.30 21:30]
+Feliz ano novo!
+
+Lopes, [2026.12.30 21:30]
+feliz ano novo
+
+empty, [2026.12.30 21:30]
+obrigado pela reunião
+
+empty, [2026.12.30 21:30]
+feliz ano novo
+
+jesus, [2026.12.30 21:31]
+em que grupo
+
+empty, [2026.12.30 21:31]
+No menu principal, onde diz “código de resgate”
+
+Neusa, [2026.12.30 21:31]
+meu desejo è ter uma casa propia e dar melhor conforto ao meu filho e ter uma vida saudavel com meus
+
+Jose Balbino, [2026.12.30 21:31]
+Um BIG 2027 para todos!
+
+nuñez, [2026.12.30 21:31]
+Feliz Ano novo
+
+empty, [2026.12.30 21:31]
+Obrigado pela Reunião👍💪
+
+jesus, [2026.12.30 21:31]
+mas qual é o código?
+
+empty, [2026.12.30 21:31]
+Obrigada pela reunião
+
+Stianeth, [2026.12.30 21:31]
+Meu desejo e comprar minha casa e garantir uma vida mais estável para meus filhos
+
+empty, [2026.12.30 21:31]
+A última mensagem que o Theodore enviou
+
+Ivonice, [2026.12.30 21:31]
+Código da sorte: 141556
+
+MORETTO, [2026.12.30 21:32]
+No Seu app da TIMI na aba Código de resgate
+
+Joel ferros, [2026.12.30 21:32]
+bom ano que 2027 seja para ganhar a pedalar
+
+empty, [2026.12.30 21:32]
+que deus de muita próspero ano novo com muito amor e prosperidade e saude pra todos e pra o noso theodore deus abencoe a todos da timi🙏🙏🙏
+
+Aliona, [2026.12.30 21:32]
+Gostei muito às palavras dê Theodore, Obrigada Theodore Um Feliz Ano Novo,
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/890b2e37958acbe0e5f8e721663273a3e62596c9efa0a80b845942d7261ab62a.png)
+[Contexto 2](../../assets/originals/0a7476f9117d0fb4abfa1e6a2365a7d8f66a92b85701aada56ee4c12466c18a4.png)
+[Contexto 3](../../assets/originals/63cc94c0f52888691b5545539e89288d6dde8fc958d7b0345f914004c637e3bd.png)
+[Contexto 4](../../assets/originals/1eb48f7fc5ba19e1c97a330988e2c9e235920874033a8a890a011f30b17dab1f.png)
+[Contexto 5](../../assets/originals/5d425f7a97554532aea57ebdc77515112a37c4ed921e3a9f6c8a4c03b24ca893.png)
+[Contexto 6](../../assets/originals/93277f9f8cd43ba78485a6a190b592b37b02f0a80e4a09590c00e5251e83e338.png)
+[Contexto 7](../../assets/originals/c524f024c91d48772bf1315ed4e10b70d13ab133442d86a667b65277af1c944f.png)
+[Contexto 8](../../assets/originals/81f9ed63014cd329ddfa2be8cb11bf2f7a87d66a9e4f2f2b73559db62b2e2c1e.png)
+
