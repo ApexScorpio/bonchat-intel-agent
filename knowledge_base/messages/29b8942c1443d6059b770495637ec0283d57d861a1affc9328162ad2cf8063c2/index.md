@@ -784,3 +784,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/248726f1daa6dc6dfd6150aa26127ff285b57bf69de1a6da39e86a84d937bb24.png)
 [Contexto 8](../../assets/originals/97680168a43d377f1e66263db4e42441828378b30dfba4648bedd8bed05e0ac3.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/9366cb96101b929508e6fb2ec48bea405201bc6d830fd4261762362b851bf4c4.png)
+
+```text
+Lucy MArie, [2026.12.30 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:11]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 60 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Teresa, [2026.12.30 20:11]
+[ Foto ]
+
+Teresa, [2026.12.30 20:12]
+Ajudou o L3 a concluir a compra com sucesso.
+
+empty, [2026.12.30 20:12]
+[ Foto ]
+
+empty, [2026.12.30 20:12]
+[ Foto ]
+
+empty, [2026.12.30 20:13]
+[ Foto ]
+
+empty, [2026.12.30 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97680168a43d377f1e66263db4e42441828378b30dfba4648bedd8bed05e0ac3.png)
+[Contexto 2](../../assets/originals/b71c4a8142f7e5678bfd20fab5a140c76b508e025f6773e72ff9989ab1b965b1.png)
+[Contexto 3](../../assets/originals/30d9a75d3c822aed57b2165e554594d64ec3e60ce79eaf716369a237efc7fe4b.png)
+[Contexto 4](../../assets/originals/d7b6be91093ecd2a4b2ebc5faa9f822d82b36a842a4485e60e468dee61b213b2.png)
+[Contexto 5](../../assets/originals/edba79d2af6dfdd1b3412b669a962e2d9d408e40dceb24f82ad34ef418736143.png)
+[Contexto 6](../../assets/originals/ca892c811d886956d573940c7a609423131cf69f0b97c2f254b8cfa215be63ce.png)
+[Contexto 7](../../assets/originals/370432510a2c1ddbd019a695b4e090785b36a39fdf5e68dc2d47ac3e16fd9ab7.png)
+[Contexto 8](../../assets/originals/9366cb96101b929508e6fb2ec48bea405201bc6d830fd4261762362b851bf4c4.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b2ad843b6437e35d630efc32aac1138d4bdfa9a784a0de19deccfe8cfe596746.png)
+
+```text
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Túlio Vaz, [2026.12.30 20:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.30 20:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 20:10]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/866552f11a33942b26501e00989bcd91bf7f7a35ab8a4cc6d796f3f31bdef88b.png)
+[Contexto 2](../../assets/originals/5b8f9a36d4deeda5013fbb6db95d702249c0bb5cf13062468d65f039b3a0211f.png)
+[Contexto 3](../../assets/originals/5fdbd08a7d3edf5f3892172e2d9dc52048f52767409b373228cc4d233179fa6a.png)
+[Contexto 4](../../assets/originals/3c330bbb6d6f5ca5b46c389b2eed00198b96b82f573bfcec3e423be12d50b787.png)
+[Contexto 5](../../assets/originals/4972c06d71ff7a72814c9cde269e66a8e15613caa1439f88311d26206cd85129.png)
+[Contexto 6](../../assets/originals/bbdc011b712a09fe293dc5284bcb98081b9c54364c6a73908d083aac5ad5064b.png)
+[Contexto 7](../../assets/originals/c318a643f6165bc2dff39df84faccbbbf6d88355b575d958080e53b14eded1bf.png)
+[Contexto 8](../../assets/originals/b2ad843b6437e35d630efc32aac1138d4bdfa9a784a0de19deccfe8cfe596746.png)
+
