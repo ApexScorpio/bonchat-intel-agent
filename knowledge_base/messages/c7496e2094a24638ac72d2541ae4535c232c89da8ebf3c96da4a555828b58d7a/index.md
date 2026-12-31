@@ -3242,3 +3242,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cb2224a2d1f18b537c4aea4403d7be1c288cb289b3e82e3afb0f2adc3b1a3853.png)
 [Contexto 8](../../assets/originals/928e3ec3f0277426d4f1fa47165c7e29aadba2b116d750aeec94589154e1aba2.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4c6b382b5879b961adc96893d5bdf2b6ba6b7c8995e88f4e889d7fdda22a12ff.png)
+
+```text
+Edgar Afonso, [2026.12.30 21:25]
+[ Foto ]
+
+Luiz, [2026.12.30 21:25]
+feliz ano novo timi
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore
+
+Cristina, [2026.12.30 21:25]
+obrigado
+
+Eliete, [2026.12.30 21:25]
+[ Foto ]
+
+Angela Sousa, [2026.12.30 21:25]
+0.63
+
+renato, [2026.12.30 21:25]
+[ Foto ]
+
+empty, [2026.12.30 21:25]
+obriga 0.41
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1f04711782718a0d35a4e72ba3f286d2ba7911baeafd313e0fef93ed81e1fa5.png)
+[Contexto 2](../../assets/originals/f8411e84c7367fe395cd3c93ea3ac68ce287f1c22b4827187f5401d439ee1b82.png)
+[Contexto 3](../../assets/originals/5caa9e5449ee4be27088971b7e2a4b823eb4338434e751f6edd75f0313beb43b.png)
+[Contexto 4](../../assets/originals/b545d482d707ea2a176e8b74af8c85054bbf9a5a3ae667ad3af0021909dba522.png)
+[Contexto 5](../../assets/originals/fb6a843dbae58692816cc9a42a678271abdff0dcb735a37d713f99578cd4fb5a.png)
+[Contexto 6](../../assets/originals/0426613ca6f59237ceec683b551caadb9f935f19bb70951308c651981049b903.png)
+[Contexto 7](../../assets/originals/df03b10ca14552f533f59007b22b2e07cca44aa2b89d942f0754023ceaf669fb.png)
+[Contexto 8](../../assets/originals/4c6b382b5879b961adc96893d5bdf2b6ba6b7c8995e88f4e889d7fdda22a12ff.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/2841b6ea14ec36633dfeb779eac5b143ac633fb02281ce83d8ea657cb106488b.png)
+
+```text
+Edgar Afonso, [2026.12.30 21:25]
+[ Foto ]
+
+Richar, [2026.12.30 21:25]
+[ Foto ]
+
+Edgar Afonso, [2026.12.30 21:25]
+[ Foto ]
+
+Luiz, [2026.12.30 21:25]
+feliz ano novo timi
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore
+
+Cristina, [2026.12.30 21:25]
+obrigado
+
+Eliete, [2026.12.30 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c6b382b5879b961adc96893d5bdf2b6ba6b7c8995e88f4e889d7fdda22a12ff.png)
+[Contexto 2](../../assets/originals/383a52c018cc1bcd1562e4ec2f30192951beff4fe7686385181d4b8b1ac2108f.png)
+[Contexto 3](../../assets/originals/edd3d459056f95092266200717e201b1f5fe190ea7d787c36ee003fdb3aff84d.png)
+[Contexto 4](../../assets/originals/010eb3127f385bdc5ba9d0ca453b9ae6999cfd6d96953de6929f17e4dda52536.png)
+[Contexto 5](../../assets/originals/927cf6603d0157d75e0cf31c0f0577fcbfa699c8e7a744453696832f91acec3a.png)
+[Contexto 6](../../assets/originals/9f6b210e567947cce445239d159113b6dfff2652f280895a4ca3c02e40f8e070.png)
+[Contexto 7](../../assets/originals/350859292a16a5e011f055802c667b977a8ccfc7a73bbf38b2df88a3082cd52e.png)
+[Contexto 8](../../assets/originals/2841b6ea14ec36633dfeb779eac5b143ac633fb02281ce83d8ea657cb106488b.png)
+
