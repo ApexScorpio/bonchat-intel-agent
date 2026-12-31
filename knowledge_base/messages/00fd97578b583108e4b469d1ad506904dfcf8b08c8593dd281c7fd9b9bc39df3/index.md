@@ -10672,3 +10672,33 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c250664a3b5d3308a32968cf29e6c50608edb7c1c4f806535e39bf3e4770bbb3.png)
 [Contexto 8](../../assets/originals/14e1fdd67a5696c10364f415087f3f6b40f70412c423e44b5137f77844bcd4e0.png)
 
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/14e1fdd67a5696c10364f415087f3f6b40f70412c423e44b5137f77844bcd4e0.png)
+
+```text
+TIMI, [2026.12.29 22:53]
+🎄 TIMI | Sorteio de sorte de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, pode ainda obter oportunidades adicionais de sorteio!
+
+Ao recrutar um equipamento T3, podes obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Délia Álvares, [2026.12.30 10:08]
+[ Foto ]
+
+nunes, [2026.12.30 10:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14e1fdd67a5696c10364f415087f3f6b40f70412c423e44b5137f77844bcd4e0.png)
+

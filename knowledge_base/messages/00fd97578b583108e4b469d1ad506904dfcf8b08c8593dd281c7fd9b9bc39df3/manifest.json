@@ -14,25 +14,16 @@
   "captured_at": "2026-12-31T05:00:53.845614",
   "coverage": {
     "complete": false,
-    "reason": "dia percorrido; mensagens conhecidas ausentes: 879951, 330405",
+    "reason": "leitura por lotes em curso",
     "hashes": [],
     "native_dates": [
       "2026-12-29",
       "2026-12-30",
       "2026-12-31"
     ],
-    "continuity_confirmed_pairs": 278,
+    "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1",
-    "daily_boundary": {
-      "target_date": "2026-12-30",
-      "boundary_date": "2026-12-29",
-      "boundary_time": "22:53",
-      "boundary_author": "TIMI",
-      "raw_sha256": "bf55e4376bda4c209f7c7a637be37f3e110336e6e29b920262fd815cb62b008f",
-      "source": "bonchat_native_copy"
-    },
-    "known_message_gap": true
+    "acquisition_mode": "native_selection_batch_v1"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -3782,6 +3773,15 @@
         "249e9811368cd24d7b71f3842d99f2c44d1a102abcd0cf04b33f577f7f919015",
         "e8b3ffc30b0446f06ccfc21ba5499d09f175e0763a1c608135f2f90c5ab30cc4",
         "b3be56d33f577dd3e227c597379854319dc7fb2e0799b9ad33dacded554cd51f",
+        "e1501c084f69f72b74e828dd5d5a2736d2bd183f474e3501344b6c44e3f08fb7"
+      ]
+    },
+    {
+      "block_id": "6b3a9b42f60eaf5e20bad95fccc649f2da3e4cef76ad55d623997daa7e876401",
+      "file": "blocks/6b3a9b42f60eaf5e20bad95fccc649f2da3e4cef76ad55d623997daa7e876401.json",
+      "raw_sha256": "fa17945a169b6f773b23879fb6880e6f924d8c38111315fdea658850ac176faa",
+      "frame_hash": "e1501c084f69f72b74e828dd5d5a2736d2bd183f474e3501344b6c44e3f08fb7",
+      "context_frames": [
         "e1501c084f69f72b74e828dd5d5a2736d2bd183f474e3501344b6c44e3f08fb7"
       ]
     }
