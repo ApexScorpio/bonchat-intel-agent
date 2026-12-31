@@ -2687,3 +2687,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e103e8418b248effaa7bd3f55339d3b9ef1dc3964e0eee8f8bf68eca0ee383ff.png)
 [Contexto 8](../../assets/originals/16b5227fe5a72432940d31df99edca62b0118d58d2ef5554360405ec6d3582e5.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/064afaaa3108defbe3af4dc03582cd5ec766ca1c5a4792bd8f59551c78567d28.png)
+
+```text
+empty, [2026.12.30 10:30]
+[ Foto ]
+
+Moji, [2026.12.30 10:32]
+[ Foto ]
+
+Moji, [2026.12.30 10:33]
+Carreguei 100 USDT na conta TIMI MALL do membro da equipa para ele comprar o pacote de boas-vindas para novos membros às 12h.
+
+empty, [2026.12.30 10:34]
+[ Foto ]
+
+empty, [2026.12.30 10:34]
+[ Foto ]
+
+empty, [2026.12.30 10:35]
+⚠️ Atenção especial: ao levantar prioritariamente o pacote de boas-vindas, pode receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, podes trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas, quem chegar primeiro leva. Por favor, apressem-se e garantam o pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+empty, [2026.12.30 10:46]
+[ Foto ]
+
+empty, [2026.12.30 10:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/558e080eb082c78acadd546e5ad9ef1c79f6b5d3e2763e60fc64f724860aa961.png)
+[Contexto 2](../../assets/originals/10b994fd230feddd5c5fdd101a0e75368360d0165c30921f3ae8165d98754063.png)
+[Contexto 3](../../assets/originals/dabfe1b232ae8952d5d1df4e7d24e47b99494c805de23d6c43f1922dbe58838d.png)
+[Contexto 4](../../assets/originals/0f1cf27e503f9a0b9ccb9daf54abada0adcfcf1e2ffdee0772df601ba984bfe3.png)
+[Contexto 5](../../assets/originals/4c83637e6f90a697707ead53502e083151f1f4ac1936f75fb2cb44c80825cbbb.png)
+[Contexto 6](../../assets/originals/0784dbd6129e4159f739f0b2efd56982218cae192f1cf7855c5865c4b0efeb38.png)
+[Contexto 7](../../assets/originals/aff9d51d3b2d63ceef587b963294ff92035214af8b19e2227e8fd7717ef8c6c3.png)
+[Contexto 8](../../assets/originals/064afaaa3108defbe3af4dc03582cd5ec766ca1c5a4792bd8f59551c78567d28.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/76124a4765c9d55ecb8c0cae506ff9b9360e7a4411de8faa815ca19d3202daa0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.29 23:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.29 23:15]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Pacote de boas-vindas por tempo limitado da TIMI MALL | Quem chegar primeiro leva, até acabar!
+
+Este pacote de boas-vindas para novos membros requer um investimento de 100 dólares e permite levantar 140 dólares em 5 dias. Os parceiros que ainda não levantaram o pacote de boas-vindas devem apressar-se!
+
+TIMI Mall — Administrador, [2026.12.29 23:16]
+⚠️ Atenção especial: ao levantar prioritariamente o pacote de boas-vindas, pode receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, podes trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas, quem chegar primeiro leva. Por favor, apressem-se e garantam o pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI Mall — Administrador, [2026.12.30 10:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 10:10]
+🚀🚀🚀 Caros parceiros, atenção: faltam 1 hora e 50 minutos para o início do período de compra por tempo limitado dos produtos promocionais da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: Este pacote de boas-vindas destina-se apenas a novos parceiros que nunca efetuaram qualquer compra.
+
+Flávio, [2026.12.30 10:10]
+Bom dia Fernando , quando tiver um minuto gostava de perceber esse assunto fiscal
+
+Nadisonc7, [2026.12.30 10:27]
+Bom dia
+
+empty, [2026.12.30 10:30]
+[ Foto ]
+
+Moji, [2026.12.30 10:32]
+[ Foto ]
+
+Moji, [2026.12.30 10:33]
+Carreguei 100 USDT na conta TIMI MALL do membro da equipa para ele comprar o pacote de boas-vindas para novos membros às 12h.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/064afaaa3108defbe3af4dc03582cd5ec766ca1c5a4792bd8f59551c78567d28.png)
+[Contexto 2](../../assets/originals/439366b112051a6dce4b5e7fd91bb666fd29e3231ec67081d2aaf617fe4d5a48.png)
+[Contexto 3](../../assets/originals/3193ea345eb9ca619b1ff492bf60f83bfb7cf34bad24656e80dffbe4133565c2.png)
+[Contexto 4](../../assets/originals/fa081562b6669ecaabcad1a58029f1b905b14dd46c47b7aa8509093dbd8f0ad7.png)
+[Contexto 5](../../assets/originals/cd76148186356e7666e35bee6d81ea0ce9733b69fe02c10d6cf2af9eb56d8672.png)
+[Contexto 6](../../assets/originals/822858675ba4b4660ba9f4d4457f2e8d82e512a74f01cf30a50f0143e4c21dd2.png)
+[Contexto 7](../../assets/originals/868e5b1b5264f556c071b2ee5a564d56b27138ecb58db9188bc24928a5535887.png)
+[Contexto 8](../../assets/originals/6b6592941cffff5cabce51f6234a0c32d3407a788b17e608bc6236ed29d89fee.png)
+[Contexto 9](../../assets/originals/76124a4765c9d55ecb8c0cae506ff9b9360e7a4411de8faa815ca19d3202daa0.png)
+
