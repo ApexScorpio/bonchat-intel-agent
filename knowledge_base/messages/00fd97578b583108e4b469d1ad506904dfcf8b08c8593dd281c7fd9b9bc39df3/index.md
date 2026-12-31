@@ -9706,3 +9706,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea308d8137473cea55ed7debd1c79c7980361ac3762312f4f929a2ef85da2bcd.png)
 [Contexto 8](../../assets/originals/3b2f12925a61fc776096aac36f52267d2f36b30eb0c47ae6ee65f97a5d555c09.png)
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/e948f53d0bd5803b17230971591906fee27dd03f0f56ea361520969e2ced859b.png)
+
+```text
+mneves, [2026.12.30 10:50]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.30 10:51]
+bom dia a todos.
+
+mneves, [2026.12.30 10:51]
+Mais um recebimento …obrigado timi
+
+viana, [2026.12.30 10:51]
+que possamos ter um dia abençoado
+
+EDILSON AMORIM, [2026.12.30 10:52]
+uma pergunta .
+Quando a bicicleta anda de manhã,  não anda a tarde?
+
+Denis Cabral, [2026.12.30 10:52]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 10:52]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 10:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8d90b683587334052f090de2b0733793ade674f7c2b7ee5fa193af32f5bb677.png)
+[Contexto 2](../../assets/originals/98340f189cd89fb0141bddf3d3b70f9207929af0ff2d35703db4080d651ca9b7.png)
+[Contexto 3](../../assets/originals/1db9f16ba710fb6729493939badc63582739ba682a10a18b4bcf0a561d82174b.png)
+[Contexto 4](../../assets/originals/6fbccdf1ab1336cb3289c01cd99218dd55a9c3e60b183a24f96103cac9b22bb0.png)
+[Contexto 5](../../assets/originals/55a98ce062fd476a8df61b158427b17941206968273fc83804535be74a20a428.png)
+[Contexto 6](../../assets/originals/2abc31ab15690554b388bfd6e1d829179b9aba2f50349698473bb1d1a37a0857.png)
+[Contexto 7](../../assets/originals/ba2e0ea3c73ed0b40be278935fad2f889e710e4926646b6cc9ac59edfdb6c041.png)
+[Contexto 8](../../assets/originals/e948f53d0bd5803b17230971591906fee27dd03f0f56ea361520969e2ced859b.png)
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/8198e4f9e231477042f9a9b12ddf15c899b731088fe1d1fd0b5ec380fdc8e02d.png)
+
+```text
+8042, [2026.12.30 10:49]
+obrigada pour informar.
+
+mariocosta, [2026.12.30 10:49]
+[ Foto ]
+
+Silva, [2026.12.30 10:49]
+olá bom dia
+
+Carolina, [2026.12.30 10:49]
+Consegui convidar um amigo a comprar o equipamento T4 e a juntar-se à TIMI como parceiro TIMI.
+
+Carolina, [2026.12.30 10:50]
+[ Foto ]
+
+Wagner Souza, [2026.12.30 10:50]
+[ Arquivo : Screenshot_2026-12-30-10-49-55-849_com.android.chrome.jpg ]
+
+Gomes Alves, [2026.12.30 10:50]
+olá
+
+viana, [2026.12.30 10:50]
+Bom dia
+
+mneves, [2026.12.30 10:50]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.30 10:51]
+bom dia a todos.
+
+mneves, [2026.12.30 10:51]
+Mais um recebimento …obrigado timi
+
+viana, [2026.12.30 10:51]
+que possamos ter um dia abençoado
+
+EDILSON AMORIM, [2026.12.30 10:52]
+uma pergunta .
+Quando a bicicleta anda de manhã,  não anda a tarde?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ffdf9b8abb771e29b752604808b040889d5b32459b8f3180494a0015a1af95d.png)
+[Contexto 2](../../assets/originals/fd3764686eb5fb309c22ecafa7e546a15f616e57cf0842564fb89b790d0524ff.png)
+[Contexto 3](../../assets/originals/a14d2b75b38eaab730e9056554eac59b55a23c6eba53cabef3b620995fc2df89.png)
+[Contexto 4](../../assets/originals/44cf94456cb52870deb12f9e4eb7ae819e9900adc782d210b1a1ac0dd1fa2295.png)
+[Contexto 5](../../assets/originals/a0a172597c167588291a7fccfc90561f7834c939ac0f43900e492ccd3fd88eb5.png)
+[Contexto 6](../../assets/originals/1a155324672fad1ea153510f20567d8133aaa247af877efcbd5cfbff2a1c3432.png)
+[Contexto 7](../../assets/originals/b60f5e3dd3bbc842b09f2577c4534daf4d4e5db6e2a93a725be0c5c58c0149d7.png)
+[Contexto 8](../../assets/originals/2086386ba27e04a159bae97424f25a4c4969479529fb0bef2aa268fb525552d5.png)
+[Contexto 9](../../assets/originals/eb7e669acdf8dabd2e88451e25160d8f617398948e14d5b16af6cb545b08f04f.png)
+[Contexto 10](../../assets/originals/8198e4f9e231477042f9a9b12ddf15c899b731088fe1d1fd0b5ec380fdc8e02d.png)
+
