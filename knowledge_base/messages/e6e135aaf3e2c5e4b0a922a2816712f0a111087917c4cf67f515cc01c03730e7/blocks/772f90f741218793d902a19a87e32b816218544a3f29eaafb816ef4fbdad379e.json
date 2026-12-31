@@ -1,0 +1,73 @@
+{
+  "raw_text": "Theodore, [2026.12.31 00:10]\r\nJá organizei e submeti a situação das equipas de todos os agentes ao diretor-geral Jonathan. Amanhã à noite todos têm de participar pontualmente na reunião de fim de ano e, ao mesmo tempo, lembrar os membros da equipa de organizarem o seu tempo com antecedência para garantir a presença pontual.\r\n\r\nAtualmente, temos bastantes agentes na equipa que cumprem as condições para receber recompensas, com prémios a partir de 1.000 dólares, no mínimo. Todos têm de dar muita importância a isto, especialmente avisar os membros que cumprem as condições para não perderem esta oportunidade. É preciso ter em conta que não participar na reunião conforme exigido, mesmo tendo direito à recompensa, pode levar ao cancelamento do prémio.\r\n\r\nEspero que cada agente transmita o aviso com seriedade, garantindo que cada parceiro que cumpre as condições fique a saber a tempo e participe na reunião. Não percam a recompensa que devia ser vossa por causa da ausência!\r\n\r\nTheodore, [2026.12.31 00:18]\r\nHoje estive bastante ocupado o dia todo e ainda há algumas despesas de agentes e membros da equipa que ainda não foram reembolsadas. Não se preocupem, amanhã trato de tudo de forma uniforme e faço o possível para ajudar todos a resolver a situação; não deixarei que ninguém sofra perdas por despesas que cumpram os requisitos de reembolso.\r\n\r\nAlém disso, os parceiros que tiverem despesas para reembolsar mais tarde podem calcular antecipadamente o valor do reembolso e incluir também no cálculo as taxas, enviando-me depois os detalhes relacionados com as despesas. Assim, reduz-se o tempo de confirmação de um lado para o outro, aumenta-se a eficiência do tratamento e o processo de reembolso de todos fica mais rápido.",
+  "raw_sha256": "fb649baa977365f9499aaa4246186b0f7dd7186da4c8dd58d73ad5d3870d55c2",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-31",
+      "time": "00:10",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-31",
+      "time": "00:18",
+      "offset": 984
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    722,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-31T00:24:14.873610",
+  "clipboard_owner_pid": 29780,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.516299099999742,
+      "frame_hash": "9b353663dc49d30dac59522c352b2736ecb00d50c9fd015ca1964528c3593162"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.1342437000021164,
+  "elapsed_seconds": 5.959943800000474,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "81ce0873004fa25b36a54275c0254934fb0417f256b34c24996cfb537caa15b5",
+    "after_sha256": "81ce0873004fa25b36a54275c0254934fb0417f256b34c24996cfb537caa15b5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "9b353663dc49d30dac59522c352b2736ecb00d50c9fd015ca1964528c3593162",
+      "original_sha256": "7960fd60ad3d84954fca4d610abaddbe7f35b75e233ab96a4e7d08f29b1d556f"
+    }
+  ],
+  "frame_hash": "9b353663dc49d30dac59522c352b2736ecb00d50c9fd015ca1964528c3593162",
+  "original_sha256": "7960fd60ad3d84954fca4d610abaddbe7f35b75e233ab96a4e7d08f29b1d556f",
+  "scan_key": "e6e135aaf3e2c5e4b0a922a2816712f0a111087917c4cf67f515cc01c03730e7",
+  "block_id": "772f90f741218793d902a19a87e32b816218544a3f29eaafb816ef4fbdad379e",
+  "context_images": [
+    {
+      "frame_hash": "9b353663dc49d30dac59522c352b2736ecb00d50c9fd015ca1964528c3593162",
+      "original_sha256": "7960fd60ad3d84954fca4d610abaddbe7f35b75e233ab96a4e7d08f29b1d556f",
+      "image": "knowledge_base/assets/originals/7960fd60ad3d84954fca4d610abaddbe7f35b75e233ab96a4e7d08f29b1d556f.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/7960fd60ad3d84954fca4d610abaddbe7f35b75e233ab96a4e7d08f29b1d556f.png",
+  "context_image_kind": "conversation_screenshot"
+}
