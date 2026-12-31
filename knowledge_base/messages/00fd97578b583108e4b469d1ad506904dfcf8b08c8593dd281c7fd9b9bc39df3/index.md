@@ -10303,3 +10303,103 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4160eb00c2bcea5251eef1a6c00af9196149b6c24db1afea5c85e42fe914f42a.png)
 [Contexto 9](../../assets/originals/32a9d5b2ee74bcc2346a1ebcabcb7dce28fb47ed7b40343870746e670eabb175.png)
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/839a3006d5b273dec71a21f30151ae4a9bf45b85736bcb6cc706ac1454c12641.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.30 10:18]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:18]
+Mais um recebimento com sucesso
+
+Teresa, [2026.12.30 10:18]
+Sou a Teresa e hoje solicitei ao gestor o desafio de equipa. Acredito que, havendo objetivo e ação, é certamente possível concluir. 💪✨
+
+Situação da equipa: 11 pessoas 👥
+Projeto do desafio: a equipa atingir 35 pessoas 📈
+Prazo do desafio: 15 dias ⏳
+Recompensa do desafio: 2500 USDT 🎁
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa 🏆, e também espero motivar a equipa a progredir em conjunto e a crescer em conjunto. 🌱🔥
+
+VivianiHenrique, [2026.12.30 10:19]
+Bom dia
+
+Nata, [2026.12.30 10:19]
+[ Foto ]
+
+FerMatos, [2026.12.30 10:20]
+@Bom día James por favor no me privado 🤗
+
+Gelci, [2026.12.30 10:20]
+Olá a todos! Sou a Gelciane.
+
+Anteriormente, a minha equipa tinha apenas dois membros. Hoje, consegui recrutar mais três membros e fui promovida a S Elite de nível 1.
+
+Comissões de recrutamento: 168 USDT
+Prémio de promoção a agente júnior: 80 USDT
+Prémio de promoção a agente de nível 1: 120 USDT
+Prémio S Elite júnior: 150 USDT
+Prémio S Elite de nível 1: 150 USDT
+
+💰 Total de prémios recebidos: 668 USDT!
+
+Agradeço ao gerente Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+sotte, [2026.12.30 10:23]
+a que horas vai ser a reunião com o james hoje?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32a9d5b2ee74bcc2346a1ebcabcb7dce28fb47ed7b40343870746e670eabb175.png)
+[Contexto 2](../../assets/originals/04aa1122fa50b40f5bfd29ed9ff917e7a261f1960a7d19013f8ce15cae6a11ef.png)
+[Contexto 3](../../assets/originals/d5ab1ee82ccb1139075462e00ef2b18981b44d13f700dfc2afed854dca1a5e3b.png)
+[Contexto 4](../../assets/originals/7d667158dbf08d9c645f0a4e3e16dd2e56bc1fd5d7d4a7f86ff8863026cecb63.png)
+[Contexto 5](../../assets/originals/e740acf9b8eb46de003862b3aef832748b22d3089ce898384198bc929c54baee.png)
+[Contexto 6](../../assets/originals/da6a94700e3f0f668de68bbe67a70ff8a9e6a3e56ba188f9d13e6fd5db78cf94.png)
+[Contexto 7](../../assets/originals/cddfd751b939fa3f37c90b8da79e81e2761f4b70f490314d9ce49e5874b396ad.png)
+[Contexto 8](../../assets/originals/839a3006d5b273dec71a21f30151ae4a9bf45b85736bcb6cc706ac1454c12641.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/c0aec4e4a0459321d49e377a05cfdbb3ed1e7c9a985a9f39c957a1de1f9b85c1.png)
+
+```text
+Rui Lopes, [2026.12.30 10:17]
+[ Foto ]
+
+Vitorino, [2026.12.30 10:17]
+[ Foto ]
+
+Anna, [2026.12.30 10:17]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:18]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:18]
+Mais um recebimento com sucesso
+
+Teresa, [2026.12.30 10:18]
+Sou a Teresa e hoje solicitei ao gestor o desafio de equipa. Acredito que, havendo objetivo e ação, é certamente possível concluir. 💪✨
+
+Situação da equipa: 11 pessoas 👥
+Projeto do desafio: a equipa atingir 35 pessoas 📈
+Prazo do desafio: 15 dias ⏳
+Recompensa do desafio: 2500 USDT 🎁
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa 🏆, e também espero motivar a equipa a progredir em conjunto e a crescer em conjunto. 🌱🔥
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5667a3afd85e8901dca853d54e48bfd2d48e4d2346fd3104e574bb0e3d5f4bde.png)
+[Contexto 2](../../assets/originals/46d4c102c56851748fbf2b1524c1f61281dbfe9eb9c45420deffba1268dcecb4.png)
+[Contexto 3](../../assets/originals/f735b3e130db6f84e63aec1522539b49a73fb7a39d94abe73663e0977ac33b16.png)
+[Contexto 4](../../assets/originals/7a35250612bf439868f94bed8a75f1575f48c70694eb5d8de943269d7d718c30.png)
+[Contexto 5](../../assets/originals/dda49368a173fb57b629ea84402c9f0621d88a1e3d3f99b5e8db60e3a4c30772.png)
+[Contexto 6](../../assets/originals/838670d6c3376b44553fedda01c08475372f07f4050e2e9fe1ff88d554ed1bd1.png)
+[Contexto 7](../../assets/originals/c23dadfa56c468d794e73500bf4b6afb04c5652f8c6e11aae8eede902a867048.png)
+[Contexto 8](../../assets/originals/c0aec4e4a0459321d49e377a05cfdbb3ed1e7c9a985a9f39c957a1de1f9b85c1.png)
+
