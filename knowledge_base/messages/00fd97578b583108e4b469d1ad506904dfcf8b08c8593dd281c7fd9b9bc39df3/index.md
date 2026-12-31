@@ -9562,3 +9562,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9c9d267c7e06a93bafbdf036ba673af205d5d4286775f1c410543430500a65d0.png)
 [Contexto 8](../../assets/originals/fe4ac04e9334949780b3b254a42dc25340742433babc5e09c1e90491d59283f1.png)
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/8bce334d422e9611e19924036851b2aad4e745f20aa7266c8d80e0bd10bd86dd.png)
+
+```text
+Rosete, [2026.12.30 10:54]
+Anda as 19h
+
+Carolina, [2026.12.30 10:55]
+Sou a Carolina e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 955 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Carolina, [2026.12.30 10:55]
+[ Foto ]
+
+Carolina, [2026.12.30 10:55]
+[ Foto ]
+
+TIMI, [2026.12.30 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/959f076a69ac38833ec7de0d6014bc3bc7eb91b8ce46f3dbb0c7e6f7db9521b5.png)
+[Contexto 2](../../assets/originals/90a47669b239bac4d70867ffad66888f5341e027866e71097c6c6b25466c4834.png)
+[Contexto 3](../../assets/originals/32abc113bc26603c00d6cfdbcb1319c25367f2cf260ed281f9a09b51bd8f3108.png)
+[Contexto 4](../../assets/originals/6ed25b597d6aafbd43085a6f1af38134b388957f3b7429a43391082058ea7658.png)
+[Contexto 5](../../assets/originals/e72d23069e0aa46f2b0c657c3b7b3cd5838dcdfb90cc59583f6904e96587de3a.png)
+[Contexto 6](../../assets/originals/9737a8f1c8d9006c9c6354dd5bf4820b9bc8a8083b0ea15b26299572d08a05a2.png)
+[Contexto 7](../../assets/originals/7edcbf95e27a4f71eb3eeec7485371e943d9bec1106cd7f3751b088c20da03cd.png)
+[Contexto 8](../../assets/originals/8bce334d422e9611e19924036851b2aad4e745f20aa7266c8d80e0bd10bd86dd.png)
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/70fb3fc24b0d06393b54a72b0fb0f816ff8b9466d11dd97f98ea88a9d0f96ffb.png)
+
+```text
+Silvestre Bettencourt Huerta, [2026.12.30 10:52]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.30 10:53]
+Mais um valor chegou à conta
+
+Carolina, [2026.12.30 10:53]
+[ Foto ]
+
+nuñez, [2026.12.30 10:54]
+Bom dia
+
+Rosete, [2026.12.30 10:54]
+Anda as 19h
+
+Carolina, [2026.12.30 10:55]
+Sou a Carolina e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 500 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 955 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Carolina, [2026.12.30 10:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8bce334d422e9611e19924036851b2aad4e745f20aa7266c8d80e0bd10bd86dd.png)
+[Contexto 2](../../assets/originals/928c2fd914ec13e1ebda3fa990528e4e53f5b6d42dd4eb5d1fd460f6fbab237a.png)
+[Contexto 3](../../assets/originals/ef9b624d70c4fe783457b3e6075d07a8ee76c6ad3c4b0be32c6cf3917d539516.png)
+[Contexto 4](../../assets/originals/af673671d3442dd0bba516e0f654402b6f89fa29395b2d8883ded2db974f4b5e.png)
+[Contexto 5](../../assets/originals/625d2864d6408417c6509bfa03ac13df65e768421e416d7226ac045614998ead.png)
+[Contexto 6](../../assets/originals/e639f199a8ec1c0c06eb36ac96969447efb9ef4cac07b8ead73e050f7b36f76e.png)
+[Contexto 7](../../assets/originals/08d9027d1364c04a1c67d6a1918d7a7b528ad99bbe3ce61adeb97c6da7adf3e0.png)
+[Contexto 8](../../assets/originals/70fb3fc24b0d06393b54a72b0fb0f816ff8b9466d11dd97f98ea88a9d0f96ffb.png)
+
