@@ -2094,3 +2094,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14d237ce202e8e0d25566dd222a04ec9b3be7fd6a5a5f5b18755d79025cca328.png)
 [Contexto 8](../../assets/originals/cc5ac1f5f60b242ece2e3f70a3a0b784864dc155bdaa6bb72d1df480a7b5f0b3.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/3601940a1aa56c4cf47839401de06558d08285c4b499c690e6cff865635990a2.png)
+
+```text
+empty, [2026.12.30 21:28]
+0.53 Obrigado, Sr. Theodore.
+
+Aliona, [2026.12.30 21:28]
+FELIZ ANO NOVO Á TODOS, PRINCIPALMENTE AO NOSSO MELHOR GESTOR THEODORE
+
+silvia marcelino, [2026.12.30 21:28]
+Obrigada Theodore e bom ano para todos, 🤗
+
+empty, [2026.12.30 21:28]
+entra no app da Timi vai em o meu e clica em resgatar código
+
+Aline, [2026.12.30 21:28]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.30 21:28]
+Bom ano novo Theodore,  obrigada pelas lindas palavras que nos põem a refletir,  sou muito grata de o ter na minha equipa 🙏🙏🙏🙏
+
+SERGIOSILVA, [2026.12.30 21:29]
+[ Foto ]
+
+empty, [2026.12.30 21:29]
+feliz ano novo
+
+carlos bastos, [2026.12.30 21:29]
+boa noite pessoal
+
+empty, [2026.12.30 21:29]
+Feliz Ano Novo a todos, muitas bênçãos.
+
+Alexandra Salvador, [2026.12.30 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b4f6572a26068972d7785a428d612b80899fcd10aa66e0bcc3dd46c4b72e836.png)
+[Contexto 2](../../assets/originals/2495eb3a3465cad64f619cce822ea41504ddae25ac00635dcb52bcd5ba631ad7.png)
+[Contexto 3](../../assets/originals/33074f108cca6be1f195231465f5b195b23bf44d168ad4e8f92ab336b8f3be16.png)
+[Contexto 4](../../assets/originals/9d42139437506a49675c2bbbe31220022f70ed7d1ce8ae1f06a287a979b5a062.png)
+[Contexto 5](../../assets/originals/b4fdf4732874af55f2cb7fd2b2c966b6e8ab896c2bc4244041a0496c648bc48f.png)
+[Contexto 6](../../assets/originals/f4003f02f250662944dd39c2e2e75a3e3ef7dbe7926156bbb419887ed27af32a.png)
+[Contexto 7](../../assets/originals/4e4fab4d123d50ce564f0bef546995f9c401ea4945cbdc273115320bf9735ec9.png)
+[Contexto 8](../../assets/originals/3601940a1aa56c4cf47839401de06558d08285c4b499c690e6cff865635990a2.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/de75c46e772709246e630af1b5500550c4e98e7f3962247570c9a31d10df60ee.png)
+
+```text
+Neusa, [2026.12.30 21:28]
+meu arrependimento è n ter formado e tem um bom emprego pra ajudar os meus
+
+Fátima, [2026.12.30 21:28]
+Bom Ano Novo a todos
+
+seven, [2026.12.30 21:28]
+bom ano pra todos
+
+Faria, [2026.12.30 21:28]
+Feliz ano novo para todos.
+Obrigado theodore.
+
+empty, [2026.12.30 21:28]
+Boa noite Theodore e a todos da Timi
+
+empty, [2026.12.30 21:28]
+Depois de entrar na TIMI tenho ajudado mais meus pais com maior tranquilidade financeira para as despesas deles com remédios e consultas médicas. 🙏 Gratidão eterna a TIMI e ao Theodore 🙏
+
+miguel silva, [2026.12.30 21:28]
+boa ano a todos
+
+empty, [2026.12.30 21:28]
+Feliz ano novo a todos os parceiros da TIMI
+
+Gonçalo, [2026.12.30 21:28]
+Muito obrigado p
+
+Rodrigues, [2026.12.30 21:28]
+forsa.theodore
+
+Aline, [2026.12.30 21:28]
+💪💪💪💪💪💪
+
+silva, [2026.12.30 21:28]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:28]
+0.53 Obrigado, Sr. Theodore.
+
+Aliona, [2026.12.30 21:28]
+FELIZ ANO NOVO Á TODOS, PRINCIPALMENTE AO NOSSO MELHOR GESTOR THEODORE
+
+silvia marcelino, [2026.12.30 21:28]
+Obrigada Theodore e bom ano para todos, 🤗
+
+empty, [2026.12.30 21:28]
+entra no app da Timi vai em o meu e clica em resgatar código
+
+Aline, [2026.12.30 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3601940a1aa56c4cf47839401de06558d08285c4b499c690e6cff865635990a2.png)
+[Contexto 2](../../assets/originals/e3ece69e7452921a35c79f42af8ddf5aef40c9feb36ee070c2dae7ad52657257.png)
+[Contexto 3](../../assets/originals/2efda11de3795159fd15200abb49bcfa1f93d1bcb5bc45582180604254500e14.png)
+[Contexto 4](../../assets/originals/6fdb2551004bf987087504e6a8e3aa2adc32f7ca769a0e6829ccb23f17a3299c.png)
+[Contexto 5](../../assets/originals/f4809ed5709f0b1a9978bff4be21f64ae7a4978d94e9d45a721f56dc1cc89e97.png)
+[Contexto 6](../../assets/originals/27edb87d79d74e2dc55b0a8e4b0cfe65532d5710cba5875380da8f4a28499f29.png)
+[Contexto 7](../../assets/originals/120a5ded3d98359558711b30b057e6a959d7c6f25d04e0f14d40460e248024d2.png)
+[Contexto 8](../../assets/originals/de75c46e772709246e630af1b5500550c4e98e7f3962247570c9a31d10df60ee.png)
+
