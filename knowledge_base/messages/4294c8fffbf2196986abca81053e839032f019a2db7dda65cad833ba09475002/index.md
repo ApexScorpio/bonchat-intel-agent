@@ -5794,3 +5794,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/003e2478d53840b360ffa62319f00c62f83190dc0132ec0d19f52846b1029505.png)
 [Contexto 8](../../assets/originals/9b5f2d40ef7e05d5b43e96399bce3af970bedc05d17019c535900efda8d8c573.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/02413729a02ebe44b2464abd5fe3be3ab7405c5d088e51e4147c54e3e1cc3603.png)
+
+```text
+iara isidro, [2026.12.30 20:57]
+presente
+
+Aliona Frunza, [2026.12.30 20:57]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.30 20:57]
+[ Foto ]
+
+Nabiça, [2026.12.30 20:58]
+presente
+
+Igor, [2026.12.30 20:58]
+Boa noite
+
+Vicente, [2026.12.30 20:58]
+Boa noite
+
+thays maya, [2026.12.30 20:58]
+Hj já tive mais presente 🎁
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b5f2d40ef7e05d5b43e96399bce3af970bedc05d17019c535900efda8d8c573.png)
+[Contexto 2](../../assets/originals/163507fd53a0ce9f2e18467a4cd7c875173a1040a7e7b23cc932a38761954bd1.png)
+[Contexto 3](../../assets/originals/fbc8f792f8a7b5c7a14b1dfba1c045219a7ece751440e9200fdeef5f611f675d.png)
+[Contexto 4](../../assets/originals/9bc9816b4c86a99475ba0f9c182535cd8b389bbf40e39686d456099107b197a2.png)
+[Contexto 5](../../assets/originals/6e55de9f50004f73ad47d61593992fccd89156473ba0d474fb486e8d0a4f6390.png)
+[Contexto 6](../../assets/originals/092569c935df17f5f96e73064f978cf407e975935d1a38b3d34aec69ad23243c.png)
+[Contexto 7](../../assets/originals/99aa0cc2d960621311f713ac9639bc20fe53899f25f387477d1dae89e0490393.png)
+[Contexto 8](../../assets/originals/02413729a02ebe44b2464abd5fe3be3ab7405c5d088e51e4147c54e3e1cc3603.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/9aa804e455603769cf4d1e3073b3c718a7dc7b2982ebbcab5f3f675a421f46e0.png)
+
+```text
+Miguel Ferreira, [2026.12.30 20:57]
+[ Foto ]
+
+maria quintinhas, [2026.12.30 20:57]
+boa noite
+
+Lucia, [2026.12.30 20:57]
+Boa noite
+
+Gustavo Gomes, [2026.12.30 20:57]
+presente para reunião
+
+Gicu, [2026.12.30 20:57]
+[ Foto ]
+
+Henrique Apparecido, [2026.12.30 20:57]
+presente para reunião!!
+
+iara isidro, [2026.12.30 20:57]
+presente
+
+Aliona Frunza, [2026.12.30 20:57]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.30 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02413729a02ebe44b2464abd5fe3be3ab7405c5d088e51e4147c54e3e1cc3603.png)
+[Contexto 2](../../assets/originals/585a3f69fc709d20631b91e843aa97729fe473dff293c3624fabe9577e2f27eb.png)
+[Contexto 3](../../assets/originals/1c6f49fc07154e7aa87ed31d5089c88eb224dc090b4218c4509b793a86fb4c04.png)
+[Contexto 4](../../assets/originals/dc4ee9eee9d28b07b1e2500bcc4d70ff08e11614e3cd660857789c8b21a7252a.png)
+[Contexto 5](../../assets/originals/3a6c902b24b92fc20457cf6daaf93427ade9658d2d5e7ba3d1f2af5cc0438936.png)
+[Contexto 6](../../assets/originals/5487f6af47a31f84809cb0dd2e73ad54110b5e7ff1cc00182deccd18efd7e88c.png)
+[Contexto 7](../../assets/originals/cd7408d76efeac7a3b5936b3567800cb721b915d65a858f8d1652f4539ebc1f9.png)
+[Contexto 8](../../assets/originals/9aa804e455603769cf4d1e3073b3c718a7dc7b2982ebbcab5f3f675a421f46e0.png)
+
