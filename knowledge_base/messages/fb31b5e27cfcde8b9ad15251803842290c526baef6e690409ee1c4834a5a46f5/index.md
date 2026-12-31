@@ -248,3 +248,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7d7c6c531fa337a9a40f8a3b3165d6b405a765b7bed90f244ffb2b1fa4ac61e3.png)
 [Contexto 8](../../assets/originals/9268dd0adcb341d5526347d5266bfac3fe1cdb23acdeaa29208ea399d3e7b68d.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/7f2ded0a3022cf3a9a33449aa76c164added06e96c42fd01953a2c2bdb998c57.png)
+
+```text
+TIMI, [2026.12.30 11:36]
+[ Foto ]
+
+TIMI, [2026.12.30 11:36]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.30 17:58]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+TIMI, [2026.12.30 21:10]
+[ Vídeo ]
+
+TIMI, [2026.12.30 21:10]
+📢 Partilha mais recente de levantamentos concluídos! O Francisco partilha pessoalmente a situação mais recente dos pagamentos da TIMI e a sua experiência pessoal de levantamento!
+
+Desde o pedido de levantamento, ao tempo de chegada dos fundos, ao valor efetivamente recebido, até às perspetivas de desenvolvimento para 2027,
+
+❤️ Recomenda-se a todos os parceiros que assistam atentamente ao vídeo completo, para conhecerem as informações mais recentes e abraçarem juntos as novas oportunidades de 2027!
+
+TIMI, [2026.12.30 22:37]
+[ Foto ]
+
+TIMI, [2026.12.30 22:38]
+Restaurante El Shaday
+
+Nome: Restaurante El Shaday / TIMI N.º 1271
+
+Link do Google: https://share.google/4M2DOnS15qMjTmYXL
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+Restaurante El Shaday
+
+Nome: Restaurante El Shaday / TIMI N.º 1271
+
+Link do Google: https://share.google/4M2DOnS15qMjTmYXL
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+[ Foto ]
+
+TIMI, [2026.12.30 22:38]
+Loja do Allan
+
+Nome: Loja do Allan TIMI N.º 1229
+
+Link do Google: https://maps.app.goo.gl/Vw8Swv4j1DaiF44X7?g_st=ic
+
+Região: Brasil
+
+TIMI, [2026.12.30 22:38]
+[ Vídeo ]
+
+TIMI, [2026.12.30 22:39]
+Barbearia do Matheusinho
+
+Nome: Barbearia do Matheusinho - TIMI 1129
+
+Link do Google: https://maps.app.goo.gl/EnjghxPoV7mqJwSb8?g_st=ac
+
+Região: Brasil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9268dd0adcb341d5526347d5266bfac3fe1cdb23acdeaa29208ea399d3e7b68d.png)
+[Contexto 2](../../assets/originals/236e3f848079878c80a0753298169f878cce81a0b7abc5e16b51c30cb817dceb.png)
+[Contexto 3](../../assets/originals/5f8ca1ccd317091ef5a11e54d81d5819f598cb16cfa806d0b99c8d42d5d494b2.png)
+[Contexto 4](../../assets/originals/d2ae75681aeba88d9689fc1f95b2613e0ab1e563dae2759eb62ac853fd89e700.png)
+[Contexto 5](../../assets/originals/c6525a78d05d088aa7c1c14310b60dd563c3e253030774f705bf7bbf34e91050.png)
+[Contexto 6](../../assets/originals/95a06bcea13126815d401fa199beacd2c0db4fb10392c9a90de4368b02433665.png)
+[Contexto 7](../../assets/originals/4c60f8760d99ebd7d4445b3d9270f821393415445a0061762b2be5464f2b6e76.png)
+[Contexto 8](../../assets/originals/7f2ded0a3022cf3a9a33449aa76c164added06e96c42fd01953a2c2bdb998c57.png)
+
