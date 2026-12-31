@@ -4560,3 +4560,129 @@ Albertino Costa, [2026.12.30 21:23]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/25d77077cd019cf9da0b43ca8d5ac8f18246ac1b294beebae5cfff9170ef5d71.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/1f5fe009b178ff5782a297a1635e71ef63cdfb17648f857af21c8359b61b7dd9.png)
+
+```text
+Theodore, [2026.12.30 21:13]
+Espero que todos pensem seriamente numa questão:
+
+Theodore, [2026.12.30 21:13]
+Em 2027, que desejo gostarias mais de realizar para a tua família? E que arrependimento gostarias mais de evitar?
+
+Theodore, [2026.12.30 21:14]
+Foi não ter acompanhado bem os pais? Não ter dado atenção suficiente aos filhos? Ter ignorado quem sempre te apoiou ao teu lado? Ou ter um desejo que sempre quiseste realizar para a família, mas nunca chegaste a agir?
+
+Theodore, [2026.12.30 21:14]
+Todos podem partilhar as vossas ideias no grupo.
+
+Theodore, [2026.12.30 21:15]
+Espero que todos se lembrem: o sentido da vida não é apenas fazer com que nós próprios vivamos melhor, mas também fazer com que as pessoas que nos amam possam ter uma vida melhor.
+
+Theodore, [2026.12.30 21:15]
+Este é também o valor que espero que a TIMI possa trazer a todos: não só prestar atenção à vida atual de todos, mas também esperar que, através do vosso próprio esforço, a família tenha mais felicidade e mais escolhas.
+
+Theodore, [2026.12.30 21:16]
+Não guardes o amor só no coração nem deixes a companhia para mais tarde. Aproveita agora, enquanto ainda há tempo e capacidade, para fazer mais coisas com sentido por aqueles que te importam.
+
+Theodore, [2026.12.30 21:16]
+Por fim, desejo a todos os parceiros da TIMI e às suas famílias paz, saúde e felicidade em 2027, harmonia familiar, amor no coração e esperança na vida!
+
+Theodore, [2026.12.30 21:17]
+Daqui a cinco minutos vou abrir o grupo e enviar uma recompensa de sorte. Quem tiver o número terminado em 22 ou 33 pode vir ter comigo para receber um perfume no valor de 50 dólares. E todos podem dizer no grupo quais são os seus desejos e arrependimentos.
+
+Theodore, [2026.12.30 21:20]
+Agora todos podem ir ao grupo 08 enviar uma mensagem de feliz Ano Novo: “Feliz Ano Novo à TIMI! O Theodore amanhã tem de dar tudo por tudo e conquistar todas as recompensas da reunião de fim de ano!” Vamos transmitir juntos os votos de boas-festas e dar força para o sprint final pelas recompensas de fim de ano de amanhã!
+
+Theodore, [2026.12.30 21:21]
+Faz com que o grupo 08 fique todo cheio de mensagens nossas.
+
+Theodore, [2026.12.30 21:23]
+Código da sorte: 141556
+
+sandrafelix, [2026.12.30 21:23]
+eu coloco esse código onde ?
+
+Nelson Figueiras, [2026.12.30 21:23]
+0.12
+
+Paulo, [2026.12.30 21:23]
+0.12
+
+Ediney007, [2026.12.30 21:23]
+obrigado
+
+Rick, [2026.12.30 21:23]
+0.29 obrigado Theodore
+
+Albertino Costa, [2026.12.30 21:23]
+0,63
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25d77077cd019cf9da0b43ca8d5ac8f18246ac1b294beebae5cfff9170ef5d71.png)
+[Contexto 2](../../assets/originals/0ce844c80f5203ce6cca6c22aa2d980fbb59a348ea7f03089d440cf6aac30997.png)
+[Contexto 3](../../assets/originals/391a95b19acd9d5558961ccec77a887f9c382c1c3f7ee1577cfa1de29ca718f2.png)
+[Contexto 4](../../assets/originals/0fcc73cde7c77d7dfd90923296c8f1b60e77b564924e2c90de682063dfb05b3c.png)
+[Contexto 5](../../assets/originals/6f82bc6897e4510711ea66f079f22da9510e8bdbd77e08dc2cf791e01812e576.png)
+[Contexto 6](../../assets/originals/42217276189bec18a727487f81d1fc4cf9fc2737fbeb6607f3dda3a2454c37bc.png)
+[Contexto 7](../../assets/originals/49959a3c0f9ac21ae3842d570501bd8119a82757181266954189691bda9f4f96.png)
+[Contexto 8](../../assets/originals/1f5fe009b178ff5782a297a1635e71ef63cdfb17648f857af21c8359b61b7dd9.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/33af650e4ae48abdabe0273e893e419113926dc56719f55385eb14fab5f57e0e.png)
+
+```text
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+[ Foto ]
+
+Theodore, [2026.12.30 21:11]
+Esta atividade de oferta de presentes de Ano Novo também espero poder oferecer algum apoio a todos. Se tiverem intenção de comprar presentes, podem dizer-me com antecedência a quem os pretendem oferecer e o que pensam comprar; os custos correspondentes que cumpram os requisitos da atividade serão reembolsados por mim.
+
+Theodore, [2026.12.30 21:12]
+Espero que todos não vejam isto apenas como uma atividade de presentes, mas sim como uma oportunidade de transmitir gratidão e partilhar alegria.
+
+Theodore, [2026.12.30 21:12]
+O apoio da TIMI a todos também espera poder transmitir calor a mais pessoas através das ações de todos. Claro que não é preciso aumentar o vosso encargo financeiro por causa desta atividade; a intenção vale sempre mais do que o preço.
+
+Theodore, [2026.12.30 21:13]
+Caros parceiros, 2026 está prestes a passar; os arrependimentos do passado já não se podem mudar, mas 2027 ainda tem muitas coisas que valem a pena esperar.
+
+Theodore, [2026.12.30 21:13]
+Espero que todos pensem seriamente numa questão:
+
+Theodore, [2026.12.30 21:13]
+Em 2027, que desejo gostarias mais de realizar para a tua família? E que arrependimento gostarias mais de evitar?
+
+Theodore, [2026.12.30 21:14]
+Foi não ter acompanhado bem os pais? Não ter dado atenção suficiente aos filhos? Ter ignorado quem sempre te apoiou ao teu lado? Ou ter um desejo que sempre quiseste realizar para a família, mas nunca chegaste a agir?
+
+Theodore, [2026.12.30 21:14]
+Todos podem partilhar as vossas ideias no grupo.
+
+Theodore, [2026.12.30 21:15]
+Espero que todos se lembrem: o sentido da vida não é apenas fazer com que nós próprios vivamos melhor, mas também fazer com que as pessoas que nos amam possam ter uma vida melhor.
+
+Theodore, [2026.12.30 21:15]
+Este é também o valor que espero que a TIMI possa trazer a todos: não só prestar atenção à vida atual de todos, mas também esperar que, através do vosso próprio esforço, a família tenha mais felicidade e mais escolhas.
+
+Theodore, [2026.12.30 21:16]
+Não guardes o amor só no coração nem deixes a companhia para mais tarde. Aproveita agora, enquanto ainda há tempo e capacidade, para fazer mais coisas com sentido por aqueles que te importam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38e21edbce2e9d12f603f9c0ce5e9a11bb9ce6634383bd05023c2d6a36d88158.png)
+[Contexto 2](../../assets/originals/cabed3052ad9e020ba83a5176d9e56e13b5306ba5fec2bfe41944de0e2eb4875.png)
+[Contexto 3](../../assets/originals/2938657f2faf0bb2be79d6d8f44435d4c22b5fb30e80312841684bc7bae7737b.png)
+[Contexto 4](../../assets/originals/217ce5016ce1ef841fc687c305a65fb59be5624406718d3bfd3442a489f7b3d5.png)
+[Contexto 5](../../assets/originals/c74618f0a2e50d87c13057c94b261b0e7a16410c14baeed95e4757187645b0d1.png)
+[Contexto 6](../../assets/originals/7d7353f35dc62ee853a83bc10f832aa6af736b234fd690d6b3d655521696c985.png)
+[Contexto 7](../../assets/originals/b86870ba650782c7a19f668f2808ef8ebccb3b2efc3e24e8d7c75461eac990d5.png)
+[Contexto 8](../../assets/originals/cb65b18415369998e6682a46b94a6c785ed92f97b0cb6634f957c0949deb65c1.png)
+[Contexto 9](../../assets/originals/33af650e4ae48abdabe0273e893e419113926dc56719f55385eb14fab5f57e0e.png)
+
