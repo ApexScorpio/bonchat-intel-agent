@@ -2499,3 +2499,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c46437a117edf76ab0e23ad1d7a47b689dc739ed436beb7fe91677b856c7635c.png)
 [Contexto 8](../../assets/originals/bfe9e3ec0a77c6cbafc08d40e4b8d330df06702a26ad9a4b6f6819744f08d354.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/3f30e3080d8f7406f3a8d774b894946957b04d1c054db377e137d315c706f280.png)
+
+```text
+empty, [2026.12.30 11:16]
+[ Foto ]
+
+empty, [2026.12.30 11:16]
+[ Foto ]
+
+empty, [2026.12.30 11:16]
+Saque da TIMI MALL recebido. 
+Muito obrigada James e TIMI MALL.
+
+Tiago Araujo, [2026.12.30 11:17]
+[ Foto ]
+
+Tiago Araujo, [2026.12.30 11:18]
+pedido de saque feito com sucesso
+
+empty, [2026.12.30 11:18]
+[ Foto ]
+
+empty, [2026.12.30 11:20]
+[ Arquivo : PHOTO-2026-12-29-15-18-58.jpg ]
+
+Paula Nunes, [2026.12.30 11:20]
+[ Foto ]
+
+Flávio, [2026.12.30 11:21]
+Mais um investimento na mall, de grão a grão vamos fazendo pipocas 🍿 😳
+
+Flávio, [2026.12.30 11:21]
+[ Foto ]
+
+Paula Nunes, [2026.12.30 11:21]
+1 recebimento da TIMI Mall
+
+empty, [2026.12.30 11:22]
+👏👏👏💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfe9e3ec0a77c6cbafc08d40e4b8d330df06702a26ad9a4b6f6819744f08d354.png)
+[Contexto 2](../../assets/originals/38088d35119866ad1dafba59a93c2c91072b12ea9e6e72c30ebd43b6e5ff837a.png)
+[Contexto 3](../../assets/originals/33f9ce20d7f90c44a039918187b991192f8cd5aacf0c61f4b600c857559a9dd7.png)
+[Contexto 4](../../assets/originals/dc1f8cdbda0f562bba729649cb36de21e9dae0891d0e58448ca2e29caf99a453.png)
+[Contexto 5](../../assets/originals/ff3a51797b0ac155b56e7b19530862a2c155165ba3ce6069b7d569ade21a5031.png)
+[Contexto 6](../../assets/originals/9475b3d13f86a68de060998c44e7f6bd69213159679ef1eee6a3e491db34799d.png)
+[Contexto 7](../../assets/originals/4928485679057539cc7b1fbd736cd50a89a07714e41fe7768c4278dc2db4a8f5.png)
+[Contexto 8](../../assets/originals/3f30e3080d8f7406f3a8d774b894946957b04d1c054db377e137d315c706f280.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/43b3ca83004b7f781ba684d1be77adde360a2dd14b058d5da18cc613c4d95361.png)
+
+```text
+Nadisonc7, [2026.12.30 11:04]
+[ Foto ]
+
+Nadisonc7, [2026.12.30 11:06]
+Gostaria de compartilhar com todos, o meu segundo levantamento com a empresa Timi, gostaria de dizer que à empresa é 100% segura e os ganhos são todos confiáveis!!
+
+empty, [2026.12.30 11:07]
+[ Foto ]
+
+empty, [2026.12.30 11:08]
+Mais um saque concluído com sucesso!! Obrigado TIMI !!
+
+Costa, [2026.12.30 11:09]
+[ Foto ]
+
+Costa, [2026.12.30 11:09]
+[ Foto ]
+
+Costa, [2026.12.30 11:09]
+Saque da TIMI MALL recebido ontem
+Obrigada James, TIMI MALL e TIMI.
+
+empty, [2026.12.30 11:16]
+[ Foto ]
+
+empty, [2026.12.30 11:16]
+[ Foto ]
+
+empty, [2026.12.30 11:16]
+Saque da TIMI MALL recebido. 
+Muito obrigada James e TIMI MALL.
+
+Tiago Araujo, [2026.12.30 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f30e3080d8f7406f3a8d774b894946957b04d1c054db377e137d315c706f280.png)
+[Contexto 2](../../assets/originals/21f2da019655b1f94895aeb35127e323cc02909c041842a43c0b2e219b06ca3c.png)
+[Contexto 3](../../assets/originals/06b24c4f3321f6ab6a78a9a1953a3bc1db32e61322cbf7c4163f43ea9e211529.png)
+[Contexto 4](../../assets/originals/1e2d48a0a3aceba5259b38b001f4b5aaa80a6676d9424ff11206c511e7db103f.png)
+[Contexto 5](../../assets/originals/652ce0ee60b03e2b0cbe70fcf4c890f76525570677f584255bf7e6da846c37e8.png)
+[Contexto 6](../../assets/originals/7763e32758125f923425dab181703629955ee9c6253bf479869d7118ea751c75.png)
+[Contexto 7](../../assets/originals/b8ebd5a3c346a6f56eb83c0d483f05e5053f219a506b7c9dc4229890f0c68854.png)
+[Contexto 8](../../assets/originals/43b3ca83004b7f781ba684d1be77adde360a2dd14b058d5da18cc613c4d95361.png)
+
