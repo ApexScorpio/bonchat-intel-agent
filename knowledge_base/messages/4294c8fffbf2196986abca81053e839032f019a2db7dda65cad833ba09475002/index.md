@@ -11604,3 +11604,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9c8f7f9f7532f4ab18643f2c658e1394f16fc0d5abe40de21e61e9be105ad404.png)
 [Contexto 8](../../assets/originals/f97f247493e287407a1074e184c58a060acdbe9cc0a8e310da96d96e11fe6320.png)
 
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/5523b413bd9ae66b06588557e02c4f4b4c8f8ac56264b0a00390c7862f93f2e7.png)
+
+```text
+maria quintinhas, [2026.12.30 11:41]
+.
+
+Miguel Lima, [2026.12.30 11:43]
+[ Foto ]
+
+Yuli, [2026.12.30 11:43]
+[ Foto ]
+
+Miguel Lima, [2026.12.30 11:43]
+Mais um levantamento com. sucesso!!
+
+Miguel Lima, [2026.12.30 11:43]
+obrigado Theodore
+
+Mikael, [2026.12.30 11:46]
+[ Arquivo : 20261230_114557.jpg ]
+
+Mikael, [2026.12.30 11:47]
+partilho a minha retirada com a devida entrada na conta, depois das ferias. Obrigado Theodore 🙏💪
+
+bruno silva, [2026.12.30 11:48]
+Olá
+
+Ediney007, [2026.12.30 11:48]
+bom dia
+
+So, [2026.12.30 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f97f247493e287407a1074e184c58a060acdbe9cc0a8e310da96d96e11fe6320.png)
+[Contexto 2](../../assets/originals/4536ea8bcc76cfdca17af9d795ad3be014e2fc3ce49bb10bd023e39bd8a03070.png)
+[Contexto 3](../../assets/originals/1ab9a6121f0fce23a462c4915eec8cae688a6cb13cd922353ba898d83935f4b3.png)
+[Contexto 4](../../assets/originals/4c82e17cb7aaac14e0ff3db6cbfbddcd7b9dc0041a904492c05770877f91b56e.png)
+[Contexto 5](../../assets/originals/37f3a1a56ac724f5ae7e919993bb5a3ab54e8942dbc9b1820ee43531ec4a720a.png)
+[Contexto 6](../../assets/originals/6116dc9116e66ddb8121b447347b4af7e8e8e099244be5364927d07fe1cf9cb7.png)
+[Contexto 7](../../assets/originals/775c8ec40a259c34bec8115bf3c2f1f827cf54cea1fbe64ed05b2291dac57121.png)
+[Contexto 8](../../assets/originals/5523b413bd9ae66b06588557e02c4f4b4c8f8ac56264b0a00390c7862f93f2e7.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/2664eff0a5680538bcdf26783f761cdc440b0be6bf64770edbbd620deb7794a2.png)
+
+```text
+elsacosta, [2026.12.30 11:38]
+[ Foto ]
+
+elsacosta, [2026.12.30 11:38]
+Mais um levantamento com sucesso
+
+bruno silva, [2026.12.30 11:40]
+Bom
+
+gela, [2026.12.30 11:40]
+[ Foto ]
+
+maria quintinhas, [2026.12.30 11:41]
+.
+
+Miguel Lima, [2026.12.30 11:43]
+[ Foto ]
+
+Yuli, [2026.12.30 11:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5523b413bd9ae66b06588557e02c4f4b4c8f8ac56264b0a00390c7862f93f2e7.png)
+[Contexto 2](../../assets/originals/8e9c8efa5c99dc47f888b9d98e8760b27cb1b130fb8cf5905d3895f92136d062.png)
+[Contexto 3](../../assets/originals/37689839b0204f11314e8834384a96ab57c05c0aa33ab7b41acacb04eaea8434.png)
+[Contexto 4](../../assets/originals/dbd033f778811a90d2f204367b842455eedd66606be4b2ba12076d1c1e47761a.png)
+[Contexto 5](../../assets/originals/27259efc5f04d96ac49a4c43f5f58c8b1276e3fcc39fff1e01e5a1da67eb199b.png)
+[Contexto 6](../../assets/originals/71b6a8b234d962f5d20ce51c02aa3f93c36402d49f6597508f375f8349bf8e63.png)
+[Contexto 7](../../assets/originals/226c93e423e624661ecf59af89705285bd4ae74b15c4fcecd583ca4709d1a37e.png)
+[Contexto 8](../../assets/originals/2664eff0a5680538bcdf26783f761cdc440b0be6bf64770edbbd620deb7794a2.png)
+
