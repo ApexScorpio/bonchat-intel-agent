@@ -666,3 +666,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/65731f015ae2187848f07bad93c4446c711bb1739606731359509301c84ff5f4.png)
 [Contexto 8](../../assets/originals/d691a41d9c539ac6634af75470df07db5b7ecadd43c958ee1b03074d81bc570b.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f82ba5741e8de0d0613e715cf03188dfdb4d49e360295b2432cba2d82006f502.png)
+
+```text
+Andrea Bispo, [2026.12.30 21:54]
+Altura de festa. 🥂🤗
+Boa sorte.💪👏👏👏
+
+empty, [2026.12.30 21:54]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.30 21:55]
+[ Foto ]
+
+Andrea Bispo, [2026.12.30 21:55]
+Até amanhã. 🫡
+
+empty, [2026.12.30 21:56]
+Mas então posso e devo ir lá, né?!!!
+Hoje não é 31?!!! 🤭😜🤣🤣🤣
+
+Odália, [2026.12.30 22:01]
+Boa noite Timi
+
+Antonio, [2026.12.30 22:01]
+[ Foto ]
+
+Andrea Bispo, [2026.12.30 22:01]
+É melhor ligar antes. 🤣
+
+empty, [2026.12.30 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d691a41d9c539ac6634af75470df07db5b7ecadd43c958ee1b03074d81bc570b.png)
+[Contexto 2](../../assets/originals/db3f96655837b4d0672872f4c38fbada30d53f1adc898f5683c09ca61ef3ea51.png)
+[Contexto 3](../../assets/originals/64ec5099d1226e9ad522d83d9a34cc99c71e95feb8b4de02cf23e7f981db608f.png)
+[Contexto 4](../../assets/originals/b52bbf2820fea3470a1c80754e66b7fc7c15413cd907e470dc32dce337a04049.png)
+[Contexto 5](../../assets/originals/578019ba08464ec69490e848b5d5d2940e3ba26477ab23950d069219494cd53c.png)
+[Contexto 6](../../assets/originals/d9bdd51bb1c0a0e21e82a78730cbc1b2b2798cad975e4e6cd6b04e2d5d973fdd.png)
+[Contexto 7](../../assets/originals/5c27c259b83088b9ab80dd429e16f911aba15f665497ffc6b9535f855068d26d.png)
+[Contexto 8](../../assets/originals/f82ba5741e8de0d0613e715cf03188dfdb4d49e360295b2432cba2d82006f502.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/4e3016163b5dedd9b418ec19da5c2a880cc57612d4813cae415b75ad57048b82.png)
+
+```text
+empty, [2026.12.30 21:54]
+[ Foto ]
+
+empty, [2026.12.30 21:54]
+[ Foto ]
+
+Andrea Bispo, [2026.12.30 21:54]
+Altura de festa. 🥂🤗
+Boa sorte.💪👏👏👏
+
+empty, [2026.12.30 21:54]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.30 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f82ba5741e8de0d0613e715cf03188dfdb4d49e360295b2432cba2d82006f502.png)
+[Contexto 2](../../assets/originals/7eae75b2563cfb60eea223e1abebdde843232e4cfcc68c7d0cb3f3d048645a94.png)
+[Contexto 3](../../assets/originals/a50f2bdd91659065ceb5072b0554ac94f803213d4c5b6d40099d5ee10d1631cf.png)
+[Contexto 4](../../assets/originals/bcbe77659d7589f36665a7b350d07cddc6fdc23fa2a303bb7d93d73a0bf8d1e1.png)
+[Contexto 5](../../assets/originals/e4456c5c071ad7c41e92805f7600c2f92a40f8cb5c22f2f13014e9f453c6919c.png)
+[Contexto 6](../../assets/originals/12bcb97b2c95545614f2a74699b6712b7ef389d4b03921affb7aaeef4fff253a.png)
+[Contexto 7](../../assets/originals/ec3e8c8d4c97493e4f0dcea7a59431804ac148e9dc121186f1202ba5414e8d37.png)
+[Contexto 8](../../assets/originals/4e3016163b5dedd9b418ec19da5c2a880cc57612d4813cae415b75ad57048b82.png)
+
