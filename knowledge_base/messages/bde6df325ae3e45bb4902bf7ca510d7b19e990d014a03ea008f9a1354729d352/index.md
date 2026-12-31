@@ -4153,3 +4153,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2ec4b6c920916cedbe2f475692776c4ba256e9973d6099d70a2428d7fd49674.png)
 [Contexto 8](../../assets/originals/72a4f787cb774df7f63c3971deeee01d57ff207edaf5036785bdd3fc062a3709.png)
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/762b4923d30b9f6dae7a59cd0bddb0f1d1000e76072e50f3d766fdf00c85fa39.png)
+
+```text
+David Lopes, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Jeis, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Zaqueu Lucio, [2026.12.30 21:39]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Carlos, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:39]
+[ Foto ]
+
+Edu, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir me de 2026 entrarei em 2027 com a máxima força, confiança e determinaçao para alcaçar o sucesso  💚
+
+Lucy Gomes, [2026.12.30 21:39]
+✨ Alexey, o reconhecimento de melhor gestor do ano é o reflexo de uma liderança marcada pela dedicação, competência e determinação! Que continues a inspirar pessoas, a superar desafios e a alcançar conquistas extraordinárias. O teu trabalho faz a diferença e o teu sucesso é motivo de orgulho! Parabéns, Alexey! 🏆👏
+
+Campos, [2026.12.30 21:40]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Nhaka, [2026.12.30 21:40]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Thailla, [2026.12.30 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72a4f787cb774df7f63c3971deeee01d57ff207edaf5036785bdd3fc062a3709.png)
+[Contexto 2](../../assets/originals/2f8a23f5e6940703ad4bbb61af99d5f5c0358ca3156879ff6683aac802bd380e.png)
+[Contexto 3](../../assets/originals/8f85d095174c39392131be5cd52d5641a3bde85a64c471bff3cfb7009fc04437.png)
+[Contexto 4](../../assets/originals/3581e4d92b5472af7d47f1ad56c8a859b239189a882e4f08df4545c7b0aad08b.png)
+[Contexto 5](../../assets/originals/2a015bceee857395559274f406674a522b715b7a03004208535fac092acc8185.png)
+[Contexto 6](../../assets/originals/5a0b25ce788ed95e5c822fb8cf110e0139cc9075c30d4d9c970b91675ae9e21f.png)
+[Contexto 7](../../assets/originals/a90f758ed427bed4eefdf1e7f4db5cf93087ed345f40abd3a6985478ac7cbb09.png)
+[Contexto 8](../../assets/originals/762b4923d30b9f6dae7a59cd0bddb0f1d1000e76072e50f3d766fdf00c85fa39.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/b17c8072867f346bcf2705a760036e3ac0c1cc8d9055e6ab0a07250f39d21cb9.png)
+
+```text
+augusto, [2026.12.30 21:39]
+obrigado
+
+Luzia, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:39]
+[ Foto ]
+
+Agostinho, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Marquinhos95, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+kruz, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+David Lopes, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Jeis, [2026.12.30 21:39]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Zaqueu Lucio, [2026.12.30 21:39]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Carlos, [2026.12.30 21:39]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/762b4923d30b9f6dae7a59cd0bddb0f1d1000e76072e50f3d766fdf00c85fa39.png)
+[Contexto 2](../../assets/originals/ab19190094e869e55fda1203def26bde2fc7ba7a152fafdba8a650e0b9741285.png)
+[Contexto 3](../../assets/originals/acc7f4da8ef37c505bfa148b0fef614c3011f0550ef412dd3cae1e13cba2c2a5.png)
+[Contexto 4](../../assets/originals/ceecb234943b22cf3112f973b3f026b9d3fe0f7f190605cd3f4e2a056a3be08f.png)
+[Contexto 5](../../assets/originals/81f9f7b6a97ccc28e897c62c24cb2057ac8b6fdf759587af6665d3bb95ba80f8.png)
+[Contexto 6](../../assets/originals/11290a5160ed70634d4b0dfa7f9ed9ab112dbbf52db63592533e9a57e0140fb3.png)
+[Contexto 7](../../assets/originals/9219e32df613abd31a2c8bb8833fcdcd0a4153007c9522b7219f2f6de39c5391.png)
+[Contexto 8](../../assets/originals/b17c8072867f346bcf2705a760036e3ac0c1cc8d9055e6ab0a07250f39d21cb9.png)
+
