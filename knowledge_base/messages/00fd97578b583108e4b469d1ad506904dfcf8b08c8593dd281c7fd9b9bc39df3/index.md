@@ -9380,3 +9380,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/127515f8cd438eaca06c023e41c966a892d6d99cbe403ac845d266adb45a370f.png)
 [Contexto 8](../../assets/originals/e8d0a3799c1989df7134495d2074861fcc8de65050759271889b879b66d8fa71.png)
 
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/3499dbbc87da19fa9dc26722b09bfa42e186cd25e85b21f085707ca2cbef6654.png)
+
+```text
+António Gomes, [2026.12.30 10:59]
+Obrigado TIMI. Mais um saque recebido com sucesso!
+
+Lopes, [2026.12.30 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:00]
+Bom dia a todos os parceiros!
+
+TIMI, [2026.12.30 11:00]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:00]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+TIMI--NO.08, [2026.12.30 11:01]
+2026 está quase a acabar e, olhando para trás, foi um ano em que a TIMI fez bastantes progressos tanto em Portugal como no Brasil
+
+TIMI--NO.08, [2026.12.30 11:02]
+Desde o início do marketing até aos parceiros que não param de crescer, passando pelos centros de experiência e pelos eventos presenciais que foram arrancando aos poucos, tudo isto só foi possível graças ao esforço e à persistência de cada parceiro
+
+TIMI--NO.08, [2026.12.30 11:03]
+A seguir, a empresa também vai fazer um balanço e distinguir os melhores desempenhos deste ano. Quer seja na gestão de equipas, na expansão de mercado ou no desempenho individual, esperamos que todos se esforcem por conquistar o seu próprio reconhecimento.
+
+TIMI--NO.08, [2026.12.30 11:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8d0a3799c1989df7134495d2074861fcc8de65050759271889b879b66d8fa71.png)
+[Contexto 2](../../assets/originals/db4ca43e46a07a3defaa2d47351ce7404a2ba8c13b3d57006a22854083ddd213.png)
+[Contexto 3](../../assets/originals/dc4653a5ca34b1e5a5be63094f67801cce84c1fc8a9bd102adc4c674918d5774.png)
+[Contexto 4](../../assets/originals/67da9d3bc368bacb446b02a6d283ebe52627fa5ff24c5fd88f7f4dafd7af0db5.png)
+[Contexto 5](../../assets/originals/4fcbabc854c02950bc90c0071e3ddfcbb9badf203e87f6779fa16dc39bc6eef9.png)
+[Contexto 6](../../assets/originals/d3ed6ef971b0460c75c32444070cf34d20ee9326315ecfa3a9cc99313c3f965b.png)
+[Contexto 7](../../assets/originals/f7e59042613810a9032237da909b77c5e9d02cf98dcdf8094daf5bb0bca3971f.png)
+[Contexto 8](../../assets/originals/3499dbbc87da19fa9dc26722b09bfa42e186cd25e85b21f085707ca2cbef6654.png)
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/2dffc22db4c2c56574155ee15270c9cf449402152bab585ccdeeb674417211d2.png)
+
+```text
+Mikael, [2026.12.30 10:58]
+[ Foto ]
+
+António Gomes, [2026.12.30 10:58]
+[ Foto ]
+
+António Gomes, [2026.12.30 10:59]
+Obrigado TIMI. Mais um saque recebido com sucesso!
+
+Lopes, [2026.12.30 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.30 11:00]
+Bom dia a todos os parceiros!
+
+TIMI, [2026.12.30 11:00]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3499dbbc87da19fa9dc26722b09bfa42e186cd25e85b21f085707ca2cbef6654.png)
+[Contexto 2](../../assets/originals/e87ab32044705581d3725f5e28309cbe86dc7906d0934ca6a1c1bd2b75222fcd.png)
+[Contexto 3](../../assets/originals/9890180a62199b820f8ad97f4a283f35a7ed6cd26267425630f28fecd458c9b0.png)
+[Contexto 4](../../assets/originals/44c2d3db19dced0e788a64b46b22514fc65db352b799bc5720f9b83a13f340c8.png)
+[Contexto 5](../../assets/originals/afdea54ccd3da00317a0e2a470c36a6b7c2d486e413db81dab50ac40a0cd9deb.png)
+[Contexto 6](../../assets/originals/80df97d89ff0efb1c40fdccaa3f5b04dae80e05a4f331c6ad59d499e8c75a1f1.png)
+[Contexto 7](../../assets/originals/740eb69fda0a26d6c7fe567186091057171699ea6cf396d1c788fe6341636a22.png)
+[Contexto 8](../../assets/originals/2fef4901f140c10c3245364fc67204b0481275f35c823151d82687621d1119b7.png)
+[Contexto 9](../../assets/originals/2dffc22db4c2c56574155ee15270c9cf449402152bab585ccdeeb674417211d2.png)
+
