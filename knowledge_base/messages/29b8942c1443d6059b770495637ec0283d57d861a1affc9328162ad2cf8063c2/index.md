@@ -868,3 +868,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c318a643f6165bc2dff39df84faccbbbf6d88355b575d958080e53b14eded1bf.png)
 [Contexto 8](../../assets/originals/b2ad843b6437e35d630efc32aac1138d4bdfa9a784a0de19deccfe8cfe596746.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9ad7ef91859ceddb246e933f27bb683a96192d02007590a3efa587314c44fea2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 48 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.30 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:07]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 55 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Lucas Passos, [2026.12.30 20:08]
+[ Foto ]
+
+Túlio Vaz, [2026.12.30 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2ad843b6437e35d630efc32aac1138d4bdfa9a784a0de19deccfe8cfe596746.png)
+[Contexto 2](../../assets/originals/c000b72905bf2acdf32c9fe9bed048052f30769187ca1988533a4bc2be555d85.png)
+[Contexto 3](../../assets/originals/5410946a0497568b1ea4f29c302b752dde05260310c440ce75e031b69e341d4c.png)
+[Contexto 4](../../assets/originals/c38298e38f1ae75dac3801b05b0f8e822097a6f8cdebafa758e5c9171b51c4e7.png)
+[Contexto 5](../../assets/originals/d6b5e0cd5ea52e1e6e92cf7baa148dc5a893683008782ea2c27447da7a2ff1e5.png)
+[Contexto 6](../../assets/originals/295a15805716e1b24a5abfa7892064bd94616dd0e1d6bdc303b94ecef64dc325.png)
+[Contexto 7](../../assets/originals/46c79aef75b8c287ae781505752417ef9bc829eb5672954d1b0932e73cf21f13.png)
+[Contexto 8](../../assets/originals/9ad7ef91859ceddb246e933f27bb683a96192d02007590a3efa587314c44fea2.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/d8612dcad1c5f45a54b49292aa9edae93e8b82f2d7f17f77c2344fbdbd92f52a.png)
+
+```text
+empty, [2026.12.30 20:00]
+Certo no caso sexta feira
+
+empty, [2026.12.30 20:01]
+[ Foto ]
+
+empty, [2026.12.30 20:02]
+[ Foto ]
+
+pardal, [2026.12.30 20:02]
+Malta como posso comprar?
+
+empty, [2026.12.30 20:03]
+[ Foto ]
+
+empty, [2026.12.30 20:03]
+Hoje é o último dia ajudei três membros da equipa a comprar o pacote de boas vindas
+
+TIMI Mall — Administrador, [2026.12.30 20:03]
+Só precisa de depositar 100 USDT para comprar este pacote de benefícios de rebuçados de leite; após a compra, receberá um cartão VIP no valor de 2888 USDT.
+
+TIMI Mall — Administrador, [2026.12.30 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 48 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.30 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ad7ef91859ceddb246e933f27bb683a96192d02007590a3efa587314c44fea2.png)
+[Contexto 2](../../assets/originals/f3f841de7009990f49a95f5dd0d1de35754a5995ec22add65f4eebda1346e3f4.png)
+[Contexto 3](../../assets/originals/0c479c9011a4f01329b2708c941baa5668a590dcbaea0f2bcb97b95bf046b926.png)
+[Contexto 4](../../assets/originals/41b7b252a47d34e53ee27598e3e7fa895e6b7642ae26c9e069c51bcbecbd4225.png)
+[Contexto 5](../../assets/originals/f607fcd5e006a2e77115e021355e4608e8126ee4bbecd091d46a6f1585920865.png)
+[Contexto 6](../../assets/originals/8089b294112e0448f65ed51b507489e0bb5ae1dc73b755995a10905307f6ee89.png)
+[Contexto 7](../../assets/originals/ac79f6497ed7c14aecbfcaa8481f501d6e4e7145e2b3a2bfb83af118b46cf6fa.png)
+[Contexto 8](../../assets/originals/d8612dcad1c5f45a54b49292aa9edae93e8b82f2d7f17f77c2344fbdbd92f52a.png)
+
