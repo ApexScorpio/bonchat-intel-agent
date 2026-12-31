@@ -1079,3 +1079,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7120d88493deea734fa020978f886690143d0895ebf0c8870111c328a42fd488.png)
 [Contexto 8](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+
+```text
+Karollayne, [2026.12.30 22:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Brenda, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 22:16]
+Podes dizer qual é o problema que encontraste
+
+Maria, [2026.12.30 22:16]
+Olá sou Maria antonia novo membro da familia time estou muito contente por fazer parte da família Timi obg
+
+Neves, [2026.12.30 22:17]
+qual é o teu gestor?
+
+Luise, [2026.12.30 22:17]
+[ Arquivo : Screenshot_20261230_191642_OKX.jpg ]
+
+Luise, [2026.12.30 22:17]
+mais uma retirada com sucesso
+
+Catarino seita, [2026.12.30 22:17]
+não desanima não Alexey, para o ano será a sua vês
+
+Olinda, [2026.12.30 22:18]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa, abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. 
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f81fe5938ac6d3be8c5be64cce24e6c37276a6b614bff84d305b22f2633166f2.png)
+[Contexto 2](../../assets/originals/997664ec0e7ed514f8bf129c38283706e0523edce62921b72a6efada100e6873.png)
+[Contexto 3](../../assets/originals/9998ffd281c3d25f963ac6fc1a1fa7252d91d1789acf1b2f76cb84ff1aec4bbe.png)
+[Contexto 4](../../assets/originals/85230945de93d37bc25820895d00e7b1ab213042162550d1f856746093f0ea1a.png)
+[Contexto 5](../../assets/originals/736ac2e8a0917d6bdecceef5662723a91f97863a72ec9ff2579ec7d85437a2ed.png)
+[Contexto 6](../../assets/originals/f4942a93fa12729a0fd4bf5c27a093528719f12179af147fb79f028cda46b7b4.png)
+[Contexto 7](../../assets/originals/1d5b0ce381b643254105c5d5c2fea8857bf641a0770c07c6242a656881d58999.png)
+[Contexto 8](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+
+```text
+Neves, [2026.12.30 22:16]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+Aline, [2026.12.30 22:16]
+😂😂
+
+Lurdes, [2026.12.30 22:16]
+🔥 JAMES VICK — RUMO AO TOPO! 🔥
+🏆 MELHOR GESTOR DO ANO 2026!
+Determinação, liderança, visão e resultados! O sucesso é fruto de trabalho, dedicação e ambição.
+O topo é o destino! 💚🚀
+#JamesVick #RumoAoTopo #MelhorGestor2026 #Liderança 💚
+
+Elaine, [2026.12.30 22:16]
+Fernando, você é o cara!!!! bjnhos
+
+Fernando, [2026.12.30 22:16]
+Gratidão minha amiga
+
+Léu, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+😎 Gratidão
+
+igor nascimento, [2026.12.30 22:16]
+Algum gestor que me possa ajudar
+
+Karollayne, [2026.12.30 22:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Brenda, [2026.12.30 22:16]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Fernando, [2026.12.30 22:16]
+[ Foto ]
+
+Lucy MArie, [2026.12.30 22:16]
+Podes dizer qual é o problema que encontraste
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7911c5aa6bae4d9cf0a092cdd1197bfd582669b259992fcc9ef3da825d5bea8a.png)
+[Contexto 2](../../assets/originals/5a4234a1ce13bee42c4e3b25f9e57a257ef25363d47c465b881c00af47fac156.png)
+[Contexto 3](../../assets/originals/e84c5faeca36ec17e9eef9d7029e470aa9eb009ebe9348118d786bc246e00548.png)
+[Contexto 4](../../assets/originals/bfc8de89dc51af6fe1e85ade48989fc4e2c809eab068956fdad51341c609b71b.png)
+[Contexto 5](../../assets/originals/15cc991fc84aeb24c7357dd8dd9269c9528053bba6e92d54570f2cc10d08f6d8.png)
+[Contexto 6](../../assets/originals/c6f29bfd64cea6eb4d8c857a993edaa231cae4bdf8c9d2bc0ff6ea4d0e840bff.png)
+[Contexto 7](../../assets/originals/d6df934d933a32d4129aa69528dd9ba1ff436025365216ed3c2884c57de80ef5.png)
+[Contexto 8](../../assets/originals/a2ec530dfd4f3072568d546069dcb555e53cf100038a1599de58bb76f0861864.png)
+
