@@ -1209,3 +1209,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b04bae7b5f781bd0b7882b2a35fc0f85d283c703a4c41322be389a97d9dbe9e.png)
 [Contexto 8](../../assets/originals/35e8bffbd79000d03fab2f4f3f3beae92a51e366d2269a8b902a8be80b82b214.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/b497d3231ce133a2cc154dcfe1bc7e46fddac199ba0f1456bdf84776966fde71.png)
+
+```text
+empty, [2026.12.30 18:35]
+[ Foto ]
+
+empty, [2026.12.30 18:40]
+[ Foto ]
+
+empty, [2026.12.30 18:40]
+[ Foto ]
+
+empty, [2026.12.30 18:40]
+Mais um saque concluído com sucesso.
+Obrigada TIMI 🙏🏻❤️
+Obrigada James 🙏🏻❤️
+
+Lucy MArie, [2026.12.30 18:57]
+[ Foto ]
+
+empty, [2026.12.30 18:57]
+[ Foto ]
+
+empty, [2026.12.30 18:57]
+[ Foto ]
+
+empty, [2026.12.30 18:57]
+Saque da TIMI MALL recebido hoje.
+Obrigada James, TIMI MALL e TIMI.
+
+TIMI Mall — Administrador, [2026.12.30 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e46ee1b9d88ea7f957e643f21144a85ae357ed3d832d603ca732744b99c733ea.png)
+[Contexto 2](../../assets/originals/39312ace392776b90834193c2a862e9b4d5e10cfe45cc877b261f9996802fd4e.png)
+[Contexto 3](../../assets/originals/31b2eb283fb1be98485b9ff12967c7c1d60ef31f7ad3e39db90e1de67c9d0f61.png)
+[Contexto 4](../../assets/originals/b2f1fb467ebcc7d8eabcd5127733e0d392c15ce8e38e59338fe7ea41110f2026.png)
+[Contexto 5](../../assets/originals/55e5d18e0bacba8a8310948b24d2215596a8786c8d285f0d282733c47114ca19.png)
+[Contexto 6](../../assets/originals/a889c3adda230347d55b36479bf931383c4616d6a3a2dc8bbc9be7820fdd4bdd.png)
+[Contexto 7](../../assets/originals/87d5bab90947f1e7ef6dc2c2d79d8dc7c207a803501dc6bbfc81b1c11b3ef780.png)
+[Contexto 8](../../assets/originals/b497d3231ce133a2cc154dcfe1bc7e46fddac199ba0f1456bdf84776966fde71.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b3d882bc33669a2b02b7e4e57738d91588cfdab13d39dfa92ba72a6be90e13c6.png)
+
+```text
+empty, [2026.12.30 17:10]
+[ Foto ]
+
+Bermudo, [2026.12.30 17:25]
+[ Foto ]
+
+Pedro, [2026.12.30 17:58]
+[ Foto ]
+
+Pedro, [2026.12.30 17:58]
+Já preparei 100 USDT na conta TIMI MALL da minha família. A compra começa às 20h desta noite.
+
+empty, [2026.12.30 17:59]
+[ Foto ]
+
+Cleyson, [2026.12.30 18:10]
+boa tarde
+
+Leninha, [2026.12.30 18:11]
+boa noite
+
+empty, [2026.12.30 18:35]
+[ Foto ]
+
+empty, [2026.12.30 18:40]
+[ Foto ]
+
+empty, [2026.12.30 18:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b497d3231ce133a2cc154dcfe1bc7e46fddac199ba0f1456bdf84776966fde71.png)
+[Contexto 2](../../assets/originals/006aa7930a99de19e94b68d2bdd3835f27c5b892799bdbd48024df1f3e1a5083.png)
+[Contexto 3](../../assets/originals/5ca8f333fe89262ba976acea88e4a51fc969af7895a0550b6afa46397d466f25.png)
+[Contexto 4](../../assets/originals/050067f99ed10971c14187ca30f95201fdb173d0177672c5c8414a72d366cfa9.png)
+[Contexto 5](../../assets/originals/15e13a44dc4b97d301ede04b1893275c1eac4b1f246ce8759324f7699ae288db.png)
+[Contexto 6](../../assets/originals/c5d4d0f780c3a5cabdc294f1f9c7938ae07fcac29f9e44131bb2c1f6f95e32f2.png)
+[Contexto 7](../../assets/originals/a080476d69eeec7811ac3460846111f7fd587e852b3da0810f50aec22a041fd5.png)
+[Contexto 8](../../assets/originals/b3d882bc33669a2b02b7e4e57738d91588cfdab13d39dfa92ba72a6be90e13c6.png)
+
