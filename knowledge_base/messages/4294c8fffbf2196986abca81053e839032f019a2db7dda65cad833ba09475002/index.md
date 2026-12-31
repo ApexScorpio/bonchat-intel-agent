@@ -10579,3 +10579,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/00be738bdf3a252d1fc69c280bd3e98912c7bce24150a03a9bc37effcac79e38.png)
 [Contexto 8](../../assets/originals/a4d32370189971a580fd740c7cd21aa587e4fc02e3b9bc1afde54626ef772455.png)
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/1e565d479099f010806a96f43701e559d98e5b33a02fc209db3735f614613e61.png)
+
+```text
+Guilherme, [2026.12.30 13:53]
+Mais um levantamento feito muito obrigado Theodore
+
+Silvia Marjineanu, [2026.12.30 14:06]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.30 14:08]
+Mais um levantamento com sucesso 
+Obrigada TIMI ❤️
+
+Gustavo, [2026.12.30 14:09]
+[ Foto ]
+
+Gustavo, [2026.12.30 14:09]
+[ Foto ]
+
+Gustavo, [2026.12.30 14:10]
+Bom dia a todos,mais um dia com levantamento semanal bem sucedido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6186e95f1f0d0618c2cbd554fdbf7bf99a7dd881f551e5d70f8ddbfd8b785bad.png)
+[Contexto 2](../../assets/originals/542807a4e1d92b078fae51070dd20d769ce7620e7139ab39e1db38ea1345dabc.png)
+[Contexto 3](../../assets/originals/c461ad64b6a1c6e6a9d5a9a0b188fa6591ff58760bd3f83c34f4a6af637cba56.png)
+[Contexto 4](../../assets/originals/967646de2d9b3aea591151670408b76c34f327c4781926c16a1b2d1f2d43b3d7.png)
+[Contexto 5](../../assets/originals/2d10c853204afe71fa7926b13636a0796d973199fa035af82d028178a75a3583.png)
+[Contexto 6](../../assets/originals/b43e3bbbdd33fdbad992e1143956000dc7d50177dfd53d0e945098565fac4fef.png)
+[Contexto 7](../../assets/originals/9f41af2833ce024b7b64b40533028dd1dfbfed3a13165f8912be1ecc0956b7af.png)
+[Contexto 8](../../assets/originals/1e565d479099f010806a96f43701e559d98e5b33a02fc209db3735f614613e61.png)
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/c20ba485e825f3e05d592c1635ad183c4184df2d3ea7c812b55163b04dcae7f0.png)
+
+```text
+Ferr.:, [2026.12.30 13:45]
+[ Foto ]
+
+costa, [2026.12.30 13:47]
+[ Vídeo ]
+
+costa, [2026.12.30 13:48]
+Obrigado pelo bónus da recompensa, estou muito feliz 😀
+
+Guilherme, [2026.12.30 13:53]
+[ Foto ]
+
+Guilherme, [2026.12.30 13:53]
+Mais um levantamento feito muito obrigado Theodore
+
+Silvia Marjineanu, [2026.12.30 14:06]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.30 14:08]
+Mais um levantamento com sucesso 
+Obrigada TIMI ❤️
+
+Gustavo, [2026.12.30 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e565d479099f010806a96f43701e559d98e5b33a02fc209db3735f614613e61.png)
+[Contexto 2](../../assets/originals/6b462d0db6d5b4ae41b7b7012ac7800d41028603e78430a0dec214af23f4553c.png)
+[Contexto 3](../../assets/originals/a2333c883f7cf05000e3b27770087e310ba64347979c938a04215d693c94d9b4.png)
+[Contexto 4](../../assets/originals/848e0cb5a3121cf7704b3110985a5e1bcaf5d75eef0473908f4b0370bea49172.png)
+[Contexto 5](../../assets/originals/492f37fc6302ae99f5ba48679315b8482bae181507306ba4722f20b60b61abab.png)
+[Contexto 6](../../assets/originals/817ed7b45fecc3ecf7803eac966d4fc41d6bd444813ddd22729b58f1b9a5abd2.png)
+[Contexto 7](../../assets/originals/b5527ea0b14e0783cc104f80e1da7135b936b7f58493ca5e9ff3ee879c2488b9.png)
+[Contexto 8](../../assets/originals/c20ba485e825f3e05d592c1635ad183c4184df2d3ea7c812b55163b04dcae7f0.png)
+
