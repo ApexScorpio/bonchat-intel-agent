@@ -13182,3 +13182,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92b04ad396af56321d3fc01bb3254940b0cd4798bd97d8335db723db20569a0f.png)
 [Contexto 8](../../assets/originals/be19c8a6fb1c3b11a9f35ad9b129983e0eb8ed09f74bb4b15fd737fa00887dbe.png)
 
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/3fd78d43ff7ca0b2c5d35fe8cb2595d7f5f74aadf3966c00864b3ddf3624aefe.png)
+
+```text
+agomedes, [2026.12.30 10:14]
+[ Foto ]
+
+agomedes, [2026.12.30 10:14]
+recebi meu levantamento , obrigado timi
+
+Cristina, [2026.12.30 10:15]
+meu recebimento já chegou á conta , muito obrigada
+
+Cristina, [2026.12.30 10:15]
+[ Foto ]
+
+Tuany, [2026.12.30 10:15]
+bom dia
+
+Licínio Carvalho, [2026.12.30 10:15]
+bom dia
+
+Mozi, [2026.12.30 10:16]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.30 10:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be19c8a6fb1c3b11a9f35ad9b129983e0eb8ed09f74bb4b15fd737fa00887dbe.png)
+[Contexto 2](../../assets/originals/e30e680f9499494eebad2a6677952c6de1997ead196f73a5cf2efe9e187cc876.png)
+[Contexto 3](../../assets/originals/15cea8031f7b6814c0db2bd9e3bcd3695c86ba5c01dfebab66d6c9a75efa54b4.png)
+[Contexto 4](../../assets/originals/7548b1a62d85fd5408c4619f7d58a62077beed9bebd4f17421fc423b620ed6fd.png)
+[Contexto 5](../../assets/originals/6b6dfde975be49f2ed93001f3b54bbd0698043edd434c65bd365a1a687001e49.png)
+[Contexto 6](../../assets/originals/7319a689bcd1b29aaf724b9e70debfe91179896130b95dcfc223825a1d6f0aae.png)
+[Contexto 7](../../assets/originals/fd34439d0c357e4acca3f08bdeec44e5d577a1f30e646848f8f4e1101c8265ca.png)
+[Contexto 8](../../assets/originals/3fd78d43ff7ca0b2c5d35fe8cb2595d7f5f74aadf3966c00864b3ddf3624aefe.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/b55c59379c1217f8d905ca7e5b924dace4a16b57bb94d975f5ff9d6b4e78027a.png)
+
+```text
+Max, [2026.12.30 10:11]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+obrigado timi, mais um levantamento🙏
+
+Max, [2026.12.30 10:11]
+[ Foto ]
+
+Max, [2026.12.30 10:11]
+obrigado timi, mais um levantamento🙏
+
+Dália Da Silva, [2026.12.30 10:11]
+Ja recebi os meus usdt, a timi é uma realidae.
+
+agomedes, [2026.12.30 10:14]
+[ Foto ]
+
+agomedes, [2026.12.30 10:14]
+recebi meu levantamento , obrigado timi
+
+Cristina, [2026.12.30 10:15]
+meu recebimento já chegou á conta , muito obrigada
+
+Cristina, [2026.12.30 10:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b464d370be34c1de169d67dc444d660ff5385b586cf147264a10807664f6000.png)
+[Contexto 2](../../assets/originals/1df4ffba4d4e4bbdf57f557a8b954fcd21730a0b76de02fb932bd1b7e214b410.png)
+[Contexto 3](../../assets/originals/48e01dd07650946a7f1c7a7d03ba7b2b6ba98a8a18ff8e3cf28d71a12c03d4f0.png)
+[Contexto 4](../../assets/originals/cf04b7c835c294c682b89c7efbd3faba2114b1dba01ef87b6962e13ac6324d30.png)
+[Contexto 5](../../assets/originals/2c03587117817ae19198558e3de8ba3e98853a36418e6ad0c275e12745289320.png)
+[Contexto 6](../../assets/originals/9db5ab53e4c7498115e33a0d30f6de737fd2bb793a0539baf362167f10621c99.png)
+[Contexto 7](../../assets/originals/0d4fd087a18cb6c0dcd8a64fa1cb331e086fbf61d8664e3859d3bb8a9774da63.png)
+[Contexto 8](../../assets/originals/305e821647eb77168f34c4efed538f8b59087d7db7a1626b173de7aafefd1687.png)
+[Contexto 9](../../assets/originals/b55c59379c1217f8d905ca7e5b924dace4a16b57bb94d975f5ff9d6b4e78027a.png)
+
