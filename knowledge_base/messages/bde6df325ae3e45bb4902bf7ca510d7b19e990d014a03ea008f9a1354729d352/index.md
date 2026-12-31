@@ -8995,3 +8995,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/19691f002cdf1399c306a2898ef358eaba1577ab0ff38d3ddc8244471f0be923.png)
 [Contexto 8](../../assets/originals/1c39f5702dba80486a2bff45317b2964b7dab45b3b68b741bef515430ca309e1.png)
 
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/2b1bd18ee86c7e4d6fbf4c656226d52900f71cfcd2abee80ab85942a5b6117ae.png)
+
+```text
+Delmira, [2026.12.30 11:27]
+[ Foto ]
+
+Filipa Costa, [2026.12.30 11:28]
+Bom dia a todos ! Mais um investimento concluído na mall, e como foi bem sucedido , voltei a investir em mais 3 investimentos !
+
+Filipa Costa, [2026.12.30 11:28]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 11:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:28]
+Solicito por sua ajuda Gestor Theodore.
+
+Ana, [2026.12.30 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c39f5702dba80486a2bff45317b2964b7dab45b3b68b741bef515430ca309e1.png)
+[Contexto 2](../../assets/originals/4aa004d53d3a29d1539c3eb6fd74f4916a9a0d8e10d1c288d893b44ba5d1c2b5.png)
+[Contexto 3](../../assets/originals/dc51823c214405bdc3356f11fa74f3c58d4e1a1483319211e73d8d5e41955f10.png)
+[Contexto 4](../../assets/originals/c3b22f260ca3e27355d2bd540a4bd119eba6ac42320e233f0c9e58a8b44bd268.png)
+[Contexto 5](../../assets/originals/6fdfd634c4f7d663aaa8cd0e527a5ce5e7ca9ba6c81973c6d027ac9c1c37c654.png)
+[Contexto 6](../../assets/originals/b36f06d4adb5b1dbdefacca7ed67ba7734ed049f831619e194647c4a0f1aa15a.png)
+[Contexto 7](../../assets/originals/bbf8ace7622674357781d151d060f3e52e31bb62fb9a12005504cd7bcb5aa9cf.png)
+[Contexto 8](../../assets/originals/2b1bd18ee86c7e4d6fbf4c656226d52900f71cfcd2abee80ab85942a5b6117ae.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/464b0e0d1b6c7eccc02ebda19e408d9fbf828186864d201e2f26379d0ec4349e.png)
+
+```text
+Silva, [2026.12.30 11:27]
+[ Foto ]
+
+Edgar, [2026.12.30 11:27]
+684654
+
+Rosi Soares, [2026.12.30 11:27]
+[ Foto ]
+
+Delmira, [2026.12.30 11:27]
+[ Foto ]
+
+Filipa Costa, [2026.12.30 11:28]
+Bom dia a todos ! Mais um investimento concluído na mall, e como foi bem sucedido , voltei a investir em mais 3 investimentos !
+
+Filipa Costa, [2026.12.30 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f2f449e0d8495658e4f8ebdf0077c1b0c4a8a8c3cdbbf71041ece6e6d0301ff.png)
+[Contexto 2](../../assets/originals/ea95a1524d5d8d869c512866412ea2a5ced49c938649db5ed4a7e51f3e91e708.png)
+[Contexto 3](../../assets/originals/ed3e2c4d746d7da9700c9d4b378fdfa07b63ffd0d747067982b1cd9ddbac8385.png)
+[Contexto 4](../../assets/originals/fa1074c47c8152990537c44a47e38220eb7d73f34a6f327b715700df75de3136.png)
+[Contexto 5](../../assets/originals/09f593142b063ac72b9648086c2419d3251048597458ea07b08479c56cbd667e.png)
+[Contexto 6](../../assets/originals/1e6de6d841ba9dd564bb1e4784f6caf0016e6ba2f220b9f46cab4140eb7906e8.png)
+[Contexto 7](../../assets/originals/a9a4503fcaf2a1bbff1fafe651e5f41025c9ac3aa9cc3999e8ad713655197abc.png)
+[Contexto 8](../../assets/originals/464b0e0d1b6c7eccc02ebda19e408d9fbf828186864d201e2f26379d0ec4349e.png)
+
