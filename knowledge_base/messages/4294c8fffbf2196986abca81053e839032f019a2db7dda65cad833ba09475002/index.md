@@ -7811,3 +7811,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/173139496bc51f0b4a4a13e6a50ec9144a3a85553e1239c437a21f6571821a85.png)
 [Contexto 8](../../assets/originals/a3b9c9a7fae1b023c322c165be90f0c934aaaa82d324fc65f7ef8e5a274a1ddd.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/054a5179be8697126059de4f37a8d3f620bb42e5fd311e05c12c3f2d00ba7f3a.png)
+
+```text
+Amadeu, [2026.12.30 20:01]
+presente
+
+Marta pereira, [2026.12.30 20:01]
+ola boa noite a todos
+
+Isabel FN😍, [2026.12.30 20:01]
+Presente 🎁
+
+Bruno Ferreira, [2026.12.30 20:02]
+presente
+
+Marlon BRASIL, [2026.12.30 20:02]
+Boa noite a todos parceiros Timi
+
+Bruno Ferreira, [2026.12.30 20:02]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.30 20:02]
+presente para reunião
+
+Alexandre, [2026.12.30 20:03]
+Presente para reunião
+
+Carlos Fernandes, [2026.12.30 20:03]
+😃
+
+Marques, [2026.12.30 20:04]
+Presente
+
+Gisela Soares, [2026.12.30 20:04]
+😊
+
+Iwurgue, [2026.12.30 20:05]
+ok
+
+ISAArtes, [2026.12.30 20:05]
+presente
+
+…., [2026.12.30 20:05]
+Boa noite
+
+Marisa, [2026.12.30 20:05]
+Boa Noite!
+
+Mariana Santos, [2026.12.30 20:05]
+Boa noite
+
+Jamily Silva, [2026.12.30 20:06]
+Boa noite
+
+Pedro Santos, [2026.12.30 20:06]
+Bonne nuit
+
+Aliona, [2026.12.30 20:06]
+Boa noite,á reunião só às 21 horas pessoal, sê vamos começar á escrever presente até às 21 horas vai ser tudo cheio
+
+Ferr.:, [2026.12.30 20:06]
+Presente
+
+Radu, [2026.12.30 20:07]
+👍
+
+Carina Matias, [2026.12.30 20:07]
+Boa noite 😉
+
+Emanuel Q, [2026.12.30 20:07]
+boa noite equipa TIMI
+
+Aliona, [2026.12.30 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3b9c9a7fae1b023c322c165be90f0c934aaaa82d324fc65f7ef8e5a274a1ddd.png)
+[Contexto 2](../../assets/originals/84314b56500f9c9c836ecad3d91de91567a4337a65bbd2e686566758acefec04.png)
+[Contexto 3](../../assets/originals/6ab2bc2035db5c1690e294f289008da8ffefb76f1c9c0073f0a242d1ec5a2211.png)
+[Contexto 4](../../assets/originals/16c65caaf01ebbafbc24f61dbff273b99bb8e04076f73c86624cd3960a38b96b.png)
+[Contexto 5](../../assets/originals/35cfaf6b2a5a95fb016abd46bfd7abcdbc192a9110be7b86545f2f0df29b5dc5.png)
+[Contexto 6](../../assets/originals/a1b2cefff87f7d89f3f2ddcfe5b3453f6b1e76de2d6aad95fe5da1a2c74eaa2e.png)
+[Contexto 7](../../assets/originals/636af7091566aadcb23c2c1dce821ce71982c1889c6df5886386d3039b7b4146.png)
+[Contexto 8](../../assets/originals/054a5179be8697126059de4f37a8d3f620bb42e5fd311e05c12c3f2d00ba7f3a.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/f750b6bb6fd595eadeff36255e217ec4cbcd30ec3aa919a47b2a87a218b6786e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 20:00]
+🚨🚨🚨 Caros parceiros, atenção: a última compra por tempo limitado dos produtos promocionais da TIMI Mall começou oficialmente.
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+Luis, [2026.12.30 20:00]
+Presente
+
+monteiro dos reis, [2026.12.30 20:01]
+oi
+
+Tatss, [2026.12.30 20:01]
+Presente
+
+Amadeu, [2026.12.30 20:01]
+presente
+
+Marta pereira, [2026.12.30 20:01]
+ola boa noite a todos
+
+Isabel FN😍, [2026.12.30 20:01]
+Presente 🎁
+
+Bruno Ferreira, [2026.12.30 20:02]
+presente
+
+Marlon BRASIL, [2026.12.30 20:02]
+Boa noite a todos parceiros Timi
+
+Bruno Ferreira, [2026.12.30 20:02]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.30 20:02]
+presente para reunião
+
+Alexandre, [2026.12.30 20:03]
+Presente para reunião
+
+Carlos Fernandes, [2026.12.30 20:03]
+😃
+
+Marques, [2026.12.30 20:04]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca8671a05333c924f95d61544676fc99cbe5daecfb2d6842ebf169ab262ede40.png)
+[Contexto 2](../../assets/originals/28c7ff4b7bb73eb074477ae7c1cf003fcef1f7fb2606ecf64df741a61494b846.png)
+[Contexto 3](../../assets/originals/3c8d065e30d2a92e58edd7268248b2f3a2405677d79744fa6f841ddc05c7aaa4.png)
+[Contexto 4](../../assets/originals/04c837b91967c121ba5492420ad514449786deec01d2743d48a5019aa31a0961.png)
+[Contexto 5](../../assets/originals/33500cb4f990910445a478e371b236c42585b171fffd8efc71087093d8d5e4ee.png)
+[Contexto 6](../../assets/originals/709b07998b327f51ab2a51dc14c7dbfffdbc260485b430d8b55b88ff709f6056.png)
+[Contexto 7](../../assets/originals/7b51f75f03e0c1bb14620144fa4f3945733ab8c95e94ffa70bfa288e103ffc03.png)
+[Contexto 8](../../assets/originals/f750b6bb6fd595eadeff36255e217ec4cbcd30ec3aa919a47b2a87a218b6786e.png)
+
