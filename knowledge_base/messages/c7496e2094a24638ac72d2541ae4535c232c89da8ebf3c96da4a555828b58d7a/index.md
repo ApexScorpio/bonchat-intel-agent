@@ -3411,3 +3411,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cb02c351da364dffb0e7335b08a0f625638ef2f6f08fbd3a16f69ed565751914.png)
 [Contexto 8](../../assets/originals/650b4f006a57cdfe0a2ac442464c97fa033d162489ad080359f918ee51d87c75.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/b125513149c97ab05aa29576b44784c6f59b9df20c0aa888b79c288cfab6cb9b.png)
+
+```text
+empty, [2026.12.30 21:24]
+é o código de resgate para ganhar um extra
+
+nunes, [2026.12.30 21:24]
+Obrigado Teodoro
+
+sandrafelix, [2026.12.30 21:24]
+obrigada
+
+Galya, [2026.12.30 21:24]
+0,59
+
+empty, [2026.12.30 21:24]
+0,88
+
+Neusa, [2026.12.30 21:24]
+obrigada theodor
+
+pereira, [2026.12.30 21:24]
+Não consegui
+
+empty, [2026.12.30 21:24]
+Esgotado 😅
+
+Dayana Soares, [2026.12.30 21:24]
+obrigada
+
+empty, [2026.12.30 21:24]
+Mais um retirada ☺️☺️☺️
+
+empty, [2026.12.30 21:24]
+bom ano a todos
+
+renato, [2026.12.30 21:24]
+Arrependimentos graças a Deus não tenho nenhuma mas desejos desejo que corra tudo bem a minha família em 1 lugar e depois desejo viajar o mundo com a minha filha e minha mulher
+
+Ligia, [2026.12.30 21:24]
+0.9
+
+Ana Pardal, [2026.12.30 21:25]
+0.47
+
+empty, [2026.12.30 21:25]
+[ Foto ]
+
+silvia marcelino, [2026.12.30 21:25]
+0.19
+
+Maria Anjos, [2026.12.30 21:25]
+obrigada Theodore , 0,97
+
+Aliona, [2026.12.30 21:25]
+0.17
+
+empty, [2026.12.30 21:25]
+0.29
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/650b4f006a57cdfe0a2ac442464c97fa033d162489ad080359f918ee51d87c75.png)
+[Contexto 2](../../assets/originals/2b17bca5c9e07269421875ab26000d2b9852164831f7e9ccabaf2abb890de021.png)
+[Contexto 3](../../assets/originals/369cd76053c955a1394778789303f1188ffc4f6e405964b9434c2bfea9fcf45a.png)
+[Contexto 4](../../assets/originals/e302400f9167c93e5bc1a507fae04a2949eee2517fc22f19170ae65d2f0d27db.png)
+[Contexto 5](../../assets/originals/0e663a2d2f4a17b39c384708af98e327b740b0f7724b6b2607751329782bf76f.png)
+[Contexto 6](../../assets/originals/7561ae2505e74373df14935e310d6f9ad52346e008abf57f6829221d27785c51.png)
+[Contexto 7](../../assets/originals/8cd3c10f61f6a0bd5273fbb9491ac9eb0f493d838d4521a6aac92a24d31e7470.png)
+[Contexto 8](../../assets/originals/b125513149c97ab05aa29576b44784c6f59b9df20c0aa888b79c288cfab6cb9b.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/f337d81fbea4a0ccac7e48455a55172cbce6879fce213fcd5403c3f96f4da038.png)
+
+```text
+armelys, [2026.12.30 21:24]
+A terceira pergunta
+
+Lana, [2026.12.30 21:24]
+👏
+
+empty, [2026.12.30 21:24]
+na aplicaçao onde diz código de resgate
+
+empty, [2026.12.30 21:24]
+😓
+
+empty, [2026.12.30 21:24]
+[ Foto ]
+
+empty, [2026.12.30 21:24]
+0,03
+
+empty, [2026.12.30 21:24]
+é o código de resgate para ganhar um extra
+
+nunes, [2026.12.30 21:24]
+Obrigado Teodoro
+
+sandrafelix, [2026.12.30 21:24]
+obrigada
+
+Galya, [2026.12.30 21:24]
+0,59
+
+empty, [2026.12.30 21:24]
+0,88
+
+Neusa, [2026.12.30 21:24]
+obrigada theodor
+
+pereira, [2026.12.30 21:24]
+Não consegui
+
+empty, [2026.12.30 21:24]
+Esgotado 😅
+
+Dayana Soares, [2026.12.30 21:24]
+obrigada
+
+empty, [2026.12.30 21:24]
+Mais um retirada ☺️☺️☺️
+
+empty, [2026.12.30 21:24]
+bom ano a todos
+
+renato, [2026.12.30 21:24]
+Arrependimentos graças a Deus não tenho nenhuma mas desejos desejo que corra tudo bem a minha família em 1 lugar e depois desejo viajar o mundo com a minha filha e minha mulher
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b125513149c97ab05aa29576b44784c6f59b9df20c0aa888b79c288cfab6cb9b.png)
+[Contexto 2](../../assets/originals/524255434077a541100c5a9326fe92e9a3e68557bcaf5bbe55d27116abb420e3.png)
+[Contexto 3](../../assets/originals/7ba161f2380cdc0d55a01b4ea85bdeeaea21a38db6736592e004b47154b5497d.png)
+[Contexto 4](../../assets/originals/fa892510baf41f1c1a4fb70a382145ff9fc6070fe09922696cf28538c743a250.png)
+[Contexto 5](../../assets/originals/132a32d107308faa5618ff0b52c7cb24bd0534023e8ff02d99669de78cb7d86d.png)
+[Contexto 6](../../assets/originals/061d0374a5bef8dc76dad6733d683ce5f52fd6195f6274191a3e6b0850ee942f.png)
+[Contexto 7](../../assets/originals/c3acbd2313dbefa3e77ae0a1fc624e58ec823d5d05ca99dfa7b5d37d6ba35dd9.png)
+[Contexto 8](../../assets/originals/f337d81fbea4a0ccac7e48455a55172cbce6879fce213fcd5403c3f96f4da038.png)
+
