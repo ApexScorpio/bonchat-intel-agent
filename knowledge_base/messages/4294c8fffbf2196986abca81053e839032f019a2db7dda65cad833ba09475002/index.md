@@ -8917,3 +8917,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a0111855b66a7272563a91572072f3df9fb9d97afae70bfedb71eaab19bd905.png)
 [Contexto 8](../../assets/originals/6662efd631da6432ff7379ccb57810fe9b5c9be53533dd9c2a5bce1ffe4b8101.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/f9bef0f3754957f7ae475b56ea9e475d5351664b6397fedaba0d116920574596.png)
+
+```text
+Malik, [2026.12.30 18:31]
+[ Foto ]
+
+Margarida, [2026.12.30 18:35]
+[ Foto ]
+
+Margarida, [2026.12.30 18:36]
+Consegui ajudar mais 1 amigo a carregar 100 USDT para experimentar o equipamento T4.
+
+Cláudia, [2026.12.30 18:42]
+[ Foto ]
+
+TIMI, [2026.12.30 18:44]
+[ Vídeo ]
+
+TIMI, [2026.12.30 18:44]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Cláudia, [2026.12.30 18:44]
+Consegui ajudar a minha família a experimentar o equipamento T4. Depois de terminar, completaram a diferença e compraram o equipamento T4, tornando-se parceiros TIMI e ganhando rendimentos na TIMI. Eu também recebi a recompensa da comissão de convite. 😊👍
+
+Cláudia, [2026.12.30 18:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6662efd631da6432ff7379ccb57810fe9b5c9be53533dd9c2a5bce1ffe4b8101.png)
+[Contexto 2](../../assets/originals/b6a8f15d98968af795caa5e723c841f678584dd44d50ed8b6a9db1820ea785fa.png)
+[Contexto 3](../../assets/originals/ed41a5e8d9013ae299e685a616854a1772f0212247640ee61876b1618cd0a60b.png)
+[Contexto 4](../../assets/originals/238764b8aa883304f7b73bcfcaf24d44bf4ab9c789a6cfdb863cdc5690f18b6d.png)
+[Contexto 5](../../assets/originals/b538d63a7813899e293b8c2f4245ae6e26d6b360e44729988a48ec31352b147d.png)
+[Contexto 6](../../assets/originals/dbff4081736c27de208793d9a20aa9d04b8e8c8de27cf37b4e98df62ccd18812.png)
+[Contexto 7](../../assets/originals/eef5eb4932843b3ff1ede42d5f174336ae03a0356f87623130d72e896eecaa4f.png)
+[Contexto 8](../../assets/originals/49f5378795fb604fd39aafc1e37b7538dcfaa7e26f667ceff23f77768a039205.png)
+[Contexto 9](../../assets/originals/f9bef0f3754957f7ae475b56ea9e475d5351664b6397fedaba0d116920574596.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/ba4396e5680c4922fd294a2becf3a961b7383e1b3861a526b3ff74ea4551f67e.png)
+
+```text
+Costa, [2026.12.30 18:23]
+[ Foto ]
+
+Marcia, [2026.12.30 18:30]
+[ Foto ]
+
+Marcia, [2026.12.30 18:30]
+[ Foto ]
+
+Malik, [2026.12.30 18:31]
+[ Foto ]
+
+Margarida, [2026.12.30 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9bef0f3754957f7ae475b56ea9e475d5351664b6397fedaba0d116920574596.png)
+[Contexto 2](../../assets/originals/a6d1eb2d6b59a4c5688be6227b1bea9865b2ccf5f1ca1bbbead7e4a5fef31b20.png)
+[Contexto 3](../../assets/originals/1e39ea034c4c5b7ff2ec0849e4db5e7e083cb67153091c2072fb764ef0a086a8.png)
+[Contexto 4](../../assets/originals/1dcea68bdbcd83b4bcbc328d88216d3b01d9897acea135e3b31586baa0a4a2d8.png)
+[Contexto 5](../../assets/originals/45a4759050d9e433abdf72342448f6f374259e29781a13c3788c510bf5ae8531.png)
+[Contexto 6](../../assets/originals/3e3e718145f97ff15c67faa045c91e54656be8a653202f13cdbc296da0703894.png)
+[Contexto 7](../../assets/originals/0cc114d0e6a13cafd97b82ae5de588821d829f653b647a7d26bb655df4b4936d.png)
+[Contexto 8](../../assets/originals/4ab45ede567411991a4a113945d457afbf44d39e3efa6f76c6c7247b21764836.png)
+[Contexto 9](../../assets/originals/d05c2be37c5f0675390254ecec9e60c292b912d17bc0f3fb7feed16b9fe6183e.png)
+[Contexto 10](../../assets/originals/ba4396e5680c4922fd294a2becf3a961b7383e1b3861a526b3ff74ea4551f67e.png)
+
