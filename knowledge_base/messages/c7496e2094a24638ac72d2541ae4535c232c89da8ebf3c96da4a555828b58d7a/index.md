@@ -3004,3 +3004,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f5a23971c8808915926f0770e2b31ef0009266124cdc8a3eff68ccea08e3cf4.png)
 [Contexto 8](../../assets/originals/79e0f553861ebd91d0dae0156000bd346ab1ca5c1a9e95af2a3df47f8ba83347.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/af5cdb5b22d3a289a0bf5be369f83be2e3426faeb3bdd3ff6146ad583aef2983.png)
+
+```text
+Maria, [2026.12.30 21:25]
+[ Foto ]
+
+heliodoro, [2026.12.30 21:25]
+Obrigado.  Feliz Ano Novo
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore
+
+Marlon, [2026.12.30 21:25]
+[ Foto ]
+
+Tania Martins, [2026.12.30 21:25]
+[ Foto ]
+
+renato, [2026.12.30 21:25]
+Obrigado 🙏
+
+empty, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:25]
+0.52
+
+Elena Marjineanu, [2026.12.30 21:25]
+obrigada
+
+empty, [2026.12.30 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79e0f553861ebd91d0dae0156000bd346ab1ca5c1a9e95af2a3df47f8ba83347.png)
+[Contexto 2](../../assets/originals/e5bf4531cd22a7292c3cdaa096459983e71109140cc89b0554bc08f6306d3da5.png)
+[Contexto 3](../../assets/originals/a89006868ebc269548d8bea2504c14c930839f45712493bb1c3079606b61d7f7.png)
+[Contexto 4](../../assets/originals/d388d7ed5faf9d5f06e65a314404e57f4b930f6162dee042e2ab206f3b1833a9.png)
+[Contexto 5](../../assets/originals/5c9864d2f1efab51422e89385018614f6b88235b6ef945d6935662f1c3303be5.png)
+[Contexto 6](../../assets/originals/7000a2296961263e45dabe62f14adedf68d926147ba0cc0accd1b93a4d809850.png)
+[Contexto 7](../../assets/originals/8a4b763bd9890f4163f82f779bafc0d9686189fb3a484417f19b7282071a4692.png)
+[Contexto 8](../../assets/originals/af5cdb5b22d3a289a0bf5be369f83be2e3426faeb3bdd3ff6146ad583aef2983.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/966a1c714c8747c5c589ec9a00222c2d2e6a44a1e4f50316a8b4b0c1f61ebefa.png)
+
+```text
+MORETTO, [2026.12.30 21:25]
+Valeu Theodore Feliz Ano Novooo
+
+Gabriela Fernandes, [2026.12.30 21:25]
+0,36 obrigada
+
+Ivonice, [2026.12.30 21:25]
+Onde pego meu perfume? 😄
+
+Neusa, [2026.12.30 21:25]
+obrigada
+
+Cleitin, [2026.12.30 21:25]
+obrigado
+
+Lana, [2026.12.30 21:25]
+Ganho 50$
+
+Marcia, [2026.12.30 21:25]
+desejo tem mas possibilidades de ajudar a familia, e tbem agir mas em 2027
+
+empty, [2026.12.30 21:25]
+osgotado
+
+Alexandre Souza - Brasil, [2026.12.30 21:25]
+obrigado
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore!
+
+Santos, [2026.12.30 21:25]
+0.15
+
+Maria, [2026.12.30 21:25]
+[ Foto ]
+
+heliodoro, [2026.12.30 21:25]
+Obrigado.  Feliz Ano Novo
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore
+
+Marlon, [2026.12.30 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9834eab3ecdfc1fd3a8d50c1e14cc7a0c96d32b1a5d0c5dda340c8c8469d9b54.png)
+[Contexto 2](../../assets/originals/7542be51f540d78a13bf3b6354c02476015130aa66c5588bf29aaa4852347439.png)
+[Contexto 3](../../assets/originals/00b116c6ab700ac1231fe9af53fd9d775c7c56b0a2ef9deaee6530b6ea4828db.png)
+[Contexto 4](../../assets/originals/9a2eba12ba6fd4b55d49496da6473d04249071a18a24b6a98d7a72936463a9dc.png)
+[Contexto 5](../../assets/originals/e2b4a06151a227ba2684a52eb53117ef8f299c3b066324819d09305c24eadd5e.png)
+[Contexto 6](../../assets/originals/af034c6ba6f7115a90e68149f814f1d121d5bfb7040afc0b90cd22df8c01e558.png)
+[Contexto 7](../../assets/originals/3bda4a5a0e16eb843fb0f84594122b727848603623632f962bc403494993b941.png)
+[Contexto 8](../../assets/originals/966a1c714c8747c5c589ec9a00222c2d2e6a44a1e4f50316a8b4b0c1f61ebefa.png)
+
