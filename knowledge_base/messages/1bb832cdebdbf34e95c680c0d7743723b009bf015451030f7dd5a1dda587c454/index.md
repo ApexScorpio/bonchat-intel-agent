@@ -995,3 +995,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f345da475d178b5335217731a996c0a0ff53dbb3ba9d1fa4161d700c6441989.png)
 [Contexto 8](../../assets/originals/b93e4d20d26c8a38be28a6669633dfaeb9f6496acf8f071d962f996e50b33735.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/fd0b75c455e973a4b5701ef97353c266c09ad6d249be68022be7d445d2568e89.png)
+
+```text
+Boni, [2026.12.30 21:42]
+[ Arquivo : VID-20261230-WA0181.mp4 ]
+
+empty, [2026.12.30 21:42]
+😓😓😓 🥂🍾
+passa o nr. q faço um mbway
+
+Monteiro, [2026.12.30 21:44]
+Um excelente ✨ 2027 
+✨ a todos!
+
+Ivonice, [2026.12.30 21:44]
+👏👏
+
+jesus, [2026.12.30 21:44]
+sou novo por aqui ainda tenho muito que aprender 
+vou tentar dar o meu melhor
+
+empty, [2026.12.30 21:44]
+sim, mas questionei sobre o 31/12 antecipado 😜
+
+Andrea Bispo, [2026.12.30 21:46]
+Para mim já estamos em 2027.💪🤣
+
+empty, [2026.12.30 21:46]
+quanto mais participar nas reuniões mais vsis adquirir conteúdo e muita, muita motivação e inspiração. Aqui se faz dinheiro e boas amizades. 🙌
+
+empty, [2026.12.30 21:47]
+[ Foto ]
+
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf06cebad7d64b18445c940de04c4de003233a03a848e4155a5d9df555b2cb9f.png)
+[Contexto 2](../../assets/originals/2eed04f268deeaa5424763de8fbcea98025e21a7eb3f986aa03165526079179a.png)
+[Contexto 3](../../assets/originals/64026cdcf93ca61904f8e36df5fa64a63feb8fd2c493d5e57a5f313913819c90.png)
+[Contexto 4](../../assets/originals/101c822ff099fb0afa4e40d0b6984a5d0fe5f137ecd8696389656db5a3e15fdb.png)
+[Contexto 5](../../assets/originals/d5dc29ce2d161dcabcfe2c28b195a85863ca1ca5f083115520f2bd4edcba190f.png)
+[Contexto 6](../../assets/originals/69a70f5524cf5b1be1bbd75b2df5a631605c574a8c0de5db2a44d489b508986b.png)
+[Contexto 7](../../assets/originals/24bc5a7fcaa03f3716b8d4f16d3aa0d2ef2e00f31414154c1d40d6a9ee701b97.png)
+[Contexto 8](../../assets/originals/fd0b75c455e973a4b5701ef97353c266c09ad6d249be68022be7d445d2568e89.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/efa27b2d5185c5235b790172b8e2abfa1e2ffe94ad4e5a30083a21fd12cd7a8c.png)
+
+```text
+jesus, [2026.12.30 21:40]
+obrigada por ter respondido 
+mas parece que já expirou 😞
+
+Nilza Batista, [2026.12.30 21:40]
+bom ano a todos
+
+Andrea Bispo, [2026.12.30 21:40]
+🤣🤣🤣Para mim também esgotou. 🤗
+
+empty, [2026.12.30 21:41]
+[ Foto ]
+
+Carlos Fernandes, [2026.12.30 21:41]
+0,29
+
+Andrea Bispo, [2026.12.30 21:41]
+O código resgate. 🤗
+
+Boni, [2026.12.30 21:42]
+[ Arquivo : VID-20261230-WA0181.mp4 ]
+
+empty, [2026.12.30 21:42]
+😓😓😓 🥂🍾
+passa o nr. q faço um mbway
+
+Monteiro, [2026.12.30 21:44]
+Um excelente ✨ 2027 
+✨ a todos!
+
+Ivonice, [2026.12.30 21:44]
+👏👏
+
+jesus, [2026.12.30 21:44]
+sou novo por aqui ainda tenho muito que aprender 
+vou tentar dar o meu melhor
+
+empty, [2026.12.30 21:44]
+sim, mas questionei sobre o 31/12 antecipado 😜
+
+Andrea Bispo, [2026.12.30 21:46]
+Para mim já estamos em 2027.💪🤣
+
+empty, [2026.12.30 21:46]
+quanto mais participar nas reuniões mais vsis adquirir conteúdo e muita, muita motivação e inspiração. Aqui se faz dinheiro e boas amizades. 🙌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd0b75c455e973a4b5701ef97353c266c09ad6d249be68022be7d445d2568e89.png)
+[Contexto 2](../../assets/originals/d6ba66eff6b1ec18893c1444881bf806c3468c5a775ac5371d8bdc66a4316142.png)
+[Contexto 3](../../assets/originals/6076add26f8ae50c98dd1a85c7cafdc3a107425517c5f3aaeee9d3ac49f3f287.png)
+[Contexto 4](../../assets/originals/ac3ef79baf39f7efe32fb97c614a49bcac4e7761cf9179dd5e99b32e4154376f.png)
+[Contexto 5](../../assets/originals/0fa8e50a78639f0574fefa4dca4e014681992ce337b085449f3567beb214b791.png)
+[Contexto 6](../../assets/originals/09f29580d5b32de74562d3713171e04a0f07ba5c5784f651cf86974d1f4ca5a6.png)
+[Contexto 7](../../assets/originals/c866c5e2fd9d51a445564d18731426a3487b449b4afc0cfda95c8a36b4ab7353.png)
+[Contexto 8](../../assets/originals/efa27b2d5185c5235b790172b8e2abfa1e2ffe94ad4e5a30083a21fd12cd7a8c.png)
+
