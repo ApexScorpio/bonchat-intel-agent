@@ -8617,3 +8617,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2626d6e0059b13bd76f27eef01d030cf14c897db91a7c1b3d7c74210be85189a.png)
 [Contexto 8](../../assets/originals/708a71b3d23e0faa87d197df522ee239edd1a25f42b0f2c1276405f54a2f7398.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/00cfbc2a9425f33eaf66cfacd28ecd53408c8f666d05cd0cecd281089244fb0b.png)
+
+```text
+Santana, [2026.12.30 19:11]
+[ Foto ]
+
+Santana, [2026.12.30 19:11]
+levantamento timi mall concluido
+
+Santos, [2026.12.30 19:11]
+Código de agora alguém tem?
+
+Ailine, [2026.12.30 19:11]
+ainda nao
+
+Santana, [2026.12.30 19:12]
+ainda não saiu, grupo 08 está em reunião.
+
+Martim, [2026.12.30 19:14]
+boa noite
+
+mary, [2026.12.30 19:17]
+Olá, boa noite, bênçãos. Alguém sabe o código da noite?
+
+sandro, [2026.12.30 19:17]
+Qual é o código
+
+Carlos H Seixas, [2026.12.30 19:18]
+Boa Noite
+
+pereira, [2026.12.30 19:18]
+Mais um levantamento semanal recebido com sucesso! 😊
+
+450 USDC recebidos na minha conta, no dia 29/12.
+
+A terminar o ano com mais um levantamento concluído. Feliz Ano Novo a todos! 🎉🥂
+
+pereira, [2026.12.30 19:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/708a71b3d23e0faa87d197df522ee239edd1a25f42b0f2c1276405f54a2f7398.png)
+[Contexto 2](../../assets/originals/e63da06739b946c32874803f768ff954cc7566251cbc2458bacc10a1c289ef90.png)
+[Contexto 3](../../assets/originals/3838bf6c3cbf31b8f06b6e511814fc747423dc29b109a79ec8909096dc478a89.png)
+[Contexto 4](../../assets/originals/72b2ac323b3398e34aeef48096d4f1163463ca3c331fec71d2ce25e6a0c72fbd.png)
+[Contexto 5](../../assets/originals/4da12482cdb0d9515266feb0ec62aff99ef5ad86b25ef04196469b4d99951546.png)
+[Contexto 6](../../assets/originals/324f4e504795db4d61986338b4e8b4e0dfda858d3d46df1ebd4645585cffbdfd.png)
+[Contexto 7](../../assets/originals/6593f5c98f7b2f5dc1148ae6bf3a1cc76f468fa06bcf5016d115b468690c65ac.png)
+[Contexto 8](../../assets/originals/00cfbc2a9425f33eaf66cfacd28ecd53408c8f666d05cd0cecd281089244fb0b.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/22cfd58ee561ba8c44851eec682154839f50d91973f427336109ce225a4c1d65.png)
+
+```text
+Jeferson, [2026.12.30 19:08]
+[ Arquivo : Recording_20261230_141355.mp4 ]
+
+Jeferson, [2026.12.30 19:08]
+mais um levantamento feito com sucesso TiMI
+
+Catarina, [2026.12.30 19:09]
+[ Foto ]
+
+kabama, [2026.12.30 19:09]
+Alguêm tem o codigo por favor
+
+Catarina, [2026.12.30 19:09]
+Consegui ajudar o meu amigo a carregar o valor e ele está pronto para experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+raquel, [2026.12.30 19:10]
+Qual é o código ???
+
+kabama, [2026.12.30 19:10]
+A q horas é a reunião?
+
+Santana, [2026.12.30 19:11]
+[ Foto ]
+
+Santana, [2026.12.30 19:11]
+levantamento timi mall concluido
+
+Santos, [2026.12.30 19:11]
+Código de agora alguém tem?
+
+Ailine, [2026.12.30 19:11]
+ainda nao
+
+Santana, [2026.12.30 19:12]
+ainda não saiu, grupo 08 está em reunião.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef21da8c82b251bdb939d0734f8cec005202e64836a54e4b6d6aa58df7eb8c31.png)
+[Contexto 2](../../assets/originals/f20b2e8a4a968538fc9c1560f0523bc4c25abda94d8317cd2d4a512eae1e5cd6.png)
+[Contexto 3](../../assets/originals/e4f2e1cac69a1c0661ed00be058d6b1ab79dec1f8dcebe4f204c56456b25cb9a.png)
+[Contexto 4](../../assets/originals/0c5ee171277b54e171271156d0d97daa203ae8afa747da7eec7e783cfe6655ff.png)
+[Contexto 5](../../assets/originals/334d73e115c0e2e9005ad5ee2ee302cb9865f47c5948dbaf53463a4fa9037636.png)
+[Contexto 6](../../assets/originals/d7cecb642a958ce6b4b8205ce9c34f668486c78bb28b0c2839fb034cdfe6b067.png)
+[Contexto 7](../../assets/originals/4c6cba676316e36eae8bbfc8afec4e8ec0ad23c2e68880d9630da8e6df7ea310.png)
+[Contexto 8](../../assets/originals/22cfd58ee561ba8c44851eec682154839f50d91973f427336109ce225a4c1d65.png)
+
