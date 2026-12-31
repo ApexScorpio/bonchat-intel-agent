@@ -9415,3 +9415,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f31031913ae8f4e245dce34a0b9bab2d0fbb1563adce4390b1c84cd4136f6de7.png)
 [Contexto 8](../../assets/originals/dc1a5ebb4eae10238a2c081d2271c676716de72f789ebcb526b8b3878c28e079.png)
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/ba6acf35c14604e6e84dbdf48476f9cb0b6c8c1e5a221afb6cafe8f851d72708.png)
+
+```text
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:30]
+Sou a Constança e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 325 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Benedita, [2026.12.30 17:32]
+[ Foto ]
+
+TIMI, [2026.12.30 17:32]
+[ Vídeo ]
+
+TIMI, [2026.12.30 17:32]
+🎉🎉🎉O agente Paulo, do Brasil, partilha contigo que já levantou um total de 10000 USDT desde que se juntou à TIMI.
+
+Benedita, [2026.12.30 17:33]
+Consegui carregar 100 USDT na conta TIMI do meu amigo para ele experimentar o equipamento T4 durante 3 dias.
+
+Miguel, [2026.12.30 17:38]
+[ Foto ]
+
+Miguel, [2026.12.30 17:38]
+Pagamento da t6 recebido
+
+TIMI, [2026.12.30 17:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc1a5ebb4eae10238a2c081d2271c676716de72f789ebcb526b8b3878c28e079.png)
+[Contexto 2](../../assets/originals/2b58a6b1bc2bb2a84006cedc4d4fd10e6793481a98fd9c7d068c175e14bf7c17.png)
+[Contexto 3](../../assets/originals/19040996603cf8db36a6b6942e4fed48edc9e185b25916b79668df40e4ba5bbd.png)
+[Contexto 4](../../assets/originals/0fe8bcf128cabb93f4dc12b7d8460fcdd70b4cb93433d2f414d1a5714b482d05.png)
+[Contexto 5](../../assets/originals/be1189fa0735a5f86401552942f06e1985047965b352f4c4c41b32af5f17127e.png)
+[Contexto 6](../../assets/originals/272f69d8c0b5f78a1fbc284e1e9ccdfcd1a6113f80224fd966d6d9d25dde9282.png)
+[Contexto 7](../../assets/originals/6fb71adfb366f01e275c3ba6a56f84afa32de770ee1c990cbcdceb02fae59bbf.png)
+[Contexto 8](../../assets/originals/ba6acf35c14604e6e84dbdf48476f9cb0b6c8c1e5a221afb6cafe8f851d72708.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/f5aa23c7aa0b2b1282db13f60b4db23d3678ac7a91a615a314a1d374110f1905.png)
+
+```text
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:30]
+Sou a Constança e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 100 USDT, recompensa de recomendação em dobro
+📈 Recompensas acumuladas de hoje: 325 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Benedita, [2026.12.30 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba6acf35c14604e6e84dbdf48476f9cb0b6c8c1e5a221afb6cafe8f851d72708.png)
+[Contexto 2](../../assets/originals/6d5bc858cc593846a9b5947a3bcc9b081685e806e4cba81005ca795a617b5db4.png)
+[Contexto 3](../../assets/originals/f29ceb8500c4b06377cce5b204b977fcbd0463c45aeacb6b11fbb8ba8fcf2d80.png)
+[Contexto 4](../../assets/originals/8d02cc4c7e091c74c2a7f3058c5a9f2a3a17fa96944ecb07df3f1bb6ed0b741b.png)
+[Contexto 5](../../assets/originals/a5257d18de26870be9ab1c28caae769c0fd7dae8ddd023c7da793891cce2ca73.png)
+[Contexto 6](../../assets/originals/18dd84cce1f2a45eb3a478da37c34fb5355f53fba8c502a7f26b039f666ab8b7.png)
+[Contexto 7](../../assets/originals/537fc032cdec928a0957c1b9670ef672c9ef9e613b0cf01dcac432f805f1342b.png)
+[Contexto 8](../../assets/originals/f5aa23c7aa0b2b1282db13f60b4db23d3678ac7a91a615a314a1d374110f1905.png)
+
