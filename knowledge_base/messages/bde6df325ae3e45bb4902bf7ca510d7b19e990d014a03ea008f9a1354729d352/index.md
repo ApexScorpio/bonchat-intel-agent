@@ -6439,3 +6439,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a7a91a7851db011067e2d699b607ecfd469d0ec3ca41769b690d0b8e19441a5d.png)
 [Contexto 8](../../assets/originals/84ca99f56553e2439c8ea9da2854724e31d54c7e2df7b5a2609563c263d6ad82.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/52d63b87e954a51139c21b8d7dab39cda11b7bfe4153bcfe293557ee6cd8b101.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:33]
+[ Foto ]
+
+Lurdes, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paula Marques, [2026.12.30 21:33]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ana Paula, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Zânia, [2026.12.30 21:33]
+[ Foto ]
+
+Diana, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+914136755, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+santos, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+mariocosta, [2026.12.30 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84ca99f56553e2439c8ea9da2854724e31d54c7e2df7b5a2609563c263d6ad82.png)
+[Contexto 2](../../assets/originals/7416bf3d3689389fc1eeacd82a77b26766fb8e38b6828fb39eed6c55ecd1c504.png)
+[Contexto 3](../../assets/originals/1099ee53c7d73cece21dc4d50171feba2eb3116034129cc905d04355747a22ad.png)
+[Contexto 4](../../assets/originals/0fc5664108480752f0295b431d96f68924c4283954714e9b37bebb8637f9b4c4.png)
+[Contexto 5](../../assets/originals/bf3ed55ebd37b5f24aba4e78ef56780fb0b4e8c6913816a28eb51a4114be0452.png)
+[Contexto 6](../../assets/originals/487d649bbc4f2bda7aa936ed283970cbf11b33e17c40c41f6399d65bc5e31464.png)
+[Contexto 7](../../assets/originals/4664d4b12748e61e28e2cd3fe033d93242a6790555ee3e2cb3ecc0a93416f2ad.png)
+[Contexto 8](../../assets/originals/52d63b87e954a51139c21b8d7dab39cda11b7bfe4153bcfe293557ee6cd8b101.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/382f50faa7cc374fc020469b3c368e2dd1f02853f0b2bbe888e4c63cc5fe74f6.png)
+
+```text
+Davidsilva, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Aline, [2026.12.30 21:33]
+[ Foto ]
+
+Leituga, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:33]
+[ Foto ]
+
+Lurdes, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Paula Marques, [2026.12.30 21:33]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Ana Paula, [2026.12.30 21:33]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Zânia, [2026.12.30 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0db09b813606939784099230c874e7fd9cd984ccaab84b9363758a3563dea722.png)
+[Contexto 2](../../assets/originals/fd4fce7c5fc3c23eea20d3a83a1edfc643ebbf1f7c6424d3ef41fb4557c42df4.png)
+[Contexto 3](../../assets/originals/4bf8fcdf6588103663ff9ed870d47efa363dab31b06734ad3cb662a667aa3662.png)
+[Contexto 4](../../assets/originals/1639f860a4cabb056e72d7be3286c5f7b559cafd0993c7b17f74de397135b8c9.png)
+[Contexto 5](../../assets/originals/cea95e289aeca833e838ec24c53b3d022ec010385da89cb7b2c844a92ba82d77.png)
+[Contexto 6](../../assets/originals/5943b29b428ee1dc485bcfd19cf462e9a3224f284d5a63e1a8c2cd035de7a1f5.png)
+[Contexto 7](../../assets/originals/7f348acc168f946aed02d8c32d34d9e5c48eeadf69156bc720a7323fa63fcfa9.png)
+[Contexto 8](../../assets/originals/382f50faa7cc374fc020469b3c368e2dd1f02853f0b2bbe888e4c63cc5fe74f6.png)
+
