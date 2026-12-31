@@ -805,3 +805,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c533dbe5ef66806dd29d719f28aa2ce57ec8c12d3f14281997728b510b989852.png)
 [Contexto 8](../../assets/originals/693c76cb97cbfdf2ac8883a8bc914b71bf0896869cef5b631bfcb135430093ef.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e3e1b5279c0f9e06489df55d7f154b9acd9eced1872484d9f7df91efe5e7a483.png)
+
+```text
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+Odália, [2026.12.30 21:50]
+Olá boa noite a todos
+
+empty, [2026.12.30 21:51]
+[ Foto ]
+
+Oliveira, [2026.12.30 21:51]
+[ Foto ]
+
+empty, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5fe8e4ae24f48544f950d633a66eb981d59a1f3f1dff5e4e9efe595d95ef0da3.png)
+[Contexto 2](../../assets/originals/7a04ff3e9b5176ca7bca085a22c1a623e529ba141f4a7707aeda702365155ba7.png)
+[Contexto 3](../../assets/originals/183dae2afeb48e72e486e7e7bdecfe9a5e5b0782d46aba28e3aae3fb54dfec33.png)
+[Contexto 4](../../assets/originals/97d54e2811f174bd693ccd2725de856c770e6ebde35940ee210a5e39a9190118.png)
+[Contexto 5](../../assets/originals/49b532ef3075727342ee240d9561898338c93707ed88fa29adc32c040a51a033.png)
+[Contexto 6](../../assets/originals/54317cecc39f8c27a8347d1ee3065e6d4d2638974c509d9f0e658a8ceb63951f.png)
+[Contexto 7](../../assets/originals/7e47ff12000cfb78336f0a52c29880deb76a5ea11911243972ccc10f20ce6b8c.png)
+[Contexto 8](../../assets/originals/c6ecd980f78c7435486aec4a8560729dda367414fe39af21fe893bc5e7e7e0d3.png)
+[Contexto 9](../../assets/originals/e3e1b5279c0f9e06489df55d7f154b9acd9eced1872484d9f7df91efe5e7a483.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a029987b48c6441082f1aa8f790145c921339cdbcffd85dbf52304837694db5b.png)
+
+```text
+Rafael, [2026.12.30 21:48]
+[ Foto ]
+
+empty, [2026.12.30 21:48]
+eu ainda quero confirmar amanhã uma L1 e um lojista hiper ocupado nesses dias de Natal. 🤷‍♂️🤦‍♂️
+
+jesus, [2026.12.30 21:48]
+é isso mesmo, obrigada pelo conselho vou tentar estar sempre presente
+
+empty, [2026.12.30 21:48]
+[ Foto ]
+
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+Odália, [2026.12.30 21:50]
+Olá boa noite a todos
+
+empty, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3e1b5279c0f9e06489df55d7f154b9acd9eced1872484d9f7df91efe5e7a483.png)
+[Contexto 2](../../assets/originals/535fa2d99fc5ce2b39ed01264781f80bfa11311631f632266e4d12130047e027.png)
+[Contexto 3](../../assets/originals/341df849a4226b1ffd4add75e59bd442c79090de8b9622337b030a15beca8d23.png)
+[Contexto 4](../../assets/originals/b618315b3929ed2024f72733d8fb3cf58ab3551b6030c767f5e1057b321f4718.png)
+[Contexto 5](../../assets/originals/0673a97440a1b23b18bbc1bd59175db5aeb2b2c7ed7875503fc4302781a60250.png)
+[Contexto 6](../../assets/originals/237fee7bb855721eaa9c7df2f24ab0b70c997b801407dd35d1fd868fcb6aee80.png)
+[Contexto 7](../../assets/originals/fa385360456bd29faa4c19696fe14e9e44ed34592fee595ed04703a20ced14b2.png)
+[Contexto 8](../../assets/originals/a029987b48c6441082f1aa8f790145c921339cdbcffd85dbf52304837694db5b.png)
+
