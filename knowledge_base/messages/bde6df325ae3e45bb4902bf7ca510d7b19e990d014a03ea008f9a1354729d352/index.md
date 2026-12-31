@@ -3461,3 +3461,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4060af803cced9157bb4b6273dc58973a9828dd10d689011ed7ccf60bc081f2c.png)
 [Contexto 8](../../assets/originals/3099b004e7884145c2705701a273457e04366ac905f76190d4e56ff29f1351e3.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/55b789854777fff9a053ff36c312ab0b09afc172cccb185afcacd7b22cd080f1.png)
+
+```text
+Amélia, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Daniel Pinto, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sonia, [2026.12.30 21:42]
+Melhor gestor Theodore.
+
+CelinaG, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso 💚💚💚
+
+Elaine, [2026.12.30 21:43]
+Faço parte da equipa de James vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Natércia, [2026.12.30 21:43]
+Faço parte da equipa do Theodore . Feliz Ano Novo
+
+Jalo, [2026.12.30 21:43]
+Meu gestor Alexey
+
+Victória Alves ✨, [2026.12.30 21:43]
+[ Foto ]
+
+Campos, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Joaquim Jose, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Amélia, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso. 🤗
+
+Nando, [2026.12.30 21:43]
+faço parte da equipe do jemes e Jennifer obrigado a vcs dois
+
+ira, [2026.12.30 21:43]
+faço parte da equipe do James Vick...estaremos mais fortes em 2027
+
+Pri, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. 
+Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e15036982ee63fe01af9b073906816729e8c9f1f0c313b7d51dc68efca80f1c6.png)
+[Contexto 2](../../assets/originals/357405a583368217e18882982e2413ca5b4204b49d57b25e3539803964e2cfab.png)
+[Contexto 3](../../assets/originals/c00f6fd3bd60bfb0af4403f19f774789ac548ab837397dc02fc89bf3215cb20a.png)
+[Contexto 4](../../assets/originals/02ac6130689baa4c350cf89cf5ca98431f34babdc85c2d466bf84ca247ec20ca.png)
+[Contexto 5](../../assets/originals/0788bf55a42e6ca153f859e63583fbb1977d91e605b3302a1015dabbf1afe3af.png)
+[Contexto 6](../../assets/originals/9cc7c50b861831630282ae89576cd7c89a175816fefc581024964685f3bcc5ea.png)
+[Contexto 7](../../assets/originals/7a82c5c41c93c6bf21b6fb7046cba7d54f607225af5d27235cbd97f898d4a35d.png)
+[Contexto 8](../../assets/originals/55b789854777fff9a053ff36c312ab0b09afc172cccb185afcacd7b22cd080f1.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/e6ae489e9bbab36401e54c8ab3cb1c2b4beac24e7d48f7f972d34857bdbbdbe1.png)
+
+```text
+Victória Alves ✨, [2026.12.30 21:42]
+[ Foto ]
+
+Elaine, [2026.12.30 21:42]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+PROSPERA, [2026.12.30 21:42]
+Faço parte da equipe James vick
+
+Eduardo, [2026.12.30 21:42]
+[ Foto ]
+
+Amélia, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Melhor gestor de todos 🚀
+
+Daniel Pinto, [2026.12.30 21:42]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Sonia, [2026.12.30 21:42]
+Melhor gestor Theodore.
+
+CelinaG, [2026.12.30 21:43]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso 💚💚💚
+
+Elaine, [2026.12.30 21:43]
+Faço parte da equipa de James vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Natércia, [2026.12.30 21:43]
+Faço parte da equipa do Theodore . Feliz Ano Novo
+
+Jalo, [2026.12.30 21:43]
+Meu gestor Alexey
+
+Victória Alves ✨, [2026.12.30 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55b789854777fff9a053ff36c312ab0b09afc172cccb185afcacd7b22cd080f1.png)
+[Contexto 2](../../assets/originals/2f1bf767f7cc8fa192fcda7cbc223ced023d530875c7fb15f5164346bc1f5bf2.png)
+[Contexto 3](../../assets/originals/71d61f5d1a043be91d70d60c84a9e12c01f8a605d46a98f19e1ff4bf4547e6e5.png)
+[Contexto 4](../../assets/originals/e549aa94d2a40941331b8836d0065e9c7103a6aef820e77994e1c85d602ee902.png)
+[Contexto 5](../../assets/originals/5737d687ec287867eb73b9ae11a6885989c879fd64575dd80391dc81ec7d943e.png)
+[Contexto 6](../../assets/originals/cded31e408742f92783da16c3358b38498522bf3adfc23f8aba84d1256c15903.png)
+[Contexto 7](../../assets/originals/1d000f1a7300051fbe3372e76c8ff13a9208cfff38ddcc1571a4da485632d5b3.png)
+[Contexto 8](../../assets/originals/e6ae489e9bbab36401e54c8ab3cb1c2b4beac24e7d48f7f972d34857bdbbdbe1.png)
+
