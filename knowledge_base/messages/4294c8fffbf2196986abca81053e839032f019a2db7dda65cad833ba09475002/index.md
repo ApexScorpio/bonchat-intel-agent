@@ -12049,3 +12049,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f93d4dc1f28a0f27bdef131b9f92d035596ebf3668bc7a857ee0431021920ee.png)
 [Contexto 8](../../assets/originals/30484e2f47c2449f4824df5ee20739e0a8798c1b2ebb0d1802b5eb3e20d627e3.png)
 
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/c8ed1840e1f8ba77ce0538b017ca8dfdb1d267b3fcfecaf841232c1d76aaa6f0.png)
+
+```text
+Denis Cabral, [2026.12.30 11:14]
+2026 está quase a chegar ao fim. Aproveitem bem este último tempo e fechem o ano com um resultado de que se possam orgulhar
+
+Denis Cabral, [2026.12.30 11:14]
+No ano novo, continuamos todos a trabalhar juntos! Obrigado a todos!
+
+Denis Cabral, [2026.12.30 11:15]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 11:15]
+[ Foto ]
+
+TIMI, [2026.12.30 11:16]
+[ Vídeo ]
+
+TIMI, [2026.12.30 11:16]
+🔥🔥🔥 Parabéns à agente Ivana, do Brasil! Concluiu com sucesso o desafio de equipa e recebeu do gestor James Vick a recompensa de um iPhone 18! 📱🎁
+
+🌟 Esperamos que todos sigam o exemplo da Ivana, participem ativamente nas atividades de equipa, aprendam de forma proativa, melhorem as suas capacidades e liderem a equipa a crescer em conjunto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b45da8d7e2868ca2813e12c7857015868e6fcca1aa02d3fe6d9eebeefce35cf.png)
+[Contexto 2](../../assets/originals/29a91c4256a0098ce7f165a8025c2b8308186a7b22249e5a4db07eca2beff4f5.png)
+[Contexto 3](../../assets/originals/27984fb22eeebf0e6d2d03533fc5790e0a4189264c85013fd9bd4cc8071cd29d.png)
+[Contexto 4](../../assets/originals/54ac5a4d0c567644024b79a03b08a5110cbb772ce3c28c5647f2eb92f88d9c41.png)
+[Contexto 5](../../assets/originals/4eefacfb7d016205d50e0fb3c4c194bb981200e901c2a096a751dd2ad9299bca.png)
+[Contexto 6](../../assets/originals/34a93decc9f58d5d3d60840ce46d265f70613d622365f8ebf40737020098b208.png)
+[Contexto 7](../../assets/originals/3f99747364a1a5b93fa76df673a87989efd2afd11e1838dd969cd727bc11212c.png)
+[Contexto 8](../../assets/originals/c8ed1840e1f8ba77ce0538b017ca8dfdb1d267b3fcfecaf841232c1d76aaa6f0.png)
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/e58ebd83290b215db7f63271eca14794191f4a49680e491ebeba1fc1bcee71f1.png)
+
+```text
+Denis Cabral, [2026.12.30 11:14]
+O Natal acabou de passar e o Ano Novo está quase a chegar. É uma boa altura para conviver. Podem convidar amigos, colegas ou pessoas próximas que tenham interesse para uma refeição, falar do que tem corrido bem e partilhar como está a evoluir a TIMI
+
+Denis Cabral, [2026.12.30 11:14]
+Estas refeições também podem ser combinadas antecipadamente com o gestor, para envolver mais parceiros
+
+Denis Cabral, [2026.12.30 11:14]
+Uma equipa não precisa só de crescer, precisa também de confiança e de convívio entre as pessoas
+
+Denis Cabral, [2026.12.30 11:14]
+Por fim, peço que avisem uns aos outros: amanhã à noite há a reunião de fim de ano de 2026 com o diretor-geral Jonathan. Preparem-se com antecedência
+
+Denis Cabral, [2026.12.30 11:14]
+A reunião não serve só para ouvir o que a empresa tem para dizer. O mais importante é perceber para onde vamos na próxima fase e pôr em prática, com ações concretas, os objetivos definidos na reunião.
+
+Denis Cabral, [2026.12.30 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.30 11:14]
+2026 está quase a chegar ao fim. Aproveitem bem este último tempo e fechem o ano com um resultado de que se possam orgulhar
+
+Denis Cabral, [2026.12.30 11:14]
+No ano novo, continuamos todos a trabalhar juntos! Obrigado a todos!
+
+Denis Cabral, [2026.12.30 11:15]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.30 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8ed1840e1f8ba77ce0538b017ca8dfdb1d267b3fcfecaf841232c1d76aaa6f0.png)
+[Contexto 2](../../assets/originals/ebb79a771dfe697cc3cf9c3789c4dc1d66c46efa296ef55ae75d27a74389f99f.png)
+[Contexto 3](../../assets/originals/f1b9d494fa16bade8dce94710b7e49b9ad33145bb1bde7f767221af2db35176f.png)
+[Contexto 4](../../assets/originals/04d5b30fdf6c16ec26be7b805f72efa3420c81c8563f17eead9023901245dedd.png)
+[Contexto 5](../../assets/originals/9233d7ab09e1d99fc6e13fc9db3a54c5de97f3bccdbc761546af63e755ce4673.png)
+[Contexto 6](../../assets/originals/dcfc997e6f54a32816894804c2d3a1d0c8bc9a3adb0556a68de2f0ca1da66bb8.png)
+[Contexto 7](../../assets/originals/5c6149a0662dec35a99bac4a497802e6e01655fdafd79238a9de28f866b60042.png)
+[Contexto 8](../../assets/originals/e58ebd83290b215db7f63271eca14794191f4a49680e491ebeba1fc1bcee71f1.png)
+
