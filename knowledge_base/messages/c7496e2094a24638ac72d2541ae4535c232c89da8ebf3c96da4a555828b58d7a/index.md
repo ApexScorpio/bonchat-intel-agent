@@ -1975,3 +1975,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5753b90097a4e8eaf966b77a0db5ff7537aba7b4211058e9af51ba1cdd142c8d.png)
 [Contexto 8](../../assets/originals/e533aee2073d1c24fc2ca74e29594f76fc9c9ecbca25cd1187851fac58fe165f.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/005296875d219bbde96d3b08638ec79e1a958e0c49d821ace1cfed97ade9d6f2.png)
+
+```text
+silva, [2026.12.30 21:29]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:29]
+Feliz ano novo 🎆
+
+Alexandra, [2026.12.30 21:29]
+Grata Theodore pela reuniõe de hoje ! Obrigada pelo Altruísmo
+
+SERGIOSILVA, [2026.12.30 21:29]
+Bom ano a todos 💪💪💪💪
+
+empty, [2026.12.30 21:29]
+Boas noites a todos parceiros Timi
+
+Agnalda, [2026.12.30 21:29]
+Feliz ano novo parceiros
+
+Ivonice, [2026.12.30 21:29]
+Feliz Ano Novo a todos!!
+
+Lucaspedro, [2026.12.30 21:29]
+Boa noite
+
+Gonçalo, [2026.12.30 21:29]
+Muito obrigado pela reunião
+
+empty, [2026.12.30 21:29]
+[ Foto ]
+
+Lana, [2026.12.30 21:29]
+🥰
+
+jesus, [2026.12.30 21:29]
+boa noite qual é o código?
+
+empty, [2026.12.30 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e533aee2073d1c24fc2ca74e29594f76fc9c9ecbca25cd1187851fac58fe165f.png)
+[Contexto 2](../../assets/originals/ff4f47fa592e1ffaa7869d981b008bc429416bb9258dc66ba2f6ac2354b268f8.png)
+[Contexto 3](../../assets/originals/7f8c4594add5ed42bcad46173261d9df2f48a7155b58de3e981dcaefe18250c8.png)
+[Contexto 4](../../assets/originals/493f34332748388e0724125d597e0399d43980d6e52d1c54cc64481559f89183.png)
+[Contexto 5](../../assets/originals/a5ab4441943d34c585e365eff604f39cfae8e9477ba35a5cf913703e9caf674b.png)
+[Contexto 6](../../assets/originals/d1d634b5b4da057197a6d63b06aef2306fe8edc87ec90e9b555868edc5a864cf.png)
+[Contexto 7](../../assets/originals/f7b30a09f9884b0b4aab73c6186a30fde95b6e2bbde1df51e55f04ba31bb444a.png)
+[Contexto 8](../../assets/originals/005296875d219bbde96d3b08638ec79e1a958e0c49d821ace1cfed97ade9d6f2.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/cc5ac1f5f60b242ece2e3f70a3a0b784864dc155bdaa6bb72d1df480a7b5f0b3.png)
+
+```text
+SERGIOSILVA, [2026.12.30 21:29]
+[ Foto ]
+
+empty, [2026.12.30 21:29]
+feliz ano novo
+
+carlos bastos, [2026.12.30 21:29]
+boa noite pessoal
+
+empty, [2026.12.30 21:29]
+Feliz Ano Novo a todos, muitas bênçãos.
+
+Alexandra Salvador, [2026.12.30 21:29]
+[ Foto ]
+
+Alis, [2026.12.30 21:29]
+Feliz fim de ano e ano novo para todos 🎉🎊🎂🎁🎉🥳
+
+silva, [2026.12.30 21:29]
+Obrigado Theodore pela reunião  , feliz ano novo
+
+empty, [2026.12.30 21:29]
+Feliz ano novo 🎆
+
+Alexandra, [2026.12.30 21:29]
+Grata Theodore pela reuniõe de hoje ! Obrigada pelo Altruísmo
+
+SERGIOSILVA, [2026.12.30 21:29]
+Bom ano a todos 💪💪💪💪
+
+empty, [2026.12.30 21:29]
+Boas noites a todos parceiros Timi
+
+Agnalda, [2026.12.30 21:29]
+Feliz ano novo parceiros
+
+Ivonice, [2026.12.30 21:29]
+Feliz Ano Novo a todos!!
+
+Lucaspedro, [2026.12.30 21:29]
+Boa noite
+
+Gonçalo, [2026.12.30 21:29]
+Muito obrigado pela reunião
+
+empty, [2026.12.30 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/005296875d219bbde96d3b08638ec79e1a958e0c49d821ace1cfed97ade9d6f2.png)
+[Contexto 2](../../assets/originals/920d47bd696094cc7273dad24a38a559536443fc5641fc7d31e56ffde9e012df.png)
+[Contexto 3](../../assets/originals/c325b13e3a162b7c07c1a5a49b026e2c5e2ee1d3dd08057f669711437488ae6b.png)
+[Contexto 4](../../assets/originals/affa92520c06956fa04cc67a1d65f8a6521cada4fd8eade129f54e4efeaaf5d6.png)
+[Contexto 5](../../assets/originals/07f02f0c8388455e918cded5e486ff54b5bdf97e0c586eabccf9ac450e516dcb.png)
+[Contexto 6](../../assets/originals/1bb19e3d452fe4ccc70a70d74211659afe371f09d4b188490812c5216426dd8e.png)
+[Contexto 7](../../assets/originals/14d237ce202e8e0d25566dd222a04ec9b3be7fd6a5a5f5b18755d79025cca328.png)
+[Contexto 8](../../assets/originals/cc5ac1f5f60b242ece2e3f70a3a0b784864dc155bdaa6bb72d1df480a7b5f0b3.png)
+
