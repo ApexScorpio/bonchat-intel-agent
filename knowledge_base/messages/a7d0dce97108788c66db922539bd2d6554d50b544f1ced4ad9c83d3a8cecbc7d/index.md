@@ -2076,3 +2076,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/17abfbd7b7760c38eaf4575b77b579606a6f882fb773112bd656fa8c56619790.png)
 [Contexto 8](../../assets/originals/205256b459eb8345c11696077ef636d25fbf0c5560522793c90f81997df7e3b1.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/e45e90a35371994fcf6a798d36b95944991b6daae2be6f1ee401fc41de3d8a26.png)
+
+```text
+empty, [2026.12.30 12:13]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 12:14]
+[ Foto ]
+
+empty, [2026.12.30 12:14]
+levantamento bem sucedido 🙌🙌
+
+Cintia, [2026.12.30 12:15]
+👈
+
+empty, [2026.12.30 12:15]
+[ Foto ]
+
+empty, [2026.12.30 12:16]
+[ Foto ]
+
+Túlio Vaz, [2026.12.30 12:17]
+[ Foto ]
+
+alexandra, [2026.12.30 12:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c67bc662a33217d06f2ea2fdb7ee0adc3f6e0053a1c84865be81e1331df5714.png)
+[Contexto 2](../../assets/originals/e24d342fa66f44ea28f8a2cdada3ddb577f453cb04e2603c3473a662223f5945.png)
+[Contexto 3](../../assets/originals/64f31d3380f9fc3c85b4ede07b2ef0a7fe5296fb86f5be7856b75ce9d4253ec9.png)
+[Contexto 4](../../assets/originals/4e6947ce7dcbccd5989dc5b12518fa71cfd079bea22654a41d1fce3f3ff67cb5.png)
+[Contexto 5](../../assets/originals/8acaf5f76bc6600760b6f045833203a51509899f4602b79e86978623050d4327.png)
+[Contexto 6](../../assets/originals/0e890c01f47aa9ac3865fb8336adfd6199aee9328720e483b25a72faadefa838.png)
+[Contexto 7](../../assets/originals/f6fbe87a039f7c1cc1edba238c9b2db3d9d3a0430d5658d85370f0444dd479c1.png)
+[Contexto 8](../../assets/originals/e45e90a35371994fcf6a798d36b95944991b6daae2be6f1ee401fc41de3d8a26.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/f48d4d94ca7ebd697661af390a89f63c506d6045431793d67b326fdb3b475a83.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 12:10]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 63.58 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Lucas Passos, [2026.12.30 12:10]
+[ Foto ]
+
+Marco, [2026.12.30 12:12]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 12:13]
+[ Foto ]
+
+empty, [2026.12.30 12:13]
+[ Foto ]
+
+empty, [2026.12.30 12:13]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 12:14]
+[ Foto ]
+
+empty, [2026.12.30 12:14]
+levantamento bem sucedido 🙌🙌
+
+Cintia, [2026.12.30 12:15]
+👈
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0966879d472d7430efcb74f9b4e67948811c4cdaac77d2769987215642f8f162.png)
+[Contexto 2](../../assets/originals/a65aa2f704ce0ef72155132ba613cfe90a7a42461c06c5a80c0536e3483586e8.png)
+[Contexto 3](../../assets/originals/0e309fbe83f6d30ab83c8e58a4d6bb3f304be0449d57c1d9bb7911944ff55883.png)
+[Contexto 4](../../assets/originals/ec37f028d4c06405857ccf3d5b2322a9cdf423589c618445c2f58fdf2d459051.png)
+[Contexto 5](../../assets/originals/c8dd0700ef25a40fea9728f825dd0f283a3888cae132e50c8773e32e26aee176.png)
+[Contexto 6](../../assets/originals/37f3bff85eaa8ec2edc84a141837d90c21a04ab579a941dea6df7c045796df04.png)
+[Contexto 7](../../assets/originals/c62353021f7f8761ef6d5a93e4bfb11f57b5273ee35646a65c837b48e396d76a.png)
+[Contexto 8](../../assets/originals/f48d4d94ca7ebd697661af390a89f63c506d6045431793d67b326fdb3b475a83.png)
+
