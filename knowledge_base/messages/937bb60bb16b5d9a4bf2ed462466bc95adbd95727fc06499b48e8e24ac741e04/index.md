@@ -849,3 +849,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3ae84ff2073439c65fd0d276cf95d4915c62d4f63499077e1b421503a95669a8.png)
 [Contexto 8](../../assets/originals/a594e493c7d49866c141b94a1873766645ac0cbe73766fe6b735791a43012290.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/62d5c37dfbd66fd016517e9b9f7579f087efcc8c66dc3ec27d970e770d2f51bd.png)
+
+```text
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+Graziele, [2026.12.30 21:51]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Regina, [2026.12.30 21:51]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+Marcelino, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Luís
+
+empty, [2026.12.30 21:53]
+[ Foto ]
+
+empty, [2026.12.30 21:53]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a594e493c7d49866c141b94a1873766645ac0cbe73766fe6b735791a43012290.png)
+[Contexto 2](../../assets/originals/1be6262cc572f32f52c5f9e8bf3a6e39bd4289b915b0b5c8aa87f02acdc916b1.png)
+[Contexto 3](../../assets/originals/7184b3fca0146e3e267574e74ca83c2c44a182d8e2ffb2aa2c77ac7158efdba9.png)
+[Contexto 4](../../assets/originals/06f8fa9f40f2cf51e4e246112bce9ba4d9c25eac1bc3455f09da81cf303fdc39.png)
+[Contexto 5](../../assets/originals/44ded3550b3b7b7123624fc95ae3b11300e79c55dbb9b97a318e15c8ddebf045.png)
+[Contexto 6](../../assets/originals/96b002922f0a0bc4a5441657c81957f4b96286bb42b5b87b1f2fcc8d7c5e52f6.png)
+[Contexto 7](../../assets/originals/12c28c2360e167b4e3ebb3e77a0891b7330ec9f46e47bbc289b0887c7f1ff39c.png)
+[Contexto 8](../../assets/originals/62d5c37dfbd66fd016517e9b9f7579f087efcc8c66dc3ec27d970e770d2f51bd.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/650c58f7c457fd71b8779e0315f9a150749088ac5296e2d7caf1d218fc5b4a07.png)
+
+```text
+empty, [2026.12.30 21:49]
+[ Foto ]
+
+empty, [2026.12.30 21:49]
+[ Foto ]
+
+jeff, [2026.12.30 21:49]
+Oooohhhh Jame melhor gestor de todos
+
+Tamires Lorrany, [2026.12.30 21:49]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Graziele, [2026.12.30 21:50]
+[ Foto ]
+
+Aline, [2026.12.30 21:50]
+[ Foto ]
+
+CelinaG, [2026.12.30 21:51]
+[ Foto ]
+
+Graziele, [2026.12.30 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5f7463c80feffdc02f601c384ce89d81982f12472e5db6e0c65f256175c6e2c.png)
+[Contexto 2](../../assets/originals/bb6a747e357d3500703c2b58e6a31df3901c71eec8a0e9a65a640a2017b013a4.png)
+[Contexto 3](../../assets/originals/17edbb1278856861cf82acaae3b9d100d016b012163f86f6103a429682fa4086.png)
+[Contexto 4](../../assets/originals/7fe86497f1297073925ca7918c6dcb467114dc417d0738a24daeb7df8a928dfb.png)
+[Contexto 5](../../assets/originals/4ac2d8b5182a28de38666870e5151558e37ebc216522ae7942c420926837c104.png)
+[Contexto 6](../../assets/originals/2819d58cc567f2d91c4be581efb94588d03f0f1f72aaa52ac2f67bc7786de29f.png)
+[Contexto 7](../../assets/originals/c5b0454577dfe5d4e6b70d808a8074d7688a992b73b2e31740ca769860b10354.png)
+[Contexto 8](../../assets/originals/650c58f7c457fd71b8779e0315f9a150749088ac5296e2d7caf1d218fc5b4a07.png)
+
