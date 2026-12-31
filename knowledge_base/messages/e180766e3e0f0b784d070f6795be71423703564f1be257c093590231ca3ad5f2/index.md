@@ -1895,3 +1895,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95f5f9fb8773a951c2458e0a7b7d33d2bf8f3e312914e7f00d1063874e932660.png)
 [Contexto 8](../../assets/originals/13052b1c1cc3dab107623762937c43211a507c6e2e1cae0d9ea3f0a6b7e97413.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3a8ea2f816f479e067e68e8ceb2d86c4deef1f2d0f7bc0b7afd683f164152b83.png)
+
+```text
+ulisses, [2026.12.30 22:01]
+[ Foto ]
+
+Sousa, [2026.12.30 22:01]
+[ Foto ]
+
+Carlos Henrique, [2026.12.30 22:01]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Filipa, [2026.12.30 22:01]
+[ Arquivo : vft4856952861851109990.jpg ]
+
+Inês, [2026.12.30 22:02]
+[ Foto ]
+
+luckmorais, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+VM, [2026.12.30 22:02]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+jeff, [2026.12.30 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13052b1c1cc3dab107623762937c43211a507c6e2e1cae0d9ea3f0a6b7e97413.png)
+[Contexto 2](../../assets/originals/568f492e03e8ba78d89351a32fe201832ab18656cb60861a80f35569fe6b3e11.png)
+[Contexto 3](../../assets/originals/f533d9ad6f49ca87ef0f6d4e3d18a347b536b1e37744835ab758906b7eee8c6b.png)
+[Contexto 4](../../assets/originals/7db708deaec2e5ad974c01a74966391ea3f3f107b972afef1ab223cface50596.png)
+[Contexto 5](../../assets/originals/e5651abd1e9c804df169ad36f278286ec4e1807ee36832731e0ae530c8211b37.png)
+[Contexto 6](../../assets/originals/51aa6c01f322de1090cb9844afe6a48e31f3189a543e1f91ca0553d43b738b04.png)
+[Contexto 7](../../assets/originals/537e245373327872a5355816b77c4d63acd1d6d924efe0daef16560db2e34de3.png)
+[Contexto 8](../../assets/originals/3a8ea2f816f479e067e68e8ceb2d86c4deef1f2d0f7bc0b7afd683f164152b83.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/1963361a99944baa6b760b0767ec60d7952ffdf8ca7ef670578d2188a4bf19fa.png)
+
+```text
+susana, [2026.12.30 22:00]
+[ Foto ]
+
+Antonio, [2026.12.30 22:01]
+[ Foto ]
+
+ulisses, [2026.12.30 22:01]
+[ Foto ]
+
+Sousa, [2026.12.30 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52e21ffc8ebbf30c5aaf87f84a25d9d60e7a08e5da91e4cffadeb56e3e4bef89.png)
+[Contexto 2](../../assets/originals/95ca77d3b8957233fdd974c7e89226e6fb1e5a215f18c9725b45de61af57e371.png)
+[Contexto 3](../../assets/originals/60b883453afd991514880da17e9454ba004971315441ac7f853475db1c654968.png)
+[Contexto 4](../../assets/originals/5e0390351700640508b69afed8bcec8ef419d03c4de50f4943e031660f303863.png)
+[Contexto 5](../../assets/originals/f9a60dd3e7b3aaa84470c2d61645b01a75e7dc453683a4b457a7a4d1af3c2971.png)
+[Contexto 6](../../assets/originals/cd48078a25de7af7e96d8dfa7792ee021bd81fd11851f6c10a7eb38361d4503a.png)
+[Contexto 7](../../assets/originals/b83a8c3f140837a4d8d065a8081339b93c1a48ef623cbf945c0acf8ad4a68201.png)
+[Contexto 8](../../assets/originals/1963361a99944baa6b760b0767ec60d7952ffdf8ca7ef670578d2188a4bf19fa.png)
+
