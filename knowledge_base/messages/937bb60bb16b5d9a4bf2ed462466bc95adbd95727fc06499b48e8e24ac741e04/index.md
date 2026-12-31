@@ -2375,3 +2375,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3fb346244cd066ebb3ddd6d2fde84bf9a22889810b3c6cf94cfbb1785f8966f7.png)
 [Contexto 8](../../assets/originals/6e3f74e48314a8d8f9ca84a7f4f655febe419f8c3b1c5054af52c2fb3185fcfb.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/58d22fe95b458c8938369747a2a6f19ce69b50475dc823c2d447da24667635f1.png)
+
+```text
+Joelma, [2026.12.30 13:35]
+Olá no dia 21/12 fiz minha retirada de dinheiro e ontem à noite caiu o valor,mesmo com as nossas mini férias a empresa continua cumprindo com seu papel integro,estou a 5 meses e até hoje não falhou um pagamento obrigada TIMI por essa mudança na minha vida
+
+Esteves, [2026.12.30 13:39]
+[ Foto ]
+
+Esteves, [2026.12.30 13:39]
+Mais levantamento concluído com sucesso
+
+TIMI, [2026.12.30 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.30 13:42]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+empty, [2026.12.30 13:49]
+👏👏👏👏👏
+
+empty, [2026.12.30 13:55]
+[ Vídeo ]
+
+Moisés, [2026.12.30 14:19]
+[ Foto ]
+
+Moisés, [2026.12.30 14:19]
+[ Foto ]
+
+Márcio, [2026.12.30 14:25]
+Meu amigo recrutou mais uma pessoa para equipe e eu recebi 11.2 por L2
+
+Márcio, [2026.12.30 14:25]
+obrigado ao meu gestor James Vick que sempre nos orienta a crescer 🤝💚🥳
+
+Márcio, [2026.12.30 14:26]
+[ Foto ]
+
+Elaine, [2026.12.30 14:42]
+VOCÊ SABIA QUE NA TIMI O SEU CRESCIMENTO TAMBÉM PODE GERAR RECOMPENSAS PARA VOCÊ E SUA EQUIPE?
+
+A TIMI apresenta um novo plano de crescimento com duas categorias: Elite S e Elite SS!
+
+Para alcançar o Elite S, você precisa desenvolver uma equipe com 5 membros L1, cada um adquirindo um equipamento T3 ou superior. A promoção apresenta uma recompensa total de 780 USDT!
+
+Já no Elite SS, com 5 parceiros L1 adquirindo equipamentos T4 ou superiores, o total apresentado chega a 2.175 USDT!
+
+E tem mais: existem bônus adicionais de apoio quando você ajuda seus parceiros a desenvolverem suas próprias equipes!
+
+Isso significa que o crescimento não precisa ser individual. Você pode crescer ajudando outras pessoas a crescer também!
+
+Vamos conhecer juntos as oportunidades da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ec735612aaf606089557faa189e44fdabd1f8c0d578a7c8fd5ce36054453a5f.png)
+[Contexto 2](../../assets/originals/54d324fb32c5e0d4d6aeb30bb5033ffaf0fd416a2adc4cf1e43db70558b95d53.png)
+[Contexto 3](../../assets/originals/34f00a6cf31bf6d2f799499a805fa7446b34c64b8eddf484b6fe50333b428a2b.png)
+[Contexto 4](../../assets/originals/7a5fce2cfb1b653cb7a521f012f3c4ad7d53444de3c1c614a7bb50678e3005fd.png)
+[Contexto 5](../../assets/originals/ef9f3dd4038a0723a198361b54c6990f27b4dbda5749f59b1b94e81960e0436e.png)
+[Contexto 6](../../assets/originals/22191d12e7c80f4106d3659adb594922dc07a053fa1b5bd25a0b7f00c4457fae.png)
+[Contexto 7](../../assets/originals/cdc3a1108937d77027a5e7e030cb77b5630cc099eb2c49d43aa93a237c5bacac.png)
+[Contexto 8](../../assets/originals/ce6b4543b1975c846a0a8ef710b1929f07b8244c3efa60058a44208c0d093b32.png)
+[Contexto 9](../../assets/originals/58d22fe95b458c8938369747a2a6f19ce69b50475dc823c2d447da24667635f1.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/2ad7581ef243860ac33de7de2fcf9add8583c8a137b9f4798343efa331782c4e.png)
+
+```text
+Jéssica Ramos, [2026.12.30 13:11]
+Fiz o saque no dia 21 e o valor já está na minha conta, obrigada Theodore.
+
+João Dias, [2026.12.30 13:19]
+[ Foto ]
+
+empty, [2026.12.30 13:19]
+[ Foto ]
+
+empty, [2026.12.30 13:19]
+levantamento recebido com sucesso
+
+Jonathan, [2026.12.30 13:21]
+[ Foto ]
+
+ismael, [2026.12.30 13:26]
+[ Foto ]
+
+Joelma, [2026.12.30 13:32]
+Olá no dia 21/12 fiz minha retirada de dinheiro e ontem à noite caiu o valor,mesmo com as nossas mini férias a empresa continua cumprindo com seu papel integro,estou a 5 meses e até hoje não falhou um pagamento obrigada TIMI por essa mudança na minha vida
+
+Joelma, [2026.12.30 13:35]
+[ Arquivo : IMG_6712-3.PNG ]
+
+Joelma, [2026.12.30 13:35]
+Olá no dia 21/12 fiz minha retirada de dinheiro e ontem à noite caiu o valor,mesmo com as nossas mini férias a empresa continua cumprindo com seu papel integro,estou a 5 meses e até hoje não falhou um pagamento obrigada TIMI por essa mudança na minha vida
+
+Esteves, [2026.12.30 13:39]
+[ Foto ]
+
+Esteves, [2026.12.30 13:39]
+Mais levantamento concluído com sucesso
+
+TIMI, [2026.12.30 13:42]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58d22fe95b458c8938369747a2a6f19ce69b50475dc823c2d447da24667635f1.png)
+[Contexto 2](../../assets/originals/488e229d06dcafd033673dc0e4853cd8221ad337b98e83ac26a07d3aaa0726f2.png)
+[Contexto 3](../../assets/originals/9ac9b7c48cb12e47e7e1da3beceba41b666ef81e4e70274a9e6b4046bf2f3547.png)
+[Contexto 4](../../assets/originals/92a588cc29e8c5b5231db5cc86fdf6663ffe08678985f1992ebf9196a8e97b2a.png)
+[Contexto 5](../../assets/originals/df7a5040f0e8ac954d072cc49f1c8a25a3c70726a8f84800f793b73b979be547.png)
+[Contexto 6](../../assets/originals/67d36716b1f7190e0071aee7a7d774f57c5ea834548cb42e9238778a0d7a7aef.png)
+[Contexto 7](../../assets/originals/2bf9b25b3ae22c6786b5b68a79c3086638f177ce5379ff27be5b70611a6ce8b3.png)
+[Contexto 8](../../assets/originals/2ad7581ef243860ac33de7de2fcf9add8583c8a137b9f4798343efa331782c4e.png)
+
