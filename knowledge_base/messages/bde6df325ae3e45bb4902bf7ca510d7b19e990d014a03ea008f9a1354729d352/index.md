@@ -8499,3 +8499,107 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/ca43839d846fac53cce7e406c451bed7f1aadddaa89e74e7f2020a3eaecc4575.png)
 [Contexto 10](../../assets/originals/a2b0a2ca5e794f4d9f8aa842b2ce9911619d67d58ea0b87c0741ae85ce3d2f2e.png)
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/48047e6601c9c74176703fba95f0ef6b3c19ffbae3534e35add46abb25ff09a3.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:40]
+Pessoal vamos cumprir com essa norma, é simples.
+
+Carol, [2026.12.30 11:40]
+bom dia
+
+vanessa, [2026.12.30 11:40]
+olá a tds
+
+Bolacha, [2026.12.30 11:40]
+[ Foto ]
+
+Higor Santos, [2026.12.30 11:41]
+Obrigado pela reunião
+
+Bolacha, [2026.12.30 11:41]
+mais um levantamento recebido com sucesso
+
+gela, [2026.12.30 11:41]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:41]
+Evitem bom dia, boa tarde e boa noite.
+
+maria quintinhas, [2026.12.30 11:41]
+.
+
+Fernanda, [2026.12.30 11:41]
+EU FERNANDA OLIVEIRA Apresento a minha candidatura a este desafio.
+
+Número atual de membros da equipa: 10 pessoas.
+
+Período do desafio: de 30 de dezembro a 31 de janeiro.
+
+Objetivo: aumentar a equipa em 40 parceiros no prazo de 30 dias, atingindo um total de 50 membros.
+
+Recompensa solicitada: 2.200 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2b0a2ca5e794f4d9f8aa842b2ce9911619d67d58ea0b87c0741ae85ce3d2f2e.png)
+[Contexto 2](../../assets/originals/2aeb04cc16a8c6ff9e8ac2298870926e24b32e51f134f67d0dcbd85fd68acb39.png)
+[Contexto 3](../../assets/originals/9627efbbbaad78fee9a56369542dc14b1e1aa8f743d0b00ba5e07b3fc3627426.png)
+[Contexto 4](../../assets/originals/dc77de9fd5b17df1ae7813827b0eba1c4012ae28f9134c9acb412d5425c18ad4.png)
+[Contexto 5](../../assets/originals/5168bd80eb8e791790527cc11e02cb280d9fc84602acbdf29809d7d137ab85c1.png)
+[Contexto 6](../../assets/originals/791d14a5e89a62d6857d8a41ffa4bc4bf8ae98de0f14a57e31f662c75fb9d495.png)
+[Contexto 7](../../assets/originals/b135b873159e938b825490a9406d9a6b1cc93e374aa2fb998ebc3ff68afe63f8.png)
+[Contexto 8](../../assets/originals/48047e6601c9c74176703fba95f0ef6b3c19ffbae3534e35add46abb25ff09a3.png)
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/efb5b4c0d933a454aa0489dc7fad4a762a37a0522470a8d7d46d5651478a9469.png)
+
+```text
+priscylla, [2026.12.30 11:38]
+[ Foto ]
+
+Erick, [2026.12.30 11:38]
+Obrigado pela reunião
+
+godoi, [2026.12.30 11:38]
+Bom dia
+
+Fraldas, [2026.12.30 11:39]
+bom dia
+
+gabi, [2026.12.30 11:40]
+Bom día
+
+Leo, [2026.12.30 11:40]
+Bom dia!
+
+Robin, [2026.12.30 11:40]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.30 11:40]
+Pessoal vamos cumprir com essa norma, é simples.
+
+Carol, [2026.12.30 11:40]
+bom dia
+
+vanessa, [2026.12.30 11:40]
+olá a tds
+
+Bolacha, [2026.12.30 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48047e6601c9c74176703fba95f0ef6b3c19ffbae3534e35add46abb25ff09a3.png)
+[Contexto 2](../../assets/originals/c540d5f3110ca6aa0bec4da5926b7f5a624c21754bc3f4dcc0f036fc019ed48c.png)
+[Contexto 3](../../assets/originals/19518a9e620380c782f4f20b01741d83b27c269206b76c3bd74b1dd7dd532bc8.png)
+[Contexto 4](../../assets/originals/2ed655e0cfb630f745f096d7672777696001042d44c4fa2abb221a601c3c3c93.png)
+[Contexto 5](../../assets/originals/dcc92e13ecb87d78a07b4e54518fb6d995983574fc9e2303bdaffe3a014bf820.png)
+[Contexto 6](../../assets/originals/71113109ed53369cb5904831ac38171851c5ee05e5b12d7abfac1083bf1ab38a.png)
+[Contexto 7](../../assets/originals/6611edb412c0ac6cdbc117456757a45974fe7ad7c68b4d95ec494373b8006a9b.png)
+[Contexto 8](../../assets/originals/18b3a8d227a009050c7ba778f22dd17e5f436b0bd7ea23d5e77695f0cc4385d9.png)
+[Contexto 9](../../assets/originals/efb5b4c0d933a454aa0489dc7fad4a762a37a0522470a8d7d46d5651478a9469.png)
+
