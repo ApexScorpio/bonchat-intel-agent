@@ -752,3 +752,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d20f5b2cab04a6bba1dbe38106e3eba73f14d97d94d94706c7ed5484685a262a.png)
 [Contexto 8](../../assets/originals/532b649eefffe4587aa7ebe5195413ef5aff00ebd900bc0fb89bb8299ef6553c.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/ae9d024b85b5e71867ff2c2cb0752d6cb9b76f2ffc75e993102eb656a6688ffc.png)
+
+```text
+empty, [2026.12.30 21:55]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:57]
+[ Foto ]
+
+Elaine, [2026.12.30 22:00]
+[ Foto ]
+
+Elaine, [2026.12.30 22:00]
+Sou membro da equipa do Alexey. O 2026 está quase a acabar. Vou receber o 2027 com toda a garra, confiança e determinação, e esforçar-me para conseguir resultados!
+
+empty, [2026.12.30 22:01]
+[ Vídeo ]
+
+empty, [2026.12.30 22:01]
+[ Foto ]
+
+empty, [2026.12.30 22:01]
+[ Foto ]
+
+empty, [2026.12.30 22:05]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+empty, [2026.12.30 22:06]
+meu gestor ALEXEY e o maximo
+
+empty, [2026.12.30 22:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/532b649eefffe4587aa7ebe5195413ef5aff00ebd900bc0fb89bb8299ef6553c.png)
+[Contexto 2](../../assets/originals/29c154c58f62996058d783935a4d0951ca31de017d0333979bc66770b6d69e13.png)
+[Contexto 3](../../assets/originals/468223f0ee8e324d9b0dc9d41d1b083fb6b79e4e1ae465d0eee0f0bc1a4884a4.png)
+[Contexto 4](../../assets/originals/d1c20aa8ebf6712b84a4023505725caa85ca6a25ea300dfb833f5687337a2bbd.png)
+[Contexto 5](../../assets/originals/0b1c42bcb76dc1d672e522fed306dd44f84a8f71915e2adabd3d6dcf27cf2887.png)
+[Contexto 6](../../assets/originals/bdf2a070dd3d7e60b49b7caa3c7ae5c9c12c2a32f42c39d8a27f1c80aa777c70.png)
+[Contexto 7](../../assets/originals/51740fc9d368ce072dfaffe2d79eb729387f668f1b179f35f0ef8384505db474.png)
+[Contexto 8](../../assets/originals/ae9d024b85b5e71867ff2c2cb0752d6cb9b76f2ffc75e993102eb656a6688ffc.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/a594e493c7d49866c141b94a1873766645ac0cbe73766fe6b735791a43012290.png)
+
+```text
+Marcelino, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+Luís
+
+empty, [2026.12.30 21:53]
+[ Foto ]
+
+empty, [2026.12.30 21:53]
+Prêmio da Pro atividade ?!
+
+Raquel Raimundo em primeiro lugar sem dúvida…
+
+Em 2026, Raquel Raimundo foi e é a cara da TIMI da TV Record Portugal Europa… levou a TIMI a todas as televisões da Europa.
+
+abdicou muitas vezes de cuidar da sua própria família para fazer formações da TIMI um pouco por todo o Portugal. Fez ações e tarefas diversas financeiras incluindo a organização do primeiro grande evento da TIMI no hotel Ramada Lisboa, no Aula Magna em Lisboa também fez parte da organização. É ainda responsável pela colocação de 2 outdoors num dos acessos mais movimentados da linha de Sintra (1 deles entre IC16 e IC19, esta última considerada das estradas mais movimentadas da Europa e outro Outdoor colocado junto da feira de Monte Abraão / Massama onde só aos Sábados movimenta mais de 7.000 pessoas num só local), subiu vários níveis e o ano ainda não terminou…
+
+Promoveu um Natal Solidário a mais de 2000 crianças em Moçambique na cidade da Beira onde a fome é muita e onde aliás o faz todos os anos, no entanto, desta vez teve uma preciosa ajuda da TIMI que contribuiu para amenizar a fome no mundo. Detalhe… foi a única parceira da TIMI a promover da sua própria iniciativa este evento onde contribuiu também financeiramente para este Natal Solidário.
+
+Raquel Raimundo veste a camisola da TIMI e é com certeza das parceiras mais conhecidas da TIMI em Portugal e no Brasil 🇧🇷.
+
+luis, [2026.12.30 21:53]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Raquel Raimundo, [2026.12.30 21:53]
+❤️
+
+empty, [2026.12.30 21:55]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Elaine, [2026.12.30 21:57]
+[ Foto ]
+
+Elaine, [2026.12.30 22:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae9d024b85b5e71867ff2c2cb0752d6cb9b76f2ffc75e993102eb656a6688ffc.png)
+[Contexto 2](../../assets/originals/03c2bd3fe56aa81104fe584a730ad301fb1f4701f8bc0720a4f416435a7831a5.png)
+[Contexto 3](../../assets/originals/b3c53d981cfb59785e0ee551713a39c7bf398fe2ae8f9b7f86839bf7ffdc555c.png)
+[Contexto 4](../../assets/originals/f17c500bb1f2c1cb2a8380c671ae7425878a4b142443ba58dbbf41fc3c030ad1.png)
+[Contexto 5](../../assets/originals/a1deb0b0504e7473d6e75e27142f8f8700ac4eae6d989abdbcc954816cbc1344.png)
+[Contexto 6](../../assets/originals/227ab08a086d0ed4e7e095a0eb462b84b78486af13b5a73979117d7e0c092198.png)
+[Contexto 7](../../assets/originals/3ae84ff2073439c65fd0d276cf95d4915c62d4f63499077e1b421503a95669a8.png)
+[Contexto 8](../../assets/originals/a594e493c7d49866c141b94a1873766645ac0cbe73766fe6b735791a43012290.png)
+
