@@ -9503,3 +9503,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/537fc032cdec928a0957c1b9670ef672c9ef9e613b0cf01dcac432f805f1342b.png)
 [Contexto 8](../../assets/originals/f5aa23c7aa0b2b1282db13f60b4db23d3678ac7a91a615a314a1d374110f1905.png)
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/c7452f116c3c6efc842e604226f0ebe319573861a765405c996460ab20e2509a.png)
+
+```text
+kabama, [2026.12.30 17:09]
+Alo alo, malta tudo bem por ai
+
+Constança, [2026.12.30 17:11]
+[ Foto ]
+
+Constança, [2026.12.30 17:17]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5aa23c7aa0b2b1282db13f60b4db23d3678ac7a91a615a314a1d374110f1905.png)
+[Contexto 2](../../assets/originals/c0cce90cbbe404295e14a279bcdefa9812537b56473e193c3ee27b5c786a0cc7.png)
+[Contexto 3](../../assets/originals/b3da95280ba944937f8559dd80fe8ef5a99e40f323077c3c508d46d8cfb14cf3.png)
+[Contexto 4](../../assets/originals/02b0e536531aecead40a6a109e9d36af64e7b819d8f6f5c65905072403c49385.png)
+[Contexto 5](../../assets/originals/1d93fd7eae3a2c643f658d91367b83396ae1c21b1c487445dff42d348ecc3b88.png)
+[Contexto 6](../../assets/originals/ad41b9a60aed3df59f68063cac8b02459860f6a5d07738dfbfda9131c7431351.png)
+[Contexto 7](../../assets/originals/d314a5bb1271960947715eb6862e84f0ef3bb50e56efe53b1445c43bc40125b6.png)
+[Contexto 8](../../assets/originals/d9251a73d5455cdd6763e1637bf875fe3f956b5cc7d507f37607cdcb506e5a17.png)
+[Contexto 9](../../assets/originals/c7452f116c3c6efc842e604226f0ebe319573861a765405c996460ab20e2509a.png)
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/c610785e6e8da626a814f911fef4b500f070dca4c578bf2aca1a42b8a92315d7.png)
+
+```text
+TIMI, [2026.12.30 17:01]
+[ Foto ]
+
+TIMI, [2026.12.30 17:01]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+kerollen Ramos, [2026.12.30 17:01]
+Boa tarde
+
+Denis Cabral, [2026.12.30 17:02]
+[ Foto ]
+
+kabama, [2026.12.30 17:09]
+Alo alo, malta tudo bem por ai
+
+Constança, [2026.12.30 17:11]
+[ Foto ]
+
+Constança, [2026.12.30 17:17]
+[ Foto ]
+
+Constança, [2026.12.30 17:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7452f116c3c6efc842e604226f0ebe319573861a765405c996460ab20e2509a.png)
+[Contexto 2](../../assets/originals/72280a2242afc2bdfc049f42c9e1adb467c9dc08aa4670615a13a870f3b77fbb.png)
+[Contexto 3](../../assets/originals/2e43c875ef031d3c9b9986d2bc6f24a573b70e934e49d02f49672dac91ca426d.png)
+[Contexto 4](../../assets/originals/feccbf03115bc479dc25abe14b4208a2b8319c903337119bc16de81639d70a49.png)
+[Contexto 5](../../assets/originals/beffcdf737fe0820821ea52736c5b1ba72e1a9b2a4d15ac635612f28d7f32fef.png)
+[Contexto 6](../../assets/originals/c32c6ed3139c26b3f11c868fde7f3fa967bdc10b65dd9aa87d0705469f1fc220.png)
+[Contexto 7](../../assets/originals/83613e8243efb529faf6303f3fa2864c0de44dc6d69efd995e483cb8f5fc362f.png)
+[Contexto 8](../../assets/originals/c610785e6e8da626a814f911fef4b500f070dca4c578bf2aca1a42b8a92315d7.png)
+
