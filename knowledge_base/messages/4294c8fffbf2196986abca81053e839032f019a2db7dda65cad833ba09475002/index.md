@@ -8993,3 +8993,92 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/d05c2be37c5f0675390254ecec9e60c292b912d17bc0f3fb7feed16b9fe6183e.png)
 [Contexto 10](../../assets/originals/ba4396e5680c4922fd294a2becf3a961b7383e1b3861a526b3ff74ea4551f67e.png)
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/b56e98e975ff9f82dfa9ab8f20aeb0f3cf62f5de16a03a7c29762bdf22c89509.png)
+
+```text
+TIMI, [2026.12.30 18:21]
+[ Vídeo ]
+
+TIMI, [2026.12.30 18:21]
+🎉Como receber de uma só vez um prémio de 1000 USDT ao juntar-se à TIMI?
+
+Podem ver o conteúdo do vídeo: será que nos é útil?
+
+Costa, [2026.12.30 18:23]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Costa, [2026.12.30 18:23]
+[ Foto ]
+
+Marcia, [2026.12.30 18:30]
+[ Foto ]
+
+Marcia, [2026.12.30 18:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba4396e5680c4922fd294a2becf3a961b7383e1b3861a526b3ff74ea4551f67e.png)
+[Contexto 2](../../assets/originals/1cb4794cdde8562e9eec7037824fe6df9ad9beb710f74d53a394efdf91552ecc.png)
+[Contexto 3](../../assets/originals/576b266c22ce0d290ab43301ea5cc2155000df6e8cab64cefb1bcf69aef70f79.png)
+[Contexto 4](../../assets/originals/edfff49f61166fec0156b8e118f0343f67bd1069b8d0c8c7c4b3b9283d67ef6a.png)
+[Contexto 5](../../assets/originals/6176f9736456290b6798db6438c62f6cb24172a4a5bd73c66565353d7a9751b7.png)
+[Contexto 6](../../assets/originals/a78be09ba56c0829b8390ca80660ff927c8f88c784a96ab0e976d374989cc3ef.png)
+[Contexto 7](../../assets/originals/ccebf331c6f5965311078e9b3dc567c3f4e2c33456e44018d155685cd638a1a9.png)
+[Contexto 8](../../assets/originals/b56e98e975ff9f82dfa9ab8f20aeb0f3cf62f5de16a03a7c29762bdf22c89509.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/5148b69eee135c06ff69936a3c1c44a904a31b23fb0c370d7340b55d72a4d70b.png)
+
+```text
+Juliano Alvarenga, [2026.12.30 18:17]
+[ Foto ]
+
+Issac Velozo, [2026.12.30 18:19]
+[ Foto ]
+
+Issac Velozo, [2026.12.30 18:19]
+Obrigado Theodore
+
+Issac Velozo, [2026.12.30 18:19]
+Presentes de Natal da TIMI
+
+Marques, [2026.12.30 18:20]
+Boa noite, isso são levantamentos que efetuou certo? se sim foi com qual T4 ou T5?
+
+TIMI, [2026.12.30 18:21]
+[ Vídeo ]
+
+TIMI, [2026.12.30 18:21]
+🎉Como receber de uma só vez um prémio de 1000 USDT ao juntar-se à TIMI?
+
+Podem ver o conteúdo do vídeo: será que nos é útil?
+
+Costa, [2026.12.30 18:23]
+📢 Aviso de reunião do grupo TIMI-68
+
+Atenção pessoal, hoje às 21:00 vai haver reunião de grupo. Organizem o vosso tempo com antecedência e avisem-se uns aos outros, para que todos possam participar a horas.
+
+Além disso, preparei também prémios de sorte em USDT para vocês, por isso participem. Até logo à noite! 🎁
+
+Costa, [2026.12.30 18:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b56e98e975ff9f82dfa9ab8f20aeb0f3cf62f5de16a03a7c29762bdf22c89509.png)
+[Contexto 2](../../assets/originals/d34f038cda6d90084eb67ceccec1ecc111eb85b095f9997a2c1db3f5595ad8e8.png)
+[Contexto 3](../../assets/originals/16dc78dbfc15a2ad56c6a7f0a82aa92ff4220367065f174e7df37212de7e9b84.png)
+[Contexto 4](../../assets/originals/c1034286281b05cbd14e5baaa0d9edecf075f9f22560bc81614914174a3db8fa.png)
+[Contexto 5](../../assets/originals/9604cc55daf5d344beab28e56445c766d0826700ff218ebe389476598861dfbd.png)
+[Contexto 6](../../assets/originals/0c74e35cf95973e8a6a7961b9cd29a531ad5c0a4591c9f5190fd544325e2b334.png)
+[Contexto 7](../../assets/originals/10b582452ddf0d51992b36ed39a556a3931026e1afd0f67f7fe4ee70381c34d8.png)
+[Contexto 8](../../assets/originals/5148b69eee135c06ff69936a3c1c44a904a31b23fb0c370d7340b55d72a4d70b.png)
+
