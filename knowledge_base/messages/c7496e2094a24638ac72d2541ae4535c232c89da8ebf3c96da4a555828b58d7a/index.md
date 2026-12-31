@@ -3111,3 +3111,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3bda4a5a0e16eb843fb0f84594122b727848603623632f962bc403494993b941.png)
 [Contexto 8](../../assets/originals/966a1c714c8747c5c589ec9a00222c2d2e6a44a1e4f50316a8b4b0c1f61ebefa.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/2e81a3d197ec4c9293757bb62b797c3cf49c28ca07e690e3b128d55ae18b5e97.png)
+
+```text
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:25]
+[ Foto ]
+
+João Neto, [2026.12.30 21:25]
+obrigado
+
+empty, [2026.12.30 21:25]
+0.54
+
+Tatarovska, [2026.12.30 21:25]
+0.94
+
+empty, [2026.12.30 21:25]
+obrigado
+
+Marta pereira, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:25]
+É uma oferta
+
+Neusa, [2026.12.30 21:25]
+0,46
+
+empty, [2026.12.30 21:25]
+obrigado
+
+Relíquia Tioló, [2026.12.30 21:25]
+0.39 obrigada Theodore
+
+MORETTO, [2026.12.30 21:25]
+Valeu Theodore Feliz Ano Novooo
+
+Gabriela Fernandes, [2026.12.30 21:25]
+0,36 obrigada
+
+Ivonice, [2026.12.30 21:25]
+Onde pego meu perfume? 😄
+
+Neusa, [2026.12.30 21:25]
+obrigada
+
+Cleitin, [2026.12.30 21:25]
+obrigado
+
+Lana, [2026.12.30 21:25]
+Ganho 50$
+
+Marcia, [2026.12.30 21:25]
+desejo tem mas possibilidades de ajudar a familia, e tbem agir mas em 2027
+
+empty, [2026.12.30 21:25]
+osgotado
+
+Alexandre Souza - Brasil, [2026.12.30 21:25]
+obrigado
+
+empty, [2026.12.30 21:25]
+Obrigada Theodore!
+
+Santos, [2026.12.30 21:25]
+0.15
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/966a1c714c8747c5c589ec9a00222c2d2e6a44a1e4f50316a8b4b0c1f61ebefa.png)
+[Contexto 2](../../assets/originals/af2a25956faa58822854bec7ddb88cb3fc218b161dbc3d29e3cb6773acbde479.png)
+[Contexto 3](../../assets/originals/88301049c5530c38530c3ab8a0c34a21195dd9f3a8a90e2241fe0d744f09a960.png)
+[Contexto 4](../../assets/originals/77a9be4253344988e4c9cf04dfe435308ec0a62c042cc2c4404ecdccec1db278.png)
+[Contexto 5](../../assets/originals/a27e9f27aa829eac8817250af352d762207f1f0cb7813f2cb13360b063fd4c04.png)
+[Contexto 6](../../assets/originals/2b7e84f0eab2858938296fa9376f596f3285b40dd6b8b12bfef4dbe0caeaeec8.png)
+[Contexto 7](../../assets/originals/15078345d0639ae6beb1635afaf254a32153756ae5dac3fda1e4aeae893758d0.png)
+[Contexto 8](../../assets/originals/2e81a3d197ec4c9293757bb62b797c3cf49c28ca07e690e3b128d55ae18b5e97.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/928e3ec3f0277426d4f1fa47165c7e29aadba2b116d750aeec94589154e1aba2.png)
+
+```text
+Eliete, [2026.12.30 21:25]
+[ Foto ]
+
+Angela Sousa, [2026.12.30 21:25]
+0.63
+
+renato, [2026.12.30 21:25]
+[ Foto ]
+
+empty, [2026.12.30 21:25]
+obriga 0.41
+
+𝕯𝖎𝖆𝖘 𝕱𝕹7, [2026.12.30 21:25]
+[ Foto ]
+
+João Neto, [2026.12.30 21:25]
+obrigado
+
+empty, [2026.12.30 21:25]
+0.54
+
+Tatarovska, [2026.12.30 21:25]
+0.94
+
+empty, [2026.12.30 21:25]
+obrigado
+
+Marta pereira, [2026.12.30 21:25]
+Obrigada
+
+empty, [2026.12.30 21:25]
+É uma oferta
+
+Neusa, [2026.12.30 21:25]
+0,46
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/351d13e0990b9bfb3e466c7e317aef11eea3c4d878430689ff380988584d0d41.png)
+[Contexto 2](../../assets/originals/e9cbce647e3d633deb02b1cbe9cdb79308b0bd8c7c121544d17aa9e445f35849.png)
+[Contexto 3](../../assets/originals/0252988afecf8f428561c282e70572e04a1530994c67e59471dbd9f1806c25b1.png)
+[Contexto 4](../../assets/originals/eb513382a481d1adda3f712b8c6d12806a9f2551c52ec2e53f4ba2cb2d68e163.png)
+[Contexto 5](../../assets/originals/7a6545c37b9077d5a6d88fb6352c369eaed4d7d1bfc087e2305b7a533bd72fe0.png)
+[Contexto 6](../../assets/originals/41b0a76e5aacae29fdcefec31d172330369c7756fce23fb5fd246627c08a1f02.png)
+[Contexto 7](../../assets/originals/cb2224a2d1f18b537c4aea4403d7be1c288cb289b3e82e3afb0f2adc3b1a3853.png)
+[Contexto 8](../../assets/originals/928e3ec3f0277426d4f1fa47165c7e29aadba2b116d750aeec94589154e1aba2.png)
+
