@@ -1433,3 +1433,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a559ac05749bd651b6ae02d849e5f8f23ff687af6018087bbb2626caea001229.png)
 [Contexto 8](../../assets/originals/d9021fbd64d95f8591c5b59141a886229579cd1cf5b8e26e45a859afa074020e.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2a7eabafd6b920b44240bf24ad9fb1837483b3bd0026e49e4a1ce8c2b3da3065.png)
+
+```text
+Moises Luz, [2026.12.30 20:58]
+[ Foto ]
+
+empty, [2026.12.30 21:03]
+Somos uma equipe,uma ajudando a outra🙏
+
+empty, [2026.12.30 21:07]
+[ Foto ]
+
+empty, [2026.12.30 21:13]
+[ Foto ]
+
+empty, [2026.12.30 21:28]
+[ Foto ]
+
+WesleySouza, [2026.12.30 21:30]
+Sou o Wesley e hoje solicitei ao gerente um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 32 pessoas
+Objetivo do desafio: 100 pessoas
+Tempo do desafio: 30 dias
+Recompensa do desafio: iPhone 18
+
+Espero concluir o desafio e receber a recompensa através das minhas próprias ações, e também espero motivar a equipa a progredir e a crescer em conjunto.
+
+Suzana Dos Anjos Rodrigues, [2026.12.30 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9021fbd64d95f8591c5b59141a886229579cd1cf5b8e26e45a859afa074020e.png)
+[Contexto 2](../../assets/originals/2629f48283aa67856275b721ffd4be69d24c33c8dfcacec683985b3b8ed09083.png)
+[Contexto 3](../../assets/originals/13e54f28e5081e964a827c8282dca19c7882896d12dec5ad8115cc8cb630cd95.png)
+[Contexto 4](../../assets/originals/0be2a783630dcc01944a07fb9af1d13bc42d8a33a500d6873ffb81915c35a17d.png)
+[Contexto 5](../../assets/originals/bfa659a7417848ca60d4cf21f29c3c6c60054dfff59456abaec51e0b6a8a615b.png)
+[Contexto 6](../../assets/originals/3f731ed7ade47f6a5681c3b68d01239aeff1f55d9a5661bb60d4edde709fa497.png)
+[Contexto 7](../../assets/originals/590a01dd825c2b55839664a7bea8ebe9a17230d9d1de30de7cc29d2bb617b1e3.png)
+[Contexto 8](../../assets/originals/2a7eabafd6b920b44240bf24ad9fb1837483b3bd0026e49e4a1ce8c2b3da3065.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/e81503cf3a5501e09d7f9011cd24d03b1c0d5296dd9b10405f12799400fb63e9.png)
+
+```text
+empty, [2026.12.30 20:21]
+[ Foto ]
+
+empty, [2026.12.30 20:21]
+Boa noite, mais um saque bem su.
+Obrigado James e a TIMI.
+
+empty, [2026.12.30 20:22]
+Boa noite, mais um saque bem sucedido 
+Obrigado James e a TIMI.
+
+Sandra sousa, [2026.12.30 20:39]
+Olá a todos! Sou a Sandra.
+
+Consegui recrutar o meu quinto membro e fui promovida a Elite S de nível 1! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Elite S de nível 1.
+
+🎁 As recompensas incluem a comissão de recrutamento, o prémio de promoção a agente e o prémio de equipa Elite S.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gestor Alexey pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Arnaud, [2026.12.30 20:42]
+Boa noite a todos
+Sou o José Carlos Agente nível 1
+Ontem recebi mais saque na minha conta com sucesso.
+Agradeço a TIMI e ao meu gestor James Vick
+
+Arnaud, [2026.12.30 20:42]
+[ Foto ]
+
+empty, [2026.12.30 20:50]
+Olá a todos! Sou a Josiane.
+
+Hoje, consegui ajudar o meu colega de equipa Sandra a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+empty, [2026.12.30 20:54]
+[ Foto ]
+
+cynthia, [2026.12.30 20:57]
+Parabéns Jô,o objetivo é esse ganharmos juntos.
+
+Moises Luz, [2026.12.30 20:58]
+[ Foto ]
+
+empty, [2026.12.30 21:03]
+Somos uma equipe,uma ajudando a outra🙏
+
+empty, [2026.12.30 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a7eabafd6b920b44240bf24ad9fb1837483b3bd0026e49e4a1ce8c2b3da3065.png)
+[Contexto 2](../../assets/originals/fa66f8883852e712c62e7e2b8b749591c34771c547b0191d317b0cda37cbff31.png)
+[Contexto 3](../../assets/originals/2e26a5889676c4c36b69ac75e0786d22def2dc332cbd0849316b48fbcb05c143.png)
+[Contexto 4](../../assets/originals/8826274da9eee51ba6363a21d6768b534d7b62c03f6e9f8a93e9b911b419c181.png)
+[Contexto 5](../../assets/originals/9f28f08c5ab622945ce3b44bdeb0d6ba76b05015435fc78369770d3da642b332.png)
+[Contexto 6](../../assets/originals/d6381def3a2fdca1c22c81e75373282b92f8852d85b24b67e06dc92a1c71ea9b.png)
+[Contexto 7](../../assets/originals/7a71eff98d906893b08249658ffbb60d399d4c7024642cfaa32e80a816bddbf1.png)
+[Contexto 8](../../assets/originals/e81503cf3a5501e09d7f9011cd24d03b1c0d5296dd9b10405f12799400fb63e9.png)
+
