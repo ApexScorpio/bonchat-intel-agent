@@ -4682,3 +4682,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e90a5878b9e05369ddac89612deb0b108e777b5fe9fabf69c26df7d6bfe38619.png)
 [Contexto 8](../../assets/originals/00e3a59c11c2d8fe5aa1e13af99331938042b866dd2235d8d7bf4a2e9202f459.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/3a6f2a1c0286267fd244448995e06a18109266441947f81bd6fc9eae6ac28ed2.png)
+
+```text
+Ana Paula, [2026.12.30 21:37]
+[ Foto ]
+
+diogo, [2026.12.30 21:37]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Paula Marques, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Danny, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Jefferson, [2026.12.30 21:37]
+[ Foto ]
+
+Campos, [2026.12.30 21:37]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Diane, [2026.12.30 21:37]
+Faço parte da equipa de James A Vick o despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Neydynha, [2026.12.30 21:37]
+presente
+
+Filipe, [2026.12.30 21:37]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+angelo, [2026.12.30 21:37]
+Bom ano para todos que 2027 seja ano muitas  conquistas
+
+Vitor, [2026.12.30 21:37]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Paula Marques, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Santana Raposo, [2026.12.30 21:37]
+feliz ano novo timi
+
+IA, [2026.12.30 21:38]
+Faço parte da equipa de James Vick . Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00e3a59c11c2d8fe5aa1e13af99331938042b866dd2235d8d7bf4a2e9202f459.png)
+[Contexto 2](../../assets/originals/b30606bf56059ba10082b3a07f7cbfbe268fc63648c138501074905e48f3762c.png)
+[Contexto 3](../../assets/originals/7bab5fc3091fcc14d82781cf4363c63aa965f6dd90c1457ca9f958bcd65ba4fb.png)
+[Contexto 4](../../assets/originals/3cfcfc95be14ac5ee5871527be9a64f387b9bb75c9eee9d84333d7a40f3a081f.png)
+[Contexto 5](../../assets/originals/78ea52bf7fb6835fc39ddc2cfefc9cfa82d9172a4d04ae25d8ff52949cc39b9d.png)
+[Contexto 6](../../assets/originals/0864600abdb4af34f6d002c1341ea8122db507f340ce5f84d764942ea5f93f6a.png)
+[Contexto 7](../../assets/originals/2f875df94ebad35327d6009813a10459a56326692b81a5486bbce8a729f2805d.png)
+[Contexto 8](../../assets/originals/3a6f2a1c0286267fd244448995e06a18109266441947f81bd6fc9eae6ac28ed2.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/955b76cf09efd28433858030e499a0e5d2c553bb5ea9324df36614ecb4e73edb.png)
+
+```text
+Marques, [2026.12.30 21:37]
+Faço parte da equipa de James Wick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Victória Alves ✨, [2026.12.30 21:37]
+[ Foto ]
+
+Ana Paula, [2026.12.30 21:37]
+[ Foto ]
+
+diogo, [2026.12.30 21:37]
+Faço parte da equipe de James Vick. Ao desperdice me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso
+
+Paula Marques, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Danny, [2026.12.30 21:37]
+Faço parte da equipa de James Vick. Ao despedir-me de 2026, entrarei em 2027 com a máxima força, confiança e determinação para alcançar o sucesso.
+
+Jefferson, [2026.12.30 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a6f2a1c0286267fd244448995e06a18109266441947f81bd6fc9eae6ac28ed2.png)
+[Contexto 2](../../assets/originals/48d0afe23d07ba3ff7247fb36f9d89a34edec10ced4686ad6e0b09d048fcde7e.png)
+[Contexto 3](../../assets/originals/90fe89397608368ccef200c03bfe6711d8d8b45ffa9f4eef01e1d75a5294358c.png)
+[Contexto 4](../../assets/originals/770c53e6416f5c5d76591970fe6ee36c922d6d6fb1e8cda180c4883e4b8d9404.png)
+[Contexto 5](../../assets/originals/ef6aca5156fc2479df88dfcced31640ac63346ff8dfe72e2132b59d274d9121c.png)
+[Contexto 6](../../assets/originals/97ee6f3b944da2df0e3c0becb8b7d6623e3ec668c4c1e81af9fa88cb38e696c1.png)
+[Contexto 7](../../assets/originals/0b63d843a2abc86386219131d6f0699f96b369cf592e71f8f285ecbdbc6f7995.png)
+[Contexto 8](../../assets/originals/955b76cf09efd28433858030e499a0e5d2c553bb5ea9324df36614ecb4e73edb.png)
+
