@@ -11169,3 +11169,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a1f74990b6bfd4fe2e126dda83a228bfe2b3515cde4499983082bf6b39074115.png)
 [Contexto 8](../../assets/originals/22c396c3d40557ef474026ecb36bc35d26c2eb1bf7e60b8a147934555e7dc4a9.png)
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/b0297a7bfcbc9ad8cbdf00d57d622f080fa58a8f3ee20401b9f927bb801059af.png)
+
+```text
+TIMI, [2026.12.30 12:37]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+Rita, [2026.12.30 12:37]
+Já carreguei 100 USDT na conta TIMI do meu amigo e ele já contactou o gestor. O meu amigo vai experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Rita, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b6be28896aa163dee532a1dd26a809a3e7158e572b4c29fe801b8701ed021fa.png)
+[Contexto 2](../../assets/originals/427709ccf5764f146e0eacd23184b2e243ef55d73b563b52d0720e881ce7f828.png)
+[Contexto 3](../../assets/originals/85084191197fc83bb65a1ec58492ccad0f2cc910d04400865b9216c1e823c5b3.png)
+[Contexto 4](../../assets/originals/dba3c8b9cff5fbc93c784401740e532ff2f19f96069057b28f80df5e9b397718.png)
+[Contexto 5](../../assets/originals/d2c2a58576936ec13a381588bbea8e9e1583da02c97dcaaffd8e4459e3daaf01.png)
+[Contexto 6](../../assets/originals/19259bd6f965e6524905a4580a902af04c1ad427f101432ec584227d130f168f.png)
+[Contexto 7](../../assets/originals/8eb9d5de1ad67ddd606b802335e66af61b2c6c0d7a9dd0a1cca06e85ada552bf.png)
+[Contexto 8](../../assets/originals/b0297a7bfcbc9ad8cbdf00d57d622f080fa58a8f3ee20401b9f927bb801059af.png)
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/62e59ceeda49e5a0423ebb8110db8cd488566bc84913a6bb1a91e7a2cc45e339.png)
+
+```text
+Andreza Nascimento, [2026.12.30 12:26]
+[ Foto ]
+
+Marcus, [2026.12.30 12:36]
+[ Foto ]
+
+TIMI, [2026.12.30 12:37]
+[ Vídeo ]
+
+TIMI, [2026.12.30 12:37]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+Rita, [2026.12.30 12:37]
+Já carreguei 100 USDT na conta TIMI do meu amigo e ele já contactou o gestor. O meu amigo vai experimentar o equipamento T4 durante 3 dias, com um rendimento de 90 USDT.
+
+Rita, [2026.12.30 12:38]
+[ Foto ]
+
+Marcus, [2026.12.30 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b0297a7bfcbc9ad8cbdf00d57d622f080fa58a8f3ee20401b9f927bb801059af.png)
+[Contexto 2](../../assets/originals/05abb677cc9f29861071eec22dab33c5a4e0d2b8829a7b386f0782de145a5fdd.png)
+[Contexto 3](../../assets/originals/f35b68461b362a0d99d5bcc4caf1c5a435eb8a3082f31440136f0d465357b040.png)
+[Contexto 4](../../assets/originals/41faf10516402a9d2d8b07e54768594e53eef2c9c0dce42e7889283577faa901.png)
+[Contexto 5](../../assets/originals/cbf60b30a720591c991fc7b77abfaf43ddf8482b4d8f7670776e58c4852515af.png)
+[Contexto 6](../../assets/originals/347127648ae7d7a29607a9a697c1b0bdd83571cfabda65743a8d826cd94be669.png)
+[Contexto 7](../../assets/originals/baf7c66050372d3855720a47b7ead338306803aadfe780e3ec0825c3791542f5.png)
+[Contexto 8](../../assets/originals/62e59ceeda49e5a0423ebb8110db8cd488566bc84913a6bb1a91e7a2cc45e339.png)
+
