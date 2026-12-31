@@ -2250,3 +2250,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b04a120bfb6ea8e3f4fd40ad1160e942273e20cb8a7df3eb7e8169fd1af18119.png)
 [Contexto 8](../../assets/originals/f015b6dc75c22e7aeaed6a72a89b4e0486fd21810dab0636caa877367ca02ec4.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/76b8faf1d301c3d2f69cf7df0338b7209f3aaa4f1d974780a52bdbc7749e16b3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.30 12:00]
+🚀🚀🚀 Caros parceiros, atenção: o período de compra por tempo limitado dos produtos promocionais da TIMI Mall começou oficialmente!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+🚨🚨🚨Atenção: restam apenas as últimas 2 compras de hoje.🚨🚨🚨
+
+empty, [2026.12.30 12:01]
+[ Foto ]
+
+empty, [2026.12.30 12:02]
+Ajudei o meu amigo a concluir com sucesso a compra por tempo limitado.
+
+empty, [2026.12.30 12:02]
+bom dia
+
+Lúcia, [2026.12.30 12:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:04]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 32.9 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Paulo formiga, [2026.12.30 12:05]
+como faco
+
+empty, [2026.12.30 12:05]
+bom.dia!
+
+Amélia, [2026.12.30 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:07]
+Basta depositar 100 USDT na sua conta da TIMI Mall e depois comprar este pacote de benefícios; após concluir a compra, poderá receber um cartão VIP no valor de 2888 USDT.
+
+empty, [2026.12.30 12:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f015b6dc75c22e7aeaed6a72a89b4e0486fd21810dab0636caa877367ca02ec4.png)
+[Contexto 2](../../assets/originals/c17bc3b9bbd08e5eccb30b9e508ba55ff0f71af3502425c419149d4a88dc8bce.png)
+[Contexto 3](../../assets/originals/38f4514e640f64103ca051f48f423a6b6e0bf72e57cb6e7c64c970b28dffaa6b.png)
+[Contexto 4](../../assets/originals/42dcb6dd4e91412f7e91d765a3f189d14a99d37492e8c633423888abf6712d7a.png)
+[Contexto 5](../../assets/originals/e7af583a5f671fe03e6b2006004279cc72c2797a3001a1e904944fe70a5d27f9.png)
+[Contexto 6](../../assets/originals/dd922aeb9ca4e192f5da4b24461b41ad87a4ac1e7069c40094068404facb1340.png)
+[Contexto 7](../../assets/originals/b72a5d785b0bb1bbd1886d05c623e889cd48b4b013cd6c0997774f5c8c457003.png)
+[Contexto 8](../../assets/originals/76b8faf1d301c3d2f69cf7df0338b7209f3aaa4f1d974780a52bdbc7749e16b3.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/5a6573b0fa00f1b21ff3c64077c2bc48a4b49cc39245a1684289b617f3027dbc.png)
+
+```text
+empty, [2026.12.30 11:56]
+[ Foto ]
+
+Francisco, [2026.12.30 11:56]
+[ Foto ]
+
+Francisco, [2026.12.30 11:57]
+[ Foto ]
+
+Rui Lopes, [2026.12.30 11:57]
+[ Foto ]
+
+empty, [2026.12.30 11:58]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.30 12:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.30 12:00]
+🚀🚀🚀 Caros parceiros, atenção: o período de compra por tempo limitado dos produtos promocionais da TIMI Mall começou oficialmente!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Esta nova oferta de pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, poderá obter um cartão VIP de edição limitada no valor de 2888 dólares.
+
+🚨🚨🚨Atenção: restam apenas as últimas 2 compras de hoje.🚨🚨🚨
+
+empty, [2026.12.30 12:01]
+[ Foto ]
+
+empty, [2026.12.30 12:02]
+Ajudei o meu amigo a concluir com sucesso a compra por tempo limitado.
+
+empty, [2026.12.30 12:02]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76b8faf1d301c3d2f69cf7df0338b7209f3aaa4f1d974780a52bdbc7749e16b3.png)
+[Contexto 2](../../assets/originals/c5eafba21ae8dbe02d384b404fdeb9bdb57ebe4c6ade6419d8f7b9eec3c08949.png)
+[Contexto 3](../../assets/originals/069c9ff9d419bc3a5dc317b388b4c9fe1e40cb23d80c9759f007db06a0c4c026.png)
+[Contexto 4](../../assets/originals/c2644fa7d06806fead8a9ad01902d4a30cc4f0068f5b99524e0568a4dcaac695.png)
+[Contexto 5](../../assets/originals/4e27e9905e907970fd19508e9e3626f4486409ae0b2e4ca242be603e3f45209a.png)
+[Contexto 6](../../assets/originals/43008cf6ccb57b2c342be7b4a7f55a0f78d248e8326dc6838977841972ddc57a.png)
+[Contexto 7](../../assets/originals/c4dda75b0c2d6ade0c8b5a86658decc312221098e41636e74ee9ea05bea27fd9.png)
+[Contexto 8](../../assets/originals/5a6573b0fa00f1b21ff3c64077c2bc48a4b49cc39245a1684289b617f3027dbc.png)
+
