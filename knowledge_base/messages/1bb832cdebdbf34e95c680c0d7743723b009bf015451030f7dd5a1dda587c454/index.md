@@ -591,3 +591,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9c5fbb97f2a16582d462b62ddb5b9fe6606e78d446a15b7cf2ff2d185052fe7.png)
 [Contexto 8](../../assets/originals/7af697d2cad0ed332e4c5a6b3ef18bc8f53946f9f0c128036132f5655501d846.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/95e26d491d18b98893a81e1b765058e21fab4ed28fd3286c1870b6f5ab442c92.png)
+
+```text
+empty, [2026.12.30 22:04]
+A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+empty, [2026.12.30 22:06]
+[ Foto ]
+
+empty, [2026.12.30 22:06]
+[ Foto ]
+
+sandro, [2026.12.30 22:07]
+boa noite amigos o bom ano para todos
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+
+empty, [2026.12.30 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7af697d2cad0ed332e4c5a6b3ef18bc8f53946f9f0c128036132f5655501d846.png)
+[Contexto 2](../../assets/originals/2e10d1fbf90c69d3a33db07697fc9c755bc845f4e2a371b334061dbdbf5ebab2.png)
+[Contexto 3](../../assets/originals/43ba958ac3c64a9c26a1d56a6d86da34646fd66bbfe4c93791cdffac04796198.png)
+[Contexto 4](../../assets/originals/00fe4b79f53a46ee66180b32e31a7c61344399084e38c860c44f320e3a5926ba.png)
+[Contexto 5](../../assets/originals/1c9aecd5ff4d7329569f0da5301f2ac2a51d16fe2b77df2babbbd7ce0cb1f6bd.png)
+[Contexto 6](../../assets/originals/c19b775bf9926e73e2b74d5464031260f4da7fb7366d7ef4cc5040071fb517d5.png)
+[Contexto 7](../../assets/originals/b11f3ea33a3815c8efeb883f9efd756e72bd94a007c03c8bd96d3a2068c9a3be.png)
+[Contexto 8](../../assets/originals/95e26d491d18b98893a81e1b765058e21fab4ed28fd3286c1870b6f5ab442c92.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d691a41d9c539ac6634af75470df07db5b7ecadd43c958ee1b03074d81bc570b.png)
+
+```text
+empty, [2026.12.30 21:56]
+Mas então posso e devo ir lá, né?!!!
+Hoje não é 31?!!! 🤭😜🤣🤣🤣
+
+Odália, [2026.12.30 22:01]
+Boa noite Timi
+
+Antonio, [2026.12.30 22:01]
+[ Foto ]
+
+Andrea Bispo, [2026.12.30 22:01]
+É melhor ligar antes. 🤣
+
+empty, [2026.12.30 22:02]
+[ Foto ]
+
+empty, [2026.12.30 22:04]
+A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+empty, [2026.12.30 22:06]
+[ Foto ]
+
+empty, [2026.12.30 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95e26d491d18b98893a81e1b765058e21fab4ed28fd3286c1870b6f5ab442c92.png)
+[Contexto 2](../../assets/originals/027943a55b39e44211b86b209632451446b1e7dedc0c87d5f74aae385b80a0a4.png)
+[Contexto 3](../../assets/originals/eb475813314ba355c259778ca1d07a0f77c4ebbab838547da4d16c6826ad16d2.png)
+[Contexto 4](../../assets/originals/512282b56811d880294a2ac4b139a6c5cbb9e453cf14da31eb122e8ee5a5f85e.png)
+[Contexto 5](../../assets/originals/1954f56936bf4e8855a1cca383e8c0f91dcc52f35aabd108ff7241af647787e6.png)
+[Contexto 6](../../assets/originals/5ab334924f02869ad542e161ca4e04f4a67ce9392edbf5e70d4e95e66ada0718.png)
+[Contexto 7](../../assets/originals/65731f015ae2187848f07bad93c4446c711bb1739606731359509301c84ff5f4.png)
+[Contexto 8](../../assets/originals/d691a41d9c539ac6634af75470df07db5b7ecadd43c958ee1b03074d81bc570b.png)
+
