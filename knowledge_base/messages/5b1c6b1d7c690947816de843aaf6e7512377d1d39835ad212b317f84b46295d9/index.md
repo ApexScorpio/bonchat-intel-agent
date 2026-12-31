@@ -4372,3 +4372,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/373edb3e0b5e58c51d414d6077f863c7d1b53b9ece3f4a00368796a366d744c3.png)
 [Contexto 8](../../assets/originals/cb6410fc68e71db0f3a93530baef9b49ab7162c0b075a438e11d480be72041d5.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/89ff651660b773b2f07efdb09cd78bd4df23bf06e29240e7cd5fcb63200e72e2.png)
+
+```text
+Marques, [2026.12.30 21:23]
+para que serve esse código?
+
+Helenice, [2026.12.30 21:23]
+0.24
+
+Brice Cunha, [2026.12.30 21:23]
+0.85
+
+Jessica, [2026.12.30 21:23]
+0,26
+
+Gilm12ferreira, [2026.12.30 21:23]
+0,74
+
+Alicia, [2026.12.30 21:23]
+Meu desejo é poder fazer mais pela minha família, poder proporcionar momentos bons e coisas boas, poder estar juntos com eles. Meu arrependimento é estar longe e não poder ser presente na vida deles, não estar presente nas datas especiais.
+
+António Matias, [2026.12.30 21:23]
+0.32
+
+Bruno Silva, [2026.12.30 21:23]
+0.3
+
+Papi, [2026.12.30 21:23]
+0.04
+
+Lucas Leal, [2026.12.30 21:23]
+0.56
+
+Pedro Azevedo, [2026.12.30 21:23]
+0.01
+
+Marisa Ferreira, [2026.12.30 21:23]
+0.66
+
+Carlos Sousa, [2026.12.30 21:23]
+071
+
+Fábio, [2026.12.30 21:23]
+0.36
+
+Joel ferros, [2026.12.30 21:23]
+[ Foto ]
+
+Edmilson, [2026.12.30 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb6410fc68e71db0f3a93530baef9b49ab7162c0b075a438e11d480be72041d5.png)
+[Contexto 2](../../assets/originals/720ea10c6badb9db028177822343afdcc6ea2013d2371cccb5f0bddbaedaf742.png)
+[Contexto 3](../../assets/originals/18a1b67c45a1f94023012e8ad199bf8d975671ba954e2c3b9e1def2a6581bfb5.png)
+[Contexto 4](../../assets/originals/c7ea4e09bdf3bf26a69b4ed70fe3260db613e2db132c0aca3c9dade682fc6316.png)
+[Contexto 5](../../assets/originals/89a0f4641c9d60763980626cba5f768ada90274f7b91dbe3798930a646a6e273.png)
+[Contexto 6](../../assets/originals/b41eb6b94686758f783be6179ad3d48186bee495c52bd5ef0e2434e34397d86c.png)
+[Contexto 7](../../assets/originals/400f71925e9792c50caa58a22890761475ba140d45d9cd6f698cfd996960a483.png)
+[Contexto 8](../../assets/originals/89ff651660b773b2f07efdb09cd78bd4df23bf06e29240e7cd5fcb63200e72e2.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/ea53c1c22892e782e1636ccf728c12f6917186cf51edd3d09f22a50e60558e85.png)
+
+```text
+sandrafelix, [2026.12.30 21:23]
+eu coloco esse código onde ?
+
+Nelson Figueiras, [2026.12.30 21:23]
+0.12
+
+Paulo, [2026.12.30 21:23]
+0.12
+
+Ediney007, [2026.12.30 21:23]
+obrigado
+
+Rick, [2026.12.30 21:23]
+0.29 obrigado Theodore
+
+Albertino Costa, [2026.12.30 21:23]
+0,63
+
+Tiago, [2026.12.30 21:23]
+0,80
+
+Anaisa Clementina, [2026.12.30 21:23]
+56
+
+Juliana, [2026.12.30 21:23]
+0,94
+
+mimi, [2026.12.30 21:23]
+Garcias
+
+Ana Paula, [2026.12.30 21:23]
+0.78
+
+Olga, [2026.12.30 21:23]
+0.18
+
+Tatiane, [2026.12.30 21:23]
+0,66
+
+Marques, [2026.12.30 21:23]
+para que serve esse código?
+
+Helenice, [2026.12.30 21:23]
+0.24
+
+Brice Cunha, [2026.12.30 21:23]
+0.85
+
+Jessica, [2026.12.30 21:23]
+0,26
+
+Gilm12ferreira, [2026.12.30 21:23]
+0,74
+
+Alicia, [2026.12.30 21:23]
+Meu desejo é poder fazer mais pela minha família, poder proporcionar momentos bons e coisas boas, poder estar juntos com eles. Meu arrependimento é estar longe e não poder ser presente na vida deles, não estar presente nas datas especiais.
+
+António Matias, [2026.12.30 21:23]
+0.32
+
+Bruno Silva, [2026.12.30 21:23]
+0.3
+
+Papi, [2026.12.30 21:23]
+0.04
+
+Lucas Leal, [2026.12.30 21:23]
+0.56
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa1f08c4a8391cbbbf2af0404a376bdc189143bfd3fd4d31cb71858086a09354.png)
+[Contexto 2](../../assets/originals/435b424d0b92162412ad2aea2cf1b60d98f59d5f3cd757adb09a903f1c22e26c.png)
+[Contexto 3](../../assets/originals/9379a910453d68d548cb27a8c3f501aba7726f84d829ecb6e48a0127b31f8749.png)
+[Contexto 4](../../assets/originals/ba251607f7d223c79d8b6f5b96927db4d599caaf3fa7f91ffd471dcf11404b4e.png)
+[Contexto 5](../../assets/originals/daf8b4f46d636f5669ddc1a2ca835aa155f13c56f746c8388fcd1474c8b8bbf9.png)
+[Contexto 6](../../assets/originals/301be744247ddd7b9dcc199b93c20242480f2d2abf8e90c0531affaa76eccd3f.png)
+[Contexto 7](../../assets/originals/04dbee4017af4a1acec230766312722fe7a7b19408d49d7b5b02f9c961f9c350.png)
+[Contexto 8](../../assets/originals/ea53c1c22892e782e1636ccf728c12f6917186cf51edd3d09f22a50e60558e85.png)
+
